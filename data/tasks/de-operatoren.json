@@ -1,0 +1,295 @@
+{
+ "topic": "de-operatoren",
+ "tasks": [
+  {
+   "id": "do01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was verlangt der Operator „nennen“?",
+   "options": [
+    "Informationen ohne Erklärung aufzählen",
+    "eine eigene Meinung begründen",
+    "Gemeinsamkeiten und Unterschiede zeigen",
+    "einen Text kreativ fortsetzen"
+   ],
+   "answer": 0,
+   "explain": "„Nennen“ ist die einfachste Stufe (Anforderungsbereich I): aufzählen, ohne zu erklären."
+  },
+  {
+   "id": "do02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was verlangt der Operator „beschreiben“?",
+   "options": [
+    "Sachverhalte sachlich und geordnet in eigenen Worten wiedergeben",
+    "nur Stichworte aufschreiben",
+    "eine Bewertung abgeben",
+    "Zitate sammeln"
+   ],
+   "answer": 0,
+   "explain": "Beschreiben: Was ist da? Wie ist es aufgebaut? Ohne zu deuten."
+  },
+  {
+   "id": "do03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was verlangt der Operator „zusammenfassen“?",
+   "options": [
+    "das Wesentliche knapp und in eigenen Worten wiedergeben",
+    "den Text abschreiben",
+    "jedes Detail erzählen",
+    "den Text bewerten"
+   ],
+   "answer": 0,
+   "explain": "Zusammenfassen: im Präsens, sachlich, ohne wörtliche Rede und ohne eigene Meinung."
+  },
+  {
+   "id": "do04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was verlangt der Operator „erklären“?",
+   "options": [
+    "Gründe und Zusammenhänge verständlich machen",
+    "etwas nur aufzählen",
+    "eine Geschichte erfinden",
+    "einen Text kürzen"
+   ],
+   "answer": 0,
+   "explain": "Erklären beantwortet die Frage „Warum?“ oder „Wie hängt das zusammen?“."
+  },
+  {
+   "id": "do05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der Unterschied zwischen „erklären“ und „erläutern“?",
+   "options": [
+    "Beim Erläutern kommen zusätzlich Beispiele oder Belege dazu.",
+    "Erläutern ist kürzer als erklären.",
+    "Erläutern heißt, die eigene Meinung zu sagen.",
+    "Es gibt keinen Unterschied."
+   ],
+   "answer": 0,
+   "explain": "Erläutern = erklären + veranschaulichen (Beispiele, Textbelege)."
+  },
+  {
+   "id": "do06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was verlangt der Operator „untersuchen“ oder „analysieren“?",
+   "options": [
+    "einen Text unter einer Fragestellung genau betrachten und die Ergebnisse darstellen",
+    "den Text auswendig lernen",
+    "den Inhalt in einem Satz nennen",
+    "den Text weiterschreiben"
+   ],
+   "answer": 0,
+   "explain": "Bei einer Analyse geht es um Inhalt, Aufbau und Sprache und ihre Wirkung, immer mit Belegen."
+  },
+  {
+   "id": "do07",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was verlangt der Operator „deuten“ oder „interpretieren“?",
+   "options": [
+    "die Bedeutung eines Textes oder einer Stelle erschließen und mit Belegen begründen",
+    "Fehler im Text suchen",
+    "den Text zusammenfassen",
+    "nur die Textsorte nennen"
+   ],
+   "answer": 0,
+   "explain": "Deuten: Was ist gemeint? Was steckt hinter dem Gesagten? Deutungen werden immer am Text belegt."
+  },
+  {
+   "id": "do08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was verlangt der Operator „vergleichen“?",
+   "options": [
+    "Gemeinsamkeiten und Unterschiede herausarbeiten",
+    "nur Unterschiede aufzählen",
+    "die bessere Seite wählen",
+    "beide Texte zusammenfassen"
+   ],
+   "answer": 0,
+   "explain": "Vergleichen braucht Kriterien, z. B. Thema, Absicht, Sprache."
+  },
+  {
+   "id": "do09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was verlangt der Operator „Stellung nehmen“?",
+   "options": [
+    "eine eigene Meinung entwickeln und mit Argumenten begründen",
+    "neutral informieren",
+    "den Text nacherzählen",
+    "Fragen zum Text stellen"
+   ],
+   "answer": 0,
+   "explain": "Stellung nehmen: These, Argumente mit Beispielen, Fazit."
+  },
+  {
+   "id": "do10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was verlangt der Operator „beurteilen“ oder „bewerten“?",
+   "options": [
+    "zu einem begründeten Urteil kommen, nach klaren Maßstäben",
+    "nur sagen, ob man etwas mag",
+    "etwas beschreiben",
+    "Informationen sammeln"
+   ],
+   "answer": 0,
+   "explain": "Ein Urteil nennt die Maßstäbe, nach denen man urteilt, und begründet es."
+  },
+  {
+   "id": "do11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was verlangt der Operator „überprüfen“?",
+   "options": [
+    "eine Aussage am Text auf ihre Richtigkeit hin untersuchen",
+    "den Text auf Rechtschreibfehler lesen",
+    "eine neue Aussage erfinden",
+    "die Aussage auswendig lernen"
+   ],
+   "answer": 0,
+   "explain": "Beim Überprüfen gibt es am Ende ein klares Ergebnis: stimmt, stimmt teilweise oder stimmt nicht, mit Beleg."
+  },
+  {
+   "id": "do12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Operator passt? „___ drei Gründe, die im Text genannt werden.“",
+   "options": [
+    "Nenne",
+    "Deute",
+    "Beurteile",
+    "Vergleiche"
+   ],
+   "answer": 0,
+   "explain": "Gründe aufzählen ohne Erklärung = nennen."
+  },
+  {
+   "id": "do13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Operator passt? „___, wie die Autorin die Stimmung im Raum sprachlich gestaltet.“",
+   "options": [
+    "Untersuche",
+    "Nenne",
+    "Fasse zusammen",
+    "Gestalte"
+   ],
+   "answer": 0,
+   "explain": "Sprachliche Gestaltung genau betrachten = untersuchen/analysieren."
+  },
+  {
+   "id": "do14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Operator passt? „___ die Aussage, dass Schuluniformen Mobbing verhindern.“",
+   "options": [
+    "Beurteile",
+    "Nenne",
+    "Beschreibe",
+    "Fasse zusammen"
+   ],
+   "answer": 0,
+   "explain": "Eine Aussage soll mit Maßstäben gewichtet werden = beurteilen."
+  },
+  {
+   "id": "do15",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Operatoren zu.",
+   "pairs": [
+    [
+     "nennen",
+     "aufzählen"
+    ],
+    [
+     "erklären",
+     "Zusammenhänge klar machen"
+    ],
+    [
+     "vergleichen",
+     "Gemeinsamkeiten und Unterschiede"
+    ],
+    [
+     "Stellung nehmen",
+     "eigene begründete Meinung"
+    ]
+   ],
+   "explain": "Die Operatoren sagen genau, was du tun sollst. Lies sie in der Prüfung immer zuerst."
+  },
+  {
+   "id": "do16",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne nach Anspruch: vom einfachsten zum schwierigsten.",
+   "items": [
+    "nennen",
+    "erklären",
+    "deuten",
+    "Stellung nehmen"
+   ],
+   "explain": "Anforderungsbereich I (wiedergeben), II (bearbeiten, erklären), III (deuten, werten, eigenständig urteilen)."
+  },
+  {
+   "id": "do17",
+   "lv": 2,
+   "type": "tf",
+   "q": "Bei „zusammenfassen“ darfst du deine eigene Meinung einbauen.",
+   "answer": false,
+   "reasons": [
+    "Eine Zusammenfassung ist sachlich und enthält keine eigene Wertung.",
+    "Die eigene Meinung gehört immer in den ersten Satz.",
+    "Bei jedem Operator ist die Meinung gefragt."
+   ],
+   "reason": 0,
+   "explain": "Deine Meinung gehört nur dorthin, wo „Stellung nehmen“, „beurteilen“ oder „bewerten“ verlangt wird."
+  },
+  {
+   "id": "do18",
+   "lv": 3,
+   "type": "tf",
+   "q": "Bei „erläutern“ reichen Behauptungen ohne Beispiel.",
+   "answer": false,
+   "reasons": [
+    "Erläutern verlangt zusätzlich Beispiele oder Textbelege.",
+    "Erläutern verlangt nur eine Aufzählung.",
+    "Beispiele sind in der Prüfung verboten."
+   ],
+   "reason": 0,
+   "explain": "Faustregel: Wo „erläutern“ steht, gehört mindestens ein Beispiel oder Zitat hinein."
+  },
+  {
+   "id": "do19",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was erwartet „Gestalte“ in einer Aufgabe wie „Gestalte einen inneren Monolog der Hauptfigur“?",
+   "options": [
+    "einen eigenen, passenden Text schreiben, der zum Original passt",
+    "den Text zusammenfassen",
+    "den Monolog aus dem Text abschreiben",
+    "Fachbegriffe aufzählen"
+   ],
+   "answer": 0,
+   "explain": "Gestaltende Aufgaben: eigener Text, aber passend zu Figur, Situation und Stil des Originals."
+  },
+  {
+   "id": "do20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Operator passt? „___ die beiden Grafiken im Hinblick auf die Handynutzung.“",
+   "options": [
+    "Vergleiche",
+    "Nenne",
+    "Deute",
+    "Gestalte"
+   ],
+   "answer": 0,
+   "explain": "Zwei Materialien nebeneinanderstellen = vergleichen."
+  }
+ ]
+}

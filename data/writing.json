@@ -1,0 +1,401 @@
+{
+ "texts": {
+  "wm-licht": {
+   "title": "Das grüne Licht",
+   "kind": "Kurzgeschichte",
+   "lines": [
+    "Jonas stand an der Ampel. Rot. Neben",
+    "ihm wartete der Bus, in dem die",
+    "anderen saßen. Er konnte sie durch die",
+    "Scheibe sehen: Leon, Ayla, die",
+    "Zwillinge. Sie lachten über etwas auf",
+    "Leons Handy. Niemand schaute heraus.",
+    "  Seit drei Wochen ging er jetzt auf",
+    "die neue Schule. Drei Wochen, in denen",
+    "er jeden Morgen denselben Satz im Kopf",
+    "übte. „Hey, darf ich mich dazusetzen?“",
+    "Es war nur ein Satz. Trotzdem blieb er",
+    "ihm jedes Mal im Hals stecken wie eine",
+    "Gräte.",
+    "  Die Ampel sprang auf Grün. Jonas",
+    "ging nicht los. Hinter ihm drängelte",
+    "sich eine Frau mit Kinderwagen vorbei.",
+    "  Dann öffnete sich die Bustür mit",
+    "einem Zischen. Ayla stand im Eingang.",
+    "„Jonas? Kommst du nicht mit? Wir",
+    "fahren zum See.“",
+    "  Er sah auf seine Schuhe. Die",
+    "Schnürsenkel waren offen, schon den",
+    "ganzen Tag. Er hatte es nicht bemerkt.",
+    "  „Ich weiß nicht“, sagte er.",
+    "  „Ich aber“, sagte Ayla und rückte",
+    "zur Seite.",
+    "  Die Ampel war längst wieder rot, als",
+    "der Bus anfuhr. Jonas saß am Fenster.",
+    "Draußen zog die Stadt vorbei, grau wie",
+    "immer. Aber irgendwie heller."
+   ],
+   "source": "Eigener Text für Lumen"
+  },
+  "wm-umfrage": {
+   "title": "M2: Umfrage „Wie viel schläfst du?“",
+   "kind": "Umfrageergebnis",
+   "lines": [
+    "Befragt wurden 120 Schülerinnen und",
+    "Schüler der Klassen 9 und 10 einer",
+    "Gesamtschule",
+    "(Schülerzeitungs-Umfrage).",
+    "  Wie viele Stunden schläfst du an",
+    "Schultagen? Weniger als 6 Stunden: 18",
+    "Prozent. 6 bis 7 Stunden: 47 Prozent.",
+    "7 bis 8 Stunden: 27 Prozent. Mehr als",
+    "8 Stunden: 8 Prozent.",
+    "  Nutzt du dein Handy im Bett, bevor",
+    "du einschläfst? Ja: 81 Prozent. Nein:",
+    "19 Prozent.",
+    "  Fühlst du dich in der ersten Stunde",
+    "oft müde? Ja: 68 Prozent."
+   ],
+   "source": "Eigener Text für Lumen"
+  },
+  "wm-tipps": {
+   "title": "M3: „Licht ist der Taktgeber“",
+   "kind": "Interview (Auszug)",
+   "lines": [
+    "Frage: Was raten Sie Jugendlichen, die",
+    "abends nicht einschlafen können?",
+    "  Schlafmedizinerin: Morgens raus ins",
+    "Tageslicht, am besten mit dem Rad zur",
+    "Schule. Licht ist der wichtigste",
+    "Taktgeber für die innere Uhr. Abends",
+    "dagegen sollte es gedämpft sein. Das",
+    "Handy gehört nicht ins Bett, es hält",
+    "das Gehirn wach.",
+    "  Frage: Und am Wochenende",
+    "ausschlafen?",
+    "  Schlafmedizinerin: Ein bisschen",
+    "länger ist in Ordnung. Wer aber bis",
+    "mittags schläft, verschiebt seine",
+    "innere Uhr weiter nach hinten. Der",
+    "Montag wird dann umso härter."
+   ],
+   "source": "Eigener Text für Lumen"
+  },
+  "wm-bus": {
+   "title": "The last bus",
+   "kind": "Short story (beginning)",
+   "lines": [
+    "It was ten past eleven when Ellie",
+    "reached the bus stop, and the street",
+    "was empty. The timetable said the last",
+    "bus to Brixton had left at eleven. She",
+    "checked her phone: three per cent",
+    "battery, and no message from her",
+    "brother, who had promised to pick her",
+    "up.",
+    "  A cold wind blew rubbish along the",
+    "pavement. Somewhere a dog was barking.",
+    "Ellie pulled her jacket tighter and",
+    "thought about walking. It was forty",
+    "minutes, through the park.",
+    "  Then she heard footsteps behind her.",
+    "Slow, heavy footsteps that stopped",
+    "right next to the bus shelter. A man",
+    "in a dark coat looked at her and said,",
+    "\"You're waiting for the 11 o'clock,",
+    "aren't you?\""
+   ],
+   "source": "Own text for Lumen"
+  },
+  "wm-lake": {
+   "title": "The lake",
+   "kind": "Short story",
+   "lines": [
+    "Every summer, Daniel and his",
+    "grandfather went fishing on the lake",
+    "behind the cabin in Ontario. This year",
+    "was different. Grandpa walked more",
+    "slowly, and sometimes he forgot the",
+    "names of things.",
+    "  On the last morning, the lake was as",
+    "smooth as glass. They sat in the boat",
+    "for hours and caught nothing. Daniel",
+    "was bored and wanted to go back, but",
+    "Grandpa just smiled and watched the",
+    "water.",
+    "  \"You know,\" Grandpa said at last,",
+    "\"I've never cared much about the",
+    "fish.\" Daniel did not understand. When",
+    "they got back to the cabin, his mother",
+    "was already packing the car, and they",
+    "drove home to Toronto.",
+    "  Two months later, Grandpa moved into",
+    "a care home, and the cabin was sold.",
+    "Daniel never went fishing again."
+   ],
+   "source": "Own text for Lumen"
+  }
+ },
+ "prompts": [
+  {
+   "id": "w-de-4a",
+   "subject": "de",
+   "label": "Aufgabentyp 4a",
+   "title": "Kurzgeschichte analysieren: „Das grüne Licht“",
+   "material": [
+    "wm-licht"
+   ],
+   "length": "etwa 300 bis 400 Wörter",
+   "task": "Analysiere die Kurzgeschichte „Das grüne Licht“.\n1. Schreibe eine Einleitung (Textsorte, Titel, Thema).\n2. Fasse den Inhalt kurz zusammen.\n3. Untersuche, wie Jonas’ Unsicherheit dargestellt wird. Gehe auf mindestens zwei sprachliche Mittel ein und belege mit Zitaten.\n4. Deute den letzten Satz.\n5. Nimm abschließend Stellung: Ist das Ende glaubwürdig? Begründe.",
+   "hints": [
+    "Lies den Text zweimal. Markiere beim zweiten Lesen Stellen, an denen Jonas zögert.",
+    "Plane Absätze: Einleitung, Inhalt, Analyse, Deutung, Stellungnahme.",
+    "Zitiere mit Zeilenangabe, zum Beispiel: „Jonas ging nicht los“ (Z. …).",
+    "Schreibe im Präsens."
+   ],
+   "sample": "In der Kurzgeschichte „Das grüne Licht“ geht es um einen Jungen, der an einer neuen Schule noch keinen Anschluss gefunden hat und durch eine kleine Geste einer Mitschülerin dazugehört.\n\nJonas steht an einer roten Ampel neben einem Bus, in dem seine Mitschüler sitzen und lachen. Seit drei Wochen übt er jeden Tag, sie anzusprechen, traut sich aber nicht. Als die Ampel grün wird, bleibt er stehen. Ayla öffnet die Bustür und lädt ihn zum See ein. Jonas zögert, doch Ayla macht ihm Platz, und er fährt mit.\n\nJonas’ Unsicherheit zeigt sich schon im Aufbau: Die kurzen Sätze wie „Rot.“ wirken abgehackt und spiegeln seine Anspannung. Der Vergleich, der Satz bleibe ihm im Hals stecken „wie eine Gräte“, macht anschaulich, wie schwer ihm das Sprechen fällt; man spürt fast körperlich, dass etwas feststeckt. Besonders deutlich ist die Ampel als Symbol: Obwohl sie auf Grün springt, „ging [er] nicht los“. Das Signal zum Handeln ist da, aber Jonas kann es nicht nutzen. Auch der Blick auf die offenen Schnürsenkel zeigt, dass er sich in sich selbst zurückzieht.\n\nDer letzte Satz „Aber irgendwie heller“ ist besonders wichtig. Die Stadt ist zwar „grau wie immer“, doch Jonas nimmt sie anders wahr, weil er nicht mehr allein ist. Die Helligkeit steht für Hoffnung und für den Beginn einer Freundschaft.\n\nIch halte das Ende für glaubwürdig, weil sich nicht plötzlich alles ändert: Die Stadt bleibt grau, und Jonas sagt nur „Ich weiß nicht“. Die Veränderung ist klein, aber genau so fangen viele Freundschaften an.",
+   "checklist": [
+    "Einleitung mit Textsorte, Titel und Thema",
+    "Inhaltsangabe im Präsens, ohne wörtliche Rede",
+    "mindestens zwei sprachliche Mittel mit Zitat, Zeilenangabe und Wirkung",
+    "Deutung des letzten Satzes",
+    "begründete Stellungnahme am Schluss",
+    "sinnvolle Absätze",
+    "durchgehend Präsens, Rechtschreibung geprüft"
+   ]
+  },
+  {
+   "id": "w-de-4b",
+   "subject": "de",
+   "label": "Aufgabentyp 4b",
+   "title": "Informierender Text: Schlaf im Jugendalter",
+   "material": [
+    "dl-schlaf",
+    "wm-umfrage",
+    "wm-tipps"
+   ],
+   "length": "etwa 300 Wörter",
+   "task": "Die Schülerzeitung plant eine Ausgabe zum Thema Gesundheit. Verfasse einen informierenden Text zum Thema „Schlaf im Jugendalter“. Nutze die Materialien M1 bis M3.\n1. Formuliere eine passende Überschrift.\n2. Erkläre, warum Jugendliche abends oft spät müde werden.\n3. Stelle dar, wie viel die Befragten schlafen, und vergleiche mit der Empfehlung der Fachleute.\n4. Nenne Folgen von Schlafmangel.\n5. Gib Tipps und schließe mit einem Fazit.",
+   "hints": [
+    "M1 ist der Sachtext „Warum Jugendliche abends nicht müde sind“.",
+    "Ordne nach Unterthemen, nicht nach Materialien.",
+    "Gib an, woher eine Information stammt: „laut M2“, „(vgl. M1, Z. …)“.",
+    "Sachlich bleiben, keine eigene Meinung im Hauptteil."
+   ],
+   "sample": "Hellwach um Mitternacht, todmüde um acht: Was hinter dem Schlafproblem steckt\n\nKennst du das? Abends bist du putzmunter, morgens kommst du kaum aus dem Bett. Damit bist du nicht allein, und faul bist du auch nicht.\n\nDer Grund liegt in der Pubertät. Laut M1 verschiebt sich in diesem Alter die innere Uhr: Das Schlafhormon Melatonin wird abends später ausgeschüttet, sodass Jugendliche bis zu zwei Stunden später müde werden (vgl. M1).\n\nDabei brauchen sie viel Schlaf. Fachleute empfehlen acht bis zehn Stunden pro Nacht (vgl. M1). Eine Umfrage unter 120 Schülerinnen und Schülern der Klassen 9 und 10 zeigt jedoch, dass nur 8 Prozent mehr als acht Stunden schlafen. Fast die Hälfte kommt auf sechs bis sieben Stunden, 18 Prozent sogar auf weniger als sechs (vgl. M2). 68 Prozent fühlen sich in der ersten Stunde oft müde.\n\nDie Folgen sind spürbar: Wer zu wenig schläft, kann sich schlechter konzentrieren, ist schneller gereizt und behält Gelerntes schlechter, denn im Schlaf speichert das Gehirn Wichtiges ab (vgl. M1).\n\nWas hilft? Eine Schlafmedizinerin rät, morgens ins Tageslicht zu gehen, weil Licht die innere Uhr nach vorne stellt. Abends sollte es gedämpft sein, und das Handy gehört nicht ins Bett (vgl. M3). Das betrifft viele: 81 Prozent der Befragten nutzen ihr Handy noch vor dem Einschlafen (vgl. M2). Am Wochenende ist etwas Ausschlafen in Ordnung, aber nicht bis mittags (vgl. M3).\n\nFazit: Gegen die innere Uhr kommt niemand ganz an. Wer aber auf Licht, feste Zeiten und eine handyfreie Stunde achtet, startet deutlich wacher in den Tag.",
+   "checklist": [
+    "passende Überschrift",
+    "Einleitung, die Interesse weckt",
+    "Ursache erklärt (innere Uhr, Melatonin)",
+    "Zahlen aus M2 richtig wiedergegeben und mit der Empfehlung verglichen",
+    "Folgen von Schlafmangel genannt",
+    "Tipps aus M3 und ein Fazit",
+    "Materialien angegeben (laut M1, vgl. M2)",
+    "sachliche Sprache, keine Umgangssprache"
+   ]
+  },
+  {
+   "id": "w-de-sn",
+   "subject": "de",
+   "label": "Stellungnahme",
+   "title": "Schule erst um 9 Uhr?",
+   "material": [
+    "dl-schlaf",
+    "wm-umfrage"
+   ],
+   "length": "etwa 250 Wörter",
+   "task": "An deiner Schule wird diskutiert, ob der Unterricht erst um 9 Uhr statt um 8 Uhr beginnen soll. Schreibe für die Schulkonferenz eine Stellungnahme.\n1. Stelle das Thema kurz vor.\n2. Nenne Argumente dafür und dagegen. Nutze auch Informationen aus den Materialien.\n3. Nimm begründet Stellung.",
+   "hints": [
+    "Klare These am Anfang oder am Ende.",
+    "Jedes Argument: Behauptung, Begründung, Beispiel.",
+    "Erst die Gegenseite, dann deine stärksten Argumente.",
+    "Fazit, das die These wieder aufnimmt."
+   ],
+   "sample": "Sollte die Schule erst um 9 Uhr beginnen? Über diese Frage wird an unserer Schule gerade diskutiert. Ich bin der Meinung, dass ein späterer Beginn sinnvoll wäre.\n\nZwar gibt es Gründe, die dagegen sprechen. Wenn der Unterricht später beginnt, endet er auch später. Für Schülerinnen und Schüler mit Sport oder Nebenjob wird der Nachmittag dann knapp. Außerdem müssten Busse neu geplant werden, und manche Eltern fahren früh zur Arbeit.\n\nDennoch überwiegen für mich die Vorteile. Jugendliche werden aus biologischen Gründen später müde, weil sich in der Pubertät die innere Uhr verschiebt (vgl. M1, Z. 5–11). Wer um Mitternacht einschläft und um 6:30 Uhr aufsteht, kommt nicht auf die empfohlenen acht bis zehn Stunden. Das zeigt auch die Umfrage: Nur 8 Prozent der Befragten schlafen mehr als acht Stunden, und 68 Prozent sind in der ersten Stunde oft müde (vgl. M2). Wer müde ist, lernt schlechter. Die erste Stunde würde also wirklich genutzt statt verschlafen.\n\nDer spätere Beginn allein löst das Problem allerdings nicht. Wichtig ist auch, abends das Handy wegzulegen, denn 81 Prozent nutzen es noch im Bett (vgl. M2).\n\nInsgesamt spreche ich mich für einen Beginn um 9 Uhr aus. Ausgeschlafene Schülerinnen und Schüler lernen besser, und davon profitieren alle.",
+   "checklist": [
+    "Thema in der Einleitung vorgestellt",
+    "klare eigene Position (These)",
+    "mindestens ein Gegenargument fair dargestellt",
+    "mindestens zwei eigene Argumente mit Begründung",
+    "Informationen aus M1 oder M2 mit Angabe genutzt",
+    "Überleitungen (zwar, dennoch, außerdem)",
+    "Fazit, das die These aufgreift"
+   ]
+  },
+  {
+   "id": "w-en-comment",
+   "subject": "en",
+   "label": "Comment",
+   "title": "Should homework be abolished?",
+   "material": [],
+   "length": "about 180 words",
+   "task": "Your school magazine asks students: “Should homework be abolished?” Write a comment. Give arguments for and against and state your own opinion.",
+   "hints": [
+    "Introduction: present the topic.",
+    "Arguments for and against, each with a reason or an example.",
+    "Use linking words: First of all, Moreover, However, On the other hand.",
+    "Conclusion: In my opinion … / To sum up …"
+   ],
+   "sample": "Should homework be abolished?\n\nAlmost every student complains about homework at some point. But should we get rid of it completely?\n\nOn the one hand, there are good reasons to abolish homework. After seven or eight hours at school, many teenagers are tired. They need time for sports, friends and hobbies, which are important for their health too. Moreover, not every student gets help at home, so homework can be unfair.\n\nOn the other hand, homework helps us practise what we have learned. Nobody can learn a language or maths only by listening in class. Regular practice at home also teaches us to organise our time, which is a skill we will need later at work or university.\n\nIn my opinion, homework should not be abolished, but it should change. Teachers could give less homework, but make it more useful, for example short exercises that repeat the lesson. Students could also do some of it during free periods at school.\n\nTo sum up, a little homework helps us learn, but too much stops us from living.",
+   "checklist": [
+    "title and introduction",
+    "at least two arguments for",
+    "at least two arguments against",
+    "reasons or examples for each argument",
+    "linking words (moreover, however, on the other hand)",
+    "clear opinion in the conclusion",
+    "about 180 words"
+   ]
+  },
+  {
+   "id": "w-en-email",
+   "subject": "en",
+   "label": "E-mail",
+   "title": "E-mail to your host family in Halifax",
+   "material": [],
+   "length": "about 150 words",
+   "task": "You are going to spend two weeks with a host family in Halifax, Canada. Write an e-mail to the family.\n– Introduce yourself.\n– Tell them about your hobbies.\n– Ask two questions about their daily life.\n– Ask what you should bring.",
+   "hints": [
+    "Start: Dear … / Hi …",
+    "Paragraph for each point of the task.",
+    "Questions: Do you …? What time …? Is it …?",
+    "End: I'm looking forward to … / Best wishes"
+   ],
+   "sample": "Subject: Your exchange student from Germany\n\nDear Mr and Mrs MacLeod,\n\nMy name is Julia, I'm fifteen years old and I live in Dortmund, a city in the west of Germany. I'm really excited that I will stay with you for two weeks in July.\n\nIn my free time I go to the gym three times a week, and I love cooking. Maybe I could cook a German dish for you one evening! I also enjoy taking photos, so I'm sure I'll take lots of pictures of Halifax and the sea.\n\nI have a few questions. What time do you usually have dinner? And do you have any pets? I'm not allergic, I just love animals.\n\nCould you also tell me what I should bring? I've heard that the weather in Nova Scotia can change quickly, so I'm not sure if I need a warm jacket in summer.\n\nI'm looking forward to meeting you!\n\nBest wishes,\nJulia",
+   "checklist": [
+    "subject line and greeting (Dear … / Hi …)",
+    "introduction of yourself",
+    "hobbies",
+    "two questions about their daily life",
+    "question about what to bring",
+    "friendly ending (I'm looking forward to …, Best wishes)",
+    "about 150 words"
+   ]
+  },
+  {
+   "id": "w-en-letter",
+   "subject": "en",
+   "label": "Letter",
+   "title": "Application for a summer job in Brighton",
+   "material": [],
+   "length": "about 150 words",
+   "task": "The café “Sea Breeze” in Brighton is looking for young people to help in the summer holidays. Write a formal letter of application to the manager, Ms Taylor.\n– Say why you are writing.\n– Describe your experience and skills.\n– Explain why you want the job.\n– Say when you are available.",
+   "hints": [
+    "Formal letter: Dear Ms Taylor, … Yours sincerely,",
+    "No short forms (I am, not I'm).",
+    "Polite phrases: I am writing to apply for …, I would be grateful …"
+   ],
+   "sample": "Dear Ms Taylor,\n\nI am writing to apply for the summer job at the Sea Breeze café that I saw advertised on your website.\n\nI am sixteen years old and I go to a comprehensive school in Germany. For the past year, I have worked every Saturday in a small bakery, where I serve customers, handle money and keep the tables clean. I am friendly, reliable and I enjoy working in a team.\n\nI would like to work in your café because I want to improve my English and learn more about life in Britain. Brighton is a lively town by the sea, and I think meeting people from all over the world would be a wonderful experience.\n\nI am available from 20 July to 31 August. I would be grateful for the chance to introduce myself in a video call.\n\nThank you for considering my application.\n\nYours sincerely,\nJulia Becker",
+   "checklist": [
+    "formal greeting (Dear Ms Taylor,)",
+    "reason for writing in the first sentence",
+    "experience and skills",
+    "why you want the job",
+    "when you are available",
+    "formal ending (Yours sincerely,) and no short forms",
+    "about 150 words"
+   ]
+  },
+  {
+   "id": "w-en-diary",
+   "subject": "en",
+   "label": "Diary entry",
+   "title": "Your first day in London",
+   "material": [],
+   "length": "about 150 words",
+   "task": "You are on a school trip to London. Write a diary entry about your first day: what you did, what surprised you and how you felt.",
+   "hints": [
+    "Date at the top, Dear Diary (optional).",
+    "First person, past tense for what happened.",
+    "Feelings: I was amazed / nervous / exhausted …",
+    "End with a thought about tomorrow."
+   ],
+   "sample": "Monday, 14 April\n\nDear Diary,\n\nWhat a day! We arrived at St Pancras at nine this morning after a very early start, and I was so tired that I almost fell asleep on my suitcase.\n\nBut London woke me up quickly. We took the Tube to Westminster, and when we came out of the station, Big Ben was right in front of us. It is much bigger than I expected. Our teacher had to remind us twice to keep walking because we all stopped to take photos.\n\nThe biggest surprise was how friendly people were. When Lisa and I got lost near Covent Garden, an old man not only showed us the way, he walked with us to the corner.\n\nIn the evening we ate fish and chips. Honestly, I prefer my mum's cooking, but it was fun to try.\n\nNow my feet hurt and my phone is full of pictures. Tomorrow we are going to the British Museum. I can't wait!",
+   "checklist": [
+    "date at the top",
+    "first person and past tense",
+    "what you did (at least two activities)",
+    "something that surprised you",
+    "your feelings",
+    "a look ahead at the end",
+    "about 150 words"
+   ]
+  },
+  {
+   "id": "w-en-continue",
+   "subject": "en",
+   "label": "Continuation",
+   "title": "Continue the story “The last bus”",
+   "material": [
+    "wm-bus"
+   ],
+   "length": "about 150 words",
+   "task": "Read the beginning of the story “The last bus”. Continue the story. Your ending should fit the characters and the situation.",
+   "hints": [
+    "Keep the same tense (past) and the same point of view.",
+    "Use what you know: low battery, her brother, the park.",
+    "Build up tension, then solve it.",
+    "Use direct speech and feelings."
+   ],
+   "sample": "Ellie's heart was beating fast. \"The bus has gone,\" she said, trying to sound calm.\n\nThe man nodded. \"Not tonight it hasn't. There was an accident on the high road. Everything's running late.\" He pointed to the corner. \"I drive the night bus. I'm just waiting for my shift to start.\"\n\nEllie looked more closely. Under his coat she saw a blue uniform with a badge. She felt her shoulders relax a little.\n\nAt that moment her phone buzzed. One last message before the screen went black: \"Sorry!!! Car won't start. Take the bus. Sam.\"\n\nEllie laughed out loud. The man raised his eyebrows. \"Brothers,\" she explained.\n\nFive minutes later, a red double-decker came round the corner. The driver opened the doors, and the man in the dark coat climbed in and sat down behind the wheel. \"Brixton?\" he asked with a smile.\n\n\"Brixton,\" Ellie said, and for the first time that night she wasn't afraid.",
+   "checklist": [
+    "continues directly where the text stops",
+    "past tense, same narrator",
+    "uses details from the beginning (battery, brother, park)",
+    "tension and a clear ending",
+    "direct speech and feelings",
+    "about 150 words"
+   ]
+  },
+  {
+   "id": "w-en-ending",
+   "subject": "en",
+   "label": "Alternative ending",
+   "title": "A different ending for “The lake”",
+   "material": [
+    "wm-lake"
+   ],
+   "length": "about 150 words",
+   "task": "Read the story “The lake”. Write an alternative ending. Start after Grandpa says, “I've never cared much about the fish.”",
+   "hints": [
+    "Keep the characters as they are: a quiet grandfather, an impatient boy.",
+    "Your ending can be happy, sad or open, but it must make sense.",
+    "Show feelings through actions and dialogue."
+   ],
+   "sample": "\"Then why do we come here every summer?\" Daniel asked.\n\nGrandpa took off his old cap and turned it in his hands. \"Because this is the only place where you put your phone away and talk to me,\" he said. \"I wanted to remember that. While I still can.\"\n\nDaniel didn't know what to say. He looked at the water, then at his grandfather, and for the first time he noticed how thin his hands had become.\n\nHe took out his phone, but not to check his messages. \"Smile,\" he said, and took a picture of Grandpa in the boat, with the lake shining behind him.\n\nWhen they got back to the cabin, Daniel asked his mother if they could stay one more day. She looked surprised, but she said yes.\n\nThat evening, Daniel and Grandpa sat on the steps of the cabin until it got dark. They didn't catch any fish. Daniel didn't mind at all.",
+   "checklist": [
+    "starts after Grandpa's sentence",
+    "characters behave as in the original",
+    "clear, logical ending",
+    "feelings shown through actions and dialogue",
+    "past tense",
+    "about 150 words"
+   ]
+  },
+  {
+   "id": "w-en-web",
+   "subject": "en",
+   "label": "Website post",
+   "title": "Post for the school website: Beach clean-up",
+   "material": [],
+   "length": "about 150 words",
+   "task": "Your class took part in a beach clean-up during a school trip to the North Sea. Write a post for your school's English website.\n– Say what you did and when.\n– Describe what you found.\n– Say why the project is important.\n– Invite other classes to join next time.",
+   "hints": [
+    "Catchy headline.",
+    "Short paragraphs, friendly tone.",
+    "Facts and a personal touch.",
+    "End with a call to action: Join us …!"
+   ],
+   "sample": "Our Beach, Our Job!\n\nLast Friday, class 10b swapped the classroom for the beach. During our school trip to Norderney, we spent three hours picking up rubbish along the North Sea coast.\n\nArmed with gloves and big bags, we found much more than we expected: plastic bottles, old fishing nets, a broken sunglasses frame and hundreds of tiny pieces of plastic. In total, we collected 45 kilos. The strangest find was a single pink football boot!\n\nWhy does it matter? Plastic in the sea does not just disappear. Birds and fish eat it, and sooner or later it can end up in our food too. Every piece we picked up is one less piece in the ocean.\n\nIt was hard work, but it was also great fun, and we felt proud when we saw the clean beach at the end of the day.\n\nWe are planning another clean-up in June. Do you want to join us? Talk to Ms Weber or sign up on the list in the school library. See you on the beach!",
+   "checklist": [
+    "catchy headline",
+    "what you did and when",
+    "what you found (details)",
+    "why it is important",
+    "invitation to join (call to action)",
+    "friendly, clear tone",
+    "about 150 words"
+   ]
+  }
+ ]
+}

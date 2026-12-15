@@ -1,0 +1,237 @@
+{
+ "topic": "ma-prozent",
+ "tasks": [
+  {
+   "id": "mp01",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viel sind 20 % von 80 €?",
+   "answer": 16,
+   "explain": "20 % = 1/5. 80 € : 5 = 16 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp02",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viel sind 50 % von 46 kg?",
+   "answer": 23,
+   "explain": "50 % ist die Hälfte: 46 : 2 = 23.",
+   "unit": "kg"
+  },
+  {
+   "id": "mp03",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viel sind 10 % von 350 €?",
+   "answer": 35,
+   "explain": "10 % = ein Zehntel: 350 : 10 = 35.",
+   "unit": "€"
+  },
+  {
+   "id": "mp04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Bruch passt zu 25 %?",
+   "options": [
+    "1/4",
+    "1/25",
+    "2/5",
+    "1/2"
+   ],
+   "answer": 0,
+   "explain": "25 % = 25/100 = 1/4."
+  },
+  {
+   "id": "mp05",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "1/2",
+     "50 %"
+    ],
+    [
+     "1/5",
+     "20 %"
+    ],
+    [
+     "3/4",
+     "75 %"
+    ],
+    [
+     "1/10",
+     "10 %"
+    ]
+   ],
+   "explain": "Prozent heißt „von hundert“. 1/5 = 20/100 = 20 %."
+  },
+  {
+   "id": "mp06",
+   "lv": 2,
+   "type": "number",
+   "q": "Eine Jacke kostet 80 €. Sie wird um 15 % reduziert. Wie viel kostet sie jetzt?",
+   "answer": 68,
+   "explain": "15 % von 80 € = 12 €. 80 € − 12 € = 68 €. Oder direkt: 85 % von 80 € = 68 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp07",
+   "lv": 2,
+   "type": "number",
+   "q": "12 von 48 Schülern fahren mit dem Bus. Wie viel Prozent sind das?",
+   "answer": 25,
+   "explain": "Prozentsatz = Anteil : Ganzes = 12 : 48 = 0,25 = 25 %.",
+   "unit": "%"
+  },
+  {
+   "id": "mp08",
+   "lv": 2,
+   "type": "number",
+   "q": "30 % einer Zahl sind 45. Wie heißt die Zahl?",
+   "answer": 150,
+   "explain": "Grundwert = Prozentwert : Prozentsatz = 45 : 0,3 = 150. Kontrolle: 10 % = 15, also 100 % = 150."
+  },
+  {
+   "id": "mp09",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Handy kostet ohne Steuer 500 €. Dazu kommen 19 % Mehrwertsteuer. Endpreis?",
+   "answer": 595,
+   "explain": "19 % von 500 € = 95 €. 500 € + 95 € = 595 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp10",
+   "lv": 2,
+   "type": "number",
+   "q": "Du legst 600 € für ein Jahr zu 2 % Zinsen an. Wie viel Zinsen bekommst du?",
+   "answer": 12,
+   "explain": "Zinsen = Kapital · Zinssatz = 600 € · 0,02 = 12 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp11",
+   "lv": 2,
+   "type": "number",
+   "q": "Der Preis steigt von 40 € auf 50 €. Um wie viel Prozent?",
+   "answer": 25,
+   "explain": "Erhöhung 10 € bezogen auf den alten Preis 40 €: 10 : 40 = 0,25 = 25 %.",
+   "unit": "%"
+  },
+  {
+   "id": "mp12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Preis sinkt um 20 % und steigt dann wieder um 20 %. Was stimmt?",
+   "options": [
+    "Er ist jetzt niedriger als vorher.",
+    "Er ist wieder genau gleich.",
+    "Er ist höher als vorher.",
+    "Das kann man nicht sagen."
+   ],
+   "answer": 0,
+   "explain": "Beispiel 100 €: −20 % ergibt 80 €. +20 % von 80 € sind nur 16 €, also 96 €. Der Grundwert hat sich geändert."
+  },
+  {
+   "id": "mp13",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viel sind 12,5 % von 64?",
+   "answer": 8,
+   "explain": "12,5 % = 1/8. 64 : 8 = 8."
+  },
+  {
+   "id": "mp14",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Kapital von 2.000 € wird 2 Jahre lang mit 5 % verzinst (Zinseszins). Wie hoch ist das Guthaben danach?",
+   "answer": 2205,
+   "explain": "Jahr 1: 2.000 · 1,05 = 2.100 €. Jahr 2: 2.100 · 1,05 = 2.205 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp15",
+   "lv": 3,
+   "type": "number",
+   "q": "Nach einer Erhöhung um 25 % kostet ein Ticket 15 €. Was kostete es vorher?",
+   "answer": 12,
+   "explain": "15 € entsprechen 125 %. 15 : 1,25 = 12 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp16",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Fahrrad verliert pro Jahr 10 % an Wert. Neu kostet es 800 €. Was ist es nach 2 Jahren wert?",
+   "answer": 648,
+   "explain": "800 · 0,9 = 720, dann 720 · 0,9 = 648 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp17",
+   "lv": 3,
+   "type": "number",
+   "q": "Für 300 € Kredit zahlst du nach einem Jahr 18 € Zinsen. Wie hoch ist der Zinssatz?",
+   "answer": 6,
+   "explain": "Zinssatz = Zinsen : Kapital = 18 : 300 = 0,06 = 6 %.",
+   "unit": "%"
+  },
+  {
+   "id": "mp18",
+   "lv": 3,
+   "type": "number",
+   "q": "Wie viele Zinsen bringen 900 € bei 4 % in 3 Monaten?",
+   "answer": 9,
+   "explain": "Jahreszinsen: 900 · 0,04 = 36 €. 3 Monate sind ein Viertel Jahr: 36 : 4 = 9 €.",
+   "unit": "€"
+  },
+  {
+   "id": "mp19",
+   "lv": 3,
+   "type": "tf",
+   "q": "„Wenn 40 % der Klasse Mädchen sind und die Klasse 25 Personen hat, sind es 10 Mädchen.“",
+   "answer": true,
+   "reasons": [
+    "40 % von 25 sind 10, weil 25 · 0,4 = 10.",
+    "40 % von 25 sind 16, weil 40 − 25 = 15 plus 1.",
+    "Man kann das ohne den Grundwert nicht wissen."
+   ],
+   "reason": 0,
+   "explain": "Prozentwert = Grundwert · Prozentsatz: 25 · 0,4 = 10."
+  },
+  {
+   "id": "mp20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wachstumsfaktor bei einer Zunahme von 3 % pro Jahr?",
+   "options": [
+    "1,03",
+    "0,03",
+    "1,3",
+    "0,97"
+   ],
+   "answer": 0,
+   "explain": "Zunahme um p %: Faktor 1 + p/100 = 1,03. Abnahme um 3 % wäre 0,97."
+  },
+  {
+   "id": "mp21",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viel sind 1 % von 2.400 €?",
+   "answer": 24,
+   "explain": "1 % = ein Hundertstel: 2.400 : 100 = 24.",
+   "unit": "€"
+  },
+  {
+   "id": "mp22",
+   "lv": 2,
+   "type": "number",
+   "q": "In einer Umfrage antworten 45 von 60 Personen mit Ja. Wie viel Prozent sind das?",
+   "answer": 75,
+   "explain": "45 : 60 = 0,75 = 75 %.",
+   "unit": "%"
+  }
+ ]
+}

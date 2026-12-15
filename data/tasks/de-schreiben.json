@@ -1,0 +1,300 @@
+{
+ "topic": "de-schreiben",
+ "tasks": [
+  {
+   "id": "dw01",
+   "lv": 1,
+   "type": "order",
+   "q": "Bau den Einleitungssatz aus den Bausteinen.",
+   "items": [
+    "In der Kurzgeschichte",
+    "„Der Anruf“",
+    "von Lena Brandt",
+    "aus dem Jahr 2019",
+    "geht es um ein Mädchen, das zwischen Ehrlichkeit und Freundschaft wählen muss."
+   ],
+   "explain": "Ein guter Einleitungssatz nennt Textsorte, Titel, Autorin oder Autor, Erscheinungsjahr und Thema."
+  },
+  {
+   "id": "dw02",
+   "lv": 1,
+   "type": "order",
+   "q": "Bau den Einleitungssatz aus den Bausteinen.",
+   "items": [
+    "Der Sachtext",
+    "„Pfand: Wie eine Flasche zurückkommt“",
+    "informiert darüber,",
+    "wie das Pfandsystem funktioniert",
+    "und wann Mehrweg sinnvoll ist."
+   ],
+   "explain": "Bei Sachtexten: Textsorte, Titel, gegebenenfalls Quelle, dann das Thema in einem Satz."
+  },
+  {
+   "id": "dw03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Einleitungssatz ist vollständig?",
+   "options": [
+    "In der Erzählung „Grenzgänger“ von Tom Ehrlich (2021) geht es um einen Jungen, der nach einem Umzug seinen Platz finden muss.",
+    "In der Geschichte geht es um einen Jungen.",
+    "Die Geschichte „Grenzgänger“ ist sehr spannend.",
+    "Tom Ehrlich hat eine Geschichte geschrieben."
+   ],
+   "answer": 0,
+   "explain": "Textsorte, Titel, Autor, Jahr und Thema: Nur der erste Satz enthält alles."
+  },
+  {
+   "id": "dw04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Zitat ist richtig gekennzeichnet?",
+   "options": [
+    "Sie „starrte auf das Display“ (Z. 12).",
+    "Sie starrte auf das Display (Z. 12).",
+    "„Sie starrte auf das Display“",
+    "Sie „starrte auf das Display“ (Seite)."
+   ],
+   "answer": 0,
+   "explain": "Wörtliche Zitate stehen in Anführungszeichen, dahinter die Zeilenangabe in Klammern."
+  },
+  {
+   "id": "dw05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „(vgl. Z. 8–10)“ hinter einem Satz?",
+   "options": [
+    "Die Stelle wird sinngemäß, also mit eigenen Worten, wiedergegeben.",
+    "Die Stelle wird wörtlich zitiert.",
+    "Die Zeilen 8 bis 10 fehlen.",
+    "Man soll die Zeilen vergleichen."
+   ],
+   "answer": 0,
+   "explain": "„vgl.“ = vergleiche. So belegst du Inhalte, die du nicht wörtlich zitierst."
+  },
+  {
+   "id": "dw06",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie kürzt man ein Zitat richtig?",
+   "options": [
+    "„Die Arbeit ist anstrengend. […] Trotzdem möchte Mira sie nicht missen“ (Z. 14–16).",
+    "„Die Arbeit ist anstrengend … Trotzdem“ (Z. 14).",
+    "„Die Arbeit ist anstrengend, Mira mag sie“ (Z. 14).",
+    "Die Arbeit ist anstrengend [Z. 14]."
+   ],
+   "answer": 0,
+   "explain": "Auslassungen werden mit […] markiert. Den Wortlaut darf man nicht verändern."
+  },
+  {
+   "id": "dw07",
+   "lv": 1,
+   "type": "tf",
+   "q": "Eine Textanalyse schreibt man im Präteritum.",
+   "answer": false,
+   "reasons": [
+    "Analysen und Inhaltsangaben stehen im Präsens.",
+    "Analysen stehen immer im Futur.",
+    "Die Zeitform ist egal."
+   ],
+   "reason": 0,
+   "explain": "Vorzeitiges kann im Perfekt stehen: „Nachdem sie den Anruf erhalten hat, …“"
+  },
+  {
+   "id": "dw08",
+   "lv": 1,
+   "type": "error",
+   "q": "In Zeile 4 *beschrieb* die Autorin den leeren Bahnhof.",
+   "fix": "beschreibt",
+   "explain": "In der Analyse steht das Präsens: Die Autorin beschreibt …"
+  },
+  {
+   "id": "dw09",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was gehört nicht in eine Inhaltsangabe?",
+   "options": [
+    "wörtliche Rede und die eigene Meinung",
+    "die wichtigsten Handlungsschritte",
+    "die Hauptfiguren",
+    "Ort und Zeit der Handlung"
+   ],
+   "answer": 0,
+   "explain": "Wörtliche Rede wird in indirekte Rede umgewandelt oder weggelassen. Die Meinung kommt höchstens am Schluss der ganzen Arbeit."
+  },
+  {
+   "id": "dw10",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Teile einer Textanalyse (Aufgabentyp 4a) in eine sinnvolle Reihenfolge.",
+   "items": [
+    "Einleitung mit Textsorte, Titel, Autor, Thema",
+    "kurze Zusammenfassung des Inhalts",
+    "Untersuchung von Aufbau und Sprache mit Belegen",
+    "Deutung, zum Beispiel des Schlusses",
+    "Schluss: Ergebnis und eigene Einschätzung"
+   ],
+   "explain": "Vom Überblick zum Detail und zum Schluss zurück zum Ganzen."
+  },
+  {
+   "id": "dw11",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne den Aufbau eines informierenden Textes (Aufgabentyp 4b).",
+   "items": [
+    "Überschrift",
+    "Einleitung: Thema und Interesse wecken",
+    "Hauptteil: Informationen aus den Materialien geordnet",
+    "Schluss: Fazit oder Ausblick"
+   ],
+   "explain": "Der Hauptteil ordnet die Informationen nach Unterthemen, nicht nach Materialien."
+  },
+  {
+   "id": "dw12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Satzanfang eignet sich für den Schluss einer Analyse?",
+   "options": [
+    "Zusammenfassend lässt sich festhalten, dass …",
+    "Zunächst einmal …",
+    "Es war einmal …",
+    "Im zweiten Absatz …"
+   ],
+   "answer": 0,
+   "explain": "Typische Schluss-Formulierungen: Zusammenfassend …, Insgesamt zeigt sich …, Abschließend …"
+  },
+  {
+   "id": "dw13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Überleitung verbindet zwei Argumente gut?",
+   "options": [
+    "Darüber hinaus spricht für längere Pausen, dass …",
+    "Und dann …",
+    "Außerdem und auch noch …",
+    "Als Nächstes kommt jetzt …"
+   ],
+   "answer": 0,
+   "explain": "Abwechslungsreiche Überleitungen: darüber hinaus, zudem, ein weiterer Grund ist, hinzu kommt."
+  },
+  {
+   "id": "dw14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Formulierung passt in einen sachlichen, informierenden Text?",
+   "options": [
+    "Fachleute empfehlen acht bis zehn Stunden Schlaf (vgl. M1, Z. 7 f.).",
+    "Schlaf ist voll wichtig, Leute!",
+    "Ich finde Schlafen echt nervig.",
+    "Jeder weiß ja, dass Schlaf toll ist."
+   ],
+   "answer": 0,
+   "explain": "Sachlich heißt: keine Umgangssprache, keine Übertreibung, Quellen angeben."
+  },
+  {
+   "id": "dw15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie gibst du an, aus welchem Material eine Information stammt?",
+   "options": [
+    "Laut Material 2 … (vgl. M2)",
+    "Irgendwo steht …",
+    "Wie man weiß …",
+    "Das habe ich gelesen."
+   ],
+   "answer": 0,
+   "explain": "In 4b nennst du die Materialien: „Wie M2 zeigt …“, „laut M1“."
+  },
+  {
+   "id": "dw16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Wort steht am Anfang mehrerer Sätze: „Ich warte. Ich hoffe. Ich gehe.“ Wie heißt dieses sprachliche Mittel?",
+   "options": [
+    "Anapher",
+    "Metapher",
+    "Personifikation",
+    "Alliteration"
+   ],
+   "answer": 0,
+   "explain": "Anapher = Wiederholung am Satzanfang. Wirkung: Betonung, Eindringlichkeit."
+  },
+  {
+   "id": "dw17",
+   "lv": 2,
+   "type": "mc",
+   "q": "„Die Stadt schläft noch.“ Welches sprachliche Mittel ist das?",
+   "options": [
+    "Personifikation",
+    "Vergleich",
+    "Anapher",
+    "Ellipse"
+   ],
+   "answer": 0,
+   "explain": "Personifikation: Ein Ding bekommt menschliche Eigenschaften. Wirkung: lebendig, anschaulich."
+  },
+  {
+   "id": "dw18",
+   "lv": 2,
+   "type": "mc",
+   "q": "„Ist das wirklich alles, was wir tun können?“ Wie heißt eine Frage, auf die keine Antwort erwartet wird?",
+   "options": [
+    "rhetorische Frage",
+    "Ellipse",
+    "Metapher",
+    "Hyperbel"
+   ],
+   "answer": 0,
+   "explain": "Rhetorische Fragen sollen zum Nachdenken bringen oder eine Meinung verstärken."
+  },
+  {
+   "id": "dw19",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Satz verbindet ein sprachliches Mittel richtig mit seiner Wirkung?",
+   "options": [
+    "Die Metapher „Meer aus Lichtern“ (Z. 3) macht die Größe der Stadt bei Nacht anschaulich.",
+    "In Z. 3 ist eine Metapher.",
+    "Die Metapher ist schön.",
+    "Die Autorin benutzt viele Metaphern, weil sie das kann."
+   ],
+   "answer": 0,
+   "explain": "Dreischritt: Mittel benennen, Beleg mit Zeile, Wirkung erklären."
+  },
+  {
+   "id": "dw20",
+   "lv": 2,
+   "type": "error",
+   "q": "Die Hauptfigur fühlt sich *voll* allein, als ihre Freundin geht.",
+   "fix": "sehr",
+   "explain": "Umgangssprache gehört nicht in eine Analyse. Besser: sehr, völlig, zunehmend."
+  },
+  {
+   "id": "dw21",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie gibst du Miras Aussage in einer Analyse richtig wieder?",
+   "options": [
+    "Mira sagt, sie sei froh über die Arbeit (vgl. Z. 16).",
+    "Mira sagt: Ich bin froh.",
+    "Mira sagt, dass sie ist froh über die Arbeit.",
+    "Mira war froh über die Arbeit, sagte sie."
+   ],
+   "answer": 0,
+   "explain": "Wiedergabe von Aussagen: indirekte Rede im Konjunktiv I, Präsens, mit Beleg."
+  },
+  {
+   "id": "dw22",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche These eignet sich für eine Stellungnahme?",
+   "options": [
+    "Die Schule sollte erst um 9 Uhr beginnen, weil Jugendliche dann ausgeschlafener lernen.",
+    "Die Schule beginnt um 8 Uhr.",
+    "Manche finden das so, manche so.",
+    "Schule ist ein Ort."
+   ],
+   "answer": 0,
+   "explain": "Eine These ist eine klare, begründbare Behauptung, über die man unterschiedlicher Meinung sein kann."
+  }
+ ]
+}

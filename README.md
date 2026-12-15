@@ -1,0 +1,77 @@
+# Lumen
+
+Lern-Webseite fürs Handy: jeden Tag eine ruhige Runde mit 15 Aufgaben, dazu eine Gehirn-Karte,
+die heller leuchtet, je mehr du kannst. Reines HTML, CSS und JavaScript, ohne Server, 0 Euro.
+
+## Online stellen mit GitHub Pages (einmalig, etwa 10 Minuten)
+
+1. Auf https://github.com anmelden (oder kostenlos registrieren).
+2. Oben rechts **+** → **New repository**. Name: `lumen`. **Public** wählen
+   (GitHub Pages ist im Gratis-Konto nur für öffentliche Repositories frei). **Create repository**.
+3. Auf der neuen Seite auf **uploading an existing file** klicken.
+4. Im Explorer den Ordner `Documents\lumen\upload` öffnen, mit Strg+A alles auswählen und ins Browserfenster ziehen.
+   (Der Ordner enthält genau die Dateien, die online gebraucht werden. Neu bauen: siehe „Für Entwicklung“.)
+5. Unten auf **Commit changes** klicken und warten, bis alles hochgeladen ist.
+6. Oben auf **Settings** → links **Pages**. Bei **Source**: „Deploy from a branch“, Branch **main**, Ordner **/ (root)**,
+   dann **Save**.
+7. Nach 1 bis 2 Minuten steht oben auf der Pages-Seite der Link, etwa `https://DEINNAME.github.io/lumen/`.
+8. Auf dem iPhone: Link in **Safari** öffnen → Teilen-Knopf → **Zum Home-Bildschirm**.
+   Die App auf dem Home-Bildschirm einmal öffnen und den Code eingeben. Danach läuft sie auch offline.
+
+**Wichtig zu wissen**
+- Die Home-Bildschirm-App auf dem iPhone hat einen eigenen Speicher, getrennt von Safari. Lerne immer in derselben App.
+- Der Fortschritt liegt nur auf dem Gerät. Unter **Mehr → Fortschritt exportieren** sicherst du ihn als Datei.
+- Das Repository ist öffentlich: Wer den GitHub-Link kennt, kann Code und Aufgaben lesen. Die Sperre schützt die App,
+  nicht die Dateien. Im Code steht nur der SHA-256-Hash des Codes, nie der Code selbst.
+
+## Duelle
+
+Unter **Heute → Duell starten** spielst du 8 Aufgaben und schickst den Link (WhatsApp, iMessage …). Wer ihn öffnet,
+braucht den Lumen-Code, spielt dieselben Aufgaben und schickt das Ergebnis als Link zurück. Öffne ihn, dann siehst du
+den Vergleich. Es gibt keinen Server: alles steckt im Link. Hinweis fürs iPhone: Links aus Nachrichten öffnen in Safari,
+nicht in der App auf dem Home-Bildschirm.
+
+## Später etwas ändern
+
+Geänderte Dateien wieder über **Add file → Upload files** ins Repository ziehen (gleicher Name überschreibt).
+Die App holt neue Dateien beim Öffnen im Hintergrund; sichtbar sind sie beim nächsten Start.
+
+## Neue Aufgaben ergänzen
+
+Jedes Thema ist eine Datei in `data/tasks/`. Die Themen und die Karte stehen in `data/topics.json`
+(`requires` = welche Themen vorher leuchten müssen, damit das Thema auf der Karte erscheint).
+
+Jede Aufgabe braucht eine eigene `id` (nie ändern, daran hängt der Fortschritt), eine Stufe `lv` (1 bis 3),
+einen Typ und eine kurze Erklärung `explain`. Neue Aufgaben einfach hinten anhängen.
+
+| Typ | Felder | Beispiel |
+| --- | --- | --- |
+| `mc` Auswahl | `q`, `options`, `answer` (Nummer ab 0) | `{"id":"dd30","lv":1,"type":"mc","q":"…","options":["A","B"],"answer":0,"explain":"…"}` |
+| `gap` Lücke mit Knöpfen | `q` mit `___`, `options`, `answer` | `"q":"Ich hoffe, ___ du kommst.","options":["das","dass"],"answer":1` |
+| `gap` Lücke zum Tippen | `q` mit `___`, `accept` (Liste erlaubter Antworten) | `"q":"die Umwelt → ___","accept":["environment"]` |
+| `number` Zahl | `q`, `answer`, optional `unit`, `tol` (Toleranz) | `"q":"20 % von 80 €?","answer":16,"unit":"€"` |
+| `match` Zuordnen | `pairs` | `"pairs":[["die Note","mark"],["das Fach","subject"]]` |
+| `order` Reihenfolge | `items` in richtiger Reihenfolge | `"items":["reduce","reuse","recycle"]` |
+| `tf` Richtig/Falsch + Grund | `q`, `answer` (true/false), `reasons`, `reason` | siehe `de-dassdas.json` |
+| `error` Fehler antippen | `q` mit `*falschesWort*`, `fix` | `"q":"Gestern *gehte* ich.","fix":"ging"` |
+| `digits`, `pattern` Gedächtnis | `len` bzw. `size` und `cells` | siehe `ge-zahlen.json` |
+| `short` Kurzantwort | `q`, `sample` (Musterantwort), `keywords` | man schreibt, vergleicht und bewertet selbst |
+
+Jede Aufgabe kann zusätzlich `"text": "<id>"` (Lesetext darüber) oder `"listen": "<id>"` (Hörtext, englische
+Sprachausgabe) haben. Lesetexte stehen in derselben Datei unter `"texts"`, Hörtexte unter `"audios"`.
+Die Lese-, Hör- und Schreibinhalte werden mit Python erzeugt, weil die Zeilennummern automatisch passen sollen:
+`python tools/content_de2.py`, `python tools/content_en2.py`, `python tools/writing_prompts.py`
+(in Aufgaben `{{Z:Wortlaut}}` schreiben, daraus wird „Z. 7“). Freies Schreiben: `data/writing.json`.
+
+Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
+
+## Für Entwicklung
+
+- Upload-Ordner neu bauen (Git Bash): `rm -rf upload && mkdir upload && cp -r index.html manifest.webmanifest sw.js README.md css js data icons upload/`
+
+- Starten: `python -m http.server 8780` im Ordner, dann http://localhost:8780 (auf localhost ist der
+  Service Worker aus, außer mit `?sw`).
+- `python tools/gen_content.py` (Teil 1) und `python tools/gen_math2.py` (Teil 2) erzeugen die Mathe-, Zahlenreihen- und Gedächtnis-Aufgaben (Lösungen werden gerechnet).
+- Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
+  simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
+  Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` zum Freischalten).

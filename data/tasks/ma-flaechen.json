@@ -1,0 +1,225 @@
+{
+ "topic": "ma-flaechen",
+ "tasks": [
+  {
+   "id": "mf01",
+   "lv": 1,
+   "type": "number",
+   "q": "Rechteck: 7 cm lang, 4 cm breit. Flächeninhalt?",
+   "answer": 28,
+   "explain": "A = a · b = 7 · 4 = 28 cm².",
+   "unit": "cm²"
+  },
+  {
+   "id": "mf02",
+   "lv": 1,
+   "type": "number",
+   "q": "Quadrat mit Seite 9 cm. Umfang?",
+   "answer": 36,
+   "explain": "u = 4 · a = 4 · 9 = 36 cm.",
+   "unit": "cm"
+  },
+  {
+   "id": "mf03",
+   "lv": 1,
+   "type": "number",
+   "q": "Dreieck: Grundseite 10 cm, Höhe 6 cm. Flächeninhalt?",
+   "answer": 30,
+   "explain": "A = g · h : 2 = 10 · 6 : 2 = 30 cm².",
+   "unit": "cm²"
+  },
+  {
+   "id": "mf04",
+   "lv": 1,
+   "type": "number",
+   "q": "Würfel mit Kante 3 cm. Volumen?",
+   "answer": 27,
+   "explain": "V = a³ = 3 · 3 · 3 = 27 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "id": "mf05",
+   "lv": 1,
+   "type": "number",
+   "q": "Quader: 5 cm × 4 cm × 2 cm. Volumen?",
+   "answer": 40,
+   "explain": "V = a · b · c = 5 · 4 · 2 = 40 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "id": "mf06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele cm² sind 1 m²?",
+   "options": [
+    "10.000",
+    "100",
+    "1.000",
+    "1.000.000"
+   ],
+   "answer": 0,
+   "explain": "1 m = 100 cm, also 1 m² = 100 · 100 cm² = 10.000 cm²."
+  },
+  {
+   "id": "mf07",
+   "lv": 2,
+   "type": "number",
+   "q": "Parallelogramm: Grundseite 12 cm, Höhe 5 cm. Flächeninhalt?",
+   "answer": 60,
+   "explain": "A = g · h = 12 · 5 = 60 cm².",
+   "unit": "cm²"
+  },
+  {
+   "id": "mf08",
+   "lv": 2,
+   "type": "number",
+   "q": "Trapez: parallele Seiten 8 cm und 4 cm, Höhe 5 cm. Flächeninhalt?",
+   "answer": 30,
+   "explain": "A = (a + c) : 2 · h = (8 + 4) : 2 · 5 = 6 · 5 = 30 cm².",
+   "unit": "cm²"
+  },
+  {
+   "id": "mf09",
+   "lv": 2,
+   "type": "number",
+   "q": "Kreis mit Radius 10 cm. Flächeninhalt? Rechne mit π ≈ 3,14.",
+   "answer": 314,
+   "explain": "A = π · r² = 3,14 · 100 = 314 cm².",
+   "unit": "cm²"
+  },
+  {
+   "id": "mf10",
+   "lv": 2,
+   "type": "number",
+   "q": "Kreis mit Durchmesser 20 cm. Umfang? Rechne mit π ≈ 3,14.",
+   "answer": 62.8,
+   "explain": "u = π · d = 3,14 · 20 = 62,8 cm.",
+   "unit": "cm"
+  },
+  {
+   "id": "mf11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Liter passen in 1 dm³?",
+   "options": [
+    "1 Liter",
+    "10 Liter",
+    "100 Liter",
+    "0,1 Liter"
+   ],
+   "answer": 0,
+   "explain": "1 dm³ = 1 Liter. Ein Würfel mit 10 cm Kante fasst genau 1 Liter."
+  },
+  {
+   "id": "mf12",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Aquarium (Quader) ist 50 cm lang, 30 cm breit und 40 cm hoch. Wie viele Liter fasst es?",
+   "answer": 60,
+   "explain": "V = 50 · 30 · 40 = 60.000 cm³ = 60 dm³ = 60 Liter.",
+   "unit": "l"
+  },
+  {
+   "id": "mf13",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Rechteck hat den Flächeninhalt 48 cm² und ist 8 cm lang. Wie breit ist es?",
+   "answer": 6,
+   "explain": "b = A : a = 48 : 8 = 6 cm.",
+   "unit": "cm"
+  },
+  {
+   "id": "mf14",
+   "lv": 3,
+   "type": "number",
+   "q": "Zylinder: Radius 2 cm, Höhe 10 cm. Volumen? Rechne mit π ≈ 3,14.",
+   "answer": 125.6,
+   "explain": "V = π · r² · h = 3,14 · 4 · 10 = 125,6 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "id": "mf15",
+   "lv": 3,
+   "type": "number",
+   "q": "Oberfläche eines Würfels mit Kante 4 cm?",
+   "answer": 96,
+   "explain": "Ein Würfel hat 6 gleiche Quadrate: O = 6 · 4² = 6 · 16 = 96 cm².",
+   "unit": "cm²"
+  },
+  {
+   "id": "mf16",
+   "lv": 3,
+   "type": "number",
+   "q": "Pyramide mit quadratischer Grundfläche (Seite 6 cm) und Höhe 5 cm. Volumen?",
+   "answer": 60,
+   "explain": "V = ⅓ · G · h = ⅓ · 36 · 5 = 60 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "id": "mf17",
+   "lv": 3,
+   "type": "number",
+   "q": "Kegel: Radius 3 cm, Höhe 4 cm. Volumen? Rechne mit π ≈ 3,14.",
+   "answer": 37.68,
+   "explain": "V = ⅓ · π · r² · h = ⅓ · 3,14 · 9 · 4 = 3,14 · 12 = 37,68 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "id": "mf18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Verdoppelt man alle Kanten eines Würfels, wird das Volumen …",
+   "options": [
+    "8-mal so groß",
+    "2-mal so groß",
+    "4-mal so groß",
+    "6-mal so groß"
+   ],
+   "answer": 0,
+   "explain": "V = a³. (2a)³ = 8a³. Die Fläche würde 4-mal so groß, das Volumen 8-mal."
+  },
+  {
+   "id": "mf19",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Formel zu.",
+   "pairs": [
+    [
+     "Rechteck",
+     "a · b"
+    ],
+    [
+     "Dreieck",
+     "g · h : 2"
+    ],
+    [
+     "Kreis",
+     "π · r²"
+    ],
+    [
+     "Würfel (Volumen)",
+     "a³"
+    ]
+   ],
+   "explain": "Diese vier Formeln solltest du für Teil 1 im Kopf haben, weil dort keine Formelsammlung erlaubt ist."
+  },
+  {
+   "id": "mf20",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viele cm sind 3,5 m?",
+   "answer": 350,
+   "explain": "1 m = 100 cm, also 3,5 · 100 = 350 cm.",
+   "unit": "cm"
+  },
+  {
+   "id": "mf21",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Kreis hat den Flächeninhalt 78,5 cm². Wie groß ist der Radius? (π ≈ 3,14)",
+   "answer": 5,
+   "explain": "r² = A : π = 78,5 : 3,14 = 25. r = 5 cm.",
+   "unit": "cm"
+  }
+ ]
+}

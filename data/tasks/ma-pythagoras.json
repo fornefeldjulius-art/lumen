@@ -1,0 +1,217 @@
+{
+ "topic": "ma-pythagoras",
+ "tasks": [
+  {
+   "id": "mg01",
+   "lv": 1,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Katheten a = 3 cm und b = 4 cm. Wie lang ist die Hypotenuse c?",
+   "answer": 5,
+   "explain": "c² = a² + b² = 9 + 16 = 25. c = √25 = 5 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg02",
+   "lv": 1,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Katheten a = 6 cm und b = 8 cm. Wie lang ist die Hypotenuse c?",
+   "answer": 10,
+   "explain": "c² = a² + b² = 36 + 64 = 100. c = √100 = 10 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg03",
+   "lv": 1,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Katheten a = 5 cm und b = 12 cm. Wie lang ist die Hypotenuse c?",
+   "answer": 13,
+   "explain": "c² = a² + b² = 25 + 144 = 169. c = √169 = 13 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg04",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Katheten a = 8 cm und b = 15 cm. Wie lang ist die Hypotenuse c?",
+   "answer": 17,
+   "explain": "c² = a² + b² = 64 + 225 = 289. c = √289 = 17 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg05",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Katheten a = 9 cm und b = 12 cm. Wie lang ist die Hypotenuse c?",
+   "answer": 15,
+   "explain": "c² = a² + b² = 81 + 144 = 225. c = √225 = 15 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg06",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 20 cm, Kathete a = 12 cm. Wie lang ist b?",
+   "answer": 16,
+   "explain": "b² = c² − a² = 400 − 144 = 256. b = √256 = 16 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg07",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 25 cm, Kathete a = 7 cm. Wie lang ist b?",
+   "answer": 24,
+   "explain": "b² = c² − a² = 625 − 49 = 576. b = √576 = 24 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg08",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 29 cm, Kathete a = 20 cm. Wie lang ist b?",
+   "answer": 21,
+   "explain": "b² = c² − a² = 841 − 400 = 441. b = √441 = 21 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg09",
+   "lv": 3,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 25 cm, Kathete a = 15 cm. Wie lang ist b?",
+   "answer": 20,
+   "explain": "b² = c² − a² = 625 − 225 = 400. b = √400 = 20 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg10",
+   "lv": 3,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 26 cm, Kathete a = 10 cm. Wie lang ist b?",
+   "answer": 24,
+   "explain": "b² = c² − a² = 676 − 100 = 576. b = √576 = 24 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg11",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hypotenuse?",
+   "options": [
+    "Die längste Seite, gegenüber vom rechten Winkel",
+    "Die kürzeste Seite",
+    "Jede Seite am rechten Winkel",
+    "Die Höhe des Dreiecks"
+   ],
+   "answer": 0,
+   "explain": "Die Hypotenuse liegt dem rechten Winkel gegenüber und ist immer die längste Seite."
+  },
+  {
+   "id": "mg12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wofür gilt a² + b² = c²?",
+   "options": [
+    "Nur für rechtwinklige Dreiecke",
+    "Für alle Dreiecke",
+    "Nur für gleichseitige Dreiecke",
+    "Für Rechtecke"
+   ],
+   "answer": 0,
+   "explain": "Der Satz des Pythagoras gilt nur im rechtwinkligen Dreieck."
+  },
+  {
+   "id": "mg13",
+   "lv": 2,
+   "type": "tf",
+   "q": "„Ein Dreieck mit den Seiten 6 cm, 7 cm und 9 cm ist rechtwinklig.“",
+   "answer": false,
+   "reasons": [
+    "6² + 7² = 85, aber 9² = 81. Das passt nicht.",
+    "6 + 7 = 13 ist größer als 9.",
+    "Alle Dreiecke mit ganzen Zahlen sind rechtwinklig."
+   ],
+   "reason": 0,
+   "explain": "Umkehrung des Satzes: Nur wenn a² + b² = c² gilt, ist das Dreieck rechtwinklig."
+  },
+  {
+   "id": "mg14",
+   "lv": 2,
+   "type": "number",
+   "q": "Eine 5 m lange Leiter lehnt an einer Wand. Ihr Fuß steht 3 m von der Wand weg. Wie hoch reicht sie?",
+   "answer": 4,
+   "explain": "h² = 5² − 3² = 25 − 9 = 16. h = 4 m.",
+   "unit": "m",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg15",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Rechteck ist 8 cm lang und 6 cm breit. Wie lang ist die Diagonale?",
+   "answer": 10,
+   "explain": "d² = 8² + 6² = 64 + 36 = 100. d = 10 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg16",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Quadrat hat eine Diagonale von √50 cm. Wie lang ist eine Seite?",
+   "answer": 5,
+   "explain": "s² + s² = 50 → 2s² = 50 → s² = 25 → s = 5 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg17",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Fernseher ist 48 cm hoch und 64 cm breit. Wie lang ist die Bildschirmdiagonale?",
+   "answer": 80,
+   "explain": "d² = 48² + 64² = 2.304 + 4.096 = 6.400. d = 80 cm. (Das ist das Dreieck 3-4-5 mal 16.)",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg18",
+   "lv": 3,
+   "type": "number",
+   "q": "Punkte A(1|2) und B(4|6) im Koordinatensystem. Wie lang ist die Strecke AB (in Einheiten)?",
+   "answer": 5,
+   "explain": "Δx = 3, Δy = 4. AB = √(9 + 16) = √25 = 5.",
+   "unit": "LE",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg19",
+   "lv": 2,
+   "type": "number",
+   "q": "Gleichschenkliges Dreieck: Basis 10 cm, Schenkel 13 cm. Wie hoch ist es?",
+   "answer": 12,
+   "explain": "Die Höhe teilt die Basis in 5 + 5. h² = 13² − 5² = 169 − 25 = 144. h = 12 cm.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  },
+  {
+   "id": "mg20",
+   "lv": 1,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: a = 30 cm, b = 40 cm. Wie lang ist c?",
+   "answer": 50,
+   "explain": "30-40-50 ist das Dreieck 3-4-5 mal 10. Oder: 900 + 1.600 = 2.500, √2.500 = 50.",
+   "unit": "cm",
+   "hint": "Ohne Taschenrechner. Die Zahlen gehen glatt auf."
+  }
+ ]
+}

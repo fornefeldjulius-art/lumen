@@ -1,0 +1,228 @@
+{
+ "topic": "ma-exponentiell",
+ "tasks": [
+  {
+   "id": "me01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Eine Größe wächst jedes Jahr um 4 %. Wie heißt der Wachstumsfaktor?",
+   "options": [
+    "1,04",
+    "0,04",
+    "4",
+    "0,96"
+   ],
+   "answer": 0,
+   "explain": "Zunahme um p %: Faktor 1 + p/100."
+  },
+  {
+   "id": "me02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Eine Größe nimmt jedes Jahr um 10 % ab. Wie heißt der Faktor?",
+   "options": [
+    "0,9",
+    "1,1",
+    "0,1",
+    "−10"
+   ],
+   "answer": 0,
+   "explain": "Abnahme um p %: Faktor 1 − p/100 = 0,9."
+  },
+  {
+   "id": "me03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Tabelle zeigt exponentielles Wachstum?",
+   "options": [
+    "2, 6, 18, 54",
+    "2, 6, 10, 14",
+    "2, 4, 6, 8",
+    "2, 3, 5, 8"
+   ],
+   "answer": 0,
+   "explain": "Exponentiell: immer mit demselben Faktor (hier ·3). Linear: immer derselbe Summand."
+  },
+  {
+   "id": "me04",
+   "lv": 2,
+   "type": "number",
+   "q": "1.000 € werden mit 3 % Zinseszins angelegt. Wie viel sind es nach 5 Jahren? (auf Cent runden)",
+   "answer": 1159.27,
+   "explain": "K = 1.000 · 1,03^5 ≈ 1159,27 €.",
+   "unit": "€",
+   "hint": "Mit Taschenrechner.",
+   "tol": 0.02
+  },
+  {
+   "id": "me05",
+   "lv": 2,
+   "type": "number",
+   "q": "2.500 € werden mit 2 % Zinseszins angelegt. Wie viel sind es nach 10 Jahren? (auf Cent runden)",
+   "answer": 3047.49,
+   "explain": "K = 2.500 · 1,02^10 ≈ 3047,49 €.",
+   "unit": "€",
+   "hint": "Mit Taschenrechner.",
+   "tol": 0.02
+  },
+  {
+   "id": "me06",
+   "lv": 2,
+   "type": "number",
+   "q": "800 € werden mit 6 % Zinseszins angelegt. Wie viel sind es nach 4 Jahren? (auf Cent runden)",
+   "answer": 1009.98,
+   "explain": "K = 800 · 1,06^4 ≈ 1009,98 €.",
+   "unit": "€",
+   "hint": "Mit Taschenrechner.",
+   "tol": 0.02
+  },
+  {
+   "id": "me07",
+   "lv": 1,
+   "type": "number",
+   "q": "Ein Medikament baut sich ab: Die Menge halbiert sich jede Stunde. Anfangs sind 32 mg im Blut. Wie viel nach 3 Stunden?",
+   "answer": 4.0,
+   "explain": "32 · 0,5^3 = 4 mg.",
+   "unit": "mg",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me08",
+   "lv": 1,
+   "type": "number",
+   "q": "Ein Medikament baut sich ab: Die Menge halbiert sich jede Stunde. Anfangs sind 200 mg im Blut. Wie viel nach 2 Stunden?",
+   "answer": 50.0,
+   "explain": "200 · 0,5^2 = 50 mg.",
+   "unit": "mg",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me09",
+   "lv": 1,
+   "type": "number",
+   "q": "Bakterien verdoppeln sich jede Stunde. Anfangs sind es 50. Wie viele nach 5 Stunden?",
+   "answer": 1600,
+   "explain": "50 · 2⁵ = 50 · 32 = 1.600.",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me10",
+   "lv": 2,
+   "type": "number",
+   "q": "Eine Stadt hat 80.000 Einwohner und wächst jährlich um 1,5 %. Wie viele sind es nach 10 Jahren? (runden)",
+   "answer": 92843,
+   "explain": "80.000 · 1,015¹⁰ ≈ 92.843.",
+   "hint": "Mit Taschenrechner.",
+   "tol": 2
+  },
+  {
+   "id": "me11",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Auto kostet neu 30.000 € und verliert jährlich 15 % an Wert. Was ist es nach 3 Jahren wert? (auf Euro runden)",
+   "answer": 18424,
+   "explain": "30.000 · 0,85³ ≈ 18.424 €.",
+   "unit": "€",
+   "hint": "Mit Taschenrechner.",
+   "tol": 1
+  },
+  {
+   "id": "me12",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Kapital verdoppelt sich bei 7 % Zinsen. Nach wie vielen ganzen Jahren ist es erstmals mindestens doppelt so groß?",
+   "answer": 11,
+   "explain": "1,07¹⁰ ≈ 1,97 und 1,07¹¹ ≈ 2,10. Also nach 11 Jahren. (Faustregel: 72 : 7 ≈ 10,3.)",
+   "unit": "Jahre",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me13",
+   "lv": 3,
+   "type": "number",
+   "q": "Aus 500 € werden in 2 Jahren 551,25 €. Wie hoch ist der Zinssatz in Prozent?",
+   "answer": 5,
+   "explain": "551,25 : 500 = 1,1025 = 1,05². Also 5 %.",
+   "unit": "%",
+   "hint": "Mit Taschenrechner.",
+   "tol": 0.05
+  },
+  {
+   "id": "me14",
+   "lv": 2,
+   "type": "number",
+   "q": "f(x) = 3 · 2ˣ. Berechne f(4).",
+   "answer": 48,
+   "explain": "3 · 16 = 48.",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me15",
+   "lv": 2,
+   "type": "number",
+   "q": "f(x) = 100 · 0,8ˣ. Berechne f(2).",
+   "answer": 64,
+   "explain": "100 · 0,64 = 64.",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was beschreibt der Startwert a in f(x) = a · bˣ?",
+   "options": [
+    "den Wert bei x = 0",
+    "die Wachstumsrate in Prozent",
+    "die Verdopplungszeit",
+    "den Höchstwert"
+   ],
+   "answer": 0,
+   "explain": "Für x = 0 ist b⁰ = 1, also f(0) = a."
+  },
+  {
+   "id": "me17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Ein Handy verliert jedes Jahr 20 % an Wert. Was stimmt?",
+   "options": [
+    "Es verliert jedes Jahr weniger Euro als im Jahr davor.",
+    "Nach 5 Jahren ist es nichts mehr wert.",
+    "Es verliert jedes Jahr gleich viele Euro.",
+    "Der Wert steigt wieder."
+   ],
+   "answer": 0,
+   "explain": "20 % von einem immer kleineren Wert sind immer weniger Euro. Exponentielle Abnahme erreicht nie ganz 0."
+  },
+  {
+   "id": "me18",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein See ist zu 1 % mit Algen bedeckt, die Fläche verdoppelt sich jede Woche. Nach wie vielen Wochen ist er erstmals mindestens halb bedeckt?",
+   "answer": 6,
+   "explain": "1 % · 2⁶ = 64 % ≥ 50 %, nach 5 Wochen sind es erst 32 %.",
+   "unit": "Wochen",
+   "hint": "Mit Taschenrechner."
+  },
+  {
+   "id": "me19",
+   "lv": 2,
+   "type": "number",
+   "q": "Eine Bevölkerung von 5.000 Tieren schrumpft jährlich um 8 %. Wie viele sind es nach 3 Jahren? (runden)",
+   "answer": 3893,
+   "explain": "5.000 · 0,92³ ≈ 3.893.",
+   "hint": "Mit Taschenrechner.",
+   "tol": 1
+  },
+  {
+   "id": "me20",
+   "lv": 1,
+   "type": "number",
+   "q": "Ein Guthaben von 200 € wächst jährlich um 10 %. Wie viel ist es nach 2 Jahren?",
+   "answer": 242,
+   "explain": "200 · 1,1² = 200 · 1,21 = 242 €.",
+   "unit": "€",
+   "hint": "Mit Taschenrechner.",
+   "tol": 0.01
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "topic": "ma-trigo",
+ "tasks": [
+  {
+   "id": "mr01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie ist der Sinus im rechtwinkligen Dreieck definiert?",
+   "options": [
+    "Gegenkathete : Hypotenuse",
+    "Ankathete : Hypotenuse",
+    "Gegenkathete : Ankathete",
+    "Hypotenuse : Ankathete"
+   ],
+   "answer": 0,
+   "explain": "Merkhilfe GAGA-HHAG: Sinus = G/H, Kosinus = A/H, Tangens = G/A."
+  },
+  {
+   "id": "mr02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie ist der Tangens definiert?",
+   "options": [
+    "Gegenkathete : Ankathete",
+    "Ankathete : Hypotenuse",
+    "Gegenkathete : Hypotenuse",
+    "Hypotenuse : Gegenkathete"
+   ],
+   "answer": 0,
+   "explain": "tan α = Gegenkathete : Ankathete."
+  },
+  {
+   "id": "mr03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Du kennst die Hypotenuse und den Winkel α. Gesucht ist die Ankathete. Welche Funktion brauchst du?",
+   "options": [
+    "Kosinus",
+    "Sinus",
+    "Tangens",
+    "Pythagoras ohne Winkel"
+   ],
+   "answer": 0,
+   "explain": "cos α = Ankathete : Hypotenuse → Ankathete = Hypotenuse · cos α."
+  },
+  {
+   "id": "mr04",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 10 cm, α = 30°. Wie lang ist die Gegenkathete a?",
+   "answer": 5.0,
+   "explain": "a = c · sin α = 10 · sin 30° ≈ 5 cm.",
+   "unit": "cm",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr05",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 8 cm, α = 50°. Wie lang ist die Gegenkathete a?",
+   "answer": 6.1,
+   "explain": "a = c · sin α = 8 · sin 50° ≈ 6,1 cm.",
+   "unit": "cm",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr06",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 15 cm, α = 65°. Wie lang ist die Gegenkathete a?",
+   "answer": 13.6,
+   "explain": "a = c · sin α = 15 · sin 65° ≈ 13,6 cm.",
+   "unit": "cm",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr07",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 12 cm, α = 40°. Wie lang ist die Ankathete b?",
+   "answer": 9.2,
+   "explain": "b = c · cos α = 12 · cos 40° ≈ 9,2 cm.",
+   "unit": "cm",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr08",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Hypotenuse c = 6 cm, α = 25°. Wie lang ist die Ankathete b?",
+   "answer": 5.4,
+   "explain": "b = c · cos α = 6 · cos 25° ≈ 5,4 cm.",
+   "unit": "cm",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr09",
+   "lv": 3,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Gegenkathete 3 cm, Ankathete 4 cm. Wie groß ist der Winkel α?",
+   "answer": 36.9,
+   "explain": "tan α = 3 : 4 → α = tan⁻¹(0,75) ≈ 36,9°.",
+   "unit": "°",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr10",
+   "lv": 3,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Gegenkathete 5 cm, Ankathete 12 cm. Wie groß ist der Winkel α?",
+   "answer": 22.6,
+   "explain": "tan α = 5 : 12 → α = tan⁻¹(0,4167) ≈ 22,6°.",
+   "unit": "°",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr11",
+   "lv": 3,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Gegenkathete 7 cm, Ankathete 7 cm. Wie groß ist der Winkel α?",
+   "answer": 45.0,
+   "explain": "tan α = 7 : 7 → α = tan⁻¹(1) ≈ 45°.",
+   "unit": "°",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr12",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Baum wirft einen 20 m langen Schatten. Die Sonne steht 35° hoch. Wie hoch ist der Baum?",
+   "answer": 14.0,
+   "explain": "h = 20 · tan 35° ≈ 14 m.",
+   "unit": "m",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr13",
+   "lv": 3,
+   "type": "number",
+   "q": "Eine 12 m lange Rampe überwindet 1,5 m Höhe. Wie groß ist der Steigungswinkel?",
+   "answer": 7.2,
+   "explain": "sin α = 1,5 : 12 = 0,125 → α ≈ 7,2°.",
+   "unit": "°",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr14",
+   "lv": 3,
+   "type": "number",
+   "q": "Eine Leiter soll eine 6 m hohe Wand erreichen und mit dem Boden einen Winkel von 70° bilden. Wie lang muss sie sein?",
+   "answer": 6.4,
+   "explain": "sin 70° = 6 : L → L = 6 : sin 70° ≈ 6,4 m.",
+   "unit": "m",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr15",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie groß ist sin 30°?",
+   "answer": 0.5,
+   "explain": "sin 30° = 0,5. Diesen Wert kann man sich merken.",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr16",
+   "lv": 1,
+   "type": "number",
+   "q": "Die Winkelsumme im Dreieck ist 180°. α = 90°, β = 35°. Wie groß ist γ?",
+   "answer": 55,
+   "explain": "180° − 90° − 35° = 55°.",
+   "unit": "°",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Steigung 100 % im Straßenverkehr entspricht welchem Winkel?",
+   "options": [
+    "45°",
+    "90°",
+    "100°",
+    "60°"
+   ],
+   "answer": 0,
+   "explain": "100 % heißt: 1 m hoch auf 1 m Strecke. tan α = 1 → α = 45°."
+  },
+  {
+   "id": "mr18",
+   "lv": 3,
+   "type": "number",
+   "q": "Vom Boden aus sieht man die Spitze eines Turms unter 28°. Man steht 50 m vom Turm entfernt. Wie hoch ist der Turm?",
+   "answer": 26.6,
+   "explain": "h = 50 · tan 28° ≈ 26,6 m.",
+   "unit": "m",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr19",
+   "lv": 3,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Ankathete 4 cm, Hypotenuse 9 cm. Wie groß ist α?",
+   "answer": 63.6,
+   "explain": "cos α = 4 : 9 → α = cos⁻¹(0,444) ≈ 63,6°.",
+   "unit": "°",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  },
+  {
+   "id": "mr20",
+   "lv": 2,
+   "type": "number",
+   "q": "Rechtwinkliges Dreieck: Ankathete b = 9 cm, α = 40°. Wie lang ist die Gegenkathete a?",
+   "answer": 7.6,
+   "explain": "a = b · tan α = 9 · tan 40° ≈ 7,6 cm.",
+   "unit": "cm",
+   "hint": "Mit Taschenrechner. Auf eine Nachkommastelle runden.",
+   "tol": 0.06
+  }
+ ]
+}

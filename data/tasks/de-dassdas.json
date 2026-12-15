@@ -1,0 +1,26 @@
+{
+ "topic": "de-dassdas",
+ "tasks": [
+  {"id": "dd01", "lv": 1, "type": "gap", "q": "Ich hoffe, ___ du morgen kommst.", "options": ["das", "dass"], "answer": 1, "explain": "„dass“ ist eine Konjunktion und leitet einen Nebensatz ein. Probe: „dieses“ oder „welches“ passt hier nicht."},
+  {"id": "dd02", "lv": 1, "type": "gap", "q": "Das Buch, ___ auf dem Tisch liegt, gehört mir.", "options": ["das", "dass"], "answer": 0, "explain": "Relativpronomen: Es bezieht sich auf „das Buch“. Probe: „welches auf dem Tisch liegt“ passt."},
+  {"id": "dd03", "lv": 1, "type": "gap", "q": "___ Wetter ist heute schön.", "options": ["Das", "Dass"], "answer": 0, "explain": "Artikel vor einem Nomen: das Wetter. Probe: „Dieses Wetter“ passt."},
+  {"id": "dd04", "lv": 1, "type": "gap", "q": "Er sagt, ___ er keine Zeit hat.", "options": ["das", "dass"], "answer": 1, "explain": "Nach Verben wie sagen, glauben, hoffen, wissen folgt oft ein dass-Satz."},
+  {"id": "dd05", "lv": 2, "type": "gap", "q": "___ du pünktlich bist, ist wichtig.", "options": ["Das", "Dass"], "answer": 1, "explain": "Der Nebensatz steht hier am Anfang. „Dieses du pünktlich bist“ ergibt keinen Sinn, also „Dass“."},
+  {"id": "dd06", "lv": 1, "type": "gap", "q": "Das Kind, ___ dort spielt, ist mein Bruder.", "options": ["das", "dass"], "answer": 0, "explain": "Relativpronomen zu „das Kind“. Probe: „welches dort spielt“."},
+  {"id": "dd07", "lv": 1, "type": "gap", "q": "Ist ___ dein Fahrrad?", "options": ["das", "dass"], "answer": 0, "explain": "Hinweisendes Pronomen. Probe: „Ist dies dein Fahrrad?“ passt."},
+  {"id": "dd08", "lv": 2, "type": "gap", "q": "Es regnete stark, sodass ___ Spiel ausfiel.", "options": ["das", "dass"], "answer": 0, "explain": "„sodass“ ist schon die Konjunktion. Danach kommt der Artikel: das Spiel."},
+  {"id": "dd09", "lv": 2, "type": "gap", "q": "Das Problem, ___ wir lösen müssen, ist schwer.", "options": ["das", "dass"], "answer": 0, "explain": "Relativpronomen zu „das Problem“. Probe: „welches wir lösen müssen“."},
+  {"id": "dd10", "lv": 3, "type": "gap", "q": "Er glaubt, ___ Mädchen sei schon gegangen.", "options": ["das", "dass"], "answer": 0, "explain": "Hier fehlt die Konjunktion, der Satz steht in indirekter Rede ohne „dass“. „das“ ist der Artikel von „Mädchen“. Mit Konjunktion hieße es: „…, dass das Mädchen schon gegangen sei.“"},
+  {"id": "dd11", "lv": 1, "type": "error", "q": "Ich finde, *das* du recht hast.", "fix": "dass", "explain": "Der Nebensatz wird mit der Konjunktion „dass“ eingeleitet. „dieses du recht hast“ passt nicht."},
+  {"id": "dd12", "lv": 1, "type": "error", "q": "Das Auto, *dass* vor der Tür steht, ist neu.", "fix": "das", "explain": "Relativpronomen zu „das Auto“: „welches vor der Tür steht“. Also mit einem s."},
+  {"id": "dd13", "lv": 2, "type": "error", "q": "Wir wissen, *das* morgen schulfrei ist.", "fix": "dass", "explain": "Nach „wissen“ folgt ein dass-Satz. „welches morgen schulfrei ist“ ergibt keinen Sinn."},
+  {"id": "dd14", "lv": 2, "type": "tf", "q": "„Das Haus, das dort steht, ist alt.“ Das zweite „das“ ist richtig geschrieben.", "answer": true, "reasons": ["Man kann es durch „welches“ ersetzen, also Relativpronomen.", "Nach einem Komma steht immer „das“.", "„das“ und „dass“ darf man frei wählen."], "reason": 0, "explain": "Die Ersatzprobe mit „dieses, jenes, welches“ ist der schnellste Test."},
+  {"id": "dd15", "lv": 1, "type": "mc", "q": "Mit welcher Probe erkennst du „das“?", "options": ["Ersetzen durch „dieses“, „jenes“ oder „welches“", "Ersetzen durch „weil“", "Es steht immer am Satzanfang.", "Es steht immer nach einem Komma."], "answer": 0, "explain": "Passt eines der Ersatzwörter, schreibst du „das“. Sonst „dass“."},
+  {"id": "dd16", "lv": 3, "type": "gap", "q": "Dass er gewinnt, ___ hätte niemand gedacht.", "options": ["das", "dass"], "answer": 0, "explain": "„das“ greift den ganzen Nebensatz wieder auf. Probe: „dies hätte niemand gedacht“."},
+  {"id": "dd17", "lv": 2, "type": "gap", "q": "Ich bin froh, ___ alles geklappt hat.", "options": ["das", "dass"], "answer": 1, "explain": "„froh sein, dass …“: Konjunktion, die einen Nebensatz einleitet."},
+  {"id": "dd18", "lv": 3, "type": "gap", "q": "Alles, ___ du sagst, stimmt.", "options": ["das", "dass"], "answer": 0, "explain": "Relativpronomen nach „alles“. Probe: „alles, welches du sagst“ klingt altmodisch, ist aber möglich."},
+  {"id": "dd19", "lv": 3, "type": "error", "q": "Sie hat gemerkt, dass *dass* Fenster offen war.", "fix": "das", "explain": "Das erste „dass“ ist die Konjunktion. Das zweite ist der Artikel von „Fenster“: das Fenster."},
+  {"id": "dd20", "lv": 2, "type": "mc", "q": "In welchem Satz ist „dass“ richtig?", "options": ["Ich weiß, dass du das kannst.", "Das Bild, dass hier hängt, ist schön.", "Dass Wetter wird besser.", "Ist dass deine Tasche?"], "answer": 0, "explain": "Nur im ersten Satz leitet „dass“ einen Nebensatz ein. In den anderen Sätzen ist es Artikel oder Pronomen, also „das“."},
+  {"id": "dd21", "lv": 3, "type": "gap", "q": "Mir ist wichtig, ___ das Projekt, ___ wir planen, gelingt.", "options": ["dass … das", "das … dass", "dass … dass", "das … das"], "answer": 0, "explain": "Erst die Konjunktion (dass), dann das Relativpronomen zu „das Projekt“ (das, „welches wir planen“)."}
+ ]
+}

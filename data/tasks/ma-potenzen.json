@@ -1,0 +1,223 @@
+{
+ "topic": "ma-potenzen",
+ "tasks": [
+  {
+   "id": "mw01",
+   "lv": 1,
+   "type": "number",
+   "q": "2⁵ = ?",
+   "answer": 32,
+   "explain": "2 · 2 · 2 · 2 · 2 = 32."
+  },
+  {
+   "id": "mw02",
+   "lv": 1,
+   "type": "number",
+   "q": "10³ = ?",
+   "answer": 1000,
+   "explain": "10 · 10 · 10 = 1.000. Die Hochzahl sagt, wie viele Nullen."
+  },
+  {
+   "id": "mw03",
+   "lv": 1,
+   "type": "number",
+   "q": "3⁴ = ?",
+   "answer": 81,
+   "explain": "3 · 3 = 9, 9 · 3 = 27, 27 · 3 = 81."
+  },
+  {
+   "id": "mw04",
+   "lv": 1,
+   "type": "number",
+   "q": "7⁰ = ?",
+   "answer": 1,
+   "explain": "Jede Zahl (außer 0) hoch 0 ergibt 1."
+  },
+  {
+   "id": "mw05",
+   "lv": 1,
+   "type": "number",
+   "q": "(−2)³ = ?",
+   "answer": -8,
+   "explain": "(−2) · (−2) = 4, 4 · (−2) = −8. Ungerade Hochzahl: Minus bleibt."
+  },
+  {
+   "id": "mw06",
+   "lv": 1,
+   "type": "number",
+   "q": "√81 = ?",
+   "answer": 9,
+   "explain": "9 · 9 = 81."
+  },
+  {
+   "id": "mw07",
+   "lv": 2,
+   "type": "number",
+   "q": "a³ · a⁴ = aⁿ. Wie groß ist n?",
+   "answer": 7,
+   "explain": "Gleiche Basis multiplizieren: Hochzahlen addieren, 3 + 4 = 7."
+  },
+  {
+   "id": "mw08",
+   "lv": 2,
+   "type": "number",
+   "q": "x⁹ : x³ = xⁿ. Wie groß ist n?",
+   "answer": 6,
+   "explain": "Gleiche Basis dividieren: Hochzahlen subtrahieren, 9 − 3 = 6."
+  },
+  {
+   "id": "mw09",
+   "lv": 2,
+   "type": "number",
+   "q": "(2³)² = ?",
+   "answer": 64,
+   "explain": "Potenz einer Potenz: Hochzahlen multiplizieren, 2⁶ = 64."
+  },
+  {
+   "id": "mw10",
+   "lv": 2,
+   "type": "number",
+   "q": "10⁻² als Dezimalzahl?",
+   "answer": 0.01,
+   "explain": "10⁻² = 1/10² = 1/100 = 0,01."
+  },
+  {
+   "id": "mw11",
+   "lv": 2,
+   "type": "number",
+   "q": "3⁻² als Bruch (z. B. 1/9)?",
+   "answer": 0.1111111111111111,
+   "explain": "3⁻² = 1/3² = 1/9.",
+   "tol": 0.001
+  },
+  {
+   "id": "mw12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie schreibt man 45.000 in wissenschaftlicher Schreibweise?",
+   "options": [
+    "4,5 · 10⁴",
+    "45 · 10³",
+    "4,5 · 10³",
+    "0,45 · 10⁵"
+   ],
+   "answer": 0,
+   "explain": "Eine Ziffer vor dem Komma: 4,5. Das Komma wandert 4 Stellen, also 10⁴."
+  },
+  {
+   "id": "mw13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie schreibt man 0,0007 in wissenschaftlicher Schreibweise?",
+   "options": [
+    "7 · 10⁻⁴",
+    "7 · 10⁻³",
+    "7 · 10⁴",
+    "0,7 · 10⁻³"
+   ],
+   "answer": 0,
+   "explain": "Das Komma wandert 4 Stellen nach rechts bis zur 7, also 10⁻⁴."
+  },
+  {
+   "id": "mw14",
+   "lv": 2,
+   "type": "number",
+   "q": "√144 + √25 = ?",
+   "answer": 17,
+   "explain": "12 + 5 = 17."
+  },
+  {
+   "id": "mw15",
+   "lv": 3,
+   "type": "number",
+   "q": "2⁴ · 5⁴ = ?",
+   "answer": 10000,
+   "explain": "Gleiche Hochzahl: (2 · 5)⁴ = 10⁴ = 10.000."
+  },
+  {
+   "id": "mw16",
+   "lv": 3,
+   "type": "number",
+   "q": "(3 · 10⁴) · (2 · 10³) = ?",
+   "answer": 60000000,
+   "explain": "3 · 2 = 6 und 10⁴ · 10³ = 10⁷. Ergebnis 6 · 10⁷ = 60.000.000."
+  },
+  {
+   "id": "mw17",
+   "lv": 3,
+   "type": "number",
+   "q": "(8 · 10⁶) : (4 · 10²) = ?",
+   "answer": 20000,
+   "explain": "8 : 4 = 2 und 10⁶ : 10² = 10⁴. Also 2 · 10⁴ = 20.000."
+  },
+  {
+   "id": "mw18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Zahl ist am größten?",
+   "options": [
+    "2¹⁰",
+    "10³",
+    "3⁶",
+    "5⁴"
+   ],
+   "answer": 0,
+   "explain": "2¹⁰ = 1.024, 10³ = 1.000, 3⁶ = 729, 5⁴ = 625."
+  },
+  {
+   "id": "mw19",
+   "lv": 3,
+   "type": "number",
+   "q": "Löse: 2ˣ = 64. x = ?",
+   "answer": 6,
+   "explain": "2⁶ = 64, also x = 6."
+  },
+  {
+   "id": "mw20",
+   "lv": 3,
+   "type": "number",
+   "q": "(−1)¹⁰¹ = ?",
+   "answer": -1,
+   "explain": "Ungerade Hochzahl bei −1 ergibt −1."
+  },
+  {
+   "id": "mw21",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "10⁻¹",
+     "0,1"
+    ],
+    [
+     "10⁰",
+     "1"
+    ],
+    [
+     "10²",
+     "100"
+    ],
+    [
+     "10⁻³",
+     "0,001"
+    ]
+   ],
+   "explain": "Negative Hochzahl heißt: 1 geteilt durch die Potenz. 10⁻³ = 1/1.000."
+  },
+  {
+   "id": "mw22",
+   "lv": 1,
+   "type": "tf",
+   "q": "„2³ ist dasselbe wie 2 · 3.“",
+   "answer": false,
+   "reasons": [
+    "2³ = 2 · 2 · 2 = 8, aber 2 · 3 = 6.",
+    "Beides ergibt 6.",
+    "Hochzahlen gibt es nur bei 10."
+   ],
+   "reason": 0,
+   "explain": "Die Hochzahl sagt, wie oft die Basis mit sich selbst malgenommen wird."
+  }
+ ]
+}

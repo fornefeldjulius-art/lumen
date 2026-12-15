@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "id": "de",
+      "name": "Deutsch",
+      "priority": 2
+    },
+    {
+      "id": "ma",
+      "name": "Mathe",
+      "priority": 1
+    },
+    {
+      "id": "en",
+      "name": "Englisch",
+      "priority": 1
+    },
+    {
+      "id": "lo",
+      "name": "Logik",
+      "priority": 1
+    },
+    {
+      "id": "aw",
+      "name": "Allgemeinwissen",
+      "priority": 1
+    },
+    {
+      "id": "ge",
+      "name": "Gedächtnis",
+      "priority": 1
+    }
+  ],
+  "topics": [
+    {
+      "id": "de-dassdas",
+      "subject": "de",
+      "name": "das / dass",
+      "file": "de-dassdas.json",
+      "requires": []
+    },
+    {
+      "id": "de-komma",
+      "subject": "de",
+      "name": "Kommas",
+      "file": "de-komma.json",
+      "requires": []
+    },
+    {
+      "id": "de-gross",
+      "subject": "de",
+      "name": "Groß und klein",
+      "file": "de-gross.json",
+      "requires": []
+    },
+    {
+      "id": "de-zeiten",
+      "subject": "de",
+      "name": "Zeitformen",
+      "file": "de-zeiten.json",
+      "requires": []
+    },
+    {
+      "id": "de-zusammen",
+      "subject": "de",
+      "name": "Getrennt und zusammen",
+      "file": "de-zusammen.json",
+      "requires": [
+        "de-gross"
+      ]
+    },
+    {
+      "id": "de-satzglieder",
+      "subject": "de",
+      "name": "Satzglieder",
+      "file": "de-satzglieder.json",
+      "requires": [
+        "de-komma"
+      ]
+    },
+    {
+      "id": "de-passiv",
+      "subject": "de",
+      "name": "Aktiv und Passiv",
+      "file": "de-passiv.json",
+      "requires": [
+        "de-zeiten"
+      ]
+    },
+    {
+      "id": "de-konjunktiv",
+      "subject": "de",
+      "name": "Konjunktiv I",
+      "file": "de-konjunktiv.json",
+      "requires": [
+        "de-zeiten"
+      ]
+    },
+    {
+      "id": "de-lesen",
+      "subject": "de",
+      "name": "Sachtexte verstehen",
+      "file": "de-lesen.json",
+      "requires": []
+    },
+    {
+      "id": "de-operatoren",
+      "subject": "de",
+      "name": "Operatoren",
+      "file": "de-operatoren.json",
+      "requires": []
+    },
+    {
+      "id": "de-schreiben",
+      "subject": "de",
+      "name": "Schreibtraining",
+      "file": "de-schreiben.json",
+      "requires": [
+        "de-operatoren"
+      ]
+    },
+    {
+      "id": "ma-kopf",
+      "subject": "ma",
+      "name": "Kopfrechnen",
+      "file": "ma-kopf.json",
+      "requires": []
+    },
+    {
+      "id": "ma-prozent",
+      "subject": "ma",
+      "name": "Prozent und Zinsen",
+      "file": "ma-prozent.json",
+      "requires": []
+    },
+    {
+      "id": "ma-terme",
+      "subject": "ma",
+      "name": "Terme und Gleichungen",
+      "file": "ma-terme.json",
+      "requires": []
+    },
+    {
+      "id": "ma-potenzen",
+      "subject": "ma",
+      "name": "Potenzen",
+      "file": "ma-potenzen.json",
+      "requires": [
+        "ma-kopf"
+      ]
+    },
+    {
+      "id": "ma-flaechen",
+      "subject": "ma",
+      "name": "Flächen und Körper",
+      "file": "ma-flaechen.json",
+      "requires": [
+        "ma-kopf"
+      ]
+    },
+    {
+      "id": "ma-pythagoras",
+      "subject": "ma",
+      "name": "Pythagoras",
+      "file": "ma-pythagoras.json",
+      "requires": [
+        "ma-potenzen"
+      ]
+    },
+    {
+      "id": "ma-wahrsch",
+      "subject": "ma",
+      "name": "Wahrscheinlichkeit",
+      "file": "ma-wahrsch.json",
+      "requires": [
+        "ma-prozent"
+      ]
+    },
+    {
+      "id": "ma-linear",
+      "subject": "ma",
+      "name": "Lineare Funktionen",
+      "file": "ma-linear.json",
+      "requires": [
+        "ma-terme"
+      ],
+      "part": 2
+    },
+    {
+      "id": "ma-quadratisch",
+      "subject": "ma",
+      "name": "Quadratische Funktionen",
+      "file": "ma-quadratisch.json",
+      "requires": [
+        "ma-linear"
+      ],
+      "part": 2
+    },
+    {
+      "id": "ma-exponentiell",
+      "subject": "ma",
+      "name": "Exponentielles Wachstum",
+      "file": "ma-exponentiell.json",
+      "requires": [
+        "ma-prozent"
+      ],
+      "part": 2
+    },
+    {
+      "id": "ma-trigo",
+      "subject": "ma",
+      "name": "Trigonometrie",
+      "file": "ma-trigo.json",
+      "requires": [
+        "ma-pythagoras"
+      ],
+      "part": 2
+    },
+    {
+      "id": "ma-statistik",
+      "subject": "ma",
+      "name": "Statistik und Diagramme",
+      "file": "ma-statistik.json",
+      "requires": [],
+      "part": 2
+    },
+    {
+      "id": "en-everyday",
+      "subject": "en",
+      "name": "School & everyday life",
+      "file": "en-everyday.json",
+      "requires": []
+    },
+    {
+      "id": "en-feelings",
+      "subject": "en",
+      "name": "Feelings & character",
+      "file": "en-feelings.json",
+      "requires": []
+    },
+    {
+      "id": "en-travel",
+      "subject": "en",
+      "name": "Travel: UK & Canada",
+      "file": "en-travel.json",
+      "requires": []
+    },
+    {
+      "id": "en-media",
+      "subject": "en",
+      "name": "Media & technology",
+      "file": "en-media.json",
+      "requires": [
+        "en-everyday"
+      ]
+    },
+    {
+      "id": "en-environment",
+      "subject": "en",
+      "name": "Environment",
+      "file": "en-environment.json",
+      "requires": [
+        "en-travel"
+      ]
+    },
+    {
+      "id": "en-falsefriends",
+      "subject": "en",
+      "name": "False friends",
+      "file": "en-falsefriends.json",
+      "requires": [
+        "en-feelings"
+      ]
+    },
+    {
+      "id": "en-lesen",
+      "subject": "en",
+      "name": "Reading",
+      "file": "en-lesen.json",
+      "requires": []
+    },
+    {
+      "id": "en-hoeren",
+      "subject": "en",
+      "name": "Listening",
+      "file": "en-hoeren.json",
+      "requires": []
+    },
+    {
+      "id": "en-grammar",
+      "subject": "en",
+      "name": "Grammar",
+      "file": "en-grammar.json",
+      "requires": [
+        "en-everyday"
+      ]
+    },
+    {
+      "id": "lo-reihen",
+      "subject": "lo",
+      "name": "Zahlenreihen",
+      "file": "lo-reihen.json",
+      "requires": []
+    },
+    {
+      "id": "lo-muster",
+      "subject": "lo",
+      "name": "Muster und Analogien",
+      "file": "lo-muster.json",
+      "requires": [
+        "lo-reihen"
+      ]
+    },
+    {
+      "id": "lo-raetsel",
+      "subject": "lo",
+      "name": "Denkrätsel",
+      "file": "lo-raetsel.json",
+      "requires": [],
+      "special": "riddle"
+    },
+    {
+      "id": "aw-erdkunde",
+      "subject": "aw",
+      "name": "Erdkunde",
+      "file": "aw-erdkunde.json",
+      "requires": []
+    },
+    {
+      "id": "aw-ukcanada",
+      "subject": "aw",
+      "name": "UK und Kanada",
+      "file": "aw-ukcanada.json",
+      "requires": []
+    },
+    {
+      "id": "ge-zahlen",
+      "subject": "ge",
+      "name": "Zahlenfolgen merken",
+      "file": "ge-zahlen.json",
+      "requires": [],
+      "special": "memory-digits"
+    },
+    {
+      "id": "ge-muster",
+      "subject": "ge",
+      "name": "Muster nachtippen",
+      "file": "ge-muster.json",
+      "requires": []
+    }
+  ]
+}

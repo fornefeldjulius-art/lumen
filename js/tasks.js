@@ -1,0 +1,354 @@
+// Aufgabentypen. Jede Funktion baut die Aufgabe in `el` und ruft am Ende api.done(ok, info).
+// api.setCheck(fn|null) schaltet den Knopf "Prüfen" unten an oder aus.
+const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const norm = (s, cs) => { let t = String(s).trim().replace(/\s+/g, ' ').replace(/[.!]$/, ''); t = t.replace(/[’‘`]/g, "'"); return cs ? t : t.toLowerCase(); };
+
+export function parseNumber(s) {
+  let t = String(s).trim().replace(/\s/g, '').replace(/[^\d.,\/-]+$/, '').replace(/^\+/, '').replace(/^[−–]/, '-');
+  if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(t)) t = t.replace(/\./g, '');
+  t = t.replace(',', '.');
+  if (/^-?\d+\/\d+$/.test(t)) { const [a, b] = t.split('/').map(Number); return b ? a / b : NaN; }
+  return t === '' ? NaN : Number(t);
+}
+export function fmtNumber(x) {
+  return Number.isInteger(x) ? String(x) : String(Math.round(x * 1000) / 1000).replace('.', ',');
+}
+
+function question(el, task, text) {
+  const q = h('div', 'q');
+  q.innerHTML = escapeGap(text ?? task.q);
+  el.append(q);
+  if (task.hint) el.append(h('p', 'hint', task.hint));
+  return q;
+}
+function escapeGap(s) {
+  const esc = String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  return esc.replace(/_{3,}/g, '<span class="gap">&nbsp;</span>');
+}
+
+// ---------- Multiple Choice ----------
+function mc(task, el, api) {
+  question(el, task);
+  const order = task.fixed ? task.options.map((_, i) => i) : shuffle(task.options.map((_, i) => i));
+  const box = h('div', 'opts' + (task.options.length === 2 && task.options.every(o => o.length < 14) ? ' two' : ''));
+  order.forEach(i => {
+    const b = h('button', 'opt', task.options[i]);
+    b.onclick = () => {
+      box.classList.add('locked');
+      const ok = i === task.answer;
+      b.classList.add(ok ? 'right' : 'wrong');
+      [...box.children].forEach((c, k) => { if (order[k] === task.answer) c.classList.add('right'); else if (c !== b) c.classList.add('dim'); });
+      api.done(ok, { solution: task.options[task.answer] });
+    };
+    box.append(b);
+  });
+  el.append(box);
+}
+
+// ---------- Lückentext ----------
+function gap(task, el, api) {
+  const q = question(el, task);
+  const fill = txt => {
+    const gaps = [...q.querySelectorAll('.gap')]; if (!gaps.length) return;
+    if (task.fills) txt = task.fills[task.answer];
+    const parts = gaps.length > 1 ? txt.split(' … ') : [txt];
+    gaps.forEach((g, k) => {
+      const t = parts[k] ?? '';
+      if (t === '') g.remove(); else { g.textContent = t; g.classList.add('filled'); }
+    });
+  };
+  if (task.options) {
+    const box = h('div', 'opts' + (task.options.length <= 4 && task.options.every(o => o.length < 14) ? ' two' : ''));
+    task.options.forEach((o, i) => {
+      const b = h('button', 'opt', o);
+      b.onclick = () => {
+        box.classList.add('locked');
+        const ok = i === task.answer;
+        b.classList.add(ok ? 'right' : 'wrong');
+        [...box.children].forEach((c, k) => { if (k === task.answer) c.classList.add('right'); else if (c !== b) c.classList.add('dim'); });
+        fill(task.options[task.answer]);
+        api.done(ok, { solution: task.options[task.answer] });
+      };
+      box.append(b);
+    });
+    el.append(box);
+  } else {
+    const inp = textInput(el, task.placeholder || 'Antwort');
+    const accept = task.accept.map(a => norm(a, task.cs));
+    api.setCheck(() => {
+      if (!inp.value.trim()) return;
+      const ok = accept.includes(norm(inp.value, task.cs));
+      inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
+      fill(task.accept[0]);
+      api.done(ok, { solution: task.accept[0] });
+    }, inp);
+  }
+}
+
+function textInput(el, ph, mode = 'text') {
+  const inp = h('input', 'answer-input');
+  inp.type = 'text'; inp.inputMode = mode; inp.placeholder = ph;
+  inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false;
+  inp.setAttribute('autocorrect', 'off');
+  el.append(inp);
+  setTimeout(() => inp.focus({ preventScroll: true }), 80);
+  return inp;
+}
+
+// ---------- Zahl eingeben ----------
+function number(task, el, api) {
+  question(el, task);
+  const row = h('div', 'unit-row');
+  el.append(row);
+  const inp = textInput(row, 'Zahl', 'decimal');
+  if (task.unit) row.append(h('span', null, task.unit));
+  api.setCheck(() => {
+    const v = parseNumber(inp.value);
+    if (Number.isNaN(v)) { inp.classList.add('wrong'); setTimeout(() => inp.classList.remove('wrong'), 600); return; }
+    const ok = Math.abs(v - task.answer) <= (task.tol ?? 1e-9);
+    inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
+    api.done(ok, { solution: fmtNumber(task.answer) + (task.unit ? ' ' + task.unit : '') });
+  }, inp);
+}
+
+// ---------- Zuordnen ----------
+function match(task, el, api) {
+  question(el, task);
+  const left = task.pairs.map((p, i) => ({ i, t: p[0] }));
+  const right = shuffle(task.pairs.map((p, i) => ({ i, t: p[1] })));
+  const wrap = h('div', 'match');
+  const colL = h('div', 'col'), colR = h('div', 'col');
+  wrap.append(colL, colR); el.append(wrap);
+  const pairs = new Map(); // links-Index -> rechts-Index
+  let selL = null;
+  const chipsL = left.map(x => { const c = h('button', 'chip', x.t); c.onclick = () => { selL = x.i; chipsL.forEach(z => z.classList.remove('sel')); c.classList.add('sel'); }; colL.append(c); return c; });
+  const chipsR = right.map(x => { const c = h('button', 'chip', x.t); c.dataset.i = x.i; c.onclick = () => pick(x.i, c); colR.append(c); return c; });
+  let n = 0;
+  const label = (c, num) => { const old = c.querySelector('.pair-n'); if (old) old.remove(); if (num) { const s = h('span', 'pair-n', num); c.prepend(s); } };
+  function pick(ri) {
+    if (selL == null) return;
+    for (const [l, r] of pairs) if (r === ri) { pairs.delete(l); label(chipsL[l], null); chipsL[l].classList.remove('paired'); }
+    pairs.set(selL, ri);
+    refresh();
+    selL = null; chipsL.forEach(z => z.classList.remove('sel'));
+    if (pairs.size === task.pairs.length) api.setCheck(check); else api.setCheck(null);
+  }
+  function refresh() {
+    n = 0;
+    chipsL.forEach((c, l) => { label(c, null); c.classList.remove('paired'); });
+    chipsR.forEach(c => { label(c, null); c.classList.remove('paired'); });
+    for (const [l, r] of pairs) {
+      n++; label(chipsL[l], n); chipsL[l].classList.add('paired');
+      const c = chipsR.find(z => +z.dataset.i === r); label(c, n); c.classList.add('paired');
+    }
+  }
+  function check() {
+    let ok = true;
+    for (const [l, r] of pairs) { const good = l === r; if (!good) ok = false; chipsL[l].classList.add(good ? 'right' : 'wrong'); }
+    [...chipsL, ...chipsR].forEach(c => (c.disabled = true));
+    const sol = task.pairs.map(p => p[0] + ' → ' + p[1]).join('\n');
+    api.done(ok, { solution: ok ? null : sol });
+  }
+}
+
+// ---------- Reihenfolge ----------
+function order(task, el, api) {
+  question(el, task);
+  const target = h('div', 'order-target');
+  const pool = h('div', 'order-pool');
+  el.append(target, pool);
+  const items = shuffle(task.items.map((t, i) => ({ t, i })));
+  const chosen = [];
+  const render = () => {
+    target.innerHTML = ''; pool.innerHTML = '';
+    chosen.forEach((x, k) => { const b = h('button', 'order-item'); b.append(h('span', 'n', k + 1), h('span', null, x.t)); b.onclick = () => { chosen.splice(k, 1); render(); }; target.append(b); });
+    items.filter(x => !chosen.includes(x)).forEach(x => { const b = h('button', 'order-item'); b.append(h('span', 'n', '·'), h('span', null, x.t)); b.onclick = () => { chosen.push(x); render(); }; pool.append(b); });
+    api.setCheck(chosen.length === items.length ? check : null);
+  };
+  function check() {
+    const ok = chosen.every((x, k) => x.i === k);
+    [...target.children].forEach((b, k) => { b.classList.add(chosen[k].i === k ? 'right' : 'wrong'); b.disabled = true; });
+    api.done(ok, { solution: ok ? null : task.items.map((t, k) => (k + 1) + '. ' + t).join('\n') });
+  }
+  render();
+}
+
+// ---------- Richtig oder Falsch mit Begründung ----------
+function tf(task, el, api) {
+  question(el, task);
+  const box = h('div', 'opts two');
+  const reasons = h('div', 'opts');
+  let choice = null;
+  ['Richtig', 'Falsch'].forEach((t, k) => {
+    const b = h('button', 'opt', t);
+    b.style.textAlign = 'center';
+    b.onclick = () => {
+      choice = k === 0; [...box.children].forEach(c => c.classList.remove('sel')); b.classList.add('sel');
+      if (!reasons.childElementCount) {
+        el.append(h('p', 'hint', 'Warum?'));
+        const order = shuffle(task.reasons.map((_, i) => i));
+        order.forEach(i => {
+          const r = h('button', 'opt', task.reasons[i]);
+          r.onclick = () => {
+            reasons.classList.add('locked'); box.classList.add('locked');
+            const ok = choice === task.answer && i === task.reason;
+            r.classList.add(i === task.reason ? 'right' : 'wrong');
+            [...reasons.children].forEach((c, m) => { if (order[m] === task.reason) c.classList.add('right'); else if (c !== r) c.classList.add('dim'); });
+            [...box.children].forEach((c, m) => { if ((m === 0) === task.answer) c.classList.add('right'); else if (c.classList.contains('sel')) c.classList.add('wrong'); });
+            api.done(ok, { solution: (task.answer ? 'Richtig' : 'Falsch') + ', weil: ' + task.reasons[task.reason] });
+          };
+          reasons.append(r);
+        });
+        el.append(reasons);
+        reasons.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    };
+    box.append(b);
+  });
+  el.append(box);
+  box.style.marginBottom = '22px';
+}
+
+// ---------- Fehler im Satz antippen ----------
+function error(task, el, api) {
+  question(el, task, task.prompt || 'Tippe auf das falsche Wort.');
+  const words = h('div', 'words');
+  const tokens = task.q.split(/\s+/);
+  let bad = -1;
+  tokens.forEach((tok, k) => {
+    let t = tok;
+    if (/\*/.test(t)) { bad = k; t = t.replace(/\*/g, ''); }
+    const w = h('span', 'word', t);
+    w.onclick = () => {
+      if (words.dataset.done) return;
+      words.dataset.done = '1';
+      const ok = k === bad;
+      w.classList.add(ok ? 'right' : 'wrong');
+      const target = words.children[bad];
+      if (target) { target.classList.add('fix'); target.textContent = target.textContent.replace(stripPunct(target.textContent), task.fix); }
+      api.done(ok, { solution: 'Richtig: ' + task.fix });
+    };
+    words.append(w, document.createTextNode(' '));
+  });
+  // Nur die Wort-Spans sind Kinder mit Index; Textknoten zählen bei children nicht mit.
+  el.append(words);
+}
+function stripPunct(s) { return s.replace(/^[„"'(]+|[.,!?;:"“')]+$/g, ''); }
+
+// ---------- Gedächtnis: Zahlenfolge ----------
+function digits(task, el, api) {
+  const len = task.len;
+  let prev = -1;
+  const seq = Array.from({ length: len }, () => { let d; do { d = Math.floor(Math.random() * 10); } while (d === prev); prev = d; return d; });
+  el.append(h('div', 'q', `Merk dir ${len} Ziffern.`));
+  el.append(h('p', 'hint', 'Sie erscheinen nacheinander. Danach tippst du sie ein.'));
+  const stage = h('div', 'digit-stage');
+  el.append(stage);
+  const start = h('button', 'btn primary wide', 'Los');
+  el.append(start);
+  start.onclick = () => {
+    start.remove();
+    let k = 0;
+    const show = () => {
+      if (k >= len) { stage.innerHTML = ''; ask(); return; }
+      stage.innerHTML = ''; const d = h('span', 'd', seq[k]); stage.append(d);
+      k++;
+      setTimeout(() => { stage.innerHTML = ''; setTimeout(show, 220); }, 850);
+    };
+    show();
+  };
+  function ask() {
+    stage.remove();
+    el.querySelector('.hint').textContent = 'Welche Ziffern waren es?';
+    const inp = textInput(el, 'Ziffern', 'numeric');
+    api.setCheck(() => {
+      const v = inp.value.replace(/\D/g, '');
+      if (!v) return;
+      const ok = v === seq.join('');
+      inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
+      api.done(ok, { solution: seq.join(' '), span: ok ? len : 0, memory: true });
+    }, inp);
+  }
+}
+
+// ---------- Gedächtnis: Muster nachtippen ----------
+function pattern(task, el, api) {
+  const n = task.size, k = task.cells;
+  const cells = shuffle([...Array(n * n).keys()]).slice(0, k);
+  el.append(h('div', 'q', `Merk dir ${k} Felder.`));
+  const hint = h('p', 'hint', 'Das Muster leuchtet kurz auf. Danach tippst du die Felder an.');
+  el.append(hint);
+  const grid = h('div', 'grid-mem locked');
+  grid.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+  const els = [...Array(n * n)].map((_, i) => { const c = h('button', 'cell'); c.onclick = () => toggle(i); grid.append(c); return c; });
+  el.append(grid);
+  const start = h('button', 'btn primary wide', 'Los');
+  start.style.marginTop = '18px';
+  el.append(start);
+  const picked = new Set();
+  start.onclick = () => {
+    start.remove();
+    cells.forEach(i => els[i].classList.add('show'));
+    setTimeout(() => {
+      cells.forEach(i => els[i].classList.remove('show'));
+      grid.classList.remove('locked');
+      hint.textContent = `Tippe die ${k} Felder an.`;
+    }, 1400 + k * 220);
+  };
+  function toggle(i) {
+    if (picked.has(i)) { picked.delete(i); els[i].classList.remove('pick'); }
+    else { picked.add(i); els[i].classList.add('pick'); }
+    if (picked.size === k) {
+      grid.classList.add('locked');
+      let hits = 0;
+      els.forEach((c, j) => {
+        c.classList.remove('pick');
+        if (cells.includes(j) && picked.has(j)) { c.classList.add('okc'); hits++; }
+        else if (cells.includes(j)) c.classList.add('missed');
+        else if (picked.has(j)) c.classList.add('miss');
+      });
+      api.done(hits === k, { solution: hits === k ? null : `${hits} von ${k} Feldern richtig.`, memory: true });
+    }
+  }
+}
+
+// ---------- Kurzantwort (halboffen): schreiben, Musterantwort vergleichen, selbst bewerten ----------
+function short(task, el, api) {
+  question(el, task);
+  const ta = h('textarea', 'answer-area');
+  ta.rows = 3; ta.placeholder = 'Deine Antwort in ein bis zwei Sätzen';
+  ta.setAttribute('autocapitalize', 'sentences');
+  el.append(ta);
+  api.setCheck(() => {
+    if (!ta.value.trim()) return;
+    ta.disabled = true;
+    api.setCheck(null);
+    if (api.hide) api.hide();
+    const box = h('div', 'feedback neutral');
+    box.append(h('h3', null, 'Vergleiche mit der Musterantwort'));
+    box.append(h('p', 'sol', task.sample));
+    const low = ta.value.toLowerCase();
+    const hits = (task.keywords || []).filter(k => low.includes(k.toLowerCase()));
+    if (task.keywords && task.keywords.length) {
+      box.append(h('p', 'small muted', hits.length >= (task.need || 1)
+        ? 'Deine Antwort enthält die wichtigen Stichworte. Passt sie inhaltlich?'
+        : 'Wichtige Stichworte: ' + task.keywords.slice(0, 4).join(', ') + '. Hast du das gemeint?'));
+    }
+    const row = h('div', 'opts two'); row.style.marginTop = '12px';
+    const yes = h('button', 'opt', 'Passt'); const no = h('button', 'opt', 'Passt nicht');
+    yes.style.textAlign = no.style.textAlign = 'center';
+    yes.onclick = () => { row.classList.add('locked'); yes.classList.add('right'); api.done(true, { selfRated: true }); };
+    no.onclick = () => { row.classList.add('locked'); no.classList.add('wrong'); api.done(false, {}); };
+    row.append(yes, no); box.append(row);
+    el.append(box);
+    setTimeout(() => box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
+  }, ta);
+}
+
+export const renderers = { mc, gap, number, match, order, tf, error, digits, pattern, short };
+
+export const typeNames = {
+  mc: 'Auswahl', gap: 'Lückentext', number: 'Zahl eingeben', match: 'Zuordnen', order: 'Reihenfolge',
+  tf: 'Richtig oder falsch', error: 'Fehler finden', digits: 'Gedächtnis', pattern: 'Gedächtnis', short: 'Kurzantwort',
+};

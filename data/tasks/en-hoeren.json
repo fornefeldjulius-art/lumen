@@ -1,0 +1,465 @@
+{
+ "topic": "en-hoeren",
+ "audios": {
+  "eh-station": {
+   "title": "Announcement at King's Cross",
+   "context": "Context 1 · Announcement",
+   "names": {
+    "A": "Announcer"
+   },
+   "lines": [
+    {
+     "v": "A",
+     "t": "Good afternoon. This is a customer announcement for passengers at London King's Cross."
+    },
+    {
+     "v": "A",
+     "t": "The two thirty service to Edinburgh will now depart from platform nine instead of platform four."
+    },
+    {
+     "v": "A",
+     "t": "This train is running approximately twenty minutes late due to a signal problem near Peterborough."
+    },
+    {
+     "v": "A",
+     "t": "Passengers for York and Newcastle should also board this train."
+    },
+    {
+     "v": "A",
+     "t": "We apologise for the delay and thank you for travelling with us."
+    }
+   ]
+  },
+  "eh-voicemail": {
+   "title": "A message from Mia",
+   "context": "Context 1 · Voicemail",
+   "names": {
+    "A": "Mia"
+   },
+   "lines": [
+    {
+     "v": "A",
+     "t": "Hey, it's Mia! Listen, about Saturday. We're not going to the aquarium after all, my brother needs the car."
+    },
+    {
+     "v": "A",
+     "t": "Instead, let's meet at the bike rental at Stanley Park at ten o'clock."
+    },
+    {
+     "v": "A",
+     "t": "It's ten dollars for three hours, so that's really cheap."
+    },
+    {
+     "v": "A",
+     "t": "Bring a jacket, it might rain in the afternoon. It's Vancouver, after all!"
+    },
+    {
+     "v": "A",
+     "t": "And don't forget your student card, you get a discount. Text me if you can't make it. Bye!"
+    }
+   ]
+  },
+  "eh-weather": {
+   "title": "Weather forecast for Scotland",
+   "context": "Context 1 · Radio",
+   "names": {
+    "A": "Presenter"
+   },
+   "lines": [
+    {
+     "v": "A",
+     "t": "And now the weather for Scotland."
+    },
+    {
+     "v": "A",
+     "t": "Tomorrow morning will start cold and frosty in the Highlands, with temperatures around minus two degrees."
+    },
+    {
+     "v": "A",
+     "t": "In Glasgow and Edinburgh it will be cloudy but dry."
+    },
+    {
+     "v": "A",
+     "t": "In the afternoon, rain will move in from the west, and the west coast can expect strong winds. Temperatures will reach eight degrees in the south."
+    },
+    {
+     "v": "A",
+     "t": "On Sunday it will be brighter everywhere, with sunshine and only a few showers."
+    }
+   ]
+  },
+  "eh-ranger": {
+   "title": "Interview with a park ranger",
+   "context": "Context 2 · Interview",
+   "names": {
+    "A": "Host",
+    "B": "Sam"
+   },
+   "lines": [
+    {
+     "v": "A",
+     "t": "Welcome back to Youth Talk. My guest today is Sam Fraser, a park ranger in Banff National Park. Sam, what does a typical day look like?"
+    },
+    {
+     "v": "B",
+     "t": "There isn't really a typical day! In summer I often start at six. I check the hiking trails, talk to visitors and make sure people keep their distance from wildlife."
+    },
+    {
+     "v": "A",
+     "t": "What's the biggest problem in the park?"
+    },
+    {
+     "v": "B",
+     "t": "Honestly? Visitors feeding animals. People think it's cute to give a bear or an elk some food. But animals that get used to human food become dangerous, and sometimes they have to be moved or even killed."
+    },
+    {
+     "v": "A",
+     "t": "How did you become a ranger?"
+    },
+    {
+     "v": "B",
+     "t": "I grew up in Calgary, about an hour and a half from Banff. My parents took me hiking every weekend. After school I studied environmental science for four years, and then I volunteered in the park for a summer before I got the job."
+    },
+    {
+     "v": "A",
+     "t": "Any advice for young people who want to do the same?"
+    },
+    {
+     "v": "B",
+     "t": "Get outside as much as you can, and volunteer. Experience counts as much as your grades."
+    }
+   ]
+  },
+  "eh-hostel": {
+   "title": "At a youth hostel in Edinburgh",
+   "context": "Context 2 · Dialogue",
+   "names": {
+    "A": "Receptionist",
+    "B": "Tom"
+   },
+   "lines": [
+    {
+     "v": "A",
+     "t": "Hi there, welcome to Castle View Hostel. How can I help?"
+    },
+    {
+     "v": "B",
+     "t": "Hi, I've got a booking for three nights. The name is Tom Becker."
+    },
+    {
+     "v": "A",
+     "t": "Let me see. Becker, yes, three nights in a six-bed room. That's twenty-two pounds a night, so sixty-six pounds altogether."
+    },
+    {
+     "v": "B",
+     "t": "Is breakfast included?"
+    },
+    {
+     "v": "A",
+     "t": "It is. Breakfast is served from seven till half past nine in the kitchen on the ground floor."
+    },
+    {
+     "v": "B",
+     "t": "Great. And is there somewhere I can leave my bag on the last day? My bus doesn't leave until the evening."
+    },
+    {
+     "v": "A",
+     "t": "No problem, we've got a luggage room. Just remember to check out by ten. Here's your key card. You're in room fourteen on the second floor."
+    },
+    {
+     "v": "B",
+     "t": "Thanks! Oh, one more thing. What's the best way to get to the castle?"
+    },
+    {
+     "v": "A",
+     "t": "It's just a ten-minute walk up the hill. You can't miss it."
+    }
+   ]
+  }
+ },
+ "tasks": [
+  {
+   "id": "eh01",
+   "lv": 1,
+   "type": "number",
+   "q": "Which platform does the train to Edinburgh leave from now?",
+   "answer": 9,
+   "explain": "Platform nine instead of platform four. Listen for words like “now” and “instead of”.",
+   "listen": "eh-station"
+  },
+  {
+   "id": "eh02",
+   "lv": 1,
+   "type": "number",
+   "q": "How many minutes late is the train?",
+   "answer": 20,
+   "explain": "“approximately twenty minutes late”",
+   "unit": "min",
+   "listen": "eh-station"
+  },
+  {
+   "id": "eh03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Why is the train late?",
+   "options": [
+    "a signal problem",
+    "bad weather",
+    "a missing driver",
+    "too many passengers"
+   ],
+   "answer": 0,
+   "explain": "“due to a signal problem near Peterborough”. “due to” = because of.",
+   "listen": "eh-station"
+  },
+  {
+   "id": "eh04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Passengers for which cities should also take this train?",
+   "options": [
+    "York and Newcastle",
+    "Leeds and York",
+    "Glasgow and Newcastle",
+    "Oxford and Bath"
+   ],
+   "answer": 0,
+   "explain": "Names of places are often asked. Write them down while listening.",
+   "listen": "eh-station"
+  },
+  {
+   "id": "eh05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Where do they meet?",
+   "options": [
+    "at the bike rental at Stanley Park",
+    "at the aquarium",
+    "at Mia's house",
+    "at the bus station"
+   ],
+   "answer": 0,
+   "explain": "The plan changed: not the aquarium, but the bike rental. Typical trap!",
+   "listen": "eh-voicemail"
+  },
+  {
+   "id": "eh06",
+   "lv": 1,
+   "type": "number",
+   "q": "What time do they meet? (hour)",
+   "answer": 10,
+   "explain": "“at ten o'clock”",
+   "unit": "Uhr",
+   "listen": "eh-voicemail"
+  },
+  {
+   "id": "eh07",
+   "lv": 2,
+   "type": "number",
+   "q": "How many dollars does the bike rental cost for three hours?",
+   "answer": 10,
+   "explain": "“ten dollars for three hours”",
+   "unit": "$",
+   "listen": "eh-voicemail"
+  },
+  {
+   "id": "eh08",
+   "lv": 2,
+   "type": "mc",
+   "q": "What should the listener bring?",
+   "options": [
+    "a jacket and a student card",
+    "a bike and a helmet",
+    "food and drinks",
+    "a camera"
+   ],
+   "answer": 0,
+   "explain": "Jacket because of the rain, student card for the discount.",
+   "listen": "eh-voicemail"
+  },
+  {
+   "id": "eh09",
+   "lv": 2,
+   "type": "number",
+   "q": "What temperature will it be in the Highlands tomorrow morning?",
+   "answer": -2,
+   "explain": "“around minus two degrees”. You can type −2.",
+   "unit": "°C",
+   "listen": "eh-weather"
+  },
+  {
+   "id": "eh10",
+   "lv": 1,
+   "type": "mc",
+   "q": "What will the weather be like in Glasgow and Edinburgh in the morning?",
+   "options": [
+    "cloudy but dry",
+    "sunny and warm",
+    "rainy and windy",
+    "snowy"
+   ],
+   "answer": 0,
+   "explain": "“cloudy but dry”",
+   "listen": "eh-weather"
+  },
+  {
+   "id": "eh11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Where will the rain come from?",
+   "options": [
+    "from the west",
+    "from the east",
+    "from the north",
+    "from England"
+   ],
+   "answer": 0,
+   "explain": "“rain will move in from the west”",
+   "listen": "eh-weather"
+  },
+  {
+   "id": "eh12",
+   "lv": 2,
+   "type": "tf",
+   "q": "Sunday will be worse than Saturday.",
+   "answer": false,
+   "reasons": [
+    "Sunday will be brighter, with sunshine and only a few showers.",
+    "On Sunday it will snow everywhere.",
+    "The forecast doesn't mention Sunday."
+   ],
+   "reason": 0,
+   "explain": "“brighter everywhere” means better weather.",
+   "listen": "eh-weather"
+  },
+  {
+   "id": "eh13",
+   "lv": 1,
+   "type": "mc",
+   "q": "What is Sam's job?",
+   "options": [
+    "park ranger",
+    "zoo keeper",
+    "radio host",
+    "mountain guide"
+   ],
+   "answer": 0,
+   "explain": "The host introduces Sam as a park ranger in Banff National Park.",
+   "listen": "eh-ranger"
+  },
+  {
+   "id": "eh14",
+   "lv": 1,
+   "type": "mc",
+   "q": "What is the biggest problem in the park, according to Sam?",
+   "options": [
+    "visitors feeding animals",
+    "forest fires",
+    "too few hiking trails",
+    "bad weather"
+   ],
+   "answer": 0,
+   "explain": "“Honestly? Visitors feeding animals.”",
+   "listen": "eh-ranger"
+  },
+  {
+   "id": "eh15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Why is feeding animals dangerous?",
+   "options": [
+    "Animals that get used to human food become dangerous.",
+    "The food is too expensive.",
+    "It is not allowed on the radio.",
+    "The animals get ill from cold food."
+   ],
+   "answer": 0,
+   "explain": "Sometimes the animals even have to be moved or killed.",
+   "listen": "eh-ranger"
+  },
+  {
+   "id": "eh16",
+   "lv": 2,
+   "type": "number",
+   "q": "For how many years did Sam study?",
+   "answer": 4,
+   "explain": "“I studied environmental science for four years”",
+   "unit": "Jahre",
+   "listen": "eh-ranger"
+  },
+  {
+   "id": "eh17",
+   "lv": 2,
+   "type": "mc",
+   "q": "What advice does Sam give?",
+   "options": [
+    "Get outside and volunteer.",
+    "Only focus on your grades.",
+    "Move to Calgary.",
+    "Never go hiking alone."
+   ],
+   "answer": 0,
+   "explain": "“Experience counts as much as your grades.”",
+   "listen": "eh-ranger"
+  },
+  {
+   "id": "eh18",
+   "lv": 2,
+   "type": "number",
+   "q": "How much does Tom pay altogether?",
+   "answer": 66,
+   "explain": "Three nights at twenty-two pounds: sixty-six pounds.",
+   "unit": "£",
+   "listen": "eh-hostel"
+  },
+  {
+   "id": "eh19",
+   "lv": 2,
+   "type": "mc",
+   "q": "When is breakfast served?",
+   "options": [
+    "from 7:00 to 9:30",
+    "from 6:00 to 9:00",
+    "from 7:30 to 10:00",
+    "Breakfast is not included."
+   ],
+   "answer": 0,
+   "explain": "“from seven till half past nine”. half past nine = 9:30.",
+   "listen": "eh-hostel"
+  },
+  {
+   "id": "eh20",
+   "lv": 1,
+   "type": "number",
+   "q": "What is Tom's room number?",
+   "answer": 14,
+   "explain": "“room fourteen on the second floor”. Careful: fourteen (14) vs. forty (40).",
+   "listen": "eh-hostel"
+  },
+  {
+   "id": "eh21",
+   "lv": 2,
+   "type": "mc",
+   "q": "Why does Tom ask about leaving his bag?",
+   "options": [
+    "His bus leaves in the evening.",
+    "His bag is too big for the room.",
+    "He wants to go shopping.",
+    "He has lost his key."
+   ],
+   "answer": 0,
+   "explain": "“My bus doesn't leave until the evening.”",
+   "listen": "eh-hostel"
+  },
+  {
+   "id": "eh22",
+   "lv": 1,
+   "type": "number",
+   "q": "How many minutes does it take to walk to the castle?",
+   "answer": 10,
+   "explain": "“just a ten-minute walk up the hill”",
+   "unit": "min",
+   "listen": "eh-hostel"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "topic": "de-gross",
+ "tasks": [
+  {"id": "dg01", "lv": 1, "type": "gap", "q": "Beim ___ musst du aufpassen.", "options": ["Laufen", "laufen"], "answer": 0, "explain": "Nominalisiertes Verb: „beim“ (bei dem) enthält einen Artikel. Darum groß."},
+  {"id": "dg02", "lv": 1, "type": "gap", "q": "Wir wollen morgen ___.", "options": ["Laufen", "laufen"], "answer": 1, "explain": "Hier ist „laufen“ ein Verb (was wollen wir tun?). Verben schreibt man klein."},
+  {"id": "dg03", "lv": 1, "type": "gap", "q": "Ich wünsche dir alles ___.", "options": ["Gute", "gute"], "answer": 0, "explain": "Nach „alles“, „etwas“, „nichts“, „viel“ wird ein Adjektiv zum Nomen und großgeschrieben."},
+  {"id": "dg04", "lv": 1, "type": "gap", "q": "Das ist das ___ Auto.", "options": ["Neue", "neue"], "answer": 1, "explain": "„neue“ beschreibt das Nomen „Auto“. Adjektive vor einem Nomen bleiben klein."},
+  {"id": "dg05", "lv": 1, "type": "gap", "q": "Er hat etwas ___ erlebt.", "options": ["Spannendes", "spannendes"], "answer": 0, "explain": "„etwas“ ist ein Signalwort: etwas Spannendes, etwas Neues, etwas Gutes."},
+  {"id": "dg06", "lv": 2, "type": "gap", "q": "Wir treffen uns heute ___.", "options": ["Abend", "abend"], "answer": 0, "explain": "Tageszeiten nach „heute“, „gestern“, „morgen“ schreibt man groß: heute Abend, gestern Mittag."},
+  {"id": "dg07", "lv": 2, "type": "gap", "q": "Wir treffen uns ___ um acht.", "options": ["Abends", "abends"], "answer": 1, "explain": "Zeitangaben mit -s am Ende sind Adverbien und werden kleingeschrieben: abends, montags, morgens."},
+  {"id": "dg08", "lv": 1, "type": "gap", "q": "Wir spielen immer ___ Fußball.", "options": ["Montags", "montags"], "answer": 1, "explain": "„montags“ heißt „jeden Montag“. Adverb mit -s, darum klein."},
+  {"id": "dg09", "lv": 1, "type": "error", "q": "Beim *schwimmen* habe ich viel Spaß.", "fix": "Schwimmen", "explain": "„beim“ ist ein Signal für ein Nomen. Das Verb wird nominalisiert und großgeschrieben."},
+  {"id": "dg10", "lv": 1, "type": "error", "q": "Sie liest *Gerne* Krimis.", "fix": "gerne", "explain": "„gerne“ sagt, wie sie liest. Es ist ein Adverb und bleibt klein."},
+  {"id": "dg11", "lv": 2, "type": "error", "q": "Ich habe nichts *neues* gehört.", "fix": "Neues", "explain": "Nach „nichts“ wird das Adjektiv zum Nomen: nichts Neues."},
+  {"id": "dg12", "lv": 2, "type": "error", "q": "Wir sprechen zu Hause *deutsch*.", "fix": "Deutsch", "explain": "Die Sprache als Nomen schreibt man groß: Deutsch sprechen, auf Deutsch."},
+  {"id": "dg13", "lv": 2, "type": "gap", "q": "Sie kam als ___ ins Ziel.", "options": ["Erste", "erste"], "answer": 0, "explain": "Ordnungszahlen werden zum Nomen, wenn sie für eine Person stehen: als Erste, der Zweite."},
+  {"id": "dg14", "lv": 1, "type": "mc", "q": "Welches Signal zeigt oft ein Nomen an?", "options": ["ein Artikel davor (der, die, das, ein, beim, zum)", "ein Komma davor", "ein Verb danach", "ein Punkt danach"], "answer": 0, "explain": "Artikel, versteckte Artikel (beim, zum, im) und Wörter wie „etwas“ oder „viel“ sind Signale für Großschreibung."},
+  {"id": "dg15", "lv": 3, "type": "gap", "q": "Mir ist ___ und bange.", "options": ["Angst", "angst"], "answer": 1, "explain": "In der festen Verbindung mit „sein“ oder „werden“ ist „angst“ kein Nomen: mir ist angst. Aber: Ich habe Angst."},
+  {"id": "dg16", "lv": 3, "type": "gap", "q": "Das ist im ___ richtig.", "options": ["Allgemeinen", "allgemeinen"], "answer": 0, "explain": "„im“ = in dem. Der versteckte Artikel macht das Adjektiv zum Nomen: im Allgemeinen, im Großen und Ganzen."},
+  {"id": "dg17", "lv": 2, "type": "gap", "q": "Er macht immer ___ falsch.", "options": ["Alles", "alles"], "answer": 1, "explain": "„alles“ ist ein Pronomen und wird kleingeschrieben."},
+  {"id": "dg18", "lv": 2, "type": "error", "q": "Ich freue mich auf das *treffen* mit dir.", "fix": "Treffen", "explain": "„das Treffen“: Der Artikel zeigt, dass das Verb hier ein Nomen ist."},
+  {"id": "dg19", "lv": 2, "type": "tf", "q": "In „Er ist der Beste der Klasse“ wird „Beste“ großgeschrieben.", "answer": true, "reasons": ["Es ist ein nominalisiertes Adjektiv mit Artikel.", "Alle Wörter nach „der“ werden großgeschrieben.", "Adjektive schreibt man immer groß."], "reason": 0, "explain": "„der Beste“ steht für eine Person. Achtung: „am besten“ (Wie?) bleibt klein."},
+  {"id": "dg20", "lv": 3, "type": "gap", "q": "Wir haben alles bis ins ___ geplant.", "options": ["Kleinste", "kleinste"], "answer": 0, "explain": "„ins“ = in das. Mit Artikel wird das Adjektiv zum Nomen: bis ins Kleinste."},
+  {"id": "dg21", "lv": 3, "type": "gap", "q": "Diese Aufgabe gefällt mir am ___.", "options": ["Besten", "besten"], "answer": 1, "explain": "„am besten“ ist die Steigerung (Wie gefällt sie mir?). Darum klein, obwohl „am“ davorsteht."},
+  {"id": "dg22", "lv": 2, "type": "gap", "q": "Viel ___ gibt es heute nicht zu berichten.", "options": ["Wichtiges", "wichtiges"], "answer": 0, "explain": "„viel“ ist ein Signalwort: viel Wichtiges, wenig Neues."}
+ ]
+}

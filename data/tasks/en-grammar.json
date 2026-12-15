@@ -1,0 +1,28 @@
+{
+ "topic": "en-grammar",
+ "tasks": [
+  {"id": "eg01", "lv": 1, "type": "gap", "q": "I ___ to London last summer.", "options": ["went", "have gone", "go", "was going"], "answer": 0, "explain": "Simple past bei abgeschlossener Zeit in der Vergangenheit (last summer, yesterday, ago)."},
+  {"id": "eg02", "lv": 1, "type": "gap", "q": "I have never ___ sushi.", "options": ["eaten", "ate", "eat", "eating"], "answer": 0, "explain": "Present perfect: have + past participle (eat – ate – eaten)."},
+  {"id": "eg03", "lv": 1, "type": "gap", "q": "Look! It ___.", "options": ["is raining", "rains", "rained", "has rain"], "answer": 0, "explain": "Present progressive für etwas, das gerade passiert. Signalwörter: Look!, now, at the moment."},
+  {"id": "eg04", "lv": 2, "type": "gap", "q": "She ___ in Leeds since 2020.", "options": ["has lived", "lives", "lived", "is live"], "answer": 0, "explain": "since/for + bis heute: present perfect. Nicht wie im Deutschen das Präsens."},
+  {"id": "eg05", "lv": 1, "type": "gap", "q": "If it rains tomorrow, we ___ at home.", "options": ["will stay", "would stay", "stayed", "stays"], "answer": 0, "explain": "if-Satz Typ 1: if + simple present, Hauptsatz mit will."},
+  {"id": "eg06", "lv": 2, "type": "gap", "q": "If I ___ rich, I would travel the world.", "options": ["were", "am", "will be", "have been"], "answer": 0, "explain": "if-Satz Typ 2 (nicht wirklich): if + simple past, Hauptsatz mit would. Bei „be“ oft „were“ für alle Personen."},
+  {"id": "eg07", "lv": 2, "type": "gap", "q": "Tower Bridge ___ in 1894.", "options": ["was built", "built", "has built", "is build"], "answer": 0, "explain": "Passiv im simple past: was/were + past participle."},
+  {"id": "eg08", "lv": 1, "type": "gap", "q": "English ___ in many countries.", "options": ["is spoken", "speaks", "is speaking", "spoke"], "answer": 0, "explain": "Passiv im simple present: is/are + past participle (speak – spoke – spoken)."},
+  {"id": "eg09", "lv": 2, "type": "mc", "q": "Tom said: “I am tired.” Which is the correct reported speech?", "options": ["Tom said that he was tired.", "Tom said that I am tired.", "Tom said that he is tired yesterday.", "Tom said he will be tired."], "answer": 0, "explain": "Reported speech: Pronomen anpassen (I → he) und eine Zeit zurück (am → was)."},
+  {"id": "eg10", "lv": 3, "type": "gap", "q": "She asked me where I ___.", "options": ["lived", "do live", "did I live", "live I"], "answer": 0, "explain": "Indirekte Frage: Wortstellung wie im Aussagesatz, kein do/did, Zeit zurückverschieben."},
+  {"id": "eg11", "lv": 1, "type": "gap", "q": "This is the girl ___ won the prize.", "options": ["who", "which", "whose", "where"], "answer": 0, "explain": "who für Personen, which für Dinge, where für Orte, whose für Besitz."},
+  {"id": "eg12", "lv": 2, "type": "gap", "q": "That's the café ___ we first met.", "options": ["where", "who", "which", "whose"], "answer": 0, "explain": "Ort + Relativsatz: where."},
+  {"id": "eg13", "lv": 1, "type": "gap", "q": "He drives very ___.", "options": ["carefully", "careful", "care", "more careful"], "answer": 0, "explain": "Wie fährt er? Adverb mit -ly. Das Adjektiv careful beschreibt ein Nomen (a careful driver)."},
+  {"id": "eg14", "lv": 1, "type": "gap", "q": "London is ___ than Brighton.", "options": ["bigger", "more big", "biggest", "the bigger"], "answer": 0, "explain": "Kurze Adjektive: -er/-est (big – bigger – biggest, mit doppeltem g)."},
+  {"id": "eg15", "lv": 1, "type": "gap", "q": "This is the ___ day of my life.", "options": ["best", "better", "goodest", "most good"], "answer": 0, "explain": "Unregelmäßig: good – better – best."},
+  {"id": "eg16", "lv": 2, "type": "gap", "q": "I'm looking forward to ___ you.", "options": ["seeing", "see", "saw", "have seen"], "answer": 0, "explain": "Nach „look forward to“ folgt die -ing-Form. Wichtig für E-Mails und Briefe."},
+  {"id": "eg17", "lv": 2, "type": "gap", "q": "We ___ watching TV when the lights went out.", "options": ["were", "was", "are", "have been"], "answer": 0, "explain": "Past progressive (were watching) für eine laufende Handlung, die von einer neuen (went out) unterbrochen wird."},
+  {"id": "eg18", "lv": 1, "type": "gap", "q": "You ___ wear a helmet. It's the law.", "options": ["must", "mustn't", "needn't", "may"], "answer": 0, "explain": "must = müssen (Pflicht). mustn't = nicht dürfen."},
+  {"id": "eg19", "lv": 3, "type": "gap", "q": "You ___ shout. I can hear you.", "options": ["don't have to", "must", "have to", "mustn't to"], "answer": 0, "explain": "don't have to / needn't = nicht müssen. Falle: mustn't heißt „nicht dürfen“."},
+  {"id": "eg20", "lv": 1, "type": "error", "q": "She *don't* like coffee.", "fix": "doesn't", "explain": "he, she, it: does / doesn't."},
+  {"id": "eg21", "lv": 2, "type": "error", "q": "I *have* seen him yesterday.", "fix": "saw", "explain": "Mit yesterday (abgeschlossene Zeit) steht das simple past: I saw him yesterday."},
+  {"id": "eg22", "lv": 3, "type": "error", "q": "There are *less* people here than last year.", "fix": "fewer", "explain": "Zählbares (people) → fewer. Unzählbares (water, time) → less."},
+  {"id": "eg23", "lv": 1, "type": "mc", "q": "Which signal words go with the simple past?", "options": ["yesterday, last week, ago", "since, for, already", "now, at the moment", "usually, always, often"], "answer": 0, "explain": "since/for/already → present perfect, now → present progressive, usually → simple present."}
+ ]
+}

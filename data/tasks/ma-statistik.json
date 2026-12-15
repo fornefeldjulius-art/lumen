@@ -1,0 +1,204 @@
+{
+ "topic": "ma-statistik",
+ "tasks": [
+  {
+   "id": "ms01",
+   "lv": 1,
+   "type": "number",
+   "q": "Berechne den Mittelwert: 3, 5, 7, 7, 8",
+   "answer": 6.0,
+   "explain": "Summe 30 geteilt durch 5 Werte = 6.",
+   "tol": 0.01
+  },
+  {
+   "id": "ms02",
+   "lv": 2,
+   "type": "number",
+   "q": "Berechne den Mittelwert: 12, 15, 9, 14, 10, 18",
+   "answer": 13.0,
+   "explain": "Summe 78 geteilt durch 6 Werte = 13.",
+   "tol": 0.01
+  },
+  {
+   "id": "ms03",
+   "lv": 2,
+   "type": "number",
+   "q": "Berechne den Mittelwert: 2, 4, 4, 5, 9, 12, 13",
+   "answer": 7.0,
+   "explain": "Summe 49 geteilt durch 7 Werte = 7.",
+   "tol": 0.01
+  },
+  {
+   "id": "ms04",
+   "lv": 2,
+   "type": "number",
+   "q": "Bestimme den Median (Zentralwert): 4, 9, 2, 7, 5",
+   "answer": 5,
+   "explain": "Sortiert: 2, 4, 5, 7, 9. Der mittlere Wert ist 5."
+  },
+  {
+   "id": "ms05",
+   "lv": 2,
+   "type": "number",
+   "q": "Bestimme den Median (Zentralwert): 10, 3, 8, 6, 1, 12",
+   "answer": 7.0,
+   "explain": "Sortiert: 1, 3, 6, 8, 10, 12. Gerade Anzahl: Mittelwert der beiden mittleren Werte = 7."
+  },
+  {
+   "id": "ms06",
+   "lv": 1,
+   "type": "number",
+   "q": "Bestimme die Spannweite: 14, 22, 9, 31, 17",
+   "answer": 22,
+   "explain": "Größter Wert minus kleinster Wert: 31 − 9 = 22."
+  },
+  {
+   "id": "ms07",
+   "lv": 1,
+   "type": "number",
+   "q": "Welcher Wert ist der Modalwert (kommt am häufigsten vor)? 3, 5, 5, 6, 8, 5, 3",
+   "answer": 5,
+   "explain": "Die 5 kommt dreimal vor."
+  },
+  {
+   "id": "ms08",
+   "lv": 2,
+   "type": "number",
+   "q": "Noten einer Klassenarbeit: 1 × Note 1, 4 × Note 2, 8 × Note 3, 5 × Note 4, 2 × Note 5. Wie viele haben mitgeschrieben?",
+   "answer": 20,
+   "explain": "1 + 4 + 8 + 5 + 2 = 20."
+  },
+  {
+   "id": "ms09",
+   "lv": 2,
+   "type": "number",
+   "q": "Gleiche Arbeit: Wie hoch ist der Notendurchschnitt?",
+   "answer": 3.15,
+   "explain": "(1·1 + 4·2 + 8·3 + 5·4 + 2·5) : 20 = 63 : 20 = 3,15.",
+   "tol": 0.01
+  },
+  {
+   "id": "ms10",
+   "lv": 2,
+   "type": "number",
+   "q": "Gleiche Arbeit: Wie viel Prozent haben eine 3?",
+   "answer": 40,
+   "explain": "8 von 20 = 0,4 = 40 %.",
+   "unit": "%"
+  },
+  {
+   "id": "ms11",
+   "lv": 3,
+   "type": "number",
+   "q": "In einem Kreisdiagramm entsprechen 25 % einem Winkel von wie viel Grad?",
+   "answer": 90,
+   "explain": "25 % von 360° = 90°.",
+   "unit": "°"
+  },
+  {
+   "id": "ms12",
+   "lv": 3,
+   "type": "number",
+   "q": "45 von 180 Befragten fahren mit dem Rad. Wie groß ist der Winkel im Kreisdiagramm?",
+   "answer": 90,
+   "explain": "45 : 180 = 25 %, 25 % von 360° = 90°.",
+   "unit": "°"
+  },
+  {
+   "id": "ms13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Balkendiagramm beginnt auf der y-Achse bei 90 statt bei 0. Was ist das Problem?",
+   "options": [
+    "Kleine Unterschiede wirken viel größer.",
+    "Die Werte sind falsch.",
+    "Man kann keine Balken zeichnen.",
+    "Es gibt kein Problem."
+   ],
+   "answer": 0,
+   "explain": "Abgeschnittene Achsen übertreiben Unterschiede. Achte in der Prüfung auf solche Darstellungstricks."
+  },
+  {
+   "id": "ms14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Diagramm passt am besten, um Anteile an einem Ganzen zu zeigen?",
+   "options": [
+    "Kreisdiagramm",
+    "Liniendiagramm",
+    "Boxplot",
+    "Streudiagramm"
+   ],
+   "answer": 0,
+   "explain": "Anteile (zusammen 100 %) zeigt man im Kreis- oder Streifendiagramm."
+  },
+  {
+   "id": "ms15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Diagramm zeigt am besten eine Entwicklung über die Zeit?",
+   "options": [
+    "Liniendiagramm",
+    "Kreisdiagramm",
+    "Tabelle ohne Zeitangaben",
+    "Piktogramm ohne Achsen"
+   ],
+   "answer": 0,
+   "explain": "Zeitverläufe: Liniendiagramm mit der Zeit auf der x-Achse."
+  },
+  {
+   "id": "ms16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was zeigt die Box in einem Boxplot?",
+   "options": [
+    "die mittleren 50 % der Werte",
+    "alle Werte",
+    "nur den Mittelwert",
+    "die häufigsten Werte"
+   ],
+   "answer": 0,
+   "explain": "Die Box reicht vom unteren bis zum oberen Quartil, der Strich in der Box ist der Median."
+  },
+  {
+   "id": "ms17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Die Werte 2, 3, 3, 4, 100. Welcher Mittelwert beschreibt die Daten besser?",
+   "options": [
+    "der Median, weil der Ausreißer 100 ihn kaum beeinflusst",
+    "das arithmetische Mittel, weil es alle Werte nutzt",
+    "beide sind gleich",
+    "keiner von beiden"
+   ],
+   "answer": 0,
+   "explain": "Das arithmetische Mittel wäre 22,4, der Median 3. Bei Ausreißern ist der Median aussagekräftiger."
+  },
+  {
+   "id": "ms18",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Spieler hat in 4 Spielen im Mittel 15 Punkte. Wie viele Punkte braucht er im 5. Spiel für einen Mittelwert von 16?",
+   "answer": 20,
+   "explain": "Nötig sind 5 · 16 = 80 Punkte, er hat 4 · 15 = 60. Also 20."
+  },
+  {
+   "id": "ms19",
+   "lv": 2,
+   "type": "number",
+   "q": "Umsatz 2023: 400.000 €, 2024: 460.000 €. Um wie viel Prozent ist er gestiegen?",
+   "answer": 15,
+   "explain": "60.000 : 400.000 = 0,15 = 15 %.",
+   "unit": "%"
+  },
+  {
+   "id": "ms20",
+   "lv": 1,
+   "type": "number",
+   "q": "Bestimme die Spannweite: 2,5 · 4,1 · 3,8 · 1,9 · 5,0",
+   "answer": 3.1,
+   "explain": "5,0 − 1,9 = 3,1.",
+   "tol": 0.01
+  }
+ ]
+}

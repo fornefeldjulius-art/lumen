@@ -1,0 +1,222 @@
+{
+ "topic": "ma-terme",
+ "tasks": [
+  {
+   "id": "mt01",
+   "lv": 1,
+   "type": "number",
+   "q": "Löse: x + 7 = 19. x = ?",
+   "answer": 12,
+   "explain": "Auf beiden Seiten −7: x = 12."
+  },
+  {
+   "id": "mt02",
+   "lv": 1,
+   "type": "number",
+   "q": "Löse: 3x = 27. x = ?",
+   "answer": 9,
+   "explain": "Auf beiden Seiten : 3: x = 9."
+  },
+  {
+   "id": "mt03",
+   "lv": 1,
+   "type": "number",
+   "q": "Löse: x − 4 = 11. x = ?",
+   "answer": 15,
+   "explain": "Auf beiden Seiten +4: x = 15."
+  },
+  {
+   "id": "mt04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Fasse zusammen: 3a + 5a − 2a",
+   "options": [
+    "6a",
+    "10a",
+    "6",
+    "8a − 2"
+   ],
+   "answer": 0,
+   "explain": "Gleiche Variablen zusammenzählen: 3 + 5 − 2 = 6, also 6a."
+  },
+  {
+   "id": "mt05",
+   "lv": 1,
+   "type": "number",
+   "q": "Setze x = 4 ein: 2x + 3",
+   "answer": 11,
+   "explain": "2 · 4 + 3 = 8 + 3 = 11."
+  },
+  {
+   "id": "mt06",
+   "lv": 2,
+   "type": "number",
+   "q": "Löse: 3x + 5 = 20. x = ?",
+   "answer": 5,
+   "explain": "−5: 3x = 15. :3: x = 5."
+  },
+  {
+   "id": "mt07",
+   "lv": 2,
+   "type": "number",
+   "q": "Löse: 2(x − 3) = 10. x = ?",
+   "answer": 8,
+   "explain": "Klammer auflösen: 2x − 6 = 10. +6: 2x = 16. :2: x = 8."
+  },
+  {
+   "id": "mt08",
+   "lv": 2,
+   "type": "number",
+   "q": "Löse: 5x − 4 = 2x + 11. x = ?",
+   "answer": 5,
+   "explain": "−2x: 3x − 4 = 11. +4: 3x = 15. :3: x = 5."
+  },
+  {
+   "id": "mt09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Multipliziere aus: 4(2y − 3)",
+   "options": [
+    "8y − 12",
+    "8y − 3",
+    "6y − 12",
+    "8y + 12"
+   ],
+   "answer": 0,
+   "explain": "Jeden Summanden mal 4: 4 · 2y = 8y und 4 · (−3) = −12."
+  },
+  {
+   "id": "mt10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Fasse zusammen: 2x + 3y − x + 4y",
+   "options": [
+    "x + 7y",
+    "3x + 7y",
+    "8xy",
+    "x + y"
+   ],
+   "answer": 0,
+   "explain": "x-Terme: 2x − x = x. y-Terme: 3y + 4y = 7y."
+  },
+  {
+   "id": "mt11",
+   "lv": 2,
+   "type": "number",
+   "q": "Löse: x/4 = 6. x = ?",
+   "answer": 24,
+   "explain": "Auf beiden Seiten · 4: x = 24."
+  },
+  {
+   "id": "mt12",
+   "lv": 2,
+   "type": "number",
+   "q": "Setze a = −3 ein: a² − 2a",
+   "answer": 15,
+   "explain": "(−3)² = 9 und −2 · (−3) = +6. 9 + 6 = 15."
+  },
+  {
+   "id": "mt13",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Schritte zum Lösen von 4x − 7 = 13 in die richtige Reihenfolge.",
+   "items": [
+    "4x − 7 = 13",
+    "4x = 20   | +7",
+    "x = 5   | :4",
+    "Probe: 4 · 5 − 7 = 13"
+   ],
+   "explain": "Erst die Zahl ohne x auf die andere Seite bringen, dann durch den Faktor vor x teilen, zum Schluss die Probe."
+  },
+  {
+   "id": "mt14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Term ist (x + 3)²?",
+   "options": [
+    "x² + 6x + 9",
+    "x² + 9",
+    "x² + 3x + 9",
+    "2x + 6"
+   ],
+   "answer": 0,
+   "explain": "1. binomische Formel: (a + b)² = a² + 2ab + b². Hier: x² + 2 · 3 · x + 9."
+  },
+  {
+   "id": "mt15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Term ist (a − 5)(a + 5)?",
+   "options": [
+    "a² − 25",
+    "a² + 25",
+    "a² − 10a − 25",
+    "a² − 10"
+   ],
+   "answer": 0,
+   "explain": "3. binomische Formel: (a − b)(a + b) = a² − b²."
+  },
+  {
+   "id": "mt16",
+   "lv": 3,
+   "type": "number",
+   "q": "Löse: 3(2x + 1) − 4x = 15. x = ?",
+   "answer": 6,
+   "explain": "6x + 3 − 4x = 15 → 2x + 3 = 15 → 2x = 12 → x = 6."
+  },
+  {
+   "id": "mt17",
+   "lv": 3,
+   "type": "number",
+   "q": "Löse: (x + 2)/3 = x − 4. x = ?",
+   "answer": 7,
+   "explain": "Mal 3: x + 2 = 3x − 12. −x und +12: 14 = 2x. x = 7."
+  },
+  {
+   "id": "mt18",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Rechteck ist 3 cm länger als breit. Der Umfang ist 26 cm. Wie breit ist es (in cm)?",
+   "answer": 5,
+   "explain": "Breite b, Länge b + 3. Umfang 2b + 2(b + 3) = 4b + 6 = 26 → 4b = 20 → b = 5."
+  },
+  {
+   "id": "mt19",
+   "lv": 3,
+   "type": "number",
+   "q": "Lineares Gleichungssystem: x + y = 10 und x − y = 4. Wie groß ist x?",
+   "answer": 7,
+   "explain": "Gleichungen addieren: 2x = 14, also x = 7 (und y = 3)."
+  },
+  {
+   "id": "mt20",
+   "lv": 3,
+   "type": "number",
+   "q": "Lineares Gleichungssystem: 2x + y = 11 und y = x + 2. Wie groß ist y?",
+   "answer": 5,
+   "explain": "Einsetzen: 2x + x + 2 = 11 → 3x = 9 → x = 3, y = 3 + 2 = 5."
+  },
+  {
+   "id": "mt21",
+   "lv": 2,
+   "type": "tf",
+   "q": "„x = 4 ist eine Lösung von 2x + 1 = 9.“",
+   "answer": true,
+   "reasons": [
+    "2 · 4 + 1 = 9, die Probe geht auf.",
+    "2 · 4 + 1 = 10, die Probe geht nicht auf.",
+    "Eine Gleichung hat immer zwei Lösungen."
+   ],
+   "reason": 0,
+   "explain": "Einsetzen ist die schnellste Kontrolle: 8 + 1 = 9."
+  },
+  {
+   "id": "mt22",
+   "lv": 1,
+   "type": "number",
+   "q": "Löse: x : 5 = 9. x = ?",
+   "answer": 45,
+   "explain": "Auf beiden Seiten · 5: x = 45."
+  }
+ ]
+}

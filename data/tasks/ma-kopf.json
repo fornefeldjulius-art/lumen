@@ -1,0 +1,239 @@
+{
+ "topic": "ma-kopf",
+ "tasks": [
+  {
+   "id": "mk01",
+   "lv": 1,
+   "type": "number",
+   "q": "47 + 38",
+   "answer": 85,
+   "explain": "47 + 30 = 77, dann + 8 = 85. Erst die Zehner, dann die Einer.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk02",
+   "lv": 1,
+   "type": "number",
+   "q": "92 − 57",
+   "answer": 35,
+   "explain": "92 − 50 = 42, dann − 7 = 35.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk03",
+   "lv": 1,
+   "type": "number",
+   "q": "8 · 7",
+   "answer": 56,
+   "explain": "8 · 7 = 56. Merkhilfe: 5, 6, 7, 8 → 56 = 7 · 8.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk04",
+   "lv": 1,
+   "type": "number",
+   "q": "63 : 9",
+   "answer": 7,
+   "explain": "9 · 7 = 63, also 63 : 9 = 7.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk05",
+   "lv": 1,
+   "type": "number",
+   "q": "125 + 275",
+   "answer": 400,
+   "explain": "125 + 275: 100 + 200 = 300 und 25 + 75 = 100, zusammen 400.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk06",
+   "lv": 1,
+   "type": "number",
+   "q": "6 · 15",
+   "answer": 90,
+   "explain": "6 · 15 = 6 · 10 + 6 · 5 = 60 + 30 = 90.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk07",
+   "lv": 1,
+   "type": "number",
+   "q": "1000 − 365",
+   "answer": 635,
+   "explain": "1000 − 300 = 700, 700 − 65 = 635.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk08",
+   "lv": 1,
+   "type": "number",
+   "q": "Die Hälfte von 86",
+   "answer": 43,
+   "explain": "80 : 2 = 40 und 6 : 2 = 3, zusammen 43.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk09",
+   "lv": 2,
+   "type": "number",
+   "q": "23 · 7",
+   "answer": 161,
+   "explain": "20 · 7 = 140 und 3 · 7 = 21, zusammen 161.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk10",
+   "lv": 2,
+   "type": "number",
+   "q": "144 : 12",
+   "answer": 12,
+   "explain": "12 · 12 = 144.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk11",
+   "lv": 2,
+   "type": "number",
+   "q": "0,5 · 18",
+   "answer": 9,
+   "explain": "0,5 ist die Hälfte. Die Hälfte von 18 ist 9.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk12",
+   "lv": 2,
+   "type": "number",
+   "q": "3,6 + 4,7",
+   "answer": 8.3,
+   "explain": "3,6 + 4 = 7,6, dann + 0,7 = 8,3.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk13",
+   "lv": 2,
+   "type": "number",
+   "q": "19 · 6",
+   "answer": 114,
+   "explain": "20 · 6 = 120, minus 1 · 6 = 114. Trick: auf einen runden Wert ergänzen.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk14",
+   "lv": 2,
+   "type": "number",
+   "q": "¾ von 60",
+   "answer": 45,
+   "explain": "60 : 4 = 15, mal 3 = 45.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk15",
+   "lv": 2,
+   "type": "number",
+   "q": "2,5 · 8",
+   "answer": 20,
+   "explain": "2 · 8 = 16 und 0,5 · 8 = 4, zusammen 20.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk16",
+   "lv": 2,
+   "type": "number",
+   "q": "540 : 6",
+   "answer": 90,
+   "explain": "54 : 6 = 9, also 540 : 6 = 90.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk17",
+   "lv": 2,
+   "type": "number",
+   "q": "15²",
+   "answer": 225,
+   "explain": "Zahlen mit 5 am Ende: 1 · 2 = 2, dahinter 25. Also 225.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk18",
+   "lv": 3,
+   "type": "number",
+   "q": "25 · 16",
+   "answer": 400,
+   "explain": "25 · 4 = 100, und 16 = 4 · 4. Also 100 · 4 = 400.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk19",
+   "lv": 3,
+   "type": "number",
+   "q": "4,8 : 0,6",
+   "answer": 8,
+   "explain": "Beide Zahlen mal 10: 48 : 6 = 8.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk20",
+   "lv": 3,
+   "type": "number",
+   "q": "99 · 34",
+   "answer": 3366,
+   "explain": "100 · 34 = 3400, minus 34 = 3366.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk21",
+   "lv": 3,
+   "type": "number",
+   "q": "0,2 · 0,3",
+   "answer": 0.06,
+   "explain": "2 · 3 = 6. Zwei Nachkommastellen insgesamt, also 0,06.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk22",
+   "lv": 3,
+   "type": "number",
+   "q": "⅔ von 1,5",
+   "answer": 1,
+   "explain": "1,5 : 3 = 0,5, mal 2 = 1.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk23",
+   "lv": 3,
+   "type": "number",
+   "q": "7,2 : 0,08",
+   "answer": 90,
+   "explain": "Beide Zahlen mal 100: 720 : 8 = 90.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk24",
+   "lv": 3,
+   "type": "number",
+   "q": "35²",
+   "answer": 1225,
+   "explain": "3 · 4 = 12, dahinter 25. Also 1225.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk25",
+   "lv": 3,
+   "type": "number",
+   "q": "−8 − (−13)",
+   "answer": 5,
+   "explain": "Minus minus wird plus: −8 + 13 = 5.",
+   "hint": "Ohne Taschenrechner."
+  },
+  {
+   "id": "mk26",
+   "lv": 3,
+   "type": "number",
+   "q": "(−6) · (−7) − 50",
+   "answer": -8,
+   "explain": "(−6) · (−7) = 42, weil minus mal minus plus ergibt. 42 − 50 = −8.",
+   "hint": "Ohne Taschenrechner."
+  }
+ ]
+}
