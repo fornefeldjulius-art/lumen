@@ -6,7 +6,6 @@ export const INTERVALS = [1, 3, 7, 14, 30];      // Tage
 export const LEVEL_D = { 1: 900, 2: 1100, 3: 1300 }; // Schwierigkeit der Stufen als Wert
 const START_R = 850;
 const UNLOCK_AT = 0.4;   // so hell müssen die Grundlagen leuchten
-const ROUND = { due: 6, weak: 6, fresh: 2, memory: 1 }; // 15 Aufgaben: 40 % / 40 % / 20 %
 
 const S = () => store.state;
 
@@ -158,30 +157,128 @@ function prio(topicId) {
   return (content.bySubject[t.subject] || {}).priority || 1;
 }
 
-function normalPool() {
-  return content.topics.filter(t => isUnlocked(t.id) && !t.special && (content.taskList[t.id] || []).length);
+// ---------- Profil: Relevanz eines Themas ----------
+// 1 = normal, kleiner = außerhalb von Klasse/Schulform/Fächern, größer = angekreuzte Schwierigkeit.
+export function topicFach(t) { return t.fach || (['de', 'ma', 'en'].includes(t.subject) ? t.subject : null); }
+export function topicRelevant(id) {
+  const t = content.byTopic[id];
+  if (!t) return 0;
+  const p = S().profile;
+  if (!p || t.own) return t.own ? 1.2 : 1;
+  let w = 1;
+  const fach = topicFach(t);
+  if (fach && !p.subjects.includes(fach)) w *= 0.15;
+  if (t.grades) { if (p.grade < t.grades[0]) w *= 0.25; else if (p.grade > t.grades[1]) w *= 0.6; }
+  if (t.schools && !t.schools.includes('all') && !t.schools.includes(p.school)) w *= 0.4;
+  const diffs = (p.difficulties || {})[fach] || [];
+  if (t.skills && t.skills.some(k => diffs.includes(k))) w *= 2;
+  return w;
+}
+export function inFocus(id) { return topicRelevant(id) >= 0.5; }
+
+// Prüfungen in den nächsten 14 Tagen ziehen ihre Themen nach vorne
+export function examBoost(id, today = dayNum()) {
+  const t = content.byTopic[id];
+  let b = 1;
+  for (const e of S().exams || []) {
+    if (!e.date) continue;
+    const d = Math.floor(Date.parse(e.date + 'T00:00:00Z') / 86400000) - today;
+    if (d < 0 || d > 14) continue;
+    if (e.topics.length ? e.topics.includes(id) : (t && (topicFach(t) === e.subject || t.subject === e.subject))) b = Math.max(b, 4);
+  }
+  return b;
 }
 
-export function buildRound() {
+function normalPool() {
+  return content.topics.filter(t => isUnlocked(t.id) && !t.special && (content.taskList[t.id] || []).length && topicRelevant(t.id) > 0.1);
+}
+
+// geschätzte Dauer einer Aufgabe in Sekunden
+const DUR = { mc: 30, gap: 30, tf: 40, error: 30, number: 45, match: 60, order: 60, short: 90, digits: 45, pattern: 40, write: 360, sequence: 45, pairs: 90, chain: 40, memo: 60 };
+export function estimate(task, firstOfText = false) {
+  let s = DUR[task.type] || 40;
+  if (task.text) s += firstOfText ? 150 : 15;
+  if (task.listen) s += 40;
+  return s;
+}
+
+// Tiefen-Aufgabe des Tages: abwechselnd Lesetext mit Fragen oder kleine Schreibaufgabe
+function deepItems(today, used, maxSecs) {
+  const relevantTopics = content.topics.filter(t => isUnlocked(t.id) && topicRelevant(t.id) >= 0.5);
+  const reading = () => {
+    const byText = {};
+    for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text) (byText[task.text] = byText[task.text] || []).push(task);
+    const texts = Object.entries(byText);
+    if (!texts.length) return null;
+    // am längsten nicht gelesener Text, Deutsch bevorzugt
+    texts.sort(([, a], [, b]) => score(a) - score(b));
+    function score(tasks) {
+      const last = Math.max(-1, ...tasks.map(x => (S().tasks[x.id] || {}).last ?? -1));
+      const due = tasks.filter(x => (S().tasks[x.id] || { due: Infinity }).due <= today).length;
+      return last - due * 5 - (prio(tasks[0].topic) > 1 ? 2 : 0) + Math.random();
+    }
+    const [, tasks] = texts[0];
+    let secs = 0; const out = [];
+    for (const task of tasks) { const e = estimate(task, !out.length); if (secs + e > maxSecs && out.length >= 2) break; out.push(task); secs += e; }
+    return { tasks: out, secs, kind: 'read' };
+  };
+  const writing = () => {
+    const cands = relevantTopics.flatMap(t => content.taskList[t.id].filter(x => x.type === 'write'));
+    if (!cands.length) return null;
+    cands.sort((a, b) => ((S().tasks[a.id] || {}).last ?? -1) - ((S().tasks[b.id] || {}).last ?? -1) + (Math.random() - 0.5));
+    const lvT = targetLevel(cands[0].topic);
+    const task = cands.slice(0, 6).sort((a, b) => Math.abs(a.lv - lvT) - Math.abs(b.lv - lvT))[0];
+    return { tasks: [task], secs: estimate(task), kind: 'write' };
+  };
+  const first = today % 2 === 0 ? reading : writing, second = first === reading ? writing : reading;
+  const d = first() || second();
+  if (!d) return null;
+  d.tasks.forEach(t => used.add(t.id));
+  return d;
+}
+
+// Tagesrunde nach Zeit (Standard 20 Minuten): 40 % fällig, 40 % Schwachstellen, 20 % neu,
+// dazu ein Gedächtnisspiel und jeden Tag eine Tiefen-Aufgabe. Sonntags Wochen-Check.
+export function buildRound({ bonus = false } = {}) {
   const today = dayNum();
+  const p = S().profile;
+  const budget = (bonus ? 5 : (p && p.minutes) || 20) * 60;
   const used = new Set();
   const items = [];
   const perTopic = {};
-  let heavy = 0; // Lese- und Höraufgaben dauern länger: höchstens 2 pro Runde
+  let spent = 0, heavy = 0;
   const add = (task, kind) => {
-    if (!task) return false;
-    const isHeavy = !!(task.text || task.listen);
-    if (isHeavy && heavy >= 2) { used.add(task.id); return false; }
+    if (!task || used.has(task.id)) return false;
+    used.add(task.id);
+    if (task.text) return false; // Lesetexte kommen nur als Block in der Tiefen-Aufgabe
+    const isHeavy = !!task.listen;
+    if (isHeavy && heavy >= 2) return false;
+    if (task.type === 'write') return false; // Schreiben nur als Tiefen-Aufgabe
+    const e = estimate(task, true);
+    if (spent + e > budget + 20) return false;
     if (isHeavy) heavy++;
-    used.add(task.id); items.push({ id: task.id, kind }); perTopic[task.topic] = (perTopic[task.topic] || 0) + 1; return true;
+    items.push({ id: task.id, kind }); perTopic[task.topic] = (perTopic[task.topic] || 0) + 1; spent += e;
+    return true;
   };
   const pool = normalPool();
   const poolIds = new Set(pool.map(t => t.id));
+  const weight = id => prio(id) * topicRelevant(id) * examBoost(id, today);
 
-  let guard = 0;
-  // Sonntag: Wochen-Check mit Aufgaben aus allem, was in dieser Woche geübt wurde
+  // Tiefen-Aufgabe (nicht in der Bonusrunde)
+  let deep = null;
+  if (!bonus) {
+    deep = deepItems(today, used, Math.min(420, budget * 0.4));
+    if (deep) spent += deep.secs;
+  }
+  // Gedächtnisspiel (misst die Gedächtnisspanne)
+  const mem = content.topics.find(t => t.special === 'memory-digits' && isUnlocked(t.id));
+  if (mem && !bonus) add(pickTask(mem.id, used), 'memory');
+
+  const rest = budget - spent;
   let kind = 'day';
-  if (weekday(today) === 0) {
+  let guard = 0;
+  if (!bonus && weekday(today) === 0) {
+    // Sonntag: Wochen-Check
     const week = [];
     for (const [id, r] of Object.entries(S().tasks)) {
       const task = content.tasks[id];
@@ -191,65 +288,70 @@ export function buildRound() {
     if (week.length >= 8) {
       kind = 'week';
       week.sort((a, b) => b.score - a.score);
-      for (const w of week) { if (items.length >= 14) break; add(w.task, 'week'); }
+      for (const w of week) { if (spent >= budget - 25) break; add(w.task, 'week'); }
     }
   }
-
-  // 1) Fällige Wiederholungen (Deutsch zuerst)
-  const due = [];
-  if (kind === 'week') { /* Wochen-Check: nur noch Gedächtnis und Auffüllen */ } else {
-  for (const [id, r] of Object.entries(S().tasks)) {
-    const task = content.tasks[id];
-    if (!task || !poolIds.has(task.topic) || r.due > today) continue;
-    due.push({ task, score: (today - r.due) + (prio(task.topic) > 1 ? 3 : 0) + Math.random() });
+  if (kind === 'day' && !bonus) {
+    // 0) anstehende Prüfung in den nächsten 14 Tagen: etwa ein Drittel der Zeit für ihre Themen
+    const examTopics = pool.filter(t => examBoost(t.id, today) > 1);
+    if (examTopics.length) {
+      const goal = spent + rest * 0.33;
+      while (spent < goal && guard++ < 60) add(pickTask(weighted(examTopics, c => 1).id, used), 'exam');
+      guard = 0;
+    }
   }
-  due.sort((a, b) => b.score - a.score);
-  for (const d of due) { if (items.length >= ROUND.due) break; add(d.task, 'due'); }
-
-  // 2) Schwachstellen: dunkle Themen, Deutsch doppelt gewichtet
-  const stats = Object.fromEntries(pool.map(t => [t.id, topicStats(t.id, today)]));
+  if (kind === 'day') {
+    // 1) fällige Wiederholungen
+    const due = [];
+    for (const [id, r] of Object.entries(S().tasks)) {
+      const task = content.tasks[id];
+      if (!task || !poolIds.has(task.topic) || r.due > today) continue;
+      due.push({ task, score: (today - r.due) + 3 * Math.log2(weight(task.topic) + 0.5) + Math.random() });
+    }
+    due.sort((a, b) => b.score - a.score);
+    const dueGoal = spent + rest * 0.4;
+    for (const d of due) { if (spent >= dueGoal) break; add(d.task, 'due'); }
+    // 2) Schwachstellen
+    const stats = Object.fromEntries(pool.map(t => [t.id, topicStats(t.id, today)]));
+    const weakGoal = spent + rest * 0.4;
+    while (spent < weakGoal && guard++ < 80) {
+      const cands = pool.filter(t => (perTopic[t.id] || 0) < (examBoost(t.id, today) > 1 ? 7 : 3));
+      if (!cands.length) break;
+      const t = weighted(cands, c => (1.1 - stats[c.id].brightness) * weight(c.id) * (stats[c.id].seen ? 1.4 : 1));
+      add(pickTask(t.id, used), 'weak');
+    }
+    // 3) Neues
+    guard = 0;
+    while (spent < budget - 25 && guard++ < 60) {
+      const cands = pool.filter(t => (content.taskList[t.id] || []).some(x => !S().tasks[x.id] && !used.has(x.id) && x.type !== 'write'));
+      if (!cands.length) break;
+      const t = weighted(cands, c => weight(c.id) * ((perTopic[c.id] || 0) ? 0.6 : 1));
+      add(pickTask(t.id, used, { unseen: true }), 'new');
+    }
+  }
+  // Auffüllen
   guard = 0;
-  const weakGoal = items.length + ROUND.weak;
-  while (items.length < weakGoal && guard++ < 60) {
-    const cands = pool.filter(t => (perTopic[t.id] || 0) < 2);
-    if (!cands.length) break;
-    const t = weighted(cands, c => (1.1 - stats[c.id].brightness) * prio(c.id) * (stats[c.id].seen ? 1.4 : 1));
-    add(pickTask(t.id, used), 'weak');
-  }
-
-  // 3) Neue Aufgaben
-  guard = 0;
-  const freshGoal = items.length + ROUND.fresh;
-  while (items.length < freshGoal && guard++ < 40) {
-    const cands = pool.filter(t => (content.taskList[t.id] || []).some(x => !S().tasks[x.id] && !used.has(x.id)));
-    if (!cands.length) break;
-    const t = weighted(cands, c => prio(c.id) * ((perTopic[c.id] || 0) ? 0.6 : 1));
-    add(pickTask(t.id, used, { unseen: true }), 'new');
-  }
-  }
-
-  // 4) Ein Gedächtnis-Spiel (misst die Gedächtnisspanne)
-  const mem = content.topics.find(t => t.special === 'memory-digits' && isUnlocked(t.id));
-  if (mem) add(pickTask(mem.id, used), 'memory');
-
-  // Auffüllen, falls etwas fehlte
-  guard = 0;
-  while (items.length < 15 && guard++ < 60 && pool.length) {
-    const t = weighted(pool, c => prio(c.id));
+  while (spent < budget - 25 && guard++ < 80 && pool.length) {
+    const t = weighted(pool, c => weight(c.id));
     add(pickTask(t.id, used), 'fill');
   }
 
-  const riddle = riddleOfDay(today);
+  // Reihenfolge: gemischt, Tiefen-Aufgabe nach etwa einem Drittel als Block
+  const mixed = interleave(items);
+  if (deep) mixed.splice(Math.min(mixed.length, Math.round(mixed.length / 3)), 0, ...deep.tasks.map(t => ({ id: t.id, kind: 'deep' })));
+  const riddle = bonus ? null : riddleOfDay(today);
   const round = {
     date: dayKey(today),
-    kind,
-    items: interleave(items),
+    kind: bonus ? 'bonus' : kind,
+    minutes: Math.round((spent + (riddle ? 60 : 0)) / 60),
+    items: mixed,
     idx: 0,
     results: [],
     riddle: riddle ? { id: riddle.id, done: false, ok: null } : null,
     before: snapshotBrightness(),
     started: Date.now(),
   };
+  if (bonus) { S().bonus = { date: round.date }; store.save(); return round; }
   S().round = round;
   store.save();
   return round;
@@ -320,6 +422,7 @@ export function finishDay(round) {
     span: Math.max(0, ...res.map(r => r.span || 0)),
     riddle: round.riddle ? round.riddle.ok : null,
     kind: round.kind || 'day',
+    bonus: false,
     before: round.before,
     after: snapshotBrightness(),
     minutes: Math.max(1, Math.round((Date.now() - round.started) / 60000)),

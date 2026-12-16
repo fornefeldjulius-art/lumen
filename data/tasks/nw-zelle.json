@@ -1,0 +1,296 @@
+{
+ "topic": "nw-zelle",
+ "tasks": [
+  {
+   "id": "nbz01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die kleinste lebende Einheit?",
+   "options": [
+    "die Zelle",
+    "das Atom",
+    "das Organ",
+    "das Gewebe"
+   ],
+   "answer": 0,
+   "explain": "Alle Lebewesen bestehen aus Zellen. Atome sind nicht lebendig."
+  },
+  {
+   "id": "nbz02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wo liegt die Erbinformation einer Pflanzen- oder Tierzelle?",
+   "options": [
+    "im Zellkern",
+    "in der Zellwand",
+    "in der Vakuole",
+    "im Zellplasma allein"
+   ],
+   "answer": 0,
+   "explain": "Der Zellkern enthält die DNA und steuert die Zelle."
+  },
+  {
+   "id": "nbz03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was haben Pflanzenzellen, Tierzellen aber nicht?",
+   "options": [
+    "Zellwand, Chloroplasten und große Vakuole",
+    "Zellkern",
+    "Zellmembran",
+    "Mitochondrien"
+   ],
+   "answer": 0,
+   "explain": "Die feste Zellwand und die Chloroplasten gibt es nur bei Pflanzenzellen."
+  },
+  {
+   "id": "nbz04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wozu dienen die Chloroplasten?",
+   "options": [
+    "zur Fotosynthese",
+    "zur Verdauung",
+    "zur Fortbewegung",
+    "zur Speicherung der DNA"
+   ],
+   "answer": 0,
+   "explain": "In den Chloroplasten wird mit Licht Traubenzucker hergestellt. Sie enthalten das grüne Chlorophyll."
+  },
+  {
+   "id": "nbz05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Organellen gelten als „Kraftwerke der Zelle“?",
+   "options": [
+    "Mitochondrien",
+    "Ribosomen",
+    "Chloroplasten",
+    "Vakuolen"
+   ],
+   "answer": 0,
+   "explain": "In den Mitochondrien wird bei der Zellatmung Energie aus Traubenzucker freigesetzt."
+  },
+  {
+   "id": "nbz06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was regelt, welche Stoffe in die Zelle hinein- und hinausgelangen?",
+   "options": [
+    "die Zellmembran",
+    "die Zellwand",
+    "der Zellkern",
+    "die Vakuole"
+   ],
+   "answer": 0,
+   "explain": "Die Zellmembran ist eine dünne, wählerische Haut um jede Zelle."
+  },
+  {
+   "id": "nbz07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie heißt die Zellteilung, bei der zwei gleiche Tochterzellen entstehen?",
+   "options": [
+    "Mitose",
+    "Meiose",
+    "Osmose",
+    "Fotosynthese"
+   ],
+   "answer": 0,
+   "explain": "Mitose: Wachstum und Erneuerung. Meiose: Bildung von Keimzellen mit halbem Chromosomensatz."
+  },
+  {
+   "id": "nbz08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Womit untersucht man Zellen im Biologieunterricht?",
+   "options": [
+    "mit dem Lichtmikroskop",
+    "mit dem Fernglas",
+    "mit der Lupe allein",
+    "mit dem Thermometer"
+   ],
+   "answer": 0,
+   "explain": "Die meisten Zellen sind zu klein für das bloße Auge."
+  },
+  {
+   "id": "nbz09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Gewebe?",
+   "options": [
+    "ein Verband gleichartiger Zellen mit gleicher Aufgabe",
+    "ein einzelnes Organ",
+    "eine Zelle ohne Kern",
+    "ein Teil des Zellkerns"
+   ],
+   "answer": 0,
+   "explain": "Zelle → Gewebe → Organ → Organsystem → Lebewesen."
+  },
+  {
+   "id": "nbz10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Lebewesen haben keinen Zellkern?",
+   "options": [
+    "Bakterien",
+    "Pilze",
+    "Pflanzen",
+    "Tiere"
+   ],
+   "answer": 0,
+   "explain": "Bakterien sind Prokaryoten: Ihre DNA liegt frei im Zellplasma."
+  },
+  {
+   "id": "nbz11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was passiert mit einer Pflanzenzelle in sehr salzigem Wasser?",
+   "options": [
+    "Sie verliert Wasser, das Zellplasma zieht sich zusammen.",
+    "Sie platzt sofort.",
+    "Sie nimmt Salz auf und wächst.",
+    "Nichts, die Zellwand verhindert alles."
+   ],
+   "answer": 0,
+   "explain": "Wasser wandert durch Osmose zur höheren Salzkonzentration, also aus der Zelle hinaus (Plasmolyse)."
+  },
+  {
+   "id": "nbz12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wo werden in der Zelle Proteine hergestellt?",
+   "options": [
+    "an den Ribosomen",
+    "in der Vakuole",
+    "in der Zellwand",
+    "in den Chloroplasten allein"
+   ],
+   "answer": 0,
+   "explain": "Ribosomen lesen die Bauanleitung (mRNA) ab und bauen daraus Proteine."
+  },
+  {
+   "id": "nbz13",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Zellbestandteile zu.",
+   "pairs": [
+    [
+     "Zellkern",
+     "Steuerzentrale mit DNA"
+    ],
+    [
+     "Zellwand",
+     "gibt Pflanzenzellen Halt"
+    ],
+    [
+     "Mitochondrium",
+     "setzt Energie frei"
+    ],
+    [
+     "Chloroplast",
+     "Fotosynthese"
+    ]
+   ],
+   "explain": "Diese vier Begriffe kommen in fast jeder Zellbiologie-Arbeit vor."
+  },
+  {
+   "id": "nbz14",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne von klein nach groß.",
+   "items": [
+    "Zelle",
+    "Gewebe",
+    "Organ",
+    "Organsystem",
+    "Lebewesen"
+   ],
+   "explain": "Ein Beispiel: Muskelzelle → Muskelgewebe → Herz → Kreislaufsystem → Mensch."
+  },
+  {
+   "id": "nbz15",
+   "lv": 1,
+   "type": "tf",
+   "q": "Alle Zellen eines Menschen sehen gleich aus.",
+   "answer": false,
+   "reasons": [
+    "Zellen sind auf ihre Aufgabe spezialisiert, z. B. Nerven-, Muskel- oder Blutzellen.",
+    "Alle Zellen sind rund.",
+    "Der Mensch hat nur eine Zelle."
+   ],
+   "reason": 0,
+   "explain": "Spezialisierte Zellen haben verschiedene Formen: lange Nervenzellen, scheibenförmige rote Blutkörperchen."
+  },
+  {
+   "id": "nbz16",
+   "lv": 2,
+   "type": "tf",
+   "q": "Viren sind Zellen.",
+   "answer": false,
+   "reasons": [
+    "Viren haben keinen eigenen Stoffwechsel und vermehren sich nur in fremden Zellen.",
+    "Viren sind die größten Zellen.",
+    "Viren sind Pflanzenzellen."
+   ],
+   "reason": 0,
+   "explain": "Viren bestehen nur aus Erbgut und einer Hülle. Darum helfen Antibiotika nicht gegen Viren."
+  },
+  {
+   "id": "nbz17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wofür braucht die Pflanze die große Vakuole?",
+   "options": [
+    "Sie speichert Zellsaft und hält die Zelle prall.",
+    "Sie bildet Chlorophyll.",
+    "Sie teilt die Zelle.",
+    "Sie enthält die DNA."
+   ],
+   "answer": 0,
+   "explain": "Ist die Vakuole gut gefüllt, steht die Pflanze aufrecht. Fehlt Wasser, welkt sie."
+  },
+  {
+   "id": "nbz18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie viele Chromosomen hat eine normale menschliche Körperzelle?",
+   "options": [
+    "46",
+    "23",
+    "48",
+    "92"
+   ],
+   "answer": 0,
+   "explain": "46 Chromosomen, also 23 Paare. Keimzellen haben nur 23."
+  },
+  {
+   "id": "nbz19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Gerät erfand im 17. Jahrhundert als einer der Ersten ein Mikroskop, mit dem man Zellen sah?",
+   "options": [
+    "Robert Hooke beobachtete Korkzellen",
+    "Albert Einstein",
+    "Isaac Newton",
+    "Marie Curie"
+   ],
+   "answer": 0,
+   "explain": "Robert Hooke beschrieb 1665 kleine Kammern im Kork und nannte sie „cells“."
+  },
+  {
+   "id": "nbz20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Einzeller-Art, die du mit dem Mikroskop im Teichwasser finden kannst?",
+   "options": [
+    "das Pantoffeltierchen",
+    "der Regenwurm",
+    "die Stubenfliege",
+    "der Wasserfloh als Zelle"
+   ],
+   "answer": 0,
+   "explain": "Pantoffeltierchen bestehen aus nur einer Zelle und bewegen sich mit Wimpern."
+  }
+ ]
+}

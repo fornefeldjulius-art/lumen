@@ -1,0 +1,291 @@
+{
+ "topic": "ges-eu",
+ "tasks": [
+  {
+   "id": "geu01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele Mitgliedstaaten hat die EU seit dem Brexit?",
+   "options": [
+    "27",
+    "28",
+    "25",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "Das Vereinigte Königreich trat 2020 aus."
+  },
+  {
+   "id": "geu02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Währung haben viele EU-Staaten gemeinsam?",
+   "options": [
+    "den Euro",
+    "den Dollar",
+    "das Pfund",
+    "die D-Mark"
+   ],
+   "answer": 0,
+   "explain": "Bargeld gibt es seit 2002."
+  },
+  {
+   "id": "geu03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wo hat das Europäische Parlament seinen Hauptsitz?",
+   "options": [
+    "in Straßburg",
+    "in Berlin",
+    "in Paris",
+    "in Rom"
+   ],
+   "answer": 0,
+   "explain": "Weitere Arbeitsorte sind Brüssel und Luxemburg."
+  },
+  {
+   "id": "geu04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer wählt das Europäische Parlament?",
+   "options": [
+    "die Bürgerinnen und Bürger der EU direkt",
+    "die Regierungen",
+    "der Europäische Rat",
+    "die Kommission"
+   ],
+   "answer": 0,
+   "explain": "Europawahl ist alle fünf Jahre. In Deutschland darf man ab 16 wählen."
+  },
+  {
+   "id": "geu05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der Schengen-Raum?",
+   "options": [
+    "ein Gebiet ohne regelmäßige Grenzkontrollen zwischen den Mitgliedern",
+    "eine Wirtschaftszone in Asien",
+    "ein Militärbündnis",
+    "eine Universität"
+   ],
+   "answer": 0,
+   "explain": "Benannt nach dem Ort Schengen in Luxemburg."
+  },
+  {
+   "id": "geu06",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Organe machen in der EU Gesetze (meist gemeinsam)?",
+   "options": [
+    "das Europäische Parlament und der Rat der EU",
+    "nur die Kommission",
+    "der Europäische Gerichtshof",
+    "die Europäische Zentralbank"
+   ],
+   "answer": 0,
+   "explain": "Die Kommission schlägt Gesetze vor."
+  },
+  {
+   "id": "geu07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet der Binnenmarkt?",
+   "options": [
+    "freier Verkehr von Waren, Personen, Dienstleistungen und Kapital",
+    "ein Markt nur für Lebensmittel",
+    "Zölle zwischen allen Ländern",
+    "ein Wochenmarkt in Brüssel"
+   ],
+   "answer": 0,
+   "explain": "Die „vier Freiheiten“ des Binnenmarkts."
+  },
+  {
+   "id": "geu08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Verträge von 1957 gelten als Grundstein der heutigen EU?",
+   "options": [
+    "die Römischen Verträge",
+    "der Vertrag von Versailles",
+    "der Westfälische Frieden",
+    "die Magna Carta"
+   ],
+   "answer": 0,
+   "explain": "Gegründet wurde die Europäische Wirtschaftsgemeinschaft (EWG)."
+  },
+  {
+   "id": "geu09",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Farben hat die Europaflagge?",
+   "options": [
+    "12 goldene Sterne auf blauem Grund",
+    "schwarz-rot-gold",
+    "weiß mit rotem Kreuz",
+    "grün mit Ahornblatt"
+   ],
+   "answer": 0,
+   "explain": "Die Zahl 12 steht für Vollkommenheit, nicht für die Zahl der Staaten."
+  },
+  {
+   "id": "geu10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Land gehört nicht zur EU?",
+   "options": [
+    "die Schweiz",
+    "Österreich",
+    "Polen",
+    "Dänemark"
+   ],
+   "answer": 0,
+   "explain": "Die Schweiz ist aber Teil des Schengen-Raums."
+  },
+  {
+   "id": "geu11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was macht die Europäische Zentralbank?",
+   "options": [
+    "Sie sorgt für stabile Preise im Euroraum.",
+    "Sie verteilt Fördergelder an Schulen.",
+    "Sie wählt das Parlament.",
+    "Sie verkauft Euromünzen an Touristen."
+   ],
+   "answer": 0,
+   "explain": "Sie sitzt in Frankfurt am Main."
+  },
+  {
+   "id": "geu12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Erasmus+?",
+   "options": [
+    "ein EU-Programm für Austausch in Schule, Ausbildung und Studium",
+    "eine Partei",
+    "eine Währung",
+    "ein Gericht"
+   ],
+   "answer": 0,
+   "explain": "Benannt nach dem Gelehrten Erasmus von Rotterdam."
+  },
+  {
+   "id": "geu13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was regelt die Datenschutz-Grundverordnung (DSGVO)?",
+   "options": [
+    "den Schutz persönlicher Daten in der EU",
+    "die Größe von Bananen",
+    "die Höhe von Steuern",
+    "das Wahlalter"
+   ],
+   "answer": 0,
+   "explain": "Seit 2018 gilt sie in allen Mitgliedstaaten."
+  },
+  {
+   "id": "geu14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hymne der EU?",
+   "options": [
+    "die „Ode an die Freude“ von Beethoven",
+    "das Deutschlandlied",
+    "God Save the King",
+    "die Marseillaise"
+   ],
+   "answer": 0,
+   "explain": "Aus der 9. Sinfonie Ludwig van Beethovens."
+  },
+  {
+   "id": "geu15",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die EU-Organe zu.",
+   "pairs": [
+    [
+     "Europäisches Parlament",
+     "von den Bürgern gewählt"
+    ],
+    [
+     "Europäische Kommission",
+     "schlägt Gesetze vor"
+    ],
+    [
+     "Europäischer Gerichtshof",
+     "legt EU-Recht aus"
+    ],
+    [
+     "Rat der EU",
+     "Minister der Mitgliedstaaten"
+    ]
+   ],
+   "explain": "Der Europäische Rat (Staats- und Regierungschefs) gibt die Richtung vor."
+  },
+  {
+   "id": "geu16",
+   "lv": 2,
+   "type": "tf",
+   "q": "Alle EU-Staaten haben den Euro.",
+   "answer": false,
+   "reasons": [
+    "Einige Staaten wie Dänemark, Schweden oder Polen haben eigene Währungen.",
+    "Der Euro gilt weltweit.",
+    "Die EU hat keine Währung."
+   ],
+   "reason": 0,
+   "explain": "20 EU-Staaten nutzen den Euro (Stand 2024)."
+  },
+  {
+   "id": "geu17",
+   "lv": 2,
+   "type": "number",
+   "q": "Alle wie viele Jahre wird das Europäische Parlament gewählt?",
+   "answer": 5,
+   "explain": "Die letzte Wahl war 2024.",
+   "unit": "Jahre"
+  },
+  {
+   "id": "geu18",
+   "lv": 3,
+   "type": "tf",
+   "q": "EU-Recht hat Vorrang vor nationalem Recht.",
+   "answer": true,
+   "reasons": [
+    "In Bereichen, in denen die EU zuständig ist, geht EU-Recht vor.",
+    "EU-Recht gilt nur in Brüssel.",
+    "Nationale Gesetze gehen immer vor."
+   ],
+   "reason": 0,
+   "explain": "Das hat der Europäische Gerichtshof festgestellt."
+  },
+  {
+   "id": "geu19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer ist ein Gründungsmitglied der Europäischen Gemeinschaft (1957)?",
+   "options": [
+    "Deutschland (Bundesrepublik)",
+    "Spanien",
+    "Schweden",
+    "Polen"
+   ],
+   "answer": 0,
+   "explain": "Gründer: Belgien, Deutschland, Frankreich, Italien, Luxemburg, Niederlande."
+  },
+  {
+   "id": "geu20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet Subsidiarität?",
+   "options": [
+    "Die EU handelt nur, wenn Aufgaben auf unterer Ebene nicht gut gelöst werden können.",
+    "Die EU entscheidet immer alles.",
+    "Länder dürfen nichts selbst regeln.",
+    "Städte sind wichtiger als Staaten."
+   ],
+   "answer": 0,
+   "explain": "Entscheidungen sollen möglichst bürgernah fallen."
+  }
+ ]
+}

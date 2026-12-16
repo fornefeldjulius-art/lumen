@@ -1,0 +1,295 @@
+{
+ "topic": "nw-genetik",
+ "tasks": [
+  {
+   "id": "nbg01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wofür steht DNA?",
+   "options": [
+    "Desoxyribonukleinsäure",
+    "Dynamische Nervenader",
+    "Doppelte Nährstoffaufnahme",
+    "Deutsche Naturakademie"
+   ],
+   "answer": 0,
+   "explain": "Die DNA trägt die Erbinformation."
+  },
+  {
+   "id": "nbg02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Form hat die DNA?",
+   "options": [
+    "eine Doppelhelix",
+    "eine Kugel",
+    "ein Würfel",
+    "ein einzelner Ring"
+   ],
+   "answer": 0,
+   "explain": "Zwei Stränge sind wie eine verdrehte Strickleiter verbunden."
+  },
+  {
+   "id": "nbg03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Basen paaren sich in der DNA?",
+   "options": [
+    "A mit T, G mit C",
+    "A mit G, T mit C",
+    "A mit C, G mit T",
+    "jede mit jeder"
+   ],
+   "answer": 0,
+   "explain": "Adenin–Thymin und Guanin–Cytosin: komplementäre Basenpaarung."
+  },
+  {
+   "id": "nbg04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Gen?",
+   "options": [
+    "ein Abschnitt der DNA mit der Information für ein Merkmal oder Protein",
+    "ein ganzes Chromosom",
+    "eine Zelle",
+    "ein Organ"
+   ],
+   "answer": 0,
+   "explain": "Der Mensch hat etwa 20.000 Gene."
+  },
+  {
+   "id": "nbg05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „dominant“ in der Vererbung?",
+   "options": [
+    "Das Merkmal setzt sich gegenüber einem anderen durch.",
+    "Das Merkmal verschwindet.",
+    "Das Merkmal kommt nur bei Jungen vor.",
+    "Das Merkmal ist eine Krankheit."
+   ],
+   "answer": 0,
+   "explain": "Rezessive Merkmale zeigen sich nur, wenn beide Anlagen rezessiv sind."
+  },
+  {
+   "id": "nbg06",
+   "lv": 3,
+   "type": "mc",
+   "q": "Zwei braunäugige Eltern (beide Bb) bekommen ein Kind. Wie wahrscheinlich hat es blaue Augen (bb)?",
+   "options": [
+    "25 %",
+    "0 %",
+    "50 %",
+    "75 %"
+   ],
+   "answer": 0,
+   "explain": "Kreuzungsschema: BB, Bb, bB, bb. Eine von vier Kombinationen ist bb. (Vereinfachtes Modell.)"
+  },
+  {
+   "id": "nbg07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer gilt als Begründer der Vererbungslehre?",
+   "options": [
+    "Gregor Mendel",
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Robert Koch"
+   ],
+   "answer": 0,
+   "explain": "Mendel kreuzte im 19. Jahrhundert Erbsen und fand die Vererbungsregeln."
+  },
+  {
+   "id": "nbg08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Mutation?",
+   "options": [
+    "eine Veränderung der Erbinformation",
+    "eine Zellteilung",
+    "eine Impfung",
+    "ein Organ"
+   ],
+   "answer": 0,
+   "explain": "Mutationen können schaden, nützen oder keine Wirkung haben."
+  },
+  {
+   "id": "nbg09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer entwickelte die Evolutionstheorie durch natürliche Selektion?",
+   "options": [
+    "Charles Darwin",
+    "Gregor Mendel",
+    "Isaac Newton",
+    "Galileo Galilei"
+   ],
+   "answer": 0,
+   "explain": "Darwin veröffentlichte 1859 „Über die Entstehung der Arten“."
+  },
+  {
+   "id": "nbg10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „natürliche Selektion“?",
+   "options": [
+    "Besser angepasste Lebewesen überleben häufiger und haben mehr Nachkommen.",
+    "Die Natur wählt zufällig Farben aus.",
+    "Menschen züchten Tiere.",
+    "Alle Lebewesen verändern sich absichtlich."
+   ],
+   "answer": 0,
+   "explain": "So verbreiten sich günstige Merkmale über viele Generationen."
+  },
+  {
+   "id": "nbg11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum werden manche Bakterien gegen Antibiotika resistent?",
+   "options": [
+    "Zufällig resistente Bakterien überleben und vermehren sich.",
+    "Bakterien lernen bewusst.",
+    "Antibiotika machen Bakterien stärker.",
+    "Resistenz entsteht nur im Labor."
+   ],
+   "answer": 0,
+   "explain": "Ein Beispiel für Selektion, das man in Echtzeit beobachten kann."
+  },
+  {
+   "id": "nbg12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie viele Chromosomen hat eine menschliche Eizelle?",
+   "options": [
+    "23",
+    "46",
+    "12",
+    "92"
+   ],
+   "answer": 0,
+   "explain": "Keimzellen haben einen einfachen Chromosomensatz. Bei der Befruchtung entstehen wieder 46."
+  },
+  {
+   "id": "nbg13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist Trisomie 21?",
+   "options": [
+    "Das Chromosom 21 ist dreimal statt zweimal vorhanden.",
+    "Es fehlen 21 Chromosomen.",
+    "Eine Krankheit durch Viren.",
+    "Eine Verletzung des Rückenmarks."
+   ],
+   "answer": 0,
+   "explain": "Trisomie 21 ist auch als Down-Syndrom bekannt."
+  },
+  {
+   "id": "nbg14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Geschlechtschromosomen-Paar haben Männer meist?",
+   "options": [
+    "XY",
+    "XX",
+    "YY",
+    "X0"
+   ],
+   "answer": 0,
+   "explain": "Frauen haben meist XX."
+  },
+  {
+   "id": "nbg15",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Genotyp",
+     "die Erbanlagen"
+    ],
+    [
+     "Phänotyp",
+     "das sichtbare Erscheinungsbild"
+    ],
+    [
+     "homozygot",
+     "zwei gleiche Anlagen"
+    ],
+    [
+     "heterozygot",
+     "zwei verschiedene Anlagen"
+    ]
+   ],
+   "explain": "Diese Begriffe brauchst du für jedes Kreuzungsschema."
+  },
+  {
+   "id": "nbg16",
+   "lv": 3,
+   "type": "tf",
+   "q": "Giraffen haben lange Hälse, weil ihre Vorfahren sich gestreckt und das vererbt haben.",
+   "answer": false,
+   "reasons": [
+    "Nach Darwin hatten Tiere mit zufällig längeren Hälsen Vorteile und mehr Nachkommen.",
+    "Das stimmt, so funktioniert Evolution.",
+    "Giraffen haben gar keine langen Hälse."
+   ],
+   "reason": 0,
+   "explain": "Die Idee der Vererbung erworbener Eigenschaften stammt von Lamarck und gilt als widerlegt."
+  },
+  {
+   "id": "nbg17",
+   "lv": 3,
+   "type": "order",
+   "q": "Ordne die Ebenen von groß nach klein.",
+   "items": [
+    "Zellkern",
+    "Chromosom",
+    "Gen",
+    "Basenpaar"
+   ],
+   "explain": "Im Kern liegen Chromosomen, darauf Gene, die aus Basenpaaren bestehen."
+  },
+  {
+   "id": "nbg18",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was untersucht ein Vaterschaftstest?",
+   "options": [
+    "die DNA",
+    "die Blutgruppe allein",
+    "die Augenfarbe",
+    "die Körpergröße"
+   ],
+   "answer": 0,
+   "explain": "Kinder erben die Hälfte ihrer DNA von jedem Elternteil."
+  },
+  {
+   "id": "nbg19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind Fossilien?",
+   "options": [
+    "versteinerte Reste oder Spuren früherer Lebewesen",
+    "heutige Tiere im Zoo",
+    "Steine ohne Bedeutung",
+    "Pflanzensamen"
+   ],
+   "answer": 0,
+   "explain": "Fossilien sind wichtige Belege für die Evolution."
+  },
+  {
+   "id": "nbg20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was zeigt eine Gentechnik-Methode wie CRISPR?",
+   "options": [
+    "Man kann Gene gezielt verändern.",
+    "Man kann Zellen zählen.",
+    "Man kann Fossilien datieren.",
+    "Man kann Viren sichtbar machen."
+   ],
+   "answer": 0,
+   "explain": "Die „Genschere“ wurde 2020 mit dem Chemie-Nobelpreis ausgezeichnet."
+  }
+ ]
+}

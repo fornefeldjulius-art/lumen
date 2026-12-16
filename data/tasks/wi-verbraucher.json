@@ -1,0 +1,295 @@
+{
+ "topic": "wi-verbraucher",
+ "tasks": [
+  {
+   "id": "wve01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie lange hat man bei Online-Käufen in der EU meist ein Widerrufsrecht?",
+   "options": [
+    "14 Tage",
+    "3 Tage",
+    "30 Tage",
+    "1 Jahr"
+   ],
+   "answer": 0,
+   "explain": "Ohne Angabe von Gründen. Ausnahmen gibt es z. B. bei individuell angefertigter Ware."
+  },
+  {
+   "id": "wve02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie lange gilt die gesetzliche Gewährleistung für neue Ware?",
+   "options": [
+    "2 Jahre",
+    "6 Monate",
+    "5 Jahre",
+    "10 Jahre"
+   ],
+   "answer": 0,
+   "explain": "Gegenüber dem Verkäufer. Eine Garantie ist eine freiwillige Zusatzleistung des Herstellers."
+  },
+  {
+   "id": "wve03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der Unterschied zwischen Gewährleistung und Garantie?",
+   "options": [
+    "Gewährleistung ist gesetzlich, Garantie freiwillig.",
+    "Es gibt keinen Unterschied.",
+    "Garantie ist gesetzlich, Gewährleistung freiwillig.",
+    "Beides gilt nur für Lebensmittel."
+   ],
+   "answer": 0,
+   "explain": "Die Gewährleistung muss jeder Händler geben."
+  },
+  {
+   "id": "wve04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was tust du, wenn ein neues Gerät nach einem Monat kaputtgeht?",
+   "options": [
+    "beim Verkäufer reklamieren",
+    "sofort wegwerfen",
+    "ein neues kaufen und nichts sagen",
+    "beim Postboten beschweren"
+   ],
+   "answer": 0,
+   "explain": "Der Verkäufer muss reparieren oder ersetzen (Nacherfüllung)."
+  },
+  {
+   "id": "wve05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Kassenbon wichtig für?",
+   "options": [
+    "als Beleg für Umtausch oder Reklamation",
+    "nur zum Wegwerfen",
+    "für die Steuererklärung der Firma",
+    "als Eintrittskarte"
+   ],
+   "answer": 0,
+   "explain": "Heb Belege für größere Käufe auf."
+  },
+  {
+   "id": "wve06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Abo-Falle?",
+   "options": [
+    "ein versteckter, teurer Vertrag, oft im Internet oder in Apps",
+    "ein kostenloses Probeabo ohne Bedingungen",
+    "eine Zeitschrift",
+    "ein Sportverein"
+   ],
+   "answer": 0,
+   "explain": "Seit 2022 muss es einen gut sichtbaren Kündigungsbutton geben."
+  },
+  {
+   "id": "wve07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Bio“ auf Lebensmitteln?",
+   "options": [
+    "Sie stammen aus ökologischer Landwirtschaft nach EU-Regeln.",
+    "Sie sind immer regional.",
+    "Sie sind billiger.",
+    "Sie haben keine Kalorien."
+   ],
+   "answer": 0,
+   "explain": "Erkennbar am EU-Bio-Logo."
+  },
+  {
+   "id": "wve08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Mindesthaltbarkeitsdatum?",
+   "options": [
+    "bis wann ein Lebensmittel sicher seine Eigenschaften behält",
+    "das Datum, ab dem es giftig ist",
+    "das Herstellungsdatum",
+    "das Verkaufsdatum"
+   ],
+   "answer": 0,
+   "explain": "Viele Lebensmittel sind danach noch gut: anschauen, riechen, probieren."
+  },
+  {
+   "id": "wve09",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wofür steht die Verbraucherzentrale?",
+   "options": [
+    "Sie berät Verbraucher unabhängig.",
+    "Sie verkauft Produkte.",
+    "Sie ist eine Bank.",
+    "Sie macht Werbung."
+   ],
+   "answer": 0,
+   "explain": "Sie hilft zum Beispiel bei Streit mit Firmen."
+  },
+  {
+   "id": "wve10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist Greenwashing?",
+   "options": [
+    "Ein Unternehmen stellt sich umweltfreundlicher dar, als es ist.",
+    "Waschen mit grünem Waschmittel",
+    "ein Pflanzenschutzmittel",
+    "eine Bio-Zertifizierung"
+   ],
+   "answer": 0,
+   "explain": "Kritisch nachfragen: Gibt es echte Belege oder Siegel?"
+  },
+  {
+   "id": "wve11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Influencer-Werbung?",
+   "options": [
+    "Werbung durch bekannte Personen in sozialen Medien",
+    "Werbung im Radio",
+    "ein Zeitungsartikel",
+    "eine Steuer"
+   ],
+   "answer": 0,
+   "explain": "Sie muss als Werbung gekennzeichnet sein."
+  },
+  {
+   "id": "wve12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeuten die AGB?",
+   "options": [
+    "Allgemeine Geschäftsbedingungen, die Vertragsregeln des Anbieters",
+    "Abgaben für Gemeinden",
+    "eine Partei",
+    "ein Garantieschein"
+   ],
+   "answer": 0,
+   "explain": "Überraschende oder unfaire Klauseln sind unwirksam."
+  },
+  {
+   "id": "wve13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was gehört bei einem Online-Shop ins Impressum?",
+   "options": [
+    "Name und Anschrift des Anbieters",
+    "das Lieblingsessen",
+    "nur ein Logo",
+    "nichts"
+   ],
+   "answer": 0,
+   "explain": "Fehlt ein Impressum, ist Vorsicht geboten."
+  },
+  {
+   "id": "wve14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ab welchem Alter darf man Verträge ohne Zustimmung der Eltern schließen?",
+   "options": [
+    "ab 18 Jahren",
+    "ab 12 Jahren",
+    "ab 14 Jahren",
+    "ab 16 Jahren"
+   ],
+   "answer": 0,
+   "explain": "Vorher braucht es meist die Zustimmung der Eltern, außer beim Taschengeldparagrafen."
+  },
+  {
+   "id": "wve15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was solltest du vor einem Online-Kauf prüfen?",
+   "options": [
+    "Bewertungen, Impressum und Zahlungsart",
+    "nur die Farbe der Webseite",
+    "die Uhrzeit",
+    "nichts"
+   ],
+   "answer": 0,
+   "explain": "Bei Vorkasse an unbekannte Shops besonders vorsichtig sein."
+  },
+  {
+   "id": "wve16",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Widerruf",
+     "14 Tage online"
+    ],
+    [
+     "Gewährleistung",
+     "2 Jahre gesetzlich"
+    ],
+    [
+     "Garantie",
+     "freiwillig vom Hersteller"
+    ],
+    [
+     "Kassenbon",
+     "Beleg"
+    ]
+   ],
+   "explain": "Deine wichtigsten Rechte beim Einkaufen."
+  },
+  {
+   "id": "wve17",
+   "lv": 2,
+   "type": "tf",
+   "q": "Im Laden darf man jede Ware einfach so zurückgeben.",
+   "answer": false,
+   "reasons": [
+    "Im Laden gibt es kein gesetzliches Umtauschrecht ohne Mangel, viele Händler erlauben es freiwillig.",
+    "Umtausch ist immer Pflicht.",
+    "Zurückgeben ist verboten."
+   ],
+   "reason": 0,
+   "explain": "Das 14-tägige Widerrufsrecht gilt für Fernabsatz (online, Telefon)."
+  },
+  {
+   "id": "wve18",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Schritte einer Reklamation.",
+   "items": [
+    "Mangel feststellen",
+    "Beleg heraussuchen",
+    "Verkäufer kontaktieren",
+    "Reparatur oder Ersatz verlangen"
+   ],
+   "explain": "Schriftlich reklamieren ist sicherer."
+  },
+  {
+   "id": "wve19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was macht man bei einer unberechtigten Rechnung?",
+   "options": [
+    "schriftlich widersprechen und nicht einfach zahlen",
+    "sofort zahlen",
+    "ignorieren für immer",
+    "die Rechnung zerreißen"
+   ],
+   "answer": 0,
+   "explain": "Bei Unsicherheit hilft die Verbraucherzentrale."
+  },
+  {
+   "id": "wve20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „Button-Lösung“ beim Online-Kauf?",
+   "options": [
+    "Der Bestellknopf muss klar sagen, dass man zahlungspflichtig bestellt.",
+    "Man kauft durch Antippen eines Bildes.",
+    "Man kann nur mit Knopfdruck kündigen.",
+    "Jeder Klick ist kostenlos."
+   ],
+   "answer": 0,
+   "explain": "Zum Beispiel „zahlungspflichtig bestellen“."
+  }
+ ]
+}

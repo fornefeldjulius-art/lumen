@@ -1,0 +1,285 @@
+{
+ "topic": "lo-schluss",
+ "tasks": [
+  {
+   "id": "lsc01",
+   "lv": 1,
+   "type": "tf",
+   "q": "Alle Blips sind Zorks. Alle Zorks sind Mempel. Daraus folgt: Alle Blips sind Mempel.",
+   "answer": true,
+   "reasons": [
+    "Wenn A in B steckt und B in C, dann steckt A in C.",
+    "Das gilt nur, wenn es gleich viele gibt.",
+    "Man kann nichts sagen, weil die Wörter erfunden sind."
+   ],
+   "reason": 0,
+   "explain": "Kettenschluss: Er funktioniert auch mit erfundenen Wörtern."
+  },
+  {
+   "id": "lsc02",
+   "lv": 2,
+   "type": "tf",
+   "q": "Alle Blips sind Zorks. Daraus folgt: Alle Zorks sind Blips.",
+   "answer": false,
+   "reasons": [
+    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
+    "Das ist dasselbe.",
+    "Das folgt immer."
+   ],
+   "reason": 0,
+   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+  },
+  {
+   "id": "lsc03",
+   "lv": 2,
+   "type": "tf",
+   "q": "Einige Blips sind Zorks. Kein Zorks ist Mempel. Daraus folgt: Einige Blips sind keine Mempel.",
+   "answer": true,
+   "reasons": [
+    "Die Blips, die Zorks sind, können keine Mempel sein.",
+    "Daraus folgt gar nichts.",
+    "Alle Blips sind Mempel."
+   ],
+   "reason": 0,
+   "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
+  },
+  {
+   "id": "lsc04",
+   "lv": 3,
+   "type": "tf",
+   "q": "Kein Blips ist Zorks. Einige Mempel sind Zorks. Daraus folgt: Kein Mempel ist Blips.",
+   "answer": false,
+   "reasons": [
+    "Nur die Mempel, die Zorks sind, sind sicher keine Blips. Über die anderen weiß man nichts.",
+    "Das folgt immer.",
+    "Alle Mempel sind Blips."
+   ],
+   "reason": 0,
+   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+  },
+  {
+   "id": "lsc05",
+   "lv": 1,
+   "type": "tf",
+   "q": "Alle Tarbs sind Lunis. Alle Lunis sind Quaxe. Daraus folgt: Alle Tarbs sind Quaxe.",
+   "answer": true,
+   "reasons": [
+    "Wenn A in B steckt und B in C, dann steckt A in C.",
+    "Das gilt nur, wenn es gleich viele gibt.",
+    "Man kann nichts sagen, weil die Wörter erfunden sind."
+   ],
+   "reason": 0,
+   "explain": "Kettenschluss: Er funktioniert auch mit erfundenen Wörtern."
+  },
+  {
+   "id": "lsc06",
+   "lv": 2,
+   "type": "tf",
+   "q": "Alle Tarbs sind Lunis. Daraus folgt: Alle Lunis sind Tarbs.",
+   "answer": false,
+   "reasons": [
+    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
+    "Das ist dasselbe.",
+    "Das folgt immer."
+   ],
+   "reason": 0,
+   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+  },
+  {
+   "id": "lsc07",
+   "lv": 2,
+   "type": "tf",
+   "q": "Einige Tarbs sind Lunis. Kein Lunis ist Quaxe. Daraus folgt: Einige Tarbs sind keine Quaxe.",
+   "answer": true,
+   "reasons": [
+    "Die Tarbs, die Lunis sind, können keine Quaxe sein.",
+    "Daraus folgt gar nichts.",
+    "Alle Tarbs sind Quaxe."
+   ],
+   "reason": 0,
+   "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
+  },
+  {
+   "id": "lsc08",
+   "lv": 3,
+   "type": "tf",
+   "q": "Kein Tarbs ist Lunis. Einige Quaxe sind Lunis. Daraus folgt: Kein Quaxe ist Tarbs.",
+   "answer": false,
+   "reasons": [
+    "Nur die Quaxe, die Lunis sind, sind sicher keine Tarbs. Über die anderen weiß man nichts.",
+    "Das folgt immer.",
+    "Alle Quaxe sind Tarbs."
+   ],
+   "reason": 0,
+   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+  },
+  {
+   "id": "lsc09",
+   "lv": 1,
+   "type": "tf",
+   "q": "Alle Fimpen sind Grolle. Alle Grolle sind Wuzen. Daraus folgt: Alle Fimpen sind Wuzen.",
+   "answer": true,
+   "reasons": [
+    "Wenn A in B steckt und B in C, dann steckt A in C.",
+    "Das gilt nur, wenn es gleich viele gibt.",
+    "Man kann nichts sagen, weil die Wörter erfunden sind."
+   ],
+   "reason": 0,
+   "explain": "Kettenschluss: Er funktioniert auch mit erfundenen Wörtern."
+  },
+  {
+   "id": "lsc10",
+   "lv": 2,
+   "type": "tf",
+   "q": "Alle Fimpen sind Grolle. Daraus folgt: Alle Grolle sind Fimpen.",
+   "answer": false,
+   "reasons": [
+    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
+    "Das ist dasselbe.",
+    "Das folgt immer."
+   ],
+   "reason": 0,
+   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+  },
+  {
+   "id": "lsc11",
+   "lv": 2,
+   "type": "tf",
+   "q": "Einige Fimpen sind Grolle. Kein Grolle ist Wuzen. Daraus folgt: Einige Fimpen sind keine Wuzen.",
+   "answer": true,
+   "reasons": [
+    "Die Fimpen, die Grolle sind, können keine Wuzen sein.",
+    "Daraus folgt gar nichts.",
+    "Alle Fimpen sind Wuzen."
+   ],
+   "reason": 0,
+   "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
+  },
+  {
+   "id": "lsc12",
+   "lv": 3,
+   "type": "tf",
+   "q": "Kein Fimpen ist Grolle. Einige Wuzen sind Grolle. Daraus folgt: Kein Wuzen ist Fimpen.",
+   "answer": false,
+   "reasons": [
+    "Nur die Wuzen, die Grolle sind, sind sicher keine Fimpen. Über die anderen weiß man nichts.",
+    "Das folgt immer.",
+    "Alle Wuzen sind Fimpen."
+   ],
+   "reason": 0,
+   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+  },
+  {
+   "id": "lsc13",
+   "lv": 1,
+   "type": "tf",
+   "q": "Alle Pondos sind Kebbel. Alle Kebbel sind Sarne. Daraus folgt: Alle Pondos sind Sarne.",
+   "answer": true,
+   "reasons": [
+    "Wenn A in B steckt und B in C, dann steckt A in C.",
+    "Das gilt nur, wenn es gleich viele gibt.",
+    "Man kann nichts sagen, weil die Wörter erfunden sind."
+   ],
+   "reason": 0,
+   "explain": "Kettenschluss: Er funktioniert auch mit erfundenen Wörtern."
+  },
+  {
+   "id": "lsc14",
+   "lv": 2,
+   "type": "tf",
+   "q": "Alle Pondos sind Kebbel. Daraus folgt: Alle Kebbel sind Pondos.",
+   "answer": false,
+   "reasons": [
+    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
+    "Das ist dasselbe.",
+    "Das folgt immer."
+   ],
+   "reason": 0,
+   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+  },
+  {
+   "id": "lsc15",
+   "lv": 2,
+   "type": "tf",
+   "q": "Einige Pondos sind Kebbel. Kein Kebbel ist Sarne. Daraus folgt: Einige Pondos sind keine Sarne.",
+   "answer": true,
+   "reasons": [
+    "Die Pondos, die Kebbel sind, können keine Sarne sein.",
+    "Daraus folgt gar nichts.",
+    "Alle Pondos sind Sarne."
+   ],
+   "reason": 0,
+   "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
+  },
+  {
+   "id": "lsc16",
+   "lv": 3,
+   "type": "tf",
+   "q": "Kein Pondos ist Kebbel. Einige Sarne sind Kebbel. Daraus folgt: Kein Sarne ist Pondos.",
+   "answer": false,
+   "reasons": [
+    "Nur die Sarne, die Kebbel sind, sind sicher keine Pondos. Über die anderen weiß man nichts.",
+    "Das folgt immer.",
+    "Alle Sarne sind Pondos."
+   ],
+   "reason": 0,
+   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+  },
+  {
+   "id": "lsc17",
+   "lv": 1,
+   "type": "tf",
+   "q": "Alle Ruffen sind Daxe. Alle Daxe sind Molle. Daraus folgt: Alle Ruffen sind Molle.",
+   "answer": true,
+   "reasons": [
+    "Wenn A in B steckt und B in C, dann steckt A in C.",
+    "Das gilt nur, wenn es gleich viele gibt.",
+    "Man kann nichts sagen, weil die Wörter erfunden sind."
+   ],
+   "reason": 0,
+   "explain": "Kettenschluss: Er funktioniert auch mit erfundenen Wörtern."
+  },
+  {
+   "id": "lsc18",
+   "lv": 2,
+   "type": "tf",
+   "q": "Alle Ruffen sind Daxe. Daraus folgt: Alle Daxe sind Ruffen.",
+   "answer": false,
+   "reasons": [
+    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
+    "Das ist dasselbe.",
+    "Das folgt immer."
+   ],
+   "reason": 0,
+   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+  },
+  {
+   "id": "lsc19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Einige Ruffen sind Daxe. Kein Daxe ist Molle. Daraus folgt: Einige Ruffen sind keine Molle.",
+   "answer": true,
+   "reasons": [
+    "Die Ruffen, die Daxe sind, können keine Molle sein.",
+    "Daraus folgt gar nichts.",
+    "Alle Ruffen sind Molle."
+   ],
+   "reason": 0,
+   "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
+  },
+  {
+   "id": "lsc20",
+   "lv": 3,
+   "type": "tf",
+   "q": "Kein Ruffen ist Daxe. Einige Molle sind Daxe. Daraus folgt: Kein Molle ist Ruffen.",
+   "answer": false,
+   "reasons": [
+    "Nur die Molle, die Daxe sind, sind sicher keine Ruffen. Über die anderen weiß man nichts.",
+    "Das folgt immer.",
+    "Alle Molle sind Ruffen."
+   ],
+   "reason": 0,
+   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+  }
+ ]
+}

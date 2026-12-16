@@ -1,0 +1,285 @@
+{
+ "topic": "lo-kalender",
+ "tasks": [
+  {
+   "id": "lka01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Dienstag. Welcher Tag ist in 15 Tagen?",
+   "options": [
+    "Mittwoch",
+    "Sonntag",
+    "Donnerstag",
+    "Montag"
+   ],
+   "answer": 0,
+   "explain": "15 Tage = 2 Woche(n) und 1 Tag(e). Dienstag + 1 → Mittwoch."
+  },
+  {
+   "id": "lka02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Mittwoch. Welcher Tag ist in 5 Tagen?",
+   "options": [
+    "Montag",
+    "Mittwoch",
+    "Donnerstag",
+    "Sonntag"
+   ],
+   "answer": 0,
+   "explain": "5 Tage = 0 Woche(n) und 5 Tag(e). Mittwoch + 5 → Montag."
+  },
+  {
+   "id": "lka03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Dienstag. Welcher Tag ist in 8 Tagen?",
+   "options": [
+    "Mittwoch",
+    "Donnerstag",
+    "Dienstag",
+    "Samstag"
+   ],
+   "answer": 0,
+   "explain": "8 Tage = 1 Woche(n) und 1 Tag(e). Dienstag + 1 → Mittwoch."
+  },
+  {
+   "id": "lka04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Sonntag. Welcher Tag ist in 15 Tagen?",
+   "options": [
+    "Montag",
+    "Dienstag",
+    "Freitag",
+    "Donnerstag"
+   ],
+   "answer": 0,
+   "explain": "15 Tage = 2 Woche(n) und 1 Tag(e). Sonntag + 1 → Montag."
+  },
+  {
+   "id": "lka05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Sonntag. Welcher Tag ist in 9 Tagen?",
+   "options": [
+    "Dienstag",
+    "Mittwoch",
+    "Freitag",
+    "Donnerstag"
+   ],
+   "answer": 0,
+   "explain": "9 Tage = 1 Woche(n) und 2 Tag(e). Sonntag + 2 → Dienstag."
+  },
+  {
+   "id": "lka06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Donnerstag. Welcher Tag ist in 3 Tagen?",
+   "options": [
+    "Sonntag",
+    "Montag",
+    "Freitag",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "3 Tage = 0 Woche(n) und 3 Tag(e). Donnerstag + 3 → Sonntag."
+  },
+  {
+   "id": "lka07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Montag. Welcher Tag ist in 5 Tagen?",
+   "options": [
+    "Samstag",
+    "Freitag",
+    "Mittwoch",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "5 Tage = 0 Woche(n) und 5 Tag(e). Montag + 5 → Samstag."
+  },
+  {
+   "id": "lka08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Heute ist Sonntag. Welcher Tag ist in 12 Tagen?",
+   "options": [
+    "Freitag",
+    "Donnerstag",
+    "Montag",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "12 Tage = 1 Woche(n) und 5 Tag(e). Sonntag + 5 → Freitag."
+  },
+  {
+   "id": "lka09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Heute ist Samstag. Welcher Tag war vor 10 Tagen?",
+   "options": [
+    "Mittwoch",
+    "Samstag",
+    "Donnerstag",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "10 Tage zurück = 3 Tag(e) zurück (volle Wochen fallen weg) → Mittwoch."
+  },
+  {
+   "id": "lka10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Heute ist Freitag. Welcher Tag war vor 4 Tagen?",
+   "options": [
+    "Montag",
+    "Sonntag",
+    "Freitag",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "4 Tage zurück = 4 Tag(e) zurück (volle Wochen fallen weg) → Montag."
+  },
+  {
+   "id": "lka11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Heute ist Sonntag. Welcher Tag war vor 11 Tagen?",
+   "options": [
+    "Mittwoch",
+    "Sonntag",
+    "Samstag",
+    "Freitag"
+   ],
+   "answer": 0,
+   "explain": "11 Tage zurück = 4 Tag(e) zurück (volle Wochen fallen weg) → Mittwoch."
+  },
+  {
+   "id": "lka12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Heute ist Montag. Welcher Tag war vor 20 Tagen?",
+   "options": [
+    "Dienstag",
+    "Freitag",
+    "Samstag",
+    "Mittwoch"
+   ],
+   "answer": 0,
+   "explain": "20 Tage zurück = 6 Tag(e) zurück (volle Wochen fallen weg) → Dienstag."
+  },
+  {
+   "id": "lka13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Heute ist Sonntag. Welcher Tag war vor 17 Tagen?",
+   "options": [
+    "Donnerstag",
+    "Dienstag",
+    "Samstag",
+    "Montag"
+   ],
+   "answer": 0,
+   "explain": "17 Tage zurück = 3 Tag(e) zurück (volle Wochen fallen weg) → Donnerstag."
+  },
+  {
+   "id": "lka14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Heute ist Samstag. Welcher Tag war vor 6 Tagen?",
+   "options": [
+    "Sonntag",
+    "Freitag",
+    "Mittwoch",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "6 Tage zurück = 6 Tag(e) zurück (volle Wochen fallen weg) → Sonntag."
+  },
+  {
+   "id": "lka15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wenn gestern Mittwoch war, welcher Tag ist dann übermorgen?",
+   "options": [
+    "Samstag",
+    "Montag",
+    "Mittwoch",
+    "Dienstag"
+   ],
+   "answer": 0,
+   "explain": "Gestern Mittwoch → heute Donnerstag → übermorgen Samstag."
+  },
+  {
+   "id": "lka16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wenn vorgestern Mittwoch war, welcher Tag ist dann übermorgen?",
+   "options": [
+    "Sonntag",
+    "Donnerstag",
+    "Dienstag",
+    "Mittwoch"
+   ],
+   "answer": 0,
+   "explain": "Vorgestern Mittwoch → heute Freitag → übermorgen Sonntag."
+  },
+  {
+   "id": "lka17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wenn vorgestern Samstag war, welcher Tag ist dann überübermorgen?",
+   "options": [
+    "Donnerstag",
+    "Dienstag",
+    "Mittwoch",
+    "Montag"
+   ],
+   "answer": 0,
+   "explain": "Vorgestern Samstag → heute Montag → überübermorgen Donnerstag."
+  },
+  {
+   "id": "lka18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wenn vorgestern Samstag war, welcher Tag ist dann übermorgen?",
+   "options": [
+    "Mittwoch",
+    "Sonntag",
+    "Donnerstag",
+    "Samstag"
+   ],
+   "answer": 0,
+   "explain": "Vorgestern Samstag → heute Montag → übermorgen Mittwoch."
+  },
+  {
+   "id": "lka19",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wenn vorgestern Sonntag war, welcher Tag ist dann übermorgen?",
+   "options": [
+    "Donnerstag",
+    "Dienstag",
+    "Samstag",
+    "Freitag"
+   ],
+   "answer": 0,
+   "explain": "Vorgestern Sonntag → heute Dienstag → übermorgen Donnerstag."
+  },
+  {
+   "id": "lka20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wenn vorgestern Montag war, welcher Tag ist dann übermorgen?",
+   "options": [
+    "Freitag",
+    "Sonntag",
+    "Montag",
+    "Samstag"
+   ],
+   "answer": 0,
+   "explain": "Vorgestern Montag → heute Mittwoch → übermorgen Freitag."
+  }
+ ]
+}

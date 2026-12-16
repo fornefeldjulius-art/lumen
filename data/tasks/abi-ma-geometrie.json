@@ -1,0 +1,225 @@
+{
+ "topic": "abi-ma-geometrie",
+ "tasks": [
+  {
+   "id": "agv01",
+   "lv": 1,
+   "type": "number",
+   "q": "Berechne die Länge des Vektors (2 | 3 | 6).",
+   "answer": 7.0,
+   "explain": "|v| = √(2² + 3² + 6²) = √49 = 7.",
+   "tol": 0.01
+  },
+  {
+   "id": "agv02",
+   "lv": 1,
+   "type": "number",
+   "q": "Berechne die Länge des Vektors (1 | 4 | 8).",
+   "answer": 9.0,
+   "explain": "|v| = √(1² + 4² + 8²) = √81 = 9.",
+   "tol": 0.01
+  },
+  {
+   "id": "agv03",
+   "lv": 1,
+   "type": "number",
+   "q": "Berechne die Länge des Vektors (2 | 6 | 9).",
+   "answer": 11.0,
+   "explain": "|v| = √(2² + 6² + 9²) = √121 = 11.",
+   "tol": 0.01
+  },
+  {
+   "id": "agv04",
+   "lv": 1,
+   "type": "number",
+   "q": "Berechne die Länge des Vektors (4 | 4 | 7).",
+   "answer": 9.0,
+   "explain": "|v| = √(4² + 4² + 7²) = √81 = 9.",
+   "tol": 0.01
+  },
+  {
+   "id": "agv05",
+   "lv": 2,
+   "type": "number",
+   "q": "Berechne das Skalarprodukt von a = (1 | 2 | 3) und b = (4 | -1 | 2).",
+   "answer": 8,
+   "explain": "1·4 + 2·-1 + 3·2 = 8."
+  },
+  {
+   "id": "agv06",
+   "lv": 2,
+   "type": "number",
+   "q": "Berechne das Skalarprodukt von a = (2 | 0 | 5) und b = (1 | 3 | -1).",
+   "answer": -3,
+   "explain": "2·1 + 0·3 + 5·-1 = -3."
+  },
+  {
+   "id": "agv07",
+   "lv": 2,
+   "type": "number",
+   "q": "Berechne das Skalarprodukt von a = (3 | -2 | 1) und b = (2 | 3 | 0).",
+   "answer": 0,
+   "explain": "3·2 + -2·3 + 1·0 = 0. Das Skalarprodukt ist 0: Die Vektoren sind orthogonal."
+  },
+  {
+   "id": "agv08",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie weit sind die Punkte A(1 | 2 | 3) und B(3 | 4 | 4) voneinander entfernt?",
+   "answer": 3.0,
+   "explain": "|AB| = √(2² + 2² + 1²) = 3.",
+   "tol": 0.01
+  },
+  {
+   "id": "agv09",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie weit sind die Punkte A(0 | 0 | 0) und B(2 | 3 | 6) voneinander entfernt?",
+   "answer": 7.0,
+   "explain": "|AB| = √(2² + 3² + 6²) = 7.",
+   "tol": 0.01
+  },
+  {
+   "id": "agv10",
+   "lv": 1,
+   "type": "number",
+   "q": "Mittelpunkt von A(2 | 4 | 6) und B(4 | 0 | 2): Wie groß ist die x-Koordinate?",
+   "answer": 3,
+   "explain": "M = ((2 + 4) : 2 | (4 + 0) : 2 | (6 + 2) : 2) = (3 | 2 | 4)."
+  },
+  {
+   "id": "agv11",
+   "lv": 3,
+   "type": "number",
+   "q": "Für welches t ist (t | 2 | 1) orthogonal zu (2 | −1 | 4)?",
+   "answer": -1,
+   "explain": "2t − 2 + 4 = 0 → 2t = −2 → t = −1."
+  },
+  {
+   "id": "agv12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie lautet die Parameterform einer Geraden?",
+   "options": [
+    "g: x = p + t · u",
+    "g: y = mx + b allein",
+    "g: x² + y² = r²",
+    "g: n · x = d"
+   ],
+   "answer": 0,
+   "explain": "p ist der Stützvektor, u der Richtungsvektor."
+  },
+  {
+   "id": "agv13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Woran erkennt man, dass zwei Vektoren orthogonal sind?",
+   "options": [
+    "Ihr Skalarprodukt ist 0.",
+    "Sie sind gleich lang.",
+    "Ihre Summe ist 0.",
+    "Sie sind Vielfache voneinander."
+   ],
+   "answer": 0,
+   "explain": "Orthogonal = senkrecht zueinander."
+  },
+  {
+   "id": "agv14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wann sind zwei Vektoren kollinear?",
+   "options": [
+    "wenn einer ein Vielfaches des anderen ist",
+    "wenn ihr Skalarprodukt 0 ist",
+    "wenn sie gleich lang sind",
+    "wenn sie verschiedene Richtungen haben"
+   ],
+   "answer": 0,
+   "explain": "Kollineare Richtungsvektoren: Geraden sind parallel oder identisch."
+  },
+  {
+   "id": "agv15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Lagen können zwei Geraden im Raum zueinander haben?",
+   "options": [
+    "identisch, parallel, schneidend oder windschief",
+    "nur parallel oder schneidend",
+    "nur schneidend",
+    "nur identisch"
+   ],
+   "answer": 0,
+   "explain": "Windschief: nicht parallel, aber ohne Schnittpunkt."
+  },
+  {
+   "id": "agv16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Normalenvektor einer Ebene?",
+   "options": [
+    "ein Vektor, der senkrecht auf der Ebene steht",
+    "ein Vektor in der Ebene",
+    "der Stützvektor",
+    "ein Vektor der Länge 1 in der Ebene"
+   ],
+   "answer": 0,
+   "explain": "Koordinatenform: n₁x + n₂y + n₃z = d."
+  },
+  {
+   "id": "agv17",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Ortsvektor?",
+   "options": [
+    "der Vektor vom Ursprung zu einem Punkt",
+    "ein Vektor der Länge 0",
+    "ein Normalenvektor",
+    "ein Richtungsvektor einer Ebene"
+   ],
+   "answer": 0,
+   "explain": "Der Ortsvektor von P(1 | 2 | 3) ist (1 | 2 | 3)."
+  },
+  {
+   "id": "agv18",
+   "lv": 2,
+   "type": "mc",
+   "q": "Liegt der Punkt P(3 | 5 | 7) auf der Geraden x = (1 | 1 | 1) + t · (1 | 2 | 3)?",
+   "options": [
+    "Ja, für t = 2.",
+    "Nein.",
+    "Ja, für t = 3.",
+    "Nur für t = 0."
+   ],
+   "answer": 0,
+   "explain": "(1 + 2 | 1 + 4 | 1 + 6) = (3 | 5 | 7). Für alle Koordinaten dasselbe t."
+  },
+  {
+   "id": "agv19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie berechnet man den Vektor AB aus A und B?",
+   "options": [
+    "B − A (Spitze minus Fuß)",
+    "A − B",
+    "A + B",
+    "A · B"
+   ],
+   "answer": 0,
+   "explain": "Merksatz: „Spitze minus Fuß“."
+  },
+  {
+   "id": "agv20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie berechnet man den Winkel zwischen zwei Vektoren?",
+   "options": [
+    "cos α = (a · b) : (|a| · |b|)",
+    "sin α = a + b",
+    "tan α = |a| : |b|",
+    "α = a · b"
+   ],
+   "answer": 0,
+   "explain": "Das Skalarprodukt verbindet Längen und Winkel."
+  }
+ ]
+}

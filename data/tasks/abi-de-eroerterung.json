@@ -1,0 +1,295 @@
+{
+ "topic": "abi-de-eroerterung",
+ "tasks": [
+  {
+   "id": "ade01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist eine lineare Erörterung?",
+   "options": [
+    "Man begründet nur eine Position und steigert die Argumente.",
+    "Man wägt Pro und Contra ab.",
+    "Man fasst einen Text zusammen.",
+    "Man schreibt eine Geschichte."
+   ],
+   "answer": 0,
+   "explain": "Die dialektische (antithetische) Erörterung wägt beide Seiten ab."
+  },
+  {
+   "id": "ade02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie ordnet man Argumente meist bei der eigenen Position?",
+   "options": [
+    "vom schwächsten zum stärksten",
+    "vom stärksten zum schwächsten",
+    "zufällig",
+    "alphabetisch"
+   ],
+   "answer": 0,
+   "explain": "Das stärkste Argument bleibt am Ende im Gedächtnis."
+  },
+  {
+   "id": "ade03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Synthese in der dialektischen Erörterung?",
+   "options": [
+    "eine abwägende Lösung oder ein Kompromiss am Schluss",
+    "das erste Argument",
+    "ein Zitat",
+    "eine Gegenthese"
+   ],
+   "answer": 0,
+   "explain": "These – Antithese – Synthese."
+  },
+  {
+   "id": "ade04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was gehört zu einem vollständigen Argument?",
+   "options": [
+    "Behauptung, Begründung und Beispiel oder Beleg",
+    "nur eine Behauptung",
+    "eine Frage",
+    "eine Überschrift"
+   ],
+   "answer": 0,
+   "explain": "Das nennt man auch Dreischritt."
+  },
+  {
+   "id": "ade05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Autoritätsargument?",
+   "options": [
+    "Man stützt sich auf die Aussage einer Fachperson oder Institution.",
+    "Man beruft sich auf eigene Erfahrung.",
+    "Man nutzt Statistiken.",
+    "Man stellt eine Frage."
+   ],
+   "answer": 0,
+   "explain": "Weitere Typen: Faktenargument, normatives Argument, Analogie."
+  },
+  {
+   "id": "ade06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein normatives Argument?",
+   "options": [
+    "Es beruft sich auf Werte oder Normen wie Gerechtigkeit.",
+    "Es nutzt Zahlen.",
+    "Es zitiert Experten.",
+    "Es erzählt eine Geschichte."
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Bildung ist ein Menschenrecht.“"
+  },
+  {
+   "id": "ade07",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Texterörterung?",
+   "options": [
+    "Man setzt sich mit der Argumentation eines vorgegebenen Textes auseinander.",
+    "Man erörtert ein Thema ohne Text.",
+    "Man schreibt eine Inhaltsangabe.",
+    "Man interpretiert ein Gedicht."
+   ],
+   "answer": 0,
+   "explain": "Erst Analyse der Textargumentation, dann eigene Stellungnahme."
+  },
+  {
+   "id": "ade08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Funktion hat die Einleitung einer Erörterung?",
+   "options": [
+    "zum Thema hinführen und die Leitfrage nennen",
+    "alle Argumente aufzählen",
+    "das Fazit ziehen",
+    "den Autor kritisieren"
+   ],
+   "answer": 0,
+   "explain": "Möglich: aktueller Anlass, Zitat, Definition."
+  },
+  {
+   "id": "ade09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Scheinargument?",
+   "options": [
+    "eine Aussage, die nur wie ein Argument wirkt, aber nichts begründet",
+    "ein starkes Faktenargument",
+    "eine Statistik",
+    "eine Fußnote"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Das war schon immer so.“"
+  },
+  {
+   "id": "ade10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „entkräften“?",
+   "options": [
+    "ein Gegenargument mit Gründen abschwächen oder widerlegen",
+    "ein Argument wiederholen",
+    "ein Argument ignorieren",
+    "ein Argument verstärken"
+   ],
+   "answer": 0,
+   "explain": "Typische Wendungen: „Zwar … aber …“, „Dem lässt sich entgegenhalten …“"
+  },
+  {
+   "id": "ade11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Überleitung leitet ein Gegenargument ein?",
+   "options": [
+    "Dem steht jedoch gegenüber, dass …",
+    "Zudem …",
+    "Ein weiterer Vorteil ist …",
+    "Abschließend …"
+   ],
+   "answer": 0,
+   "explain": "Gegensätzliche Konnektoren: jedoch, allerdings, dennoch."
+  },
+  {
+   "id": "ade12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was steht im Schluss einer Erörterung?",
+   "options": [
+    "ein begründetes Fazit, gegebenenfalls ein Ausblick",
+    "ein neues Hauptargument",
+    "eine Inhaltsangabe",
+    "nur ein Zitat"
+   ],
+   "answer": 0,
+   "explain": "Keine neuen Argumente mehr im Schluss."
+  },
+  {
+   "id": "ade13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Analogie als Argument?",
+   "options": [
+    "ein Vergleich mit einem ähnlichen Fall",
+    "eine Statistik",
+    "eine Definition",
+    "eine Expertenmeinung"
+   ],
+   "answer": 0,
+   "explain": "Analogien veranschaulichen, beweisen aber nichts."
+  },
+  {
+   "id": "ade14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Faktenargument?",
+   "options": [
+    "Es stützt sich auf überprüfbare Tatsachen oder Zahlen.",
+    "Es beruft sich auf Gefühle.",
+    "Es ist eine Vermutung.",
+    "Es ist ein Zitat ohne Quelle."
+   ],
+   "answer": 0,
+   "explain": "Am überzeugendsten, wenn die Quelle genannt wird."
+  },
+  {
+   "id": "ade15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „Sachlichkeit“ in einer Erörterung?",
+   "options": [
+    "nachvollziehbar begründen, ohne Polemik oder Beleidigung",
+    "keine eigene Meinung haben",
+    "möglichst emotional schreiben",
+    "Umgangssprache verwenden"
+   ],
+   "answer": 0,
+   "explain": "Auch die eigene Meinung muss sachlich begründet sein."
+  },
+  {
+   "id": "ade16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wann ist eine dialektische Erörterung sinnvoll?",
+   "options": [
+    "bei einer Entscheidungsfrage mit Pro und Contra",
+    "bei einer Gedichtanalyse",
+    "bei einer Inhaltsangabe",
+    "bei einem Bericht"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Sollte das Wahlalter auf 16 gesenkt werden?“"
+  },
+  {
+   "id": "ade17",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist eine These?",
+   "options": [
+    "eine Behauptung, die begründet werden muss",
+    "ein bewiesener Fakt",
+    "eine Frage",
+    "ein Beispiel"
+   ],
+   "answer": 0,
+   "explain": "Thesen sind strittig, sonst bräuchte man nicht zu argumentieren."
+  },
+  {
+   "id": "ade18",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne den Aufbau einer dialektischen Erörterung (Sanduhr-Prinzip).",
+   "items": [
+    "Einleitung",
+    "Contra-Argumente (stark → schwach)",
+    "Pro-Argumente (schwach → stark)",
+    "Fazit mit eigener Position"
+   ],
+   "explain": "Beim Sanduhr-Prinzip endet die Gegenseite mit dem schwächsten Argument, die eigene beginnt dort."
+  },
+  {
+   "id": "ade19",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Argumenttypen zu.",
+   "pairs": [
+    [
+     "Faktenargument",
+     "72 % der Befragten …"
+    ],
+    [
+     "Autoritätsargument",
+     "Laut Bundesgesundheitsministerium …"
+    ],
+    [
+     "normatives Argument",
+     "Jeder Mensch hat ein Recht auf …"
+    ],
+    [
+     "Analogie",
+     "So wie beim Autofahren …"
+    ]
+   ],
+   "explain": "Abwechslung bei den Argumenttypen macht eine Erörterung überzeugender."
+  },
+  {
+   "id": "ade20",
+   "lv": 3,
+   "type": "tf",
+   "q": "Im Schluss einer Erörterung darf man ein ganz neues starkes Argument bringen.",
+   "answer": false,
+   "reasons": [
+    "Neue Argumente gehören in den Hauptteil, der Schluss zieht ein Fazit.",
+    "Der Schluss ist nur für neue Argumente da.",
+    "Eine Erörterung hat keinen Schluss."
+   ],
+   "reason": 0,
+   "explain": "Im Schluss: Ergebnis, Abwägung, eventuell Ausblick."
+  }
+ ]
+}

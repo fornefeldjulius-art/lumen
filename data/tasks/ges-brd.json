@@ -1,0 +1,265 @@
+{
+ "topic": "ges-brd",
+ "tasks": [
+  {
+   "id": "gbr01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wann wurden die Bundesrepublik und die DDR gegründet?",
+   "options": [
+    "1949",
+    "1945",
+    "1961",
+    "1990"
+   ],
+   "answer": 0,
+   "explain": "Die BRD im Mai, die DDR im Oktober 1949."
+  },
+  {
+   "id": "gbr02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wann wurde die Berliner Mauer gebaut?",
+   "options": [
+    "1961",
+    "1949",
+    "1953",
+    "1989"
+   ],
+   "answer": 0,
+   "explain": "Am 13. August 1961."
+  },
+  {
+   "id": "gbr03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wann fiel die Berliner Mauer?",
+   "options": [
+    "am 9. November 1989",
+    "am 3. Oktober 1990",
+    "am 13. August 1961",
+    "am 17. Juni 1953"
+   ],
+   "answer": 0,
+   "explain": "Friedliche Proteste in der DDR gingen voraus."
+  },
+  {
+   "id": "gbr04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was feiern wir am 3. Oktober?",
+   "options": [
+    "den Tag der Deutschen Einheit",
+    "den Mauerfall",
+    "das Kriegsende",
+    "die Gründung der EU"
+   ],
+   "answer": 0,
+   "explain": "Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei."
+  },
+  {
+   "id": "gbr05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer war der erste Bundeskanzler der Bundesrepublik?",
+   "options": [
+    "Konrad Adenauer",
+    "Helmut Kohl",
+    "Willy Brandt",
+    "Ludwig Erhard"
+   ],
+   "answer": 0,
+   "explain": "Adenauer regierte von 1949 bis 1963."
+  },
+  {
+   "id": "gbr06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was war der „Kalte Krieg“?",
+   "options": [
+    "der Konflikt zwischen den USA und der Sowjetunion ohne direkten Krieg gegeneinander",
+    "ein Krieg im Winter",
+    "der Zweite Weltkrieg",
+    "ein Handelsstreit mit China"
+   ],
+   "answer": 0,
+   "explain": "Deutschland lag genau an der Grenze der beiden Blöcke."
+  },
+  {
+   "id": "gbr07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was war die Stasi?",
+   "options": [
+    "die Geheimpolizei der DDR",
+    "eine Partei in Westdeutschland",
+    "ein Sportverein",
+    "eine Zeitung"
+   ],
+   "answer": 0,
+   "explain": "Sie überwachte Millionen Menschen."
+  },
+  {
+   "id": "gbr08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wofür steht „Wirtschaftswunder“?",
+   "options": [
+    "den schnellen Aufschwung Westdeutschlands in den 1950er-Jahren",
+    "die Inflation 1923",
+    "die Wiedervereinigung",
+    "den Mauerbau"
+   ],
+   "answer": 0,
+   "explain": "Verbunden mit Ludwig Erhard und der sozialen Marktwirtschaft."
+  },
+  {
+   "id": "gbr09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was war der Marshallplan?",
+   "options": [
+    "ein US-Hilfsprogramm zum Wiederaufbau Europas",
+    "ein Plan für den Mauerbau",
+    "ein Militärbündnis",
+    "eine Währungsreform der DDR"
+   ],
+   "answer": 0,
+   "explain": "Westdeutschland erhielt Kredite und Waren."
+  },
+  {
+   "id": "gbr10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wofür kniete Bundeskanzler Willy Brandt 1970 in Warschau nieder?",
+   "options": [
+    "als Bitte um Vergebung für deutsche Verbrechen",
+    "um einen Vertrag zu unterschreiben",
+    "wegen einer Verletzung",
+    "als Teil einer Sportveranstaltung"
+   ],
+   "answer": 0,
+   "explain": "Der Kniefall wurde zum Symbol der Versöhnungspolitik."
+  },
+  {
+   "id": "gbr11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Bundeskanzler gilt als „Kanzler der Einheit“?",
+   "options": [
+    "Helmut Kohl",
+    "Gerhard Schröder",
+    "Angela Merkel",
+    "Helmut Schmidt"
+   ],
+   "answer": 0,
+   "explain": "Kohl regierte von 1982 bis 1998."
+  },
+  {
+   "id": "gbr12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was geschah am 17. Juni 1953 in der DDR?",
+   "options": [
+    "ein Volksaufstand, den sowjetische Panzer niederschlugen",
+    "der Mauerfall",
+    "die Gründung der DDR",
+    "die erste freie Wahl"
+   ],
+   "answer": 0,
+   "explain": "In Westdeutschland war der 17. Juni lange ein Feiertag."
+  },
+  {
+   "id": "gbr13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Rufe prägten die Montagsdemonstrationen 1989?",
+   "options": [
+    "„Wir sind das Volk!“",
+    "„Freiheit für Afrika!“",
+    "„Make love, not war!“",
+    "„Yes, we can!“"
+   ],
+   "answer": 0,
+   "explain": "Später hieß es auch „Wir sind ein Volk!“"
+  },
+  {
+   "id": "gbr14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Stadt war Hauptstadt der Bundesrepublik vor 1990?",
+   "options": [
+    "Bonn",
+    "Berlin",
+    "Frankfurt",
+    "Köln"
+   ],
+   "answer": 0,
+   "explain": "1991 beschloss der Bundestag den Umzug nach Berlin."
+  },
+  {
+   "id": "gbr15",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Gründung von Bundesrepublik und DDR?",
+   "answer": 1949,
+   "explain": "Gründung von Bundesrepublik und DDR: 1949.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gbr16",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Bau der Berliner Mauer?",
+   "answer": 1961,
+   "explain": "Bau der Berliner Mauer: 1961.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gbr17",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Fall der Berliner Mauer?",
+   "answer": 1989,
+   "explain": "Fall der Berliner Mauer: 1989.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gbr18",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Deutsche Einheit?",
+   "answer": 1990,
+   "explain": "Deutsche Einheit: 1990.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gbr19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
+   "items": [
+    "Gründung von Bundesrepublik und DDR",
+    "Volksaufstand in der DDR",
+    "Bau der Berliner Mauer",
+    "Fall der Berliner Mauer",
+    "Deutsche Einheit"
+   ],
+   "explain": "1949 → 1953 → 1961 → 1989 → 1990"
+  },
+  {
+   "id": "gbr20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was symbolisierte das Brandenburger Tor im geteilten Berlin?",
+   "options": [
+    "die Teilung Deutschlands, nach 1989 die Einheit",
+    "den Sieg im Ersten Weltkrieg",
+    "den Hafen Berlins",
+    "die Hanse"
+   ],
+   "answer": 0,
+   "explain": "Es stand direkt an der Mauer im Sperrgebiet."
+  }
+ ]
+}

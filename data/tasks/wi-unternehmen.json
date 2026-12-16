@@ -1,0 +1,278 @@
+{
+ "topic": "wi-unternehmen",
+ "tasks": [
+  {
+   "id": "wun01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist das Ziel der meisten Unternehmen?",
+   "options": [
+    "Gewinn erzielen",
+    "Steuern vermeiden",
+    "Kunden verlieren",
+    "möglichst viel ausgeben"
+   ],
+   "answer": 0,
+   "explain": "Gewinn = Erlöse − Kosten. Daneben gibt es soziale und ökologische Ziele."
+  },
+  {
+   "id": "wun02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „GmbH“?",
+   "options": [
+    "Gesellschaft mit beschränkter Haftung",
+    "Große Marken bei Handel",
+    "Gesetz mit besonderer Haftung",
+    "Gemeinsame Mitarbeiterbörse"
+   ],
+   "answer": 0,
+   "explain": "Die Gesellschafter haften nur mit ihrer Einlage, Mindeststammkapital 25.000 €."
+  },
+  {
+   "id": "wun03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer haftet bei einem Einzelunternehmen?",
+   "options": [
+    "der Inhaber mit seinem gesamten Vermögen",
+    "niemand",
+    "nur die Bank",
+    "der Staat"
+   ],
+   "answer": 0,
+   "explain": "Darum ist ein Einzelunternehmen einfach zu gründen, aber riskanter."
+  },
+  {
+   "id": "wun04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Businessplan?",
+   "options": [
+    "eine Planung der Geschäftsidee mit Zahlen, Markt und Finanzierung",
+    "ein Arbeitsvertrag",
+    "ein Steuerbescheid",
+    "eine Werbeanzeige"
+   ],
+   "answer": 0,
+   "explain": "Banken verlangen ihn meist vor einem Kredit."
+  },
+  {
+   "id": "wun05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Start-up?",
+   "options": [
+    "ein junges Unternehmen mit innovativer Idee",
+    "ein alter Großkonzern",
+    "eine Behörde",
+    "ein Verein"
+   ],
+   "answer": 0,
+   "explain": "Viele Start-ups wachsen schnell und brauchen dafür Investoren."
+  },
+  {
+   "id": "wun06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind Produktionsfaktoren?",
+   "options": [
+    "Arbeit, Boden und Kapital (und Wissen)",
+    "Geld, Gold und Glück",
+    "Kunden, Lieferanten, Steuern",
+    "Montag bis Freitag"
+   ],
+   "answer": 0,
+   "explain": "Sie werden kombiniert, um Güter herzustellen."
+  },
+  {
+   "id": "wun07",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Aktiengesellschaft (AG)?",
+   "options": [
+    "ein Unternehmen, dessen Kapital in Aktien aufgeteilt ist",
+    "eine Firma eines einzelnen Handwerkers",
+    "eine Bank des Staates",
+    "ein Verein ohne Gewinn"
+   ],
+   "answer": 0,
+   "explain": "Aktionäre sind Miteigentümer und erhalten eventuell Dividenden."
+  },
+  {
+   "id": "wun08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet Arbeitsteilung?",
+   "options": [
+    "Aufgaben werden auf Spezialisten verteilt.",
+    "Jeder macht alles.",
+    "Nur die Hälfte arbeitet.",
+    "Arbeit wird halbiert bezahlt."
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Fließband in der Autoproduktion."
+  },
+  {
+   "id": "wun09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist der Unterschied zwischen Umsatz und Gewinn?",
+   "options": [
+    "Umsatz sind alle Einnahmen, Gewinn bleibt nach Abzug der Kosten.",
+    "Es gibt keinen Unterschied.",
+    "Gewinn ist immer größer.",
+    "Umsatz ist das Gehalt."
+   ],
+   "answer": 0,
+   "explain": "Ein hoher Umsatz bedeutet nicht automatisch Gewinn."
+  },
+  {
+   "id": "wun10",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Kunde?",
+   "options": [
+    "jemand, der Waren oder Dienstleistungen kauft",
+    "jemand, der Ware herstellt",
+    "ein Mitarbeiter",
+    "ein Konkurrent"
+   ],
+   "answer": 0,
+   "explain": "Ohne Kunden kein Unternehmen."
+  },
+  {
+   "id": "wun11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Betriebsrat?",
+   "options": [
+    "die gewählte Vertretung der Beschäftigten im Betrieb",
+    "der Chef der Firma",
+    "ein Kunde",
+    "eine Steuerbehörde"
+   ],
+   "answer": 0,
+   "explain": "Er hat Mitbestimmungsrechte, z. B. bei Arbeitszeiten."
+  },
+  {
+   "id": "wun12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist Corporate Social Responsibility?",
+   "options": [
+    "Verantwortung von Unternehmen für Gesellschaft und Umwelt",
+    "ein Steuertrick",
+    "eine Werbekampagne allein",
+    "eine Rechtsform"
+   ],
+   "answer": 0,
+   "explain": "Zum Beispiel faire Lieferketten oder Klimaschutz."
+  },
+  {
+   "id": "wun13",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Schülerkiosk verkauft 200 Stück zu 4 €. Jedes Stück kostet im Einkauf 2,5 €. Wie hoch ist der Gewinn?",
+   "answer": 300.0,
+   "explain": "(4 − 2,5) · 200 = 300 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wun14",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Schülerkiosk verkauft 150 Stück zu 12 €. Jedes Stück kostet im Einkauf 7 €. Wie hoch ist der Gewinn?",
+   "answer": 750,
+   "explain": "(12 − 7) · 150 = 750 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wun15",
+   "lv": 3,
+   "type": "number",
+   "q": "Umsatz 80.000 €, Kosten 65.000 €. Wie hoch ist der Gewinn?",
+   "answer": 15000,
+   "explain": "80.000 € − 65.000 € = 15.000 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wun16",
+   "lv": 3,
+   "type": "number",
+   "q": "Bei welcher Menge erreicht ein Verkauf die Gewinnschwelle? Fixkosten 600 €, Preis 5 €, Kosten pro Stück 2 €.",
+   "answer": 200,
+   "explain": "Pro Stück bleiben 3 € (Deckungsbeitrag). 600 € : 3 € = 200 Stück.",
+   "unit": "Stück"
+  },
+  {
+   "id": "wun17",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Rechtsformen zu.",
+   "pairs": [
+    [
+     "Einzelunternehmen",
+     "Inhaber haftet voll"
+    ],
+    [
+     "GmbH",
+     "Haftung beschränkt"
+    ],
+    [
+     "AG",
+     "Kapital in Aktien"
+    ],
+    [
+     "Verein",
+     "meist ohne Gewinnziel"
+    ]
+   ],
+   "explain": "Die Rechtsform bestimmt Haftung und Gründungsaufwand."
+  },
+  {
+   "id": "wun18",
+   "lv": 2,
+   "type": "tf",
+   "q": "Eine Firma mit hohem Umsatz macht immer Gewinn.",
+   "answer": false,
+   "reasons": [
+    "Sind die Kosten höher als der Umsatz, entsteht Verlust.",
+    "Umsatz ist dasselbe wie Gewinn.",
+    "Firmen haben keine Kosten."
+   ],
+   "reason": 0,
+   "explain": "Gewinn = Umsatz − Kosten."
+  },
+  {
+   "id": "wun19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Lieferant?",
+   "options": [
+    "ein Unternehmen, das Waren oder Teile an andere Firmen liefert",
+    "ein Kunde im Laden",
+    "ein Paketbote allein",
+    "eine Bank"
+   ],
+   "answer": 0,
+   "explain": "Zum Beispiel liefert ein Reifenhersteller an Autobauer."
+  },
+  {
+   "id": "wun20",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Schritte einer Unternehmensgründung.",
+   "items": [
+    "Geschäftsidee",
+    "Marktanalyse",
+    "Businessplan",
+    "Finanzierung",
+    "Gewerbeanmeldung"
+   ],
+   "explain": "Ungefähre Reihenfolge, oft laufen Schritte parallel."
+  }
+ ]
+}

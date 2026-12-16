@@ -1,0 +1,265 @@
+{
+ "topic": "ges-antike",
+ "tasks": [
+  {
+   "id": "gan01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie nennt man die Zeit, aus der es keine schriftlichen Quellen gibt?",
+   "options": [
+    "Vorgeschichte (Ur- und Frühgeschichte)",
+    "Mittelalter",
+    "Neuzeit",
+    "Antike"
+   ],
+   "answer": 0,
+   "explain": "Mit der Erfindung der Schrift beginnt die Geschichte im engeren Sinn."
+  },
+  {
+   "id": "gan02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was änderte sich in der Jungsteinzeit grundlegend?",
+   "options": [
+    "Menschen wurden sesshaft und betrieben Ackerbau und Viehzucht.",
+    "Menschen erfanden das Auto.",
+    "Menschen zogen nur noch umher.",
+    "Es gab die ersten Städte mit Fabriken."
+   ],
+   "answer": 0,
+   "explain": "Man spricht von der neolithischen Revolution."
+  },
+  {
+   "id": "gan03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Woraus bestand die Schrift der alten Ägypter?",
+   "options": [
+    "aus Hieroglyphen",
+    "aus lateinischen Buchstaben",
+    "aus Runen",
+    "aus Zahlen"
+   ],
+   "answer": 0,
+   "explain": "Bilderschrift, die erst im 19. Jahrhundert entziffert wurde (Stein von Rosette)."
+  },
+  {
+   "id": "gan04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wozu dienten die Pyramiden von Gizeh?",
+   "options": [
+    "als Grabmäler für Pharaonen",
+    "als Wohnhäuser",
+    "als Kornspeicher",
+    "als Sternwarten"
+   ],
+   "answer": 0,
+   "explain": "Die Cheops-Pyramide ist über 4.500 Jahre alt."
+  },
+  {
+   "id": "gan05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Fluss machte die ägyptische Hochkultur möglich?",
+   "options": [
+    "der Nil",
+    "der Rhein",
+    "der Tigris allein",
+    "die Donau"
+   ],
+   "answer": 0,
+   "explain": "Die jährliche Nilflut brachte fruchtbaren Schlamm auf die Felder."
+  },
+  {
+   "id": "gan06",
+   "lv": 2,
+   "type": "mc",
+   "q": "In welcher griechischen Stadt entstand die erste Demokratie?",
+   "options": [
+    "Athen",
+    "Sparta",
+    "Rom",
+    "Troja"
+   ],
+   "answer": 0,
+   "explain": "Allerdings durften nur freie Männer mit Bürgerrecht mitbestimmen."
+  },
+  {
+   "id": "gan07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Demokratie“ wörtlich?",
+   "options": [
+    "Herrschaft des Volkes",
+    "Herrschaft eines Königs",
+    "Herrschaft der Reichen",
+    "Herrschaft der Götter"
+   ],
+   "answer": 0,
+   "explain": "griechisch: demos = Volk, kratein = herrschen."
+  },
+  {
+   "id": "gan08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wo fanden in der Antike die Olympischen Spiele statt?",
+   "options": [
+    "in Olympia",
+    "in Athen",
+    "in Rom",
+    "in Sparta"
+   ],
+   "answer": 0,
+   "explain": "Die ersten überlieferten Spiele fanden 776 v. Chr. statt."
+  },
+  {
+   "id": "gan09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer war Julius Caesar?",
+   "options": [
+    "ein römischer Feldherr und Politiker",
+    "ein griechischer Philosoph",
+    "ein ägyptischer Pharao",
+    "ein germanischer König"
+   ],
+   "answer": 0,
+   "explain": "Er wurde 44 v. Chr. ermordet."
+  },
+  {
+   "id": "gan10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie hieß die Grenzbefestigung der Römer in Germanien?",
+   "options": [
+    "Limes",
+    "Hadrianswall in Germanien",
+    "Chinesische Mauer",
+    "Atlantikwall"
+   ],
+   "answer": 0,
+   "explain": "Teile des Limes sind heute UNESCO-Welterbe."
+  },
+  {
+   "id": "gan11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was war die Varusschlacht?",
+   "options": [
+    "eine Niederlage römischer Legionen gegen Germanen im Jahr 9 n. Chr.",
+    "ein Sieg Roms über Karthago",
+    "eine Seeschlacht der Griechen",
+    "eine Schlacht im Mittelalter"
+   ],
+   "answer": 0,
+   "explain": "Danach gab Rom die Eroberung Germaniens bis zur Elbe auf."
+  },
+  {
+   "id": "gan12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Sprache sprachen die Römer?",
+   "options": [
+    "Latein",
+    "Griechisch allein",
+    "Italienisch",
+    "Englisch"
+   ],
+   "answer": 0,
+   "explain": "Viele deutsche Wörter stammen aus dem Lateinischen, z. B. Mauer (murus), Fenster (fenestra)."
+  },
+  {
+   "id": "gan13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Stadt war Rom ein großer Rivale um die Vorherrschaft im Mittelmeer?",
+   "options": [
+    "Karthago",
+    "Athen",
+    "Babylon",
+    "Köln"
+   ],
+   "answer": 0,
+   "explain": "In den Punischen Kriegen setzte sich Rom durch (Hannibal überquerte die Alpen mit Elefanten)."
+  },
+  {
+   "id": "gan14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche römische Stadt liegt im heutigen NRW?",
+   "options": [
+    "Köln (Colonia)",
+    "Pompeji",
+    "Karthago",
+    "Athen"
+   ],
+   "answer": 0,
+   "explain": "Der Name Köln kommt von „Colonia“."
+  },
+  {
+   "id": "gan15",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: erste überlieferte Olympische Spiele?",
+   "answer": -776,
+   "explain": "erste überlieferte Olympische Spiele: 776 v. Chr..",
+   "hint": "Jahreszahl eingeben (vor Christus als negative Zahl)"
+  },
+  {
+   "id": "gan16",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Ermordung Caesars?",
+   "answer": -44,
+   "explain": "Ermordung Caesars: 44 v. Chr..",
+   "hint": "Jahreszahl eingeben (vor Christus als negative Zahl)"
+  },
+  {
+   "id": "gan17",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Varusschlacht?",
+   "answer": 9,
+   "explain": "Varusschlacht: 9.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gan18",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Ende des Weströmischen Reiches?",
+   "answer": 476,
+   "explain": "Ende des Weströmischen Reiches: 476.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gan19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
+   "items": [
+    "Bau der Cheops-Pyramide (ungefähr)",
+    "erste überlieferte Olympische Spiele",
+    "Ermordung Caesars",
+    "Varusschlacht",
+    "Ende des Weströmischen Reiches"
+   ],
+   "explain": "2560 v. Chr. → 776 v. Chr. → 44 v. Chr. → 9 → 476"
+  },
+  {
+   "id": "gan20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „Romanisierung“?",
+   "options": [
+    "die Übernahme römischer Sprache, Kultur und Lebensweise in eroberten Gebieten",
+    "der Bau von Pyramiden",
+    "die Rückkehr zur Steinzeit",
+    "die Teilung des Römischen Reiches"
+   ],
+   "answer": 0,
+   "explain": "Straßen, Bäder und Städte nach römischem Vorbild entstanden."
+  }
+ ]
+}

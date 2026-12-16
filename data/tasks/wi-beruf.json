@@ -1,0 +1,296 @@
+{
+ "topic": "wi-beruf",
+ "tasks": [
+  {
+   "id": "wbe01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie heißt die Ausbildung, die im Betrieb und in der Berufsschule stattfindet?",
+   "options": [
+    "duale Ausbildung",
+    "Studium",
+    "Praktikum",
+    "Ehrenamt"
+   ],
+   "answer": 0,
+   "explain": "Typisch für Deutschland: Praxis im Betrieb, Theorie in der Berufsschule."
+  },
+  {
+   "id": "wbe02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie lange dauert eine duale Ausbildung meist?",
+   "options": [
+    "2 bis 3,5 Jahre",
+    "6 Monate",
+    "5 bis 7 Jahre",
+    "1 Woche"
+   ],
+   "answer": 0,
+   "explain": "Je nach Beruf und Vorbildung kann sie verkürzt werden."
+  },
+  {
+   "id": "wbe03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was gehört in eine Bewerbung?",
+   "options": [
+    "Anschreiben, Lebenslauf und Zeugnisse",
+    "nur ein Foto",
+    "Lieblingsfilme",
+    "Passwörter"
+   ],
+   "answer": 0,
+   "explain": "Ein Foto ist in Deutschland freiwillig."
+  },
+  {
+   "id": "wbe04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Assessment-Center?",
+   "options": [
+    "ein Auswahlverfahren mit Tests und Übungen",
+    "ein Einkaufszentrum",
+    "eine Berufsschule",
+    "ein Arbeitsvertrag"
+   ],
+   "answer": 0,
+   "explain": "Oft mit Gruppenaufgaben und Präsentationen."
+  },
+  {
+   "id": "wbe05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was solltest du im Vorstellungsgespräch tun?",
+   "options": [
+    "pünktlich sein und dich über den Betrieb informiert haben",
+    "das Handy benutzen",
+    "zu spät kommen",
+    "keine Fragen stellen"
+   ],
+   "answer": 0,
+   "explain": "Eigene Fragen zeigen Interesse."
+  },
+  {
+   "id": "wbe06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Praktikum?",
+   "options": [
+    "eine zeitlich begrenzte Mitarbeit, um einen Beruf kennenzulernen",
+    "eine Prüfung",
+    "eine Kündigung",
+    "eine Steuer"
+   ],
+   "answer": 0,
+   "explain": "Das Schülerpraktikum ist oft in Klasse 9 oder 10."
+  },
+  {
+   "id": "wbe07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wo findest du Hilfe bei der Berufswahl?",
+   "options": [
+    "bei der Berufsberatung der Agentur für Arbeit",
+    "beim Finanzamt",
+    "beim Ordnungsamt",
+    "bei der Polizei"
+   ],
+   "answer": 0,
+   "explain": "Auch Online-Tests und Berufsmessen helfen."
+  },
+  {
+   "id": "wbe08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Ausbildungsvertrag?",
+   "options": [
+    "ein schriftlicher Vertrag über Dauer, Vergütung und Inhalte der Ausbildung",
+    "ein Handyvertrag",
+    "ein Arbeitszeugnis",
+    "eine Prüfung"
+   ],
+   "answer": 0,
+   "explain": "Er wird bei der Kammer eingetragen (z. B. IHK, Handwerkskammer)."
+  },
+  {
+   "id": "wbe09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein duales Studium?",
+   "options": [
+    "Studium kombiniert mit Ausbildung oder Praxisphasen im Betrieb",
+    "zwei Studiengänge gleichzeitig",
+    "ein Studium nur online",
+    "ein Auslandssemester"
+   ],
+   "answer": 0,
+   "explain": "Man verdient dabei oft schon Geld."
+  },
+  {
+   "id": "wbe10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind Soft Skills?",
+   "options": [
+    "persönliche Fähigkeiten wie Teamfähigkeit und Zuverlässigkeit",
+    "Computerprogramme",
+    "weiche Kleidung",
+    "Schulnoten"
+   ],
+   "answer": 0,
+   "explain": "Arbeitgeber achten sehr darauf."
+  },
+  {
+   "id": "wbe11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie lange ist die Probezeit in einer Ausbildung höchstens?",
+   "options": [
+    "4 Monate",
+    "1 Woche",
+    "1 Jahr",
+    "6 Monate"
+   ],
+   "answer": 0,
+   "explain": "Mindestens 1, höchstens 4 Monate. In dieser Zeit kann leichter gekündigt werden."
+  },
+  {
+   "id": "wbe12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Lebenslauf?",
+   "options": [
+    "eine tabellarische Übersicht über Schule, Praktika und Fähigkeiten",
+    "ein Tagebuch",
+    "ein Aufsatz über Hobbys",
+    "ein Zeugnis"
+   ],
+   "answer": 0,
+   "explain": "Meist antichronologisch: das Neueste zuerst."
+  },
+  {
+   "id": "wbe13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was heißt „Fachkräftemangel“?",
+   "options": [
+    "Es fehlen gut ausgebildete Arbeitskräfte.",
+    "Es gibt zu viele Arbeitskräfte.",
+    "Es fehlen Maschinen.",
+    "Es gibt keine Schulen."
+   ],
+   "answer": 0,
+   "explain": "Besonders in Pflege, Handwerk und IT."
+  },
+  {
+   "id": "wbe14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Berufskolleg in NRW?",
+   "options": [
+    "eine berufsbildende Schule mit Berufsschule und Wegen zu höheren Abschlüssen",
+    "ein Gymnasium",
+    "eine Universität",
+    "ein Ausbildungsbetrieb"
+   ],
+   "answer": 0,
+   "explain": "Dort kann man zum Beispiel Fachabitur oder Abitur machen."
+  },
+  {
+   "id": "wbe15",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Kammer ist für Handwerksberufe zuständig?",
+   "options": [
+    "die Handwerkskammer",
+    "die Ärztekammer",
+    "die Rechtsanwaltskammer",
+    "die Bundestagskammer"
+   ],
+   "answer": 0,
+   "explain": "Für Industrie und Handel: die IHK."
+  },
+  {
+   "id": "wbe16",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Schritte zur Ausbildung.",
+   "items": [
+    "Interessen herausfinden",
+    "Praktikum machen",
+    "Bewerbung schreiben",
+    "Vorstellungsgespräch",
+    "Ausbildungsvertrag"
+   ],
+   "explain": "Früh anfangen lohnt sich, viele Betriebe vergeben Plätze ein Jahr vorher."
+  },
+  {
+   "id": "wbe17",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Anschreiben",
+     "warum gerade ich"
+    ],
+    [
+     "Lebenslauf",
+     "Stationen und Fähigkeiten"
+    ],
+    [
+     "Zeugnis",
+     "Noten"
+    ],
+    [
+     "Praktikum",
+     "Einblick in den Beruf"
+    ]
+   ],
+   "explain": "Die Bausteine einer Bewerbung."
+  },
+  {
+   "id": "wbe18",
+   "lv": 2,
+   "type": "tf",
+   "q": "Mit einem guten Realschulabschluss (Fachoberschulreife) kann man nur eine Ausbildung machen, kein Abitur.",
+   "answer": false,
+   "reasons": [
+    "Mit Qualifikation kann man in die gymnasiale Oberstufe oder ans Berufskolleg wechseln.",
+    "Abitur geht nur am Gymnasium ab Klasse 5.",
+    "Nach Klasse 10 ist Schluss."
+   ],
+   "reason": 0,
+   "explain": "In NRW berechtigt die FOR mit Qualifikationsvermerk zur Oberstufe."
+  },
+  {
+   "id": "wbe19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was schreibst du in den Betreff eines Anschreibens?",
+   "options": [
+    "Bewerbung um einen Ausbildungsplatz als … (mit Kennziffer)",
+    "Hallo!",
+    "Bitte lesen!!!",
+    "Mein Lebenslauf"
+   ],
+   "answer": 0,
+   "explain": "Klar und sachlich."
+  },
+  {
+   "id": "wbe20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Initiativbewerbung?",
+   "options": [
+    "eine Bewerbung ohne ausgeschriebene Stelle",
+    "eine Bewerbung per Telefon",
+    "eine Bewerbung nach der Absage",
+    "eine Bewerbung für ein Studium"
+   ],
+   "answer": 0,
+   "explain": "Zeigt Eigeninitiative, besonders bei kleineren Betrieben."
+  }
+ ]
+}

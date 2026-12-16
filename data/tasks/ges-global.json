@@ -1,0 +1,296 @@
+{
+ "topic": "ges-global",
+ "tasks": [
+  {
+   "id": "ggl01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet Globalisierung?",
+   "options": [
+    "die weltweite Verflechtung von Wirtschaft, Politik und Kultur",
+    "das Rundsein der Erde",
+    "eine Weltkarte",
+    "der Bau von Globen"
+   ],
+   "answer": 0,
+   "explain": "Waren, Informationen und Menschen bewegen sich über Grenzen hinweg."
+  },
+  {
+   "id": "ggl02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Woher kommen viele T-Shirts, die bei uns verkauft werden?",
+   "options": [
+    "aus asiatischen Ländern wie Bangladesch",
+    "aus der Antarktis",
+    "meist aus Deutschland",
+    "aus dem Mittelmeer"
+   ],
+   "answer": 0,
+   "explain": "Niedrige Löhne machen die Produktion dort billig."
+  },
+  {
+   "id": "ggl03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Schwellenland?",
+   "options": [
+    "ein Land auf dem Weg vom Entwicklungs- zum Industrieland",
+    "ein Land ohne Grenzen",
+    "ein sehr kleines Land",
+    "ein Land in Europa"
+   ],
+   "answer": 0,
+   "explain": "Beispiele: Brasilien, Indien, Mexiko."
+  },
+  {
+   "id": "ggl04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Fairer Handel“?",
+   "options": [
+    "Produzenten erhalten faire Preise und bessere Arbeitsbedingungen.",
+    "Alle Waren sind kostenlos.",
+    "Nur reiche Länder handeln.",
+    "Preise werden ausgelost."
+   ],
+   "answer": 0,
+   "explain": "Erkennbar an Siegeln wie Fairtrade."
+  },
+  {
+   "id": "ggl05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Kontinent hat die meisten Einwohner?",
+   "options": [
+    "Asien",
+    "Afrika",
+    "Europa",
+    "Südamerika"
+   ],
+   "answer": 0,
+   "explain": "Etwa 60 % der Weltbevölkerung leben in Asien."
+  },
+  {
+   "id": "ggl06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Menschen leben ungefähr auf der Erde (2025)?",
+   "options": [
+    "etwa 8 Milliarden",
+    "etwa 800 Millionen",
+    "etwa 80 Milliarden",
+    "etwa 2 Milliarden"
+   ],
+   "answer": 0,
+   "explain": "Die Marke von 8 Milliarden wurde 2022 überschritten."
+  },
+  {
+   "id": "ggl07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind Push- und Pull-Faktoren?",
+   "options": [
+    "Gründe, warum Menschen ein Land verlassen oder in ein anderes ziehen",
+    "Kräfte in der Physik",
+    "Arten von Handel",
+    "Wetterlagen"
+   ],
+   "answer": 0,
+   "explain": "Push: Krieg, Armut. Pull: Arbeit, Sicherheit."
+  },
+  {
+   "id": "ggl08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was zeigt eine Bevölkerungspyramide mit breiter Basis?",
+   "options": [
+    "viele junge Menschen, hohe Geburtenrate",
+    "viele alte Menschen",
+    "gleich viele in allen Altersgruppen",
+    "mehr Männer als Frauen"
+   ],
+   "answer": 0,
+   "explain": "Typisch für viele Entwicklungsländer. Deutschland hat eher eine „Urnenform“."
+  },
+  {
+   "id": "ggl09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum werden Container für den Welthandel so wichtig?",
+   "options": [
+    "Sie machen den Transport schnell, sicher und günstig.",
+    "Sie sind besonders schön.",
+    "Man kann darin wohnen.",
+    "Sie ersetzen Flugzeuge vollständig."
+   ],
+   "answer": 0,
+   "explain": "Etwa 90 % des Welthandels laufen über Schiffe."
+  },
+  {
+   "id": "ggl10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist Urbanisierung?",
+   "options": [
+    "das Wachstum der Städte und des städtischen Lebens",
+    "das Wachstum von Wäldern",
+    "die Gründung von Dörfern",
+    "die Abwanderung aus Städten"
+   ],
+   "answer": 0,
+   "explain": "Heute lebt über die Hälfte der Menschen in Städten."
+  },
+  {
+   "id": "ggl11",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein „Global Player“?",
+   "options": [
+    "ein Unternehmen, das weltweit tätig ist",
+    "ein Fußballspieler",
+    "ein Computerspiel",
+    "ein Weltreisender"
+   ],
+   "answer": 0,
+   "explain": "Beispiele: große Autohersteller, Technologiekonzerne."
+  },
+  {
+   "id": "ggl12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Megastadt?",
+   "options": [
+    "eine Stadt mit über 10 Millionen Einwohnern",
+    "eine Stadt mit über 100.000 Einwohnern",
+    "eine Hauptstadt",
+    "eine Stadt mit vielen Hochhäusern"
+   ],
+   "answer": 0,
+   "explain": "Beispiele: Tokio, Delhi, Shanghai, São Paulo."
+  },
+  {
+   "id": "ggl13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Nachhaltigkeit“?",
+   "options": [
+    "so zu leben und zu wirtschaften, dass auch künftige Generationen gut leben können",
+    "möglichst viel zu verbrauchen",
+    "nur an heute zu denken",
+    "alles wegzuwerfen"
+   ],
+   "answer": 0,
+   "explain": "Der Begriff stammt ursprünglich aus der Forstwirtschaft."
+  },
+  {
+   "id": "ggl14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was sind die Nachhaltigkeitsziele der UN (SDGs)?",
+   "options": [
+    "17 Ziele für eine bessere Zukunft bis 2030",
+    "17 Sportarten der Olympischen Spiele",
+    "17 neue Staaten",
+    "17 Steuerarten"
+   ],
+   "answer": 0,
+   "explain": "Zum Beispiel: kein Hunger, hochwertige Bildung, Klimaschutz."
+  },
+  {
+   "id": "ggl15",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Land hat die meisten Einwohner?",
+   "options": [
+    "Indien",
+    "China",
+    "USA",
+    "Brasilien"
+   ],
+   "answer": 0,
+   "explain": "Indien hat China 2023 überholt."
+  },
+  {
+   "id": "ggl16",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Push-Faktor",
+     "Krieg im Heimatland"
+    ],
+    [
+     "Pull-Faktor",
+     "Arbeitsplätze im Zielland"
+    ],
+    [
+     "Schwellenland",
+     "Brasilien"
+    ],
+    [
+     "Megastadt",
+     "Tokio"
+    ]
+   ],
+   "explain": "Fachbegriffe der Geographie."
+  },
+  {
+   "id": "ggl17",
+   "lv": 2,
+   "type": "tf",
+   "q": "Globalisierung hat nur Vorteile.",
+   "answer": false,
+   "reasons": [
+    "Es gibt Gewinner und Verlierer, z. B. schlechte Arbeitsbedingungen oder Umweltschäden.",
+    "Globalisierung hat nur Nachteile.",
+    "Globalisierung gibt es nicht."
+   ],
+   "reason": 0,
+   "explain": "In Prüfungen solltest du immer beide Seiten abwägen."
+  },
+  {
+   "id": "ggl18",
+   "lv": 3,
+   "type": "order",
+   "q": "Ordne den Weg einer Jeans.",
+   "items": [
+    "Baumwollanbau",
+    "Spinnen und Färben",
+    "Nähen",
+    "Transport per Schiff",
+    "Verkauf im Laden"
+   ],
+   "explain": "Eine Jeans reist oft Zehntausende Kilometer."
+  },
+  {
+   "id": "ggl19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Stadt ist eine Megastadt in Afrika?",
+   "options": [
+    "Lagos",
+    "Kapstadt (kleiner)",
+    "Nairobi (kleiner)",
+    "Marrakesch"
+   ],
+   "answer": 0,
+   "explain": "Lagos in Nigeria gehört zu den am schnellsten wachsenden Städten der Welt."
+  },
+  {
+   "id": "ggl20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Freihandelsabkommen?",
+   "options": [
+    "ein Vertrag, der Zölle und Handelshemmnisse abbaut",
+    "ein Verbot von Handel",
+    "eine neue Währung",
+    "eine Grenze aus Stacheldraht"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Abkommen zwischen der EU und Kanada (CETA)."
+  }
+ ]
+}

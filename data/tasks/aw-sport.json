@@ -1,0 +1,291 @@
+{
+ "topic": "aw-sport",
+ "tasks": [
+  {
+   "id": "asp01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele Spieler hat eine Fußballmannschaft auf dem Feld?",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "Einschließlich Torwart."
+  },
+  {
+   "id": "asp02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie oft finden Olympische Sommerspiele statt?",
+   "options": [
+    "alle 4 Jahre",
+    "jedes Jahr",
+    "alle 2 Jahre",
+    "alle 10 Jahre"
+   ],
+   "answer": 0,
+   "explain": "Winter- und Sommerspiele wechseln sich im Zwei-Jahres-Rhythmus ab."
+  },
+  {
+   "id": "asp03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele Ringe hat das olympische Symbol?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "Sie stehen für die fünf Kontinente, die sich verbinden."
+  },
+  {
+   "id": "asp04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie lang ist ein Marathon?",
+   "options": [
+    "42,195 km",
+    "21,1 km",
+    "50 km",
+    "10 km"
+   ],
+   "answer": 0,
+   "explain": "Ein Halbmarathon ist halb so lang."
+  },
+  {
+   "id": "asp05",
+   "lv": 2,
+   "type": "mc",
+   "q": "In welcher Sportart gibt es einen „Slam Dunk“?",
+   "options": [
+    "Basketball",
+    "Tennis",
+    "Golf",
+    "Volleyball"
+   ],
+   "answer": 0,
+   "explain": "Der Ball wird von oben in den Korb gestopft."
+  },
+  {
+   "id": "asp06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Spieler hat eine Volleyballmannschaft auf dem Feld?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "Beim Beachvolleyball sind es 2."
+  },
+  {
+   "id": "asp07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie heißt ein Tennis-Turnier, bei dem ein Spieler alle vier großen Turniere in einem Jahr gewinnt?",
+   "options": [
+    "Grand Slam",
+    "Triple Crown",
+    "Hattrick",
+    "Golden Goal"
+   ],
+   "answer": 0,
+   "explain": "Die vier Turniere: Australian Open, French Open, Wimbledon, US Open."
+  },
+  {
+   "id": "asp08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie nennt man drei Tore eines Spielers in einem Spiel?",
+   "options": [
+    "Hattrick",
+    "Grand Slam",
+    "Elfmeter",
+    "Abseits"
+   ],
+   "answer": 0,
+   "explain": "Der Begriff kommt ursprünglich aus dem Cricket."
+  },
+  {
+   "id": "asp09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist die Höhe eines Basketballkorbs?",
+   "options": [
+    "3,05 m",
+    "2,50 m",
+    "3,50 m",
+    "4,00 m"
+   ],
+   "answer": 0,
+   "explain": "Das entspricht 10 Fuß."
+  },
+  {
+   "id": "asp10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Punkte gibt es im Basketball für einen Wurf von außerhalb der Dreierlinie?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Freiwürfe zählen 1 Punkt."
+  },
+  {
+   "id": "asp11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wo fanden die Olympischen Sommerspiele 2024 statt?",
+   "options": [
+    "in Paris",
+    "in Tokio",
+    "in Los Angeles",
+    "in Berlin"
+   ],
+   "answer": 0,
+   "explain": "2028 folgen Los Angeles, 2032 Brisbane."
+  },
+  {
+   "id": "asp12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Sportart verbindet Schwimmen, Radfahren und Laufen?",
+   "options": [
+    "Triathlon",
+    "Biathlon",
+    "Zehnkampf",
+    "Pentathlon"
+   ],
+   "answer": 0,
+   "explain": "Biathlon verbindet Skilanglauf und Schießen."
+  },
+  {
+   "id": "asp13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele Minuten dauert ein normales Fußballspiel ohne Nachspielzeit?",
+   "options": [
+    "90",
+    "60",
+    "80",
+    "120"
+   ],
+   "answer": 0,
+   "explain": "Zwei Halbzeiten zu je 45 Minuten."
+  },
+  {
+   "id": "asp14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist beim Fußball Abseits vereinfacht?",
+   "options": [
+    "Ein Angreifer ist beim Abspiel näher an der Torlinie als der vorletzte Abwehrspieler.",
+    "Ein Spieler steht außerhalb des Spielfelds.",
+    "Ein Spieler berührt den Ball mit der Hand.",
+    "Der Ball geht ins Aus."
+   ],
+   "answer": 0,
+   "explain": "Eine der am meisten diskutierten Regeln."
+  },
+  {
+   "id": "asp15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was misst man beim Hochsprung?",
+   "options": [
+    "die übersprungene Höhe",
+    "die Weite",
+    "die Zeit",
+    "die Punktzahl der Jury"
+   ],
+   "answer": 0,
+   "explain": "Der Fosbury-Flop (rückwärts) ist die heute übliche Technik."
+  },
+  {
+   "id": "asp16",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Farbe hat der Gürtel des höchsten Grades im Judo meist für Erwachsene?",
+   "options": [
+    "schwarz",
+    "weiß",
+    "gelb",
+    "grün"
+   ],
+   "answer": 0,
+   "explain": "Anfänger beginnen mit dem weißen Gürtel."
+  },
+  {
+   "id": "asp17",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Sportgeräte zu.",
+   "pairs": [
+    [
+     "Schläger",
+     "Tennis"
+    ],
+    [
+     "Puck",
+     "Eishockey"
+    ],
+    [
+     "Federball",
+     "Badminton"
+    ],
+    [
+     "Stab",
+     "Stabhochsprung"
+    ]
+   ],
+   "explain": "Jede Sportart hat ihr typisches Gerät."
+  },
+  {
+   "id": "asp18",
+   "lv": 2,
+   "type": "tf",
+   "q": "Bei Olympia gibt es nur Sommerspiele.",
+   "answer": false,
+   "reasons": [
+    "Es gibt auch Winterspiele, z. B. mit Skispringen und Eishockey.",
+    "Olympia gibt es nur im Winter.",
+    "Olympia findet jedes Jahr statt."
+   ],
+   "reason": 0,
+   "explain": "Die nächsten Winterspiele: 2026 in Mailand und Cortina."
+  },
+  {
+   "id": "asp19",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viele Minuten dauert ein Handballspiel bei Erwachsenen ohne Nachspielzeit?",
+   "answer": 60,
+   "explain": "2 · 30 Minuten.",
+   "unit": "min"
+  },
+  {
+   "id": "asp20",
+   "lv": 3,
+   "type": "mc",
+   "q": "In welcher Sportart gibt es den „Tie-Break“?",
+   "options": [
+    "Tennis (auch Volleyball)",
+    "Fußball",
+    "Schwimmen",
+    "Golf"
+   ],
+   "answer": 0,
+   "explain": "Er entscheidet einen Satz bei Gleichstand."
+  }
+ ]
+}

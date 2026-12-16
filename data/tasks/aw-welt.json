@@ -1,0 +1,296 @@
+{
+ "topic": "aw-welt",
+ "tasks": [
+  {
+   "id": "awe01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von USA?",
+   "options": [
+    "Washington, D. C.",
+    "Pretoria (Regierungssitz)",
+    "Peking",
+    "Moskau"
+   ],
+   "answer": 0,
+   "explain": "Washington, D. C. ist die Hauptstadt von USA."
+  },
+  {
+   "id": "awe02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Kanada?",
+   "options": [
+    "Ottawa",
+    "Washington, D. C.",
+    "Ankara",
+    "Kairo"
+   ],
+   "answer": 0,
+   "explain": "Ottawa ist die Hauptstadt von Kanada."
+  },
+  {
+   "id": "awe03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Brasilien?",
+   "options": [
+    "Brasília",
+    "Nairobi",
+    "Ottawa",
+    "Canberra"
+   ],
+   "answer": 0,
+   "explain": "Brasília ist die Hauptstadt von Brasilien."
+  },
+  {
+   "id": "awe04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Argentinien?",
+   "options": [
+    "Buenos Aires",
+    "Ottawa",
+    "Nairobi",
+    "Peking"
+   ],
+   "answer": 0,
+   "explain": "Buenos Aires ist die Hauptstadt von Argentinien."
+  },
+  {
+   "id": "awe05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Japan?",
+   "options": [
+    "Tokio",
+    "Seoul",
+    "Mexiko-Stadt",
+    "Pretoria (Regierungssitz)"
+   ],
+   "answer": 0,
+   "explain": "Tokio ist die Hauptstadt von Japan."
+  },
+  {
+   "id": "awe06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von China?",
+   "options": [
+    "Peking",
+    "Wellington",
+    "Seoul",
+    "Neu-Delhi"
+   ],
+   "answer": 0,
+   "explain": "Peking ist die Hauptstadt von China."
+  },
+  {
+   "id": "awe07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Indien?",
+   "options": [
+    "Neu-Delhi",
+    "Pretoria (Regierungssitz)",
+    "Buenos Aires",
+    "Ankara"
+   ],
+   "answer": 0,
+   "explain": "Neu-Delhi ist die Hauptstadt von Indien."
+  },
+  {
+   "id": "awe08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Australien?",
+   "options": [
+    "Canberra",
+    "Ottawa",
+    "Washington, D. C.",
+    "Mexiko-Stadt"
+   ],
+   "answer": 0,
+   "explain": "Canberra ist die Hauptstadt von Australien. Viele denken an Sydney."
+  },
+  {
+   "id": "awe09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Ägypten?",
+   "options": [
+    "Kairo",
+    "Buenos Aires",
+    "Moskau",
+    "Tokio"
+   ],
+   "answer": 0,
+   "explain": "Kairo ist die Hauptstadt von Ägypten."
+  },
+  {
+   "id": "awe10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Kenia?",
+   "options": [
+    "Nairobi",
+    "Ottawa",
+    "Seoul",
+    "Buenos Aires"
+   ],
+   "answer": 0,
+   "explain": "Nairobi ist die Hauptstadt von Kenia."
+  },
+  {
+   "id": "awe11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Südafrika?",
+   "options": [
+    "Pretoria (Regierungssitz)",
+    "Seoul",
+    "Ottawa",
+    "Neu-Delhi"
+   ],
+   "answer": 0,
+   "explain": "Pretoria (Regierungssitz) ist die Hauptstadt von Südafrika."
+  },
+  {
+   "id": "awe12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Mexiko?",
+   "options": [
+    "Mexiko-Stadt",
+    "Tokio",
+    "Canberra",
+    "Pretoria (Regierungssitz)"
+   ],
+   "answer": 0,
+   "explain": "Mexiko-Stadt ist die Hauptstadt von Mexiko."
+  },
+  {
+   "id": "awe13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt der Türkei?",
+   "options": [
+    "Ankara",
+    "Istanbul",
+    "Izmir",
+    "Antalya"
+   ],
+   "answer": 0,
+   "explain": "Istanbul ist die größte Stadt, Hauptstadt ist Ankara."
+  },
+  {
+   "id": "awe14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Auf welchem Kontinent liegt Kenia?",
+   "options": [
+    "Afrika",
+    "Asien",
+    "Südamerika",
+    "Australien"
+   ],
+   "answer": 0,
+   "explain": "Kenia liegt in Ostafrika am Äquator."
+  },
+  {
+   "id": "awe15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Fluss fließt durch Ägypten?",
+   "options": [
+    "der Nil",
+    "der Amazonas",
+    "der Mississippi",
+    "der Ganges"
+   ],
+   "answer": 0,
+   "explain": "Der Nil ist einer der längsten Flüsse der Welt."
+  },
+  {
+   "id": "awe16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist der höchste Berg der Erde?",
+   "options": [
+    "Mount Everest",
+    "K2",
+    "Kilimandscharo",
+    "Mont Blanc"
+   ],
+   "answer": 0,
+   "explain": "Etwa 8.849 m, im Himalaya an der Grenze von Nepal und China."
+  },
+  {
+   "id": "awe17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Ozean liegt zwischen Europa und Amerika?",
+   "options": [
+    "der Atlantik",
+    "der Pazifik",
+    "der Indische Ozean",
+    "das Mittelmeer"
+   ],
+   "answer": 0,
+   "explain": "Der Pazifik liegt zwischen Amerika und Asien."
+  },
+  {
+   "id": "awe18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Fluss führt das meiste Wasser der Welt?",
+   "options": [
+    "der Amazonas",
+    "der Nil",
+    "der Rhein",
+    "der Jangtse"
+   ],
+   "answer": 0,
+   "explain": "Er fließt durch den südamerikanischen Regenwald."
+  },
+  {
+   "id": "awe19",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Länder ihrem Kontinent zu.",
+   "pairs": [
+    [
+     "Japan",
+     "Asien"
+    ],
+    [
+     "Argentinien",
+     "Südamerika"
+    ],
+    [
+     "Ägypten",
+     "Afrika"
+    ],
+    [
+     "Neuseeland",
+     "Australien/Ozeanien"
+    ]
+   ],
+   "explain": "Sieben Kontinente, fünf Ozeane."
+  },
+  {
+   "id": "awe20",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches ist das flächenmäßig größte Land der Erde?",
+   "options": [
+    "Russland",
+    "Kanada",
+    "China",
+    "USA"
+   ],
+   "answer": 0,
+   "explain": "Russland erstreckt sich über elf Zeitzonen."
+  }
+ ]
+}

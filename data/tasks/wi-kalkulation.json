@@ -1,0 +1,241 @@
+{
+ "topic": "wi-kalkulation",
+ "tasks": [
+  {
+   "id": "wka01",
+   "lv": 1,
+   "type": "number",
+   "q": "Ein Artikel kostet 80 €. Es gibt 25 % Rabatt. Was ist der neue Preis?",
+   "answer": 60.0,
+   "explain": "80 € · 0,75 = 60 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wka02",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Artikel kostet 49,9 €. Es gibt 10 % Rabatt. Was ist der neue Preis?",
+   "answer": 44.91,
+   "explain": "49,9 € · 0,9 = 44,91 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wka03",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Artikel kostet 120 €. Es gibt 15 % Rabatt. Was ist der neue Preis?",
+   "answer": 102.0,
+   "explain": "120 € · 0,85 = 102 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wka04",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Nettopreis von 100 € plus 19 % Mehrwertsteuer ergibt welchen Bruttopreis?",
+   "answer": 119.0,
+   "explain": "100 € · 1,19 = 119 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wka05",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Nettopreis von 250 € plus 19 % Mehrwertsteuer ergibt welchen Bruttopreis?",
+   "answer": 297.5,
+   "explain": "250 € · 1,19 = 297,5 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wka06",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Bruttopreis von 119 € enthält 19 % Mehrwertsteuer. Wie hoch ist der Nettopreis?",
+   "answer": 100,
+   "explain": "119 € : 1,19 = 100 €. Nicht 19 % von 119 € abziehen!",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wka07",
+   "lv": 3,
+   "type": "number",
+   "q": "Einkauf 40 €, Händler schlägt 50 % auf. Wie hoch ist der Verkaufspreis (netto)?",
+   "answer": 60,
+   "explain": "40 € · 1,5 = 60 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wka08",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Shop gibt erst 20 % und dann noch einmal 10 % Rabatt auf 100 €. Wie hoch ist der Endpreis?",
+   "answer": 72,
+   "explain": "100 · 0,8 = 80, dann 80 · 0,9 = 72 €. Nicht 30 %!",
+   "unit": "€"
+  },
+  {
+   "id": "wka09",
+   "lv": 2,
+   "type": "number",
+   "q": "Skonto: Eine Rechnung über 500 € darf bei Zahlung innerhalb von 10 Tagen um 2 % gekürzt werden. Wie viel zahlt man?",
+   "answer": 490,
+   "explain": "500 € · 0,98 = 490 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wka10",
+   "lv": 3,
+   "type": "number",
+   "q": "Der Preis steigt von 80 € auf 92 €. Um wie viel Prozent?",
+   "answer": 15,
+   "explain": "12 € : 80 € = 0,15 = 15 %.",
+   "unit": "%"
+  },
+  {
+   "id": "wka11",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet Rabatt?",
+   "options": [
+    "ein Preisnachlass",
+    "ein Aufschlag",
+    "eine Steuer",
+    "ein Versandkosten"
+   ],
+   "answer": 0,
+   "explain": "Rabatt wird meist in Prozent angegeben."
+  },
+  {
+   "id": "wka12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Skonto?",
+   "options": [
+    "ein Preisnachlass bei schneller Zahlung",
+    "eine Mahngebühr",
+    "ein Mengenrabatt",
+    "eine Versicherung"
+   ],
+   "answer": 0,
+   "explain": "Typisch: 2 % bei Zahlung innerhalb von 10 Tagen."
+  },
+  {
+   "id": "wka13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie hoch ist der normale Mehrwertsteuersatz in Deutschland?",
+   "options": [
+    "19 %",
+    "7 %",
+    "16 %",
+    "25 %"
+   ],
+   "answer": 0,
+   "explain": "Der ermäßigte Satz von 7 % gilt z. B. für viele Lebensmittel und Bücher."
+  },
+  {
+   "id": "wka14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Für welches Produkt gilt meist der ermäßigte Steuersatz von 7 %?",
+   "options": [
+    "Brot",
+    "ein Smartphone",
+    "ein Auto",
+    "Benzin"
+   ],
+   "answer": 0,
+   "explain": "Grundnahrungsmittel sollen günstiger bleiben."
+  },
+  {
+   "id": "wka15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum sind 20 % und 10 % Rabatt nacheinander keine 30 %?",
+   "options": [
+    "Der zweite Rabatt bezieht sich auf den schon reduzierten Preis.",
+    "Weil der Händler schummelt.",
+    "Weil Rabatte addiert werden.",
+    "Weil die Steuer dazukommt."
+   ],
+   "answer": 0,
+   "explain": "Faktoren multiplizieren: 0,8 · 0,9 = 0,72, also 28 % Rabatt."
+  },
+  {
+   "id": "wka16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist der Deckungsbeitrag?",
+   "options": [
+    "Verkaufspreis minus variable Kosten pro Stück",
+    "der gesamte Umsatz",
+    "die Miete",
+    "der Gewinn nach Steuern"
+   ],
+   "answer": 0,
+   "explain": "Er deckt zuerst die Fixkosten, danach entsteht Gewinn."
+  },
+  {
+   "id": "wka17",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Schnäppchen?",
+   "options": [
+    "ein besonders günstiger Kauf",
+    "ein teurer Kauf",
+    "ein Rückgaberecht",
+    "eine Steuer"
+   ],
+   "answer": 0,
+   "explain": "Trotzdem prüfen: Brauche ich das wirklich?"
+  },
+  {
+   "id": "wka18",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viel kosten 3 Hefte zu je 1,45 €?",
+   "options": [
+    "4,35 €",
+    "4,25 €",
+    "4,45 €",
+    "3,45 €"
+   ],
+   "answer": 0,
+   "explain": "3 · 1,45 € = 4,35 €."
+  },
+  {
+   "id": "wka19",
+   "lv": 3,
+   "type": "mc",
+   "q": "Ein Händler kauft für 60 € ein und verkauft für 75 €. Wie hoch ist der Aufschlag in Prozent?",
+   "options": [
+    "25 %",
+    "15 %",
+    "20 %",
+    "75 %"
+   ],
+   "answer": 0,
+   "explain": "15 € : 60 € = 0,25 = 25 %."
+  },
+  {
+   "id": "wka20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „UVP“?",
+   "options": [
+    "unverbindliche Preisempfehlung des Herstellers",
+    "unbedingt vor Preis",
+    "Umsatz vor Pause",
+    "universeller Verkaufspreis"
+   ],
+   "answer": 0,
+   "explain": "Händler dürfen davon abweichen."
+  }
+ ]
+}

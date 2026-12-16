@@ -1,20 +1,24 @@
 // Lumen: Start, Navigation und Bildschirme.
 import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { isUnlocked as lockOpen, showLock } from './lock.js';
-import { loadContent, content } from './content.js';
+import { loadContent, content, syncOwn } from './content.js';
+import { renderOwn, renderOwnTopic } from './own.js';
+import { examCard, renderExamEdit, migrateExamDate } from './exams.js';
+import { renderTrainer, renderModule } from './trainer.js';
 import { buildRound, finishDay, previousDay, streak, topicStats, subjectStats, isUnlocked, refreshSet, refreshUnlocks, unlockHint, topicRec, weekTaskCount } from './learn.js';
 import { renderAlbum, albumCounts } from './album.js';
 import { openWriting, writingStatus } from './write.js';
 import { parseDuel, receiveDuel, renderDuel, startNewDuel, duelList, duelStatus } from './duel.js';
 import { BrainMap } from './map.js';
 import { runSession } from './session.js';
-
-const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+import { startRouter, navigate, currentPath } from './nav.js';
+import { h, openSheet, closeSheet, backBar } from './ui.js';
+import { renderSetup, renderProfile, needsSetup, profile } from './profile.js';
 const view = document.getElementById('view');
 const tabbar = document.getElementById('tabbar');
 let current = 'heute';
 let activeMap = null;
-const ui = { go: (...a) => go(...a), openSheet: (...a) => openSheet(...a), closeSheet: () => closeSheet() };
+const ui = { go: (...a) => go(...a), openSheet: (...a) => openSheet(...a), closeSheet: after => closeSheet(after) };
 
 // ---------- Start ----------
 applyTheme();
@@ -23,23 +27,30 @@ setInterval(applyTheme, 60000);
 if ('serviceWorker' in navigator && location.protocol !== 'file:' && (!['localhost', '127.0.0.1'].includes(location.hostname) || location.search.includes('sw'))) {
   navigator.serviceWorker.register('sw.js').catch(e => console.warn('Lumen: Service Worker', e));
 }
-if (lockOpen()) start(); else showLock(start);
+lockOpen().then(open => (open ? start() : showLock(start)));
 
 async function start() {
-  store.load();
+  await store.load();
+  if (['localhost', '127.0.0.1'].includes(location.hostname)) window.__lumen = { store, content }; // nur für Tests
   try { await loadContent(); }
   catch (e) { view.textContent = 'Inhalte konnten nicht geladen werden.'; console.error(e); document.getElementById('app').hidden = false; return; }
+  syncOwn(store.state.own);
+  migrateExamDate();
   refreshUnlocks();
   document.getElementById('app').hidden = false;
   tabbar.querySelectorAll('.tab').forEach(b => b.onclick = () => go(b.dataset.tab));
-  const hash = location.hash.slice(1);
-  const duel = hash.startsWith('duell=') ? parseDuel(hash) : null;
-  window.addEventListener('hashchange', () => {
-    const d = location.hash.startsWith('#duell=') ? parseDuel(location.hash.slice(1)) : null;
-    if (d) receiveDuel(d, ui);
-  });
-  if (duel) { receiveDuel(duel, ui); return; }
-  go(['heute', 'karte', 'zap', 'mehr', 'album'].includes(hash) ? hash : 'heute');
+  // Duell-Links (#duell=…) zuerst auswerten, dann normale Seiten (#/heute …)
+  const duelHash = () => {
+    if (!location.hash.startsWith('#duell=')) return false;
+    const d = parseDuel(location.hash.slice(1));
+    history.replaceState(null, '', '#/heute');
+    if (d) receiveDuel(d, ui); else render('/heute');
+    return true;
+  };
+  window.addEventListener('hashchange', duelHash);
+  if (duelHash()) { startRouter(render); return; }
+  if (needsSetup() && !(location.hash || '').startsWith('#/einrichtung')) history.replaceState(null, '', '#/einrichtung');
+  startRouter(render);
 }
 
 function applyTheme() {
@@ -49,17 +60,23 @@ function applyTheme() {
   document.querySelector('meta[name=theme-color]').setAttribute('content', dark ? '#0B1630' : '#F5F7FA');
 }
 
-function go(tab, arg) {
+const ROUTES = ['heute', 'karte', 'pruefen', 'mehr', 'album', 'duell', 'einrichtung', 'profil', 'stoff', 'pruefung', 'modul'];
+function go(tab, arg) { navigate('/' + tab + (arg ? '/' + encodeURIComponent(arg) : '')); }
+
+function render(path) {
+  const [, tabRaw, argRaw, sub] = path.split('/');
+  const tab = tabRaw === 'zap' ? 'pruefen' : ROUTES.includes(tabRaw) ? tabRaw : 'heute';
+  const arg = argRaw ? decodeURIComponent(argRaw) : undefined;
   current = tab;
   if (activeMap) { activeMap.destroy(); activeMap = null; }
-  closeSheet();
-  history.replaceState(null, '', '#' + (tab === 'duell' ? 'heute' : tab));
-  tabbar.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === ({ album: 'mehr', duell: 'heute' }[tab] || tab)));
+  tabbar.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === ({ album: 'mehr', duell: 'heute', profil: 'mehr', stoff: 'mehr', pruefung: 'pruefen', modul: 'pruefen' }[tab] || tab)));
   tabbar.classList.toggle('on-dark', tab === 'karte');
   view.className = 'view' + (tab === 'karte' ? ' full' : '');
   view.innerHTML = '';
   window.scrollTo(0, 0);
-  ({ heute, karte, zap, mehr, album, duell: id => renderDuel(view, id, ui) })[tab](arg);
+  tabbar.hidden = tab === 'einrichtung';
+  ({ heute, karte, pruefen: () => renderTrainer(view), modul: a => renderModule(view, a), mehr, album, pruefung: a => renderExamEdit(view, a), duell: id => renderDuel(view, id, ui), einrichtung: a => renderSetup(view, a), profil: () => renderProfile(view), stoff: a => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)) })[tab](arg);
+  if (!['heute', 'karte', 'einrichtung'].includes(tab) && !view.querySelector('.back')) view.prepend(backBar('/heute', 'Start'));
 }
 
 // ---------- Heute ----------
@@ -73,6 +90,7 @@ function heute() {
   const head = h('div', 'stack-s');
   head.append(h('p', 'eyebrow', dateLabel(new Date())), h('h1', null, greeting()));
   box.append(head);
+  box.append(examCard(() => go('pruefen')));
 
   // kleine Karte als Fortschritts-Fenster
   const hero = h('div', 'card navy hero-map');
@@ -88,7 +106,7 @@ function heute() {
   const isWeek = round ? round.kind === 'week' : weekday(today) === 0 && weekTaskCount(today) >= 8;
   const card = h('div', 'card stack');
   const top = h('div', 'spread');
-  top.append(h('h2', null, isWeek ? 'Wochen-Check' : 'Tagesrunde'), h('span', 'pill', '15 Aufgaben · ca. 12 Min.'));
+  top.append(h('h2', null, isWeek ? 'Wochen-Check' : 'Tagesrunde'), h('span', 'pill', `ca. ${round ? round.minutes || profile().minutes : profile().minutes} Minuten`));
   card.append(top);
   if (isWeek && !(round && doneN > 0)) {
     card.append(h('p', 'muted', 'Sonntag: Aufgaben aus allem, was du diese Woche gelernt hast. Was noch wackelt, kommt zuerst.'));
@@ -96,7 +114,7 @@ function heute() {
     const bar = h('div', 'bar'); const i = h('i'); i.style.width = (doneN / round.items.length * 100) + '%'; bar.append(i);
     card.append(bar, h('p', 'muted small', `${doneN} von ${round.items.length} geschafft. Du machst genau dort weiter.`));
   } else {
-    card.append(h('p', 'muted', 'Wiederholen, Schwachstellen stärken, etwas Neues. Deutsch bekommt Vorrang.'));
+    card.append(h('p', 'muted', 'Wiederholen, Schwachstellen stärken, etwas Neues und eine Tiefen-Aufgabe: ein Lesetext oder eine kleine Schreibaufgabe.'));
   }
   const btn = h('button', 'btn primary wide', round && doneN > 0 ? 'Weiterlernen' : isWeek ? 'Wochen-Check starten' : 'Runde starten');
   btn.onclick = startDaily;
@@ -187,6 +205,14 @@ function doneView(key) {
   const s = streak();
   box.append(h('p', 'center', `Serie: ${s.days} ${s.days === 1 ? 'Tag' : 'Tage'}`));
   box.append(h('p', 'muted center', 'Leg das Handy ruhig weg. Morgen geht es weiter.'));
+  if (!day.bonus && !(st.bonus && st.bonus.date === key)) {
+    const bo = h('button', 'btn wide', 'Bonusrunde · 5 Minuten, freiwillig');
+    bo.onclick = () => {
+      const r = buildRound({ bonus: true });
+      runSession({ items: r.items, onEnd: () => { day.bonus = true; store.save(); go('heute'); } });
+    };
+    box.append(bo);
+  } else box.append(h('p', 'muted small center', 'Bonusrunde erledigt. Mehr gibt es heute nicht, und das ist gut so.'));
   const map = h('button', 'btn wide', 'Karte ansehen');
   map.onclick = () => go('karte');
   box.append(map);
@@ -243,14 +269,17 @@ function karte() {
   const sub = h('p'); head.append(sub);
   const fit = h('button', 'map-fit', 'Alles zeigen');
   const legend = h('div', 'map-legend');
-  legend.innerHTML = '<span><i style="background:#6EA8FF;box-shadow:0 0 8px #6EA8FF"></i>gut und frisch</span><span><i style="background:#8A94A6"></i>verblasst</span><span><i style="border:1px dashed #C9D3E6"></i>fällig</span>';
-  wrap.append(cv, head, fit, legend);
+  for (const [cls, label] of [['lg-glow', 'gut und frisch'], ['lg-grey', 'verblasst'], ['lg-due', 'fällig']]) {
+    const sp = h('span'); sp.append(h('i', cls), document.createTextNode(label)); legend.append(sp);
+  }
+  const back = backBar('/heute', 'Start'); back.classList.add('map-back');
+  wrap.append(cv, back, head, fit, legend);
   view.append(wrap);
   requestAnimationFrame(() => {
-    activeMap = new BrainMap(cv, { interactive: true, onTap: n => nodeSheet(n.id) });
+    activeMap = new BrainMap(cv, { interactive: true, onTap: n => (n.kind === 'subject' && activeMap.topicVis() < 0.5 ? activeMap.zoomTo(n) : nodeSheet(n.id)) });
     window.__lumenMap = activeMap;
     const c = activeMap.litCount();
-    sub.textContent = `${c.lit} von ${c.total} Punkten leuchten · Tippe auf einen Punkt`;
+    sub.textContent = `${c.lit} von ${c.total} Punkten leuchten · ${activeMap.topicVis() < 0.5 ? 'Tippe auf einen Bereich oder zoome hinein' : 'Tippe auf einen Punkt'}`;
     fit.onclick = () => activeMap.fit(true);
   });
 }
@@ -310,97 +339,15 @@ function subjectSheet(sid) {
 function kvItem(v, l) { const d = h('div'); d.append(h('b', null, v), h('span', null, l)); return d; }
 
 function practice(topicId, n, items) {
-  closeSheet();
   const list = items || refreshSet(topicId, n);
   if (!list.length) return;
-  runSession({ items: list, onEnd: () => go(current) });
-}
-
-// ---------- ZAP ----------
-function zap() {
-  const st = store.state;
-  const box = h('div', 'stack fade-in');
-  box.append(h('p', 'eyebrow', 'ZP10 NRW · Mittlerer Schulabschluss'), h('h1', null, 'ZAP-Training'));
-
-  const cd = h('div', 'card navy stack-s');
-  const date = st.settings.examDate;
-  if (date) {
-    const days = keyToNum(date) - dayNum();
-    cd.append(h('div', 'countdown', days > 0 ? String(days) : days === 0 ? 'Heute' : '–'));
-    cd.append(h('p', null, days > 0 ? (days === 1 ? 'Tag bis zur ersten Prüfung' : 'Tage bis zur ersten Prüfung') : days === 0 ? 'Viel Erfolg. Du bist vorbereitet.' : 'Die Prüfung liegt hinter dir.'));
-  } else {
-    cd.append(h('h2', null, 'Wann ist deine Prüfung?'), h('p', null, 'Stell das Datum ein, dann zählt Lumen die Tage.'));
-  }
-  const row = h('div', 'row');
-  const inp = h('input', 'date-input'); inp.type = 'date'; inp.value = date || '';
-  inp.style.flex = '1';
-  inp.onchange = () => { st.settings.examDate = inp.value; store.save(); go('zap'); };
-  row.append(inp);
-  cd.append(row);
-  box.append(cd);
-
-  // Deutsch
-  const d = zapSection('Deutsch', 'Teil 1 Leseverstehen, Teil 2 Wahlaufgabe 4a oder 4b. Ein Rechtschreibwörterbuch ist erlaubt.', 'de');
-  d.append(writingBlock('de'));
-  box.append(d);
-  // Mathe Teil 1
-  const m = zapSection('Mathe · Teil 1', 'Ohne Taschenrechner und Formelsammlung, nur Zirkel und Geodreieck.', 'ma', t => !t.part);
-  const kb = h('button', 'btn primary wide', 'Kopfrechen-Modus · 10 Aufgaben');
-  kb.onclick = () => practice('ma-kopf', 10);
-  m.insertBefore(kb, m.children[1]);
-  box.append(m);
-  box.append(zapSection('Mathe · Teil 2', 'Mit Taschenrechner und Formelsammlung. Funktionen, Trigonometrie, Statistik.', 'ma', t => t.part === 2));
-  // Englisch
-  const e = zapSection('Englisch', 'Teil 1 Hörverstehen, Teil 2 Leseverstehen, Wortschatz und Schreiben. Bezugsländer: Großbritannien und Kanada. Keine Wörterbücher.', 'en');
-  e.append(writingBlock('en'));
-  box.append(e);
-  view.append(box);
-}
-
-function writingBlock(subject) {
-  const wrap = h('div', 'stack-s');
-  wrap.append(h('p', 'eyebrow', subject === 'en' ? 'Writing · mit Musterlösung' : 'Freies Schreiben · mit Musterlösung'));
-  const list = h('div', 'list');
-  for (const p of content.writing.filter(x => x.subject === subject)) {
-    const it = h('div', 'list-item');
-    const left = h('div', 'stack-s'); left.style.gap = '2px';
-    left.append(h('span', null, p.title), h('span', 'pct', `${p.label} · ${writingStatus(p.id)}`));
-    const b = h('button', 'btn', 'Schreiben');
-    b.style.minHeight = '44px'; b.style.padding = '8px 14px';
-    b.onclick = () => openWriting(p, () => go('zap'));
-    it.append(left, b);
-    list.append(it);
-  }
-  wrap.append(list);
-  return wrap;
-}
-
-function zapSection(title, note, sid, filter = () => true) {
-  const c = h('div', 'card stack');
-  const head = h('div', 'stack-s');
-  head.append(h('h2', null, title), h('p', 'muted small', note));
-  c.append(head);
-  const list = h('div', 'list');
-  for (const t of content.topics.filter(x => x.subject === sid && isUnlocked(x.id) && filter(x))) {
-    const it = h('div', 'list-item');
-    const st = topicStats(t.id);
-    const left = h('div', 'stack-s'); left.style.gap = '2px';
-    left.append(h('span', null, t.name), h('span', 'pct', `${Math.round(st.brightness * 100)} %${st.due ? ' · ' + st.due + ' fällig' : ''}`));
-    const b = h('button', 'btn', 'Üben');
-    b.style.minHeight = '44px'; b.style.padding = '8px 16px';
-    b.onclick = () => practice(t.id, 8);
-    it.append(left, b);
-    list.append(it);
-  }
-  const locked = content.topics.filter(x => x.subject === sid && !isUnlocked(x.id) && filter(x));
-  c.append(list);
-  if (locked.length) c.append(h('p', 'muted small', `${locked.length} weitere Themen erscheinen, sobald die Grundlagen leuchten: ${locked.map(t => t.name).join(', ')}.`));
-  return c;
+  const back = currentPath() || '/heute';
+  closeSheet(() => runSession({ items: list, onEnd: () => navigate(back) }));
 }
 
 // ---------- Album ----------
 function album() {
-  renderAlbum(view, { onBack: () => go('mehr'), openSheet });
+  renderAlbum(view, { openSheet });
 }
 
 // ---------- Mehr ----------
@@ -408,6 +355,17 @@ function mehr() {
   const st = store.state;
   const box = h('div', 'stack fade-in');
   box.append(h('h1', null, 'Mehr'));
+  const pr = h('button', 'card list-item plain');
+  const pl = h('div', 'stack-s'); pl.style.gap = '2px';
+  const pp = profile();
+  pl.append(h('h3', null, 'Profil'), h('span', 'muted small', `${pp.school} · Klasse ${pp.grade} · ${pp.minutes} Minuten am Tag`));
+  pr.append(pl, h('span', 'pct', '›')); pr.onclick = () => go('profil');
+  box.append(pr);
+  const os = h('button', 'card list-item plain');
+  const ol = h('div', 'stack-s'); ol.style.gap = '2px';
+  ol.append(h('h3', null, 'Eigener Stoff'), h('span', 'muted small', `${st.own.topics.length} Themen · ${st.own.topics.reduce((a, t) => a + t.cards.length, 0)} Karten · auch per Foto`));
+  os.append(ol, h('span', 'pct', '›')); os.onclick = () => go('stoff');
+  box.append(os);
   const cnt = albumCounts();
   const alb = h('div', 'card stack');
   const ah = h('div', 'spread'); ah.append(h('h2', null, 'Wissensalbum'), h('span', 'pill', `${cnt[1] + cnt[2] + cnt[3] + cnt[4]} Karten`));
@@ -430,7 +388,8 @@ function mehr() {
       const text = await f.text();
       if (!confirm('Den Fortschritt auf diesem Gerät durch die Datei ersetzen?')) return;
       store.importText(text);
-      localStorage.removeItem('lumen.layout.v2');
+      await store.flush();
+      store.saveLayout({});
       alert('Fortschritt importiert.');
       location.reload();
     } catch (e) { alert('Diese Datei konnte nicht gelesen werden.'); }
@@ -481,21 +440,11 @@ async function exportProgress() {
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
-// ---------- Sheet ----------
-function openSheet(el) {
-  const wrap = document.getElementById('sheet-wrap');
-  const sheet = document.getElementById('sheet');
-  sheet.innerHTML = '';
-  sheet.append(el);
-  wrap.hidden = false;
-  wrap.querySelector('.sheet-bg').onclick = closeSheet;
-}
-function closeSheet() { document.getElementById('sheet-wrap').hidden = true; }
-
 // ---------- Texte ----------
 function greeting() {
   const hr = new Date().getHours();
-  return hr < 11 ? 'Guten Morgen' : hr < 18 ? 'Hallo' : 'Guten Abend';
+  const n = (store.state.profile && store.state.profile.name) ? ', ' + store.state.profile.name : '';
+  return (hr < 11 ? 'Guten Morgen' : hr < 18 ? 'Hallo' : 'Guten Abend') + n;
 }
 function dateLabel(d) {
   return d.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });

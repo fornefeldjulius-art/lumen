@@ -1,0 +1,49 @@
+{
+ "id": "abi-deutsch",
+ "name": "Abitur Deutsch",
+ "long": "Grundlagen, die in allen Bundesländern gelten",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "Abitur"
+  ],
+  "grades": [
+   11,
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Textanalyse und Interpretation",
+   "note": "Erzähltechnik, Dramen- und Lyrikanalyse, rhetorische Mittel, Epochen.",
+   "topics": [
+    "abi-de-analyse",
+    "de-operatoren",
+    "de-lesen"
+   ],
+   "writing": [
+    "w-de-4a"
+   ]
+  },
+  {
+   "title": "Erörterung",
+   "note": "Freie Erörterung und Texterörterung: Argumente aufbauen, abwägen, Stellung nehmen.",
+   "topics": [
+    "abi-de-eroerterung",
+    "de-schreiben"
+   ],
+   "writing": [
+    "w-de-sn"
+   ]
+  },
+  {
+   "title": "Sprache und Stil",
+   "note": "Zeichensetzung, indirekte Rede und Zitiertechnik sicher beherrschen.",
+   "topics": [
+    "de-komma",
+    "de-konjunktiv",
+    "de-dassdas"
+   ]
+  }
+ ]
+}

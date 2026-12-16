@@ -1,0 +1,290 @@
+{
+ "topic": "ges-demokratie",
+ "tasks": [
+  {
+   "id": "gde01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie heißt die Verfassung der Bundesrepublik?",
+   "options": [
+    "Grundgesetz",
+    "Bürgerliches Gesetzbuch",
+    "Strafgesetzbuch",
+    "Weimarer Verfassung"
+   ],
+   "answer": 0,
+   "explain": "Es trat am 23. Mai 1949 in Kraft."
+  },
+  {
+   "id": "gde02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie lautet Artikel 1 des Grundgesetzes?",
+   "options": [
+    "Die Würde des Menschen ist unantastbar.",
+    "Alle Menschen müssen arbeiten.",
+    "Deutschland ist ein Bundesstaat.",
+    "Die Fahne ist schwarz-rot-gold."
+   ],
+   "answer": 0,
+   "explain": "Die Grundrechte stehen am Anfang des Grundgesetzes."
+  },
+  {
+   "id": "gde03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer wählt den Bundestag?",
+   "options": [
+    "die wahlberechtigten Bürgerinnen und Bürger",
+    "der Bundespräsident",
+    "die Bundesländer",
+    "die Parteien allein"
+   ],
+   "answer": 0,
+   "explain": "Bundestagswahlen finden normalerweise alle vier Jahre statt."
+  },
+  {
+   "id": "gde04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer wählt den Bundeskanzler oder die Bundeskanzlerin?",
+   "options": [
+    "der Bundestag",
+    "das Volk direkt",
+    "der Bundesrat",
+    "der Bundespräsident allein"
+   ],
+   "answer": 0,
+   "explain": "Der Bundespräsident schlägt vor, der Bundestag wählt."
+  },
+  {
+   "id": "gde05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet Gewaltenteilung?",
+   "options": [
+    "Gesetzgebung, Regierung und Rechtsprechung sind getrennt.",
+    "Die Polizei teilt sich auf.",
+    "Jedes Bundesland hat eine Armee.",
+    "Es gibt mehrere Kanzler."
+   ],
+   "answer": 0,
+   "explain": "Legislative, Exekutive, Judikative kontrollieren sich gegenseitig."
+  },
+  {
+   "id": "gde06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Gewalt ist der Bundestag?",
+   "options": [
+    "die Legislative (Gesetzgebung)",
+    "die Exekutive",
+    "die Judikative",
+    "die vierte Gewalt"
+   ],
+   "answer": 0,
+   "explain": "Die Bundesregierung ist Exekutive, die Gerichte sind Judikative."
+  },
+  {
+   "id": "gde07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Aufgabe hat der Bundesrat?",
+   "options": [
+    "Über ihn wirken die Länder an der Gesetzgebung mit.",
+    "Er wählt den Kanzler.",
+    "Er spricht Urteile.",
+    "Er führt die Bundeswehr."
+   ],
+   "answer": 0,
+   "explain": "Im Bundesrat sitzen Mitglieder der Landesregierungen."
+  },
+  {
+   "id": "gde08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer ist das Staatsoberhaupt Deutschlands?",
+   "options": [
+    "der Bundespräsident oder die Bundespräsidentin",
+    "der Bundeskanzler",
+    "der Bundestagspräsident",
+    "der Präsident des Verfassungsgerichts"
+   ],
+   "answer": 0,
+   "explain": "Er oder sie wird von der Bundesversammlung gewählt."
+  },
+  {
+   "id": "gde09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was prüft das Bundesverfassungsgericht?",
+   "options": [
+    "ob Gesetze und staatliches Handeln mit dem Grundgesetz vereinbar sind",
+    "ob Steuern bezahlt wurden",
+    "ob Wahlplakate schön sind",
+    "ob Schulen genug Lehrkräfte haben"
+   ],
+   "answer": 0,
+   "explain": "Es sitzt in Karlsruhe."
+  },
+  {
+   "id": "gde10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ab welchem Alter darf man bei der Bundestagswahl wählen?",
+   "options": [
+    "ab 18 Jahren",
+    "ab 14 Jahren",
+    "ab 16 Jahren",
+    "ab 21 Jahren"
+   ],
+   "answer": 0,
+   "explain": "Bei manchen Landtags- und Kommunalwahlen, auch in NRW, darf man schon ab 16 wählen."
+  },
+  {
+   "id": "gde11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wofür ist die Erststimme bei der Bundestagswahl?",
+   "options": [
+    "für eine Person im Wahlkreis",
+    "für eine Partei",
+    "für den Bundespräsidenten",
+    "für das Landesparlament"
+   ],
+   "answer": 0,
+   "explain": "Die Zweitstimme für eine Partei entscheidet über die Stärke im Bundestag."
+  },
+  {
+   "id": "gde12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Koalition?",
+   "options": [
+    "ein Bündnis mehrerer Parteien, die zusammen regieren",
+    "ein Wahlplakat",
+    "eine Partei ohne Mitglieder",
+    "ein Gericht"
+   ],
+   "answer": 0,
+   "explain": "Meist braucht eine Regierung eine Mehrheit im Bundestag."
+  },
+  {
+   "id": "gde13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet die Fünf-Prozent-Hürde?",
+   "options": [
+    "Parteien brauchen mindestens 5 % der Zweitstimmen für den Einzug in den Bundestag.",
+    "Nur 5 % dürfen wählen.",
+    "Eine Partei darf höchstens 5 % haben.",
+    "Gesetze brauchen 5 % Zustimmung."
+   ],
+   "answer": 0,
+   "explain": "Sie soll eine Zersplitterung des Parlaments verhindern."
+  },
+  {
+   "id": "gde14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was garantiert die Meinungsfreiheit?",
+   "options": [
+    "dass man seine Meinung frei äußern darf",
+    "dass alle dieselbe Meinung haben",
+    "dass man nie widersprechen darf",
+    "dass nur Politiker sprechen dürfen"
+   ],
+   "answer": 0,
+   "explain": "Grenzen setzen z. B. Beleidigung und Volksverhetzung."
+  },
+  {
+   "id": "gde15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Aufgabe hat die Opposition?",
+   "options": [
+    "die Regierung kontrollieren und kritisieren",
+    "Gesetze unterschreiben",
+    "die Polizei führen",
+    "den Kanzler stellen"
+   ],
+   "answer": 0,
+   "explain": "Ohne Opposition keine lebendige Demokratie."
+  },
+  {
+   "id": "gde16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein konstruktives Misstrauensvotum?",
+   "options": [
+    "Der Bundestag wählt einen neuen Kanzler und stürzt damit den alten.",
+    "Das Volk stimmt über den Kanzler ab.",
+    "Der Bundespräsident entlässt den Kanzler.",
+    "Der Bundesrat löst den Bundestag auf."
+   ],
+   "answer": 0,
+   "explain": "Das gab es erfolgreich einmal: 1982 (Kohl löste Schmidt ab)."
+  },
+  {
+   "id": "gde17",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Gewalten zu.",
+   "pairs": [
+    [
+     "Legislative",
+     "Bundestag"
+    ],
+    [
+     "Exekutive",
+     "Bundesregierung"
+    ],
+    [
+     "Judikative",
+     "Gerichte"
+    ],
+    [
+     "Staatsoberhaupt",
+     "Bundespräsident"
+    ]
+   ],
+   "explain": "Die Gewaltenteilung schützt vor Machtmissbrauch."
+  },
+  {
+   "id": "gde18",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viele Bundesländer hat Deutschland?",
+   "answer": 16,
+   "explain": "Darunter drei Stadtstaaten."
+  },
+  {
+   "id": "gde19",
+   "lv": 2,
+   "type": "tf",
+   "q": "In Deutschland wählt das Volk den Bundeskanzler direkt.",
+   "answer": false,
+   "reasons": [
+    "Der Bundestag wählt den Kanzler.",
+    "Der Bundesrat wählt den Kanzler.",
+    "Der Kanzler wird ausgelost."
+   ],
+   "reason": 0,
+   "explain": "Deutschland ist eine parlamentarische Demokratie."
+  },
+  {
+   "id": "gde20",
+   "lv": 1,
+   "type": "tf",
+   "q": "Die Grundrechte gelten für alle Menschen in Deutschland, manche nur für Deutsche.",
+   "answer": true,
+   "reasons": [
+    "Die meisten sind Menschenrechte, einige (z. B. Versammlungsfreiheit nach Art. 8) sind „Deutschenrechte“.",
+    "Grundrechte gelten nur für Erwachsene.",
+    "Grundrechte gibt es nicht mehr."
+   ],
+   "reason": 0,
+   "explain": "Beispiel Menschenrecht: Würde, Glaubensfreiheit, Gleichheit vor dem Gesetz."
+  }
+ ]
+}

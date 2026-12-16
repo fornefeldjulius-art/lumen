@@ -1,0 +1,296 @@
+{
+ "topic": "nw-oekologie",
+ "tasks": [
+  {
+   "id": "nbo01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie nennt man Lebewesen, die selbst Nährstoffe aus Licht herstellen?",
+   "options": [
+    "Produzenten",
+    "Konsumenten",
+    "Destruenten",
+    "Parasiten"
+   ],
+   "answer": 0,
+   "explain": "Pflanzen sind Produzenten: Sie bauen mit Fotosynthese Traubenzucker auf."
+  },
+  {
+   "id": "nbo02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer zersetzt tote Lebewesen wieder zu Mineralstoffen?",
+   "options": [
+    "Destruenten wie Bakterien und Pilze",
+    "Produzenten",
+    "Pflanzenfresser",
+    "Raubtiere"
+   ],
+   "answer": 0,
+   "explain": "Destruenten schließen den Stoffkreislauf."
+  },
+  {
+   "id": "nbo03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist eine Nahrungskette?",
+   "options": [
+    "eine Reihe, wer wen frisst",
+    "eine Liste von Pflanzen",
+    "eine Kette aus Nüssen",
+    "der Weg des Wassers"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Gras → Hase → Fuchs."
+  },
+  {
+   "id": "nbo04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Ausgangsstoffe braucht die Fotosynthese?",
+   "options": [
+    "Kohlenstoffdioxid und Wasser (mit Licht)",
+    "Sauerstoff und Zucker",
+    "Stickstoff und Salz",
+    "nur Erde"
+   ],
+   "answer": 0,
+   "explain": "Aus CO₂ und Wasser entstehen mit Lichtenergie Traubenzucker und Sauerstoff."
+  },
+  {
+   "id": "nbo05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was entsteht bei der Fotosynthese außer Traubenzucker?",
+   "options": [
+    "Sauerstoff",
+    "Kohlenstoffdioxid",
+    "Stickstoff",
+    "Wasserstoff"
+   ],
+   "answer": 0,
+   "explain": "Den Sauerstoff atmen Menschen und Tiere ein."
+  },
+  {
+   "id": "nbo06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Ökosystem?",
+   "options": [
+    "Lebensraum und alle Lebewesen darin mit ihren Beziehungen",
+    "nur die Tiere eines Waldes",
+    "ein einzelner Baum",
+    "ein Labor"
+   ],
+   "answer": 0,
+   "explain": "Biotop (Lebensraum) + Biozönose (Lebensgemeinschaft) = Ökosystem."
+  },
+  {
+   "id": "nbo07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind abiotische Faktoren?",
+   "options": [
+    "unbelebte Einflüsse wie Licht, Temperatur, Wasser",
+    "Raubtiere",
+    "Konkurrenz um Nahrung",
+    "Parasiten"
+   ],
+   "answer": 0,
+   "explain": "Biotische Faktoren sind Einflüsse durch Lebewesen."
+  },
+  {
+   "id": "nbo08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie nennt man ein Zusammenleben zu beiderseitigem Nutzen?",
+   "options": [
+    "Symbiose",
+    "Parasitismus",
+    "Konkurrenz",
+    "Räuber-Beute-Beziehung"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Biene und Blüte. Die Biene bekommt Nektar, die Blüte wird bestäubt."
+  },
+  {
+   "id": "nbo09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Parasit?",
+   "options": [
+    "ein Lebewesen, das auf Kosten eines Wirts lebt",
+    "ein Pflanzenfresser",
+    "ein Zersetzer",
+    "ein Produzent"
+   ],
+   "answer": 0,
+   "explain": "Beispiele: Zecke, Bandwurm, Mistel."
+  },
+  {
+   "id": "nbo10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was passiert meist, wenn die Zahl der Hasen stark steigt?",
+   "options": [
+    "Die Zahl der Füchse steigt etwas später auch.",
+    "Die Füchse sterben aus.",
+    "Die Pflanzen wachsen schneller.",
+    "Nichts."
+   ],
+   "answer": 0,
+   "explain": "Räuber-Beute-Beziehung: Mehr Beute bedeutet mehr Futter für Räuber, deren Zahl folgt zeitversetzt."
+  },
+  {
+   "id": "nbo11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum gibt es in einer Nahrungspyramide oben wenige Tiere?",
+   "options": [
+    "Auf jeder Stufe geht ein Großteil der Energie verloren.",
+    "Raubtiere sind langsam.",
+    "Oben ist es zu kalt.",
+    "Pflanzen fressen Raubtiere."
+   ],
+   "answer": 0,
+   "explain": "Nur etwa 10 % der Energie gelangen jeweils zur nächsten Stufe."
+  },
+  {
+   "id": "nbo12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Artenvielfalt“?",
+   "options": [
+    "die Vielzahl unterschiedlicher Arten in einem Gebiet",
+    "viele Tiere einer Art",
+    "große Tiere",
+    "nur Pflanzenarten"
+   ],
+   "answer": 0,
+   "explain": "Fachwort: Biodiversität. Sie macht Ökosysteme stabiler."
+  },
+  {
+   "id": "nbo13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Neophyt?",
+   "options": [
+    "eine eingeschleppte Pflanzenart",
+    "eine neu geborene Pflanze",
+    "ein junges Tier",
+    "ein Pilz im Boden"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: das Drüsige Springkraut, das heimische Arten verdrängt."
+  },
+  {
+   "id": "nbo14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum sind Insekten für die Landwirtschaft wichtig?",
+   "options": [
+    "Viele Nutzpflanzen müssen bestäubt werden.",
+    "Sie düngen den Boden mit Salz.",
+    "Sie vertreiben Regen.",
+    "Sie fressen Unkraut vollständig."
+   ],
+   "answer": 0,
+   "explain": "Ohne Bestäuber gäbe es zum Beispiel deutlich weniger Äpfel und Kirschen."
+  },
+  {
+   "id": "nbo15",
+   "lv": 1,
+   "type": "order",
+   "q": "Bring die Nahrungskette in die richtige Reihenfolge.",
+   "items": [
+    "Alge",
+    "Wasserfloh",
+    "kleiner Fisch",
+    "Hecht",
+    "Fischadler"
+   ],
+   "explain": "Am Anfang steht immer ein Produzent."
+  },
+  {
+   "id": "nbo16",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Produzent",
+     "Buche"
+    ],
+    [
+     "Pflanzenfresser",
+     "Reh"
+    ],
+    [
+     "Fleischfresser",
+     "Luchs"
+    ],
+    [
+     "Destruent",
+     "Bodenbakterie"
+    ]
+   ],
+   "explain": "So kann man jeden Wald beschreiben."
+  },
+  {
+   "id": "nbo17",
+   "lv": 2,
+   "type": "tf",
+   "q": "Wenn in einem See zu viel Dünger landet, kann den Fischen der Sauerstoff ausgehen.",
+   "answer": true,
+   "reasons": [
+    "Algen wachsen stark, sterben ab und beim Abbau wird viel Sauerstoff verbraucht.",
+    "Dünger ist giftig für Wasser.",
+    "Fische fressen den Dünger."
+   ],
+   "reason": 0,
+   "explain": "Das nennt man Eutrophierung, im Extremfall „kippt“ der See."
+  },
+  {
+   "id": "nbo18",
+   "lv": 1,
+   "type": "tf",
+   "q": "Pflanzen atmen nur nachts.",
+   "answer": false,
+   "reasons": [
+    "Pflanzen atmen immer. Tagsüber überwiegt aber die Fotosynthese.",
+    "Pflanzen atmen gar nicht.",
+    "Pflanzen atmen nur im Winter."
+   ],
+   "reason": 0,
+   "explain": "Zellatmung findet in allen lebenden Zellen ständig statt."
+  },
+  {
+   "id": "nbo19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Wald ist in Deutschland ursprünglich am häufigsten?",
+   "options": [
+    "Buchenwald",
+    "Regenwald",
+    "Mangrovenwald",
+    "Palmenwald"
+   ],
+   "answer": 0,
+   "explain": "Ohne den Menschen wäre ein großer Teil Deutschlands mit Buchenwald bedeckt."
+  },
+  {
+   "id": "nbo20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was beschreibt die ökologische Nische?",
+   "options": [
+    "die Rolle einer Art und ihre Ansprüche im Ökosystem",
+    "eine kleine Höhle",
+    "den Platz im Zoo",
+    "den Nistplatz eines Vogels allein"
+   ],
+   "answer": 0,
+   "explain": "Zwei Arten mit gleicher Nische können auf Dauer nicht nebeneinander bestehen."
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "topic": "lo-kombi",
+ "tasks": [
+  {
+   "id": "lkm01",
+   "lv": 1,
+   "type": "number",
+   "q": "Du hast 3 T-Shirts und 2 Hosen. Wie viele Kombinationen gibt es?",
+   "answer": 6,
+   "explain": "3 · 2 = 6 (Produktregel)."
+  },
+  {
+   "id": "lkm02",
+   "lv": 1,
+   "type": "number",
+   "q": "Ein Menü: 2 Vorspeisen, 3 Hauptgerichte, 2 Desserts. Wie viele verschiedene Menüs gibt es?",
+   "answer": 12,
+   "explain": "2 · 3 · 2 = 12."
+  },
+  {
+   "id": "lkm03",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viele dreistellige Zahlenschloss-Codes gibt es mit den Ziffern 0 bis 9?",
+   "answer": 1000,
+   "explain": "10 · 10 · 10 = 1.000 (von 000 bis 999)."
+  },
+  {
+   "id": "lkm04",
+   "lv": 2,
+   "type": "number",
+   "q": "Auf wie viele Arten können sich 3 Personen in eine Reihe stellen?",
+   "answer": 6,
+   "explain": "3 · 2 · 1 = 6 (3 Fakultät)."
+  },
+  {
+   "id": "lkm05",
+   "lv": 2,
+   "type": "number",
+   "q": "Auf wie viele Arten können sich 4 Personen in eine Reihe stellen?",
+   "answer": 24,
+   "explain": "4 · 3 · 2 · 1 = 24."
+  },
+  {
+   "id": "lkm06",
+   "lv": 3,
+   "type": "number",
+   "q": "Auf wie viele Arten können sich 5 Personen in eine Reihe stellen?",
+   "answer": 120,
+   "explain": "5! = 120."
+  },
+  {
+   "id": "lkm07",
+   "lv": 2,
+   "type": "number",
+   "q": "6 Personen geben sich alle einmal die Hand. Wie viele Handschläge sind das?",
+   "answer": 15,
+   "explain": "6 · 5 : 2 = 15."
+  },
+  {
+   "id": "lkm08",
+   "lv": 3,
+   "type": "number",
+   "q": "10 Personen geben sich alle einmal die Hand. Wie viele Handschläge sind das?",
+   "answer": 45,
+   "explain": "10 · 9 : 2 = 45."
+  },
+  {
+   "id": "lkm09",
+   "lv": 2,
+   "type": "number",
+   "q": "In einer Klasse mit 20 Kindern werden Klassensprecher und Stellvertreter gewählt. Wie viele Möglichkeiten gibt es?",
+   "answer": 380,
+   "explain": "20 · 19 = 380 (die Reihenfolge zählt)."
+  },
+  {
+   "id": "lkm10",
+   "lv": 3,
+   "type": "number",
+   "q": "Aus 5 Kindern werden 2 für eine Aufgabe ausgelost. Wie viele verschiedene Paare sind möglich?",
+   "answer": 10,
+   "explain": "5 · 4 : 2 = 10 (die Reihenfolge zählt nicht)."
+  },
+  {
+   "id": "lkm11",
+   "lv": 1,
+   "type": "number",
+   "q": "Eine Münze wird 2-mal geworfen. Wie viele mögliche Ergebnisse (z. B. KZ) gibt es?",
+   "answer": 4,
+   "explain": "KK, KZ, ZK, ZZ: 2 · 2 = 4."
+  },
+  {
+   "id": "lkm12",
+   "lv": 2,
+   "type": "number",
+   "q": "Eine Münze wird 4-mal geworfen. Wie viele mögliche Ergebnisfolgen gibt es?",
+   "answer": 16,
+   "explain": "2⁴ = 16."
+  },
+  {
+   "id": "lkm13",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Würfel wird 2-mal geworfen. Wie viele mögliche Ergebnispaare gibt es?",
+   "answer": 36,
+   "explain": "6 · 6 = 36."
+  },
+  {
+   "id": "lkm14",
+   "lv": 3,
+   "type": "number",
+   "q": "Wie viele verschiedene „Wörter“ kann man aus den Buchstaben A, B, C bilden, wenn jeder genau einmal vorkommt?",
+   "answer": 6,
+   "explain": "ABC, ACB, BAC, BCA, CAB, CBA: 3! = 6."
+  },
+  {
+   "id": "lkm15",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein PIN-Code hat 4 Ziffern. Wie viele Codes gibt es?",
+   "answer": 10000,
+   "explain": "10⁴ = 10.000."
+  },
+  {
+   "id": "lkm16",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viele Diagonalen hat ein Viereck?",
+   "answer": 2,
+   "explain": "Jede Ecke hat eine Diagonale zur gegenüberliegenden Ecke, zusammen 2."
+  },
+  {
+   "id": "lkm17",
+   "lv": 3,
+   "type": "number",
+   "q": "Wie viele Diagonalen hat ein Sechseck?",
+   "answer": 9,
+   "explain": "n · (n − 3) : 2 = 6 · 3 : 2 = 9."
+  },
+  {
+   "id": "lkm18",
+   "lv": 1,
+   "type": "number",
+   "q": "Du hast 4 Eissorten und nimmst eine Kugel. Wie viele Möglichkeiten gibt es?",
+   "answer": 4,
+   "explain": "Eine Kugel: genau so viele Möglichkeiten wie Sorten."
+  },
+  {
+   "id": "lkm19",
+   "lv": 3,
+   "type": "number",
+   "q": "Du nimmst 2 verschiedene Eissorten aus 4 Sorten (Reihenfolge egal). Wie viele Möglichkeiten gibt es?",
+   "answer": 6,
+   "explain": "4 · 3 : 2 = 6."
+  },
+  {
+   "id": "lkm20",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viele zweistellige Zahlen gibt es (10 bis 99)?",
+   "answer": 90,
+   "explain": "99 − 10 + 1 = 90."
+  }
+ ]
+}

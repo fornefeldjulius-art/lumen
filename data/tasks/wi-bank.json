@@ -1,0 +1,270 @@
+{
+ "topic": "wi-bank",
+ "tasks": [
+  {
+   "id": "wba01",
+   "lv": 2,
+   "type": "number",
+   "q": "1.000 € liegen ein Jahr lang zu 2 % Zinsen auf dem Sparkonto. Wie viel Zinsen gibt es?",
+   "answer": 20.0,
+   "explain": "1.000 € · 2 % = 20 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wba02",
+   "lv": 2,
+   "type": "number",
+   "q": "2.500 € liegen ein Jahr lang zu 3,5 % Zinsen auf dem Sparkonto. Wie viel Zinsen gibt es?",
+   "answer": 87.5,
+   "explain": "2.500 € · 3,5 % = 87,5 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wba03",
+   "lv": 3,
+   "type": "number",
+   "q": "1.000 € werden 2 Jahre mit 3 % Zinseszins angelegt. Wie hoch ist das Guthaben?",
+   "answer": 1060.9,
+   "explain": "1.000 · 1,03^2 ≈ 1060,9 €.",
+   "unit": "€",
+   "tol": 0.02
+  },
+  {
+   "id": "wba04",
+   "lv": 3,
+   "type": "number",
+   "q": "5.000 € werden 3 Jahre mit 4 % Zinseszins angelegt. Wie hoch ist das Guthaben?",
+   "answer": 5624.32,
+   "explain": "5.000 · 1,04^3 ≈ 5624,32 €.",
+   "unit": "€",
+   "tol": 0.02
+  },
+  {
+   "id": "wba05",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Kredit über 2.000 € wird mit 6 % pro Jahr verzinst. Wie viel Zinsen fallen im ersten Jahr an?",
+   "answer": 120,
+   "explain": "2.000 € · 0,06 = 120 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wba06",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Handy kostet 600 € und wird in 24 gleichen Raten bezahlt. Wie hoch ist eine Rate ohne Zinsen?",
+   "answer": 25,
+   "explain": "600 € : 24 = 25 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wba07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was sind Zinsen beim Sparen?",
+   "options": [
+    "eine Vergütung der Bank für das geliehene Geld",
+    "eine Gebühr für die Bank",
+    "eine Steuer",
+    "ein Geschenk ohne Grund"
+   ],
+   "answer": 0,
+   "explain": "Die Bank arbeitet mit dem Geld und gibt einen Teil des Ertrags weiter."
+  },
+  {
+   "id": "wba08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Zinseszins?",
+   "options": [
+    "Zinsen werden im nächsten Jahr mitverzinst.",
+    "doppelte Zinsen ab dem ersten Tag",
+    "eine Strafe",
+    "Zinsen nur für Kredite"
+   ],
+   "answer": 0,
+   "explain": "Darum wächst Geld bei langer Laufzeit immer schneller."
+  },
+  {
+   "id": "wba09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Kredit?",
+   "options": [
+    "geliehenes Geld, das mit Zinsen zurückgezahlt wird",
+    "geschenktes Geld",
+    "ein Sparbuch",
+    "eine Versicherung"
+   ],
+   "answer": 0,
+   "explain": "Je länger die Laufzeit, desto mehr Zinsen zahlt man insgesamt."
+  },
+  {
+   "id": "wba10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Rendite“?",
+   "options": [
+    "der Ertrag einer Geldanlage in Prozent",
+    "die Kontogebühr",
+    "die Rückgabe eines Produkts",
+    "die Rente"
+   ],
+   "answer": 0,
+   "explain": "Hohe Rendite bedeutet meist auch höheres Risiko."
+  },
+  {
+   "id": "wba11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Aktie?",
+   "options": [
+    "ein Anteil an einem Unternehmen",
+    "ein Kredit an den Staat",
+    "eine Bankgebühr",
+    "ein Sparbuch"
+   ],
+   "answer": 0,
+   "explain": "Der Wert kann steigen und fallen."
+  },
+  {
+   "id": "wba12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet Diversifikation bei Geldanlagen?",
+   "options": [
+    "das Risiko auf viele verschiedene Anlagen verteilen",
+    "alles in eine Aktie stecken",
+    "Geld unter dem Kopfkissen",
+    "nur Bargeld halten"
+   ],
+   "answer": 0,
+   "explain": "„Lege nicht alle Eier in einen Korb.“"
+  },
+  {
+   "id": "wba13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die SCHUFA?",
+   "options": [
+    "eine Auskunftei, die Informationen über Zahlungsverhalten sammelt",
+    "eine Bank",
+    "eine Schule",
+    "eine Versicherung"
+   ],
+   "answer": 0,
+   "explain": "Sie gibt Banken Auskunft, ob jemand zuverlässig zahlt."
+  },
+  {
+   "id": "wba14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist eine PIN?",
+   "options": [
+    "eine geheime Zahl zum Bezahlen und Geldabheben",
+    "die Kontonummer",
+    "ein Ausweis",
+    "ein Kredit"
+   ],
+   "answer": 0,
+   "explain": "Niemals weitergeben oder aufschreiben."
+  },
+  {
+   "id": "wba15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Woran erkennt man eine Phishing-Mail meist?",
+   "options": [
+    "Sie fordert dringend zur Eingabe von Zugangsdaten über einen Link auf.",
+    "Sie kommt von Freunden mit Fotos.",
+    "Sie enthält keine Links.",
+    "Sie ist auf Papier gedruckt."
+   ],
+   "answer": 0,
+   "explain": "Banken fragen nie per Mail nach PIN oder Passwort."
+  },
+  {
+   "id": "wba16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die IBAN?",
+   "options": [
+    "die internationale Kontonummer",
+    "eine Geheimzahl",
+    "ein Kreditvertrag",
+    "eine Kartennummer"
+   ],
+   "answer": 0,
+   "explain": "In Deutschland beginnt sie mit DE und hat 22 Zeichen."
+  },
+  {
+   "id": "wba17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Effektivzins?",
+   "options": [
+    "der Zins inklusive aller Kosten eines Kredits pro Jahr",
+    "der Zins für Sparbücher",
+    "der niedrigste Zins der Welt",
+    "ein Zins ohne Gebühren"
+   ],
+   "answer": 0,
+   "explain": "Zum Vergleichen von Krediten immer den Effektivzins nehmen."
+  },
+  {
+   "id": "wba18",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Vorteil einer Kartenzahlung?",
+   "options": [
+    "Man braucht kein Bargeld dabei.",
+    "Man kann nie zu viel ausgeben.",
+    "Sie ist immer anonym.",
+    "Sie bringt Zinsen."
+   ],
+   "answer": 0,
+   "explain": "Nachteil: Man verliert leichter den Überblick."
+  },
+  {
+   "id": "wba19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Je länger man spart, desto stärker wirkt der Zinseszins.",
+   "answer": true,
+   "reasons": [
+    "Zinsen auf Zinsen wachsen mit jeder Periode weiter.",
+    "Zinseszins wirkt nur im ersten Jahr.",
+    "Zinseszins gibt es nicht."
+   ],
+   "reason": 0,
+   "explain": "Früh anfangen lohnt sich, auch mit kleinen Beträgen."
+  },
+  {
+   "id": "wba20",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Sparen",
+     "Bank zahlt Zinsen"
+    ],
+    [
+     "Kredit",
+     "man zahlt Zinsen"
+    ],
+    [
+     "Aktie",
+     "Anteil an einer Firma"
+    ],
+    [
+     "IBAN",
+     "Kontonummer"
+    ]
+   ],
+   "explain": "Grundbegriffe rund ums Geld."
+  }
+ ]
+}

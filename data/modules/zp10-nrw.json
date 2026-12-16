@@ -1,0 +1,94 @@
+{
+ "id": "zp10-nrw",
+ "name": "ZP10 NRW",
+ "long": "Zentrale Prüfungen 10 · Mittlerer Schulabschluss",
+ "region": "Nordrhein-Westfalen",
+ "suggest": {
+  "examTypes": [
+   "ZP10"
+  ],
+  "grades": [
+   9,
+   10
+  ]
+ },
+ "sections": [
+  {
+   "title": "Deutsch",
+   "note": "Teil 1 Leseverstehen (geschlossene und halboffene Aufgaben), Teil 2 Wahlaufgabe 4a (Text analysieren und interpretieren) oder 4b (informierenden Text aus Materialien schreiben, vergleichen und bewerten). Ein Rechtschreibwörterbuch ist erlaubt.",
+   "topics": [
+    "de-lesen",
+    "de-operatoren",
+    "de-schreiben",
+    "de-dassdas",
+    "de-komma",
+    "de-gross",
+    "de-zusammen",
+    "de-zeiten",
+    "de-passiv",
+    "de-konjunktiv",
+    "de-satzglieder"
+   ],
+   "writing": [
+    "w-de-4a",
+    "w-de-4b",
+    "w-de-sn"
+   ]
+  },
+  {
+   "title": "Mathe · Teil 1",
+   "note": "Ohne Taschenrechner und Formelsammlung, nur Zirkel und Geodreieck.",
+   "special": {
+    "label": "Kopfrechen-Modus · 10 Aufgaben",
+    "topic": "ma-kopf",
+    "n": 10
+   },
+   "topics": [
+    "ma-kopf",
+    "ma-prozent",
+    "ma-terme",
+    "ma-potenzen",
+    "ma-flaechen",
+    "ma-pythagoras",
+    "ma-wahrsch"
+   ]
+  },
+  {
+   "title": "Mathe · Teil 2",
+   "note": "Mit Taschenrechner und Formelsammlung.",
+   "topics": [
+    "ma-linear",
+    "ma-quadratisch",
+    "ma-exponentiell",
+    "ma-trigo",
+    "ma-statistik",
+    "ma-wahrsch"
+   ]
+  },
+  {
+   "title": "Englisch",
+   "note": "Teil 1 Hörverstehen in zwei Kontexten, Teil 2 Leseverstehen, Wortschatz und Schreiben. Bezugsländer: Großbritannien und Kanada. Keine Wörterbücher.",
+   "topics": [
+    "en-hoeren",
+    "en-lesen",
+    "en-schreiben",
+    "en-grammar",
+    "en-everyday",
+    "en-feelings",
+    "en-travel",
+    "en-media",
+    "en-environment",
+    "en-falsefriends"
+   ],
+   "writing": [
+    "w-en-comment",
+    "w-en-email",
+    "w-en-letter",
+    "w-en-diary",
+    "w-en-continue",
+    "w-en-ending",
+    "w-en-web"
+   ]
+  }
+ ]
+}

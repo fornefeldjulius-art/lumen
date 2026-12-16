@@ -1,0 +1,44 @@
+{
+ "id": "abi-mathe",
+ "name": "Abitur Mathe",
+ "long": "Analysis, Stochastik, Analytische Geometrie",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "Abitur"
+  ],
+  "grades": [
+   11,
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Analysis",
+   "note": "Ableiten, Extrem- und Wendestellen, Integrale.",
+   "topics": [
+    "abi-ma-analysis",
+    "ma-quadratisch",
+    "ma-exponentiell"
+   ]
+  },
+  {
+   "title": "Stochastik",
+   "note": "Binomialverteilung, Erwartungswert, bedingte Wahrscheinlichkeit, Hypothesentests.",
+   "topics": [
+    "abi-ma-stochastik",
+    "ma-wahrsch",
+    "lo-kombi"
+   ]
+  },
+  {
+   "title": "Analytische Geometrie",
+   "note": "Vektoren, Geraden, Ebenen, Abstände und Winkel.",
+   "topics": [
+    "abi-ma-geometrie",
+    "ma-pythagoras",
+    "ma-trigo"
+   ]
+  }
+ ]
+}

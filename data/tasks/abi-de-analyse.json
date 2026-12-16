@@ -1,0 +1,296 @@
+{
+ "topic": "abi-de-analyse",
+ "tasks": [
+  {
+   "id": "ada01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein auktorialer Erzähler?",
+   "options": [
+    "ein allwissender Erzähler, der kommentieren und in alle Figuren blicken kann",
+    "ein Erzähler in der Ich-Form",
+    "ein Erzähler, der nur Dialoge wiedergibt",
+    "der Autor selbst als Figur"
+   ],
+   "answer": 0,
+   "explain": "Personal: aus Sicht einer Figur. Neutral: wie eine Kamera."
+  },
+  {
+   "id": "ada02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein innerer Monolog?",
+   "options": [
+    "die direkte Wiedergabe von Gedanken einer Figur in der Ich-Form",
+    "ein Gespräch zweier Figuren",
+    "ein Selbstgespräch auf der Bühne laut",
+    "eine Zusammenfassung des Erzählers"
+   ],
+   "answer": 0,
+   "explain": "Er gibt unmittelbaren Einblick in das Bewusstsein, oft im Präsens."
+  },
+  {
+   "id": "ada03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bezeichnet die erlebte Rede?",
+   "options": [
+    "Gedanken einer Figur in der 3. Person und im Präteritum, ohne Anführungszeichen",
+    "wörtliche Rede in Anführungszeichen",
+    "eine Rede vor Publikum",
+    "indirekte Rede im Konjunktiv"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Morgen würde sie es ihm sagen. Musste sie das wirklich?“"
+  },
+  {
+   "id": "ada04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Zeitraffung?",
+   "options": [
+    "Die erzählte Zeit ist länger als die Erzählzeit.",
+    "Die Erzählzeit ist länger als die erzählte Zeit.",
+    "Beide sind gleich lang.",
+    "Die Geschichte wird rückwärts erzählt."
+   ],
+   "answer": 0,
+   "explain": "Zeitdehnung ist das Gegenteil, Zeitdeckung bedeutet Gleichheit."
+  },
+  {
+   "id": "ada05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Enjambement?",
+   "options": [
+    "Ein Satz läuft über das Versende in den nächsten Vers hinein.",
+    "ein Reim am Versende",
+    "eine Wiederholung am Versanfang",
+    "eine Strophe mit vier Versen"
+   ],
+   "answer": 0,
+   "explain": "Es kann Spannung oder Bewegung ausdrücken."
+  },
+  {
+   "id": "ada06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Metrum hat die Betonung unbetont–betont (xX)?",
+   "options": [
+    "Jambus",
+    "Trochäus",
+    "Daktylus",
+    "Anapäst"
+   ],
+   "answer": 0,
+   "explain": "Trochäus: Xx, Daktylus: Xxx, Anapäst: xxX."
+  },
+  {
+   "id": "ada07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Kreuzreim?",
+   "options": [
+    "abab",
+    "aabb",
+    "abba",
+    "aaaa"
+   ],
+   "answer": 0,
+   "explain": "Paarreim: aabb, umarmender Reim: abba."
+  },
+  {
+   "id": "ada08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Antithese?",
+   "options": [
+    "die Gegenüberstellung gegensätzlicher Begriffe oder Gedanken",
+    "eine Übertreibung",
+    "eine Frage ohne Antwort",
+    "ein Vergleich mit „wie“"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Himmel und Hölle“, im Barock sehr beliebt."
+  },
+  {
+   "id": "ada09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Oxymoron?",
+   "options": [
+    "die Verbindung zweier sich widersprechender Begriffe",
+    "eine Lautmalerei",
+    "eine Aufzählung",
+    "ein verkürzter Satz"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „bittersüß“, „beredtes Schweigen“."
+  },
+  {
+   "id": "ada10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Hyperbel?",
+   "options": [
+    "eine starke Übertreibung",
+    "eine Untertreibung",
+    "ein Vergleich",
+    "eine Wiederholung"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Ich habe dir das schon tausendmal gesagt.“"
+  },
+  {
+   "id": "ada11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Funktion hat eine Exposition im Drama?",
+   "options": [
+    "Sie führt in Figuren, Ort, Zeit und Konflikt ein.",
+    "Sie bringt die Lösung.",
+    "Sie ist der Höhepunkt.",
+    "Sie ist das Nachwort."
+   ],
+   "answer": 0,
+   "explain": "Fünf-Akt-Schema nach Freytag: Exposition, steigende Handlung, Höhepunkt, fallende Handlung, Katastrophe."
+  },
+  {
+   "id": "ada12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Peripetie?",
+   "options": [
+    "der Wendepunkt im Drama",
+    "das Vorwort",
+    "das Bühnenbild",
+    "die Nebenhandlung"
+   ],
+   "answer": 0,
+   "explain": "Ab hier wendet sich das Schicksal des Helden."
+  },
+  {
+   "id": "ada13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Appell als Textfunktion?",
+   "options": [
+    "Der Text will den Leser zu etwas bewegen.",
+    "Der Text informiert nur neutral.",
+    "Der Text beschreibt Gefühle des Autors.",
+    "Der Text unterhält ausschließlich."
+   ],
+   "answer": 0,
+   "explain": "Typisch für Kommentare, Reden und Werbung."
+  },
+  {
+   "id": "ada14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was untersucht man bei einer Sachtextanalyse zur Argumentation?",
+   "options": [
+    "These, Argumente, Belege, sprachliche Mittel und ihre Wirkung",
+    "nur die Länge des Textes",
+    "nur den Autor",
+    "nur die Überschrift"
+   ],
+   "answer": 0,
+   "explain": "Dazu die Intention und den Adressatenbezug."
+  },
+  {
+   "id": "ada15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Epoche ist mit „Sturm und Drang“ verbunden?",
+   "options": [
+    "die Zeit um 1770–1785 mit Gefühl und Genie im Mittelpunkt",
+    "das Mittelalter",
+    "der Expressionismus um 1910",
+    "die Romantik um 1900"
+   ],
+   "answer": 0,
+   "explain": "Junge Autoren wie Goethe und Schiller rebellierten gegen strenge Regeln."
+  },
+  {
+   "id": "ada16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist typisch für den Expressionismus?",
+   "options": [
+    "Großstadt, Zerfall, Weltuntergangsstimmung, starke Bilder",
+    "höfische Liebe",
+    "Ideal der Harmonie",
+    "Naturidyll und Sehnsucht"
+   ],
+   "answer": 0,
+   "explain": "Etwa 1910 bis 1925, z. B. Georg Heym, Jakob van Hoddis."
+  },
+  {
+   "id": "ada17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wozu dient eine Deutungshypothese am Anfang der Interpretation?",
+   "options": [
+    "Sie formuliert eine vorläufige Gesamtdeutung, die man dann am Text prüft.",
+    "Sie fasst nur den Inhalt zusammen.",
+    "Sie nennt das Lieblingszitat.",
+    "Sie ersetzt den Schluss."
+   ],
+   "answer": 0,
+   "explain": "Am Ende wird sie bestätigt, erweitert oder verworfen."
+  },
+  {
+   "id": "ada18",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was gehört in den Einleitungssatz einer Interpretation?",
+   "options": [
+    "Textsorte, Titel, Autor, Erscheinungsjahr und Thema",
+    "nur der Titel",
+    "die eigene Meinung",
+    "eine Inhaltsangabe in fünf Sätzen"
+   ],
+   "answer": 0,
+   "explain": "Oft folgt direkt die Deutungshypothese."
+  },
+  {
+   "id": "ada19",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Erzählperspektiven zu.",
+   "pairs": [
+    [
+     "auktorial",
+     "allwissend, kommentierend"
+    ],
+    [
+     "personal",
+     "aus Sicht einer Figur"
+    ],
+    [
+     "neutral",
+     "wie eine Kamera"
+    ],
+    [
+     "Ich-Erzähler",
+     "erzählt selbst Erlebtes"
+    ]
+   ],
+   "explain": "Die Perspektive beeinflusst stark, wie der Leser Figuren wahrnimmt."
+  },
+  {
+   "id": "ada20",
+   "lv": 3,
+   "type": "order",
+   "q": "Ordne die Epochen zeitlich.",
+   "items": [
+    "Barock",
+    "Aufklärung",
+    "Sturm und Drang",
+    "Romantik",
+    "Expressionismus"
+   ],
+   "explain": "Etwa 1600, 1720, 1770, 1800, 1910."
+  }
+ ]
+}

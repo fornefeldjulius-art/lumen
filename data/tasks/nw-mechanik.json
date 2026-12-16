@@ -1,0 +1,236 @@
+{
+ "topic": "nw-mechanik",
+ "tasks": [
+  {
+   "id": "npm01",
+   "lv": 1,
+   "type": "number",
+   "q": "Ein Radfahrer fährt 100 m in 20 s. Wie groß ist seine Geschwindigkeit in m/s?",
+   "answer": 5.0,
+   "explain": "v = s : t = 100 m : 20 s = 5 m/s.",
+   "unit": "m/s",
+   "tol": 0.05
+  },
+  {
+   "id": "npm02",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Radfahrer fährt 300 m in 60 s. Wie groß ist seine Geschwindigkeit in m/s?",
+   "answer": 5.0,
+   "explain": "v = s : t = 300 m : 60 s = 5 m/s.",
+   "unit": "m/s",
+   "tol": 0.05
+  },
+  {
+   "id": "npm03",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Radfahrer fährt 42 m in 3,5 s. Wie groß ist seine Geschwindigkeit in m/s?",
+   "answer": 12.0,
+   "explain": "v = s : t = 42 m : 3,5 s = 12 m/s.",
+   "unit": "m/s",
+   "tol": 0.05
+  },
+  {
+   "id": "npm04",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Zug fährt 2 Stunden mit 120 km/h. Wie weit kommt er?",
+   "answer": 240,
+   "explain": "s = v · t = 120 km/h · 2 h = 240 km.",
+   "unit": "km"
+  },
+  {
+   "id": "npm05",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viel m/s sind 36 km/h?",
+   "answer": 10,
+   "explain": "km/h durch 3,6 teilen: 36 : 3,6 = 10 m/s.",
+   "unit": "m/s"
+  },
+  {
+   "id": "npm06",
+   "lv": 3,
+   "type": "number",
+   "q": "Wie viel km/h sind 25 m/s?",
+   "answer": 90,
+   "explain": "m/s mal 3,6: 25 · 3,6 = 90 km/h.",
+   "unit": "km/h"
+  },
+  {
+   "id": "npm07",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Kraft beschleunigt eine Masse von 2 kg mit 3 m/s²?",
+   "answer": 6,
+   "explain": "F = m · a = 2 kg · 3 m/s² = 6 N.",
+   "unit": "N"
+  },
+  {
+   "id": "npm08",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Kraft beschleunigt eine Masse von 1.200 kg mit 2 m/s²?",
+   "answer": 2400,
+   "explain": "F = m · a = 1.200 kg · 2 m/s² = 2.400 N.",
+   "unit": "N"
+  },
+  {
+   "id": "npm09",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Gewichtskraft hat eine Masse von 50 kg auf der Erde? (g = 9,81 N/kg)",
+   "answer": 490.5,
+   "explain": "F = m · g = 50 kg · 9,81 N/kg = 490,5 N.",
+   "unit": "N",
+   "tol": 1
+  },
+  {
+   "id": "npm10",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Körper hat die Masse 100 g und das Volumen 50 cm³. Wie groß ist seine Dichte in g/cm³?",
+   "answer": 2.0,
+   "explain": "ρ = m : V = 100 g : 50 cm³ = 2 g/cm³.",
+   "unit": "g/cm³",
+   "tol": 0.01
+  },
+  {
+   "id": "npm11",
+   "lv": 3,
+   "type": "number",
+   "q": "Ein Körper hat die Masse 270 g und das Volumen 100 cm³. Wie groß ist seine Dichte in g/cm³?",
+   "answer": 2.7,
+   "explain": "ρ = m : V = 270 g : 100 cm³ = 2,7 g/cm³. Das ist die Dichte von Aluminium.",
+   "unit": "g/cm³",
+   "tol": 0.01
+  },
+  {
+   "id": "npm12",
+   "lv": 1,
+   "type": "mc",
+   "q": "In welcher Einheit misst man Kraft?",
+   "options": [
+    "Newton (N)",
+    "Kilogramm (kg)",
+    "Watt (W)",
+    "Joule (J)"
+   ],
+   "answer": 0,
+   "explain": "Benannt nach Isaac Newton."
+  },
+  {
+   "id": "npm13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Masse eines Körpers?",
+   "options": [
+    "wie schwer und träge er ist, gemessen in kg",
+    "seine Geschwindigkeit",
+    "seine Farbe",
+    "seine Temperatur"
+   ],
+   "answer": 0,
+   "explain": "Die Masse ist überall gleich, die Gewichtskraft hängt vom Ort ab."
+  },
+  {
+   "id": "npm14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum wiegt ein Astronaut auf dem Mond weniger?",
+   "options": [
+    "Die Anziehungskraft des Mondes ist kleiner.",
+    "Er verliert Masse.",
+    "Auf dem Mond gibt es keine Luft zum Wiegen.",
+    "Der Mond dreht sich schneller."
+   ],
+   "answer": 0,
+   "explain": "Die Masse bleibt gleich, nur die Gewichtskraft ist etwa ein Sechstel."
+  },
+  {
+   "id": "npm15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was besagt das Trägheitsgesetz?",
+   "options": [
+    "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine Kraft wirkt.",
+    "Schwere Körper fallen schneller.",
+    "Kraft ist Masse mal Zeit.",
+    "Jede Bewegung hört von selbst auf."
+   ],
+   "answer": 0,
+   "explain": "Darum fliegt man bei einer Vollbremsung nach vorne: Der Gurt muss eine Kraft aufbringen."
+  },
+  {
+   "id": "npm16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was besagt das Wechselwirkungsprinzip?",
+   "options": [
+    "Jede Kraft erzeugt eine gleich große Gegenkraft.",
+    "Kräfte wirken nur auf schwere Körper.",
+    "Kräfte heben sich immer auf.",
+    "Kraft ist gleich Energie."
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Eine Rakete stößt Gas nach hinten und wird nach vorne gedrückt."
+  },
+  {
+   "id": "npm17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum ist ein Hebel nützlich?",
+   "options": [
+    "Mit einem langen Kraftarm braucht man weniger Kraft.",
+    "Er erzeugt Energie aus dem Nichts.",
+    "Er macht Gegenstände leichter.",
+    "Er verkürzt jeden Weg."
+   ],
+   "answer": 0,
+   "explain": "Goldene Regel der Mechanik: Was man an Kraft spart, muss man an Weg zusetzen."
+  },
+  {
+   "id": "npm18",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Messgerät misst Kräfte?",
+   "options": [
+    "der Kraftmesser (Federkraftmesser)",
+    "das Thermometer",
+    "das Voltmeter",
+    "die Stoppuhr"
+   ],
+   "answer": 0,
+   "explain": "Die Feder dehnt sich proportional zur Kraft."
+  },
+  {
+   "id": "npm19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was verringert die Reibung bei einem Fahrrad?",
+   "options": [
+    "Öl an der Kette",
+    "Sand auf der Kette",
+    "platte Reifen",
+    "eine schwerere Last"
+   ],
+   "answer": 0,
+   "explain": "Schmiermittel verringern die Reibung zwischen Metallteilen."
+  },
+  {
+   "id": "npm20",
+   "lv": 2,
+   "type": "tf",
+   "q": "Im luftleeren Raum fallen eine Feder und ein Hammer gleich schnell.",
+   "answer": true,
+   "reasons": [
+    "Ohne Luftwiderstand beschleunigt die Erdanziehung alle Körper gleich.",
+    "Der Hammer ist immer schneller.",
+    "Die Feder schwebt."
+   ],
+   "reason": 0,
+   "explain": "Das wurde 1971 auf dem Mond vorgeführt (Apollo 15)."
+  }
+ ]
+}

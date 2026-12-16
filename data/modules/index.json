@@ -1,0 +1,9 @@
+{
+ "modules": [
+  "zp10-nrw.json",
+  "abi-deutsch.json",
+  "abi-mathe.json",
+  "abi-englisch.json"
+ ],
+ "hinweis": "Neue Module: JSON-Datei in diesen Ordner legen und hier eintragen. Format siehe zp10-nrw.json."
+}

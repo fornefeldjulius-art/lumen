@@ -1,0 +1,254 @@
+{
+ "topic": "nw-strom",
+ "tasks": [
+  {
+   "id": "npe01",
+   "lv": 2,
+   "type": "number",
+   "q": "An einem Widerstand von 4 Ω liegt eine Spannung von 12 V. Wie groß ist die Stromstärke?",
+   "answer": 3.0,
+   "explain": "I = U : R = 12 V : 4 Ω = 3 A.",
+   "unit": "A",
+   "tol": 0.005
+  },
+  {
+   "id": "npe02",
+   "lv": 2,
+   "type": "number",
+   "q": "An einem Widerstand von 46 Ω liegt eine Spannung von 230 V. Wie groß ist die Stromstärke?",
+   "answer": 5.0,
+   "explain": "I = U : R = 230 V : 46 Ω = 5 A.",
+   "unit": "A",
+   "tol": 0.005
+  },
+  {
+   "id": "npe03",
+   "lv": 2,
+   "type": "number",
+   "q": "An einem Widerstand von 450 Ω liegt eine Spannung von 9 V. Wie groß ist die Stromstärke?",
+   "answer": 0.02,
+   "explain": "I = U : R = 9 V : 450 Ω = 0,02 A.",
+   "unit": "A",
+   "tol": 0.005
+  },
+  {
+   "id": "npe04",
+   "lv": 2,
+   "type": "number",
+   "q": "Durch einen Widerstand von 6 Ω fließen 2 A. Welche Spannung liegt an?",
+   "answer": 12,
+   "explain": "U = R · I = 6 Ω · 2 A = 12 V.",
+   "unit": "V"
+  },
+  {
+   "id": "npe05",
+   "lv": 2,
+   "type": "number",
+   "q": "Durch einen Widerstand von 20 Ω fließen 0,5 A. Welche Spannung liegt an?",
+   "answer": 10.0,
+   "explain": "U = R · I = 20 Ω · 0,5 A = 10 V.",
+   "unit": "V"
+  },
+  {
+   "id": "npe06",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Gerät hat 230 V und 2 A. Welche Leistung hat es?",
+   "answer": 460,
+   "explain": "P = U · I = 230 V · 2 A = 460 W.",
+   "unit": "W"
+  },
+  {
+   "id": "npe07",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Gerät hat 12 V und 0,5 A. Welche Leistung hat es?",
+   "answer": 6.0,
+   "explain": "P = U · I = 12 V · 0,5 A = 6 W.",
+   "unit": "W"
+  },
+  {
+   "id": "npe08",
+   "lv": 3,
+   "type": "number",
+   "q": "Zwei Widerstände von 10 Ω und 20 Ω sind in Reihe geschaltet. Wie groß ist der Gesamtwiderstand?",
+   "answer": 30,
+   "explain": "In Reihe addieren sich die Widerstände: 10 Ω + 20 Ω = 30 Ω.",
+   "unit": "Ω"
+  },
+  {
+   "id": "npe09",
+   "lv": 3,
+   "type": "number",
+   "q": "Zwei gleiche Widerstände von je 20 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
+   "answer": 10,
+   "explain": "1/R = 1/20 + 1/20 = 2/20 → R = 10 Ω. Parallel wird der Widerstand kleiner.",
+   "unit": "Ω"
+  },
+  {
+   "id": "npe10",
+   "lv": 1,
+   "type": "mc",
+   "q": "In welcher Einheit misst man die Spannung?",
+   "options": [
+    "Volt (V)",
+    "Ampere (A)",
+    "Ohm (Ω)",
+    "Watt (W)"
+   ],
+   "answer": 0,
+   "explain": "Benannt nach Alessandro Volta."
+  },
+  {
+   "id": "npe11",
+   "lv": 1,
+   "type": "mc",
+   "q": "In welcher Einheit misst man die Stromstärke?",
+   "options": [
+    "Ampere (A)",
+    "Volt (V)",
+    "Newton (N)",
+    "Kelvin (K)"
+   ],
+   "answer": 0,
+   "explain": "Benannt nach André-Marie Ampère."
+  },
+  {
+   "id": "npe12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was braucht ein Stromkreis, damit Strom fließt?",
+   "options": [
+    "eine Spannungsquelle und einen geschlossenen Kreis",
+    "nur ein Kabel",
+    "nur eine Lampe",
+    "einen offenen Schalter"
+   ],
+   "answer": 0,
+   "explain": "Ist der Kreis unterbrochen, fließt kein Strom."
+  },
+  {
+   "id": "npe13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Stoffe leiten Strom gut?",
+   "options": [
+    "Metalle wie Kupfer",
+    "Holz und Gummi",
+    "Glas und Kunststoff",
+    "trockene Luft"
+   ],
+   "answer": 0,
+   "explain": "Nichtleiter (Isolatoren) schützen uns vor Stromschlägen."
+  },
+  {
+   "id": "npe14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie schließt man ein Amperemeter an?",
+   "options": [
+    "in Reihe zum Verbraucher",
+    "parallel zum Verbraucher",
+    "gar nicht",
+    "nur an die Steckdose"
+   ],
+   "answer": 0,
+   "explain": "Ein Voltmeter wird parallel geschaltet."
+  },
+  {
+   "id": "npe15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was passiert in einer Reihenschaltung, wenn eine Lampe kaputtgeht?",
+   "options": [
+    "Alle Lampen gehen aus.",
+    "Nur die kaputte geht aus.",
+    "Die anderen leuchten heller.",
+    "Nichts."
+   ],
+   "answer": 0,
+   "explain": "In einer Parallelschaltung würden die anderen weiterleuchten."
+  },
+  {
+   "id": "npe16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was beschreibt das ohmsche Gesetz?",
+   "options": [
+    "U = R · I: Spannung und Stromstärke sind proportional.",
+    "P = U · I",
+    "F = m · a",
+    "E = m · c²"
+   ],
+   "answer": 0,
+   "explain": "Gilt bei konstanter Temperatur für viele Leiter."
+  },
+  {
+   "id": "npe17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum ist eine Sicherung im Haus wichtig?",
+   "options": [
+    "Sie unterbricht den Strom bei zu großer Stromstärke.",
+    "Sie erhöht die Spannung.",
+    "Sie spart Strom.",
+    "Sie macht Licht heller."
+   ],
+   "answer": 0,
+   "explain": "So verhindert sie überhitzte Kabel und Brände."
+  },
+  {
+   "id": "npe18",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viel Volt hat eine normale Haushaltssteckdose in Deutschland?",
+   "options": [
+    "230 V",
+    "12 V",
+    "1,5 V",
+    "1.000 V"
+   ],
+   "answer": 0,
+   "explain": "Eine AA-Batterie hat 1,5 V."
+  },
+  {
+   "id": "npe19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wofür steht das Formelzeichen R?",
+   "options": [
+    "den elektrischen Widerstand",
+    "die Reibung",
+    "den Radius der Erde",
+    "die Reichweite"
+   ],
+   "answer": 0,
+   "explain": "Einheit: Ohm (Ω)."
+  },
+  {
+   "id": "npe20",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Größen ihren Einheiten zu.",
+   "pairs": [
+    [
+     "Spannung",
+     "Volt"
+    ],
+    [
+     "Stromstärke",
+     "Ampere"
+    ],
+    [
+     "Widerstand",
+     "Ohm"
+    ],
+    [
+     "Leistung",
+     "Watt"
+    ]
+   ],
+   "explain": "Formelzeichen: U, I, R, P."
+  }
+ ]
+}

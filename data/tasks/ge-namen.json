@@ -1,0 +1,485 @@
+{
+ "topic": "ge-namen",
+ "tasks": [
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Mia wohnt in Bonn und mag Fußball.",
+    "Jonas wohnt in Essen und mag Schach."
+   ],
+   "secs": 16,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Mia?",
+    "options": [
+     "Bonn",
+     "Essen",
+     "Dresden",
+     "Ulm"
+    ],
+    "answer": 0
+   },
+   "explain": "Mia wohnt in Bonn und mag Fußball. Jonas wohnt in Essen und mag Schach. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna01"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Tom wohnt in Ulm und mag Fotografie.",
+    "Lea wohnt in Köln und mag Malen."
+   ],
+   "secs": 16,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Lea?",
+    "options": [
+     "Malen",
+     "Fotografie",
+     "Klettern",
+     "Tennis"
+    ],
+    "answer": 0
+   },
+   "explain": "Tom wohnt in Ulm und mag Fotografie. Lea wohnt in Köln und mag Malen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna02"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Mia wohnt in Ulm und mag Klettern.",
+    "Mira wohnt in Kiel und mag Fußball."
+   ],
+   "secs": 16,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Mira?",
+    "options": [
+     "Kiel",
+     "Ulm",
+     "Essen",
+     "Dresden"
+    ],
+    "answer": 0
+   },
+   "explain": "Mia wohnt in Ulm und mag Klettern. Mira wohnt in Kiel und mag Fußball. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna03"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Mira wohnt in Köln und mag Tennis.",
+    "Lea wohnt in Münster und mag Klettern."
+   ],
+   "secs": 16,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Lea?",
+    "options": [
+     "Klettern",
+     "Tennis",
+     "Tanzen",
+     "Fotografie"
+    ],
+    "answer": 0
+   },
+   "explain": "Mira wohnt in Köln und mag Tennis. Lea wohnt in Münster und mag Klettern. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna04"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Aylin wohnt in Kiel und mag Tennis.",
+    "Mira wohnt in Hamburg und mag Klettern."
+   ],
+   "secs": 16,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Mira?",
+    "options": [
+     "Hamburg",
+     "Kiel",
+     "Köln",
+     "Essen"
+    ],
+    "answer": 0
+   },
+   "explain": "Aylin wohnt in Kiel und mag Tennis. Mira wohnt in Hamburg und mag Klettern. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna05"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Aylin wohnt in Leipzig und mag Tennis.",
+    "Tom wohnt in Bremen und mag Klettern."
+   ],
+   "secs": 16,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Aylin?",
+    "options": [
+     "Tennis",
+     "Klettern",
+     "Malen",
+     "Kochen"
+    ],
+    "answer": 0
+   },
+   "explain": "Aylin wohnt in Leipzig und mag Tennis. Tom wohnt in Bremen und mag Klettern. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna06"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Aylin wohnt in Leipzig und mag Malen.",
+    "Emil wohnt in Dresden und mag Fotografie.",
+    "Lena wohnt in Münster und mag Tennis."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Aylin?",
+    "options": [
+     "Leipzig",
+     "Dresden",
+     "Münster",
+     "Essen"
+    ],
+    "answer": 0
+   },
+   "explain": "Aylin wohnt in Leipzig und mag Malen. Emil wohnt in Dresden und mag Fotografie. Lena wohnt in Münster und mag Tennis. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna07"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Ben wohnt in Köln und mag Schach.",
+    "Sofia wohnt in Dresden und mag Kochen.",
+    "Aylin wohnt in Kiel und mag Malen."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Ben?",
+    "options": [
+     "Schach",
+     "Kochen",
+     "Malen",
+     "Tennis"
+    ],
+    "answer": 0
+   },
+   "explain": "Ben wohnt in Köln und mag Schach. Sofia wohnt in Dresden und mag Kochen. Aylin wohnt in Kiel und mag Malen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna08"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Emil wohnt in Kiel und mag Fotografie.",
+    "Lena wohnt in Leipzig und mag Gitarre.",
+    "Tom wohnt in Bremen und mag Malen."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Tom?",
+    "options": [
+     "Bremen",
+     "Kiel",
+     "Leipzig",
+     "Köln"
+    ],
+    "answer": 0
+   },
+   "explain": "Emil wohnt in Kiel und mag Fotografie. Lena wohnt in Leipzig und mag Gitarre. Tom wohnt in Bremen und mag Malen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna09"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Aylin wohnt in Bremen und mag Fotografie.",
+    "Mia wohnt in Ulm und mag Malen.",
+    "Lea wohnt in Münster und mag Kochen."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Aylin?",
+    "options": [
+     "Fotografie",
+     "Malen",
+     "Kochen",
+     "Tanzen"
+    ],
+    "answer": 0
+   },
+   "explain": "Aylin wohnt in Bremen und mag Fotografie. Mia wohnt in Ulm und mag Malen. Lea wohnt in Münster und mag Kochen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna10"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Jonas wohnt in Essen und mag Fotografie.",
+    "Emil wohnt in Leipzig und mag Gitarre.",
+    "Lena wohnt in Bremen und mag Klettern."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Lena?",
+    "options": [
+     "Bremen",
+     "Essen",
+     "Leipzig",
+     "Ulm"
+    ],
+    "answer": 0
+   },
+   "explain": "Jonas wohnt in Essen und mag Fotografie. Emil wohnt in Leipzig und mag Gitarre. Lena wohnt in Bremen und mag Klettern. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna11"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Paul wohnt in Kiel und mag Schach.",
+    "Mia wohnt in Leipzig und mag Schwimmen.",
+    "Lea wohnt in Bonn und mag Malen."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Mia?",
+    "options": [
+     "Schwimmen",
+     "Schach",
+     "Malen",
+     "Tennis"
+    ],
+    "answer": 0
+   },
+   "explain": "Paul wohnt in Kiel und mag Schach. Mia wohnt in Leipzig und mag Schwimmen. Lea wohnt in Bonn und mag Malen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna12"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Emil wohnt in Ulm und mag Schwimmen.",
+    "Ben wohnt in Bremen und mag Kochen.",
+    "Mia wohnt in Köln und mag Fotografie."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Ben?",
+    "options": [
+     "Bremen",
+     "Ulm",
+     "Köln",
+     "Bonn"
+    ],
+    "answer": 0
+   },
+   "explain": "Emil wohnt in Ulm und mag Schwimmen. Ben wohnt in Bremen und mag Kochen. Mia wohnt in Köln und mag Fotografie. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna13"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Noah wohnt in Köln und mag Fußball.",
+    "Ben wohnt in Münster und mag Schwimmen.",
+    "Sofia wohnt in Dresden und mag Fotografie."
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Ben?",
+    "options": [
+     "Schwimmen",
+     "Fußball",
+     "Fotografie",
+     "Malen"
+    ],
+    "answer": 0
+   },
+   "explain": "Noah wohnt in Köln und mag Fußball. Ben wohnt in Münster und mag Schwimmen. Sofia wohnt in Dresden und mag Fotografie. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna14"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Aylin wohnt in Dresden und mag Tanzen.",
+    "Emil wohnt in Leipzig und mag Schach.",
+    "Jonas wohnt in Münster und mag Gitarre.",
+    "Mira wohnt in Kiel und mag Schwimmen."
+   ],
+   "secs": 26,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Aylin?",
+    "options": [
+     "Dresden",
+     "Leipzig",
+     "Münster",
+     "Kiel"
+    ],
+    "answer": 0
+   },
+   "explain": "Aylin wohnt in Dresden und mag Tanzen. Emil wohnt in Leipzig und mag Schach. Jonas wohnt in Münster und mag Gitarre. Mira wohnt in Kiel und mag Schwimmen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna15"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Noah wohnt in Essen und mag Fotografie.",
+    "Emil wohnt in Hamburg und mag Gitarre.",
+    "Aylin wohnt in Dresden und mag Kochen.",
+    "Lena wohnt in Leipzig und mag Tanzen."
+   ],
+   "secs": 26,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Noah?",
+    "options": [
+     "Fotografie",
+     "Gitarre",
+     "Kochen",
+     "Tanzen"
+    ],
+    "answer": 0
+   },
+   "explain": "Noah wohnt in Essen und mag Fotografie. Emil wohnt in Hamburg und mag Gitarre. Aylin wohnt in Dresden und mag Kochen. Lena wohnt in Leipzig und mag Tanzen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna16"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Emil wohnt in Bremen und mag Malen.",
+    "Tom wohnt in Bonn und mag Fotografie.",
+    "Mira wohnt in Essen und mag Klettern.",
+    "Mia wohnt in Ulm und mag Gitarre."
+   ],
+   "secs": 26,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Mia?",
+    "options": [
+     "Ulm",
+     "Bremen",
+     "Bonn",
+     "Essen"
+    ],
+    "answer": 0
+   },
+   "explain": "Emil wohnt in Bremen und mag Malen. Tom wohnt in Bonn und mag Fotografie. Mira wohnt in Essen und mag Klettern. Mia wohnt in Ulm und mag Gitarre. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna17"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Mira wohnt in Ulm und mag Tennis.",
+    "Ben wohnt in Köln und mag Kochen.",
+    "Noah wohnt in Hamburg und mag Gitarre.",
+    "Mia wohnt in Kiel und mag Malen."
+   ],
+   "secs": 26,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Mira?",
+    "options": [
+     "Tennis",
+     "Kochen",
+     "Gitarre",
+     "Malen"
+    ],
+    "answer": 0
+   },
+   "explain": "Mira wohnt in Ulm und mag Tennis. Ben wohnt in Köln und mag Kochen. Noah wohnt in Hamburg und mag Gitarre. Mia wohnt in Kiel und mag Malen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna18"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Aylin wohnt in Kiel und mag Kochen.",
+    "Noah wohnt in Essen und mag Malen.",
+    "Jonas wohnt in Bonn und mag Klettern.",
+    "Tom wohnt in Münster und mag Tennis."
+   ],
+   "secs": 26,
+   "ask": {
+    "type": "mc",
+    "q": "Wo wohnt Aylin?",
+    "options": [
+     "Kiel",
+     "Essen",
+     "Bonn",
+     "Münster"
+    ],
+    "answer": 0
+   },
+   "explain": "Aylin wohnt in Kiel und mag Kochen. Noah wohnt in Essen und mag Malen. Jonas wohnt in Bonn und mag Klettern. Tom wohnt in Münster und mag Tennis. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna19"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Merk dir, wer wo wohnt und was er oder sie mag.",
+   "memo": [
+    "Emil wohnt in Dresden und mag Fotografie.",
+    "Sofia wohnt in Bremen und mag Tennis.",
+    "Lena wohnt in Hamburg und mag Gitarre.",
+    "Tom wohnt in Essen und mag Tanzen."
+   ],
+   "secs": 26,
+   "ask": {
+    "type": "mc",
+    "q": "Was mag Emil?",
+    "options": [
+     "Fotografie",
+     "Tennis",
+     "Gitarre",
+     "Tanzen"
+    ],
+    "answer": 0
+   },
+   "explain": "Emil wohnt in Dresden und mag Fotografie. Sofia wohnt in Bremen und mag Tennis. Lena wohnt in Hamburg und mag Gitarre. Tom wohnt in Essen und mag Tanzen. Tipp: Verknüpfe Name und Fakt mit einem Bild (Lena mit Tennisschläger am Kölner Dom).",
+   "id": "gna20"
+  }
+ ]
+}

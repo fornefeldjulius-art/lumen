@@ -1,0 +1,295 @@
+{
+ "topic": "abi-en-analysis",
+ "tasks": [
+  {
+   "id": "aea01",
+   "lv": 1,
+   "type": "mc",
+   "q": "What is an omniscient narrator?",
+   "options": [
+    "a narrator who knows the thoughts and feelings of all characters",
+    "a first-person narrator",
+    "a narrator who only describes actions",
+    "the author speaking directly"
+   ],
+   "answer": 0,
+   "explain": "Opposite: limited point of view (only one character's thoughts)."
+  },
+  {
+   "id": "aea02",
+   "lv": 1,
+   "type": "mc",
+   "q": "What is a metaphor?",
+   "options": [
+    "an implicit comparison without \"like\" or \"as\"",
+    "a comparison with \"like\"",
+    "an exaggeration",
+    "the repetition of sounds"
+   ],
+   "answer": 0,
+   "explain": "Example: \"Time is a thief.\""
+  },
+  {
+   "id": "aea03",
+   "lv": 1,
+   "type": "mc",
+   "q": "What is a simile?",
+   "options": [
+    "a comparison using \"like\" or \"as\"",
+    "a comparison without \"like\"",
+    "a question without an answer",
+    "a contradiction"
+   ],
+   "answer": 0,
+   "explain": "Example: \"as brave as a lion\"."
+  },
+  {
+   "id": "aea04",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is alliteration?",
+   "options": [
+    "the repetition of the same initial sound",
+    "the repetition of a whole sentence",
+    "a rhyme at the end of lines",
+    "an exaggeration"
+   ],
+   "answer": 0,
+   "explain": "Example: \"Peter Piper picked a peck of pickled peppers.\""
+  },
+  {
+   "id": "aea05",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is the function of a rhetorical question?",
+   "options": [
+    "to make the audience think or to stress a point",
+    "to get information",
+    "to end a text",
+    "to describe a setting"
+   ],
+   "answer": 0,
+   "explain": "Example: \"Do we really want to destroy our planet?\""
+  },
+  {
+   "id": "aea06",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is irony?",
+   "options": [
+    "saying the opposite of what is meant",
+    "a long description",
+    "a happy ending",
+    "a list of arguments"
+   ],
+   "answer": 0,
+   "explain": "Often used for criticism or humour."
+  },
+  {
+   "id": "aea07",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is the \"setting\" of a story?",
+   "options": [
+    "the time and place where it happens",
+    "the main character",
+    "the climax",
+    "the narrator"
+   ],
+   "answer": 0,
+   "explain": "The setting often creates atmosphere."
+  },
+  {
+   "id": "aea08",
+   "lv": 2,
+   "type": "mc",
+   "q": "What does \"foreshadowing\" mean?",
+   "options": [
+    "hints at what will happen later",
+    "a flashback",
+    "the final scene",
+    "a character description"
+   ],
+   "answer": 0,
+   "explain": "It builds suspense."
+  },
+  {
+   "id": "aea09",
+   "lv": 3,
+   "type": "mc",
+   "q": "What is an anaphora?",
+   "options": [
+    "the repetition of words at the beginning of successive sentences",
+    "the end of a story",
+    "a reference to another text",
+    "a type of rhyme"
+   ],
+   "answer": 0,
+   "explain": "Example: \"We shall fight on the beaches, we shall fight on the landing grounds …\" (Churchill)"
+  },
+  {
+   "id": "aea10",
+   "lv": 3,
+   "type": "mc",
+   "q": "What is a direct characterisation?",
+   "options": [
+    "the narrator or a character states traits directly",
+    "traits are shown through actions only",
+    "the setting describes the character",
+    "the reader guesses everything"
+   ],
+   "answer": 0,
+   "explain": "Indirect characterisation: through actions, speech, appearance."
+  },
+  {
+   "id": "aea11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Which tense do you normally use in a text analysis?",
+   "options": [
+    "the simple present",
+    "the simple past",
+    "the future",
+    "the past perfect"
+   ],
+   "answer": 0,
+   "explain": "Just like in German analyses."
+  },
+  {
+   "id": "aea12",
+   "lv": 3,
+   "type": "mc",
+   "q": "What is a \"tone\" of a text?",
+   "options": [
+    "the attitude of the writer towards the subject",
+    "the length of the text",
+    "the font size",
+    "the number of paragraphs"
+   ],
+   "answer": 0,
+   "explain": "Tone can be ironic, critical, humorous, neutral …"
+  },
+  {
+   "id": "aea13",
+   "lv": 1,
+   "type": "mc",
+   "q": "What is a \"climax\" in a story?",
+   "options": [
+    "the turning point with the highest tension",
+    "the introduction",
+    "the title",
+    "a minor character"
+   ],
+   "answer": 0,
+   "explain": "Afterwards comes the falling action or resolution."
+  },
+  {
+   "id": "aea14",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is an \"open ending\"?",
+   "options": [
+    "an ending that leaves questions unanswered",
+    "a happy ending",
+    "an ending with a wedding",
+    "the first sentence"
+   ],
+   "answer": 0,
+   "explain": "Typical of short stories."
+  },
+  {
+   "id": "aea15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Which phrase introduces a quotation correctly in an analysis?",
+   "options": [
+    "As the narrator states, \"…\" (l. 12).",
+    "I think he said something.",
+    "Quote: blah (page?)",
+    "In line twelve it says: maybe …"
+   ],
+   "answer": 0,
+   "explain": "Always give the line number."
+  },
+  {
+   "id": "aea16",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is the \"protagonist\"?",
+   "options": [
+    "the main character",
+    "the villain only",
+    "the narrator always",
+    "the author"
+   ],
+   "answer": 0,
+   "explain": "The antagonist opposes the protagonist."
+  },
+  {
+   "id": "aea17",
+   "lv": 3,
+   "type": "mc",
+   "q": "What is an \"unreliable narrator\"?",
+   "options": [
+    "a narrator whose account the reader cannot fully trust",
+    "a narrator who is always right",
+    "an omniscient narrator",
+    "the author of the preface"
+   ],
+   "answer": 0,
+   "explain": "Example: narrators who lie, forget or misunderstand."
+  },
+  {
+   "id": "aea18",
+   "lv": 2,
+   "type": "match",
+   "q": "Match the stylistic devices.",
+   "pairs": [
+    [
+     "metaphor",
+     "Life is a journey."
+    ],
+    [
+     "simile",
+     "as cold as ice"
+    ],
+    [
+     "alliteration",
+     "big blue balloons"
+    ],
+    [
+     "hyperbole",
+     "I've told you a million times."
+    ]
+   ],
+   "explain": "Always name the device, quote it and explain its effect."
+  },
+  {
+   "id": "aea19",
+   "lv": 2,
+   "type": "order",
+   "q": "Order the parts of a text analysis.",
+   "items": [
+    "introduction (author, title, topic)",
+    "summary of main points",
+    "analysis of language and devices",
+    "conclusion"
+   ],
+   "explain": "Use the simple present and line references."
+  },
+  {
+   "id": "aea20",
+   "lv": 2,
+   "type": "tf",
+   "q": "In an analysis, you should mainly retell the story.",
+   "answer": false,
+   "reasons": [
+    "You should examine how the text creates meaning, not retell it.",
+    "Retelling is the main task.",
+    "An analysis has no rules."
+   ],
+   "reason": 0,
+   "explain": "Keep the summary short and focus on analysis."
+  }
+ ]
+}

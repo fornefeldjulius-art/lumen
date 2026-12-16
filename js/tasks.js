@@ -16,15 +16,15 @@ export function fmtNumber(x) {
 }
 
 function question(el, task, text) {
+  // Nur reiner Text: Lücken (___) werden als eigene Elemente eingefügt, nie als HTML.
   const q = h('div', 'q');
-  q.innerHTML = escapeGap(text ?? task.q);
+  String(text ?? task.q).split(/_{3,}/).forEach((part, k) => {
+    if (k > 0) { const g = h('span', 'gap'); g.textContent = '\u00a0'; q.append(g); }
+    q.append(document.createTextNode(part));
+  });
   el.append(q);
   if (task.hint) el.append(h('p', 'hint', task.hint));
   return q;
-}
-function escapeGap(s) {
-  const esc = String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-  return esc.replace(/_{3,}/g, '<span class="gap">&nbsp;</span>');
 }
 
 // ---------- Multiple Choice ----------
@@ -239,10 +239,13 @@ function stripPunct(s) { return s.replace(/^[„"'(]+|[.,!?;:"“')]+$/g, ''); }
 // ---------- Gedächtnis: Zahlenfolge ----------
 function digits(task, el, api) {
   const len = task.len;
+  const alpha = task.alphabet || '0123456789';
+  const letters = !!task.alphabet;
   let prev = -1;
-  const seq = Array.from({ length: len }, () => { let d; do { d = Math.floor(Math.random() * 10); } while (d === prev); prev = d; return d; });
-  el.append(h('div', 'q', `Merk dir ${len} Ziffern.`));
-  el.append(h('p', 'hint', 'Sie erscheinen nacheinander. Danach tippst du sie ein.'));
+  const seq = Array.from({ length: len }, () => { let d; do { d = Math.floor(Math.random() * alpha.length); } while (d === prev); prev = d; return alpha[d]; });
+  const what = letters ? 'Buchstaben' : 'Ziffern';
+  el.append(h('div', 'q', `Merk dir ${len} ${what}.`));
+  el.append(h('p', 'hint', task.reverse ? `Sie erscheinen nacheinander. Danach tippst du sie rückwärts ein.` : `Sie erscheinen nacheinander. Danach tippst du sie ein.`));
   const stage = h('div', 'digit-stage');
   el.append(stage);
   const start = h('button', 'btn primary wide', 'Los');
@@ -251,24 +254,154 @@ function digits(task, el, api) {
     start.remove();
     let k = 0;
     const show = () => {
-      if (k >= len) { stage.innerHTML = ''; ask(); return; }
-      stage.innerHTML = ''; const d = h('span', 'd', seq[k]); stage.append(d);
+      if (k >= len) { stage.replaceChildren(); ask(); return; }
+      stage.replaceChildren(h('span', 'd', seq[k]));
       k++;
-      setTimeout(() => { stage.innerHTML = ''; setTimeout(show, 220); }, 850);
+      setTimeout(() => { stage.replaceChildren(); setTimeout(show, 220); }, 850);
     };
     show();
   };
   function ask() {
     stage.remove();
-    el.querySelector('.hint').textContent = 'Welche Ziffern waren es?';
-    const inp = textInput(el, 'Ziffern', 'numeric');
+    el.querySelector('.hint').textContent = task.reverse ? `Tippe die ${what} rückwärts ein (die letzte zuerst).` : `Welche ${what} waren es?`;
+    const inp = textInput(el, what, letters ? 'text' : 'numeric');
+    const want = (task.reverse ? [...seq].reverse() : seq).join('');
     api.setCheck(() => {
-      const v = inp.value.replace(/\D/g, '');
+      const v = inp.value.toUpperCase().replace(letters ? /[^A-ZÄÖÜ]/g : /\D/g, '');
       if (!v) return;
-      const ok = v === seq.join('');
+      const ok = v === want;
       inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
-      api.done(ok, { solution: seq.join(' '), span: ok ? len : 0, memory: true });
+      api.done(ok, { solution: want.split('').join(' '), span: ok && !task.reverse && !letters ? len : 0, memory: true });
     }, inp);
+  }
+}
+
+// ---------- Gedächtnis: Reihenfolge nachtippen ----------
+function sequence(task, el, api) {
+  const n = task.size, k = task.cells;
+  const cells = shuffle([...Array(n * n).keys()]).slice(0, k);
+  el.append(h('div', 'q', `Merk dir die Reihenfolge von ${k} Feldern.`));
+  const hint = h('p', 'hint', 'Die Felder leuchten nacheinander auf. Tippe sie danach in derselben Reihenfolge an.');
+  el.append(hint);
+  const grid = h('div', 'grid-mem locked');
+  grid.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+  const els = [...Array(n * n)].map((_, i) => { const c = h('button', 'cell'); c.onclick = () => tap(i); grid.append(c); return c; });
+  el.append(grid);
+  const start = h('button', 'btn primary wide', 'Los'); start.style.marginTop = '18px';
+  el.append(start);
+  const picked = [];
+  start.onclick = () => {
+    start.remove();
+    let j = 0;
+    const step = () => {
+      if (j >= k) { grid.classList.remove('locked'); hint.textContent = `Tippe die ${k} Felder in der richtigen Reihenfolge an.`; return; }
+      const c = els[cells[j]]; c.classList.add('show');
+      setTimeout(() => { c.classList.remove('show'); j++; setTimeout(step, 250); }, 650);
+    };
+    step();
+  };
+  function tap(i) {
+    if (grid.classList.contains('locked')) return;
+    picked.push(i);
+    els[i].classList.add('pick');
+    setTimeout(() => els[i].classList.remove('pick'), 220);
+    const pos = picked.length - 1;
+    if (picked[pos] !== cells[pos] || picked.length === k) {
+      grid.classList.add('locked');
+      const ok = picked.length === k && picked.every((x, m) => x === cells[m]);
+      cells.forEach((c, m) => { els[c].classList.add(m < picked.length && picked[m] === c ? 'okc' : 'missed'); });
+      api.done(ok, { solution: ok ? null : `${picked.filter((x, m) => x === cells[m]).length} von ${k} in der richtigen Reihenfolge.`, memory: true });
+    }
+  }
+}
+
+// ---------- Gedächtnis: Memory-Paare ----------
+function pairs(task, el, api) {
+  const n = task.pairs;
+  const symbols = shuffle(['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'K', 'L', 'M', 'N', 'P', 'R', 'S', 'T', '2', '3', '4', '5', '7', '8', '9']).slice(0, n);
+  const deck = shuffle([...symbols, ...symbols]);
+  const cols = deck.length <= 12 ? 4 : deck.length <= 16 ? 4 : 5;
+  el.append(h('div', 'q', `Finde alle ${n} Paare.`));
+  const info = h('p', 'hint', `Höchstens ${task.moves} Züge für „richtig“.`);
+  el.append(info);
+  const grid = h('div', 'grid-mem pairs-grid'); grid.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+  el.append(grid);
+  let open = [], found = 0, moves = 0, busy = false;
+  const els = deck.map((sym, i) => {
+    const c = h('button', 'cell card-cell'); c.setAttribute('aria-label', 'Karte');
+    c.onclick = () => {
+      if (busy || c.classList.contains('done') || open.includes(i)) return;
+      c.textContent = sym; c.classList.add('face'); open.push(i);
+      if (open.length === 2) {
+        moves++; info.textContent = `Züge: ${moves} · Ziel: höchstens ${task.moves}`;
+        const [a, b] = open;
+        if (deck[a] === deck[b]) {
+          els[a].classList.add('done', 'okc'); els[b].classList.add('done', 'okc'); open = []; found++;
+          if (found === n) { grid.classList.add('locked'); api.done(moves <= task.moves, { solution: `Geschafft in ${moves} Zügen.`, memory: true }); }
+        } else {
+          busy = true;
+          setTimeout(() => { for (const x of [a, b]) { els[x].textContent = ''; els[x].classList.remove('face'); } open = []; busy = false; }, 800);
+        }
+      }
+    };
+    grid.append(c); return c;
+  });
+}
+
+// ---------- Gedächtnis: Rechenkette im Kopf ----------
+function chain(task, el, api) {
+  el.append(h('div', 'q', `Rechne im Kopf mit. Start: ${task.start}`));
+  const hint = h('p', 'hint', 'Die Rechenschritte erscheinen nacheinander. Merke dir nur das Zwischenergebnis.');
+  el.append(hint);
+  const stage = h('div', 'digit-stage chain-stage');
+  el.append(stage);
+  const start = h('button', 'btn primary wide', 'Los');
+  el.append(start);
+  start.onclick = () => {
+    start.remove();
+    let k = 0;
+    const show = () => {
+      if (k >= task.ops.length) { stage.remove(); ask(); return; }
+      stage.replaceChildren(h('span', 'd', task.ops[k]));
+      k++;
+      setTimeout(() => { stage.replaceChildren(); setTimeout(show, 250); }, task.speed || 1600);
+    };
+    show();
+  };
+  function ask() {
+    hint.textContent = 'Welches Ergebnis hast du?';
+    const inp = textInput(el, 'Ergebnis', 'numeric');
+    api.setCheck(() => {
+      const v = parseNumber(inp.value);
+      if (Number.isNaN(v)) return;
+      const ok = v === task.answer;
+      inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
+      api.done(ok, { solution: `${task.start} ${task.ops.join(' ')} = ${task.answer}`, memory: true });
+    }, inp);
+  }
+}
+
+// ---------- Gedächtnis: Merkliste, danach eine Frage ----------
+function memo(task, el, api) {
+  el.append(h('div', 'q', task.q || 'Präg dir das gut ein.'));
+  const card = h('div', 'memo-card');
+  for (const line of task.memo) card.append(h('p', null, line));
+  el.append(card);
+  const secs = task.secs || 20;
+  const bar = h('div', 'bar'); const fill = h('i'); bar.append(fill); fill.style.width = '100%';
+  const go = h('button', 'btn primary wide', 'Ich habe es mir gemerkt');
+  el.append(bar, go);
+  const t0 = performance.now();
+  const timer = setInterval(() => { const p = 1 - (performance.now() - t0) / (secs * 1000); fill.style.width = Math.max(0, p * 100) + '%'; if (p <= 0) next(); }, 200);
+  go.onclick = next;
+  let done = false;
+  function next() {
+    if (done) return; done = true; clearInterval(timer);
+    card.remove(); bar.remove(); go.remove();
+    const sub = { ...task.ask, id: task.id, explain: task.explain, topic: task.topic, lv: task.lv };
+    const area = h('div');
+    el.append(area);
+    renderers[sub.type](sub, area, { ...api, done: (ok, info = {}) => api.done(ok, { ...info, memory: true }) });
   }
 }
 
@@ -346,9 +479,43 @@ function short(task, el, api) {
   }, ta);
 }
 
-export const renderers = { mc, gap, number, match, order, tf, error, digits, pattern, short };
+// ---------- Kleine Schreibaufgabe: schreiben, Musterlösung ansehen, Checkliste abhaken ----------
+function write(task, el, api) {
+  question(el, task);
+  const ta = h('textarea', 'answer-area');
+  ta.rows = 7; ta.placeholder = task.placeholder || 'Schreib hier …';
+  ta.setAttribute('autocapitalize', 'sentences');
+  ta.spellcheck = !task.noSpell;
+  const wc = h('p', 'wc');
+  const count = () => { const n = (ta.value.trim().match(/\S+/g) || []).length; wc.textContent = n + ' Wörter' + (task.words ? ' · Ziel: ' + task.words : ''); return n; };
+  ta.addEventListener('input', count); count();
+  el.append(ta, wc);
+  api.setCheck(() => {
+    if (count() < 3) return;
+    ta.disabled = true; api.setCheck(null); if (api.hide) api.hide();
+    const box = h('div', 'feedback neutral');
+    box.append(h('h3', null, 'Musterlösung'));
+    const sm = h('p', 'sol'); sm.textContent = task.sample; sm.style.whiteSpace = 'pre-line'; box.append(sm);
+    box.append(h('p', 'eyebrow', 'Was hast du geschafft?'));
+    const checks = task.checklist.map(c => {
+      const lab = h('label', 'check-item'); const cb = h('input'); cb.type = 'checkbox';
+      lab.append(cb, h('span', null, c)); box.append(lab); return cb;
+    });
+    const ok = h('button', 'btn primary wide', 'Bewertung übernehmen'); ok.style.marginTop = '12px';
+    ok.onclick = () => {
+      const got = checks.filter(c => c.checked).length;
+      checks.forEach(c => (c.disabled = true)); ok.remove();
+      api.done(got / checks.length >= 0.6, { selfRated: true, solution: `${got} von ${checks.length} Punkten geschafft.` });
+    };
+    box.append(ok);
+    el.append(box);
+    setTimeout(() => box.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  }, null);
+}
+
+export const renderers = { mc, gap, number, match, order, tf, error, digits, pattern, short, write, sequence, pairs, chain, memo };
 
 export const typeNames = {
   mc: 'Auswahl', gap: 'Lückentext', number: 'Zahl eingeben', match: 'Zuordnen', order: 'Reihenfolge',
-  tf: 'Richtig oder falsch', error: 'Fehler finden', digits: 'Gedächtnis', pattern: 'Gedächtnis', short: 'Kurzantwort',
+  tf: 'Richtig oder falsch', error: 'Fehler finden', digits: 'Gedächtnis', pattern: 'Gedächtnis', short: 'Kurzantwort', write: 'Schreiben', sequence: 'Gedächtnis', pairs: 'Gedächtnis', chain: 'Gedächtnis', memo: 'Gedächtnis',
 };

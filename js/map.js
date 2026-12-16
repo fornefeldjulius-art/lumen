@@ -1,8 +1,8 @@
 // Gehirn-Karte: Punkte und feine Linien auf Dunkelblau, leichte Kräfte-Simulation,
 // Verschieben mit einem Finger, Zoomen mit zwei Fingern (oder Mausrad).
 import { content } from './content.js';
-import { topicStats, subjectStats, isUnlocked } from './learn.js';
-import { dayNum } from './store.js';
+import { topicStats, subjectStats, isUnlocked, inFocus } from './learn.js';
+import { dayNum, store } from './store.js';
 
 const LAYOUT_KEY = 'lumen.layout.v2';
 const BG = '#0F1E3D';
@@ -35,7 +35,7 @@ export class BrainMap {
   build() {
     const today = dayNum();
     let cache = {};
-    try { cache = JSON.parse(localStorage.getItem(LAYOUT_KEY) || '{}'); } catch { cache = {}; }
+    cache = (store.layout && store.layout[LAYOUT_KEY]) || {};
     const nodes = [];
     const links = [];
     const byId = {};
@@ -48,7 +48,8 @@ export class BrainMap {
       const ang = -Math.PI / 2 + (k / subs.length) * Math.PI * 2;
       const st = subjectStats(s.id, today);
       // Hauptpunkte fest auf einer hohen Ellipse: ruhiges, stabiles Bild im Hochformat
-      add({ id: s.id, kind: 'subject', name: s.name, r: 11, x: Math.cos(ang) * 125, y: Math.sin(ang) * 235,
+      const many = content.topics.length > 45;
+      add({ id: s.id, kind: 'subject', name: s.name, r: many ? 14 : 11, x: Math.cos(ang) * (many ? 250 : 125), y: Math.sin(ang) * (many ? 430 : 235),
             b: st.brightness, due: st.due, ang, fixed: true });
       links.push({ a: hub, b: byId[s.id], len: 0, str: 0 });
     });
@@ -61,8 +62,8 @@ export class BrainMap {
       const ang = parent.ang + (seed - 0.5) * 1.6;
       const p = cached || { x: parent.x + Math.cos(ang) * 75, y: parent.y + Math.sin(ang) * 75 };
       add({ id: t.id, kind: 'topic', name: t.name, r: 6.5, x: p.x, y: p.y, b: st.brightness, due: st.due,
-            faded: st.faded && !st.fresh, fresh: st.fresh, born: cached ? 0 : now, subj: t.subject });
-      links.push({ a: parent, b: byId[t.id], len: 64, str: 0.16 });
+            faded: st.faded && !st.fresh, fresh: st.fresh, born: cached ? 0 : now, subj: t.subject, dim: !inFocus(t.id), level: t.level || 1 });
+      links.push({ a: parent, b: byId[t.id], len: 44 + 18 * (t.level || 1), str: 0.16 });
     }
     for (const t of content.topics) {
       if (!byId[t.id]) continue;
@@ -82,7 +83,7 @@ export class BrainMap {
   saveLayout() {
     const out = {};
     for (const n of this.nodes) if (n.kind !== 'hub') out[n.id] = { x: Math.round(n.x), y: Math.round(n.y) };
-    localStorage.setItem(LAYOUT_KEY, JSON.stringify(out));
+    store.saveLayout({ ...(store.layout || {}), [LAYOUT_KEY]: out });
   }
 
   // ---------- Kräfte ----------
@@ -168,6 +169,7 @@ export class BrainMap {
     const bottom = this.opts.interactive ? 80 : 14;
     const k = Math.min((this.w - pad * 2) / Math.max(1, x1 - x0), (this.h - pad * 2 - top - bottom) / Math.max(1, y1 - y0), 2.2);
     const target = { k, x: this.w / 2 - ((x0 + x1) / 2) * k, y: (this.h + top - bottom) / 2 - ((y0 + y1) / 2) * k };
+    this.kFit = k;
     if (!animate) { this.view = target; return; }
     const from = { ...this.view }; const t0 = performance.now();
     const run = () => {
@@ -187,12 +189,14 @@ export class BrainMap {
     ctx.translate(view.x, view.y); ctx.scale(view.k, view.k);
     if (this.opts.rotate) ctx.rotate(-Math.PI / 2);
     const now = performance.now();
+    const tv = this.topicVis();
 
     // Linien
     ctx.lineWidth = 1 / view.k;
     for (const l of this.links) {
       const b = Math.sqrt(Math.min(l.a.b ?? 0, l.b.b ?? 0));
-      const grow = Math.min(bornScale(l.a, now), bornScale(l.b, now));
+      const grow = Math.min(bornScale(l.a, now), bornScale(l.b, now)) * (l.a.kind === 'topic' || l.b.kind === 'topic' ? tv : 1);
+      if (grow < 0.02) continue;
       ctx.strokeStyle = `rgba(110,168,255,${((l.pre ? 0.06 : 0.12) + 0.4 * b) * grow})`;
       ctx.beginPath(); ctx.moveTo(l.a.x, l.a.y); ctx.lineTo(l.b.x, l.b.y); ctx.stroke();
     }
@@ -201,6 +205,8 @@ export class BrainMap {
     for (const n of this.nodes) {
       const s = bornScale(n, now);
       const b = Math.sqrt(n.b || 0); // fürs Auge: schon kleine Fortschritte sichtbar
+      ctx.globalAlpha = n.kind === 'topic' ? tv * (n.dim ? 0.4 : 1) : 1;
+      if (ctx.globalAlpha < 0.02) continue;
       if (n.kind === 'hub') {
         ctx.fillStyle = 'rgba(233,238,247,.35)'; circle(ctx, n.x, n.y, n.r); continue;
       }
@@ -234,6 +240,7 @@ export class BrainMap {
         ctx.setLineDash([]);
       }
     }
+    ctx.globalAlpha = 1;
     ctx.restore();
 
     // Beschriftung in Bildschirm-Pixeln (bleibt scharf). Überlappende Namen werden weggelassen:
@@ -245,7 +252,8 @@ export class BrainMap {
         .sort((a, b) => (a.kind === 'subject' ? -1 : 0) - (b.kind === 'subject' ? -1 : 0) || (b.b || 0) - (a.b || 0));
       for (const n of order) {
         const isSub = n.kind === 'subject';
-        if (!isSub && (view.k < 0.55 || !this.opts.interactive)) continue;
+        if (!isSub && (tv < 0.6 || !this.opts.interactive)) continue;
+        ctx.globalAlpha = isSub ? 1 : tv * (n.dim ? 0.55 : 1);
         const P = this.pos(n.x, n.y);
         const sx = P.x * view.k + view.x, sy = P.y * view.k + view.y;
         const r = n.r * (0.85 + 0.35 * Math.sqrt(n.b || 0)) * view.k;
@@ -258,6 +266,7 @@ export class BrainMap {
         ctx.fillStyle = isSub ? `rgba(233,238,247,${0.95 * s})` : `rgba(169,180,200,${0.9 * s})`;
         ctx.fillText(n.name, sx, sy + r + 7);
       }
+      ctx.globalAlpha = 1;
     }
   }
 
@@ -331,10 +340,29 @@ export class BrainMap {
     requestAnimationFrame(() => { this._pending = false; this.draw(); });
   }
 
+  // Wie sichtbar die Unterpunkte sind: weit weg nur die Hauptbereiche, beim Reinzoomen alles
+  topicVis() {
+    const topics = this.nodes.filter(n => n.kind === 'topic').length;
+    if (!this.opts.interactive) return topics > 45 ? 0.35 : 0.8;
+    if (topics <= 45 || !this.kFit) return 1;
+    const r = this.view.k / this.kFit;
+    return Math.max(0, Math.min(1, (r - 1.3) / 0.5));
+  }
+
+  zoomTo(node, factor = 2.3) {
+    const k = Math.min(4, (this.kFit || this.view.k) * factor);
+    const P = this.pos(node.x, node.y);
+    const target = { k, x: this.w / 2 - P.x * k, y: this.h / 2 - P.y * k };
+    const from = { ...this.view }; const t0 = performance.now();
+    const run = () => { const t = Math.min(1, (performance.now() - t0) / 400); const e = 1 - Math.pow(1 - t, 3); this.view = { k: from.k + (target.k - from.k) * e, x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e }; this.draw(); if (t < 1) requestAnimationFrame(run); };
+    run();
+  }
+
   hit(sx, sy) {
     let best = null, bd = Infinity;
+    const tv = this.topicVis();
     for (const n of this.nodes) {
-      if (n.kind === 'hub') continue;
+      if (n.kind === 'hub' || (n.kind === 'topic' && tv < 0.3)) continue;
       const P = this.pos(n.x, n.y);
       const x = P.x * this.view.k + this.view.x, y = P.y * this.view.k + this.view.y;
       const d = Math.hypot(sx - x, sy - y);

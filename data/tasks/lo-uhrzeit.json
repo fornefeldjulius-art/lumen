@@ -1,0 +1,235 @@
+{
+ "topic": "lo-uhrzeit",
+ "tasks": [
+  {
+   "id": "luz01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Ein Film beginnt um 10:15 Uhr und dauert 25 Minuten. Wann endet er?",
+   "options": [
+    "10:40 Uhr",
+    "10:30 Uhr",
+    "11:20 Uhr",
+    "10:50 Uhr"
+   ],
+   "answer": 0,
+   "explain": "25 min = 0 h 25 min. 10:15 + 0 h 25 min = 10:40 Uhr."
+  },
+  {
+   "id": "luz02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Film beginnt um 16:55 Uhr und dauert 170 Minuten. Wann endet er?",
+   "options": [
+    "19:45 Uhr",
+    "19:35 Uhr",
+    "19:55 Uhr",
+    "20:45 Uhr"
+   ],
+   "answer": 0,
+   "explain": "170 min = 2 h 50 min. 16:55 + 2 h 50 min = 19:45 Uhr."
+  },
+  {
+   "id": "luz03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Film beginnt um 14:55 Uhr und dauert 170 Minuten. Wann endet er?",
+   "options": [
+    "17:45 Uhr",
+    "17:35 Uhr",
+    "16:45 Uhr",
+    "17:55 Uhr"
+   ],
+   "answer": 0,
+   "explain": "170 min = 2 h 50 min. 14:55 + 2 h 50 min = 17:45 Uhr."
+  },
+  {
+   "id": "luz04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Film beginnt um 11:10 Uhr und dauert 95 Minuten. Wann endet er?",
+   "options": [
+    "12:45 Uhr",
+    "12:05 Uhr",
+    "12:55 Uhr",
+    "11:45 Uhr"
+   ],
+   "answer": 0,
+   "explain": "95 min = 1 h 35 min. 11:10 + 1 h 35 min = 12:45 Uhr."
+  },
+  {
+   "id": "luz05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Film beginnt um 18:25 Uhr und dauert 135 Minuten. Wann endet er?",
+   "options": [
+    "20:40 Uhr",
+    "20:00 Uhr",
+    "21:20 Uhr",
+    "20:50 Uhr"
+   ],
+   "answer": 0,
+   "explain": "135 min = 2 h 15 min. 18:25 + 2 h 15 min = 20:40 Uhr."
+  },
+  {
+   "id": "luz06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Ein Film beginnt um 12:45 Uhr und dauert 45 Minuten. Wann endet er?",
+   "options": [
+    "13:30 Uhr",
+    "14:30 Uhr",
+    "13:40 Uhr",
+    "12:50 Uhr"
+   ],
+   "answer": 0,
+   "explain": "45 min = 0 h 45 min. 12:45 + 0 h 45 min = 13:30 Uhr."
+  },
+  {
+   "id": "luz07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Ein Film beginnt um 12:35 Uhr und dauert 50 Minuten. Wann endet er?",
+   "options": [
+    "13:25 Uhr",
+    "12:45 Uhr",
+    "13:35 Uhr",
+    "13:15 Uhr"
+   ],
+   "answer": 0,
+   "explain": "50 min = 0 h 50 min. 12:35 + 0 h 50 min = 13:25 Uhr."
+  },
+  {
+   "id": "luz08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Film beginnt um 08:30 Uhr und dauert 135 Minuten. Wann endet er?",
+   "options": [
+    "10:45 Uhr",
+    "11:25 Uhr",
+    "10:35 Uhr",
+    "10:05 Uhr"
+   ],
+   "answer": 0,
+   "explain": "135 min = 2 h 15 min. 08:30 + 2 h 15 min = 10:45 Uhr."
+  },
+  {
+   "id": "luz09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ein Film beginnt um 15:45 Uhr und dauert 105 Minuten. Wann endet er?",
+   "options": [
+    "17:30 Uhr",
+    "17:20 Uhr",
+    "16:30 Uhr",
+    "18:10 Uhr"
+   ],
+   "answer": 0,
+   "explain": "105 min = 1 h 45 min. 15:45 + 1 h 45 min = 17:30 Uhr."
+  },
+  {
+   "id": "luz10",
+   "lv": 1,
+   "type": "mc",
+   "q": "Ein Film beginnt um 11:40 Uhr und dauert 45 Minuten. Wann endet er?",
+   "options": [
+    "12:25 Uhr",
+    "11:25 Uhr",
+    "13:25 Uhr",
+    "12:15 Uhr"
+   ],
+   "answer": 0,
+   "explain": "45 min = 0 h 45 min. 11:40 + 0 h 45 min = 12:25 Uhr."
+  },
+  {
+   "id": "luz11",
+   "lv": 2,
+   "type": "number",
+   "q": "Der Zug fährt um 19:25 Uhr ab und kommt um 20:00 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 35,
+   "explain": "Von 19:25 bis 20:00 sind es 0 h 35 min = 35 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz12",
+   "lv": 3,
+   "type": "number",
+   "q": "Der Zug fährt um 12:15 Uhr ab und kommt um 14:40 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 145,
+   "explain": "Von 12:15 bis 14:40 sind es 2 h 25 min = 145 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz13",
+   "lv": 3,
+   "type": "number",
+   "q": "Der Zug fährt um 09:00 Uhr ab und kommt um 12:20 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 200,
+   "explain": "Von 09:00 bis 12:20 sind es 3 h 20 min = 200 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz14",
+   "lv": 2,
+   "type": "number",
+   "q": "Der Zug fährt um 10:30 Uhr ab und kommt um 11:50 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 80,
+   "explain": "Von 10:30 bis 11:50 sind es 1 h 20 min = 80 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz15",
+   "lv": 3,
+   "type": "number",
+   "q": "Der Zug fährt um 16:40 Uhr ab und kommt um 19:05 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 145,
+   "explain": "Von 16:40 bis 19:05 sind es 2 h 25 min = 145 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz16",
+   "lv": 2,
+   "type": "number",
+   "q": "Der Zug fährt um 18:25 Uhr ab und kommt um 19:00 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 35,
+   "explain": "Von 18:25 bis 19:00 sind es 0 h 35 min = 35 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz17",
+   "lv": 3,
+   "type": "number",
+   "q": "Der Zug fährt um 14:40 Uhr ab und kommt um 17:05 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 145,
+   "explain": "Von 14:40 bis 17:05 sind es 2 h 25 min = 145 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz18",
+   "lv": 3,
+   "type": "number",
+   "q": "Der Zug fährt um 12:50 Uhr ab und kommt um 16:10 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 200,
+   "explain": "Von 12:50 bis 16:10 sind es 3 h 20 min = 200 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz19",
+   "lv": 2,
+   "type": "number",
+   "q": "Der Zug fährt um 20:40 Uhr ab und kommt um 21:35 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 55,
+   "explain": "Von 20:40 bis 21:35 sind es 0 h 55 min = 55 min.",
+   "unit": "min"
+  },
+  {
+   "id": "luz20",
+   "lv": 2,
+   "type": "number",
+   "q": "Der Zug fährt um 08:10 Uhr ab und kommt um 10:00 Uhr an. Wie viele Minuten dauert die Fahrt?",
+   "answer": 110,
+   "explain": "Von 08:10 bis 10:00 sind es 1 h 50 min = 110 min.",
+   "unit": "min"
+  }
+ ]
+}

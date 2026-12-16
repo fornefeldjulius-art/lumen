@@ -1,0 +1,291 @@
+{
+ "topic": "ges-klima",
+ "tasks": [
+  {
+   "id": "gkl01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist der Unterschied zwischen Wetter und Klima?",
+   "options": [
+    "Wetter ist kurzfristig, Klima der Durchschnitt über viele Jahre.",
+    "Es gibt keinen Unterschied.",
+    "Klima ist nur die Temperatur.",
+    "Wetter gibt es nur im Sommer."
+   ],
+   "answer": 0,
+   "explain": "Klima beschreibt typische Werte über mindestens 30 Jahre."
+  },
+  {
+   "id": "gkl02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Klimazone hat Deutschland?",
+   "options": [
+    "die gemäßigte Zone",
+    "die Tropen",
+    "die Polarzone",
+    "die Subtropen"
+   ],
+   "answer": 0,
+   "explain": "Typisch: vier Jahreszeiten."
+  },
+  {
+   "id": "gkl03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was zeigt ein Klimadiagramm?",
+   "options": [
+    "Temperatur und Niederschlag im Jahresverlauf",
+    "die Bevölkerung einer Stadt",
+    "die Höhe von Bergen",
+    "die Zeitzonen"
+   ],
+   "answer": 0,
+   "explain": "Temperatur als Linie, Niederschlag als Säulen."
+  },
+  {
+   "id": "gkl04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Gas trägt am meisten zum menschengemachten Treibhauseffekt bei?",
+   "options": [
+    "Kohlenstoffdioxid (CO₂)",
+    "Sauerstoff",
+    "Stickstoff",
+    "Helium"
+   ],
+   "answer": 0,
+   "explain": "Daneben spielen Methan und Lachgas eine Rolle."
+  },
+  {
+   "id": "gkl05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der natürliche Treibhauseffekt?",
+   "options": [
+    "Gase in der Atmosphäre halten Wärme zurück, sonst wäre es sehr kalt.",
+    "ein Effekt in Gewächshäusern allein",
+    "die Erwärmung durch Vulkane",
+    "Wärme aus dem Erdkern"
+   ],
+   "answer": 0,
+   "explain": "Ohne ihn läge die Durchschnittstemperatur bei etwa −18 °C."
+  },
+  {
+   "id": "gkl06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Folge des Klimawandels?",
+   "options": [
+    "häufigere Hitzewellen und steigender Meeresspiegel",
+    "mehr Gletscher",
+    "kältere Sommer überall",
+    "weniger Extremwetter"
+   ],
+   "answer": 0,
+   "explain": "Schmelzendes Eis und die Ausdehnung von Wasser lassen den Meeresspiegel steigen."
+  },
+  {
+   "id": "gkl07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was wurde im Pariser Klimaabkommen 2015 vereinbart?",
+   "options": [
+    "die Erderwärmung auf deutlich unter 2 °C zu begrenzen",
+    "alle Autos zu verbieten",
+    "Kohle weltweit zu fördern",
+    "das Klima nicht zu beachten"
+   ],
+   "answer": 0,
+   "explain": "Angestrebt werden 1,5 °C gegenüber vorindustrieller Zeit."
+  },
+  {
+   "id": "gkl08",
+   "lv": 2,
+   "type": "mc",
+   "q": "In welcher Klimazone liegt der tropische Regenwald?",
+   "options": [
+    "in den Tropen am Äquator",
+    "in der Polarzone",
+    "in der gemäßigten Zone",
+    "in der Wüste"
+   ],
+   "answer": 0,
+   "explain": "Es ist ganzjährig warm und feucht."
+  },
+  {
+   "id": "gkl09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum ist es in der Sahara tagsüber heiß und nachts kalt?",
+   "options": [
+    "Ohne Wolken und Feuchtigkeit kann die Wärme nachts ungehindert abstrahlen.",
+    "Die Sonne scheint nachts dort.",
+    "Der Sand speichert Kälte.",
+    "Wegen der Meeresnähe."
+   ],
+   "answer": 0,
+   "explain": "Temperaturunterschiede von 30 °C an einem Tag sind möglich."
+  },
+  {
+   "id": "gkl10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was misst man in Millimetern?",
+   "options": [
+    "den Niederschlag",
+    "die Temperatur",
+    "den Luftdruck",
+    "die Windrichtung"
+   ],
+   "answer": 0,
+   "explain": "1 mm Niederschlag entspricht 1 Liter pro Quadratmeter."
+  },
+  {
+   "id": "gkl11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist der Golfstrom?",
+   "options": [
+    "eine warme Meeresströmung, die Westeuropa mildes Klima bringt",
+    "ein Fluss in Amerika",
+    "ein Wind in der Wüste",
+    "ein Gletscher"
+   ],
+   "answer": 0,
+   "explain": "Ohne ihn wären die Winter in Nordwesteuropa deutlich kälter."
+  },
+  {
+   "id": "gkl12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Energiequelle verursacht kaum CO₂ im Betrieb?",
+   "options": [
+    "Windkraft",
+    "Kohle",
+    "Erdöl",
+    "Erdgas"
+   ],
+   "answer": 0,
+   "explain": "Auch Sonne und Wasser sind im Betrieb nahezu CO₂-frei."
+  },
+  {
+   "id": "gkl13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was sind Kipppunkte im Klimasystem?",
+   "options": [
+    "Schwellen, ab denen sich Veränderungen selbst verstärken und kaum umkehrbar sind",
+    "die höchsten Punkte der Alpen",
+    "Wetterstationen",
+    "Zeitpunkte von Gewittern"
+   ],
+   "answer": 0,
+   "explain": "Beispiele: Abschmelzen des Grönlandeises, Auftauen des Permafrosts."
+  },
+  {
+   "id": "gkl14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der CO₂-Fußabdruck?",
+   "options": [
+    "die Menge Treibhausgase, die eine Person oder ein Produkt verursacht",
+    "ein Fußabdruck im Schnee",
+    "eine Messung des Luftdrucks",
+    "eine Klimazone"
+   ],
+   "answer": 0,
+   "explain": "In Deutschland liegt er bei etwa 10 Tonnen pro Person und Jahr."
+  },
+  {
+   "id": "gkl15",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie heißt die kälteste Klimazone?",
+   "options": [
+    "die Polarzone",
+    "die Tropen",
+    "die gemäßigte Zone",
+    "die Subtropen"
+   ],
+   "answer": 0,
+   "explain": "Arktis und Antarktis."
+  },
+  {
+   "id": "gkl16",
+   "lv": 1,
+   "type": "order",
+   "q": "Ordne die Klimazonen vom Äquator zum Pol.",
+   "items": [
+    "Tropen",
+    "Subtropen",
+    "gemäßigte Zone",
+    "kalte Zone (Subpolar)",
+    "Polarzone"
+   ],
+   "explain": "Je weiter vom Äquator, desto flacher fällt die Sonneneinstrahlung ein."
+  },
+  {
+   "id": "gkl17",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Klimazonen zu.",
+   "pairs": [
+    [
+     "Tropen",
+     "Regenwald"
+    ],
+    [
+     "Subtropen",
+     "Wüste oder Mittelmeerklima"
+    ],
+    [
+     "gemäßigte Zone",
+     "Laubwald"
+    ],
+    [
+     "Polarzone",
+     "Eis und Tundra"
+    ]
+   ],
+   "explain": "Typische Vegetation je Zone."
+  },
+  {
+   "id": "gkl18",
+   "lv": 2,
+   "type": "number",
+   "q": "Wie viel Liter Wasser fallen auf 1 m² bei 25 mm Niederschlag?",
+   "answer": 25,
+   "explain": "1 mm = 1 Liter pro m².",
+   "unit": "l"
+  },
+  {
+   "id": "gkl19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Ein einzelner kalter Winter beweist, dass es keinen Klimawandel gibt.",
+   "answer": false,
+   "reasons": [
+    "Klima ist ein langjähriger Durchschnitt, einzelne Wetterlagen sagen darüber wenig.",
+    "Ja, ein Winter reicht als Beweis.",
+    "Klima und Wetter sind dasselbe."
+   ],
+   "reason": 0,
+   "explain": "Entscheidend sind Trends über Jahrzehnte."
+  },
+  {
+   "id": "gkl20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum verstärkt schmelzendes Meereis die Erwärmung?",
+   "options": [
+    "Dunkles Wasser nimmt mehr Sonnenwärme auf als helles Eis.",
+    "Eis erzeugt Wärme.",
+    "Wasser ist leichter als Eis.",
+    "Eis hält CO₂ fest."
+   ],
+   "answer": 0,
+   "explain": "Das nennt man Eis-Albedo-Rückkopplung."
+  }
+ ]
+}

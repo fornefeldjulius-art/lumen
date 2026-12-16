@@ -1,0 +1,265 @@
+{
+ "topic": "ges-19jh",
+ "tasks": [
+  {
+   "id": "gin01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Erfindung trieb die Industrialisierung besonders an?",
+   "options": [
+    "die Dampfmaschine",
+    "das Smartphone",
+    "der Buchdruck",
+    "das Rad"
+   ],
+   "answer": 0,
+   "explain": "James Watt verbesserte sie um 1769 entscheidend."
+  },
+  {
+   "id": "gin02",
+   "lv": 1,
+   "type": "mc",
+   "q": "In welchem Land begann die Industrialisierung?",
+   "options": [
+    "in Großbritannien",
+    "in Deutschland",
+    "in Frankreich",
+    "in Russland"
+   ],
+   "answer": 0,
+   "explain": "Kohle, Eisen und Kolonialhandel gaben England einen Vorsprung."
+  },
+  {
+   "id": "gin03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was versteht man unter der „sozialen Frage“?",
+   "options": [
+    "die schlechten Lebens- und Arbeitsbedingungen der Arbeiter",
+    "eine Frage im Unterricht",
+    "die Wahl des Kaisers",
+    "die Frage nach der Religion"
+   ],
+   "answer": 0,
+   "explain": "Lange Arbeitstage, Kinderarbeit, enge Wohnungen, keine Absicherung."
+  },
+  {
+   "id": "gin04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Region in NRW wurde durch Kohle und Stahl geprägt?",
+   "options": [
+    "das Ruhrgebiet",
+    "das Sauerland allein",
+    "die Eifel",
+    "das Münsterland"
+   ],
+   "answer": 0,
+   "explain": "Zechen und Stahlwerke zogen Hunderttausende Arbeiter an."
+  },
+  {
+   "id": "gin05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wann wurde das Deutsche Kaiserreich gegründet?",
+   "options": [
+    "1871",
+    "1815",
+    "1918",
+    "1949"
+   ],
+   "answer": 0,
+   "explain": "Die Kaiserproklamation fand im Spiegelsaal von Versailles statt."
+  },
+  {
+   "id": "gin06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer war der erste Reichskanzler des Kaiserreichs?",
+   "options": [
+    "Otto von Bismarck",
+    "Wilhelm II.",
+    "Friedrich Ebert",
+    "Konrad Adenauer"
+   ],
+   "answer": 0,
+   "explain": "Er wurde der „Eiserne Kanzler“ genannt."
+  },
+  {
+   "id": "gin07",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Sozialgesetze führte Bismarck ein?",
+   "options": [
+    "Kranken-, Unfall- und Rentenversicherung",
+    "Mindestlohn und Elterngeld",
+    "Arbeitslosengeld und Bürgergeld",
+    "Pflegeversicherung"
+   ],
+   "answer": 0,
+   "explain": "Damit wollte er auch der Arbeiterbewegung den Zulauf nehmen."
+  },
+  {
+   "id": "gin08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was forderten die Revolutionäre 1848/49 in Deutschland?",
+   "options": [
+    "Einheit und Freiheit, eine Verfassung",
+    "die Rückkehr des Kaisers von Rom",
+    "die Abschaffung der Schule",
+    "einen Krieg gegen England"
+   ],
+   "answer": 0,
+   "explain": "Die Nationalversammlung tagte in der Frankfurter Paulskirche."
+  },
+  {
+   "id": "gin09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was war Kinderarbeit im 19. Jahrhundert?",
+   "options": [
+    "Kinder arbeiteten oft viele Stunden in Fabriken und Bergwerken.",
+    "Kinder machten Hausaufgaben.",
+    "Kinder halfen kurz im Haushalt.",
+    "Kinder arbeiteten nur am Wochenende."
+   ],
+   "answer": 0,
+   "explain": "In Preußen wurde sie 1839 erstmals eingeschränkt."
+  },
+  {
+   "id": "gin10",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was verband ab 1835 Nürnberg und Fürth?",
+   "options": [
+    "die erste deutsche Eisenbahn",
+    "die erste Autobahn",
+    "der erste Flughafen",
+    "die erste Telefonleitung"
+   ],
+   "answer": 0,
+   "explain": "Die Lokomotive hieß „Adler“."
+  },
+  {
+   "id": "gin11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was war der Imperialismus?",
+   "options": [
+    "das Streben europäischer Staaten nach Kolonien und Weltmacht",
+    "eine Kunstrichtung",
+    "die Herrschaft eines Kaisers im Mittelalter",
+    "eine Form der Demokratie"
+   ],
+   "answer": 0,
+   "explain": "Afrika wurde unter den Kolonialmächten aufgeteilt."
+  },
+  {
+   "id": "gin12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer schrieb zusammen mit Friedrich Engels das „Kommunistische Manifest“ (1848)?",
+   "options": [
+    "Karl Marx",
+    "Otto von Bismarck",
+    "Martin Luther",
+    "Immanuel Kant"
+   ],
+   "answer": 0,
+   "explain": "Marx stammte aus Trier."
+  },
+  {
+   "id": "gin13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welche Partei entstand als Vertretung der Arbeiter und heißt heute SPD?",
+   "options": [
+    "die Sozialdemokratische Partei",
+    "die Zentrumspartei",
+    "die Liberale Partei",
+    "die Grüne Partei"
+   ],
+   "answer": 0,
+   "explain": "Ihre Wurzeln reichen bis 1863 zurück."
+  },
+  {
+   "id": "gin14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Womit wurden die ersten Fabriken vor allem betrieben?",
+   "options": [
+    "mit Kohle",
+    "mit Solarstrom",
+    "mit Wind",
+    "mit Erdöl"
+   ],
+   "answer": 0,
+   "explain": "Kohle heizte die Dampfkessel."
+  },
+  {
+   "id": "gin15",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Watts verbesserte Dampfmaschine (Patent)?",
+   "answer": 1769,
+   "explain": "Watts verbesserte Dampfmaschine (Patent): 1769.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gin16",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: erste deutsche Eisenbahn?",
+   "answer": 1835,
+   "explain": "erste deutsche Eisenbahn: 1835.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gin17",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Revolution in Deutschland?",
+   "answer": 1848,
+   "explain": "Revolution in Deutschland: 1848.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gin18",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Gründung des Deutschen Kaiserreichs?",
+   "answer": 1871,
+   "explain": "Gründung des Deutschen Kaiserreichs: 1871.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gin19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
+   "items": [
+    "Watts verbesserte Dampfmaschine (Patent)",
+    "erste deutsche Eisenbahn",
+    "Revolution in Deutschland",
+    "Gründung des Deutschen Kaiserreichs",
+    "Einführung der Krankenversicherung"
+   ],
+   "explain": "1769 → 1835 → 1848 → 1871 → 1883"
+  },
+  {
+   "id": "gin20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum zogen viele Menschen im 19. Jahrhundert vom Land in die Städte?",
+   "options": [
+    "Sie suchten Arbeit in den Fabriken.",
+    "Auf dem Land war es verboten zu wohnen.",
+    "Die Städte waren billiger.",
+    "Sie wollten studieren."
+   ],
+   "answer": 0,
+   "explain": "Man nennt das Landflucht oder Urbanisierung."
+  }
+ ]
+}

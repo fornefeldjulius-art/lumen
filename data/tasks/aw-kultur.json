@@ -1,0 +1,295 @@
+{
+ "topic": "aw-kultur",
+ "tasks": [
+  {
+   "id": "aku01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer malte die „Mona Lisa“?",
+   "options": [
+    "Leonardo da Vinci",
+    "Pablo Picasso",
+    "Vincent van Gogh",
+    "Michelangelo"
+   ],
+   "answer": 0,
+   "explain": "Das Bild hängt im Louvre in Paris."
+  },
+  {
+   "id": "aku02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer malte „Die Sternennacht“?",
+   "options": [
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Rembrandt",
+    "Albrecht Dürer"
+   ],
+   "answer": 0,
+   "explain": "Van Gogh malte das Bild 1889."
+  },
+  {
+   "id": "aku03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Komponist wurde in Bonn geboren?",
+   "options": [
+    "Ludwig van Beethoven",
+    "Wolfgang Amadeus Mozart",
+    "Johann Sebastian Bach",
+    "Richard Wagner"
+   ],
+   "answer": 0,
+   "explain": "Beethoven wurde 1770 in Bonn geboren und wurde später taub."
+  },
+  {
+   "id": "aku04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer schrieb „Faust“?",
+   "options": [
+    "Johann Wolfgang von Goethe",
+    "Friedrich Schiller",
+    "Bertolt Brecht",
+    "Heinrich Heine"
+   ],
+   "answer": 0,
+   "explain": "Goethe gilt als einer der bedeutendsten deutschen Dichter."
+  },
+  {
+   "id": "aku05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer schrieb „Die Räuber“ und „Wilhelm Tell“?",
+   "options": [
+    "Friedrich Schiller",
+    "Goethe",
+    "Lessing",
+    "Kafka"
+   ],
+   "answer": 0,
+   "explain": "Schiller war mit Goethe befreundet."
+  },
+  {
+   "id": "aku06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer schrieb „Romeo und Julia“?",
+   "options": [
+    "William Shakespeare",
+    "Charles Dickens",
+    "Mark Twain",
+    "Goethe"
+   ],
+   "answer": 0,
+   "explain": "Shakespeare lebte um 1600 in England."
+  },
+  {
+   "id": "aku07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie heißt das berühmte Opernhaus in Australien?",
+   "options": [
+    "Sydney Opera House",
+    "Scala",
+    "Elbphilharmonie",
+    "Met"
+   ],
+   "answer": 0,
+   "explain": "Sein Dach erinnert an Segel."
+  },
+  {
+   "id": "aku08",
+   "lv": 2,
+   "type": "mc",
+   "q": "In welcher Stadt steht die Elbphilharmonie?",
+   "options": [
+    "Hamburg",
+    "Dresden",
+    "Berlin",
+    "Leipzig"
+   ],
+   "answer": 0,
+   "explain": "Sie wurde 2017 eröffnet."
+  },
+  {
+   "id": "aku09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Sonett?",
+   "options": [
+    "ein Gedicht mit 14 Versen in fester Form",
+    "ein Roman in Briefen",
+    "ein Theaterstück",
+    "ein Lied ohne Text"
+   ],
+   "answer": 0,
+   "explain": "Meist zwei Vierzeiler und zwei Dreizeiler."
+  },
+  {
+   "id": "aku10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Kunststil arbeitet mit geometrischen Formen und Perspektiven aus mehreren Blickwinkeln?",
+   "options": [
+    "Kubismus",
+    "Impressionismus",
+    "Barock",
+    "Gotik"
+   ],
+   "answer": 0,
+   "explain": "Hauptvertreter: Pablo Picasso und Georges Braque."
+  },
+  {
+   "id": "aku11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Saiten hat eine normale Gitarre?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "Ein E-Bass hat meist 4 Saiten."
+  },
+  {
+   "id": "aku12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wer schrieb „Die Verwandlung“, in der ein Mann als Käfer erwacht?",
+   "options": [
+    "Franz Kafka",
+    "Thomas Mann",
+    "Hermann Hesse",
+    "Günter Grass"
+   ],
+   "answer": 0,
+   "explain": "Kafka lebte in Prag und schrieb auf Deutsch."
+  },
+  {
+   "id": "aku13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Instrument hat 88 Tasten?",
+   "options": [
+    "das Klavier",
+    "die Orgel immer",
+    "das Akkordeon",
+    "die Gitarre"
+   ],
+   "answer": 0,
+   "explain": "52 weiße und 36 schwarze Tasten."
+  },
+  {
+   "id": "aku14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Baustil hat spitze Bögen und hohe Fenster, wie der Kölner Dom?",
+   "options": [
+    "Gotik",
+    "Romanik",
+    "Barock",
+    "Moderne"
+   ],
+   "answer": 0,
+   "explain": "Romanische Kirchen haben runde Bögen."
+  },
+  {
+   "id": "aku15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was zeigt ein Stillleben?",
+   "options": [
+    "unbewegte Gegenstände wie Obst, Blumen oder Gefäße",
+    "eine Landschaft im Sturm",
+    "ein Porträt",
+    "eine Schlacht"
+   ],
+   "answer": 0,
+   "explain": "Besonders beliebt in der niederländischen Malerei des 17. Jahrhunderts."
+  },
+  {
+   "id": "aku16",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Märchen sammelten die Brüder Grimm?",
+   "options": [
+    "deutsche Volksmärchen wie Rotkäppchen und Hänsel und Gretel",
+    "Heldensagen aus Griechenland",
+    "Geschichten aus 1001 Nacht",
+    "Shakespeares Dramen"
+   ],
+   "answer": 0,
+   "explain": "Die erste Ausgabe erschien 1812."
+  },
+  {
+   "id": "aku17",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Werke zu.",
+   "pairs": [
+    [
+     "Faust",
+     "Goethe"
+    ],
+    [
+     "Die Räuber",
+     "Schiller"
+    ],
+    [
+     "Hamlet",
+     "Shakespeare"
+    ],
+    [
+     "Mona Lisa",
+     "Leonardo da Vinci"
+    ]
+   ],
+   "explain": "Klassiker, die man kennen sollte."
+  },
+  {
+   "id": "aku18",
+   "lv": 3,
+   "type": "order",
+   "q": "Ordne die Epochen der Kunst.",
+   "items": [
+    "Romanik",
+    "Gotik",
+    "Renaissance",
+    "Barock"
+   ],
+   "explain": "Etwa 1000, 1150, 1450, 1600 n. Chr. als Beginn."
+  },
+  {
+   "id": "aku19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Beethoven komponierte Werke, obwohl er taub wurde.",
+   "answer": true,
+   "reasons": [
+    "Er hörte die Musik im Kopf und komponierte weiter, z. B. die 9. Sinfonie.",
+    "Beethoven konnte immer gut hören.",
+    "Beethoven war Maler."
+   ],
+   "reason": 0,
+   "explain": "Die „Ode an die Freude“ aus der 9. Sinfonie ist heute Europahymne."
+  },
+  {
+   "id": "aku20",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie heißt ein Musikstück für ein großes Orchester in mehreren Sätzen?",
+   "options": [
+    "Sinfonie",
+    "Ballade",
+    "Sonett",
+    "Novelle"
+   ],
+   "answer": 0,
+   "explain": "Beethoven schrieb neun Sinfonien."
+  }
+ ]
+}

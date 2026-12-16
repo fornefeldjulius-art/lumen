@@ -1,0 +1,285 @@
+{
+ "topic": "lo-buchstaben",
+ "tasks": [
+  {
+   "id": "lbu01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? C, E, G, I, K, …",
+   "options": [
+    "M",
+    "K",
+    "O",
+    "N"
+   ],
+   "answer": 0,
+   "explain": "Immer 2 Buchstabe(n) weiter: K → M."
+  },
+  {
+   "id": "lbu02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? F, H, J, L, N, …",
+   "options": [
+    "P",
+    "N",
+    "O",
+    "Q"
+   ],
+   "answer": 0,
+   "explain": "Immer 2 Buchstabe(n) weiter: N → P."
+  },
+  {
+   "id": "lbu03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? O, P, Q, R, S, …",
+   "options": [
+    "T",
+    "R",
+    "S",
+    "V"
+   ],
+   "answer": 0,
+   "explain": "Immer 1 Buchstabe(n) weiter: S → T."
+  },
+  {
+   "id": "lbu04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? P, Q, R, S, T, …",
+   "options": [
+    "U",
+    "T",
+    "S",
+    "W"
+   ],
+   "answer": 0,
+   "explain": "Immer 1 Buchstabe(n) weiter: T → U."
+  },
+  {
+   "id": "lbu05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? A, D, G, J, M, …",
+   "options": [
+    "P",
+    "Q",
+    "S",
+    "R"
+   ],
+   "answer": 0,
+   "explain": "Immer 3 Buchstabe(n) weiter: M → P."
+  },
+  {
+   "id": "lbu06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? F, H, J, L, N, …",
+   "options": [
+    "P",
+    "N",
+    "S",
+    "R"
+   ],
+   "answer": 0,
+   "explain": "Immer 2 Buchstabe(n) weiter: N → P."
+  },
+  {
+   "id": "lbu07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? D, H, L, P, T, …",
+   "options": [
+    "X",
+    "W",
+    "V",
+    "Y"
+   ],
+   "answer": 0,
+   "explain": "Immer 4 Buchstabe(n) weiter: T → X."
+  },
+  {
+   "id": "lbu08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? F, I, L, O, R, …",
+   "options": [
+    "U",
+    "W",
+    "V",
+    "X"
+   ],
+   "answer": 0,
+   "explain": "Immer 3 Buchstabe(n) weiter: R → U."
+  },
+  {
+   "id": "lbu09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? I, L, O, R, U, …",
+   "options": [
+    "X",
+    "A",
+    "V",
+    "W"
+   ],
+   "answer": 0,
+   "explain": "Immer 3 Buchstabe(n) weiter: U → X."
+  },
+  {
+   "id": "lbu10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? F, I, L, O, R, …",
+   "options": [
+    "U",
+    "W",
+    "S",
+    "T"
+   ],
+   "answer": 0,
+   "explain": "Immer 3 Buchstabe(n) weiter: R → U."
+  },
+  {
+   "id": "lbu11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? A, D, G, J, M, …",
+   "options": [
+    "P",
+    "O",
+    "S",
+    "N"
+   ],
+   "answer": 0,
+   "explain": "Immer 3 Buchstabe(n) weiter: M → P."
+  },
+  {
+   "id": "lbu12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? N, P, R, T, V, …",
+   "options": [
+    "X",
+    "V",
+    "W",
+    "A"
+   ],
+   "answer": 0,
+   "explain": "Immer 2 Buchstabe(n) weiter: V → X."
+  },
+  {
+   "id": "lbu13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? E, F, I, J, M, N, …",
+   "options": [
+    "Q",
+    "O",
+    "P",
+    "R"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +1, +3, +1, … Nächster Schritt +1: Q."
+  },
+  {
+   "id": "lbu14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? J, M, O, R, T, W, …",
+   "options": [
+    "Y",
+    "X",
+    "Z",
+    "W"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +3, +2, +3, … Nächster Schritt +3: Y."
+  },
+  {
+   "id": "lbu15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? A, B, D, E, G, H, …",
+   "options": [
+    "J",
+    "I",
+    "K",
+    "L"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +1, +2, +1, … Nächster Schritt +1: J."
+  },
+  {
+   "id": "lbu16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? D, E, H, I, L, M, …",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "N"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +1, +3, +1, … Nächster Schritt +1: P."
+  },
+  {
+   "id": "lbu17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? J, K, N, O, R, S, …",
+   "options": [
+    "V",
+    "W",
+    "X",
+    "T"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +1, +3, +1, … Nächster Schritt +1: V."
+  },
+  {
+   "id": "lbu18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? E, G, H, J, K, M, …",
+   "options": [
+    "N",
+    "O",
+    "M",
+    "L"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +2, +1, +2, … Nächster Schritt +2: N."
+  },
+  {
+   "id": "lbu19",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? E, H, J, M, O, R, …",
+   "options": [
+    "T",
+    "S",
+    "R",
+    "V"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +3, +2, +3, … Nächster Schritt +3: T."
+  },
+  {
+   "id": "lbu20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher Buchstabe kommt als Nächstes? I, J, M, N, Q, R, …",
+   "options": [
+    "U",
+    "S",
+    "W",
+    "V"
+   ],
+   "answer": 0,
+   "explain": "Die Schritte wechseln: +1, +3, +1, … Nächster Schritt +1: U."
+  }
+ ]
+}

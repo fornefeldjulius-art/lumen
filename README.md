@@ -1,5 +1,7 @@
 # Lumen
 
+Online: https://fornefeldjulius-art.github.io/lumen/
+
 Lern-Webseite fürs Handy: jeden Tag eine ruhige Runde mit 15 Aufgaben, dazu eine Gehirn-Karte,
 die heller leuchtet, je mehr du kannst. Reines HTML, CSS und JavaScript, ohne Server, 0 Euro.
 
@@ -30,6 +32,28 @@ Unter **Heute → Duell starten** spielst du 8 Aufgaben und schickst den Link (W
 braucht den Lumen-Code, spielt dieselben Aufgaben und schickt das Ergebnis als Link zurück. Öffne ihn, dann siehst du
 den Vergleich. Es gibt keinen Server: alles steckt im Link. Hinweis fürs iPhone: Links aus Nachrichten öffnen in Safari,
 nicht in der App auf dem Home-Bildschirm.
+
+## Prüfungstrainer-Module
+
+Jedes Modul ist eine JSON-Datei in `data/modules/` und steht in `data/modules/index.json`. Ein neues Modul braucht
+keinen neuen Code: Datei anlegen (Vorlage `zp10-nrw.json`), in `index.json` eintragen, hochladen. Aufbau:
+`id`, `name`, `long`, `region`, `suggest` (`examTypes`, `grades`, optional `lands` für den Vorschlag in der Einrichtung)
+und `sections` mit `title`, `note`, `topics` (IDs aus `data/topics.json`), optional `writing` (IDs aus `data/writing.json`)
+und `special` (z. B. Kopfrechen-Modus).
+
+## Bereiche der Karte erweitern
+
+Die Bereiche entstehen mit Python-Skripten in `tools/` (`area_nw.py`, `area_ges.py`, `area_wi.py`, `area_lo_ge.py`,
+`area_aw.py`, `area_abi.py`, Bausteine in `areakit.py`). Jedes Thema hat `grades` (Klassen), `schools` (Schulformen),
+`skills` (passend zu den Schwierigkeiten der Einrichtung) und `level` (1 Grundlagen, 2 Aufbau, 3 Prüfungsniveau).
+Neue Aufgaben immer hinten anhängen, damit die IDs gleich bleiben.
+
+## Datenschutz und Sicherheit
+
+Keine KI, kein Server, keine Konten, keine Tracker. Alles liegt in IndexedDB auf dem Gerät. Daten verlassen das Gerät
+nur über „Fortschritt exportieren“, „Stoff exportieren“ und Duell-Links, die du selbst auslöst. Strenge Content Security
+Policy (nur eigene Dateien, `wasm-unsafe-eval` nur für die Texterkennung). Importierte Dateien werden vollständig
+geprüft und nur als Text angezeigt. Texterkennung: Tesseract.js liegt in `vendor/tesseract/` (Lizenzen dort).
 
 ## Später etwas ändern
 
@@ -67,7 +91,9 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 
 ## Für Entwicklung
 
-- Upload-Ordner neu bauen (Git Bash): `rm -rf upload && mkdir upload && cp -r index.html manifest.webmanifest sw.js README.md css js data icons upload/`
+- Neue Fassung online stellen (Git Bash, im Projektordner): `cp -r index.html manifest.webmanifest sw.js README.md css js data icons vendor upload/`,
+  dann `cd upload && git add -A && git commit -m "Update" && git push`. Bei geänderten JS/CSS-Dateien in `sw.js` die
+  Cache-Version hochzählen (`lumen-v4` …), damit alle Geräte sicher die neue Fassung bekommen.
 
 - Starten: `python -m http.server 8780` im Ordner, dann http://localhost:8780 (auf localhost ist der
   Service Worker aus, außer mit `?sw`).

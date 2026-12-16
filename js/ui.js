@@ -1,0 +1,50 @@
+// Kleine UI-Bausteine: Elemente, Blatt (Bottom-Sheet), Hinweis, Zurück-Leiste.
+import { overlay, goBack } from './nav.js';
+
+export const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+// ---------- Blatt ----------
+let sheetOv = null;
+export function openSheet(el) {
+  const wrap = document.getElementById('sheet-wrap');
+  const sheet = document.getElementById('sheet');
+  sheet.replaceChildren();
+  const close = h('button', 'sheet-close', '×');
+  close.setAttribute('aria-label', 'Schließen');
+  close.onclick = () => closeSheet();
+  sheet.append(close, el);
+  wrap.hidden = false;
+  wrap.querySelector('.sheet-bg').onclick = () => closeSheet();
+  if (!sheetOv || !sheetOv.open) sheetOv = overlay(() => { wrap.hidden = true; sheet.replaceChildren(); });
+}
+export function closeSheet(after) {
+  if (sheetOv && sheetOv.open) sheetOv.close(after);
+  else { document.getElementById('sheet-wrap').hidden = true; after && after(); }
+}
+export function sheetOpen() { return !!(sheetOv && sheetOv.open); }
+
+// ---------- Hinweis (blockiert keine Klicks) ----------
+export function toast(msg) {
+  const t = h('div', 'toast', msg);
+  document.body.append(t);
+  setTimeout(() => t.remove(), 2600);
+}
+
+// ---------- Zurück-Leiste oben links ----------
+export function backBar(parent, label = 'Zurück') {
+  const b = h('button', 'back', '‹ ' + label);
+  b.onclick = () => goBack(parent);
+  return b;
+}
+
+export async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch { /* Fallback */ }
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.className = 'offscreen';
+    document.body.append(ta); ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return ok;
+  } catch { return false; }
+}

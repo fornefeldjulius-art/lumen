@@ -1,0 +1,384 @@
+{
+ "topic": "ge-einkauf",
+ "tasks": [
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "9 Eier",
+    "12 Kiwis",
+    "3 Möhren"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Eier standen auf der Liste?",
+    "answer": 9
+   },
+   "explain": "Die Liste: 9 Eier, 12 Kiwis, 3 Möhren. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek01"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "8 Tomaten",
+    "6 Gurken",
+    "6 Möhren"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Möhren standen auf der Liste?",
+    "answer": 6
+   },
+   "explain": "Die Liste: 8 Tomaten, 6 Gurken, 6 Möhren. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek02"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "11 Bananen",
+    "2 Tomaten",
+    "4 Joghurts"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Joghurts standen auf der Liste?",
+    "answer": 4
+   },
+   "explain": "Die Liste: 11 Bananen, 2 Tomaten, 4 Joghurts. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek03"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "12 Kiwis",
+    "8 Bananen",
+    "2 Joghurts"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Bananen standen auf der Liste?",
+    "answer": 8
+   },
+   "explain": "Die Liste: 12 Kiwis, 8 Bananen, 2 Joghurts. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek04"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "8 Kiwis",
+    "7 Äpfel",
+    "9 Bananen"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Äpfel standen auf der Liste?",
+    "answer": 7
+   },
+   "explain": "Die Liste: 8 Kiwis, 7 Äpfel, 9 Bananen. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek05"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "3 Eier",
+    "10 Joghurts",
+    "12 Äpfel"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Eier standen auf der Liste?",
+    "answer": 3
+   },
+   "explain": "Die Liste: 3 Eier, 10 Joghurts, 12 Äpfel. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek06"
+  },
+  {
+   "lv": 1,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "9 Möhren",
+    "7 Joghurts",
+    "6 Gurken"
+   ],
+   "secs": 15,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Gurken standen auf der Liste?",
+    "answer": 6
+   },
+   "explain": "Die Liste: 9 Möhren, 7 Joghurts, 6 Gurken. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek07"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "7 Äpfel",
+    "2 Brötchen",
+    "4 Zitronen",
+    "9 Möhren"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Möhren standen auf der Liste?",
+    "answer": 9
+   },
+   "explain": "Die Liste: 7 Äpfel, 2 Brötchen, 4 Zitronen, 9 Möhren. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek08"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "4 Zitronen",
+    "3 Äpfel",
+    "8 Joghurts",
+    "10 Bananen"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Joghurts standen auf der Liste?",
+    "answer": 8
+   },
+   "explain": "Die Liste: 4 Zitronen, 3 Äpfel, 8 Joghurts, 10 Bananen. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek09"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "10 Brötchen",
+    "6 Eier",
+    "2 Tomaten",
+    "12 Joghurts"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Joghurts standen auf der Liste?",
+    "answer": 12
+   },
+   "explain": "Die Liste: 10 Brötchen, 6 Eier, 2 Tomaten, 12 Joghurts. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek10"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "3 Möhren",
+    "3 Äpfel",
+    "7 Zitronen",
+    "7 Joghurts"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Möhren standen auf der Liste?",
+    "answer": 3
+   },
+   "explain": "Die Liste: 3 Möhren, 3 Äpfel, 7 Zitronen, 7 Joghurts. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek11"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "3 Eier",
+    "2 Joghurts",
+    "2 Zitronen",
+    "3 Bananen"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Bananen standen auf der Liste?",
+    "answer": 3
+   },
+   "explain": "Die Liste: 3 Eier, 2 Joghurts, 2 Zitronen, 3 Bananen. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek12"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "4 Brötchen",
+    "2 Tomaten",
+    "5 Möhren",
+    "9 Kiwis"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Kiwis standen auf der Liste?",
+    "answer": 9
+   },
+   "explain": "Die Liste: 4 Brötchen, 2 Tomaten, 5 Möhren, 9 Kiwis. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek13"
+  },
+  {
+   "lv": 2,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "9 Bananen",
+    "9 Joghurts",
+    "12 Äpfel",
+    "10 Zitronen"
+   ],
+   "secs": 18,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Joghurts standen auf der Liste?",
+    "answer": 9
+   },
+   "explain": "Die Liste: 9 Bananen, 9 Joghurts, 12 Äpfel, 10 Zitronen. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek14"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "11 Möhren",
+    "6 Äpfel",
+    "7 Gurken",
+    "9 Kiwis",
+    "11 Zitronen"
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Zitronen standen auf der Liste?",
+    "answer": 11
+   },
+   "explain": "Die Liste: 11 Möhren, 6 Äpfel, 7 Gurken, 9 Kiwis, 11 Zitronen. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek15"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "5 Eier",
+    "7 Äpfel",
+    "7 Joghurts",
+    "9 Tomaten",
+    "2 Kiwis"
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Eier standen auf der Liste?",
+    "answer": 5
+   },
+   "explain": "Die Liste: 5 Eier, 7 Äpfel, 7 Joghurts, 9 Tomaten, 2 Kiwis. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek16"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "5 Tomaten",
+    "8 Joghurts",
+    "7 Zitronen",
+    "7 Kiwis",
+    "11 Gurken"
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Tomaten standen auf der Liste?",
+    "answer": 5
+   },
+   "explain": "Die Liste: 5 Tomaten, 8 Joghurts, 7 Zitronen, 7 Kiwis, 11 Gurken. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek17"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "3 Möhren",
+    "8 Gurken",
+    "11 Bananen",
+    "10 Tomaten",
+    "5 Kiwis"
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Möhren standen auf der Liste?",
+    "answer": 3
+   },
+   "explain": "Die Liste: 3 Möhren, 8 Gurken, 11 Bananen, 10 Tomaten, 5 Kiwis. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek18"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "10 Möhren",
+    "5 Zitronen",
+    "8 Äpfel",
+    "6 Kiwis",
+    "12 Brötchen"
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Brötchen standen auf der Liste?",
+    "answer": 12
+   },
+   "explain": "Die Liste: 10 Möhren, 5 Zitronen, 8 Äpfel, 6 Kiwis, 12 Brötchen. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek19"
+  },
+  {
+   "lv": 3,
+   "type": "memo",
+   "q": "Präg dir die Einkaufsliste ein.",
+   "memo": [
+    "2 Bananen",
+    "3 Kiwis",
+    "9 Joghurts",
+    "9 Möhren",
+    "5 Äpfel"
+   ],
+   "secs": 21,
+   "ask": {
+    "type": "number",
+    "q": "Wie viele Bananen standen auf der Liste?",
+    "answer": 2
+   },
+   "explain": "Die Liste: 2 Bananen, 3 Kiwis, 9 Joghurts, 9 Möhren, 5 Äpfel. Tipp: Stell dir die Dinge in deiner Küche vor (Loci-Methode).",
+   "id": "gek20"
+  }
+ ]
+}

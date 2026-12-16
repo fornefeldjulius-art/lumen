@@ -1,0 +1,292 @@
+{
+ "topic": "wi-nachhaltig",
+ "tasks": [
+  {
+   "id": "wna01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet Kreislaufwirtschaft?",
+   "options": [
+    "Rohstoffe werden möglichst lange genutzt und wiederverwertet.",
+    "Alles wird nach einmaligem Gebrauch weggeworfen.",
+    "Firmen arbeiten im Kreis.",
+    "Geld fließt nur im Kreis."
+   ],
+   "answer": 0,
+   "explain": "Ziel: möglichst wenig Abfall."
+  },
+  {
+   "id": "wna02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein CO₂-Preis?",
+   "options": [
+    "ein Preis für den Ausstoß von Treibhausgasen",
+    "ein Preis für Sauerstoff",
+    "eine Steuer auf Wasser",
+    "ein Rabatt für Autos"
+   ],
+   "answer": 0,
+   "explain": "Er soll klimaschädliches Verhalten teurer machen."
+  },
+  {
+   "id": "wna03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind externe Kosten?",
+   "options": [
+    "Kosten, die nicht der Verursacher, sondern die Allgemeinheit trägt",
+    "Kosten im Ausland",
+    "Kosten für Werbung",
+    "Kosten für Mitarbeiter"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Gesundheitsschäden durch Abgase."
+  },
+  {
+   "id": "wna04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Fast Fashion“?",
+   "options": [
+    "sehr billige Mode, die schnell produziert und weggeworfen wird",
+    "langlebige Kleidung",
+    "Sportkleidung",
+    "Second-Hand-Mode"
+   ],
+   "answer": 0,
+   "explain": "Sie verbraucht viele Ressourcen und hat oft schlechte Arbeitsbedingungen."
+  },
+  {
+   "id": "wna05",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Lieferkettengesetz?",
+   "options": [
+    "Unternehmen müssen auf Menschenrechte und Umwelt bei ihren Zulieferern achten.",
+    "ein Gesetz über Paketdienste",
+    "ein Verbot von Importen",
+    "ein Gesetz über Ketten im Fahrradhandel"
+   ],
+   "answer": 0,
+   "explain": "In Deutschland gilt es seit 2023 für große Unternehmen."
+  },
+  {
+   "id": "wna06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Verhalten ist nachhaltig?",
+   "options": [
+    "reparieren statt neu kaufen",
+    "jedes Jahr ein neues Handy",
+    "Einwegbecher nutzen",
+    "Licht immer anlassen"
+   ],
+   "answer": 0,
+   "explain": "Längere Nutzung spart Rohstoffe und Energie."
+  },
+  {
+   "id": "wna07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der Emissionshandel?",
+   "options": [
+    "Firmen brauchen Zertifikate für CO₂ und können sie handeln.",
+    "ein Markt für Elektroautos",
+    "ein Tausch von Mitarbeitern",
+    "ein Börsenspiel"
+   ],
+   "answer": 0,
+   "explain": "Die Menge der Zertifikate wird schrittweise verringert."
+  },
+  {
+   "id": "wna08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist das Drei-Säulen-Modell der Nachhaltigkeit?",
+   "options": [
+    "Ökologie, Ökonomie und Soziales sollen im Gleichgewicht sein.",
+    "Kirche, Staat und Armee",
+    "Arbeit, Schule und Freizeit",
+    "Geld, Gold und Aktien"
+   ],
+   "answer": 0,
+   "explain": "Nur Umwelt oder nur Wirtschaft reicht nicht."
+  },
+  {
+   "id": "wna09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Sharing Economy“?",
+   "options": [
+    "Dinge werden geteilt statt gekauft, z. B. Carsharing.",
+    "alle Firmen teilen Gewinne",
+    "Aktien werden geteilt",
+    "Steuern werden geteilt"
+   ],
+   "answer": 0,
+   "explain": "Spart Ressourcen, wenn Dinge besser ausgelastet werden."
+  },
+  {
+   "id": "wna10",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Vorteil regionaler Produkte?",
+   "options": [
+    "kurze Transportwege",
+    "sie sind immer billiger",
+    "sie halten ewig",
+    "sie haben keine Verpackung"
+   ],
+   "answer": 0,
+   "explain": "Saisonal und regional spart meist CO₂."
+  },
+  {
+   "id": "wna11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist der Rebound-Effekt?",
+   "options": [
+    "Einsparungen werden durch Mehrverbrauch wieder aufgefressen.",
+    "ein Sprung beim Basketball",
+    "ein Preisrückgang",
+    "eine Rückgabe"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Sparsameres Auto, dafür fährt man mehr."
+  },
+  {
+   "id": "wna12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Ressourcen“?",
+   "options": [
+    "natürliche Rohstoffe und Mittel wie Wasser, Holz, Metalle",
+    "nur Geld",
+    "nur Arbeitskräfte",
+    "nur Computerprogramme"
+   ],
+   "answer": 0,
+   "explain": "Viele Ressourcen sind begrenzt."
+  },
+  {
+   "id": "wna13",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Ökologie",
+     "Umwelt schützen"
+    ],
+    [
+     "Ökonomie",
+     "wirtschaftlich tragfähig"
+    ],
+    [
+     "Soziales",
+     "faire Arbeitsbedingungen"
+    ],
+    [
+     "Kreislaufwirtschaft",
+     "Recycling und Reparatur"
+    ]
+   ],
+   "explain": "Die Begriffe kommen oft in Wirtschaft und Erdkunde vor."
+  },
+  {
+   "id": "wna14",
+   "lv": 2,
+   "type": "tf",
+   "q": "Recycling ist immer besser als Müll zu vermeiden.",
+   "answer": false,
+   "reasons": [
+    "Vermeiden kommt vor Wiederverwenden und Recycling.",
+    "Recycling braucht keine Energie.",
+    "Müll vermeiden ist unmöglich."
+   ],
+   "reason": 0,
+   "explain": "Abfallhierarchie: vermeiden, wiederverwenden, recyceln, verwerten, beseitigen."
+  },
+  {
+   "id": "wna15",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Abfallhierarchie vom Besten zum Schlechtesten.",
+   "items": [
+    "vermeiden",
+    "wiederverwenden",
+    "recyceln",
+    "energetisch verwerten",
+    "beseitigen"
+   ],
+   "explain": "So steht es auch im Kreislaufwirtschaftsgesetz."
+  },
+  {
+   "id": "wna16",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein T-Shirt wird statt 1 Jahr nun 3 Jahre getragen. Um wie viel Prozent sinkt die Zahl gekaufter T-Shirts ungefähr, wenn alle das tun?",
+   "answer": 67,
+   "explain": "Statt 3 T-Shirts in 3 Jahren nur 1: ein Rückgang um etwa 67 %.",
+   "unit": "%",
+   "tol": 1
+  },
+  {
+   "id": "wna17",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet das Fairtrade-Siegel?",
+   "options": [
+    "Produzenten erhalten Mindestpreise und bessere Bedingungen.",
+    "Das Produkt ist besonders billig.",
+    "Das Produkt kommt aus Deutschland.",
+    "Das Produkt ist vegan."
+   ],
+   "answer": 0,
+   "explain": "Typisch bei Kaffee, Kakao, Bananen."
+  },
+  {
+   "id": "wna18",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum ist Wachstum allein kein gutes Maß für Wohlstand?",
+   "options": [
+    "Es zeigt nicht, wie verteilt der Wohlstand ist und welche Umweltschäden entstehen.",
+    "Weil Wachstum immer schlecht ist.",
+    "Weil man es nicht messen kann.",
+    "Weil es nur Firmen betrifft."
+   ],
+   "answer": 0,
+   "explain": "Darum gibt es ergänzende Messgrößen wie den Index der menschlichen Entwicklung."
+  },
+  {
+   "id": "wna19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist Upcycling?",
+   "options": [
+    "aus Abfall oder alten Dingen etwas Neues, Wertvolleres machen",
+    "Müll verbrennen",
+    "neue Dinge kaufen",
+    "Dinge nach oben tragen"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: aus alten Jeans eine Tasche nähen."
+  },
+  {
+   "id": "wna20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Vorteil von Second-Hand-Kleidung?",
+   "options": [
+    "Sie spart Ressourcen, weil vorhandene Kleidung länger genutzt wird.",
+    "Sie ist immer neu.",
+    "Sie hat ein Garantie-Siegel.",
+    "Sie wird extra produziert."
+   ],
+   "answer": 0,
+   "explain": "Auch Tauschbörsen sind eine gute Möglichkeit."
+  }
+ ]
+}

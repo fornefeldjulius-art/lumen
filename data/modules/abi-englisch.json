@@ -1,0 +1,41 @@
+{
+ "id": "abi-englisch",
+ "name": "Abitur Englisch",
+ "long": "Text analysis and comment",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "Abitur"
+  ],
+  "grades": [
+   11,
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Text analysis",
+   "note": "Narrative techniques, stylistic devices, quoting with line numbers.",
+   "topics": [
+    "abi-en-analysis",
+    "en-lesen"
+   ],
+   "writing": [
+    "w-en-continue",
+    "w-en-ending"
+   ]
+  },
+  {
+   "title": "Comment and argumentation",
+   "note": "Structure, linking words, counter-arguments, formal register. No dictionary in the exam.",
+   "topics": [
+    "abi-en-comment",
+    "en-schreiben",
+    "en-falsefriends"
+   ],
+   "writing": [
+    "w-en-comment"
+   ]
+  }
+ ]
+}

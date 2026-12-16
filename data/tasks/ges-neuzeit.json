@@ -1,0 +1,265 @@
+{
+ "topic": "ges-neuzeit",
+ "tasks": [
+  {
+   "id": "gne01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer erreichte 1492 Amerika, obwohl er nach Indien wollte?",
+   "options": [
+    "Christoph Kolumbus",
+    "Vasco da Gama",
+    "Ferdinand Magellan",
+    "Marco Polo"
+   ],
+   "answer": 0,
+   "explain": "Er glaubte bis zuletzt, er sei in Asien angekommen."
+  },
+  {
+   "id": "gne02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer veröffentlichte 1517 seine 95 Thesen?",
+   "options": [
+    "Martin Luther",
+    "Johannes Calvin",
+    "Papst Leo X.",
+    "Kaiser Karl V."
+   ],
+   "answer": 0,
+   "explain": "Damit begann die Reformation."
+  },
+  {
+   "id": "gne03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was kritisierte Luther besonders?",
+   "options": [
+    "den Ablasshandel der Kirche",
+    "den Buchdruck",
+    "die Bauern",
+    "die Entdeckung Amerikas"
+   ],
+   "answer": 0,
+   "explain": "Mit Geld sollte man sich von Sündenstrafen freikaufen können."
+  },
+  {
+   "id": "gne04",
+   "lv": 2,
+   "type": "mc",
+   "q": "In welche Sprache übersetzte Luther die Bibel?",
+   "options": [
+    "ins Deutsche",
+    "ins Lateinische",
+    "ins Englische",
+    "ins Griechische"
+   ],
+   "answer": 0,
+   "explain": "So konnten viele Menschen die Bibel selbst lesen. Das prägte die deutsche Sprache."
+  },
+  {
+   "id": "gne05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Krieg verwüstete von 1618 bis 1648 weite Teile Deutschlands?",
+   "options": [
+    "der Dreißigjährige Krieg",
+    "der Hundertjährige Krieg",
+    "der Erste Weltkrieg",
+    "der Siebenjährige Krieg"
+   ],
+   "answer": 0,
+   "explain": "Er endete mit dem Westfälischen Frieden in Münster und Osnabrück."
+  },
+  {
+   "id": "gne06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet Absolutismus?",
+   "options": [
+    "Ein Herrscher regiert mit unbeschränkter Macht.",
+    "Das Volk wählt das Parlament.",
+    "Die Kirche regiert allein.",
+    "Es gibt keinen Herrscher."
+   ],
+   "answer": 0,
+   "explain": "Bekanntes Beispiel: Ludwig XIV., der „Sonnenkönig“."
+  },
+  {
+   "id": "gne07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wofür steht die Aufklärung?",
+   "options": [
+    "für den Gebrauch der eigenen Vernunft statt blindem Glauben an Autoritäten",
+    "für mehr Licht in Kirchen",
+    "für die Rückkehr zum Mittelalter",
+    "für absolute Herrscher"
+   ],
+   "answer": 0,
+   "explain": "Immanuel Kant: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“"
+  },
+  {
+   "id": "gne08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Mit welchem Ereignis begann 1789 die Französische Revolution?",
+   "options": [
+    "mit dem Sturm auf die Bastille",
+    "mit der Krönung Napoleons",
+    "mit dem Bau von Versailles",
+    "mit der Entdeckung Amerikas"
+   ],
+   "answer": 0,
+   "explain": "Der 14. Juli ist bis heute Nationalfeiertag in Frankreich."
+  },
+  {
+   "id": "gne09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche drei Ideale stehen für die Französische Revolution?",
+   "options": [
+    "Freiheit, Gleichheit, Brüderlichkeit",
+    "Einigkeit, Recht, Freiheit",
+    "Glaube, Liebe, Hoffnung",
+    "Ordnung, Fleiß, Treue"
+   ],
+   "answer": 0,
+   "explain": "Liberté, égalité, fraternité."
+  },
+  {
+   "id": "gne10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welches Dokument verkündeten die USA 1776?",
+   "options": [
+    "die Unabhängigkeitserklärung",
+    "das Grundgesetz",
+    "die Magna Carta",
+    "die Menschenrechtserklärung der UN"
+   ],
+   "answer": 0,
+   "explain": "Sie enthält das Recht auf „Leben, Freiheit und das Streben nach Glück“."
+  },
+  {
+   "id": "gne11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wer krönte sich 1804 selbst zum Kaiser der Franzosen?",
+   "options": [
+    "Napoleon Bonaparte",
+    "Ludwig XVI.",
+    "Robespierre",
+    "Karl der Große"
+   ],
+   "answer": 0,
+   "explain": "Er eroberte große Teile Europas und wurde 1815 bei Waterloo endgültig besiegt."
+  },
+  {
+   "id": "gne12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer umsegelte als Erster mit seiner Flotte die Welt (Expedition 1519–1522)?",
+   "options": [
+    "die Expedition von Ferdinand Magellan",
+    "Kolumbus",
+    "James Cook",
+    "Marco Polo"
+   ],
+   "answer": 0,
+   "explain": "Magellan selbst starb unterwegs, sein Schiff kehrte zurück."
+  },
+  {
+   "id": "gne13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was waren die Folgen der Entdeckungen für die Bewohner Amerikas?",
+   "options": [
+    "Eroberung, Krankheiten und Versklavung, viele Menschen starben",
+    "sie wurden reicher",
+    "nichts änderte sich",
+    "sie eroberten Europa"
+   ],
+   "answer": 0,
+   "explain": "Eingeschleppte Krankheiten wie Pocken töteten Millionen."
+  },
+  {
+   "id": "gne14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was regelte der Augsburger Religionsfrieden 1555?",
+   "options": [
+    "Der Landesherr bestimmte die Konfession seiner Untertanen.",
+    "Alle mussten katholisch werden.",
+    "Die Reformation wurde verboten.",
+    "Kirche und Staat wurden getrennt."
+   ],
+   "answer": 0,
+   "explain": "Grundsatz: „Wessen Land, dessen Religion“ (cuius regio, eius religio)."
+  },
+  {
+   "id": "gne15",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Kolumbus erreicht Amerika?",
+   "answer": 1492,
+   "explain": "Kolumbus erreicht Amerika: 1492.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gne16",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Luthers 95 Thesen?",
+   "answer": 1517,
+   "explain": "Luthers 95 Thesen: 1517.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gne17",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Westfälischer Frieden?",
+   "answer": 1648,
+   "explain": "Westfälischer Frieden: 1648.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gne18",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Sturm auf die Bastille?",
+   "answer": 1789,
+   "explain": "Sturm auf die Bastille: 1789.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gne19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
+   "items": [
+    "Kolumbus erreicht Amerika",
+    "Luthers 95 Thesen",
+    "Westfälischer Frieden",
+    "Unabhängigkeitserklärung der USA",
+    "Sturm auf die Bastille"
+   ],
+   "explain": "1492 → 1517 → 1648 → 1776 → 1789"
+  },
+  {
+   "id": "gne20",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was war die Renaissance?",
+   "options": [
+    "die „Wiedergeburt“ antiker Kunst und Wissenschaft ab etwa 1400",
+    "eine Krankheit",
+    "ein Krieg",
+    "eine Kirchenspaltung"
+   ],
+   "answer": 0,
+   "explain": "Berühmte Künstler: Leonardo da Vinci, Michelangelo."
+  }
+ ]
+}

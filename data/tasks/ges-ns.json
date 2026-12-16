@@ -1,0 +1,265 @@
+{
+ "topic": "ges-ns",
+ "tasks": [
+  {
+   "id": "gns01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wann endete der Erste Weltkrieg?",
+   "options": [
+    "1918",
+    "1914",
+    "1939",
+    "1945"
+   ],
+   "answer": 0,
+   "explain": "Am 11. November 1918 wurde der Waffenstillstand geschlossen."
+  },
+  {
+   "id": "gns02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie hieß die erste deutsche Demokratie?",
+   "options": [
+    "Weimarer Republik",
+    "Bonner Republik",
+    "Kaiserreich",
+    "Rheinbund"
+   ],
+   "answer": 0,
+   "explain": "Die Nationalversammlung tagte 1919 in Weimar."
+  },
+  {
+   "id": "gns03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was war die Hyperinflation 1923?",
+   "options": [
+    "Das Geld verlor extrem schnell an Wert.",
+    "Die Preise sanken stark.",
+    "Es gab zu wenig Geld.",
+    "Die Arbeitslosigkeit verschwand."
+   ],
+   "answer": 0,
+   "explain": "Ein Brot kostete zeitweise Milliarden Mark."
+  },
+  {
+   "id": "gns04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wann wurde Hitler Reichskanzler?",
+   "options": [
+    "am 30. Januar 1933",
+    "am 1. September 1939",
+    "am 9. November 1918",
+    "am 8. Mai 1945"
+   ],
+   "answer": 0,
+   "explain": "Danach wurde die Demokratie in kurzer Zeit zerstört."
+  },
+  {
+   "id": "gns05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Gleichschaltung“?",
+   "options": [
+    "Alle Organisationen wurden der NSDAP unterworfen, Gegner ausgeschaltet.",
+    "Alle bekamen gleich viel Geld.",
+    "Alle Uhren wurden gleich gestellt.",
+    "Alle Parteien arbeiteten zusammen."
+   ],
+   "answer": 0,
+   "explain": "Parteien, Gewerkschaften, Presse und Vereine wurden verboten oder kontrolliert."
+  },
+  {
+   "id": "gns06",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was geschah in der Pogromnacht vom 9. November 1938?",
+   "options": [
+    "Synagogen wurden angezündet, jüdische Geschäfte zerstört, Menschen verhaftet und ermordet.",
+    "Die Berliner Mauer fiel.",
+    "Der Krieg begann.",
+    "Hitler wurde gewählt."
+   ],
+   "answer": 0,
+   "explain": "Sie markierte eine neue Stufe der Verfolgung der Juden."
+  },
+  {
+   "id": "gns07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Mit welchem Angriff begann der Zweite Weltkrieg?",
+   "options": [
+    "mit dem Überfall auf Polen am 1. September 1939",
+    "mit dem Angriff auf Pearl Harbor",
+    "mit der Landung in der Normandie",
+    "mit dem Einmarsch in Frankreich 1914"
+   ],
+   "answer": 0,
+   "explain": "Großbritannien und Frankreich erklärten Deutschland daraufhin den Krieg."
+  },
+  {
+   "id": "gns08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was war der Holocaust (die Shoah)?",
+   "options": [
+    "der Völkermord an etwa sechs Millionen europäischen Juden",
+    "eine Schlacht im Ersten Weltkrieg",
+    "eine Wirtschaftskrise",
+    "ein Friedensvertrag"
+   ],
+   "answer": 0,
+   "explain": "Auch Sinti und Roma, Menschen mit Behinderung und viele andere wurden ermordet."
+  },
+  {
+   "id": "gns09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wann endete der Zweite Weltkrieg in Europa?",
+   "options": [
+    "am 8. Mai 1945",
+    "am 30. Januar 1933",
+    "am 3. Oktober 1990",
+    "am 11. November 1918"
+   ],
+   "answer": 0,
+   "explain": "Deutschland kapitulierte bedingungslos."
+  },
+  {
+   "id": "gns10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wer leistete mit der „Weißen Rose“ Widerstand?",
+   "options": [
+    "Sophie und Hans Scholl und weitere Studierende",
+    "Claus von Stauffenberg allein",
+    "Otto von Bismarck",
+    "Konrad Adenauer"
+   ],
+   "answer": 0,
+   "explain": "Sie verteilten Flugblätter und wurden 1943 hingerichtet."
+  },
+  {
+   "id": "gns11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was versuchte Claus Schenk Graf von Stauffenberg am 20. Juli 1944?",
+   "options": [
+    "ein Attentat auf Hitler",
+    "eine Flucht in die Schweiz",
+    "einen Friedensvertrag",
+    "eine Wahl zu gewinnen"
+   ],
+   "answer": 0,
+   "explain": "Das Attentat scheiterte, die Beteiligten wurden hingerichtet."
+  },
+  {
+   "id": "gns12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum scheiterte die Weimarer Republik unter anderem?",
+   "options": [
+    "Wirtschaftskrise, Feinde der Demokratie, Notverordnungen",
+    "zu viele Kaiser",
+    "zu wenig Parteien",
+    "zu hohe Löhne"
+   ],
+   "answer": 0,
+   "explain": "Viele Ursachen kamen zusammen, die Weltwirtschaftskrise ab 1929 verschärfte alles."
+  },
+  {
+   "id": "gns13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was war die Propaganda der Nationalsozialisten?",
+   "options": [
+    "gezielte Beeinflussung der Menschen durch Medien und Veranstaltungen",
+    "freie Berichterstattung",
+    "ein Sportfest",
+    "eine Wahlkampfpause"
+   ],
+   "answer": 0,
+   "explain": "Joseph Goebbels leitete das Propagandaministerium."
+  },
+  {
+   "id": "gns14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wo liegt die Gedenkstätte des größten Vernichtungslagers?",
+   "options": [
+    "Auschwitz-Birkenau in Polen",
+    "Dachau in Bayern",
+    "Buchenwald in Thüringen",
+    "Bergen-Belsen in Niedersachsen"
+   ],
+   "answer": 0,
+   "explain": "Allein dort wurden über eine Million Menschen ermordet."
+  },
+  {
+   "id": "gns15",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Ende des Ersten Weltkriegs?",
+   "answer": 1918,
+   "explain": "Ende des Ersten Weltkriegs: 1918.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gns16",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Hyperinflation?",
+   "answer": 1923,
+   "explain": "Hyperinflation: 1923.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gns17",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Hitler wird Reichskanzler?",
+   "answer": 1933,
+   "explain": "Hitler wird Reichskanzler: 1933.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gns18",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Beginn des Zweiten Weltkriegs?",
+   "answer": 1939,
+   "explain": "Beginn des Zweiten Weltkriegs: 1939.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gns19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
+   "items": [
+    "Ende des Ersten Weltkriegs",
+    "Hyperinflation",
+    "Hitler wird Reichskanzler",
+    "Beginn des Zweiten Weltkriegs",
+    "Ende des Zweiten Weltkriegs in Europa"
+   ],
+   "explain": "1918 → 1923 → 1933 → 1939 → 1945"
+  },
+  {
+   "id": "gns20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Warum ist die Erinnerung an den Nationalsozialismus bis heute wichtig?",
+   "options": [
+    "damit sich Ausgrenzung und Verbrechen nicht wiederholen",
+    "weil es Prüfungsstoff ist",
+    "weil es lange her ist",
+    "weil es nur Deutschland betrifft"
+   ],
+   "answer": 0,
+   "explain": "Artikel 1 des Grundgesetzes, „Die Würde des Menschen ist unantastbar“, ist eine direkte Antwort darauf."
+  }
+ ]
+}

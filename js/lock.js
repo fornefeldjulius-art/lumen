@@ -1,9 +1,13 @@
 // Passwortsperre: im Code steht nur der SHA-256-Hash, nie das Passwort.
 const HASH = '1e307a585871347f742ca481da31132b6c43e794515b5411e570c5f57c8d2c76';
-const KEY = 'lumen.unlock';
+import { kvGet, kvSet } from './store.js';
+const OLD_KEY = 'lumen.unlock';
 
-export function isUnlocked() {
-  return localStorage.getItem(KEY) === HASH;
+// Freischaltung liegt in IndexedDB; ältere Freischaltungen aus localStorage werden übernommen.
+export async function isUnlocked() {
+  if ((await kvGet('unlock')) === HASH) return true;
+  if (localStorage.getItem(OLD_KEY) === HASH) { await kvSet('unlock', HASH); localStorage.removeItem(OLD_KEY); return true; }
+  return false;
 }
 
 export async function sha256Hex(text) {
@@ -26,7 +30,7 @@ export function showLock(onOpen) {
     e.preventDefault();
     const h = await sha256Hex(input.value.trim());
     if (h === HASH) {
-      localStorage.setItem(KEY, HASH);
+      await kvSet('unlock', HASH);
       box.hidden = true;
       input.value = '';
       onOpen();

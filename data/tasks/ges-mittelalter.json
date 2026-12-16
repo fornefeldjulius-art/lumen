@@ -1,0 +1,265 @@
+{
+ "topic": "ges-mittelalter",
+ "tasks": [
+  {
+   "id": "gmi01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wann ungefähr dauerte das Mittelalter?",
+   "options": [
+    "etwa 500 bis 1500 n. Chr.",
+    "etwa 3000 bis 500 v. Chr.",
+    "etwa 1500 bis 1800",
+    "etwa 1900 bis heute"
+   ],
+   "answer": 0,
+   "explain": "Es liegt zwischen Antike und Neuzeit."
+  },
+  {
+   "id": "gmi02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer wurde im Jahr 800 in Rom zum Kaiser gekrönt?",
+   "options": [
+    "Karl der Große",
+    "Otto der Große",
+    "Barbarossa",
+    "Napoleon"
+   ],
+   "answer": 0,
+   "explain": "Karl der Große herrschte über ein großes Frankenreich."
+  },
+  {
+   "id": "gmi03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was war das Lehnswesen?",
+   "options": [
+    "Ein Herr verlieh Land, dafür schuldete der Vasall Treue und Dienst.",
+    "ein Bankensystem",
+    "eine Schulform",
+    "eine Kirchensteuer"
+   ],
+   "answer": 0,
+   "explain": "Der König war oberster Lehnsherr."
+  },
+  {
+   "id": "gmi04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie nennt man die Gesellschaftsordnung mit Klerus, Adel und Bauern?",
+   "options": [
+    "Ständegesellschaft",
+    "Demokratie",
+    "Klassenzimmer",
+    "Republik"
+   ],
+   "answer": 0,
+   "explain": "Man wurde in seinen Stand hineingeboren."
+  },
+  {
+   "id": "gmi05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was waren die Kreuzzüge?",
+   "options": [
+    "Kriegszüge christlicher Heere ins Heilige Land",
+    "Handelsreisen nach Amerika",
+    "Wanderungen nach Rom",
+    "Ritterturniere"
+   ],
+   "answer": 0,
+   "explain": "Sie fanden vom 11. bis 13. Jahrhundert statt."
+  },
+  {
+   "id": "gmi06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was war die Hanse?",
+   "options": [
+    "ein Bund von Kaufleuten und Städten im Norden",
+    "ein Ritterorden",
+    "eine Krankheit",
+    "eine Burgform"
+   ],
+   "answer": 0,
+   "explain": "Lübeck war eine der wichtigsten Hansestädte."
+  },
+  {
+   "id": "gmi07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Krankheit tötete im 14. Jahrhundert etwa ein Drittel der Menschen in Europa?",
+   "options": [
+    "die Pest",
+    "die Grippe",
+    "Corona",
+    "Masern"
+   ],
+   "answer": 0,
+   "explain": "Die Pestwelle ab 1347 nennt man auch „Schwarzer Tod“."
+  },
+  {
+   "id": "gmi08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutete „Stadtluft macht frei“?",
+   "options": [
+    "Wer ein Jahr in der Stadt lebte, wurde von seinem Grundherrn frei.",
+    "In Städten gab es frische Luft.",
+    "In Städten zahlte man keine Steuern.",
+    "Städte hatten keine Mauern."
+   ],
+   "answer": 0,
+   "explain": "Städte boten Freiheit von der Grundherrschaft."
+  },
+  {
+   "id": "gmi09",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wo lebten Mönche?",
+   "options": [
+    "im Kloster",
+    "auf der Burg",
+    "im Rathaus",
+    "auf dem Marktplatz"
+   ],
+   "answer": 0,
+   "explain": "Klöster waren Zentren von Bildung und Schrift."
+  },
+  {
+   "id": "gmi10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was war eine Zunft?",
+   "options": [
+    "ein Zusammenschluss von Handwerkern eines Berufs",
+    "ein Turnier",
+    "eine Kirche",
+    "eine Bauernfamilie"
+   ],
+   "answer": 0,
+   "explain": "Zünfte regelten Preise, Ausbildung und Qualität."
+  },
+  {
+   "id": "gmi11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was regelte das Wormser Konkordat von 1122?",
+   "options": [
+    "den Streit zwischen Kaiser und Papst um die Einsetzung von Bischöfen",
+    "den Bau des Kölner Doms",
+    "das Ende der Pest",
+    "die Entdeckung Amerikas"
+   ],
+   "answer": 0,
+   "explain": "Den Konflikt nennt man Investiturstreit."
+  },
+  {
+   "id": "gmi12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was erfand Johannes Gutenberg um 1450?",
+   "options": [
+    "den Buchdruck mit beweglichen Lettern",
+    "das Fernrohr",
+    "das Schießpulver",
+    "die Brille"
+   ],
+   "answer": 0,
+   "explain": "Bücher wurden dadurch viel günstiger, Wissen verbreitete sich schneller."
+  },
+  {
+   "id": "gmi13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer lebte auf einer Burg?",
+   "options": [
+    "Adlige und ihre Dienerschaft",
+    "nur Mönche",
+    "Kaufleute der Hanse",
+    "Bauern allein"
+   ],
+   "answer": 0,
+   "explain": "Burgen dienten als Wohnsitz und Schutz."
+  },
+  {
+   "id": "gmi14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie heißt der Kaiser mit dem Beinamen „Rotbart“?",
+   "options": [
+    "Friedrich I. Barbarossa",
+    "Karl der Große",
+    "Otto I.",
+    "Heinrich IV."
+   ],
+   "answer": 0,
+   "explain": "Er ertrank 1190 auf dem Kreuzzug."
+  },
+  {
+   "id": "gmi15",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Kaiserkrönung Karls des Großen?",
+   "answer": 800,
+   "explain": "Kaiserkrönung Karls des Großen: 800.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gmi16",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Beginn des ersten Kreuzzugs?",
+   "answer": 1096,
+   "explain": "Beginn des ersten Kreuzzugs: 1096.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gmi17",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Beginn der großen Pestwelle in Europa?",
+   "answer": 1347,
+   "explain": "Beginn der großen Pestwelle in Europa: 1347.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gmi18",
+   "lv": 2,
+   "type": "number",
+   "q": "In welchem Jahr: Buchdruck mit beweglichen Lettern (um)?",
+   "answer": 1450,
+   "explain": "Buchdruck mit beweglichen Lettern (um): 1450.",
+   "hint": "Jahreszahl eingeben"
+  },
+  {
+   "id": "gmi19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
+   "items": [
+    "Kaiserkrönung Karls des Großen",
+    "Beginn des ersten Kreuzzugs",
+    "Wormser Konkordat",
+    "Beginn der großen Pestwelle in Europa",
+    "Buchdruck mit beweglichen Lettern (um)"
+   ],
+   "explain": "800 → 1096 → 1122 → 1347 → 1450"
+  },
+  {
+   "id": "gmi20",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer betete, wer kämpfte, wer arbeitete? Welche Zuordnung stimmt?",
+   "options": [
+    "Klerus betete, Adel kämpfte, Bauern arbeiteten",
+    "Bauern beteten, Klerus kämpfte, Adel arbeitete",
+    "Adel betete, Bauern kämpften, Klerus arbeitete",
+    "Alle taten alles"
+   ],
+   "answer": 0,
+   "explain": "So beschrieb man im Mittelalter die drei Stände."
+  }
+ ]
+}

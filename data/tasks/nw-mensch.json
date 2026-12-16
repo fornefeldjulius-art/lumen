@@ -1,0 +1,286 @@
+{
+ "topic": "nw-mensch",
+ "tasks": [
+  {
+   "id": "nbm01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Organ pumpt das Blut durch den Körper?",
+   "options": [
+    "das Herz",
+    "die Lunge",
+    "die Leber",
+    "die Niere"
+   ],
+   "answer": 0,
+   "explain": "Das Herz schlägt in Ruhe etwa 60 bis 80 Mal pro Minute."
+  },
+  {
+   "id": "nbm02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wo findet der Gasaustausch statt?",
+   "options": [
+    "in den Lungenbläschen",
+    "im Magen",
+    "im Herzen",
+    "in der Luftröhre"
+   ],
+   "answer": 0,
+   "explain": "Sauerstoff geht ins Blut, Kohlenstoffdioxid wird abgegeben."
+  },
+  {
+   "id": "nbm03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Blutzellen transportieren Sauerstoff?",
+   "options": [
+    "rote Blutkörperchen",
+    "weiße Blutkörperchen",
+    "Blutplättchen",
+    "Nervenzellen"
+   ],
+   "answer": 0,
+   "explain": "Sie enthalten den roten Blutfarbstoff Hämoglobin."
+  },
+  {
+   "id": "nbm04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wofür sind weiße Blutkörperchen zuständig?",
+   "options": [
+    "für die Abwehr von Krankheitserregern",
+    "für den Sauerstofftransport",
+    "für die Blutgerinnung",
+    "für die Verdauung"
+   ],
+   "answer": 0,
+   "explain": "Sie gehören zum Immunsystem."
+  },
+  {
+   "id": "nbm05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wo wird der größte Teil der Nährstoffe ins Blut aufgenommen?",
+   "options": [
+    "im Dünndarm",
+    "im Magen",
+    "im Dickdarm",
+    "in der Speiseröhre"
+   ],
+   "answer": 0,
+   "explain": "Die Zotten des Dünndarms vergrößern die Oberfläche enorm."
+  },
+  {
+   "id": "nbm06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Organ filtert das Blut und bildet Urin?",
+   "options": [
+    "die Niere",
+    "die Leber",
+    "die Milz",
+    "der Magen"
+   ],
+   "answer": 0,
+   "explain": "Die Nieren reinigen täglich etwa 1.500 Liter Blut."
+  },
+  {
+   "id": "nbm07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was transportieren Arterien?",
+   "options": [
+    "Blut vom Herzen weg",
+    "Blut zum Herzen hin",
+    "nur Luft",
+    "Lymphe zur Lunge"
+   ],
+   "answer": 0,
+   "explain": "Venen führen das Blut zum Herzen zurück."
+  },
+  {
+   "id": "nbm08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+   "options": [
+    "etwa 206",
+    "etwa 50",
+    "etwa 1.000",
+    "etwa 26"
+   ],
+   "answer": 0,
+   "explain": "Babys haben mehr, weil manche Knochen später zusammenwachsen."
+  },
+  {
+   "id": "nbm09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was verbindet Muskeln mit Knochen?",
+   "options": [
+    "Sehnen",
+    "Bänder",
+    "Nerven",
+    "Adern"
+   ],
+   "answer": 0,
+   "explain": "Bänder verbinden Knochen mit Knochen."
+  },
+  {
+   "id": "nbm10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher Nährstoff liefert vor allem schnell Energie?",
+   "options": [
+    "Kohlenhydrate",
+    "Vitamine",
+    "Mineralstoffe",
+    "Ballaststoffe"
+   ],
+   "answer": 0,
+   "explain": "Fette liefern viel Energie, aber langsamer. Eiweiße sind vor allem Baustoffe."
+  },
+  {
+   "id": "nbm11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Reflex?",
+   "options": [
+    "eine schnelle, unwillkürliche Reaktion",
+    "eine bewusste Entscheidung",
+    "eine Krankheit",
+    "ein Muskel"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Kniesehnenreflex. Der Weg führt über das Rückenmark, nicht über das Bewusstsein."
+  },
+  {
+   "id": "nbm12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welches Hormon senkt den Blutzuckerspiegel?",
+   "options": [
+    "Insulin",
+    "Adrenalin",
+    "Testosteron",
+    "Melatonin"
+   ],
+   "answer": 0,
+   "explain": "Insulin wird in der Bauchspeicheldrüse gebildet. Fehlt es, entsteht Diabetes."
+  },
+  {
+   "id": "nbm13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bewirkt eine Impfung?",
+   "options": [
+    "Das Immunsystem bildet Gedächtniszellen, ohne krank zu werden.",
+    "Sie tötet alle Bakterien im Körper.",
+    "Sie ersetzt das Immunsystem.",
+    "Sie wirkt nur gegen Schmerzen."
+   ],
+   "answer": 0,
+   "explain": "Bei einer echten Infektion reagiert der Körper dann viel schneller."
+  },
+  {
+   "id": "nbm14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welches Sinnesorgan nimmt Schall auf?",
+   "options": [
+    "das Ohr",
+    "das Auge",
+    "die Nase",
+    "die Haut"
+   ],
+   "answer": 0,
+   "explain": "Im Innenohr liegt auch das Gleichgewichtsorgan."
+  },
+  {
+   "id": "nbm15",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne den Weg der Nahrung.",
+   "items": [
+    "Mund",
+    "Speiseröhre",
+    "Magen",
+    "Dünndarm",
+    "Dickdarm"
+   ],
+   "explain": "Im Mund beginnt die Verdauung schon durch den Speichel."
+  },
+  {
+   "id": "nbm16",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Organe ihrer Aufgabe zu.",
+   "pairs": [
+    [
+     "Herz",
+     "Blut pumpen"
+    ],
+    [
+     "Lunge",
+     "Gasaustausch"
+    ],
+    [
+     "Niere",
+     "Blut filtern"
+    ],
+    [
+     "Gehirn",
+     "Informationen verarbeiten"
+    ]
+   ],
+   "explain": "Grundwissen für jede Bio-Arbeit."
+  },
+  {
+   "id": "nbm17",
+   "lv": 2,
+   "type": "tf",
+   "q": "Antibiotika helfen gegen eine Grippe durch Viren.",
+   "answer": false,
+   "reasons": [
+    "Antibiotika wirken nur gegen Bakterien, nicht gegen Viren.",
+    "Antibiotika helfen gegen jede Krankheit.",
+    "Grippe wird von Pilzen ausgelöst."
+   ],
+   "reason": 0,
+   "explain": "Unnötige Antibiotika fördern resistente Bakterien."
+  },
+  {
+   "id": "nbm18",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viele Liter Blut hat ein Erwachsener ungefähr? (ganze Zahl)",
+   "answer": 5,
+   "explain": "Etwa 5 bis 6 Liter, also rund 7 bis 8 % des Körpergewichts.",
+   "unit": "l",
+   "tol": 1
+  },
+  {
+   "id": "nbm19",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Herz schlägt 70-mal pro Minute. Wie oft schlägt es in einer Stunde?",
+   "answer": 4200,
+   "explain": "70 · 60 = 4.200."
+  },
+  {
+   "id": "nbm20",
+   "lv": 1,
+   "type": "tf",
+   "q": "Rauchen schadet vor allem der Lunge und dem Kreislauf.",
+   "answer": true,
+   "reasons": [
+    "Teer und Schadstoffe verkleben die Lunge, Nikotin verengt die Blutgefäße.",
+    "Rauchen stärkt die Lunge.",
+    "Rauchen betrifft nur die Zähne."
+   ],
+   "reason": 0,
+   "explain": "Rauchen ist eine der häufigsten vermeidbaren Krankheitsursachen."
+  }
+ ]
+}

@@ -4,6 +4,7 @@ import { renderers } from './tasks.js';
 import { recordAnswer, refreshUnlocks } from './learn.js';
 import { store } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
+import { overlay } from './nav.js';
 
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -28,12 +29,14 @@ export function runSession({ items, round = null, riddle = null, onEnd }) {
   const total = items.length + (riddle ? 1 : 0);
 
   let cleanup = null;
-  const finish = (aborted) => {
+  let aborted = true; // Zurück-Geste oder × gilt als Abbruch (Fortschritt bleibt gespeichert)
+  const ov = overlay(() => {
     if (cleanup) cleanup();
-    root.hidden = true; root.innerHTML = '';
+    root.hidden = true; root.replaceChildren();
     document.body.style.overflow = '';
     onEnd && onEnd({ results, aborted });
-  };
+  });
+  const finish = (wasAborted) => { aborted = wasAborted; ov.close(); };
   close.onclick = () => finish(true);
 
   function progress() {

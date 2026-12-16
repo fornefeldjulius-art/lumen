@@ -3,6 +3,7 @@
 import { store } from './store.js';
 import { content } from './content.js';
 import { fmtNumber } from './tasks.js';
+import { backBar } from './ui.js';
 
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 export const TIERS = [null, 'Grau', 'Silber', 'Dunkelblau', 'Gold'];
@@ -18,7 +19,7 @@ export function albumCards() {
   const out = [];
   for (const [id, r] of Object.entries(store.state.tasks)) {
     const t = content.tasks[id];
-    if (!t || !r.g || t.type === 'digits' || t.type === 'pattern') continue;
+    if (!t || !r.g || ['digits', 'pattern', 'sequence', 'pairs', 'chain'].includes(t.type)) continue;
     out.push({ task: t, g: r.g });
   }
   return out;
@@ -47,18 +48,18 @@ export function solutionText(t) {
     case 'tf': return (t.answer ? 'Richtig' : 'Falsch') + ', weil: ' + t.reasons[t.reason];
     case 'error': return 'Richtig: ' + t.fix;
     case 'short': return t.sample;
+    case 'write': return t.sample;
+    case 'memo': return t.ask && t.ask.options ? t.ask.options[t.ask.answer] : String(t.ask ? t.ask.answer : '');
     default: return '';
   }
 }
 
-export function renderAlbum(view, { onBack, openSheet }) {
+export function renderAlbum(view, { openSheet }) {
   const cards = albumCards();
   const counts = [0, 0, 0, 0, 0];
   for (const c of cards) counts[c.g]++;
   const box = h('div', 'stack fade-in');
-  const back = h('button', 'back', '‹ Mehr');
-  back.onclick = onBack;
-  box.append(back, h('h1', null, 'Wissensalbum'));
+  box.append(backBar('/mehr', 'Mehr'), h('h1', null, 'Wissensalbum'));
   box.append(h('p', 'muted', 'Jede Aufgabe, die du richtig beantwortest, wird eine Karte. Mit jeder Wiederholung steigt sie auf. Gold gibt es nur, wenn du sie nach 30 Tagen noch weißt.'));
   const tiers = h('div', 'tiers');
   for (let g = 1; g <= 4; g++) { const d = h('div', 'tier'); d.append(h('b', null, String(counts[g])), h('span', null, TIERS[g])); tiers.append(d); }

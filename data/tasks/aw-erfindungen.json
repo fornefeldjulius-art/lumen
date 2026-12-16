@@ -1,0 +1,296 @@
+{
+ "topic": "aw-erfindungen",
+ "tasks": [
+  {
+   "id": "aer01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer erfand die Glühbirne in ihrer alltagstauglichen Form (1879)?",
+   "options": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Albert Einstein",
+    "Werner von Siemens"
+   ],
+   "answer": 0,
+   "explain": "Es gab Vorläufer, Edison machte sie haltbar und verbreitete sie."
+  },
+  {
+   "id": "aer02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer baute 1886 das erste Automobil mit Benzinmotor?",
+   "options": [
+    "Carl Benz",
+    "Henry Ford",
+    "Rudolf Diesel",
+    "Ferdinand Porsche"
+   ],
+   "answer": 0,
+   "explain": "Bertha Benz unternahm 1888 die erste Fernfahrt."
+  },
+  {
+   "id": "aer03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer erfand das Telefon (Patent 1876)?",
+   "options": [
+    "Alexander Graham Bell",
+    "Philipp Reis allein",
+    "Thomas Edison",
+    "Steve Jobs"
+   ],
+   "answer": 0,
+   "explain": "Philipp Reis hatte schon früher einen Fernsprecher in Deutschland vorgestellt."
+  },
+  {
+   "id": "aer04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer entdeckte das Penicillin?",
+   "options": [
+    "Alexander Fleming",
+    "Robert Koch",
+    "Louis Pasteur",
+    "Marie Curie"
+   ],
+   "answer": 0,
+   "explain": "1928, durch einen Schimmelpilz auf einer Bakterienkultur."
+  },
+  {
+   "id": "aer05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer konstruierte 1941 mit der Z3 einen der ersten funktionsfähigen Computer?",
+   "options": [
+    "Konrad Zuse",
+    "Bill Gates",
+    "Alan Turing allein",
+    "Charles Babbage"
+   ],
+   "answer": 0,
+   "explain": "Zuse arbeitete in Berlin."
+  },
+  {
+   "id": "aer06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer entwickelte das World Wide Web?",
+   "options": [
+    "Tim Berners-Lee",
+    "Mark Zuckerberg",
+    "Steve Jobs",
+    "Konrad Zuse"
+   ],
+   "answer": 0,
+   "explain": "1989 am CERN in Genf."
+  },
+  {
+   "id": "aer07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was erfanden die Brüder Wright 1903?",
+   "options": [
+    "ein motorisiertes Flugzeug",
+    "den Heißluftballon",
+    "den Hubschrauber",
+    "den Fallschirm"
+   ],
+   "answer": 0,
+   "explain": "Der erste Flug dauerte 12 Sekunden."
+  },
+  {
+   "id": "aer08",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wer entdeckte die Radioaktivität von Polonium und Radium und erhielt zwei Nobelpreise?",
+   "options": [
+    "Marie Curie",
+    "Lise Meitner",
+    "Albert Einstein",
+    "Max Planck"
+   ],
+   "answer": 0,
+   "explain": "Sie bekam Nobelpreise in Physik (1903) und Chemie (1911)."
+  },
+  {
+   "id": "aer09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wofür wurde Wilhelm Conrad Röntgen bekannt?",
+   "options": [
+    "für die Entdeckung der Röntgenstrahlen",
+    "für das Telefon",
+    "für den Buchdruck",
+    "für den Motor"
+   ],
+   "answer": 0,
+   "explain": "Er erhielt 1901 den ersten Physik-Nobelpreis."
+  },
+  {
+   "id": "aer10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wer stellte die Relativitätstheorie auf?",
+   "options": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Max Planck"
+   ],
+   "answer": 0,
+   "explain": "Berühmte Formel: E = mc²."
+  },
+  {
+   "id": "aer11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie heißt das Satellitensystem, das ein Navi zur Ortung nutzt?",
+   "options": [
+    "GPS (bzw. Galileo in Europa)",
+    "WLAN",
+    "Bluetooth",
+    "NFC"
+   ],
+   "answer": 0,
+   "explain": "Mehrere Satelliten senden Zeitsignale, daraus wird die Position berechnet."
+  },
+  {
+   "id": "aer12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wann kam das erste iPhone auf den Markt?",
+   "options": [
+    "2007",
+    "1995",
+    "2001",
+    "2012"
+   ],
+   "answer": 0,
+   "explain": "Es machte Smartphones mit Touchscreen massentauglich."
+  },
+  {
+   "id": "aer13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wer erfand den Dieselmotor?",
+   "options": [
+    "Rudolf Diesel",
+    "Carl Benz",
+    "Gottlieb Daimler",
+    "Nikolaus Otto"
+   ],
+   "answer": 0,
+   "explain": "Patent 1893."
+  },
+  {
+   "id": "aer14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was misst ein Barometer?",
+   "options": [
+    "den Luftdruck",
+    "die Temperatur",
+    "die Luftfeuchtigkeit",
+    "die Windgeschwindigkeit"
+   ],
+   "answer": 0,
+   "explain": "Fallender Luftdruck kündigt oft schlechtes Wetter an."
+  },
+  {
+   "id": "aer15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was erfand Johannes Gutenberg?",
+   "options": [
+    "den Buchdruck mit beweglichen Metalllettern",
+    "das Papier",
+    "die Schrift",
+    "die Brille"
+   ],
+   "answer": 0,
+   "explain": "Um 1450 in Mainz."
+  },
+  {
+   "id": "aer16",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was macht ein Akku?",
+   "options": [
+    "Er speichert elektrische Energie und ist wieder aufladbar.",
+    "Er erzeugt Energie aus dem Nichts.",
+    "Er misst Strom.",
+    "Er kühlt Geräte."
+   ],
+   "answer": 0,
+   "explain": "Handys nutzen meist Lithium-Ionen-Akkus."
+  },
+  {
+   "id": "aer17",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Erfindungen zeitlich.",
+   "items": [
+    "Buchdruck",
+    "Dampfmaschine (Watt)",
+    "Telefon",
+    "Flugzeug (Wright)",
+    "World Wide Web"
+   ],
+   "explain": "Um 1450, 1769, 1876, 1903, 1989."
+  },
+  {
+   "id": "aer18",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Erfindungen zu.",
+   "pairs": [
+    [
+     "Automobil",
+     "Carl Benz"
+    ],
+    [
+     "Computer Z3",
+     "Konrad Zuse"
+    ],
+    [
+     "Penicillin",
+     "Alexander Fleming"
+    ],
+    [
+     "World Wide Web",
+     "Tim Berners-Lee"
+    ]
+   ],
+   "explain": "Viele Erfindungen entstanden in Teams oder parallel."
+  },
+  {
+   "id": "aer19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Künstliche Intelligenz ist eine Erfindung des 21. Jahrhunderts.",
+   "answer": false,
+   "reasons": [
+    "Die Forschung begann schon in den 1950er-Jahren.",
+    "KI gibt es erst seit 2020.",
+    "KI gibt es nicht."
+   ],
+   "reason": 0,
+   "explain": "Der Begriff „Artificial Intelligence“ stammt von 1956."
+  },
+  {
+   "id": "aer20",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „WLAN“?",
+   "options": [
+    "drahtloses lokales Netzwerk",
+    "weltweites Lernnetz",
+    "Werkzeug für Laptops",
+    "eine Kabelart"
+   ],
+   "answer": 0,
+   "explain": "Englisch: Wireless Local Area Network."
+  }
+ ]
+}

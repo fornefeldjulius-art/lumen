@@ -1,0 +1,245 @@
+{
+ "topic": "lo-codes",
+ "tasks": [
+  {
+   "id": "lco01",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 8-21-14-4?\nAntwort: ___",
+   "accept": [
+    "HUND",
+    "hund",
+    "Hund"
+   ],
+   "explain": "8-21-14-4 → HUND."
+  },
+  {
+   "id": "lco02",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 2-1-21-13?\nAntwort: ___",
+   "accept": [
+    "BAUM",
+    "baum",
+    "Baum"
+   ],
+   "explain": "2-1-21-13 → BAUM."
+  },
+  {
+   "id": "lco03",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 8-1-21-19?\nAntwort: ___",
+   "accept": [
+    "HAUS",
+    "haus",
+    "Haus"
+   ],
+   "explain": "8-1-21-19 → HAUS."
+  },
+  {
+   "id": "lco04",
+   "lv": 2,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 12-9-3-8-20?\nAntwort: ___",
+   "accept": [
+    "LICHT",
+    "licht",
+    "Licht"
+   ],
+   "explain": "12-9-3-8-20 → LICHT."
+  },
+  {
+   "id": "lco05",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 13-15-14-4?\nAntwort: ___",
+   "accept": [
+    "MOND",
+    "mond",
+    "Mond"
+   ],
+   "explain": "13-15-14-4 → MOND."
+  },
+  {
+   "id": "lco06",
+   "lv": 2,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 19-20-5-18-14?\nAntwort: ___",
+   "accept": [
+    "STERN",
+    "stern",
+    "Stern"
+   ],
+   "explain": "19-20-5-18-14 → STERN."
+  },
+  {
+   "id": "lco07",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 2-21-3-8?\nAntwort: ___",
+   "accept": [
+    "BUCH",
+    "buch",
+    "Buch"
+   ],
+   "explain": "2-21-3-8 → BUCH."
+  },
+  {
+   "id": "lco08",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 23-1-12-4?\nAntwort: ___",
+   "accept": [
+    "WALD",
+    "wald",
+    "Wald"
+   ],
+   "explain": "23-1-12-4 → WALD."
+  },
+  {
+   "id": "lco09",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 18-1-4?\nAntwort: ___",
+   "accept": [
+    "RAD",
+    "rad",
+    "Rad"
+   ],
+   "explain": "18-1-4 → RAD."
+  },
+  {
+   "id": "lco10",
+   "lv": 1,
+   "type": "gap",
+   "q": "A = 1, B = 2, C = 3 … Welches Wort ist 2-1-12-12?\nAntwort: ___",
+   "accept": [
+    "BALL",
+    "ball",
+    "Ball"
+   ],
+   "explain": "2-1-12-12 → BALL."
+  },
+  {
+   "id": "lco11",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 2 im Alphabet verschoben. Entschlüssele: OGGT\nAntwort: ___",
+   "accept": [
+    "MEER",
+    "meer",
+    "Meer"
+   ],
+   "explain": "Jeden Buchstaben um 2 zurück: OGGT → MEER. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco12",
+   "lv": 2,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 1 im Alphabet verschoben. Entschlüssele: CFSH\nAntwort: ___",
+   "accept": [
+    "BERG",
+    "berg",
+    "Berg"
+   ],
+   "explain": "Jeden Buchstaben um 1 zurück: CFSH → BERG. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco13",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 3 im Alphabet verschoben. Entschlüssele: JHOG\nAntwort: ___",
+   "accept": [
+    "GELD",
+    "geld",
+    "Geld"
+   ],
+   "explain": "Jeden Buchstaben um 3 zurück: JHOG → GELD. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco14",
+   "lv": 2,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 1 im Alphabet verschoben. Entschlüssele: AVH\nAntwort: ___",
+   "accept": [
+    "ZUG",
+    "zug",
+    "Zug"
+   ],
+   "explain": "Jeden Buchstaben um 1 zurück: AVH → ZUG. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco15",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 3 im Alphabet verschoben. Entschlüssele: NDWCH\nAntwort: ___",
+   "accept": [
+    "KATZE",
+    "katze",
+    "Katze"
+   ],
+   "explain": "Jeden Buchstaben um 3 zurück: NDWCH → KATZE. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco16",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 3 im Alphabet verschoben. Entschlüssele: URVH\nAntwort: ___",
+   "accept": [
+    "ROSE",
+    "rose",
+    "Rose"
+   ],
+   "explain": "Jeden Buchstaben um 3 zurück: URVH → ROSE. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco17",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 3 im Alphabet verschoben. Entschlüssele: VRQQH\nAntwort: ___",
+   "accept": [
+    "SONNE",
+    "sonne",
+    "Sonne"
+   ],
+   "explain": "Jeden Buchstaben um 3 zurück: VRQQH → SONNE. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco18",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 3 im Alphabet verschoben. Entschlüssele: VFKXOH\nAntwort: ___",
+   "accept": [
+    "SCHULE",
+    "schule",
+    "Schule"
+   ],
+   "explain": "Jeden Buchstaben um 3 zurück: VFKXOH → SCHULE. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco19",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 3 im Alphabet verschoben. Entschlüssele: DSIHO\nAntwort: ___",
+   "accept": [
+    "APFEL",
+    "apfel",
+    "Apfel"
+   ],
+   "explain": "Jeden Buchstaben um 3 zurück: DSIHO → APFEL. So arbeitete schon Julius Caesar."
+  },
+  {
+   "id": "lco20",
+   "lv": 3,
+   "type": "gap",
+   "q": "Jeder Buchstabe wurde um 2 im Alphabet verschoben. Entschlüssele: YQNMG\nAntwort: ___",
+   "accept": [
+    "WOLKE",
+    "wolke",
+    "Wolke"
+   ],
+   "explain": "Jeden Buchstaben um 2 zurück: YQNMG → WOLKE. So arbeitete schon Julius Caesar."
+  }
+ ]
+}

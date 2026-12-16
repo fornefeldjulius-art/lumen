@@ -5,7 +5,7 @@ import { store } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
 import { questionText } from './album.js';
-import { copyText, toast } from './write.js';
+import { copyText, toast, backBar } from './ui.js';
 
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const N = 8;
@@ -67,7 +67,7 @@ function askName(ui) {
     b.onclick = () => {
       const v = inp.value.trim().slice(0, 20);
       if (!v) { inp.focus(); return; }
-      store.state.settings.name = v; store.save(); ui.closeSheet(); resolve(v);
+      store.state.settings.name = v; store.save(); ui.closeSheet(() => resolve(v)); // erst weiter, wenn das Blatt zu ist
     };
     el.append(inp, b);
     ui.openSheet(el);
@@ -116,9 +116,7 @@ export function receiveDuel(d, ui) {
 export function renderDuel(view, id, ui) {
   const d = duels()[id];
   const box = h('div', 'stack fade-in');
-  const back = h('button', 'back', '‹ Zurück');
-  back.onclick = () => ui.go('heute');
-  box.append(back);
+  box.append(backBar('/heute', 'Start'));
   if (!d) { box.append(h('p', 'muted', 'Dieses Duell gibt es nicht mehr.')); view.append(box); return; }
   const me = store.state.settings.name || 'Du';
 

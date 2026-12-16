@@ -1,0 +1,246 @@
+{
+ "topic": "nw-energie",
+ "tasks": [
+  {
+   "id": "npn01",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Gerät mit 2.000 W läuft 1,5 Stunden. Wie viele kWh verbraucht es?",
+   "answer": 3.0,
+   "explain": "E = P · t = 2 kW · 1,5 h = 3 kWh.",
+   "unit": "kWh",
+   "tol": 0.005
+  },
+  {
+   "id": "npn02",
+   "lv": 3,
+   "type": "number",
+   "q": "Was kostet das bei 30 Cent pro kWh? (in Cent)",
+   "answer": 90.0,
+   "explain": "3 kWh · 30 ct = 90 ct.",
+   "unit": "ct",
+   "tol": 0.6
+  },
+  {
+   "id": "npn03",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Gerät mit 60 W läuft 5 Stunden. Wie viele kWh verbraucht es?",
+   "answer": 0.3,
+   "explain": "E = P · t = 0,06 kW · 5 h = 0,3 kWh.",
+   "unit": "kWh",
+   "tol": 0.005
+  },
+  {
+   "id": "npn04",
+   "lv": 3,
+   "type": "number",
+   "q": "Was kostet das bei 30 Cent pro kWh? (in Cent)",
+   "answer": 9.0,
+   "explain": "0,3 kWh · 30 ct = 9 ct.",
+   "unit": "ct",
+   "tol": 0.6
+  },
+  {
+   "id": "npn05",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Gerät mit 800 W läuft 0,25 Stunden. Wie viele kWh verbraucht es?",
+   "answer": 0.2,
+   "explain": "E = P · t = 0,8 kW · 0,25 h = 0,2 kWh.",
+   "unit": "kWh",
+   "tol": 0.005
+  },
+  {
+   "id": "npn06",
+   "lv": 3,
+   "type": "number",
+   "q": "Was kostet das bei 32 Cent pro kWh? (in Cent)",
+   "answer": 6.4,
+   "explain": "0,2 kWh · 32 ct = 6,4 ct.",
+   "unit": "ct",
+   "tol": 0.6
+  },
+  {
+   "id": "npn07",
+   "lv": 3,
+   "type": "number",
+   "q": "Welche Lageenergie hat ein Körper von 2 kg in 10 m Höhe? (g = 9,81 N/kg)",
+   "answer": 196.2,
+   "explain": "E = m · g · h = 2 · 9,81 · 10 = 196,2 J.",
+   "unit": "J",
+   "tol": 1
+  },
+  {
+   "id": "npn08",
+   "lv": 3,
+   "type": "number",
+   "q": "Welche Lageenergie hat ein Körper von 50 kg in 3 m Höhe? (g = 9,81 N/kg)",
+   "answer": 1471.5,
+   "explain": "E = m · g · h = 50 · 9,81 · 3 = 1471,5 J.",
+   "unit": "J",
+   "tol": 1
+  },
+  {
+   "id": "npn09",
+   "lv": 3,
+   "type": "number",
+   "q": "Eine LED-Lampe nimmt 10 W auf und gibt 4 W als Licht ab. Wie groß ist ihr Wirkungsgrad in Prozent?",
+   "answer": 40,
+   "explain": "η = Nutzen : Aufwand = 4 W : 10 W = 0,4 = 40 %.",
+   "unit": "%"
+  },
+  {
+   "id": "npn10",
+   "lv": 1,
+   "type": "mc",
+   "q": "In welcher Einheit misst man Energie?",
+   "options": [
+    "Joule (J)",
+    "Watt (W)",
+    "Newton (N)",
+    "Volt (V)"
+   ],
+   "answer": 0,
+   "explain": "Im Alltag oft auch Kilowattstunde (kWh)."
+  },
+  {
+   "id": "npn11",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was besagt der Energieerhaltungssatz?",
+   "options": [
+    "Energie geht nicht verloren, sie wird nur umgewandelt.",
+    "Energie verschwindet mit der Zeit.",
+    "Energie entsteht beim Laufen neu.",
+    "Nur Strom ist Energie."
+   ],
+   "answer": 0,
+   "explain": "Oft wird ein Teil in nicht nutzbare Wärme umgewandelt."
+  },
+  {
+   "id": "npn12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Energieform hat ein fahrendes Auto?",
+   "options": [
+    "Bewegungsenergie (kinetische Energie)",
+    "Lageenergie",
+    "Kernenergie",
+    "Schallenergie"
+   ],
+   "answer": 0,
+   "explain": "Je schneller, desto mehr. Die Bewegungsenergie wächst mit dem Quadrat der Geschwindigkeit."
+  },
+  {
+   "id": "npn13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Energieumwandlung findet in einer Solarzelle statt?",
+   "options": [
+    "Lichtenergie → elektrische Energie",
+    "Wärme → Bewegung",
+    "chemische Energie → Licht",
+    "Schall → Strom"
+   ],
+   "answer": 0,
+   "explain": "Photovoltaik nutzt den fotoelektrischen Effekt."
+  },
+  {
+   "id": "npn14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Energieform ist in Nahrung gespeichert?",
+   "options": [
+    "chemische Energie",
+    "Lageenergie",
+    "elektrische Energie",
+    "Kernenergie"
+   ],
+   "answer": 0,
+   "explain": "Unser Körper wandelt sie in Bewegung und Wärme um."
+  },
+  {
+   "id": "npn15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche dieser Energiequellen ist erneuerbar?",
+   "options": [
+    "Wind",
+    "Erdöl",
+    "Kohle",
+    "Erdgas"
+   ],
+   "answer": 0,
+   "explain": "Erneuerbar: Sonne, Wind, Wasser, Biomasse, Erdwärme."
+  },
+  {
+   "id": "npn16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was beschreibt der Wirkungsgrad?",
+   "options": [
+    "wie viel Prozent der eingesetzten Energie nutzbar ankommen",
+    "wie schnell ein Gerät ist",
+    "wie laut ein Motor ist",
+    "wie groß ein Kraftwerk ist"
+   ],
+   "answer": 0,
+   "explain": "Ein Elektromotor hat einen viel höheren Wirkungsgrad als ein Verbrennungsmotor."
+  },
+  {
+   "id": "npn17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist 1 kWh?",
+   "options": [
+    "die Energie, die ein Gerät mit 1.000 W in einer Stunde umsetzt",
+    "die Leistung eines Föhns",
+    "eine Spannung",
+    "eine Kraft"
+   ],
+   "answer": 0,
+   "explain": "Darauf basiert die Stromrechnung."
+  },
+  {
+   "id": "npn18",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie heißt der Energieträger in Atomkraftwerken?",
+   "options": [
+    "Uran",
+    "Kohle",
+    "Lithium",
+    "Silizium"
+   ],
+   "answer": 0,
+   "explain": "Bei der Kernspaltung wird Energie frei. Deutschland hat 2023 die letzten Atomkraftwerke abgeschaltet."
+  },
+  {
+   "id": "npn19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was spart beim Wohnen am meisten Heizenergie?",
+   "options": [
+    "eine gute Dämmung",
+    "Fenster auf Kipp im Winter",
+    "mehr Lampen",
+    "ein größerer Fernseher"
+   ],
+   "answer": 0,
+   "explain": "Stoßlüften statt Dauerkippen spart ebenfalls viel."
+  },
+  {
+   "id": "npn20",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Umwandlungen in einem Wasserkraftwerk.",
+   "items": [
+    "Lageenergie des Wassers",
+    "Bewegungsenergie der Turbine",
+    "elektrische Energie im Generator"
+   ],
+   "explain": "Das Wasser fällt, treibt die Turbine an, der Generator erzeugt Strom."
+  }
+ ]
+}

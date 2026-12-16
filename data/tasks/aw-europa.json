@@ -1,0 +1,307 @@
+{
+ "topic": "aw-europa",
+ "tasks": [
+  {
+   "id": "aeu01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Frankreich?",
+   "options": [
+    "Paris",
+    "Vilnius",
+    "Amsterdam",
+    "Madrid"
+   ],
+   "answer": 0,
+   "explain": "Paris ist die Hauptstadt von Frankreich."
+  },
+  {
+   "id": "aeu02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Spanien?",
+   "options": [
+    "Madrid",
+    "Stockholm",
+    "Kopenhagen",
+    "Bratislava"
+   ],
+   "answer": 0,
+   "explain": "Madrid ist die Hauptstadt von Spanien."
+  },
+  {
+   "id": "aeu03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Italien?",
+   "options": [
+    "Rom",
+    "Brüssel",
+    "Amsterdam",
+    "Bukarest"
+   ],
+   "answer": 0,
+   "explain": "Rom ist die Hauptstadt von Italien."
+  },
+  {
+   "id": "aeu04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Polen?",
+   "options": [
+    "Warschau",
+    "Rom",
+    "Sofia",
+    "Prag"
+   ],
+   "answer": 0,
+   "explain": "Warschau ist die Hauptstadt von Polen."
+  },
+  {
+   "id": "aeu05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Niederlande?",
+   "options": [
+    "Amsterdam",
+    "Madrid",
+    "Paris",
+    "Rom"
+   ],
+   "answer": 0,
+   "explain": "Amsterdam ist die Hauptstadt von Niederlande."
+  },
+  {
+   "id": "aeu06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Belgien?",
+   "options": [
+    "Brüssel",
+    "Bern",
+    "Kopenhagen",
+    "Zagreb"
+   ],
+   "answer": 0,
+   "explain": "Brüssel ist die Hauptstadt von Belgien."
+  },
+  {
+   "id": "aeu07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Österreich?",
+   "options": [
+    "Wien",
+    "Bratislava",
+    "Paris",
+    "Bukarest"
+   ],
+   "answer": 0,
+   "explain": "Wien ist die Hauptstadt von Österreich."
+  },
+  {
+   "id": "aeu08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Schweiz?",
+   "options": [
+    "Bern",
+    "Wien",
+    "Bukarest",
+    "Prag"
+   ],
+   "answer": 0,
+   "explain": "Bern ist die Hauptstadt von Schweiz."
+  },
+  {
+   "id": "aeu09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Dänemark?",
+   "options": [
+    "Kopenhagen",
+    "Bern",
+    "Budapest",
+    "Sofia"
+   ],
+   "answer": 0,
+   "explain": "Kopenhagen ist die Hauptstadt von Dänemark."
+  },
+  {
+   "id": "aeu10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Schweden?",
+   "options": [
+    "Stockholm",
+    "Kopenhagen",
+    "Paris",
+    "Brüssel"
+   ],
+   "answer": 0,
+   "explain": "Stockholm ist die Hauptstadt von Schweden."
+  },
+  {
+   "id": "aeu11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Norwegen?",
+   "options": [
+    "Oslo",
+    "Prag",
+    "Helsinki",
+    "Kopenhagen"
+   ],
+   "answer": 0,
+   "explain": "Oslo ist die Hauptstadt von Norwegen."
+  },
+  {
+   "id": "aeu12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Finnland?",
+   "options": [
+    "Helsinki",
+    "Amsterdam",
+    "Wien",
+    "Oslo"
+   ],
+   "answer": 0,
+   "explain": "Helsinki ist die Hauptstadt von Finnland."
+  },
+  {
+   "id": "aeu13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Portugal?",
+   "options": [
+    "Lissabon",
+    "Warschau",
+    "Rom",
+    "Athen"
+   ],
+   "answer": 0,
+   "explain": "Lissabon ist die Hauptstadt von Portugal."
+  },
+  {
+   "id": "aeu14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Hauptstadt von Griechenland?",
+   "options": [
+    "Athen",
+    "Warschau",
+    "Helsinki",
+    "Bratislava"
+   ],
+   "answer": 0,
+   "explain": "Athen ist die Hauptstadt von Griechenland."
+  },
+  {
+   "id": "aeu15",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Hauptstädte zu.",
+   "pairs": [
+    [
+     "Tschechien",
+     "Prag"
+    ],
+    [
+     "Ungarn",
+     "Budapest"
+    ],
+    [
+     "Irland",
+     "Dublin"
+    ],
+    [
+     "Kroatien",
+     "Zagreb"
+    ]
+   ],
+   "explain": "Osteuropäische Hauptstädte werden oft verwechselt."
+  },
+  {
+   "id": "aeu16",
+   "lv": 3,
+   "type": "match",
+   "q": "Ordne die Hauptstädte zu.",
+   "pairs": [
+    [
+     "Rumänien",
+     "Bukarest"
+    ],
+    [
+     "Bulgarien",
+     "Sofia"
+    ],
+    [
+     "Slowakei",
+     "Bratislava"
+    ],
+    [
+     "Litauen",
+     "Vilnius"
+    ]
+   ],
+   "explain": "Rumänien, Bulgarien, Slowakei und Litauen sind seit 2004/2007 in der EU."
+  },
+  {
+   "id": "aeu17",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Land ist flächenmäßig das größte ganz in Europa gelegene Land?",
+   "options": [
+    "Ukraine",
+    "Frankreich",
+    "Deutschland",
+    "Spanien"
+   ],
+   "answer": 0,
+   "explain": "Russland ist größer, liegt aber nur teilweise in Europa."
+  },
+  {
+   "id": "aeu18",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher ist der längste Fluss Europas?",
+   "options": [
+    "die Wolga",
+    "die Donau",
+    "der Rhein",
+    "die Elbe"
+   ],
+   "answer": 0,
+   "explain": "Die Wolga fließt durch Russland ins Kaspische Meer, etwa 3.500 km."
+  },
+  {
+   "id": "aeu19",
+   "lv": 1,
+   "type": "mc",
+   "q": "An wie viele Länder grenzt Deutschland?",
+   "options": [
+    "9",
+    "5",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande."
+  },
+  {
+   "id": "aeu20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Welcher ist der höchste Berg der Alpen?",
+   "options": [
+    "Mont Blanc",
+    "Zugspitze",
+    "Matterhorn",
+    "Großglockner"
+   ],
+   "answer": 0,
+   "explain": "Er ist etwa 4.800 m hoch und liegt an der Grenze von Frankreich und Italien."
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "topic": "aw-redewendungen",
+ "tasks": [
+  {
+   "id": "are01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „Tomaten auf den Augen haben“?",
+   "options": [
+    "etwas Offensichtliches nicht sehen",
+    "jemandem die Wahrheit sagen",
+    "genau das Richtige sagen",
+    "glimpflich davonkommen"
+   ],
+   "answer": 0,
+   "explain": "„Tomaten auf den Augen haben“ heißt: etwas Offensichtliches nicht sehen."
+  },
+  {
+   "id": "are02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „jemandem einen Bären aufbinden“?",
+   "options": [
+    "jemandem eine Lüge erzählen",
+    "jemandem die Wahrheit sagen",
+    "jemandem Glück wünschen",
+    "genug von etwas haben"
+   ],
+   "answer": 0,
+   "explain": "„jemandem einen Bären aufbinden“ heißt: jemandem eine Lüge erzählen."
+  },
+  {
+   "id": "are03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „die Katze im Sack kaufen“?",
+   "options": [
+    "etwas ungeprüft kaufen",
+    "sterben",
+    "sich ungeschickt und peinlich verhalten",
+    "sehr überrascht sein"
+   ],
+   "answer": 0,
+   "explain": "„die Katze im Sack kaufen“ heißt: etwas ungeprüft kaufen."
+  },
+  {
+   "id": "are04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „ins Fettnäpfchen treten“?",
+   "options": [
+    "sich ungeschickt und peinlich verhalten",
+    "genau das Richtige sagen",
+    "Glück haben",
+    "etwas ungeprüft kaufen"
+   ],
+   "answer": 0,
+   "explain": "„ins Fettnäpfchen treten“ heißt: sich ungeschickt und peinlich verhalten."
+  },
+  {
+   "id": "are05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „auf dem Holzweg sein“?",
+   "options": [
+    "sich irren",
+    "vorschnell aufgeben",
+    "etwas überall herumerzählen",
+    "etwas aufschieben"
+   ],
+   "answer": 0,
+   "explain": "„auf dem Holzweg sein“ heißt: sich irren."
+  },
+  {
+   "id": "are06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „etwas auf die lange Bank schieben“?",
+   "options": [
+    "etwas aufschieben",
+    "Glück haben",
+    "genug von etwas haben",
+    "sich sehr anstrengen"
+   ],
+   "answer": 0,
+   "explain": "„etwas auf die lange Bank schieben“ heißt: etwas aufschieben."
+  },
+  {
+   "id": "are07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „den Nagel auf den Kopf treffen“?",
+   "options": [
+    "genau das Richtige sagen",
+    "jemandem eine Lüge erzählen",
+    "Glück haben",
+    "sich sehr anstrengen"
+   ],
+   "answer": 0,
+   "explain": "„den Nagel auf den Kopf treffen“ heißt: genau das Richtige sagen."
+  },
+  {
+   "id": "are08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bedeutet „jemandem die Daumen drücken“?",
+   "options": [
+    "jemandem Glück wünschen",
+    "jemandem eine Lüge erzählen",
+    "genug von etwas haben",
+    "genau das Richtige sagen"
+   ],
+   "answer": 0,
+   "explain": "„jemandem die Daumen drücken“ heißt: jemandem Glück wünschen."
+  },
+  {
+   "id": "are09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Schwein haben“?",
+   "options": [
+    "Glück haben",
+    "sterben",
+    "etwas ungeprüft kaufen",
+    "sich ungeschickt und peinlich verhalten"
+   ],
+   "answer": 0,
+   "explain": "„Schwein haben“ heißt: Glück haben."
+  },
+  {
+   "id": "are10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „ins Gras beißen“?",
+   "options": [
+    "sterben",
+    "genug von etwas haben",
+    "genau das Richtige sagen",
+    "auf jemanden hereinfallen"
+   ],
+   "answer": 0,
+   "explain": "„ins Gras beißen“ heißt: sterben."
+  },
+  {
+   "id": "are11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „aus allen Wolken fallen“?",
+   "options": [
+    "sehr überrascht sein",
+    "glimpflich davonkommen",
+    "etwas überall herumerzählen",
+    "vorschnell aufgeben"
+   ],
+   "answer": 0,
+   "explain": "„aus allen Wolken fallen“ heißt: sehr überrascht sein."
+  },
+  {
+   "id": "are12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „die Nase voll haben“?",
+   "options": [
+    "genug von etwas haben",
+    "vorschnell aufgeben",
+    "sich irren",
+    "glimpflich davonkommen"
+   ],
+   "answer": 0,
+   "explain": "„die Nase voll haben“ heißt: genug von etwas haben."
+  },
+  {
+   "id": "are13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „jemandem reinen Wein einschenken“?",
+   "options": [
+    "jemandem die Wahrheit sagen",
+    "sich irren",
+    "jemandem Glück wünschen",
+    "genug von etwas haben"
+   ],
+   "answer": 0,
+   "explain": "„jemandem reinen Wein einschenken“ heißt: jemandem die Wahrheit sagen."
+  },
+  {
+   "id": "are14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „etwas an die große Glocke hängen“?",
+   "options": [
+    "etwas überall herumerzählen",
+    "Glück haben",
+    "sich sehr anstrengen",
+    "vorschnell aufgeben"
+   ],
+   "answer": 0,
+   "explain": "„etwas an die große Glocke hängen“ heißt: etwas überall herumerzählen."
+  },
+  {
+   "id": "are15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „sich ins Zeug legen“?",
+   "options": [
+    "sich sehr anstrengen",
+    "jemandem die Wahrheit sagen",
+    "genug von etwas haben",
+    "sich ungeschickt und peinlich verhalten"
+   ],
+   "answer": 0,
+   "explain": "„sich ins Zeug legen“ heißt: sich sehr anstrengen."
+  },
+  {
+   "id": "are16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „die Flinte ins Korn werfen“?",
+   "options": [
+    "vorschnell aufgeben",
+    "sich irren",
+    "glimpflich davonkommen",
+    "jemandem eine Lüge erzählen"
+   ],
+   "answer": 0,
+   "explain": "„die Flinte ins Korn werfen“ heißt: vorschnell aufgeben."
+  },
+  {
+   "id": "are17",
+   "lv": 3,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "mit einem blauen Auge davonkommen",
+     "glimpflich davonkommen"
+    ],
+    [
+     "jemandem auf den Leim gehen",
+     "auf jemanden hereinfallen"
+    ],
+    [
+     "Haare auf den Zähnen haben",
+     "schlagfertig und streitlustig sein"
+    ],
+    [
+     "etwas aus dem Ärmel schütteln",
+     "etwas mühelos können"
+    ]
+   ],
+   "explain": "Redewendungen machen Texte lebendig, in sachlichen Texten aber sparsam einsetzen."
+  },
+  {
+   "id": "are18",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Redewendung passt? Leon gibt nach dem ersten Fehler sofort auf. Er …",
+   "options": [
+    "wirft die Flinte ins Korn",
+    "hat Schwein",
+    "trifft den Nagel auf den Kopf",
+    "fällt aus allen Wolken"
+   ],
+   "answer": 0,
+   "explain": "„Die Flinte ins Korn werfen“ = vorschnell aufgeben."
+  },
+  {
+   "id": "are19",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Sprichwort?",
+   "options": [
+    "ein fester Satz mit einer Lebensweisheit, z. B. „Übung macht den Meister“",
+    "ein einzelnes Fremdwort",
+    "ein Zungenbrecher",
+    "ein Gedicht"
+   ],
+   "answer": 0,
+   "explain": "Redewendungen sind dagegen feste Wortgruppen ohne eigene Lehre."
+  },
+  {
+   "id": "are20",
+   "lv": 2,
+   "type": "tf",
+   "q": "„Einen Kater haben“ bedeutet, ein Haustier zu besitzen.",
+   "answer": false,
+   "reasons": [
+    "Es bedeutet, sich nach zu viel Alkohol schlecht zu fühlen.",
+    "Es bedeutet, sich über eine Katze zu freuen.",
+    "Es bedeutet, schlecht zu sehen."
+   ],
+   "reason": 0,
+   "explain": "Wörtlich und übertragen unterscheiden: typisch für Leseverstehen."
+  }
+ ]
+}

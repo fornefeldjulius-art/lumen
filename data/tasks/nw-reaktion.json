@@ -1,0 +1,284 @@
+{
+ "topic": "nw-reaktion",
+ "tasks": [
+  {
+   "id": "ncr01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Woran erkennt man eine chemische Reaktion?",
+   "options": [
+    "Es entstehen neue Stoffe mit neuen Eigenschaften.",
+    "Ein Stoff wird nur zerkleinert.",
+    "Eis schmilzt.",
+    "Zucker löst sich in Wasser."
+   ],
+   "answer": 0,
+   "explain": "Schmelzen und Lösen sind physikalische Vorgänge, der Stoff bleibt derselbe."
+  },
+  {
+   "id": "ncr02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist eine Verbrennung chemisch gesehen?",
+   "options": [
+    "eine Reaktion mit Sauerstoff",
+    "eine Reaktion mit Stickstoff",
+    "ein Schmelzvorgang",
+    "eine Verdunstung"
+   ],
+   "answer": 0,
+   "explain": "Dabei wird Energie als Wärme und Licht frei."
+  },
+  {
+   "id": "ncr03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was braucht ein Feuer? (Verbrennungsdreieck)",
+   "options": [
+    "Brennstoff, Sauerstoff und Zündtemperatur",
+    "nur Holz",
+    "Wasser und Wind",
+    "Sauerstoff und Wasser"
+   ],
+   "answer": 0,
+   "explain": "Fehlt eins davon, erlischt das Feuer. Darauf beruhen alle Löschmethoden."
+  },
+  {
+   "id": "ncr04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was gilt nach dem Gesetz von der Erhaltung der Masse?",
+   "options": [
+    "Bei einer Reaktion geht keine Masse verloren.",
+    "Masse verschwindet beim Verbrennen.",
+    "Masse verdoppelt sich.",
+    "Nur Gase haben Masse."
+   ],
+   "answer": 0,
+   "explain": "Verbrennt Holz, entstehen unsichtbare Gase. Zusammen wiegen alle Produkte so viel wie die Ausgangsstoffe."
+  },
+  {
+   "id": "ncr05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Reinstoff?",
+   "options": [
+    "ein Stoff aus nur einer Teilchenart",
+    "ein Gemisch aus Wasser und Salz",
+    "jede Flüssigkeit",
+    "Luft"
+   ],
+   "answer": 0,
+   "explain": "Beispiele: destilliertes Wasser, Eisen, Zucker."
+  },
+  {
+   "id": "ncr06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie trennt man Salz aus Salzwasser?",
+   "options": [
+    "durch Eindampfen",
+    "durch Sieben",
+    "durch Filtrieren",
+    "durch Magnet"
+   ],
+   "answer": 0,
+   "explain": "Das Wasser verdampft, das Salz bleibt zurück."
+  },
+  {
+   "id": "ncr07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie trennt man Sand und Wasser?",
+   "options": [
+    "durch Filtrieren",
+    "durch Eindampfen allein",
+    "durch Magnet",
+    "gar nicht"
+   ],
+   "answer": 0,
+   "explain": "Der Sand bleibt im Filter."
+  },
+  {
+   "id": "ncr08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Katalysator?",
+   "options": [
+    "ein Stoff, der eine Reaktion beschleunigt und selbst nicht verbraucht wird",
+    "ein Endprodukt",
+    "ein Brennstoff",
+    "ein Gift"
+   ],
+   "answer": 0,
+   "explain": "Im Auto wandelt der Katalysator Schadstoffe in weniger schädliche Gase um."
+  },
+  {
+   "id": "ncr09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Oxidation im einfachen Sinn?",
+   "options": [
+    "eine Reaktion eines Stoffes mit Sauerstoff",
+    "eine Reaktion mit Wasser",
+    "eine Abkühlung",
+    "ein Schmelzen"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: Eisen rostet, Kohle verbrennt."
+  },
+  {
+   "id": "ncr10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Redoxreaktion?",
+   "options": [
+    "Elektronen werden von einem Stoff auf einen anderen übertragen.",
+    "Nur Wärme wird übertragen.",
+    "Zwei Stoffe mischen sich.",
+    "Ein Stoff schmilzt."
+   ],
+   "answer": 0,
+   "explain": "Oxidation = Elektronenabgabe, Reduktion = Elektronenaufnahme."
+  },
+  {
+   "id": "ncr11",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was entsteht beim Rosten von Eisen?",
+   "options": [
+    "Eisenoxid",
+    "Kupfer",
+    "Wasser",
+    "Salz"
+   ],
+   "answer": 0,
+   "explain": "Eisen reagiert mit Sauerstoff und Feuchtigkeit."
+  },
+  {
+   "id": "ncr12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „exotherm“?",
+   "options": [
+    "Die Reaktion gibt Energie ab.",
+    "Die Reaktion braucht ständig Energie.",
+    "Die Reaktion ist giftig.",
+    "Die Reaktion läuft draußen ab."
+   ],
+   "answer": 0,
+   "explain": "Endotherm: Die Reaktion nimmt Energie auf."
+  },
+  {
+   "id": "ncr13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie heißt die Reaktionsgleichung für die Bildung von Wasser richtig ausgeglichen?",
+   "options": [
+    "2 H₂ + O₂ → 2 H₂O",
+    "H₂ + O₂ → H₂O",
+    "H + O → HO",
+    "2 H + O₂ → H₂O₂"
+   ],
+   "answer": 0,
+   "explain": "Links und rechts müssen gleich viele Atome jeder Sorte stehen: 4 H und 2 O."
+  },
+  {
+   "id": "ncr14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Gas weist man mit Kalkwasser nach?",
+   "options": [
+    "Kohlenstoffdioxid",
+    "Sauerstoff",
+    "Wasserstoff",
+    "Stickstoff"
+   ],
+   "answer": 0,
+   "explain": "Kalkwasser wird trüb. Sauerstoff weist man mit der Glimmspanprobe nach."
+  },
+  {
+   "id": "ncr15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welches Gas zeigt die Knallgasprobe?",
+   "options": [
+    "Wasserstoff",
+    "Sauerstoff",
+    "Kohlenstoffdioxid",
+    "Helium"
+   ],
+   "answer": 0,
+   "explain": "Ein Gemisch aus Wasserstoff und Luft verbrennt mit einem Knall."
+  },
+  {
+   "id": "ncr16",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Trennverfahren zu.",
+   "pairs": [
+    [
+     "Sand und Wasser",
+     "Filtrieren"
+    ],
+    [
+     "Salz und Wasser",
+     "Eindampfen"
+    ],
+    [
+     "Eisen und Sand",
+     "Magnet"
+    ],
+    [
+     "Alkohol und Wasser",
+     "Destillieren"
+    ]
+   ],
+   "explain": "Man nutzt immer eine Eigenschaft, in der sich die Stoffe unterscheiden."
+  },
+  {
+   "id": "ncr17",
+   "lv": 1,
+   "type": "tf",
+   "q": "Wenn sich Zucker in Tee auflöst, ist das eine chemische Reaktion.",
+   "answer": false,
+   "reasons": [
+    "Der Zucker bleibt Zucker, er verteilt sich nur.",
+    "Es entsteht ein neuer Stoff.",
+    "Tee reagiert immer."
+   ],
+   "reason": 0,
+   "explain": "Lösen ist ein physikalischer Vorgang. Beim Eindampfen bekommt man den Zucker zurück."
+  },
+  {
+   "id": "ncr18",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Aggregatzustände von Wasser beim Erwärmen in die richtige Reihenfolge.",
+   "items": [
+    "Eis (fest)",
+    "Wasser (flüssig)",
+    "Wasserdampf (gasförmig)"
+   ],
+   "explain": "Schmelzen bei 0 °C, Sieden bei 100 °C (bei normalem Luftdruck)."
+  },
+  {
+   "id": "ncr19",
+   "lv": 2,
+   "type": "number",
+   "q": "Bei welcher Temperatur siedet Wasser auf Meereshöhe?",
+   "answer": 100,
+   "explain": "100 °C bei normalem Luftdruck. Auf hohen Bergen siedet es früher.",
+   "unit": "°C"
+  },
+  {
+   "id": "ncr20",
+   "lv": 1,
+   "type": "number",
+   "q": "Bei welcher Temperatur gefriert Wasser?",
+   "answer": 0,
+   "explain": "0 °C.",
+   "unit": "°C"
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "topic": "aw-medien",
+ "tasks": [
+  {
+   "id": "ame01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Woran erkennst du eine seriöse Nachrichtenquelle eher?",
+   "options": [
+    "an Impressum, Quellenangaben und mehreren Berichten anderer Medien",
+    "an vielen Ausrufezeichen",
+    "an reißerischen Überschriften",
+    "daran, dass sie nur auf Social Media steht"
+   ],
+   "answer": 0,
+   "explain": "Immer mehrere Quellen vergleichen."
+  },
+  {
+   "id": "ame02",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Deepfake?",
+   "options": [
+    "ein mit KI gefälschtes Video, Bild oder Audio",
+    "ein tiefes Schwimmbecken",
+    "ein seriöser Bericht",
+    "ein Computervirus"
+   ],
+   "answer": 0,
+   "explain": "Achte auf unnatürliche Bewegungen, Licht und Quelle."
+  },
+  {
+   "id": "ame03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Clickbait?",
+   "options": [
+    "Überschriften, die zum Klicken verleiten, aber wenig halten",
+    "eine Angelmethode",
+    "ein Passwort",
+    "eine Suchmaschine"
+   ],
+   "answer": 0,
+   "explain": "Typisch: „Du wirst nicht glauben, was dann passierte …“"
+  },
+  {
+   "id": "ame04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein sicheres Passwort?",
+   "options": [
+    "lang, mit verschiedenen Zeichen und für jeden Dienst anders",
+    "der eigene Vorname",
+    "123456",
+    "das Geburtsdatum"
+   ],
+   "answer": 0,
+   "explain": "Ein Passwortmanager hilft beim Merken."
+  },
+  {
+   "id": "ame05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet Zwei-Faktor-Authentifizierung?",
+   "options": [
+    "Anmeldung mit Passwort plus zweitem Nachweis, z. B. Code aufs Handy",
+    "zwei Passwörter für zwei Konten",
+    "Anmeldung mit zwei Personen",
+    "ein doppelt langes Passwort"
+   ],
+   "answer": 0,
+   "explain": "So ist ein Konto auch bei gestohlenem Passwort geschützt."
+  },
+  {
+   "id": "ame06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Algorithmus in sozialen Netzwerken?",
+   "options": [
+    "ein Programm, das entscheidet, welche Inhalte du siehst",
+    "ein Mensch, der Posts liest",
+    "ein Werbebanner",
+    "eine Datenschutzregel"
+   ],
+   "answer": 0,
+   "explain": "Er zeigt bevorzugt, was dich lange festhält."
+  },
+  {
+   "id": "ame07",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Filterblase?",
+   "options": [
+    "Man sieht vor allem Inhalte, die die eigene Meinung bestätigen.",
+    "ein Wasserfilter",
+    "ein Spam-Ordner",
+    "ein privates Konto"
+   ],
+   "answer": 0,
+   "explain": "Bewusst andere Quellen lesen hilft dagegen."
+  },
+  {
+   "id": "ame08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was solltest du vor dem Posten eines Fotos von Freunden tun?",
+   "options": [
+    "sie um Erlaubnis fragen",
+    "nichts",
+    "es heimlich posten",
+    "es nur nachts posten"
+   ],
+   "answer": 0,
+   "explain": "Jeder hat ein Recht am eigenen Bild."
+  },
+  {
+   "id": "ame09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Cybergrooming?",
+   "options": [
+    "Erwachsene erschleichen sich online das Vertrauen von Kindern mit bösen Absichten",
+    "ein Online-Kurs",
+    "ein Haarschnitt-Tutorial",
+    "ein Computerspiel"
+   ],
+   "answer": 0,
+   "explain": "Bei komischen Nachrichten: nicht antworten, Screenshot, Erwachsenen Bescheid sagen."
+  },
+  {
+   "id": "ame10",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Faktencheck?",
+   "options": [
+    "die Überprüfung einer Behauptung anhand verlässlicher Quellen",
+    "ein Spiel",
+    "eine Werbung",
+    "ein Like"
+   ],
+   "answer": 0,
+   "explain": "Es gibt spezialisierte Faktencheck-Redaktionen."
+  },
+  {
+   "id": "ame11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was bedeutet „Cookies akzeptieren“ auf Webseiten?",
+   "options": [
+    "Die Seite darf Daten über dein Surfen speichern.",
+    "Du bekommst echte Kekse.",
+    "Die Seite wird schneller.",
+    "Du kaufst etwas."
+   ],
+   "answer": 0,
+   "explain": "Nur notwendige Cookies zu erlauben schützt deine Daten."
+  },
+  {
+   "id": "ame12",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist Cybermobbing?",
+   "options": [
+    "Beleidigen, Bloßstellen oder Bedrohen über digitale Medien",
+    "ein Computerspiel",
+    "eine Werbeform",
+    "ein sicheres Passwort"
+   ],
+   "answer": 0,
+   "explain": "Hilfe gibt es z. B. bei der Nummer gegen Kummer (116 111)."
+  },
+  {
+   "id": "ame13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was zeigt eine Rückwärts-Bildersuche?",
+   "options": [
+    "wo ein Bild schon früher im Netz auftauchte",
+    "wie man ein Bild malt",
+    "wer das Handy besitzt",
+    "wie groß die Datei ist"
+   ],
+   "answer": 0,
+   "explain": "So erkennt man alte Bilder, die in neuem Zusammenhang verbreitet werden."
+  },
+  {
+   "id": "ame14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Phishing?",
+   "options": [
+    "Betrüger versuchen, mit gefälschten Nachrichten an Passwörter oder Daten zu kommen",
+    "ein Angelurlaub",
+    "ein Virenscanner",
+    "ein Datenschutzgesetz"
+   ],
+   "answer": 0,
+   "explain": "Nie auf Links in verdächtigen Nachrichten klicken."
+  },
+  {
+   "id": "ame15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie lange bleibt etwas, das man im Internet veröffentlicht, im Zweifel auffindbar?",
+   "options": [
+    "unter Umständen für immer",
+    "genau einen Tag",
+    "nur bis zum Löschen",
+    "eine Woche"
+   ],
+   "answer": 0,
+   "explain": "Screenshots und Kopien lassen sich nicht zurückholen."
+  },
+  {
+   "id": "ame16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „Medienkompetenz“?",
+   "options": [
+    "Medien verstehen, kritisch prüfen und verantwortungsvoll nutzen",
+    "viele Apps installieren",
+    "nur Bücher lesen",
+    "keine Medien benutzen"
+   ],
+   "answer": 0,
+   "explain": "Gehört heute zur Allgemeinbildung."
+  },
+  {
+   "id": "ame17",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Clickbait",
+     "reißerische Überschrift"
+    ],
+    [
+     "Deepfake",
+     "gefälschtes Video"
+    ],
+    [
+     "Phishing",
+     "Datendiebstahl per Nachricht"
+    ],
+    [
+     "Filterblase",
+     "nur die eigene Meinung sehen"
+    ]
+   ],
+   "explain": "Wichtige Begriffe der digitalen Welt."
+  },
+  {
+   "id": "ame18",
+   "lv": 1,
+   "type": "tf",
+   "q": "Was viele Menschen teilen, ist automatisch wahr.",
+   "answer": false,
+   "reasons": [
+    "Auch Falschmeldungen verbreiten sich schnell, oft schneller als die Wahrheit.",
+    "Viele Shares sind ein Beweis.",
+    "Im Internet steht nur Wahres."
+   ],
+   "reason": 0,
+   "explain": "Erst prüfen, dann teilen."
+  },
+  {
+   "id": "ame19",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne die Schritte beim Prüfen einer Nachricht.",
+   "items": [
+    "Quelle ansehen",
+    "Datum prüfen",
+    "mit anderen Medien vergleichen",
+    "erst dann teilen"
+   ],
+   "explain": "Eine Minute Prüfen kann viel Ärger sparen."
+  },
+  {
+   "id": "ame20",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was tust du, wenn dich jemand online bedrängt?",
+   "options": [
+    "nicht antworten, Screenshots machen, blockieren und einer Vertrauensperson Bescheid sagen",
+    "zurückbeleidigen",
+    "das Handy wegwerfen",
+    "die Daten herausgeben"
+   ],
+   "answer": 0,
+   "explain": "Melden ist kein Petzen, sondern Schutz."
+  }
+ ]
+}

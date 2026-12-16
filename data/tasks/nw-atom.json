@@ -1,0 +1,283 @@
+{
+ "topic": "nw-atom",
+ "tasks": [
+  {
+   "id": "nca01",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne die Symbole den Elementen zu.",
+   "pairs": [
+    [
+     "H",
+     "Wasserstoff"
+    ],
+    [
+     "He",
+     "Helium"
+    ],
+    [
+     "C",
+     "Kohlenstoff"
+    ],
+    [
+     "N",
+     "Stickstoff"
+    ]
+   ],
+   "explain": "Viele Symbole kommen aus dem Lateinischen."
+  },
+  {
+   "id": "nca02",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Symbole den Elementen zu.",
+   "pairs": [
+    [
+     "Fe",
+     "Eisen"
+    ],
+    [
+     "Cu",
+     "Kupfer"
+    ],
+    [
+     "Au",
+     "Gold"
+    ],
+    [
+     "Ag",
+     "Silber"
+    ]
+   ],
+   "explain": "Au von aurum (Gold), Ag von argentum (Silber), Fe von ferrum (Eisen), Cu von cuprum (Kupfer)."
+  },
+  {
+   "id": "nca03",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Ordnungszahl hat Kohlenstoff (C)?",
+   "answer": 6,
+   "explain": "Kohlenstoff steht an Stelle 6 im Periodensystem, hat also 6 Protonen."
+  },
+  {
+   "id": "nca04",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Ordnungszahl hat Sauerstoff (O)?",
+   "answer": 8,
+   "explain": "Sauerstoff steht an Stelle 8 im Periodensystem, hat also 8 Protonen."
+  },
+  {
+   "id": "nca05",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Ordnungszahl hat Natrium (Na)?",
+   "answer": 11,
+   "explain": "Natrium steht an Stelle 11 im Periodensystem, hat also 11 Protonen."
+  },
+  {
+   "id": "nca06",
+   "lv": 2,
+   "type": "number",
+   "q": "Welche Ordnungszahl hat Chlor (Cl)?",
+   "answer": 17,
+   "explain": "Chlor steht an Stelle 17 im Periodensystem, hat also 17 Protonen."
+  },
+  {
+   "id": "nca07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Woraus besteht ein Atomkern?",
+   "options": [
+    "aus Protonen und Neutronen",
+    "aus Elektronen",
+    "nur aus Neutronen",
+    "aus Molekülen"
+   ],
+   "answer": 0,
+   "explain": "Die Elektronen befinden sich in der Hülle um den Kern."
+  },
+  {
+   "id": "nca08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welche Ladung hat ein Elektron?",
+   "options": [
+    "negativ",
+    "positiv",
+    "neutral",
+    "wechselnd"
+   ],
+   "answer": 0,
+   "explain": "Protonen sind positiv, Neutronen ungeladen."
+  },
+  {
+   "id": "nca09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was gibt die Ordnungszahl an?",
+   "options": [
+    "die Anzahl der Protonen",
+    "die Anzahl der Neutronen",
+    "die Masse in Gramm",
+    "die Zahl der Moleküle"
+   ],
+   "answer": 0,
+   "explain": "In einem neutralen Atom ist die Zahl der Elektronen gleich der Protonenzahl."
+  },
+  {
+   "id": "nca10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was haben die Elemente einer Hauptgruppe gemeinsam?",
+   "options": [
+    "die gleiche Anzahl Außenelektronen",
+    "die gleiche Masse",
+    "den gleichen Schmelzpunkt",
+    "die gleiche Farbe"
+   ],
+   "answer": 0,
+   "explain": "Darum reagieren sie ähnlich, zum Beispiel die Alkalimetalle."
+  },
+  {
+   "id": "nca11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Elemente nennt man Edelgase?",
+   "options": [
+    "Helium, Neon, Argon …",
+    "Gold, Silber, Platin",
+    "Natrium, Kalium",
+    "Sauerstoff, Stickstoff"
+   ],
+   "answer": 0,
+   "explain": "Edelgase haben eine volle Außenschale und reagieren kaum."
+  },
+  {
+   "id": "nca12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wie viele Außenelektronen hat Sauerstoff?",
+   "options": [
+    "6",
+    "2",
+    "8",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Sauerstoff steht in der VI. Hauptgruppe. Für die Edelgaskonfiguration fehlen ihm 2."
+  },
+  {
+   "id": "nca13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Ion?",
+   "options": [
+    "ein geladenes Teilchen mit zu vielen oder zu wenigen Elektronen",
+    "ein neutrales Atom",
+    "ein Molekül aus zwei Atomen",
+    "ein Neutron"
+   ],
+   "answer": 0,
+   "explain": "Na⁺ hat ein Elektron abgegeben, Cl⁻ eins aufgenommen."
+  },
+  {
+   "id": "nca14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Molekül?",
+   "options": [
+    "ein Teilchen aus mehreren verbundenen Atomen",
+    "ein einzelnes Proton",
+    "ein Element",
+    "ein Gemisch"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: H₂O besteht aus zwei Wasserstoff- und einem Sauerstoffatom."
+  },
+  {
+   "id": "nca15",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wofür steht die Formel H₂O?",
+   "options": [
+    "Wasser",
+    "Wasserstoff",
+    "Sauerstoff",
+    "Salz"
+   ],
+   "answer": 0,
+   "explain": "Zwei H-Atome und ein O-Atom."
+  },
+  {
+   "id": "nca16",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wofür steht CO₂?",
+   "options": [
+    "Kohlenstoffdioxid",
+    "Kohlenmonoxid",
+    "Kalk",
+    "Sauerstoff"
+   ],
+   "answer": 0,
+   "explain": "Ein C-Atom und zwei O-Atome."
+  },
+  {
+   "id": "nca17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was sind Isotope?",
+   "options": [
+    "Atome eines Elements mit unterschiedlich vielen Neutronen",
+    "Atome mit unterschiedlich vielen Protonen",
+    "Moleküle aus zwei Elementen",
+    "geladene Atome"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: C-12 und C-14. C-14 nutzt man zur Altersbestimmung."
+  },
+  {
+   "id": "nca18",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Elementgruppe reagiert heftig mit Wasser?",
+   "options": [
+    "Alkalimetalle wie Natrium",
+    "Edelgase",
+    "Halogene wie Neon",
+    "Edelmetalle"
+   ],
+   "answer": 0,
+   "explain": "Alkalimetalle stehen in der I. Hauptgruppe."
+  },
+  {
+   "id": "nca19",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer ordnete 1869 die Elemente in einem Periodensystem?",
+   "options": [
+    "Dmitri Mendelejew (und Lothar Meyer)",
+    "Albert Einstein",
+    "Marie Curie",
+    "Isaac Newton"
+   ],
+   "answer": 0,
+   "explain": "Mendelejew ließ sogar Lücken für noch unbekannte Elemente."
+  },
+  {
+   "id": "nca20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist das Symbol für Kalium?",
+   "options": [
+    "K",
+    "Ka",
+    "C",
+    "Kl"
+   ],
+   "answer": 0,
+   "explain": "K kommt vom lateinisch-arabischen „kalium“."
+  }
+ ]
+}

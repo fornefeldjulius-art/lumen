@@ -1,0 +1,270 @@
+{
+ "topic": "wi-geld",
+ "tasks": [
+  {
+   "id": "wge01",
+   "lv": 1,
+   "type": "number",
+   "q": "Du bekommst 25 € Taschengeld im Monat und gibst 18,50 € aus. Wie viel bleibt übrig?",
+   "answer": 6.5,
+   "explain": "25 € − 18,50 € = 6,50 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wge02",
+   "lv": 1,
+   "type": "number",
+   "q": "Du sparst jede Woche 4 €. Wie viel hast du nach 12 Wochen?",
+   "answer": 48,
+   "explain": "4 € · 12 = 48 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wge03",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Spiel kostet 59,99 €. Du hast 35 € und sparst 6 € pro Woche. Nach wie vielen Wochen kannst du es kaufen?",
+   "answer": 5,
+   "explain": "Es fehlen 24,99 €. 24,99 : 6 ≈ 4,2, also nach 5 Wochen.",
+   "unit": "Wochen"
+  },
+  {
+   "id": "wge04",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Handyvertrag kostet 12,99 € im Monat. Was kostet er in 24 Monaten?",
+   "answer": 311.76,
+   "explain": "12,99 € · 24 = 311,76 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wge05",
+   "lv": 2,
+   "type": "number",
+   "q": "Eine Packung mit 6 Flaschen kostet 4,20 €. Was kostet eine Flasche?",
+   "answer": 0.7,
+   "explain": "4,20 € : 6 = 0,70 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wge06",
+   "lv": 3,
+   "type": "number",
+   "q": "Angebot A: 500 g für 2,40 €. Angebot B: 750 g für 3,30 €. Wie viel kostet 1 kg bei B?",
+   "answer": 4.4,
+   "explain": "3,30 € : 0,75 kg = 4,40 € pro kg (A: 4,80 €). B ist günstiger.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wge07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Haushaltsplan?",
+   "options": [
+    "eine Übersicht über Einnahmen und Ausgaben",
+    "eine Liste von Hausaufgaben",
+    "ein Putzplan",
+    "ein Bauplan"
+   ],
+   "answer": 0,
+   "explain": "So erkennt man, wofür das Geld ausgegeben wird."
+  },
+  {
+   "id": "wge08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was sind Fixkosten?",
+   "options": [
+    "Ausgaben, die jeden Monat gleich anfallen, z. B. Miete",
+    "Ausgaben für Geschenke",
+    "einmalige Ausgaben",
+    "Einnahmen"
+   ],
+   "answer": 0,
+   "explain": "Variable Kosten schwanken, z. B. Ausgaben für Freizeit."
+  },
+  {
+   "id": "wge09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was regelt der „Taschengeldparagraf“?",
+   "options": [
+    "Minderjährige dürfen Käufe mit ihrem Taschengeld selbst bezahlen und wirksam abschließen.",
+    "Eltern müssen 50 € zahlen.",
+    "Kinder dürfen nichts kaufen.",
+    "Taschengeld ist steuerpflichtig."
+   ],
+   "answer": 0,
+   "explain": "§ 110 BGB. Gilt für Dinge, die man mit eigenen Mitteln sofort bezahlt."
+  },
+  {
+   "id": "wge10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Ab welchem Alter ist man in Deutschland beschränkt geschäftsfähig?",
+   "options": [
+    "ab 7 Jahren",
+    "ab 3 Jahren",
+    "ab 14 Jahren",
+    "ab 18 Jahren"
+   ],
+   "answer": 0,
+   "explain": "Ab 18 ist man voll geschäftsfähig."
+  },
+  {
+   "id": "wge11",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Impulskauf?",
+   "options": [
+    "ein spontaner Kauf ohne Planung",
+    "ein Kauf im Internet",
+    "ein Kauf auf Raten",
+    "ein Kauf für andere"
+   ],
+   "answer": 0,
+   "explain": "Tipp: Eine Nacht drüber schlafen."
+  },
+  {
+   "id": "wge12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was bedeutet „Inflation“?",
+   "options": [
+    "Die Preise steigen allgemein, das Geld verliert an Kaufkraft.",
+    "Die Preise sinken.",
+    "Es gibt mehr Arbeitsplätze.",
+    "Die Zinsen sind null."
+   ],
+   "answer": 0,
+   "explain": "Bei 3 % Inflation kostet etwas für 100 € nach einem Jahr etwa 103 €."
+  },
+  {
+   "id": "wge13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wozu dient ein Girokonto?",
+   "options": [
+    "für den täglichen Zahlungsverkehr",
+    "nur zum Sparen",
+    "für Aktien",
+    "für Kredite allein"
+   ],
+   "answer": 0,
+   "explain": "Gehalt, Überweisungen, Kartenzahlung."
+  },
+  {
+   "id": "wge14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Dispokredit?",
+   "options": [
+    "ein teurer Überziehungskredit auf dem Girokonto",
+    "ein Sparbuch",
+    "ein Geschenk der Bank",
+    "eine Versicherung"
+   ],
+   "answer": 0,
+   "explain": "Dispozinsen sind oft sehr hoch, darum nur kurz nutzen."
+  },
+  {
+   "id": "wge15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist bei In-App-Käufen wichtig?",
+   "options": [
+    "genau prüfen, was sie wirklich kosten",
+    "immer sofort kaufen",
+    "Passwörter teilen",
+    "Bankdaten öffentlich posten"
+   ],
+   "answer": 0,
+   "explain": "Kleine Beträge summieren sich schnell."
+  },
+  {
+   "id": "wge16",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist eine Schuldenfalle?",
+   "options": [
+    "Man hat mehr Ausgaben und Raten als Einnahmen und kommt nicht mehr heraus.",
+    "ein Sparplan",
+    "eine Versicherung",
+    "ein Spiel"
+   ],
+   "answer": 0,
+   "explain": "Typische Ursachen: Handyverträge, Ratenkäufe, Dispo."
+  },
+  {
+   "id": "wge17",
+   "lv": 1,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Einnahme",
+     "Taschengeld"
+    ],
+    [
+     "Fixkosten",
+     "Handyvertrag"
+    ],
+    [
+     "variable Kosten",
+     "Kinobesuch"
+    ],
+    [
+     "Rücklage",
+     "Sparschwein"
+    ]
+   ],
+   "explain": "Grundbegriffe eines Haushaltsplans."
+  },
+  {
+   "id": "wge18",
+   "lv": 2,
+   "type": "tf",
+   "q": "Wenn man nur kleine Beträge ausgibt, kann man nicht in Schulden geraten.",
+   "answer": false,
+   "reasons": [
+    "Viele kleine Beträge und Abos summieren sich.",
+    "Kleine Beträge zählen nicht.",
+    "Schulden gibt es nur bei Erwachsenen."
+   ],
+   "reason": 0,
+   "explain": "Ein Haushaltsplan macht das sichtbar."
+  },
+  {
+   "id": "wge19",
+   "lv": 2,
+   "type": "order",
+   "q": "Bring die Schritte für einen größeren Kauf in eine sinnvolle Reihenfolge.",
+   "items": [
+    "Bedarf prüfen",
+    "Preise vergleichen",
+    "Budget prüfen",
+    "kaufen",
+    "Beleg aufheben"
+   ],
+   "explain": "So vermeidest du Fehlkäufe und kannst reklamieren."
+  },
+  {
+   "id": "wge20",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Vorteil von Bargeld für Jugendliche?",
+   "options": [
+    "Man sieht genau, wie viel man noch hat.",
+    "Es bringt Zinsen.",
+    "Es kann nicht verloren gehen.",
+    "Es ist immer sicherer als jede Karte."
+   ],
+   "answer": 0,
+   "explain": "Viele behalten mit Bargeld leichter den Überblick."
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "topic": "aw-weltall",
+ "tasks": [
+  {
+   "id": "awa01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Planet ist der Sonne am nächsten?",
+   "options": [
+    "Merkur",
+    "Venus",
+    "Erde",
+    "Mars"
+   ],
+   "answer": 0,
+   "explain": "Reihenfolge: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+  },
+  {
+   "id": "awa02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher ist der größte Planet unseres Sonnensystems?",
+   "options": [
+    "Jupiter",
+    "Saturn",
+    "Erde",
+    "Neptun"
+   ],
+   "answer": 0,
+   "explain": "In Jupiter würde die Erde über 1.000-mal hineinpassen."
+  },
+  {
+   "id": "awa03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Welcher Planet wird „Roter Planet“ genannt?",
+   "options": [
+    "Mars",
+    "Venus",
+    "Jupiter",
+    "Merkur"
+   ],
+   "answer": 0,
+   "explain": "Eisenoxid im Boden färbt ihn rötlich."
+  },
+  {
+   "id": "awa04",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie lange braucht die Erde für eine Runde um die Sonne?",
+   "options": [
+    "etwa 365 Tage",
+    "24 Stunden",
+    "30 Tage",
+    "10 Jahre"
+   ],
+   "answer": 0,
+   "explain": "Darum alle vier Jahre ein Schaltjahr mit 366 Tagen."
+  },
+  {
+   "id": "awa05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie lange braucht Sonnenlicht ungefähr bis zur Erde?",
+   "options": [
+    "etwa 8 Minuten",
+    "etwa 1 Sekunde",
+    "etwa 1 Stunde",
+    "etwa 1 Tag"
+   ],
+   "answer": 0,
+   "explain": "Die Sonne ist rund 150 Millionen Kilometer entfernt."
+  },
+  {
+   "id": "awa06",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Lichtjahr?",
+   "options": [
+    "die Strecke, die Licht in einem Jahr zurücklegt",
+    "eine Zeitangabe",
+    "das Alter eines Sterns",
+    "ein sehr heller Tag"
+   ],
+   "answer": 0,
+   "explain": "Etwa 9,5 Billionen Kilometer."
+  },
+  {
+   "id": "awa07",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wer betrat 1969 als erster Mensch den Mond?",
+   "options": [
+    "Neil Armstrong",
+    "Juri Gagarin",
+    "Buzz Aldrin als Erster",
+    "Alexander Gerst"
+   ],
+   "answer": 0,
+   "explain": "Mit der Mission Apollo 11."
+  },
+  {
+   "id": "awa08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wer war der erste Mensch im Weltall?",
+   "options": [
+    "Juri Gagarin",
+    "Neil Armstrong",
+    "Sigmund Jähn",
+    "Valentina Tereschkowa"
+   ],
+   "answer": 0,
+   "explain": "1961, für die Sowjetunion."
+  },
+  {
+   "id": "awa09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum gibt es Mondphasen?",
+   "options": [
+    "Wir sehen je nach Stellung unterschiedlich viel vom beleuchteten Teil des Mondes.",
+    "Die Erde wirft einen Schatten auf den Mond.",
+    "Der Mond leuchtet unterschiedlich stark.",
+    "Wolken verdecken ihn."
+   ],
+   "answer": 0,
+   "explain": "Der Erdschatten erklärt nur Mondfinsternisse."
+  },
+  {
+   "id": "awa10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie heißt unsere Galaxie?",
+   "options": [
+    "Milchstraße",
+    "Andromeda",
+    "Orion",
+    "Polarstern"
+   ],
+   "answer": 0,
+   "explain": "Sie enthält Hunderte Milliarden Sterne."
+  },
+  {
+   "id": "awa11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist ein Schwarzes Loch?",
+   "options": [
+    "ein Bereich, aus dem wegen extremer Schwerkraft nicht einmal Licht entkommt",
+    "ein dunkler Planet",
+    "ein Loch in der Erde",
+    "ein Stern ohne Licht, der kalt ist"
+   ],
+   "answer": 0,
+   "explain": "2019 gelang das erste Foto eines Schwarzen Lochs."
+  },
+  {
+   "id": "awa12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist die Sonne?",
+   "options": [
+    "ein Stern",
+    "ein Planet",
+    "ein Mond",
+    "ein Komet"
+   ],
+   "answer": 0,
+   "explain": "Sie ist der Stern, der unserem Sonnensystem am nächsten ist."
+  },
+  {
+   "id": "awa13",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist die ISS?",
+   "options": [
+    "die Internationale Raumstation",
+    "ein Satellit für Fernsehen",
+    "eine Rakete",
+    "ein Teleskop"
+   ],
+   "answer": 0,
+   "explain": "Sie umkreist die Erde in etwa 400 km Höhe, einmal in rund 90 Minuten."
+  },
+  {
+   "id": "awa14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Wie viele Planeten hat unser Sonnensystem?",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "Pluto gilt seit 2006 als Zwergplanet."
+  },
+  {
+   "id": "awa15",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was verursacht Ebbe und Flut?",
+   "options": [
+    "vor allem die Anziehungskraft des Mondes",
+    "der Wind",
+    "die Erdrotation allein",
+    "die Sonne allein"
+   ],
+   "answer": 0,
+   "explain": "Die Sonne verstärkt den Effekt bei Springflut."
+  },
+  {
+   "id": "awa16",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welcher deutsche Astronaut war zweimal auf der ISS?",
+   "options": [
+    "Alexander Gerst",
+    "Neil Armstrong",
+    "Juri Gagarin",
+    "Albert Einstein"
+   ],
+   "answer": 0,
+   "explain": "Er war 2018 Kommandant der ISS."
+  },
+  {
+   "id": "awa17",
+   "lv": 1,
+   "type": "order",
+   "q": "Ordne die Planeten nach ihrem Abstand zur Sonne.",
+   "items": [
+    "Merkur",
+    "Venus",
+    "Erde",
+    "Mars",
+    "Jupiter"
+   ],
+   "explain": "Merkspruch: „Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel.“"
+  },
+  {
+   "id": "awa18",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Sonne",
+     "Stern"
+    ],
+    [
+     "Erde",
+     "Planet"
+    ],
+    [
+     "Mond",
+     "Trabant"
+    ],
+    [
+     "Halley",
+     "Komet"
+    ]
+   ],
+   "explain": "Ein Komet ist ein Körper aus Eis und Staub mit leuchtendem Schweif."
+  },
+  {
+   "id": "awa19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Im Weltall kann man Explosionen hören.",
+   "answer": false,
+   "reasons": [
+    "Schall braucht ein Medium wie Luft, im All ist fast Vakuum.",
+    "Im All ist es besonders laut.",
+    "Nur große Explosionen hört man."
+   ],
+   "reason": 0,
+   "explain": "Science-Fiction-Filme sind da ungenau."
+  },
+  {
+   "id": "awa20",
+   "lv": 1,
+   "type": "number",
+   "q": "Wie viele Tage hat ein Schaltjahr?",
+   "answer": 366,
+   "explain": "Der 29. Februar kommt hinzu."
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "topic": "wi-lohn",
+ "tasks": [
+  {
+   "id": "wlo01",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Minijob mit 20 Stunden im Monat und 12,82 € pro Stunde. Wie hoch ist der Monatslohn?",
+   "answer": 256.4,
+   "explain": "20 · 12,82 € = 256,4 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wlo02",
+   "lv": 2,
+   "type": "number",
+   "q": "Ein Minijob mit 35 Stunden im Monat und 14 € pro Stunde. Wie hoch ist der Monatslohn?",
+   "answer": 490,
+   "explain": "35 · 14 € = 490 €.",
+   "unit": "€",
+   "tol": 0.01
+  },
+  {
+   "id": "wlo03",
+   "lv": 2,
+   "type": "number",
+   "q": "Bruttolohn 2.800 €, Abzüge 1.000 €. Wie hoch ist der Nettolohn?",
+   "answer": 1800,
+   "explain": "Netto = Brutto − Steuern und Sozialabgaben = 1.800 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wlo04",
+   "lv": 3,
+   "type": "number",
+   "q": "Bei einem Bruttolohn von 3.000 € werden etwa 20 % Sozialabgaben abgezogen. Wie viel Euro sind das?",
+   "answer": 600,
+   "explain": "20 % von 3.000 € = 600 €.",
+   "unit": "€"
+  },
+  {
+   "id": "wlo05",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist der Bruttolohn?",
+   "options": [
+    "der Lohn vor allen Abzügen",
+    "der Lohn nach Abzügen",
+    "das Urlaubsgeld",
+    "die Steuer"
+   ],
+   "answer": 0,
+   "explain": "Netto ist das, was aufs Konto kommt."
+  },
+  {
+   "id": "wlo06",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist der Nettolohn?",
+   "options": [
+    "der ausgezahlte Lohn nach Steuern und Sozialabgaben",
+    "der Lohn vor Abzügen",
+    "nur das Trinkgeld",
+    "die Rente"
+   ],
+   "answer": 0,
+   "explain": "Brutto minus Abzüge = Netto."
+  },
+  {
+   "id": "wlo07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Welche Versicherung gehört zu den Sozialversicherungen?",
+   "options": [
+    "Krankenversicherung",
+    "Handyversicherung",
+    "Reisegepäckversicherung",
+    "Fahrradversicherung"
+   ],
+   "answer": 0,
+   "explain": "Außerdem: Renten-, Arbeitslosen-, Pflege- und Unfallversicherung."
+  },
+  {
+   "id": "wlo08",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Tarifvertrag?",
+   "options": [
+    "ein Vertrag zwischen Gewerkschaften und Arbeitgebern über Lohn und Arbeitsbedingungen",
+    "ein Handyvertrag",
+    "ein Mietvertrag",
+    "ein Kaufvertrag"
+   ],
+   "answer": 0,
+   "explain": "Er gilt für viele Beschäftigte einer Branche."
+  },
+  {
+   "id": "wlo09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der gesetzliche Mindestlohn?",
+   "options": [
+    "der niedrigste erlaubte Stundenlohn",
+    "der Lohn eines Ministers",
+    "das Taschengeld",
+    "der Lohn für Praktika immer"
+   ],
+   "answer": 0,
+   "explain": "Für viele Praktika und für Jugendliche unter 18 ohne Ausbildung gibt es Ausnahmen."
+  },
+  {
+   "id": "wlo10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Stunden dürfen Jugendliche unter 18 höchstens pro Tag arbeiten?",
+   "options": [
+    "8 Stunden",
+    "12 Stunden",
+    "4 Stunden",
+    "10 Stunden"
+   ],
+   "answer": 0,
+   "explain": "Geregelt im Jugendarbeitsschutzgesetz. Pro Woche höchstens 40 Stunden."
+  },
+  {
+   "id": "wlo11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist das Prinzip der Rentenversicherung (Generationenvertrag)?",
+   "options": [
+    "Die heutigen Beschäftigten zahlen die Renten der heutigen Rentner.",
+    "Jeder spart nur für sich.",
+    "Der Staat druckt Geld für Renten.",
+    "Rentner zahlen für Kinder."
+   ],
+   "answer": 0,
+   "explain": "Durch mehr Ältere und weniger Junge kommt das System unter Druck."
+  },
+  {
+   "id": "wlo12",
+   "lv": 3,
+   "type": "mc",
+   "q": "Wofür zahlt man Lohnsteuer?",
+   "options": [
+    "Sie ist eine Form der Einkommensteuer auf Arbeitslohn.",
+    "für die Straßenreinigung allein",
+    "für den Arbeitgeber",
+    "nur für Minijobs"
+   ],
+   "answer": 0,
+   "explain": "Steuern finanzieren Schulen, Straßen, Polizei und mehr."
+  },
+  {
+   "id": "wlo13",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist eine Gewerkschaft?",
+   "options": [
+    "ein Zusammenschluss von Arbeitnehmern zur Vertretung ihrer Interessen",
+    "ein Arbeitgeberverband",
+    "eine Bank",
+    "eine Partei"
+   ],
+   "answer": 0,
+   "explain": "Bekannte Gewerkschaften: IG Metall, ver.di, GEW."
+  },
+  {
+   "id": "wlo14",
+   "lv": 2,
+   "type": "mc",
+   "q": "Wie viele Urlaubstage stehen Jugendlichen unter 16 Jahren mindestens zu?",
+   "options": [
+    "30 Werktage",
+    "10 Werktage",
+    "20 Werktage",
+    "40 Werktage"
+   ],
+   "answer": 0,
+   "explain": "Jugendarbeitsschutzgesetz: unter 16 Jahren 30, unter 17 Jahren 27, unter 18 Jahren 25 Werktage. Erwachsene: mindestens 24 Werktage."
+  },
+  {
+   "id": "wlo15",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Arbeitsvertrag?",
+   "options": [
+    "eine Vereinbarung über Arbeit, Lohn und Arbeitszeit",
+    "ein Mietvertrag",
+    "ein Zeugnis",
+    "eine Kündigung"
+   ],
+   "answer": 0,
+   "explain": "Er sollte schriftlich festgehalten werden."
+  },
+  {
+   "id": "wlo16",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was bekommt man bei einer Ausbildung?",
+   "options": [
+    "eine Ausbildungsvergütung",
+    "kein Geld",
+    "ein Gehalt wie ein Chef",
+    "nur Rabatte"
+   ],
+   "answer": 0,
+   "explain": "Seit 2020 gilt eine Mindestausbildungsvergütung."
+  },
+  {
+   "id": "wlo17",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist die Steuerprogression?",
+   "options": [
+    "Wer mehr verdient, zahlt einen höheren Steuersatz.",
+    "Alle zahlen genau gleich viel Euro.",
+    "Steuern sinken mit dem Einkommen.",
+    "Nur Firmen zahlen Steuern."
+   ],
+   "answer": 0,
+   "explain": "Dadurch tragen starke Schultern mehr."
+  },
+  {
+   "id": "wlo18",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne die Begriffe zu.",
+   "pairs": [
+    [
+     "Brutto",
+     "vor Abzügen"
+    ],
+    [
+     "Netto",
+     "nach Abzügen"
+    ],
+    [
+     "Gewerkschaft",
+     "vertritt Arbeitnehmer"
+    ],
+    [
+     "Tarifvertrag",
+     "regelt Löhne einer Branche"
+    ]
+   ],
+   "explain": "Wichtige Begriffe für jeden Lohnzettel."
+  },
+  {
+   "id": "wlo19",
+   "lv": 2,
+   "type": "tf",
+   "q": "Wer einen Minijob hat, muss nie Abgaben zahlen.",
+   "answer": false,
+   "reasons": [
+    "Bei Minijobs gibt es Pauschalabgaben (vor allem vom Arbeitgeber) und Rentenversicherungspflicht mit Befreiungsmöglichkeit.",
+    "Minijobs sind komplett abgabenfrei für alle.",
+    "Minijobs sind verboten."
+   ],
+   "reason": 0,
+   "explain": "Für Beschäftigte bleibt das Geld meist brutto gleich netto."
+  },
+  {
+   "id": "wlo20",
+   "lv": 2,
+   "type": "order",
+   "q": "Ordne vom Brutto zum Netto.",
+   "items": [
+    "Bruttolohn",
+    "minus Lohnsteuer",
+    "minus Sozialabgaben",
+    "Nettolohn"
+   ],
+   "explain": "So ist eine Gehaltsabrechnung aufgebaut."
+  }
+ ]
+}

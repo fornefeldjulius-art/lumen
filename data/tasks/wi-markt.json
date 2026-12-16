@@ -1,0 +1,296 @@
+{
+ "topic": "wi-markt",
+ "tasks": [
+  {
+   "id": "wma01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was passiert meist mit dem Preis, wenn die Nachfrage stark steigt und das Angebot gleich bleibt?",
+   "options": [
+    "Er steigt.",
+    "Er sinkt.",
+    "Er bleibt immer gleich.",
+    "Das Produkt wird verboten."
+   ],
+   "answer": 0,
+   "explain": "Viele wollen kaufen, es gibt aber nicht mehr Ware."
+  },
+  {
+   "id": "wma02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was passiert meist mit dem Preis, wenn es viel mehr Angebot als Nachfrage gibt?",
+   "options": [
+    "Er sinkt.",
+    "Er steigt.",
+    "Er verdoppelt sich.",
+    "Nichts."
+   ],
+   "answer": 0,
+   "explain": "Händler senken die Preise, um ihre Ware loszuwerden."
+  },
+  {
+   "id": "wma03",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist der Gleichgewichtspreis?",
+   "options": [
+    "der Preis, bei dem Angebot und Nachfrage gleich groß sind",
+    "der höchste mögliche Preis",
+    "ein staatlich festgelegter Preis",
+    "der Preis im Ausverkauf"
+   ],
+   "answer": 0,
+   "explain": "Dort wird die größte Menge gehandelt."
+  },
+  {
+   "id": "wma04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Wettbewerb?",
+   "options": [
+    "mehrere Anbieter konkurrieren um Kunden",
+    "ein Sportturnier",
+    "ein Monopol",
+    "ein Streik"
+   ],
+   "answer": 0,
+   "explain": "Wettbewerb sorgt oft für niedrigere Preise und bessere Produkte."
+  },
+  {
+   "id": "wma05",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Monopol?",
+   "options": [
+    "Es gibt nur einen Anbieter.",
+    "Es gibt sehr viele Anbieter.",
+    "Es gibt keine Kunden.",
+    "Der Staat verschenkt Waren."
+   ],
+   "answer": 0,
+   "explain": "Monopolisten können Preise hoch ansetzen. Das Kartellamt soll das verhindern."
+  },
+  {
+   "id": "wma06",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist die soziale Marktwirtschaft?",
+   "options": [
+    "freier Markt mit staatlichem sozialem Ausgleich",
+    "der Staat plant alle Preise",
+    "Markt ganz ohne Regeln",
+    "Tauschhandel ohne Geld"
+   ],
+   "answer": 0,
+   "explain": "Deutschlands Wirtschaftsordnung seit 1948, verbunden mit Ludwig Erhard."
+  },
+  {
+   "id": "wma07",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was war typisch für die Planwirtschaft der DDR?",
+   "options": [
+    "Der Staat legte fest, was und wie viel produziert wird.",
+    "Firmen konkurrierten frei.",
+    "Preise entstanden durch Nachfrage.",
+    "Es gab keine Fabriken."
+   ],
+   "answer": 0,
+   "explain": "Folge waren oft Mangel und lange Warteschlangen."
+  },
+  {
+   "id": "wma08",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Wochenmarkt?",
+   "options": [
+    "ein Ort, an dem Anbieter und Käufer zusammentreffen",
+    "ein Börsenindex",
+    "ein Online-Shop",
+    "eine Bank"
+   ],
+   "answer": 0,
+   "explain": "Allgemein ist ein Markt jedes Zusammentreffen von Angebot und Nachfrage."
+  },
+  {
+   "id": "wma09",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist ein Kartell?",
+   "options": [
+    "eine verbotene Absprache von Firmen über Preise",
+    "ein Bündnis von Staaten",
+    "eine Kreditkarte",
+    "ein Sportverein"
+   ],
+   "answer": 0,
+   "explain": "Das Bundeskartellamt verhängt dafür hohe Strafen."
+  },
+  {
+   "id": "wma10",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum sind Erdbeeren im Juni meist billiger als im Januar?",
+   "options": [
+    "Im Juni gibt es viel heimisches Angebot.",
+    "Im Juni will sie niemand.",
+    "Im Januar sind sie gesünder.",
+    "Der Staat legt das fest."
+   ],
+   "answer": 0,
+   "explain": "Im Winter müssen sie importiert oder im Gewächshaus angebaut werden."
+  },
+  {
+   "id": "wma11",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was zeigt eine Nachfragekurve normalerweise?",
+   "options": [
+    "Je höher der Preis, desto weniger wird nachgefragt.",
+    "Je höher der Preis, desto mehr wird nachgefragt.",
+    "Der Preis spielt keine Rolle.",
+    "Die Kurve ist immer waagerecht."
+   ],
+   "answer": 0,
+   "explain": "Ausnahmen gibt es bei Luxus- oder lebenswichtigen Gütern."
+  },
+  {
+   "id": "wma12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was sind Güter?",
+   "options": [
+    "Mittel, die Bedürfnisse befriedigen",
+    "nur Lebensmittel",
+    "nur Geld",
+    "nur Dienstleistungen"
+   ],
+   "answer": 0,
+   "explain": "Man unterscheidet Sachgüter und Dienstleistungen."
+  },
+  {
+   "id": "wma13",
+   "lv": 1,
+   "type": "mc",
+   "q": "Was ist ein Bedürfnis?",
+   "options": [
+    "der Wunsch, einen Mangel zu beseitigen",
+    "ein Preis",
+    "ein Geschäft",
+    "eine Steuer"
+   ],
+   "answer": 0,
+   "explain": "Grundbedürfnisse: Essen, Wohnen, Kleidung."
+  },
+  {
+   "id": "wma14",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was beschreibt die Maslowsche Bedürfnispyramide?",
+   "options": [
+    "eine Rangfolge von Grundbedürfnissen bis zur Selbstverwirklichung",
+    "den Aufbau einer Firma",
+    "die Steuerklassen",
+    "den Börsenkurs"
+   ],
+   "answer": 0,
+   "explain": "Unten stehen körperliche Bedürfnisse, oben die Selbstverwirklichung."
+  },
+  {
+   "id": "wma15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Was ist Knappheit?",
+   "options": [
+    "Güter reichen nicht für alle Wünsche.",
+    "Es gibt von allem zu viel.",
+    "Geld ist wertlos.",
+    "Jeder bekommt alles umsonst."
+   ],
+   "answer": 0,
+   "explain": "Knappheit ist der Grund, warum wir wirtschaften."
+  },
+  {
+   "id": "wma16",
+   "lv": 2,
+   "type": "match",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Angebot steigt",
+     "Preis sinkt"
+    ],
+    [
+     "Nachfrage steigt",
+     "Preis steigt"
+    ],
+    [
+     "ein Anbieter",
+     "Monopol"
+    ],
+    [
+     "viele Anbieter",
+     "Wettbewerb"
+    ]
+   ],
+   "explain": "Typische Zusammenhänge auf Märkten."
+  },
+  {
+   "id": "wma17",
+   "lv": 2,
+   "type": "tf",
+   "q": "Ein Kartell ist in Deutschland erlaubt, wenn alle Firmen zustimmen.",
+   "answer": false,
+   "reasons": [
+    "Preisabsprachen schaden den Kunden und sind verboten.",
+    "Kartelle sind immer erlaubt.",
+    "Nur Banken dürfen Kartelle bilden."
+   ],
+   "reason": 0,
+   "explain": "Geregelt im Gesetz gegen Wettbewerbsbeschränkungen."
+  },
+  {
+   "id": "wma18",
+   "lv": 1,
+   "type": "order",
+   "q": "Ordne die Bedürfnispyramide von unten nach oben.",
+   "items": [
+    "körperliche Grundbedürfnisse",
+    "Sicherheit",
+    "soziale Beziehungen",
+    "Anerkennung",
+    "Selbstverwirklichung"
+   ],
+   "explain": "Nach Abraham Maslow."
+  },
+  {
+   "id": "wma19",
+   "lv": 2,
+   "type": "mc",
+   "q": "Warum steigen Flugpreise oft in den Ferien?",
+   "options": [
+    "Die Nachfrage ist dann besonders hoch.",
+    "Flugzeuge fliegen langsamer.",
+    "Kerosin ist in den Ferien teurer.",
+    "Es gibt dann mehr Flüge als Fluggäste."
+   ],
+   "answer": 0,
+   "explain": "Anbieter nutzen die hohe Zahlungsbereitschaft."
+  },
+  {
+   "id": "wma20",
+   "lv": 3,
+   "type": "mc",
+   "q": "Was ist Marketing?",
+   "options": [
+    "alle Maßnahmen, um ein Produkt am Markt erfolgreich zu machen",
+    "nur Werbung im Fernsehen",
+    "der Einkauf auf dem Markt",
+    "die Buchhaltung"
+   ],
+   "answer": 0,
+   "explain": "Dazu gehören Produkt, Preis, Vertrieb und Kommunikation."
+  }
+ ]
+}

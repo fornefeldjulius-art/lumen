@@ -1,0 +1,8 @@
+Texterkennung für „Eigener Stoff“ (läuft komplett auf dem Gerät, keine Daten verlassen es)
+
+tesseract.js 5.1.1 (tesseract.min.js, worker.min.js) – Apache License 2.0
+  Quelle: npm-Paket tesseract.js, https://github.com/naptha/tesseract.js
+tesseract.js-core 5.1.1 (core/*.wasm.js) – Apache License 2.0, siehe LICENSE-tesseract.js-core.txt
+  Quelle: npm-Paket tesseract.js-core
+Sprachdaten deu, eng, lat (lang/*.traineddata) – tessdata_fast, Apache License 2.0
+  Quelle: https://github.com/tesseract-ocr/tessdata_fast

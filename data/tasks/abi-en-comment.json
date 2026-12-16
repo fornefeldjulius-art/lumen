@@ -1,0 +1,299 @@
+{
+ "topic": "abi-en-comment",
+ "tasks": [
+  {
+   "id": "aec01",
+   "lv": 1,
+   "type": "mc",
+   "q": "Which phrase introduces your own opinion?",
+   "options": [
+    "In my view, …",
+    "Once upon a time, …",
+    "Dear Sir or Madam, …",
+    "P.S. …"
+   ],
+   "answer": 0,
+   "explain": "Also: I am convinced that …, From my point of view, …"
+  },
+  {
+   "id": "aec02",
+   "lv": 1,
+   "type": "mc",
+   "q": "Which linking word adds an argument?",
+   "options": [
+    "Furthermore",
+    "However",
+    "Nevertheless",
+    "Although"
+   ],
+   "answer": 0,
+   "explain": "Others: Moreover, In addition, What is more."
+  },
+  {
+   "id": "aec03",
+   "lv": 1,
+   "type": "mc",
+   "q": "Which linking word shows contrast?",
+   "options": [
+    "However",
+    "Moreover",
+    "Therefore",
+    "Firstly"
+   ],
+   "answer": 0,
+   "explain": "Others: On the other hand, Nevertheless, Whereas."
+  },
+  {
+   "id": "aec04",
+   "lv": 2,
+   "type": "mc",
+   "q": "Which linking word shows a consequence?",
+   "options": [
+    "Therefore",
+    "Although",
+    "Besides",
+    "Whereas"
+   ],
+   "answer": 0,
+   "explain": "Others: Consequently, As a result, Thus."
+  },
+  {
+   "id": "aec05",
+   "lv": 2,
+   "type": "mc",
+   "q": "What is a counter-argument?",
+   "options": [
+    "an argument for the opposite side",
+    "a repeated argument",
+    "a quotation",
+    "an example"
+   ],
+   "answer": 0,
+   "explain": "Refute it to make your position stronger."
+  },
+  {
+   "id": "aec06",
+   "lv": 2,
+   "type": "mc",
+   "q": "How do you refute an argument politely?",
+   "options": [
+    "Admittedly, … However, this ignores the fact that …",
+    "That is stupid.",
+    "Everybody knows that is wrong.",
+    "Whatever."
+   ],
+   "answer": 0,
+   "explain": "Concede first, then refute."
+  },
+  {
+   "id": "aec07",
+   "lv": 2,
+   "type": "mc",
+   "q": "Which phrase is suitable for the conclusion?",
+   "options": [
+    "All things considered, …",
+    "To begin with, …",
+    "For example, …",
+    "Firstly, …"
+   ],
+   "answer": 0,
+   "explain": "Also: To sum up, In conclusion, On balance."
+  },
+  {
+   "id": "aec08",
+   "lv": 3,
+   "type": "mc",
+   "q": "What makes an argument convincing?",
+   "options": [
+    "a clear claim, a reason and evidence or an example",
+    "only a strong opinion",
+    "many exclamation marks",
+    "personal attacks"
+   ],
+   "answer": 0,
+   "explain": "Claim – reason – evidence."
+  },
+  {
+   "id": "aec09",
+   "lv": 3,
+   "type": "mc",
+   "q": "Which sentence is too informal for an exam comment?",
+   "options": [
+    "Honestly, that's kinda dumb.",
+    "This argument is hardly convincing.",
+    "This view fails to consider …",
+    "It could be argued that …"
+   ],
+   "answer": 0,
+   "explain": "Avoid slang and contractions in formal writing."
+  },
+  {
+   "id": "aec10",
+   "lv": 2,
+   "type": "mc",
+   "q": "What should the introduction of a comment do?",
+   "options": [
+    "introduce the topic and lead to the central question",
+    "list all arguments",
+    "give the final opinion only",
+    "tell a long story"
+   ],
+   "answer": 0,
+   "explain": "A hook (fact, question, quotation) can catch the reader's interest."
+  },
+  {
+   "id": "aec11",
+   "lv": 3,
+   "type": "mc",
+   "q": "What is a \"rhetorical concession\"?",
+   "options": [
+    "admitting a point of the other side before arguing against it",
+    "giving up your opinion",
+    "a summary",
+    "a question"
+   ],
+   "answer": 0,
+   "explain": "It makes you appear fair and reasonable."
+  },
+  {
+   "id": "aec12",
+   "lv": 2,
+   "type": "mc",
+   "q": "Which phrase introduces an example?",
+   "options": [
+    "For instance, …",
+    "Consequently, …",
+    "In contrast, …",
+    "Finally, …"
+   ],
+   "answer": 0,
+   "explain": "Also: such as, to illustrate this, a case in point is …"
+  },
+  {
+   "id": "aec13",
+   "lv": 1,
+   "type": "mc",
+   "q": "How many paragraphs should a good comment have at least?",
+   "options": [
+    "three: introduction, main part, conclusion",
+    "one long paragraph",
+    "ten short paragraphs",
+    "no paragraphs"
+   ],
+   "answer": 0,
+   "explain": "The main part can have several paragraphs, one per argument."
+  },
+  {
+   "id": "aec14",
+   "lv": 1,
+   "type": "mc",
+   "q": "Which phrase introduces an opposing view?",
+   "options": [
+    "Some people argue that …",
+    "To conclude, …",
+    "Firstly, …",
+    "For example, …"
+   ],
+   "answer": 0,
+   "explain": "Then refute it: However, …"
+  },
+  {
+   "id": "aec15",
+   "lv": 2,
+   "type": "mc",
+   "q": "Which word is formal and suitable for an essay?",
+   "options": [
+    "nevertheless",
+    "anyway",
+    "stuff",
+    "gonna"
+   ],
+   "answer": 0,
+   "explain": "Formal register: nevertheless, consequently, substantial."
+  },
+  {
+   "id": "aec16",
+   "lv": 3,
+   "type": "mc",
+   "q": "What does \"hedging\" mean in argumentation?",
+   "options": [
+    "using careful language like \"may\", \"it seems\"",
+    "shouting your opinion",
+    "using only facts",
+    "ending abruptly"
+   ],
+   "answer": 0,
+   "explain": "It makes claims sound more balanced."
+  },
+  {
+   "lv": 3,
+   "type": "write",
+   "q": "Write a short comment paragraph (6–8 sentences): \"Should voting age be lowered to 16?\" Include a counter-argument and refute it.",
+   "sample": "Should 16-year-olds be allowed to vote? In my view, they should. Firstly, young people are affected by political decisions for the longest time, for instance on climate policy. Furthermore, many of them already pay taxes and take on responsibility. Admittedly, critics claim that teenagers are not mature enough. However, this ignores the fact that political interest among young people is high, as recent protests have shown. All things considered, lowering the voting age would strengthen democracy.",
+   "checklist": [
+    "clear opinion",
+    "two arguments with examples",
+    "a counter-argument",
+    "a refutation (However, …)",
+    "linking words",
+    "a conclusion"
+   ],
+   "words": "6–8 sentences",
+   "noSpell": true,
+   "explain": "Compare honestly. In the exam, no dictionary is allowed.",
+   "id": "aec17"
+  },
+  {
+   "id": "aec18",
+   "lv": 2,
+   "type": "match",
+   "q": "Match the linking words to their function.",
+   "pairs": [
+    [
+     "Moreover",
+     "adding"
+    ],
+    [
+     "However",
+     "contrasting"
+    ],
+    [
+     "Therefore",
+     "consequence"
+    ],
+    [
+     "For instance",
+     "example"
+    ]
+   ],
+   "explain": "Varied linking words improve your language mark."
+  },
+  {
+   "id": "aec19",
+   "lv": 2,
+   "type": "order",
+   "q": "Order a typical argument paragraph.",
+   "items": [
+    "topic sentence (claim)",
+    "reason",
+    "example or evidence",
+    "concluding sentence"
+   ],
+   "explain": "This structure works for every argument."
+  },
+  {
+   "id": "aec20",
+   "lv": 2,
+   "type": "tf",
+   "q": "In a comment, you must not mention arguments of the other side.",
+   "answer": false,
+   "reasons": [
+    "Mentioning and refuting counter-arguments makes your comment stronger.",
+    "Only your own side counts.",
+    "A comment has no arguments."
+   ],
+   "reason": 0,
+   "explain": "Balanced but clear: that is the goal."
+  }
+ ]
+}
