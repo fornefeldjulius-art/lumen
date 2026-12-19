@@ -1,9 +1,15 @@
 {
  "modules": [
   "zp10-nrw.json",
+  "msa-mathe.json",
+  "msa-deutsch.json",
+  "msa-englisch.json",
   "abi-deutsch.json",
   "abi-mathe.json",
-  "abi-englisch.json"
+  "abi-englisch.json",
+  "abi-nawi.json",
+  "brueckenkurs-mathe.json",
+  "studium-grundlagen.json"
  ],
  "hinweis": "Neue Module: JSON-Datei in diesen Ordner legen und hier eintragen. Format siehe zp10-nrw.json."
 }

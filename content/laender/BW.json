@@ -1,0 +1,24 @@
+{
+ "land": "BW",
+ "name": "Baden-Württemberg",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Realschulabschluss (zentrale Abschlussprüfung)",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "land": "HH",
+ "name": "Hamburg",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Mittlerer Schulabschluss",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abschluss10-2",
+   "name": "Erster allgemeinbildender Schulabschluss",
+   "abschluss": "ESA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

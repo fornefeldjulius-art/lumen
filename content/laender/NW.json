@@ -1,0 +1,200 @@
+{
+ "land": "NW",
+ "name": "Nordrhein-Westfalen",
+ "pruefungen": [
+  {
+   "id": "zp10-msa-deutsch",
+   "name": "ZP10 Deutsch · Mittlerer Schulabschluss",
+   "abschluss": "MSA",
+   "fach": "deutsch",
+   "jahr": 2026,
+   "teile": [
+    {
+     "name": "Erster Prüfungsteil",
+     "minuten": 30,
+     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
+     "formate": []
+    },
+    {
+     "name": "Zweiter Prüfungsteil",
+     "minuten": 120,
+     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
+     "formate": []
+    }
+   ],
+   "bonuszeit": {
+    "minuten": 10,
+    "teil": "erster oder zweiter Teil, auch aufgeteilt"
+   },
+   "auswahlzeit": {
+    "minuten": 10,
+    "teil": "zweiter Teil"
+   },
+   "hinweis": "Der zweite Teil kommt erst nach Abgabe des ersten. Wer den ersten früher abgibt, hat mehr Zeit für den zweiten.",
+   "verifiziert": true,
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+  },
+  {
+   "id": "zp10-msa-mathe",
+   "name": "ZP10 Mathe · Mittlerer Schulabschluss",
+   "abschluss": "MSA",
+   "fach": "mathe",
+   "jahr": 2026,
+   "teile": [
+    {
+     "name": "Erster Prüfungsteil",
+     "minuten": 30,
+     "hilfsmittel": "nur Zirkel und Geodreieck",
+     "formate": [],
+     "ohne_hilfsmittel": true
+    },
+    {
+     "name": "Zweiter Prüfungsteil",
+     "minuten": 90,
+     "hilfsmittel": "Zirkel, Geodreieck, Formelsammlung, Taschenrechner",
+     "formate": []
+    }
+   ],
+   "bonuszeit": {
+    "minuten": 10,
+    "teil": "erster oder zweiter Teil, auch aufgeteilt"
+   },
+   "auswahlzeit": null,
+   "hinweis": "Taschenrechner und Formelsammlung gibt es erst für den zweiten Teil.",
+   "verifiziert": true,
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+  },
+  {
+   "id": "zp10-msa-englisch",
+   "name": "ZP10 Englisch · Mittlerer Schulabschluss",
+   "abschluss": "MSA",
+   "fach": "englisch",
+   "jahr": 2026,
+   "teile": [
+    {
+     "name": "Erster Prüfungsteil",
+     "minuten": 20,
+     "ca": true,
+     "hilfsmittel": "keine Wörterbücher",
+     "formate": []
+    },
+    {
+     "name": "Zweiter Prüfungsteil",
+     "minuten": 100,
+     "hilfsmittel": "keine Wörterbücher",
+     "formate": []
+    }
+   ],
+   "bonuszeit": {
+    "minuten": 10,
+    "teil": "nur zweiter Teil"
+   },
+   "auswahlzeit": {
+    "minuten": 10,
+    "teil": "zweiter Teil"
+   },
+   "verifiziert": true,
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+  },
+  {
+   "id": "zp10-eesa-deutsch",
+   "name": "ZP10 Deutsch · Erweiterter Erster Schulabschluss",
+   "abschluss": "ESA",
+   "fach": "deutsch",
+   "jahr": 2026,
+   "teile": [
+    {
+     "name": "Erster Prüfungsteil",
+     "minuten": 30,
+     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
+     "formate": []
+    },
+    {
+     "name": "Zweiter Prüfungsteil",
+     "minuten": 95,
+     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
+     "formate": []
+    }
+   ],
+   "bonuszeit": {
+    "minuten": 10,
+    "teil": "erster oder zweiter Teil, auch aufgeteilt"
+   },
+   "auswahlzeit": {
+    "minuten": 10,
+    "teil": "zweiter Teil"
+   },
+   "hinweis": "Der zweite Teil kommt erst nach Abgabe des ersten. Wer den ersten früher abgibt, hat mehr Zeit für den zweiten.",
+   "verifiziert": true,
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+  },
+  {
+   "id": "zp10-eesa-mathe",
+   "name": "ZP10 Mathe · Erweiterter Erster Schulabschluss",
+   "abschluss": "ESA",
+   "fach": "mathe",
+   "jahr": 2026,
+   "teile": [
+    {
+     "name": "Erster Prüfungsteil",
+     "minuten": 30,
+     "hilfsmittel": "nur Zirkel und Geodreieck",
+     "formate": [],
+     "ohne_hilfsmittel": true
+    },
+    {
+     "name": "Zweiter Prüfungsteil",
+     "minuten": 60,
+     "hilfsmittel": "Zirkel, Geodreieck, Formelsammlung, Taschenrechner",
+     "formate": []
+    }
+   ],
+   "bonuszeit": {
+    "minuten": 10,
+    "teil": "erster oder zweiter Teil, auch aufgeteilt"
+   },
+   "auswahlzeit": null,
+   "hinweis": "Taschenrechner und Formelsammlung gibt es erst für den zweiten Teil.",
+   "verifiziert": true,
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+  },
+  {
+   "id": "zp10-eesa-englisch",
+   "name": "ZP10 Englisch · Erweiterter Erster Schulabschluss",
+   "abschluss": "ESA",
+   "fach": "englisch",
+   "jahr": 2026,
+   "teile": [
+    {
+     "name": "Erster Prüfungsteil",
+     "minuten": 20,
+     "ca": true,
+     "hilfsmittel": "keine Wörterbücher",
+     "formate": []
+    },
+    {
+     "name": "Zweiter Prüfungsteil",
+     "minuten": 70,
+     "hilfsmittel": "keine Wörterbücher",
+     "formate": []
+    }
+   ],
+   "bonuszeit": {
+    "minuten": 10,
+    "teil": "nur zweiter Teil"
+   },
+   "auswahlzeit": null,
+   "verifiziert": true,
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

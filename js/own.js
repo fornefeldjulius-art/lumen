@@ -98,7 +98,7 @@ export function renderOwnTopic(view, id, mode) {
 
   // Art der Karten
   const kind = h('div', 'choices');
-  for (const [k, label] of [['vocab', 'Vokabeln'], ['qa', 'Frage und Antwort']]) {
+  for (const [k, label] of [['vocab', 'Vokabeln'], ['term', 'Begriff und Definition'], ['qa', 'Frage und Antwort']]) {
     const b = h('button', 'choice' + (t.kind === k ? ' sel' : ''), label);
     b.onclick = () => { t.kind = k; changed(); navigate('/stoff/' + t.id, { replace: true }); };
     kind.append(b);
@@ -128,13 +128,13 @@ export function renderOwnTopic(view, id, mode) {
   // Karten
   const c = h('div', 'card stack-s');
   c.append(h('p', 'eyebrow', `${t.cards.length} Karten`));
-  const head = t.kind === 'vocab' ? [t.langA || 'Wort', t.langB || 'Übersetzung'] : ['Frage', 'Antwort'];
+  const head = t.kind === 'vocab' ? [t.langA || 'Wort', t.langB || 'Übersetzung'] : t.kind === 'term' ? ['Begriff', 'Definition'] : ['Frage', 'Antwort'];
   const list = h('div', 'cards-edit');
   const rowFor = card => {
     const r = h('div', 'card-row');
     const a = h('input', 'cell-in'); a.value = card.a; a.placeholder = head[0]; a.maxLength = 300;
     const b = h('input', 'cell-in'); b.value = card.b; b.placeholder = head[1]; b.maxLength = 300;
-    const ex = h('input', 'cell-in ex'); ex.value = card.ex; ex.placeholder = t.kind === 'vocab' ? 'Beispielsatz (optional)' : 'Erklärung (optional)'; ex.maxLength = 300;
+    const ex = h('input', 'cell-in ex'); ex.value = card.ex; ex.placeholder = t.kind === 'vocab' ? 'Beispielsatz (optional)' : t.kind === 'term' ? 'Beispiel (optional)' : 'Erklärung (optional)'; ex.maxLength = 300;
     const del = h('button', 'icon-btn', '×'); del.setAttribute('aria-label', 'Karte löschen');
     const save = () => { card.a = a.value.trim().slice(0, 300); card.b = b.value.trim().slice(0, 300); card.ex = ex.value.trim().slice(0, 300); changed(); };
     a.onchange = save; b.onchange = save; ex.onchange = save;

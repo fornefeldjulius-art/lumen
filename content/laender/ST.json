@@ -1,0 +1,24 @@
+{
+ "land": "ST",
+ "name": "Sachsen-Anhalt",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Realschulabschluss",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

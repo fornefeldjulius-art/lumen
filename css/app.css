@@ -170,6 +170,7 @@ html.dark .btn.primary { background: var(--glow); color: #0B1630; border-color: 
 .q { font-size: 21px; font-weight: 600; line-height: 1.35; margin-bottom: 22px; white-space: pre-line; }
 .q .gap { display: inline-block; min-width: 64px; border-bottom: 2px solid var(--glow); text-align: center; padding: 0 4px; }
 .q .gap.filled { min-width: 0; padding: 0; color: var(--ok); }
+.code { font: 15px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre; overflow-x: auto; background: var(--card2, rgba(127,127,127,.12)); border-radius: 12px; padding: 12px 14px; margin: -8px 0 20px; }
 .hint { font-size: 15px; color: var(--muted); margin: -12px 0 18px; }
 .opts { display: grid; gap: 10px; }
 .opt {
@@ -375,3 +376,22 @@ select.date-input { color: var(--text); }
 .pairs-grid { gap: 8px; }
 .chain-stage .d { font-size: 54px; }
 .memo-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; display: grid; gap: 6px; font-size: 18px; }
+
+/* Länder-Profil auf „Prüfen“ */
+.exam-info { border-top: 1px solid var(--line, rgba(127,127,127,.2)); padding: 10px 0; }
+.exam-info summary { cursor: pointer; font-weight: 600; list-style-position: outside; min-height: 32px; }
+.tl-gap { height: 10px; }
+
+/* ---------- Kindermodus (Klasse 1–4): gleiche Optik, größer und ruhiger ---------- */
+.kid-only { display: none; }
+body.kid .kid-only { display: grid; }
+body.kid .tabbar [data-tab=pruefen], body.kid .tabbar [data-tab=mehr] { display: none; }
+body.kid .tabbar { grid-template-columns: repeat(3, 1fr); }
+body.kid { font-size: 112%; }
+body.kid h1 { font-size: 1.9rem; }
+body.kid .q { font-size: 1.35rem; line-height: 1.45; }
+body.kid .opt, body.kid .choice { min-height: 64px; font-size: 1.2rem; border-radius: 18px; }
+body.kid .btn { min-height: 58px; font-size: 1.15rem; border-radius: 18px; }
+body.kid .answer-input { font-size: 1.4rem; min-height: 60px; }
+body.kid .card { border-radius: 22px; }
+.read-aloud { align-self: flex-start; min-height: 48px; margin-bottom: 8px; }

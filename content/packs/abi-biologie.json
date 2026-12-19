@@ -1,0 +1,1861 @@
+{
+ "id": "abi-biologie",
+ "titel": "Abitur Biologie: Grundlagen",
+ "stufe": "abitur",
+ "fach": "biologie",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Biologie",
+ "knoten": [
+  {
+   "id": "abio-zelle",
+   "titel": "Zellbiologie",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "nw-zelle"
+   ],
+   "aufgaben": [
+    {
+     "id": "abze-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat das Mitochondrium?",
+     "optionen": [
+      "Zellatmung und ATP-Bildung",
+      "Fotosynthese",
+      "Synthese und Transport von Proteinen",
+      "Abbau von Zellbestandteilen und aufgenommenen Stoffen"
+     ],
+     "loesung": "Zellatmung und ATP-Bildung",
+     "erklaerung": "Das Mitochondrium: Zellatmung und ATP-Bildung.",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat der Chloroplast?",
+     "optionen": [
+      "Fotosynthese",
+      "Proteinbiosynthese (Translation)",
+      "Verändern, Sortieren und Verpacken von Proteinen in Vesikel",
+      "Speicherung der Erbinformation (DNA)"
+     ],
+     "loesung": "Fotosynthese",
+     "erklaerung": "Der Chloroplast: Fotosynthese.",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat das Ribosom?",
+     "optionen": [
+      "Proteinbiosynthese (Translation)",
+      "Synthese und Transport von Proteinen",
+      "Abbau von Zellbestandteilen und aufgenommenen Stoffen",
+      "Speicher und Zellinnendruck (Turgor) bei Pflanzen"
+     ],
+     "loesung": "Proteinbiosynthese (Translation)",
+     "erklaerung": "Das Ribosom: Proteinbiosynthese (Translation).",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat das raue ER?",
+     "optionen": [
+      "Synthese und Transport von Proteinen",
+      "Verändern, Sortieren und Verpacken von Proteinen in Vesikel",
+      "Speicherung der Erbinformation (DNA)",
+      "Zellatmung und ATP-Bildung"
+     ],
+     "loesung": "Synthese und Transport von Proteinen",
+     "erklaerung": "Das raue ER: Synthese und Transport von Proteinen.",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat der Golgi-Apparat?",
+     "optionen": [
+      "Verändern, Sortieren und Verpacken von Proteinen in Vesikel",
+      "Abbau von Zellbestandteilen und aufgenommenen Stoffen",
+      "Speicher und Zellinnendruck (Turgor) bei Pflanzen",
+      "Fotosynthese"
+     ],
+     "loesung": "Verändern, Sortieren und Verpacken von Proteinen in Vesikel",
+     "erklaerung": "Der Golgi-Apparat: Verändern, Sortieren und Verpacken von Proteinen in Vesikel.",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat das Lysosom?",
+     "optionen": [
+      "Abbau von Zellbestandteilen und aufgenommenen Stoffen",
+      "Speicherung der Erbinformation (DNA)",
+      "Zellatmung und ATP-Bildung",
+      "Proteinbiosynthese (Translation)"
+     ],
+     "loesung": "Abbau von Zellbestandteilen und aufgenommenen Stoffen",
+     "erklaerung": "Das Lysosom: Abbau von Zellbestandteilen und aufgenommenen Stoffen.",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat der Zellkern?",
+     "optionen": [
+      "Speicherung der Erbinformation (DNA)",
+      "Speicher und Zellinnendruck (Turgor) bei Pflanzen",
+      "Fotosynthese",
+      "Synthese und Transport von Proteinen"
+     ],
+     "loesung": "Speicherung der Erbinformation (DNA)",
+     "erklaerung": "Der Zellkern: Speicherung der Erbinformation (DNA).",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptaufgabe hat die Vakuole?",
+     "optionen": [
+      "Speicher und Zellinnendruck (Turgor) bei Pflanzen",
+      "Zellatmung und ATP-Bildung",
+      "Proteinbiosynthese (Translation)",
+      "Verändern, Sortieren und Verpacken von Proteinen in Vesikel"
+     ],
+     "loesung": "Speicher und Zellinnendruck (Turgor) bei Pflanzen",
+     "erklaerung": "Die Vakuole: Speicher und Zellinnendruck (Turgor) bei Pflanzen.",
+     "tags": [
+      "organell"
+     ]
+    },
+    {
+     "id": "abze-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was unterscheidet Prokaryoten von Eukaryoten?",
+     "optionen": [
+      "Prokaryoten haben keinen echten Zellkern.",
+      "Prokaryoten haben keine DNA.",
+      "Prokaryoten haben keine Zellmembran.",
+      "Prokaryoten sind immer mehrzellig."
+     ],
+     "loesung": "Prokaryoten haben keinen echten Zellkern.",
+     "erklaerung": "Bei Bakterien liegt die DNA frei im Cytoplasma."
+    },
+    {
+     "id": "abze-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie ist die Zellmembran nach dem Flüssig-Mosaik-Modell aufgebaut?",
+     "optionen": [
+      "Phospholipid-Doppelschicht mit eingelagerten, beweglichen Proteinen",
+      "starre Cellulosewand",
+      "einschichtige Proteinlage",
+      "Doppelschicht aus DNA"
+     ],
+     "loesung": "Phospholipid-Doppelschicht mit eingelagerten, beweglichen Proteinen",
+     "erklaerung": "Hydrophile Köpfe außen, hydrophobe Schwänze innen."
+    },
+    {
+     "id": "abze-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Osmose?",
+     "optionen": [
+      "Diffusion von Wasser durch eine selektiv permeable Membran hin zur höheren Konzentration gelöster Teilchen",
+      "Transport von Ionen unter ATP-Verbrauch",
+      "Aufnahme großer Partikel durch Einstülpung",
+      "Diffusion von Zucker durch jede Membran"
+     ],
+     "loesung": "Diffusion von Wasser durch eine selektiv permeable Membran hin zur höheren Konzentration gelöster Teilchen",
+     "erklaerung": "Wasser folgt dem Konzentrationsgefälle der gelösten Stoffe."
+    },
+    {
+     "id": "abze-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert mit einer Pflanzenzelle in einer stark konzentrierten Salzlösung?",
+     "optionen": [
+      "Plasmolyse: Wasser strömt aus, der Protoplast löst sich von der Zellwand",
+      "Die Zelle platzt.",
+      "Nichts.",
+      "Die Zellwand löst sich auf."
+     ],
+     "loesung": "Plasmolyse: Wasser strömt aus, der Protoplast löst sich von der Zellwand",
+     "erklaerung": "Die Außenlösung ist hypertonisch."
+    },
+    {
+     "id": "abze-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was kennzeichnet aktiven Transport?",
+     "optionen": [
+      "Transport gegen ein Konzentrationsgefälle unter Energieverbrauch (ATP)",
+      "Transport ohne Energie entlang des Gefälles",
+      "Diffusion durch Lipide",
+      "Osmose"
+     ],
+     "loesung": "Transport gegen ein Konzentrationsgefälle unter Energieverbrauch (ATP)",
+     "erklaerung": "Beispiel: Natrium-Kalium-Pumpe."
+    },
+    {
+     "id": "abze-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Beobachtung stützt die Endosymbiontentheorie?",
+     "optionen": [
+      "Mitochondrien und Chloroplasten haben eigene ringförmige DNA und eine Doppelmembran.",
+      "Ribosomen sind in allen Zellen gleich.",
+      "Pflanzen haben Zellwände.",
+      "Lysosomen enthalten Enzyme."
+     ],
+     "loesung": "Mitochondrien und Chloroplasten haben eigene ringförmige DNA und eine Doppelmembran.",
+     "erklaerung": "Sie stammen vermutlich von aufgenommenen Prokaryoten ab."
+    },
+    {
+     "id": "abze-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Struktur haben Pflanzenzellen, aber Tierzellen nicht?",
+     "optionen": [
+      "Zellwand aus Cellulose",
+      "Zellmembran",
+      "Mitochondrien",
+      "Ribosomen"
+     ],
+     "loesung": "Zellwand aus Cellulose",
+     "erklaerung": "Dazu Chloroplasten und meist eine große Zentralvakuole."
+    },
+    {
+     "id": "abze-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Endocytose?",
+     "optionen": [
+      "Aufnahme von Stoffen durch Einstülpen der Membran und Vesikelbildung",
+      "Abgabe von Stoffen nach außen",
+      "Zellteilung",
+      "Diffusion von Gasen"
+     ],
+     "loesung": "Aufnahme von Stoffen durch Einstülpen der Membran und Vesikelbildung",
+     "erklaerung": "Gegenstück: Exocytose."
+    },
+    {
+     "id": "abze-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Lichtmikroskop vergrößert mit Objektiv 40× und Okular 10×. Wie groß ist die Gesamtvergrößerung?",
+     "loesung": 400,
+     "erklaerung": "40 · 10 = 400-fach."
+    },
+    {
+     "id": "abze-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum braucht man für Ribosomen ein Elektronenmikroskop?",
+     "optionen": [
+      "Sie sind kleiner als die Auflösungsgrenze des Lichtmikroskops (etwa 0,2 µm).",
+      "Sie sind durchsichtig.",
+      "Sie bewegen sich zu schnell.",
+      "Sie existieren nur in toten Zellen."
+     ],
+     "loesung": "Sie sind kleiner als die Auflösungsgrenze des Lichtmikroskops (etwa 0,2 µm).",
+     "erklaerung": "Ribosomen sind etwa 20–30 nm groß."
+    },
+    {
+     "id": "abze-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bakterien besitzen Ribosomen.",
+     "optionen": [
+      "Jede Zelle braucht Ribosomen für die Proteinbiosynthese.",
+      "Ribosomen gibt es nur in Eukaryoten.",
+      "Bakterien stellen keine Proteine her."
+     ],
+     "begruendung": "Jede Zelle braucht Ribosomen für die Proteinbiosynthese.",
+     "loesung": true,
+     "erklaerung": "Prokaryoten haben kleinere 70S-Ribosomen."
+    },
+    {
+     "id": "abze-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Diffusion?",
+     "optionen": [
+      "die Ausbreitung von Teilchen vom Ort höherer zum Ort niedrigerer Konzentration durch Eigenbewegung",
+      "Transport unter ATP-Verbrauch",
+      "Bewegung nur von Wasser",
+      "Aufnahme durch Einstülpung"
+     ],
+     "loesung": "die Ausbreitung von Teilchen vom Ort höherer zum Ort niedrigerer Konzentration durch Eigenbewegung",
+     "erklaerung": "Sie läuft ohne Energiezufuhr ab."
+    }
+   ]
+  },
+  {
+   "id": "abio-stoffwechsel",
+   "titel": "Stoffwechsel: Enzyme, Fotosynthese, Zellatmung",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "abio-zelle"
+   ],
+   "aufgaben": [
+    {
+     "id": "abst-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die Summengleichung der Fotosynthese?",
+     "optionen": [
+      "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (mit Lichtenergie)",
+      "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
+      "6 O₂ + 6 H₂O → C₆H₁₂O₆ + 6 CO₂",
+      "CO₂ + O₂ → C₆H₁₂O₆"
+     ],
+     "loesung": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (mit Lichtenergie)",
+     "erklaerung": "Die Zellatmung ist die Umkehrung in der Bilanz."
+    },
+    {
+     "id": "abst-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Woher stammt der bei der Fotosynthese freigesetzte Sauerstoff?",
+     "optionen": [
+      "aus der Spaltung von Wasser (Fotolyse)",
+      "aus CO₂",
+      "aus Glucose",
+      "aus der Luft"
+     ],
+     "loesung": "aus der Spaltung von Wasser (Fotolyse)",
+     "erklaerung": "Nachgewiesen mit markiertem Sauerstoff."
+    },
+    {
+     "id": "abst-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo läuft der Calvin-Zyklus ab?",
+     "optionen": [
+      "im Stroma der Chloroplasten",
+      "in der Thylakoidmembran",
+      "in den Mitochondrien",
+      "im Zellkern"
+     ],
+     "loesung": "im Stroma der Chloroplasten",
+     "erklaerung": "Lichtabhängige Reaktion: Thylakoide. Calvin-Zyklus: Stroma."
+    },
+    {
+     "id": "abst-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Produkte der lichtabhängigen Reaktion braucht der Calvin-Zyklus?",
+     "optionen": [
+      "ATP und NADPH",
+      "Glucose und O₂",
+      "CO₂ und H₂O",
+      "Pyruvat und ATP"
+     ],
+     "loesung": "ATP und NADPH",
+     "erklaerung": "Damit wird CO₂ zu Zucker reduziert."
+    },
+    {
+     "id": "abst-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Enzym fixiert CO₂ im Calvin-Zyklus?",
+     "optionen": [
+      "RuBisCO",
+      "ATP-Synthase",
+      "Amylase",
+      "DNA-Polymerase"
+     ],
+     "loesung": "RuBisCO",
+     "erklaerung": "Eines der häufigsten Proteine der Erde."
+    },
+    {
+     "id": "abst-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo findet die Glykolyse statt?",
+     "optionen": [
+      "im Cytoplasma",
+      "in der Mitochondrienmatrix",
+      "an der inneren Mitochondrienmembran",
+      "im Chloroplasten"
+     ],
+     "loesung": "im Cytoplasma",
+     "erklaerung": "Glucose wird zu zwei Pyruvat abgebaut."
+    },
+    {
+     "id": "abst-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo findet der Citratzyklus statt?",
+     "optionen": [
+      "in der Mitochondrienmatrix",
+      "im Cytoplasma",
+      "in der Zellmembran",
+      "im Golgi-Apparat"
+     ],
+     "loesung": "in der Mitochondrienmatrix",
+     "erklaerung": "Dort wird der Kohlenstoff zu CO₂ oxidiert."
+    },
+    {
+     "id": "abst-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Rolle spielt Sauerstoff in der Zellatmung?",
+     "optionen": [
+      "Er ist der Endakzeptor der Elektronen in der Atmungskette und wird zu Wasser reduziert.",
+      "Er wird zu CO₂.",
+      "Er spaltet Glucose.",
+      "Er liefert Wasserstoff."
+     ],
+     "loesung": "Er ist der Endakzeptor der Elektronen in der Atmungskette und wird zu Wasser reduziert.",
+     "erklaerung": "Ohne O₂ kommt die Atmungskette zum Erliegen."
+    },
+    {
+     "id": "abst-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele ATP gewinnt eine Zelle netto aus einem Glucosemolekül bei der Milchsäuregärung?",
+     "loesung": 2,
+     "erklaerung": "Nur die Glykolyse liefert ATP: netto 2."
+    },
+    {
+     "id": "abst-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was entsteht bei der alkoholischen Gärung aus Pyruvat?",
+     "optionen": [
+      "Ethanol und CO₂",
+      "Milchsäure",
+      "Wasser und O₂",
+      "Glucose"
+     ],
+     "loesung": "Ethanol und CO₂",
+     "erklaerung": "Hefen nutzen sie, z. B. beim Brotbacken."
+    },
+    {
+     "id": "abst-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das aktive Zentrum eines Enzyms?",
+     "optionen": [
+      "der Bereich, in dem das Substrat bindet und umgesetzt wird",
+      "der Ort der DNA-Speicherung",
+      "das Produkt der Reaktion",
+      "ein Cofaktor"
+     ],
+     "loesung": "der Bereich, in dem das Substrat bindet und umgesetzt wird",
+     "erklaerung": "Schlüssel-Schloss- bzw. Induced-fit-Modell."
+    },
+    {
+     "id": "abst-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum sinkt die Enzymaktivität bei sehr hohen Temperaturen?",
+     "optionen": [
+      "Das Enzym denaturiert: Seine räumliche Struktur geht verloren.",
+      "Das Substrat verdampft.",
+      "Das Enzym teilt sich.",
+      "Die Reaktion wird exotherm."
+     ],
+     "loesung": "Das Enzym denaturiert: Seine räumliche Struktur geht verloren.",
+     "erklaerung": "Bis zum Temperaturoptimum steigt die Aktivität (RGT-Regel), danach fällt sie stark."
+    },
+    {
+     "id": "abst-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt ein kompetitiver Hemmstoff?",
+     "optionen": [
+      "Er besetzt das aktive Zentrum; mehr Substrat kann ihn verdrängen.",
+      "Er bindet an anderer Stelle und verändert die Form dauerhaft.",
+      "Er zerstört das Substrat.",
+      "Er erhöht die Temperatur."
+     ],
+     "loesung": "Er besetzt das aktive Zentrum; mehr Substrat kann ihn verdrängen.",
+     "erklaerung": "Allosterische Hemmung: Bindung außerhalb des aktiven Zentrums."
+    },
+    {
+     "id": "abst-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was senkt ein Enzym?",
+     "optionen": [
+      "die Aktivierungsenergie einer Reaktion",
+      "die Reaktionsenergie insgesamt",
+      "die Temperatur",
+      "die Menge des Produkts im Gleichgewicht"
+     ],
+     "loesung": "die Aktivierungsenergie einer Reaktion",
+     "erklaerung": "Enzyme sind Biokatalysatoren."
+    },
+    {
+     "id": "abst-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt der limitierende Faktor bei der Fotosynthese an?",
+     "optionen": [
+      "der Faktor im Minimum, der die Fotosyntheserate begrenzt",
+      "der Faktor, der am häufigsten vorkommt",
+      "immer die Temperatur",
+      "die Menge an Glucose"
+     ],
+     "loesung": "der Faktor im Minimum, der die Fotosyntheserate begrenzt",
+     "erklaerung": "Licht, CO₂ oder Temperatur können begrenzen."
+    },
+    {
+     "id": "abst-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo arbeitet die ATP-Synthase in den Mitochondrien?",
+     "optionen": [
+      "in der inneren Mitochondrienmembran",
+      "in der äußeren Membran",
+      "im Cytoplasma",
+      "im Zellkern"
+     ],
+     "loesung": "in der inneren Mitochondrienmembran",
+     "erklaerung": "Ein Protonengradient treibt sie an (Chemiosmose)."
+    },
+    {
+     "id": "abst-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Pflanzen betreiben nur Fotosynthese und keine Zellatmung.",
+     "optionen": [
+      "Auch Pflanzen veratmen Zucker in ihren Mitochondrien.",
+      "Pflanzen haben keine Mitochondrien.",
+      "Zellatmung gibt es nur bei Tieren."
+     ],
+     "begruendung": "Auch Pflanzen veratmen Zucker in ihren Mitochondrien.",
+     "loesung": false,
+     "erklaerung": "Tagsüber überwiegt meist die Fotosynthese."
+    },
+    {
+     "id": "abst-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Stoff ist der universelle Energieträger der Zelle?",
+     "optionen": [
+      "ATP (Adenosintriphosphat)",
+      "DNA",
+      "Glucose",
+      "Wasser"
+     ],
+     "loesung": "ATP (Adenosintriphosphat)",
+     "erklaerung": "Energie wird bei der Abspaltung von Phosphat frei."
+    },
+    {
+     "id": "abst-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung hat eine Erhöhung der CO₂-Konzentration auf die Fotosyntheserate bei viel Licht?",
+     "optionen": [
+      "Sie steigt, bis ein anderer Faktor begrenzt.",
+      "Sie sinkt sofort auf 0.",
+      "Sie bleibt immer gleich.",
+      "Die Pflanze stirbt."
+     ],
+     "loesung": "Sie steigt, bis ein anderer Faktor begrenzt.",
+     "erklaerung": "CO₂ ist oft der limitierende Faktor."
+    },
+    {
+     "id": "abst-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat Chlorophyll?",
+     "optionen": [
+      "Es absorbiert Lichtenergie, vor allem im roten und blauen Bereich.",
+      "Es speichert Glucose.",
+      "Es transportiert Wasser.",
+      "Es bildet die Zellwand."
+     ],
+     "loesung": "Es absorbiert Lichtenergie, vor allem im roten und blauen Bereich.",
+     "erklaerung": "Grünes Licht wird kaum absorbiert und reflektiert."
+    }
+   ]
+  },
+  {
+   "id": "abio-genetik",
+   "titel": "Genetik und Molekularbiologie",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "abio-zelle"
+   ],
+   "aufgaben": [
+    {
+     "id": "abge-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher DNA-Strang ist komplementär zu ATG CCA?",
+     "optionen": [
+      "TAC GGT",
+      "ATG CCA",
+      "TGG CAT",
+      "AUG CCA"
+     ],
+     "loesung": "TAC GGT",
+     "erklaerung": "Basenpaarung: A–T und G–C.",
+     "tags": [
+      "basenpaarung"
+     ]
+    },
+    {
+     "id": "abge-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher DNA-Strang ist komplementär zu GGC TTA?",
+     "optionen": [
+      "CCG AAT",
+      "GGC TTA",
+      "TAA GCC",
+      "GGC UUA"
+     ],
+     "loesung": "CCG AAT",
+     "erklaerung": "Basenpaarung: A–T und G–C.",
+     "tags": [
+      "basenpaarung"
+     ]
+    },
+    {
+     "id": "abge-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher DNA-Strang ist komplementär zu TTA GCA?",
+     "optionen": [
+      "AAT CGT",
+      "TTA GCA",
+      "TGC TAA",
+      "UUA GCA"
+     ],
+     "loesung": "AAT CGT",
+     "erklaerung": "Basenpaarung: A–T und G–C.",
+     "tags": [
+      "basenpaarung"
+     ]
+    },
+    {
+     "id": "abge-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine doppelsträngige DNA enthält 20 % Adenin. Wie viel Prozent Guanin enthält sie?",
+     "einheit": "%",
+     "loesung": 30,
+     "erklaerung": "A = T = 20 %, also G + C = 60 %, G = 30 %."
+    },
+    {
+     "id": "abge-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine doppelsträngige DNA enthält 30 % Adenin. Wie viel Prozent Guanin enthält sie?",
+     "einheit": "%",
+     "loesung": 20,
+     "erklaerung": "A = T = 30 %, also G + C = 40 %, G = 20 %."
+    },
+    {
+     "id": "abge-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine doppelsträngige DNA enthält 15 % Adenin. Wie viel Prozent Guanin enthält sie?",
+     "einheit": "%",
+     "loesung": 35,
+     "erklaerung": "A = T = 15 %, also G + C = 70 %, G = 35 %."
+    },
+    {
+     "id": "abge-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele DNA-Kopien entstehen in der PCR aus einem Molekül nach 10 Zyklen (theoretisch)?",
+     "loesung": 1024,
+     "erklaerung": "Verdopplung pro Zyklus: 2^10 = 1.024."
+    },
+    {
+     "id": "abge-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele DNA-Kopien entstehen in der PCR aus einem Molekül nach 20 Zyklen (theoretisch)?",
+     "loesung": 1048576,
+     "erklaerung": "Verdopplung pro Zyklus: 2^20 = 1.048.576."
+    },
+    {
+     "id": "abge-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele DNA-Kopien entstehen in der PCR aus einem Molekül nach 30 Zyklen (theoretisch)?",
+     "loesung": 1073741824,
+     "erklaerung": "Verdopplung pro Zyklus: 2^30 = 1.073.741.824."
+    },
+    {
+     "id": "abge-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Base ersetzt in der RNA das Thymin?",
+     "optionen": [
+      "Uracil",
+      "Adenin",
+      "Cytosin",
+      "Guanin"
+     ],
+     "loesung": "Uracil",
+     "erklaerung": "RNA: A, U, G, C."
+    },
+    {
+     "id": "abge-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „semikonservative Replikation“?",
+     "optionen": [
+      "Jede neue DNA besteht aus einem alten und einem neuen Strang.",
+      "Die alte DNA bleibt ganz erhalten.",
+      "Beide Stränge werden neu gebildet.",
+      "Nur jede zweite Base wird kopiert."
+     ],
+     "loesung": "Jede neue DNA besteht aus einem alten und einem neuen Strang.",
+     "erklaerung": "Nachgewiesen im Meselson-Stahl-Experiment."
+    },
+    {
+     "id": "abge-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was geschieht bei der Transkription?",
+     "optionen": [
+      "Ein DNA-Abschnitt wird in mRNA umgeschrieben.",
+      "mRNA wird in Protein übersetzt.",
+      "DNA wird verdoppelt.",
+      "Chromosomen werden getrennt."
+     ],
+     "loesung": "Ein DNA-Abschnitt wird in mRNA umgeschrieben.",
+     "erklaerung": "Bei Eukaryoten im Zellkern."
+    },
+    {
+     "id": "abge-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was geschieht bei der Translation?",
+     "optionen": [
+      "Die Basenfolge der mRNA wird an Ribosomen in eine Aminosäurekette übersetzt.",
+      "DNA wird abgelesen.",
+      "Proteine werden abgebaut.",
+      "Chromosomen werden kopiert."
+     ],
+     "loesung": "Die Basenfolge der mRNA wird an Ribosomen in eine Aminosäurekette übersetzt.",
+     "erklaerung": "tRNA bringt passende Aminosäuren (Codon–Anticodon)."
+    },
+    {
+     "id": "abge-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „der genetische Code ist degeneriert (redundant)“?",
+     "optionen": [
+      "Mehrere Codons codieren dieselbe Aminosäure.",
+      "Ein Codon codiert mehrere Aminosäuren.",
+      "Der Code ist bei jedem Lebewesen anders.",
+      "Der Code verändert sich ständig."
+     ],
+     "loesung": "Mehrere Codons codieren dieselbe Aminosäure.",
+     "erklaerung": "64 Codons für 20 Aminosäuren."
+    },
+    {
+     "id": "abge-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Aus wie vielen Basen besteht ein Codon?",
+     "loesung": 3,
+     "erklaerung": "Triplett."
+    },
+    {
+     "id": "abge-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Mutation verändert meist das ganze folgende Protein?",
+     "optionen": [
+      "eine Rasterschubmutation (Insertion oder Deletion einer Base)",
+      "eine stumme Mutation",
+      "eine Missense-Mutation",
+      "eine Mutation im Intron"
+     ],
+     "loesung": "eine Rasterschubmutation (Insertion oder Deletion einer Base)",
+     "erklaerung": "Das Leseraster verschiebt sich."
+    },
+    {
+     "id": "abge-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Spaltungsverhältnis ergibt sich in der F2-Generation eines monohybriden dominant-rezessiven Erbgangs?",
+     "optionen": [
+      "3 : 1 im Phänotyp",
+      "1 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 2 : 1 im Phänotyp"
+     ],
+     "loesung": "3 : 1 im Phänotyp",
+     "erklaerung": "Genotypen 1 : 2 : 1, Phänotypen 3 : 1."
+    },
+    {
+     "id": "abge-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt die dritte Mendelsche Regel?",
+     "optionen": [
+      "Unabhängige Neukombination der Gene (bei Genen auf verschiedenen Chromosomen)",
+      "Uniformität der F1",
+      "Spaltung in der F2",
+      "Vererbung erworbener Eigenschaften"
+     ],
+     "loesung": "Unabhängige Neukombination der Gene (bei Genen auf verschiedenen Chromosomen)",
+     "erklaerung": "Dihybrider Erbgang: 9 : 3 : 3 : 1."
+    },
+    {
+     "id": "abge-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Ergebnis der Meiose?",
+     "optionen": [
+      "vier haploide Zellen mit neu kombinierten Chromosomen",
+      "zwei identische diploide Zellen",
+      "eine diploide Zelle",
+      "vier diploide Zellen"
+     ],
+     "loesung": "vier haploide Zellen mit neu kombinierten Chromosomen",
+     "erklaerung": "Crossing-over sorgt für Rekombination."
+    },
+    {
+     "id": "abge-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Genotyp und Phänotyp?",
+     "optionen": [
+      "Genotyp: Erbanlagen. Phänotyp: das Erscheinungsbild.",
+      "Es gibt keinen Unterschied.",
+      "Genotyp: Aussehen. Phänotyp: Gene.",
+      "Phänotyp gibt es nur bei Pflanzen."
+     ],
+     "loesung": "Genotyp: Erbanlagen. Phänotyp: das Erscheinungsbild.",
+     "erklaerung": "Der Phänotyp entsteht aus Genotyp und Umwelt."
+    },
+    {
+     "id": "abge-021",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dient CRISPR/Cas9?",
+     "optionen": [
+      "zum gezielten Schneiden und Verändern von DNA an bestimmten Stellen",
+      "zum Vervielfältigen von DNA",
+      "zum Färben von Chromosomen",
+      "zum Zählen von Zellen"
+     ],
+     "loesung": "zum gezielten Schneiden und Verändern von DNA an bestimmten Stellen",
+     "erklaerung": "Eine Leit-RNA führt Cas9 an die Zielsequenz."
+    },
+    {
+     "id": "abge-022",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Temperaturstufe trennt bei der PCR die DNA-Stränge?",
+     "optionen": [
+      "etwa 95 °C (Denaturierung)",
+      "etwa 37 °C",
+      "etwa 0 °C",
+      "etwa 150 °C"
+     ],
+     "loesung": "etwa 95 °C (Denaturierung)",
+     "erklaerung": "Danach Anlagerung der Primer (Annealing) und Verlängerung (Elongation)."
+    }
+   ]
+  },
+  {
+   "id": "abio-neuro",
+   "titel": "Neurobiologie",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "abio-zelle"
+   ],
+   "aufgaben": [
+    {
+     "id": "abne-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist das Ruhepotenzial einer Nervenzelle ungefähr (in mV)?",
+     "toleranz": 10,
+     "einheit": "mV",
+     "loesung": -70,
+     "erklaerung": "Etwa −70 mV, innen negativ gegenüber außen."
+    },
+    {
+     "id": "abne-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Ionenbewegung verursacht die Depolarisation beim Aktionspotenzial?",
+     "optionen": [
+      "Einstrom von Na⁺-Ionen durch spannungsgesteuerte Kanäle",
+      "Ausstrom von K⁺-Ionen",
+      "Einstrom von Cl⁻-Ionen",
+      "Ausstrom von Na⁺-Ionen"
+     ],
+     "loesung": "Einstrom von Na⁺-Ionen durch spannungsgesteuerte Kanäle",
+     "erklaerung": "Die Repolarisation folgt durch K⁺-Ausstrom."
+    },
+    {
+     "id": "abne-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was leistet die Natrium-Kalium-Pumpe?",
+     "optionen": [
+      "Sie transportiert 3 Na⁺ hinaus und 2 K⁺ hinein und hält die Ionengradienten aufrecht (ATP).",
+      "Sie erzeugt allein das Aktionspotenzial.",
+      "Sie lässt Ionen frei diffundieren.",
+      "Sie schüttet Transmitter aus."
+     ],
+     "loesung": "Sie transportiert 3 Na⁺ hinaus und 2 K⁺ hinein und hält die Ionengradienten aufrecht (ATP).",
+     "erklaerung": "Aktiver Transport."
+    },
+    {
+     "id": "abne-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet das Alles-oder-Nichts-Prinzip?",
+     "optionen": [
+      "Ein Aktionspotenzial entsteht nur bei Überschreiten des Schwellenwerts und dann immer gleich stark.",
+      "Stärkere Reize erzeugen höhere Aktionspotenziale.",
+      "Es entstehen nie Aktionspotenziale.",
+      "Alle Nerven feuern gleichzeitig."
+     ],
+     "loesung": "Ein Aktionspotenzial entsteht nur bei Überschreiten des Schwellenwerts und dann immer gleich stark.",
+     "erklaerung": "Reizstärke wird über die Frequenz codiert."
+    },
+    {
+     "id": "abne-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist die Erregungsleitung bei myelinisierten Axonen schneller?",
+     "optionen": [
+      "Die Erregung springt von Schnürring zu Schnürring (saltatorische Leitung).",
+      "Myelin leitet Strom wie ein Kabel ohne Verluste.",
+      "Die Axone sind kürzer.",
+      "Es gibt keine Ionenkanäle."
+     ],
+     "loesung": "Die Erregung springt von Schnürring zu Schnürring (saltatorische Leitung).",
+     "erklaerung": "Ranviersche Schnürringe."
+    },
+    {
+     "id": "abne-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was löst die Transmitterausschüttung an der Synapse aus?",
+     "optionen": [
+      "Einstrom von Ca²⁺-Ionen in die Endknöpfchen",
+      "Einstrom von K⁺",
+      "Abbau von ATP im Zellkern",
+      "Ausstrom von Na⁺"
+     ],
+     "loesung": "Einstrom von Ca²⁺-Ionen in die Endknöpfchen",
+     "erklaerung": "Vesikel verschmelzen mit der präsynaptischen Membran (Exocytose)."
+    },
+    {
+     "id": "abne-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was macht die Acetylcholinesterase?",
+     "optionen": [
+      "Sie spaltet Acetylcholin im synaptischen Spalt und beendet so das Signal.",
+      "Sie bildet Acetylcholin.",
+      "Sie öffnet Na⁺-Kanäle.",
+      "Sie bildet Myelin."
+     ],
+     "loesung": "Sie spaltet Acetylcholin im synaptischen Spalt und beendet so das Signal.",
+     "erklaerung": "Hemmstoffe dieses Enzyms führen zu Dauererregung."
+    },
+    {
+     "id": "abne-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt Curare?",
+     "optionen": [
+      "Es blockiert Acetylcholin-Rezeptoren an der motorischen Endplatte und lähmt.",
+      "Es hemmt die Acetylcholinesterase.",
+      "Es verstärkt die Transmitterausschüttung.",
+      "Es öffnet Ca²⁺-Kanäle."
+     ],
+     "loesung": "Es blockiert Acetylcholin-Rezeptoren an der motorischen Endplatte und lähmt.",
+     "erklaerung": "Kompetitive Hemmung am Rezeptor."
+    },
+    {
+     "id": "abne-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist räumliche Summation?",
+     "optionen": [
+      "Gleichzeitige Signale mehrerer Synapsen addieren sich am Axonhügel.",
+      "Ein Signal wiederholt sich schnell.",
+      "Signale werden im Raum gespeichert.",
+      "Synapsen verschmelzen."
+     ],
+     "loesung": "Gleichzeitige Signale mehrerer Synapsen addieren sich am Axonhügel.",
+     "erklaerung": "Zeitliche Summation: schnell nacheinander eintreffende Signale einer Synapse."
+    },
+    {
+     "id": "abne-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein IPSP?",
+     "optionen": [
+      "ein hemmendes postsynaptisches Potenzial (Hyperpolarisation)",
+      "ein erregendes Potenzial",
+      "ein Aktionspotenzial",
+      "ein Ruhepotenzial"
+     ],
+     "loesung": "ein hemmendes postsynaptisches Potenzial (Hyperpolarisation)",
+     "erklaerung": "Oft durch Cl⁻-Einstrom."
+    },
+    {
+     "id": "abne-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Refraktärzeit?",
+     "optionen": [
+      "kurze Zeit nach einem Aktionspotenzial, in der kein neues ausgelöst werden kann",
+      "die Zeit bis zum Reiz",
+      "die Länge eines Axons",
+      "die Ausschüttung von Transmittern"
+     ],
+     "loesung": "kurze Zeit nach einem Aktionspotenzial, in der kein neues ausgelöst werden kann",
+     "erklaerung": "Sie sorgt für die Richtung der Erregungsleitung."
+    },
+    {
+     "id": "abne-012",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Phasen des Aktionspotenzials zu.",
+     "loesung": [
+      [
+       "Depolarisation",
+       "Na⁺ strömt ein"
+      ],
+      [
+       "Repolarisation",
+       "K⁺ strömt aus"
+      ],
+      [
+       "Hyperpolarisation",
+       "Potenzial kurz negativer als Ruhepotenzial"
+      ]
+     ],
+     "erklaerung": "Danach stellt sich das Ruhepotenzial wieder ein."
+    },
+    {
+     "id": "abne-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Woraus besteht ein Neuron grob?",
+     "optionen": [
+      "Dendriten, Zellkörper, Axon mit Endknöpfchen",
+      "Zellwand, Chloroplast, Vakuole",
+      "nur aus einem Axon",
+      "aus Muskelfasern"
+     ],
+     "loesung": "Dendriten, Zellkörper, Axon mit Endknöpfchen",
+     "erklaerung": "Dendriten empfangen, das Axon leitet weiter."
+    },
+    {
+     "id": "abne-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt das Insektizid E 605 (Parathion)?",
+     "optionen": [
+      "Es hemmt die Acetylcholinesterase, Acetylcholin bleibt im Spalt: Dauererregung.",
+      "Es blockiert Na⁺-Kanäle.",
+      "Es verhindert die Ca²⁺-Ausschüttung.",
+      "Es löst Myelin auf."
+     ],
+     "loesung": "Es hemmt die Acetylcholinesterase, Acetylcholin bleibt im Spalt: Dauererregung.",
+     "erklaerung": "Lebensgefährlich auch für Menschen."
+    },
+    {
+     "id": "abne-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie wird die Reizstärke im Nervensystem codiert?",
+     "optionen": [
+      "über die Frequenz der Aktionspotenziale",
+      "über die Höhe der Aktionspotenziale",
+      "über die Länge der Axone",
+      "gar nicht"
+     ],
+     "loesung": "über die Frequenz der Aktionspotenziale",
+     "erklaerung": "Frequenzcodierung."
+    },
+    {
+     "id": "abne-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Rezeptorpotenzial?",
+     "optionen": [
+      "eine abgestufte Potenzialänderung einer Sinneszelle, die von der Reizstärke abhängt",
+      "ein Alles-oder-Nichts-Signal",
+      "die Ausschüttung von Hormonen",
+      "das Ruhepotenzial"
+     ],
+     "loesung": "eine abgestufte Potenzialänderung einer Sinneszelle, die von der Reizstärke abhängt",
+     "erklaerung": "Es wird in Aktionspotenziale umgesetzt."
+    },
+    {
+     "id": "abne-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine chemische Synapse leitet Signale in beide Richtungen.",
+     "optionen": [
+      "Transmitter werden nur präsynaptisch ausgeschüttet, Rezeptoren sitzen postsynaptisch.",
+      "Synapsen sind immer elektrisch.",
+      "Die Richtung ist zufällig."
+     ],
+     "begruendung": "Transmitter werden nur präsynaptisch ausgeschüttet, Rezeptoren sitzen postsynaptisch.",
+     "loesung": false,
+     "erklaerung": "Die Signalübertragung ist gerichtet."
+    },
+    {
+     "id": "abne-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt Langzeitpotenzierung?",
+     "optionen": [
+      "eine dauerhafte Verstärkung synaptischer Übertragung nach häufiger Aktivierung, Grundlage von Lernen",
+      "das Absterben von Neuronen",
+      "die Leitung im Rückenmark",
+      "die Wirkung von Curare"
+     ],
+     "loesung": "eine dauerhafte Verstärkung synaptischer Übertragung nach häufiger Aktivierung, Grundlage von Lernen",
+     "erklaerung": "Synaptische Plastizität."
+    },
+    {
+     "id": "abne-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Ladung hat das Zellinnere im Ruhezustand?",
+     "optionen": [
+      "negativ gegenüber außen",
+      "positiv",
+      "neutral",
+      "wechselnd"
+     ],
+     "loesung": "negativ gegenüber außen",
+     "erklaerung": "Etwa −70 mV."
+    },
+    {
+     "id": "abne-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aufgabe haben die Dendriten?",
+     "optionen": [
+      "Signale von anderen Zellen aufnehmen",
+      "Signale weiterleiten zum Muskel",
+      "Myelin bilden",
+      "Transmitter abbauen"
+     ],
+     "loesung": "Signale von anderen Zellen aufnehmen",
+     "erklaerung": "Sie bilden die Empfangsseite."
+    }
+   ]
+  },
+  {
+   "id": "abio-oekologie",
+   "titel": "Ökologie",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "nw-oekologie"
+   ],
+   "aufgaben": [
+    {
+     "id": "aboe-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Pflanzenschicht speichert 10.000 kJ. Wie viel Energie steht etwa auf der 2. Konsumentenstufe zur Verfügung (10-%-Regel)?",
+     "toleranz": 0.01,
+     "einheit": "kJ",
+     "loesung": 100.00000000000001,
+     "erklaerung": "Je Stufe etwa 10 %: 10.000 · 0,1^2 = 100 kJ."
+    },
+    {
+     "id": "aboe-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Pflanzenschicht speichert 50.000 kJ. Wie viel Energie steht etwa auf der 3. Konsumentenstufe zur Verfügung (10-%-Regel)?",
+     "toleranz": 0.01,
+     "einheit": "kJ",
+     "loesung": 50.000000000000014,
+     "erklaerung": "Je Stufe etwa 10 %: 50.000 · 0,1^3 = 50 kJ."
+    },
+    {
+     "id": "aboe-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Pflanzenschicht speichert 2.000 kJ. Wie viel Energie steht etwa auf der 1. Konsumentenstufe zur Verfügung (10-%-Regel)?",
+     "toleranz": 0.01,
+     "einheit": "kJ",
+     "loesung": 200,
+     "erklaerung": "Je Stufe etwa 10 %: 2.000 · 0,1^1 = 200 kJ."
+    },
+    {
+     "id": "aboe-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was sind abiotische Faktoren?",
+     "optionen": [
+      "unbelebte Umweltfaktoren wie Temperatur, Licht, Wasser",
+      "Lebewesen in der Umgebung",
+      "Krankheiten",
+      "Fressfeinde"
+     ],
+     "loesung": "unbelebte Umweltfaktoren wie Temperatur, Licht, Wasser",
+     "erklaerung": "Biotische Faktoren: Konkurrenz, Räuber, Parasiten …"
+    },
+    {
+     "id": "aboe-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt eine Toleranzkurve?",
+     "optionen": [
+      "die Aktivität oder Häufigkeit einer Art in Abhängigkeit von einem Umweltfaktor mit Optimum und Pessima",
+      "den Verlauf eines Jahres",
+      "die Nahrungskette",
+      "die Zahl der Gene"
+     ],
+     "loesung": "die Aktivität oder Häufigkeit einer Art in Abhängigkeit von einem Umweltfaktor mit Optimum und Pessima",
+     "erklaerung": "Stenök: enger Toleranzbereich. Euryök: weiter Bereich."
+    },
+    {
+     "id": "aboe-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das Konkurrenzausschlussprinzip?",
+     "optionen": [
+      "Zwei Arten mit gleicher ökologischer Nische können nicht dauerhaft nebeneinander bestehen.",
+      "Konkurrenz gibt es nur innerhalb einer Art.",
+      "Alle Arten konkurrieren gleich stark.",
+      "Räuber verdrängen Beute."
+     ],
+     "loesung": "Zwei Arten mit gleicher ökologischer Nische können nicht dauerhaft nebeneinander bestehen.",
+     "erklaerung": "Folge: Nischendifferenzierung."
+    },
+    {
+     "id": "aboe-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine ökologische Nische?",
+     "optionen": [
+      "die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt (ihr „Beruf“)",
+      "der Wohnort einer Art",
+      "eine Höhle",
+      "ein Nahrungsnetz"
+     ],
+     "loesung": "die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt (ihr „Beruf“)",
+     "erklaerung": "Nicht nur der Ort, sondern die Ansprüche und Rolle."
+    },
+    {
+     "id": "aboe-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was sagt die erste Lotka-Volterra-Regel?",
+     "optionen": [
+      "Räuber- und Beutepopulation schwanken periodisch, die Räuberkurve folgt phasenverschoben.",
+      "Beide Populationen bleiben konstant.",
+      "Die Räuber sterben immer aus.",
+      "Die Beute wächst unbegrenzt."
+     ],
+     "loesung": "Räuber- und Beutepopulation schwanken periodisch, die Räuberkurve folgt phasenverschoben.",
+     "erklaerung": "Modellhafte Annahme, in der Natur oft überlagert."
+    },
+    {
+     "id": "aboe-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Symbiose?",
+     "optionen": [
+      "ein Zusammenleben zweier Arten zum gegenseitigen Nutzen",
+      "ein Zusammenleben zum Schaden einer Art",
+      "ein Fressen-und-gefressen-Werden",
+      "eine Konkurrenz um Nahrung"
+     ],
+     "loesung": "ein Zusammenleben zweier Arten zum gegenseitigen Nutzen",
+     "erklaerung": "Beispiel: Flechte (Pilz und Alge)."
+    },
+    {
+     "id": "aboe-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verläuft logistisches Wachstum einer Population?",
+     "optionen": [
+      "erst fast exponentiell, dann abflachend bis zur Kapazitätsgrenze K",
+      "immer exponentiell",
+      "linear",
+      "erst fallend, dann steigend"
+     ],
+     "loesung": "erst fast exponentiell, dann abflachend bis zur Kapazitätsgrenze K",
+     "erklaerung": "Begrenzte Ressourcen bremsen das Wachstum."
+    },
+    {
+     "id": "aboe-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Destruenten?",
+     "optionen": [
+      "Organismen, die tote Biomasse zu anorganischen Stoffen abbauen",
+      "Pflanzen",
+      "Pflanzenfresser",
+      "Spitzenräuber"
+     ],
+     "loesung": "Organismen, die tote Biomasse zu anorganischen Stoffen abbauen",
+     "erklaerung": "Bakterien und Pilze schließen den Stoffkreislauf."
+    },
+    {
+     "id": "aboe-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was kennzeichnet r-Strategen?",
+     "optionen": [
+      "viele Nachkommen, wenig Brutpflege, schnelle Vermehrung",
+      "wenige Nachkommen mit intensiver Brutpflege",
+      "lange Lebensdauer und langsame Entwicklung",
+      "konstante Populationsgröße nahe K"
+     ],
+     "loesung": "viele Nachkommen, wenig Brutpflege, schnelle Vermehrung",
+     "erklaerung": "K-Strategen: wenige, gut versorgte Nachkommen."
+    },
+    {
+     "id": "aboe-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Sukzession?",
+     "optionen": [
+      "die zeitliche Abfolge von Lebensgemeinschaften an einem Standort",
+      "die Wanderung von Vögeln",
+      "eine Form der Fotosynthese",
+      "ein Räuber-Beute-Zyklus"
+     ],
+     "loesung": "die zeitliche Abfolge von Lebensgemeinschaften an einem Standort",
+     "erklaerung": "Beispiel: Wiese → Gebüsch → Wald."
+    },
+    {
+     "id": "aboe-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Rolle spielen Produzenten im Ökosystem?",
+     "optionen": [
+      "Sie bauen mit Sonnenenergie organische Stoffe aus anorganischen auf.",
+      "Sie fressen Pflanzen.",
+      "Sie zersetzen Abfall.",
+      "Sie verbrauchen nur Sauerstoff."
+     ],
+     "loesung": "Sie bauen mit Sonnenenergie organische Stoffe aus anorganischen auf.",
+     "erklaerung": "Grüne Pflanzen, Algen, Cyanobakterien."
+    },
+    {
+     "id": "aboe-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie verstärkt der Mensch den Treibhauseffekt?",
+     "optionen": [
+      "durch zusätzliche Treibhausgase wie CO₂ aus fossilen Brennstoffen und Methan",
+      "durch mehr Ozon in der Stratosphäre",
+      "durch Erdbeben",
+      "durch Fotosynthese"
+     ],
+     "loesung": "durch zusätzliche Treibhausgase wie CO₂ aus fossilen Brennstoffen und Methan",
+     "erklaerung": "Mehr Wärmestrahlung wird in der Atmosphäre zurückgehalten."
+    },
+    {
+     "id": "aboe-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Neobiota?",
+     "optionen": [
+      "Arten, die durch den Menschen in neue Gebiete gelangt sind",
+      "ausgestorbene Arten",
+      "neu entdeckte Tiefseearten",
+      "Pflanzen ohne Chlorophyll"
+     ],
+     "loesung": "Arten, die durch den Menschen in neue Gebiete gelangt sind",
+     "erklaerung": "Manche werden invasiv und verdrängen heimische Arten."
+    },
+    {
+     "id": "aboe-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Parasitismus?",
+     "optionen": [
+      "Eine Art nutzt eine andere zu deren Schaden.",
+      "Beide Arten profitieren.",
+      "Eine Art frisst eine andere sofort.",
+      "Arten ignorieren sich."
+     ],
+     "loesung": "Eine Art nutzt eine andere zu deren Schaden.",
+     "erklaerung": "Beispiel: Bandwurm."
+    },
+    {
+     "id": "aboe-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Population von 1000 Tieren wächst pro Jahr um 10 % (exponentiell). Wie groß ist sie nach 3 Jahren (auf ganze Tiere)?",
+     "loesung": 1331,
+     "erklaerung": "1000 · 1,1³ = 1331."
+    },
+    {
+     "id": "aboe-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Nahrungspyramide nimmt die Biomasse meist von unten nach oben zu.",
+     "optionen": [
+      "Auf jeder Stufe geht ein Großteil der Energie verloren, die Biomasse nimmt nach oben ab.",
+      "Räuber sind immer schwerer als Pflanzen.",
+      "Energie wird auf jeder Stufe mehr."
+     ],
+     "begruendung": "Auf jeder Stufe geht ein Großteil der Energie verloren, die Biomasse nimmt nach oben ab.",
+     "loesung": false,
+     "erklaerung": "Grund: Atmung, Wärme, nicht verwertbare Teile."
+    },
+    {
+     "id": "aboe-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Nahrungskette?",
+     "optionen": [
+      "eine Folge von Lebewesen, bei der jedes das vorherige frisst",
+      "ein Kreislauf von Wasser",
+      "eine Gruppe gleicher Arten",
+      "eine Pflanzengesellschaft"
+     ],
+     "loesung": "eine Folge von Lebewesen, bei der jedes das vorherige frisst",
+     "erklaerung": "Beispiel: Gras → Hase → Fuchs."
+    }
+   ]
+  },
+  {
+   "id": "abio-evolution",
+   "titel": "Evolution",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "abio-genetik",
+    "abio-oekologie"
+   ],
+   "aufgaben": [
+    {
+     "id": "abev-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im Hardy-Weinberg-Gleichgewicht zeigen 4 % einer Population das rezessive Merkmal (aa). Wie groß ist der Anteil heterozygoter Träger (Aa) in Prozent?",
+     "toleranz": 0.05,
+     "einheit": "%",
+     "loesung": 32,
+     "erklaerung": "q² = 0,04 ⇒ q = 0,2, p = 0,8, 2pq = 0,32 = 32 %."
+    },
+    {
+     "id": "abev-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im Hardy-Weinberg-Gleichgewicht zeigen 9 % einer Population das rezessive Merkmal (aa). Wie groß ist der Anteil heterozygoter Träger (Aa) in Prozent?",
+     "toleranz": 0.05,
+     "einheit": "%",
+     "loesung": 42,
+     "erklaerung": "q² = 0,09 ⇒ q = 0,3, p = 0,7, 2pq = 0,42 = 42 %."
+    },
+    {
+     "id": "abev-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im Hardy-Weinberg-Gleichgewicht zeigen 16 % einer Population das rezessive Merkmal (aa). Wie groß ist der Anteil heterozygoter Träger (Aa) in Prozent?",
+     "toleranz": 0.05,
+     "einheit": "%",
+     "loesung": 48,
+     "erklaerung": "q² = 0,16 ⇒ q = 0,4, p = 0,6, 2pq = 0,48 = 48 %."
+    },
+    {
+     "id": "abev-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche drei Beobachtungen stehen im Zentrum von Darwins Theorie?",
+     "optionen": [
+      "Variation, Überproduktion von Nachkommen, natürliche Selektion",
+      "Mutation, Gentechnik, Klonen",
+      "Vererbung erworbener Eigenschaften, Gebrauch, Nichtgebrauch",
+      "Schöpfung, Konstanz, Katastrophen"
+     ],
+     "loesung": "Variation, Überproduktion von Nachkommen, natürliche Selektion",
+     "erklaerung": "Die Besser-Angepassten haben mehr Nachkommen."
+    },
+    {
+     "id": "abev-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was behauptete Lamarck?",
+     "optionen": [
+      "Erworbene Eigenschaften werden vererbt (Gebrauch und Nichtgebrauch).",
+      "Selektion wirkt auf zufällige Variation.",
+      "Arten sind unveränderlich.",
+      "Mutationen entstehen durch Strahlung."
+     ],
+     "loesung": "Erworbene Eigenschaften werden vererbt (Gebrauch und Nichtgebrauch).",
+     "erklaerung": "Diese Annahme gilt als widerlegt."
+    },
+    {
+     "id": "abev-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind homologe Organe?",
+     "optionen": [
+      "Organe mit gleichem Grundbauplan durch gemeinsame Abstammung, aber oft unterschiedlicher Funktion",
+      "Organe mit gleicher Funktion, aber verschiedener Herkunft",
+      "nur identische Organe",
+      "Organe, die keine Funktion mehr haben"
+     ],
+     "loesung": "Organe mit gleichem Grundbauplan durch gemeinsame Abstammung, aber oft unterschiedlicher Funktion",
+     "erklaerung": "Beispiel: Vorderbeine von Wirbeltieren."
+    },
+    {
+     "id": "abev-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind analoge Organe?",
+     "optionen": [
+      "Organe mit gleicher Funktion, aber unterschiedlicher Herkunft (Konvergenz)",
+      "Organe mit gemeinsamer Abstammung",
+      "Rudimente",
+      "Atavismen"
+     ],
+     "loesung": "Organe mit gleicher Funktion, aber unterschiedlicher Herkunft (Konvergenz)",
+     "erklaerung": "Beispiel: Flügel von Vogel und Insekt."
+    },
+    {
+     "id": "abev-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Gendrift?",
+     "optionen": [
+      "zufällige Veränderung von Allelhäufigkeiten, besonders in kleinen Populationen",
+      "gerichtete Selektion",
+      "Wanderung von Genen in Bakterien",
+      "Mutation durch Strahlung"
+     ],
+     "loesung": "zufällige Veränderung von Allelhäufigkeiten, besonders in kleinen Populationen",
+     "erklaerung": "Beispiel: Gründereffekt."
+    },
+    {
+     "id": "abev-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist allopatrische Artbildung?",
+     "optionen": [
+      "Artbildung nach geografischer Trennung von Populationen",
+      "Artbildung im selben Gebiet",
+      "Kreuzung zweier Arten",
+      "Aussterben einer Art"
+     ],
+     "loesung": "Artbildung nach geografischer Trennung von Populationen",
+     "erklaerung": "Beispiel: Populationen auf verschiedenen Inseln."
+    },
+    {
+     "id": "abev-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt die adaptive Radiation der Darwinfinken?",
+     "optionen": [
+      "Aus einer Stammart entstanden viele an unterschiedliche Nischen angepasste Arten.",
+      "Alle Finken sind gleich.",
+      "Finken stammen von Fischen ab.",
+      "Finken haben sich nicht verändert."
+     ],
+     "loesung": "Aus einer Stammart entstanden viele an unterschiedliche Nischen angepasste Arten.",
+     "erklaerung": "Unterschiedliche Schnabelformen für unterschiedliche Nahrung."
+    },
+    {
+     "id": "abev-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Faktoren nennt die synthetische Evolutionstheorie?",
+     "optionen": [
+      "Mutation, Rekombination, Selektion, Gendrift, Isolation",
+      "nur Selektion",
+      "Gebrauch und Nichtgebrauch",
+      "Zufall allein"
+     ],
+     "loesung": "Mutation, Rekombination, Selektion, Gendrift, Isolation",
+     "erklaerung": "Sie verbindet Darwin mit der Genetik."
+    },
+    {
+     "id": "abev-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Präadaptation?",
+     "optionen": [
+      "ein Merkmal, das sich später unter neuen Bedingungen als vorteilhaft erweist",
+      "eine Anpassung, die gezielt entsteht",
+      "ein Rudiment",
+      "eine Mutation ohne Wirkung"
+     ],
+     "loesung": "ein Merkmal, das sich später unter neuen Bedingungen als vorteilhaft erweist",
+     "erklaerung": "Evolution plant nicht voraus."
+    },
+    {
+     "id": "abev-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Rudimente?",
+     "optionen": [
+      "zurückgebildete Organe ohne oder mit veränderter Funktion",
+      "neu entstandene Organe",
+      "analoge Organe",
+      "Fossilien"
+     ],
+     "loesung": "zurückgebildete Organe ohne oder mit veränderter Funktion",
+     "erklaerung": "Beispiel: Steißbein des Menschen."
+    },
+    {
+     "id": "abev-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo und wann entstand Homo sapiens nach heutigem Wissen?",
+     "optionen": [
+      "in Afrika vor etwa 300.000 Jahren",
+      "in Europa vor 10.000 Jahren",
+      "in Asien vor 3 Millionen Jahren",
+      "in Amerika vor 50.000 Jahren"
+     ],
+     "loesung": "in Afrika vor etwa 300.000 Jahren",
+     "erklaerung": "Funde aus Marokko (Jebel Irhoud) werden auf etwa 300.000 Jahre datiert."
+    },
+    {
+     "id": "abev-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Selektionsform verschiebt den Mittelwert eines Merkmals?",
+     "optionen": [
+      "gerichtete (transformierende) Selektion",
+      "stabilisierende Selektion",
+      "disruptive Selektion",
+      "Gendrift"
+     ],
+     "loesung": "gerichtete (transformierende) Selektion",
+     "erklaerung": "Stabilisierend: Extreme werden benachteiligt."
+    },
+    {
+     "id": "abev-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Brückentier (Mosaikform)?",
+     "optionen": [
+      "ein Fossil mit Merkmalen zweier Gruppen, z. B. Archaeopteryx",
+      "ein heute lebendes Säugetier",
+      "eine Kreuzung im Labor",
+      "ein Haustier"
+     ],
+     "loesung": "ein Fossil mit Merkmalen zweier Gruppen, z. B. Archaeopteryx",
+     "erklaerung": "Archaeopteryx: Reptil- und Vogelmerkmale."
+    },
+    {
+     "id": "abev-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Individuen passen sich durch Evolution im Laufe ihres Lebens genetisch an.",
+     "optionen": [
+      "Evolution verändert Populationen über Generationen, nicht einzelne Individuen.",
+      "Gene ändern sich gezielt bei Bedarf.",
+      "Individuen evolvieren täglich."
+     ],
+     "begruendung": "Evolution verändert Populationen über Generationen, nicht einzelne Individuen.",
+     "loesung": false,
+     "erklaerung": "Die Selektion wirkt auf vorhandene Variation."
+    },
+    {
+     "id": "abev-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist sexuelle Selektion?",
+     "optionen": [
+      "Selektion durch Partnerwahl oder Konkurrenz um Partner",
+      "Selektion durch das Klima",
+      "Selektion durch Fressfeinde",
+      "Vermehrung ohne Partner"
+     ],
+     "loesung": "Selektion durch Partnerwahl oder Konkurrenz um Partner",
+     "erklaerung": "Beispiel: Pfauenschwanz."
+    },
+    {
+     "id": "abev-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Hardy-Weinberg-Gleichgewicht ist p = 0,7. Wie groß ist q?",
+     "toleranz": 0.001,
+     "loesung": 0.3,
+     "erklaerung": "p + q = 1."
+    },
+    {
+     "id": "abev-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Belege für die Evolution gibt es?",
+     "optionen": [
+      "Fossilien, Homologien, molekulare Ähnlichkeiten (DNA)",
+      "nur Fossilien",
+      "nur Beobachtungen im Zoo",
+      "keine"
+     ],
+     "loesung": "Fossilien, Homologien, molekulare Ähnlichkeiten (DNA)",
+     "erklaerung": "Je ähnlicher die DNA, desto näher verwandt."
+    }
+   ]
+  }
+ ]
+}

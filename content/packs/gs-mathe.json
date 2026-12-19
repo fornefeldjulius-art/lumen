@@ -1,0 +1,5047 @@
+{
+ "id": "gs-mathe",
+ "titel": "Mathe Grundschule",
+ "stufe": "grundschule",
+ "fach": "mathe",
+ "klassen": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Mathematik Primarbereich (Leitideen: Zahlen und Operationen, Raum und Form, Muster und Strukturen, Größen und Messen, Daten und Zufall)",
+ "knoten": [
+  {
+   "id": "gs-zahlen20",
+   "titel": "Zahlen bis 20",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "gz20-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele? 🎈🎈🎈",
+     "loesung": 3,
+     "erklaerung": "Zähle genau: 3."
+    },
+    {
+     "id": "gz20-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele? 🐞🐞🐞🐞🐞",
+     "loesung": 5,
+     "erklaerung": "Zähle genau: 5."
+    },
+    {
+     "id": "gz20-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele? ⭐⭐⭐⭐⭐⭐⭐",
+     "loesung": 7,
+     "erklaerung": "Zähle genau: 7."
+    },
+    {
+     "id": "gz20-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele? 🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+     "loesung": 9,
+     "erklaerung": "Zähle genau: 9."
+    },
+    {
+     "id": "gz20-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele? 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+     "loesung": 12,
+     "erklaerung": "Zähle genau: 12."
+    },
+    {
+     "id": "gz20-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 6?",
+     "loesung": 7,
+     "erklaerung": "Nach 6 kommt 7."
+    },
+    {
+     "id": "gz20-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 11?",
+     "loesung": 12,
+     "erklaerung": "Nach 11 kommt 12."
+    },
+    {
+     "id": "gz20-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 15?",
+     "loesung": 16,
+     "erklaerung": "Nach 15 kommt 16."
+    },
+    {
+     "id": "gz20-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 19?",
+     "loesung": 20,
+     "erklaerung": "Nach 19 kommt 20."
+    },
+    {
+     "id": "gz20-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt vor 8?",
+     "loesung": 7,
+     "erklaerung": "Vor 8 kommt 7."
+    },
+    {
+     "id": "gz20-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt vor 13?",
+     "loesung": 12,
+     "erklaerung": "Vor 13 kommt 12."
+    },
+    {
+     "id": "gz20-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt vor 20?",
+     "loesung": 19,
+     "erklaerung": "Vor 20 kommt 19."
+    },
+    {
+     "id": "gz20-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist größer: 7 oder 12?",
+     "optionen": [
+      "12",
+      "7"
+     ],
+     "loesung": "12",
+     "erklaerung": "12 ist größer als 7."
+    },
+    {
+     "id": "gz20-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist größer: 18 oder 9?",
+     "optionen": [
+      "18",
+      "9"
+     ],
+     "loesung": "18",
+     "erklaerung": "18 ist größer als 9."
+    },
+    {
+     "id": "gz20-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist größer: 14 oder 16?",
+     "optionen": [
+      "16",
+      "14"
+     ],
+     "loesung": "16",
+     "erklaerung": "16 ist größer als 14."
+    },
+    {
+     "id": "gz20-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist größer: 5 oder 3?",
+     "optionen": [
+      "5",
+      "3"
+     ],
+     "loesung": "5",
+     "erklaerung": "5 ist größer als 3."
+    },
+    {
+     "id": "gz20-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "9 ___ 6",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": ">",
+     "erklaerung": "Das Krokodil frisst die größere Zahl: 9 > 6."
+    },
+    {
+     "id": "gz20-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "11 ___ 17",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": "<",
+     "erklaerung": "Das Krokodil frisst die größere Zahl: 11 < 17."
+    },
+    {
+     "id": "gz20-019",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "20 ___ 2",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": ">",
+     "erklaerung": "Das Krokodil frisst die größere Zahl: 20 > 2."
+    },
+    {
+     "id": "gz20-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Finger hast du an zwei Händen? ✋✋",
+     "loesung": 10,
+     "erklaerung": "5 + 5 = 10."
+    },
+    {
+     "id": "gz20-021",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "1 Zehner und 4 Einer. Welche Zahl ist das?",
+     "loesung": 14,
+     "erklaerung": "10 + 4 = 14."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gs-plusminus20",
+   "titel": "Plus und Minus bis 20",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-zahlen20"
+   ],
+   "aufgaben": [
+    {
+     "id": "gpm20-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "2 + 10 = ?",
+     "loesung": 12,
+     "erklaerung": "2 + 10 = 12.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "9 + 4 = ?",
+     "loesung": 13,
+     "erklaerung": "9 + 4 = 13.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 + 5 = ?",
+     "loesung": 10,
+     "erklaerung": "5 + 5 = 10.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 + 2 = ?",
+     "loesung": 7,
+     "erklaerung": "5 + 2 = 7.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "8 + 5 = ?",
+     "loesung": 13,
+     "erklaerung": "8 + 5 = 13.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "8 + 7 = ?",
+     "loesung": 15,
+     "erklaerung": "8 + 7 = 15.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "7 + 2 = ?",
+     "loesung": 9,
+     "erklaerung": "7 + 2 = 9.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 + 4 = ?",
+     "loesung": 9,
+     "erklaerung": "5 + 4 = 9.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm20-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "18 − 6 = ?",
+     "loesung": 12,
+     "erklaerung": "18 − 6 = 12.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "10 − 7 = ?",
+     "loesung": 3,
+     "erklaerung": "10 − 7 = 3.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "10 − 8 = ?",
+     "loesung": 2,
+     "erklaerung": "10 − 8 = 2.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "13 − 7 = ?",
+     "loesung": 6,
+     "erklaerung": "13 − 7 = 6.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "18 − 8 = ?",
+     "loesung": 10,
+     "erklaerung": "18 − 8 = 10.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "10 − 5 = ?",
+     "loesung": 5,
+     "erklaerung": "10 − 5 = 5.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 − 4 = ?",
+     "loesung": 1,
+     "erklaerung": "5 − 4 = 1.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-016",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 − 2 = ?",
+     "loesung": 3,
+     "erklaerung": "5 − 2 = 3.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm20-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "🍎🍎🍎 + 🍎🍎 = ?",
+     "loesung": 5,
+     "erklaerung": "3 + 2 = 5."
+    },
+    {
+     "id": "gpm20-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "8 + ___ = 15",
+     "loesung": 7,
+     "erklaerung": "15 − 8 = 7."
+    },
+    {
+     "id": "gpm20-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Tim hat 12 Murmeln. Er verliert 4. Wie viele hat er noch?",
+     "loesung": 8,
+     "erklaerung": "12 − 4 = 8."
+    },
+    {
+     "id": "gpm20-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "9 + 6 = ?  Tipp: erst bis 10!",
+     "loesung": 15,
+     "erklaerung": "9 + 1 = 10, dann noch 5: 15."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gs-zahlen100",
+   "titel": "Zahlen bis 100",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-zahlen20"
+   ],
+   "aufgaben": [
+    {
+     "id": "gz100-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "4 Zehner und 7 Einer. Welche Zahl ist das?",
+     "loesung": 47,
+     "erklaerung": "4 · 10 + 7 = 47."
+    },
+    {
+     "id": "gz100-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "6 Zehner und 0 Einer. Welche Zahl ist das?",
+     "loesung": 60,
+     "erklaerung": "6 · 10 + 0 = 60."
+    },
+    {
+     "id": "gz100-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "9 Zehner und 3 Einer. Welche Zahl ist das?",
+     "loesung": 93,
+     "erklaerung": "9 · 10 + 3 = 93."
+    },
+    {
+     "id": "gz100-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "2 Zehner und 8 Einer. Welche Zahl ist das?",
+     "loesung": 28,
+     "erklaerung": "2 · 10 + 8 = 28."
+    },
+    {
+     "id": "gz100-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Zehner hat die Zahl 37?",
+     "loesung": 3,
+     "erklaerung": "37 = 3 Zehner und 7 Einer."
+    },
+    {
+     "id": "gz100-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Zehner hat die Zahl 58?",
+     "loesung": 5,
+     "erklaerung": "58 = 5 Zehner und 8 Einer."
+    },
+    {
+     "id": "gz100-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Zehner hat die Zahl 91?",
+     "loesung": 9,
+     "erklaerung": "91 = 9 Zehner und 1 Einer."
+    },
+    {
+     "id": "gz100-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Zehner kommt nach 46?",
+     "loesung": 50,
+     "erklaerung": "Der nächste Zehner nach 46 ist 50."
+    },
+    {
+     "id": "gz100-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Zehner kommt nach 73?",
+     "loesung": 80,
+     "erklaerung": "Der nächste Zehner nach 73 ist 80."
+    },
+    {
+     "id": "gz100-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Zehner kommt nach 29?",
+     "loesung": 30,
+     "erklaerung": "Der nächste Zehner nach 29 ist 30."
+    },
+    {
+     "id": "gz100-011",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "48 ___ 84",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": "<",
+     "erklaerung": "Vergleiche zuerst die Zehner: 48 < 84."
+    },
+    {
+     "id": "gz100-012",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "67 ___ 76",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": "<",
+     "erklaerung": "Vergleiche zuerst die Zehner: 67 < 76."
+    },
+    {
+     "id": "gz100-013",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "90 ___ 19",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": ">",
+     "erklaerung": "Vergleiche zuerst die Zehner: 90 > 19."
+    },
+    {
+     "id": "gz100-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 50?",
+     "loesung": 51,
+     "erklaerung": "50 + 1 = 51."
+    },
+    {
+     "id": "gz100-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 99?",
+     "loesung": 100,
+     "erklaerung": "99 + 1 = 100."
+    },
+    {
+     "id": "gz100-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zähle in Zehnerschritten: 10, 20, 30, ___",
+     "loesung": 40,
+     "erklaerung": "Immer 10 mehr."
+    },
+    {
+     "id": "gz100-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl liegt genau in der Mitte zwischen 40 und 50?",
+     "loesung": 45,
+     "erklaerung": "45 ist 5 von 40 und 5 von 50 entfernt."
+    },
+    {
+     "id": "gz100-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Einer hat die Zahl 64?",
+     "loesung": 4,
+     "erklaerung": "64 = 6 Zehner und 4 Einer."
+    },
+    {
+     "id": "gz100-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist gerade?",
+     "optionen": [
+      "36",
+      "35",
+      "47",
+      "19"
+     ],
+     "loesung": "36",
+     "erklaerung": "Gerade Zahlen enden auf 0, 2, 4, 6 oder 8."
+    },
+    {
+     "id": "gz100-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl hat 7 Zehner und 7 Einer?",
+     "loesung": 77,
+     "erklaerung": "70 + 7 = 77."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-plusminus100",
+   "titel": "Plus und Minus bis 100",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-zahlen100",
+    "gs-plusminus20"
+   ],
+   "aufgaben": [
+    {
+     "id": "gpm100-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "21 + 58 = ?",
+     "loesung": 79,
+     "erklaerung": "Erst die Zehner, dann die Einer: 21 + 58 = 79.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "37 + 18 = ?",
+     "loesung": 55,
+     "erklaerung": "Erst die Zehner, dann die Einer: 37 + 18 = 55.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "54 + 44 = ?",
+     "loesung": 98,
+     "erklaerung": "Erst die Zehner, dann die Einer: 54 + 44 = 98.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "48 + 16 = ?",
+     "loesung": 64,
+     "erklaerung": "Erst die Zehner, dann die Einer: 48 + 16 = 64.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "38 + 41 = ?",
+     "loesung": 79,
+     "erklaerung": "Erst die Zehner, dann die Einer: 38 + 41 = 79.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "54 + 21 = ?",
+     "loesung": 75,
+     "erklaerung": "Erst die Zehner, dann die Einer: 54 + 21 = 75.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "45 + 35 = ?",
+     "loesung": 80,
+     "erklaerung": "Erst die Zehner, dann die Einer: 45 + 35 = 80.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "gpm100-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "70 − 51 = ?",
+     "loesung": 19,
+     "erklaerung": "70 − 51 = 19.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "74 − 70 = ?",
+     "loesung": 4,
+     "erklaerung": "74 − 70 = 4.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "67 − 65 = ?",
+     "loesung": 2,
+     "erklaerung": "67 − 65 = 2.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "88 − 24 = ?",
+     "loesung": 64,
+     "erklaerung": "88 − 24 = 64.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "62 − 42 = ?",
+     "loesung": 20,
+     "erklaerung": "62 − 42 = 20.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "74 − 20 = ?",
+     "loesung": 54,
+     "erklaerung": "74 − 20 = 54.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "84 − 30 = ?",
+     "loesung": 54,
+     "erklaerung": "84 − 30 = 54.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "gpm100-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "30 + ___ = 100",
+     "loesung": 70,
+     "erklaerung": "30 + 70 = 100."
+    },
+    {
+     "id": "gpm100-016",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "50 + ___ = 100",
+     "loesung": 50,
+     "erklaerung": "50 + 50 = 100."
+    },
+    {
+     "id": "gpm100-017",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "70 + ___ = 100",
+     "loesung": 30,
+     "erklaerung": "70 + 30 = 100."
+    },
+    {
+     "id": "gpm100-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Lena hat 45 €. Sie kauft ein Buch für 18 €. Wie viel Geld hat sie noch?",
+     "einheit": "€",
+     "loesung": 27,
+     "erklaerung": "45 − 18 = 27 €."
+    },
+    {
+     "id": "gpm100-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In der Klasse sind 14 Mädchen und 13 Jungen. Wie viele Kinder sind es?",
+     "loesung": 27,
+     "erklaerung": "14 + 13 = 27."
+    },
+    {
+     "id": "gpm100-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "63 − ___ = 40",
+     "loesung": 23,
+     "erklaerung": "63 − 23 = 40."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-einmaleins",
+   "titel": "Das Einmaleins",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-plusminus20"
+   ],
+   "aufgaben": [
+    {
+     "id": "g1x1-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "9 · 6 = ?",
+     "loesung": 54,
+     "erklaerung": "9 · 6 = 54.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "9 · 2 = ?",
+     "loesung": 18,
+     "erklaerung": "9 · 2 = 18.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "8 · 8 = ?",
+     "loesung": 64,
+     "erklaerung": "8 · 8 = 64.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "2 · 7 = ?",
+     "loesung": 14,
+     "erklaerung": "2 · 7 = 14.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "7 · 9 = ?",
+     "loesung": 63,
+     "erklaerung": "7 · 9 = 63.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "6 · 7 = ?",
+     "loesung": 42,
+     "erklaerung": "6 · 7 = 42.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "6 · 10 = ?",
+     "loesung": 60,
+     "erklaerung": "6 · 10 = 60.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 · 2 = ?",
+     "loesung": 10,
+     "erklaerung": "5 · 2 = 10.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "10 · 9 = ?",
+     "loesung": 90,
+     "erklaerung": "10 · 9 = 90.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "6 · 3 = ?",
+     "loesung": 18,
+     "erklaerung": "6 · 3 = 18.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "8 · 3 = ?",
+     "loesung": 24,
+     "erklaerung": "8 · 3 = 24.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "2 · 5 = ?",
+     "loesung": 10,
+     "erklaerung": "2 · 5 = 10.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "6 · 2 = ?",
+     "loesung": 12,
+     "erklaerung": "6 · 2 = 12.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "2 · 10 = ?",
+     "loesung": 20,
+     "erklaerung": "2 · 10 = 20.",
+     "tags": [
+      "einmaleins"
+     ]
+    },
+    {
+     "id": "g1x1-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "🍓🍓🍓 🍓🍓🍓 🍓🍓🍓 → 3 Reihen mit je 3. Wie viele?",
+     "loesung": 9,
+     "erklaerung": "3 · 3 = 9."
+    },
+    {
+     "id": "g1x1-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Auto hat 4 Räder. Wie viele Räder haben 6 Autos?",
+     "loesung": 24,
+     "erklaerung": "6 · 4 = 24."
+    },
+    {
+     "id": "g1x1-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "7 · ___ = 56",
+     "loesung": 8,
+     "erklaerung": "7 · 8 = 56."
+    },
+    {
+     "id": "g1x1-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Aufgabe hat das gleiche Ergebnis wie 4 · 6?",
+     "optionen": [
+      "6 · 4",
+      "4 + 6",
+      "6 − 4",
+      "4 · 4"
+     ],
+     "loesung": "6 · 4",
+     "erklaerung": "Tauschaufgabe: 4 · 6 = 6 · 4 = 24."
+    },
+    {
+     "id": "g1x1-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Packung hat 10 Stifte. Wie viele Stifte sind in 8 Packungen?",
+     "loesung": 80,
+     "erklaerung": "8 · 10 = 80."
+    },
+    {
+     "id": "g1x1-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "5 · 0 = ?",
+     "loesung": 0,
+     "erklaerung": "Mal 0 ergibt immer 0."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-teilen",
+   "titel": "Teilen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-einmaleins"
+   ],
+   "aufgaben": [
+    {
+     "id": "gtei-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "60 : 10 = ?",
+     "loesung": 6,
+     "erklaerung": "10 · 6 = 60, also 60 : 10 = 6.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "42 : 6 = ?",
+     "loesung": 7,
+     "erklaerung": "6 · 7 = 42, also 42 : 6 = 7.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "6 : 2 = ?",
+     "loesung": 3,
+     "erklaerung": "2 · 3 = 6, also 6 : 2 = 3.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "20 : 5 = ?",
+     "loesung": 4,
+     "erklaerung": "5 · 4 = 20, also 20 : 5 = 4.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "10 : 5 = ?",
+     "loesung": 2,
+     "erklaerung": "5 · 2 = 10, also 10 : 5 = 2.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "24 : 4 = ?",
+     "loesung": 6,
+     "erklaerung": "4 · 6 = 24, also 24 : 4 = 6.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "25 : 5 = ?",
+     "loesung": 5,
+     "erklaerung": "5 · 5 = 25, also 25 : 5 = 5.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "14 : 2 = ?",
+     "loesung": 7,
+     "erklaerung": "2 · 7 = 14, also 14 : 2 = 7.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "40 : 4 = ?",
+     "loesung": 10,
+     "erklaerung": "4 · 10 = 40, also 40 : 4 = 10.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "50 : 5 = ?",
+     "loesung": 10,
+     "erklaerung": "5 · 10 = 50, also 50 : 5 = 10.",
+     "tags": [
+      "teilen"
+     ]
+    },
+    {
+     "id": "gtei-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "17 : 5 = ? Rest ?  Wie groß ist der Rest?",
+     "loesung": 2,
+     "erklaerung": "17 : 5 = 3 Rest 2, weil 5 · 3 = 15.",
+     "tags": [
+      "rest"
+     ]
+    },
+    {
+     "id": "gtei-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "23 : 4 = ? Rest ?  Wie groß ist der Rest?",
+     "loesung": 3,
+     "erklaerung": "23 : 4 = 5 Rest 3, weil 4 · 5 = 20.",
+     "tags": [
+      "rest"
+     ]
+    },
+    {
+     "id": "gtei-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "30 : 7 = ? Rest ?  Wie groß ist der Rest?",
+     "loesung": 2,
+     "erklaerung": "30 : 7 = 4 Rest 2, weil 7 · 4 = 28.",
+     "tags": [
+      "rest"
+     ]
+    },
+    {
+     "id": "gtei-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "14 : 3 = ? Rest ?  Wie groß ist der Rest?",
+     "loesung": 2,
+     "erklaerung": "14 : 3 = 4 Rest 2, weil 3 · 4 = 12.",
+     "tags": [
+      "rest"
+     ]
+    },
+    {
+     "id": "gtei-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "12 Bonbons werden an 3 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "loesung": 4,
+     "erklaerung": "12 : 3 = 4."
+    },
+    {
+     "id": "gtei-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "20 Kinder bilden Gruppen zu je 4. Wie viele Gruppen gibt es?",
+     "loesung": 5,
+     "erklaerung": "20 : 4 = 5."
+    },
+    {
+     "id": "gtei-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Malaufgabe hilft bei 36 : 9?",
+     "optionen": [
+      "4 · 9 = 36",
+      "9 + 36 = 45",
+      "36 − 9 = 27",
+      "6 · 6 = 36"
+     ],
+     "loesung": "4 · 9 = 36",
+     "erklaerung": "Teilen ist die Umkehraufgabe vom Malnehmen."
+    },
+    {
+     "id": "gtei-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "25 Kinder fahren mit Autos. In jedes Auto passen 4 Kinder. Wie viele Autos braucht man mindestens?",
+     "loesung": 7,
+     "erklaerung": "25 : 4 = 6 Rest 1. Für das letzte Kind braucht man noch ein Auto: 7."
+    },
+    {
+     "id": "gtei-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Kann man 15 Äpfel gerecht an 2 Kinder verteilen, ohne zu schneiden?",
+     "optionen": [
+      "Nein, 1 Apfel bleibt übrig.",
+      "Ja, jeder bekommt 7.",
+      "Ja, jeder bekommt 8.",
+      "Ja, jeder bekommt 15."
+     ],
+     "loesung": "Nein, 1 Apfel bleibt übrig.",
+     "erklaerung": "15 : 2 = 7 Rest 1."
+    },
+    {
+     "id": "gtei-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "0 : 5 = ?",
+     "loesung": 0,
+     "erklaerung": "0 geteilt durch eine Zahl ist 0."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-zahlen1000",
+   "titel": "Zahlen bis 1000",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-zahlen100"
+   ],
+   "aufgaben": [
+    {
+     "id": "gz1k-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "3 Hunderter, 4 Zehner, 7 Einer. Welche Zahl ist das?",
+     "loesung": 347,
+     "erklaerung": "300 + 40 + 7 = 347."
+    },
+    {
+     "id": "gz1k-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "6 Hunderter, 0 Zehner, 5 Einer. Welche Zahl ist das?",
+     "loesung": 605,
+     "erklaerung": "600 + 0 + 5 = 605."
+    },
+    {
+     "id": "gz1k-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "9 Hunderter, 9 Zehner, 0 Einer. Welche Zahl ist das?",
+     "loesung": 990,
+     "erklaerung": "900 + 90 + 0 = 990."
+    },
+    {
+     "id": "gz1k-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "1 Hunderter, 2 Zehner, 3 Einer. Welche Zahl ist das?",
+     "loesung": 123,
+     "erklaerung": "100 + 20 + 3 = 123."
+    },
+    {
+     "id": "gz1k-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Hunderter hat 347?",
+     "loesung": 3,
+     "erklaerung": "347 = 3 H, 4 Z, 7 E."
+    },
+    {
+     "id": "gz1k-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Hunderter hat 862?",
+     "loesung": 8,
+     "erklaerung": "862 = 8 H, 6 Z, 2 E."
+    },
+    {
+     "id": "gz1k-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Hunderter hat 509?",
+     "loesung": 5,
+     "erklaerung": "509 = 5 H, 0 Z, 9 E."
+    },
+    {
+     "id": "gz1k-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 347 auf Zehner.",
+     "loesung": 350,
+     "erklaerung": "Einer 7: aufrunden auf 350.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 862 auf Zehner.",
+     "loesung": 860,
+     "erklaerung": "Einer 2: abrunden auf 860.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 509 auf Zehner.",
+     "loesung": 510,
+     "erklaerung": "Einer 9: aufrunden auf 510.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 455 auf Zehner.",
+     "loesung": 460,
+     "erklaerung": "Einer 5: aufrunden auf 460.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 347 auf Hunderter.",
+     "loesung": 300,
+     "erklaerung": "Zehner 4: abrunden auf 300.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 862 auf Hunderter.",
+     "loesung": 900,
+     "erklaerung": "Zehner 6: aufrunden auf 900.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 450 auf Hunderter.",
+     "loesung": 500,
+     "erklaerung": "Zehner 5: aufrunden auf 500.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gz1k-015",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "709 ___ 790",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": "<",
+     "erklaerung": "Hunderter gleich, dann die Zehner vergleichen: 709 < 790."
+    },
+    {
+     "id": "gz1k-016",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "456 ___ 465",
+     "optionen": [
+      "<",
+      ">",
+      "="
+     ],
+     "loesung": "<",
+     "erklaerung": "Hunderter gleich, dann die Zehner vergleichen: 456 < 465."
+    },
+    {
+     "id": "gz1k-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zähle in Hunderterschritten: 300, 400, 500, ___",
+     "loesung": 600,
+     "erklaerung": "Immer 100 mehr."
+    },
+    {
+     "id": "gz1k-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt vor 700?",
+     "loesung": 699,
+     "erklaerung": "700 − 1 = 699."
+    },
+    {
+     "id": "gz1k-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche ist die größte dreistellige Zahl?",
+     "loesung": 999,
+     "erklaerung": "Nach 999 kommt 1000, eine vierstellige Zahl."
+    },
+    {
+     "id": "gz1k-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 399?",
+     "loesung": 400,
+     "erklaerung": "399 + 1 = 400."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-halbschriftlich",
+   "titel": "Rechnen bis 1000",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-zahlen1000",
+    "gs-plusminus100"
+   ],
+   "aufgaben": [
+    {
+     "id": "ghal-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "307 + 371 = ?",
+     "loesung": 678,
+     "erklaerung": "Hunderter, Zehner, Einer einzeln: 307 + 371 = 678.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "ghal-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "316 + 245 = ?",
+     "loesung": 561,
+     "erklaerung": "Hunderter, Zehner, Einer einzeln: 316 + 245 = 561.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "ghal-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "318 + 399 = ?",
+     "loesung": 717,
+     "erklaerung": "Hunderter, Zehner, Einer einzeln: 318 + 399 = 717.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "ghal-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "403 + 516 = ?",
+     "loesung": 919,
+     "erklaerung": "Hunderter, Zehner, Einer einzeln: 403 + 516 = 919.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "ghal-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "585 + 280 = ?",
+     "loesung": 865,
+     "erklaerung": "Hunderter, Zehner, Einer einzeln: 585 + 280 = 865.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "ghal-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "369 + 588 = ?",
+     "loesung": 957,
+     "erklaerung": "Hunderter, Zehner, Einer einzeln: 369 + 588 = 957.",
+     "tags": [
+      "plus"
+     ]
+    },
+    {
+     "id": "ghal-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "777 − 182 = ?",
+     "loesung": 595,
+     "erklaerung": "777 − 182 = 595.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "ghal-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "497 − 241 = ?",
+     "loesung": 256,
+     "erklaerung": "497 − 241 = 256.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "ghal-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "419 − 255 = ?",
+     "loesung": 164,
+     "erklaerung": "419 − 255 = 164.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "ghal-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "608 − 278 = ?",
+     "loesung": 330,
+     "erklaerung": "608 − 278 = 330.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "ghal-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "707 − 539 = ?",
+     "loesung": 168,
+     "erklaerung": "707 − 539 = 168.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "ghal-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "585 − 578 = ?",
+     "loesung": 7,
+     "erklaerung": "585 − 578 = 7.",
+     "tags": [
+      "minus"
+     ]
+    },
+    {
+     "id": "ghal-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "14 · 6 = ?",
+     "loesung": 84,
+     "erklaerung": "Zerlegen: 10 · 6 + 4 · 6 = 60 + 24 = 84.",
+     "tags": [
+      "mal"
+     ]
+    },
+    {
+     "id": "ghal-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "23 · 4 = ?",
+     "loesung": 92,
+     "erklaerung": "Zerlegen: 20 · 4 + 3 · 4 = 80 + 12 = 92.",
+     "tags": [
+      "mal"
+     ]
+    },
+    {
+     "id": "ghal-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "45 · 3 = ?",
+     "loesung": 135,
+     "erklaerung": "Zerlegen: 40 · 3 + 5 · 3 = 120 + 15 = 135.",
+     "tags": [
+      "mal"
+     ]
+    },
+    {
+     "id": "ghal-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "18 · 7 = ?",
+     "loesung": 126,
+     "erklaerung": "Zerlegen: 10 · 7 + 8 · 7 = 70 + 56 = 126.",
+     "tags": [
+      "mal"
+     ]
+    },
+    {
+     "id": "ghal-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "32 · 5 = ?",
+     "loesung": 160,
+     "erklaerung": "Zerlegen: 30 · 5 + 2 · 5 = 150 + 10 = 160.",
+     "tags": [
+      "mal"
+     ]
+    },
+    {
+     "id": "ghal-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "300 + 500 = ?",
+     "loesung": 800,
+     "erklaerung": "3 H + 5 H = 8 H."
+    },
+    {
+     "id": "ghal-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "40 · 3 = ?",
+     "loesung": 120,
+     "erklaerung": "4 · 3 = 12, also 40 · 3 = 120."
+    },
+    {
+     "id": "ghal-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Schule hat 238 Mädchen und 247 Jungen. Wie viele Kinder sind es?",
+     "loesung": 485,
+     "erklaerung": "238 + 247 = 485."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-schriftlich",
+   "titel": "Schriftlich rechnen",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "gs-halbschriftlich"
+   ],
+   "aufgaben": [
+    {
+     "id": "gsch-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 456 + 378",
+     "loesung": 834,
+     "erklaerung": "Stellen untereinander, von rechts mit Übertrag: 834.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 1.247 + 862",
+     "loesung": 2109,
+     "erklaerung": "Stellen untereinander, von rechts mit Übertrag: 2.109.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 3.089 + 4.567",
+     "loesung": 7656,
+     "erklaerung": "Stellen untereinander, von rechts mit Übertrag: 7.656.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 729 + 186",
+     "loesung": 915,
+     "erklaerung": "Stellen untereinander, von rechts mit Übertrag: 915.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 842 − 357",
+     "loesung": 485,
+     "erklaerung": "Stellen untereinander, von rechts: 485.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 1.000 − 456",
+     "loesung": 544,
+     "erklaerung": "Stellen untereinander, von rechts: 544.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 5.320 − 1.784",
+     "loesung": 3536,
+     "erklaerung": "Stellen untereinander, von rechts: 3.536.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 703 − 268",
+     "loesung": 435,
+     "erklaerung": "Stellen untereinander, von rechts: 435.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 234 · 3",
+     "loesung": 702,
+     "erklaerung": "234 · 3 = 702.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 128 · 6",
+     "loesung": 768,
+     "erklaerung": "128 · 6 = 768.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 406 · 7",
+     "loesung": 2842,
+     "erklaerung": "406 · 7 = 2.842.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 52 · 24",
+     "loesung": 1248,
+     "erklaerung": "52 · 24 = 1.248.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 96 : 4",
+     "loesung": 24,
+     "erklaerung": "96 : 4 = 24. Probe: 24 · 4 = 96.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 735 : 5",
+     "loesung": 147,
+     "erklaerung": "735 : 5 = 147. Probe: 147 · 5 = 735.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 848 : 8",
+     "loesung": 106,
+     "erklaerung": "848 : 8 = 106. Probe: 106 · 8 = 848.",
+     "tags": [
+      "schriftlich"
+     ]
+    },
+    {
+     "id": "gsch-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist beim schriftlichen Addieren wichtig?",
+     "optionen": [
+      "Einer unter Einer, Zehner unter Zehner schreiben",
+      "von links anfangen",
+      "Zahlen nebeneinander schreiben",
+      "den Übertrag weglassen"
+     ],
+     "loesung": "Einer unter Einer, Zehner unter Zehner schreiben",
+     "erklaerung": "Die Stellen müssen genau untereinander stehen."
+    },
+    {
+     "id": "gsch-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Womit prüfst du eine Minusaufgabe?",
+     "optionen": [
+      "mit der Plusaufgabe (Umkehraufgabe)",
+      "mit einer Malaufgabe",
+      "gar nicht",
+      "mit Raten"
+     ],
+     "loesung": "mit der Plusaufgabe (Umkehraufgabe)",
+     "erklaerung": "842 − 357 = 485, Probe: 485 + 357 = 842."
+    },
+    {
+     "id": "gsch-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Fahrrad kostet 389 €, ein Helm 47 €. Was kostet beides zusammen?",
+     "einheit": "€",
+     "loesung": 436,
+     "erklaerung": "389 + 47 = 436 €."
+    },
+    {
+     "id": "gsch-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Zug fährt 1250 km. Nach 875 km macht er Pause. Wie weit ist es noch?",
+     "einheit": "km",
+     "loesung": 375,
+     "erklaerung": "1250 − 875 = 375 km."
+    },
+    {
+     "id": "gsch-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne schriftlich: 503 + 498",
+     "loesung": 1001,
+     "erklaerung": "503 + 498 = 1001."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-million",
+   "titel": "Zahlen bis zur Million",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "gs-zahlen1000"
+   ],
+   "aufgaben": [
+    {
+     "id": "gmio-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie liest man 4.500?",
+     "optionen": [
+      "viertausendfünfhundert",
+      "vierhundertfünfzig",
+      "vierzigtausendfünfhundert"
+     ],
+     "loesung": "viertausendfünfhundert",
+     "erklaerung": "Lies in Dreiergruppen: 4.500."
+    },
+    {
+     "id": "gmio-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie liest man 23.000?",
+     "optionen": [
+      "dreiundzwanzigtausend",
+      "zweitausenddreihundert",
+      "zweihundertdreißigtausend"
+     ],
+     "loesung": "dreiundzwanzigtausend",
+     "erklaerung": "Lies in Dreiergruppen: 23.000."
+    },
+    {
+     "id": "gmio-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie liest man 350.000?",
+     "optionen": [
+      "dreihundertfünfzigtausend",
+      "fünfunddreißigtausend",
+      "drei Millionen fünfzig"
+     ],
+     "loesung": "dreihundertfünfzigtausend",
+     "erklaerung": "Lies in Dreiergruppen: 350.000."
+    },
+    {
+     "id": "gmio-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie liest man 1.000.000?",
+     "optionen": [
+      "eine Million",
+      "hunderttausend",
+      "zehntausend"
+     ],
+     "loesung": "eine Million",
+     "erklaerung": "Lies in Dreiergruppen: 1.000.000."
+    },
+    {
+     "id": "gmio-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie liest man 708.090?",
+     "optionen": [
+      "siebenhundertachttausendneunzig",
+      "siebzigtausendachtzig",
+      "siebenhundertachtzigtausendneun"
+     ],
+     "loesung": "siebenhundertachttausendneunzig",
+     "erklaerung": "Lies in Dreiergruppen: 708.090."
+    },
+    {
+     "id": "gmio-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 45.678?",
+     "loesung": 45679,
+     "erklaerung": "45.678 + 1 = 45.679."
+    },
+    {
+     "id": "gmio-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 312.450?",
+     "loesung": 312451,
+     "erklaerung": "312.450 + 1 = 312.451."
+    },
+    {
+     "id": "gmio-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl kommt nach 999.999?",
+     "loesung": 1000000,
+     "erklaerung": "999.999 + 1 = 1.000.000."
+    },
+    {
+     "id": "gmio-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 47.812 auf 1.000er.",
+     "loesung": 48000,
+     "erklaerung": "Gerundet: 48.000.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gmio-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 345.600 auf 10.000er.",
+     "loesung": 350000,
+     "erklaerung": "Gerundet: 350.000.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gmio-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Runde 128.499 auf 1.000er.",
+     "loesung": 128000,
+     "erklaerung": "Gerundet: 128.000.",
+     "tags": [
+      "runden"
+     ]
+    },
+    {
+     "id": "gmio-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Tausender sind eine Million?",
+     "loesung": 1000,
+     "erklaerung": "1000 · 1000 = 1.000.000."
+    },
+    {
+     "id": "gmio-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe als Zahl: zwölftausendvierhundert",
+     "loesung": 12400,
+     "erklaerung": "12 Tausender und 4 Hunderter."
+    },
+    {
+     "id": "gmio-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe als Zahl: fünfhunderttausenddrei",
+     "loesung": 500003,
+     "erklaerung": "500.000 + 3."
+    },
+    {
+     "id": "gmio-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "30.000 + 7.000 + 200 = ?",
+     "loesung": 37200,
+     "erklaerung": "Stellen zusammensetzen."
+    },
+    {
+     "id": "gmio-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist 10.000 größer als 95.000?",
+     "loesung": 105000,
+     "erklaerung": "95.000 + 10.000 = 105.000."
+    },
+    {
+     "id": "gmio-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist am größten?",
+     "optionen": [
+      "1.000.000",
+      "999.999",
+      "100.000",
+      "909.090"
+     ],
+     "loesung": "1.000.000",
+     "erklaerung": "Eine Million hat 7 Stellen."
+    },
+    {
+     "id": "gmio-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Nullen hat eine Million?",
+     "loesung": 6,
+     "erklaerung": "1.000.000."
+    },
+    {
+     "id": "gmio-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Hunderter sind 10.000?",
+     "loesung": 100,
+     "erklaerung": "100 · 100 = 10.000."
+    },
+    {
+     "id": "gmio-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Stelle hat die Ziffer 5 in 350.000?",
+     "optionen": [
+      "Zehntausender",
+      "Hunderttausender",
+      "Tausender",
+      "Hunderter"
+     ],
+     "loesung": "Zehntausender",
+     "erklaerung": "3 HT, 5 ZT."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    4
+   ]
+  },
+  {
+   "id": "gs-muster",
+   "titel": "Muster und Zahlenfolgen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-plusminus20"
+   ],
+   "aufgaben": [
+    {
+     "id": "gmus-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 2, 4, 6, 8, ___",
+     "loesung": 10,
+     "erklaerung": "Regel: +2.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 5, 10, 15, 20, ___",
+     "loesung": 25,
+     "erklaerung": "Regel: +5.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 20, 17, 14, 11, ___",
+     "loesung": 8,
+     "erklaerung": "Regel: −3.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 1, 2, 4, 8, ___",
+     "loesung": 16,
+     "erklaerung": "Regel: ·2.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 3, 6, 9, 12, ___",
+     "loesung": 15,
+     "erklaerung": "Regel: +3.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 100, 90, 80, 70, ___",
+     "loesung": 60,
+     "erklaerung": "Regel: −10.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 1, 4, 9, 16, ___",
+     "loesung": 25,
+     "erklaerung": "Regel: Quadratzahlen.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 2, 3, 5, 8, 12, ___",
+     "loesung": 17,
+     "erklaerung": "Regel: +1, +2, +3, +4, +5.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 64, 32, 16, 8, ___",
+     "loesung": 4,
+     "erklaerung": "Regel: :2.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 7, 14, 21, 28, ___",
+     "loesung": 35,
+     "erklaerung": "Regel: +7.",
+     "tags": [
+      "folge"
+     ]
+    },
+    {
+     "id": "gmus-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was kommt als Nächstes? 🔴🔵🔴🔵🔴",
+     "optionen": [
+      "🔵",
+      "🔴",
+      "🟢"
+     ],
+     "loesung": "🔵",
+     "erklaerung": "Suche den Teil, der sich wiederholt."
+    },
+    {
+     "id": "gmus-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was kommt als Nächstes? ⭐⭐🌙⭐⭐🌙⭐",
+     "optionen": [
+      "⭐",
+      "🌙",
+      "☀️"
+     ],
+     "loesung": "⭐",
+     "erklaerung": "Suche den Teil, der sich wiederholt."
+    },
+    {
+     "id": "gmus-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was kommt als Nächstes? 🔺🔺🟦🔺🔺🟦🔺🔺",
+     "optionen": [
+      "🟦",
+      "🔺",
+      "🟢"
+     ],
+     "loesung": "🟦",
+     "erklaerung": "Suche den Teil, der sich wiederholt."
+    },
+    {
+     "id": "gmus-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was kommt als Nächstes? 🍎🍌🍇🍎🍌",
+     "optionen": [
+      "🍇",
+      "🍎",
+      "🍌"
+     ],
+     "loesung": "🍇",
+     "erklaerung": "Suche den Teil, der sich wiederholt."
+    },
+    {
+     "id": "gmus-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Regel passt zu 4, 8, 12, 16?",
+     "optionen": [
+      "immer + 4",
+      "immer + 2",
+      "immer · 2",
+      "immer − 4"
+     ],
+     "loesung": "immer + 4",
+     "erklaerung": "Die Differenz ist immer 4."
+    },
+    {
+     "id": "gmus-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "1 + 2 = 3, 2 + 3 = 5, 3 + 4 = 7. Was ist 4 + 5?",
+     "loesung": 9,
+     "erklaerung": "Das Ergebnis wird immer um 2 größer."
+    },
+    {
+     "id": "gmus-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was fällt auf? 9 · 1 = 9, 9 · 2 = 18, 9 · 3 = 27, 9 · 4 = 36",
+     "optionen": [
+      "Die Quersumme ist immer 9.",
+      "Alle Ergebnisse sind gerade.",
+      "Die Ergebnisse werden kleiner.",
+      "Es gibt kein Muster."
+     ],
+     "loesung": "Die Quersumme ist immer 9.",
+     "erklaerung": "1 + 8 = 9, 2 + 7 = 9, 3 + 6 = 9."
+    },
+    {
+     "id": "gmus-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 1, 3, 5, 7, ___",
+     "loesung": 9,
+     "erklaerung": "Ungerade Zahlen: immer + 2."
+    },
+    {
+     "id": "gmus-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Setze fort: 50, 45, 40, 35, ___",
+     "loesung": 30,
+     "erklaerung": "Immer − 5."
+    },
+    {
+     "id": "gmus-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Punkte hat das 5. Bild? ● | ●● | ●●● | ●●●● | ?",
+     "optionen": [
+      "5",
+      "6",
+      "4",
+      "10"
+     ],
+     "loesung": "5",
+     "erklaerung": "Jedes Bild hat einen Punkt mehr."
+    }
+   ],
+   "leitidee": "Muster und Strukturen",
+   "klassen": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-geld",
+   "titel": "Geld",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-plusminus20"
+   ],
+   "aufgaben": [
+    {
+     "id": "ggel-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Cent sind 1 €?",
+     "einheit": "ct",
+     "loesung": 100,
+     "erklaerung": "1 € = 100 ct, also 1 € = 100 ct."
+    },
+    {
+     "id": "ggel-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Cent sind 2 €?",
+     "einheit": "ct",
+     "loesung": 200,
+     "erklaerung": "1 € = 100 ct, also 2 € = 200 ct."
+    },
+    {
+     "id": "ggel-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Cent sind 5 €?",
+     "einheit": "ct",
+     "loesung": 500,
+     "erklaerung": "1 € = 100 ct, also 5 € = 500 ct."
+    },
+    {
+     "id": "ggel-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Euro sind 300 ct? (Zahl mit Komma)",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 3,
+     "erklaerung": "100 ct = 1 €, also 300 ct = 3 €."
+    },
+    {
+     "id": "ggel-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Euro sind 450 ct? (Zahl mit Komma)",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 4.5,
+     "erklaerung": "100 ct = 1 €, also 450 ct = 4,5 €."
+    },
+    {
+     "id": "ggel-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Euro sind 1250 ct? (Zahl mit Komma)",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 12.5,
+     "erklaerung": "100 ct = 1 €, also 1250 ct = 12,5 €."
+    },
+    {
+     "id": "ggel-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Eis kostet 3 €. Du zahlst mit 5 €. Wie viel Rückgeld bekommst du?",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 2,
+     "erklaerung": "5 − 3 = 2 €.",
+     "tags": [
+      "rueckgeld"
+     ]
+    },
+    {
+     "id": "ggel-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Eis kostet 7 €. Du zahlst mit 10 €. Wie viel Rückgeld bekommst du?",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 3,
+     "erklaerung": "10 − 7 = 3 €.",
+     "tags": [
+      "rueckgeld"
+     ]
+    },
+    {
+     "id": "ggel-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Eis kostet 12 €. Du zahlst mit 20 €. Wie viel Rückgeld bekommst du?",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 8,
+     "erklaerung": "20 − 12 = 8 €.",
+     "tags": [
+      "rueckgeld"
+     ]
+    },
+    {
+     "id": "ggel-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Eis kostet 4,5 €. Du zahlst mit 5 €. Wie viel Rückgeld bekommst du?",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 0.5,
+     "erklaerung": "5 − 4,5 = 0,5 €.",
+     "tags": [
+      "rueckgeld"
+     ]
+    },
+    {
+     "id": "ggel-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "2 € + 2 € + 1 € = ?",
+     "einheit": "€",
+     "loesung": 5,
+     "erklaerung": "2 + 2 + 1 = 5 €."
+    },
+    {
+     "id": "ggel-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "50 ct + 20 ct + 20 ct + 10 ct = ?",
+     "einheit": "ct",
+     "loesung": 100,
+     "erklaerung": "50 + 20 + 20 + 10 = 100 ct = 1 €."
+    },
+    {
+     "id": "ggel-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Münze ist am meisten wert?",
+     "optionen": [
+      "2 €",
+      "50 ct",
+      "1 €",
+      "20 ct"
+     ],
+     "loesung": "2 €",
+     "erklaerung": "2 € = 200 ct."
+    },
+    {
+     "id": "ggel-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Heft kostet 2 €. Wie viel kosten 4 Hefte?",
+     "einheit": "€",
+     "loesung": 8,
+     "erklaerung": "4 · 2 = 8 €."
+    },
+    {
+     "id": "ggel-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Mia hat 10 €. Sie kauft ein Buch für 6,50 €. Wie viel hat sie noch?",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 3.5,
+     "erklaerung": "10 − 6,50 = 3,50 €."
+    },
+    {
+     "id": "ggel-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie schreibt man 2 Euro und 5 Cent?",
+     "optionen": [
+      "2,05 €",
+      "2,5 €",
+      "25 €",
+      "2,50 €"
+     ],
+     "loesung": "2,05 €",
+     "erklaerung": "5 ct sind 0,05 €."
+    },
+    {
+     "id": "ggel-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele 10-ct-Münzen sind 1 €?",
+     "loesung": 10,
+     "erklaerung": "10 · 10 ct = 100 ct."
+    },
+    {
+     "id": "ggel-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Apfel kostet 40 ct. Wie viel kosten 5 Äpfel in ct?",
+     "einheit": "ct",
+     "loesung": 200,
+     "erklaerung": "5 · 40 = 200 ct = 2 €."
+    },
+    {
+     "id": "ggel-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "1 € + 1 € + 1 € = ?",
+     "einheit": "€",
+     "loesung": 3,
+     "erklaerung": "3 €."
+    },
+    {
+     "id": "ggel-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist mehr: 99 ct oder 1 €?",
+     "optionen": [
+      "1 €",
+      "99 ct",
+      "beide gleich"
+     ],
+     "loesung": "1 €",
+     "erklaerung": "1 € = 100 ct."
+    }
+   ],
+   "leitidee": "Größen und Messen",
+   "klassen": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-laengen",
+   "titel": "Längen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-zahlen100"
+   ],
+   "aufgaben": [
+    {
+     "id": "glae-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele cm sind 1 m?",
+     "einheit": "cm",
+     "loesung": 100,
+     "erklaerung": "1 m = 100 cm."
+    },
+    {
+     "id": "glae-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele cm sind 3 m?",
+     "einheit": "cm",
+     "loesung": 300,
+     "erklaerung": "1 m = 100 cm."
+    },
+    {
+     "id": "glae-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele cm sind 7 m?",
+     "einheit": "cm",
+     "loesung": 700,
+     "erklaerung": "1 m = 100 cm."
+    },
+    {
+     "id": "glae-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m sind 1 km?",
+     "einheit": "m",
+     "loesung": 1000,
+     "erklaerung": "1 km = 1000 m."
+    },
+    {
+     "id": "glae-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m sind 2 km?",
+     "einheit": "m",
+     "loesung": 2000,
+     "erklaerung": "1 km = 1000 m."
+    },
+    {
+     "id": "glae-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m sind 5 km?",
+     "einheit": "m",
+     "loesung": 5000,
+     "erklaerung": "1 km = 1000 m."
+    },
+    {
+     "id": "glae-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele mm sind 10 cm?",
+     "einheit": "mm",
+     "loesung": 100,
+     "erklaerung": "1 cm = 10 mm."
+    },
+    {
+     "id": "glae-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele mm sind 40 cm?",
+     "einheit": "mm",
+     "loesung": 400,
+     "erklaerung": "1 cm = 10 mm."
+    },
+    {
+     "id": "glae-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele cm sind 1 m 25 cm?",
+     "einheit": "cm",
+     "loesung": 125,
+     "erklaerung": "100 cm + 25 cm = 125 cm."
+    },
+    {
+     "id": "glae-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m sind 3,5 km?",
+     "einheit": "m",
+     "loesung": 3500,
+     "erklaerung": "3 km = 3000 m, 0,5 km = 500 m."
+    },
+    {
+     "id": "glae-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Womit misst man die Länge eines Heftes?",
+     "optionen": [
+      "mit dem Lineal in cm",
+      "mit der Waage",
+      "mit der Uhr",
+      "in Litern"
+     ],
+     "loesung": "mit dem Lineal in cm",
+     "erklaerung": "Kurze Längen misst man in cm."
+    },
+    {
+     "id": "glae-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ungefähr 1 m lang?",
+     "optionen": [
+      "ein großer Schritt",
+      "ein Fingernagel",
+      "eine Straße",
+      "ein Fußballfeld"
+     ],
+     "loesung": "ein großer Schritt",
+     "erklaerung": "Stützpunktvorstellung: 1 m ≈ ein großer Schritt."
+    },
+    {
+     "id": "glae-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ungefähr 1 km lang?",
+     "optionen": [
+      "ein Weg von etwa 12 Minuten zu Fuß",
+      "ein Bleistift",
+      "ein Klassenzimmer",
+      "eine Tür"
+     ],
+     "loesung": "ein Weg von etwa 12 Minuten zu Fuß",
+     "erklaerung": "1 km = 1000 m."
+    },
+    {
+     "id": "glae-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Band ist 80 cm lang. Du schneidest 35 cm ab. Wie lang ist der Rest?",
+     "einheit": "cm",
+     "loesung": 45,
+     "erklaerung": "80 − 35 = 45 cm."
+    },
+    {
+     "id": "glae-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 6 cm lang und 4 cm breit. Wie lang ist der Rand (Umfang)?",
+     "einheit": "cm",
+     "loesung": 20,
+     "erklaerung": "6 + 4 + 6 + 4 = 20 cm."
+    },
+    {
+     "id": "glae-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist länger: 1 m oder 90 cm?",
+     "optionen": [
+      "1 m",
+      "90 cm",
+      "beide gleich"
+     ],
+     "loesung": "1 m",
+     "erklaerung": "1 m = 100 cm."
+    },
+    {
+     "id": "glae-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Paul springt 2 m 30 cm weit, Lisa 2 m 45 cm. Wie viele cm weiter springt Lisa?",
+     "einheit": "cm",
+     "loesung": 15,
+     "erklaerung": "245 − 230 = 15 cm."
+    },
+    {
+     "id": "glae-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Einheit passt für die Strecke von Köln nach Berlin?",
+     "optionen": [
+      "km",
+      "cm",
+      "mm",
+      "m"
+     ],
+     "loesung": "km",
+     "erklaerung": "Lange Strecken misst man in Kilometern."
+    },
+    {
+     "id": "glae-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Stift ist 15 cm lang, ein anderer 12 cm. Wie viel länger ist der erste?",
+     "einheit": "cm",
+     "loesung": 3,
+     "erklaerung": "15 − 12 = 3 cm."
+    },
+    {
+     "id": "glae-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ungefähr 1 cm breit?",
+     "optionen": [
+      "ein Fingernagel",
+      "ein Fuß",
+      "eine Hand",
+      "ein Arm"
+     ],
+     "loesung": "ein Fingernagel",
+     "erklaerung": "Stützpunkt: 1 cm ≈ Breite eines Fingernagels."
+    }
+   ],
+   "leitidee": "Größen und Messen",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-zeit",
+   "titel": "Zeit und Uhr",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-zahlen100"
+   ],
+   "aufgaben": [
+    {
+     "id": "gzei-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie spät ist es? Der kurze Zeiger zeigt auf 3, der lange auf 12.",
+     "optionen": [
+      "3:00 Uhr",
+      "4:00 Uhr",
+      "12:15 Uhr",
+      "3:30 Uhr"
+     ],
+     "loesung": "3:00 Uhr",
+     "erklaerung": "Kurzer Zeiger: Stunden. Langer Zeiger: Minuten (jede Zahl = 5 Minuten).",
+     "tags": [
+      "uhr"
+     ]
+    },
+    {
+     "id": "gzei-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie spät ist es? Der kurze Zeiger steht zwischen 7 und 8, der lange auf 6.",
+     "optionen": [
+      "7:30 Uhr",
+      "8:30 Uhr",
+      "6:35 Uhr",
+      "7:00 Uhr"
+     ],
+     "loesung": "7:30 Uhr",
+     "erklaerung": "Kurzer Zeiger: Stunden. Langer Zeiger: Minuten (jede Zahl = 5 Minuten).",
+     "tags": [
+      "uhr"
+     ]
+    },
+    {
+     "id": "gzei-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie spät ist es? Der kurze Zeiger steht kurz nach 9, der lange auf 3.",
+     "optionen": [
+      "9:15 Uhr",
+      "10:15 Uhr",
+      "3:45 Uhr",
+      "9:45 Uhr"
+     ],
+     "loesung": "9:15 Uhr",
+     "erklaerung": "Kurzer Zeiger: Stunden. Langer Zeiger: Minuten (jede Zahl = 5 Minuten).",
+     "tags": [
+      "uhr"
+     ]
+    },
+    {
+     "id": "gzei-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie spät ist es? Der kurze Zeiger steht kurz vor 11, der lange auf 9.",
+     "optionen": [
+      "10:45 Uhr",
+      "11:45 Uhr",
+      "9:50 Uhr",
+      "10:15 Uhr"
+     ],
+     "loesung": "10:45 Uhr",
+     "erklaerung": "Kurzer Zeiger: Stunden. Langer Zeiger: Minuten (jede Zahl = 5 Minuten).",
+     "tags": [
+      "uhr"
+     ]
+    },
+    {
+     "id": "gzei-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Minuten hat eine Stunde?",
+     "einheit": "min",
+     "loesung": 60,
+     "erklaerung": "1 h = 60 min."
+    },
+    {
+     "id": "gzei-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Stunden hat ein Tag?",
+     "einheit": "h",
+     "loesung": 24,
+     "erklaerung": "1 Tag = 24 h."
+    },
+    {
+     "id": "gzei-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Tage hat eine Woche?",
+     "loesung": 7,
+     "erklaerung": "Montag bis Sonntag."
+    },
+    {
+     "id": "gzei-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Minuten sind eine halbe Stunde?",
+     "einheit": "min",
+     "loesung": 30,
+     "erklaerung": "60 : 2 = 30."
+    },
+    {
+     "id": "gzei-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Minuten sind eine Viertelstunde?",
+     "einheit": "min",
+     "loesung": 15,
+     "erklaerung": "60 : 4 = 15."
+    },
+    {
+     "id": "gzei-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Sekunden hat eine Minute?",
+     "einheit": "s",
+     "loesung": 60,
+     "erklaerung": "1 min = 60 s."
+    },
+    {
+     "id": "gzei-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Film beginnt um 15:00 Uhr und dauert 90 Minuten. Wann ist er zu Ende?",
+     "optionen": [
+      "16:30 Uhr",
+      "16:00 Uhr",
+      "15:90 Uhr",
+      "17:30 Uhr"
+     ],
+     "loesung": "16:30 Uhr",
+     "erklaerung": "90 Minuten = 1 Stunde 30 Minuten: 15:00 + 1:30 = 16:30 Uhr."
+    },
+    {
+     "id": "gzei-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Die Schule beginnt um 8:00 Uhr und endet um 13:15 Uhr. Wie viele Minuten dauert das?",
+     "einheit": "min",
+     "loesung": 315,
+     "erklaerung": "5 h 15 min = 300 + 15 = 315 min."
+    },
+    {
+     "id": "gzei-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Monate hat ein Jahr?",
+     "loesung": 12,
+     "erklaerung": "Januar bis Dezember."
+    },
+    {
+     "id": "gzei-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Monat kommt nach April?",
+     "optionen": [
+      "Mai",
+      "März",
+      "Juni",
+      "Juli"
+     ],
+     "loesung": "Mai",
+     "erklaerung": "Januar, Februar, März, April, Mai …"
+    },
+    {
+     "id": "gzei-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Tag kommt nach Freitag?",
+     "optionen": [
+      "Samstag",
+      "Donnerstag",
+      "Sonntag",
+      "Montag"
+     ],
+     "loesung": "Samstag",
+     "erklaerung": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+    },
+    {
+     "id": "gzei-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Minuten sind 2 Stunden und 10 Minuten?",
+     "einheit": "min",
+     "loesung": 130,
+     "erklaerung": "120 + 10 = 130 min."
+    },
+    {
+     "id": "gzei-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet 18:00 Uhr?",
+     "optionen": [
+      "6 Uhr abends",
+      "6 Uhr morgens",
+      "8 Uhr abends",
+      "Mitternacht"
+     ],
+     "loesung": "6 Uhr abends",
+     "erklaerung": "18 − 12 = 6."
+    },
+    {
+     "id": "gzei-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Tage haben zwei Wochen?",
+     "loesung": 14,
+     "erklaerung": "2 · 7 = 14."
+    },
+    {
+     "id": "gzei-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Tage hat der Februar in einem Schaltjahr?",
+     "optionen": [
+      "29",
+      "28",
+      "30",
+      "31"
+     ],
+     "loesung": "29",
+     "erklaerung": "Sonst hat der Februar 28 Tage."
+    },
+    {
+     "id": "gzei-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Tage hat das Wochenende?",
+     "loesung": 2,
+     "erklaerung": "Samstag und Sonntag."
+    }
+   ],
+   "leitidee": "Größen und Messen",
+   "klassen": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-gewichte",
+   "titel": "Gewichte",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-zahlen1000"
+   ],
+   "aufgaben": [
+    {
+     "id": "ggew-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Gramm sind 1 kg?",
+     "einheit": "g",
+     "loesung": 1000,
+     "erklaerung": "1 kg = 1000 g."
+    },
+    {
+     "id": "ggew-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Gramm sind 2 kg?",
+     "einheit": "g",
+     "loesung": 2000,
+     "erklaerung": "1 kg = 1000 g."
+    },
+    {
+     "id": "ggew-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Gramm sind 5 kg?",
+     "einheit": "g",
+     "loesung": 5000,
+     "erklaerung": "1 kg = 1000 g."
+    },
+    {
+     "id": "ggew-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele kg sind 3.000 g? (Zahl mit Komma)",
+     "toleranz": 0.001,
+     "einheit": "kg",
+     "loesung": 3,
+     "erklaerung": "1000 g = 1 kg, also 3.000 g = 3 kg."
+    },
+    {
+     "id": "ggew-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele kg sind 500 g? (Zahl mit Komma)",
+     "toleranz": 0.001,
+     "einheit": "kg",
+     "loesung": 0.5,
+     "erklaerung": "1000 g = 1 kg, also 500 g = 0,5 kg."
+    },
+    {
+     "id": "ggew-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele kg sind 2.500 g? (Zahl mit Komma)",
+     "toleranz": 0.001,
+     "einheit": "kg",
+     "loesung": 2.5,
+     "erklaerung": "1000 g = 1 kg, also 2.500 g = 2,5 kg."
+    },
+    {
+     "id": "ggew-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist schwerer: 1 kg Federn oder 1 kg Steine?",
+     "optionen": [
+      "beide gleich schwer",
+      "die Steine",
+      "die Federn"
+     ],
+     "loesung": "beide gleich schwer",
+     "erklaerung": "1 kg ist 1 kg."
+    },
+    {
+     "id": "ggew-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was wiegt ungefähr 1 kg?",
+     "optionen": [
+      "eine Packung Mehl",
+      "eine Feder",
+      "ein Auto",
+      "ein Bleistift"
+     ],
+     "loesung": "eine Packung Mehl",
+     "erklaerung": "Stützpunkt: 1 kg Mehl oder Zucker."
+    },
+    {
+     "id": "ggew-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was wiegt ungefähr 1 g?",
+     "optionen": [
+      "eine Büroklammer",
+      "ein Hund",
+      "ein Schulranzen",
+      "eine Melone"
+     ],
+     "loesung": "eine Büroklammer",
+     "erklaerung": "Sehr leichte Dinge wiegen nur wenige Gramm."
+    },
+    {
+     "id": "ggew-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Einheit passt für das Gewicht eines Elefanten?",
+     "optionen": [
+      "t (Tonnen)",
+      "g",
+      "mg",
+      "cm"
+     ],
+     "loesung": "t (Tonnen)",
+     "erklaerung": "1 t = 1000 kg."
+    },
+    {
+     "id": "ggew-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele kg sind 1 t?",
+     "einheit": "kg",
+     "loesung": 1000,
+     "erklaerung": "1 t = 1000 kg."
+    },
+    {
+     "id": "ggew-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Apfel wiegt 150 g. Wie viel wiegen 4 Äpfel?",
+     "einheit": "g",
+     "loesung": 600,
+     "erklaerung": "4 · 150 = 600 g."
+    },
+    {
+     "id": "ggew-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Tasche wiegt 2 kg. Du packst 800 g Bücher dazu. Wie viel Gramm wiegt alles?",
+     "einheit": "g",
+     "loesung": 2800,
+     "erklaerung": "2000 g + 800 g = 2800 g."
+    },
+    {
+     "id": "ggew-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "500 g + 500 g = ? kg",
+     "einheit": "kg",
+     "loesung": 1,
+     "erklaerung": "1000 g = 1 kg."
+    },
+    {
+     "id": "ggew-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Paket darf höchstens 5 kg wiegen. Es wiegt schon 3 kg 400 g. Wie viel Gramm darf noch hinein?",
+     "einheit": "g",
+     "loesung": 1600,
+     "erklaerung": "5000 − 3400 = 1600 g."
+    },
+    {
+     "id": "ggew-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Womit misst man Gewicht?",
+     "optionen": [
+      "mit einer Waage",
+      "mit einem Lineal",
+      "mit einer Uhr",
+      "mit einem Thermometer"
+     ],
+     "loesung": "mit einer Waage",
+     "erklaerung": "Gewichte misst man in g, kg oder t."
+    },
+    {
+     "id": "ggew-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Gramm sind ein halbes Kilogramm?",
+     "einheit": "g",
+     "loesung": 500,
+     "erklaerung": "1000 : 2 = 500 g."
+    },
+    {
+     "id": "ggew-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist schwerer: 1250 g oder 1 kg 300 g?",
+     "optionen": [
+      "1 kg 300 g",
+      "1250 g",
+      "beide gleich"
+     ],
+     "loesung": "1 kg 300 g",
+     "erklaerung": "1 kg 300 g = 1300 g > 1250 g."
+    },
+    {
+     "id": "ggew-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Melonen wiegen zusammen 4 kg. Wie viel wiegt eine, wenn beide gleich schwer sind?",
+     "einheit": "kg",
+     "loesung": 2,
+     "erklaerung": "4 : 2 = 2 kg."
+    },
+    {
+     "id": "ggew-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Gramm sind 10 kg?",
+     "einheit": "g",
+     "loesung": 10000,
+     "erklaerung": "10 · 1000 = 10.000 g."
+    }
+   ],
+   "leitidee": "Größen und Messen",
+   "klassen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-formen",
+   "titel": "Formen und Körper",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "gfor-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken hat ein Dreieck?",
+     "loesung": 3,
+     "erklaerung": "Der Name verrät es: Dreieck → 3 Ecken."
+    },
+    {
+     "id": "gfor-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken hat ein Viereck?",
+     "loesung": 4,
+     "erklaerung": "Der Name verrät es: Viereck → 4 Ecken."
+    },
+    {
+     "id": "gfor-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken hat ein Fünfeck?",
+     "loesung": 5,
+     "erklaerung": "Der Name verrät es: Fünfeck → 5 Ecken."
+    },
+    {
+     "id": "gfor-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken hat ein Sechseck?",
+     "loesung": 6,
+     "erklaerung": "Der Name verrät es: Sechseck → 6 Ecken."
+    },
+    {
+     "id": "gfor-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken hat ein Kreis?",
+     "loesung": 0,
+     "erklaerung": "Ein Kreis hat keine Ecken."
+    },
+    {
+     "id": "gfor-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form hat ein Fußball ⚽?",
+     "optionen": [
+      "Kugel",
+      "Würfel",
+      "Quader",
+      "Kegel"
+     ],
+     "loesung": "Kugel",
+     "erklaerung": "Eine Kugel ist rund und hat keine Ecken und Kanten."
+    },
+    {
+     "id": "gfor-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form hat ein Spielwürfel 🎲?",
+     "optionen": [
+      "Würfel",
+      "Kugel",
+      "Zylinder",
+      "Pyramide"
+     ],
+     "loesung": "Würfel",
+     "erklaerung": "Ein Würfel hat 6 gleich große quadratische Flächen."
+    },
+    {
+     "id": "gfor-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Flächen hat ein Würfel?",
+     "loesung": 6,
+     "erklaerung": "Oben, unten, vorne, hinten, links, rechts."
+    },
+    {
+     "id": "gfor-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken hat ein Würfel?",
+     "loesung": 8,
+     "erklaerung": "4 oben und 4 unten."
+    },
+    {
+     "id": "gfor-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Kanten hat ein Würfel?",
+     "loesung": 12,
+     "erklaerung": "4 oben, 4 unten, 4 an den Seiten."
+    },
+    {
+     "id": "gfor-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form hat eine Dose?",
+     "optionen": [
+      "Zylinder",
+      "Kegel",
+      "Quader",
+      "Kugel"
+     ],
+     "loesung": "Zylinder",
+     "erklaerung": "Zwei runde Flächen und eine gebogene Fläche."
+    },
+    {
+     "id": "gfor-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form hat eine Schultüte?",
+     "optionen": [
+      "Kegel",
+      "Zylinder",
+      "Würfel",
+      "Quader"
+     ],
+     "loesung": "Kegel",
+     "erklaerung": "Eine runde Grundfläche und eine Spitze."
+    },
+    {
+     "id": "gfor-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form hat ein Schuhkarton?",
+     "optionen": [
+      "Quader",
+      "Würfel",
+      "Kugel",
+      "Kegel"
+     ],
+     "loesung": "Quader",
+     "erklaerung": "Rechteckige Flächen, nicht alle gleich groß."
+    },
+    {
+     "id": "gfor-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ein Quadrat?",
+     "optionen": [
+      "ein Viereck mit 4 gleich langen Seiten und 4 rechten Winkeln",
+      "ein Dreieck",
+      "ein Kreis",
+      "ein Viereck mit verschieden langen Seiten"
+     ],
+     "loesung": "ein Viereck mit 4 gleich langen Seiten und 4 rechten Winkeln",
+     "erklaerung": "Ein Quadrat ist ein besonderes Rechteck."
+    },
+    {
+     "id": "gfor-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet ein Rechteck von einem Quadrat?",
+     "optionen": [
+      "Beim Rechteck sind nicht unbedingt alle Seiten gleich lang.",
+      "Ein Rechteck hat 5 Ecken.",
+      "Ein Rechteck ist rund.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Beim Rechteck sind nicht unbedingt alle Seiten gleich lang.",
+     "erklaerung": "Beide haben 4 rechte Winkel."
+    },
+    {
+     "id": "gfor-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Seiten hat ein Dreieck?",
+     "loesung": 3,
+     "erklaerung": "Drei Ecken, drei Seiten."
+    },
+    {
+     "id": "gfor-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form ist rund?",
+     "optionen": [
+      "Kreis",
+      "Dreieck",
+      "Quadrat",
+      "Rechteck"
+     ],
+     "loesung": "Kreis",
+     "erklaerung": "Ein Kreis hat keine Ecken."
+    },
+    {
+     "id": "gfor-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Körper kann rollen und hat eine Spitze?",
+     "optionen": [
+      "Kegel",
+      "Kugel",
+      "Würfel",
+      "Zylinder"
+     ],
+     "loesung": "Kegel",
+     "erklaerung": "Der Zylinder rollt auch, hat aber keine Spitze."
+    },
+    {
+     "id": "gfor-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken haben 3 Dreiecke zusammen?",
+     "loesung": 9,
+     "erklaerung": "3 · 3 = 9."
+    },
+    {
+     "id": "gfor-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Ecken haben ein Dreieck und ein Viereck zusammen?",
+     "loesung": 7,
+     "erklaerung": "3 + 4 = 7."
+    }
+   ],
+   "leitidee": "Raum und Form",
+   "klassen": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-symmetrie",
+   "titel": "Symmetrie und Spiegeln",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-formen"
+   ],
+   "aufgaben": [
+    {
+     "id": "gsym-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe A achsensymmetrisch?",
+     "optionen": [
+      "ja",
+      "nein"
+     ],
+     "loesung": "ja",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe H achsensymmetrisch?",
+     "optionen": [
+      "ja",
+      "nein"
+     ],
+     "loesung": "ja",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe O achsensymmetrisch?",
+     "optionen": [
+      "ja",
+      "nein"
+     ],
+     "loesung": "ja",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe M achsensymmetrisch?",
+     "optionen": [
+      "ja",
+      "nein"
+     ],
+     "loesung": "ja",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe T achsensymmetrisch?",
+     "optionen": [
+      "ja",
+      "nein"
+     ],
+     "loesung": "ja",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe F achsensymmetrisch?",
+     "optionen": [
+      "nein",
+      "ja"
+     ],
+     "loesung": "nein",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe G achsensymmetrisch?",
+     "optionen": [
+      "nein",
+      "ja"
+     ],
+     "loesung": "nein",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe R achsensymmetrisch?",
+     "optionen": [
+      "nein",
+      "ja"
+     ],
+     "loesung": "nein",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe L achsensymmetrisch?",
+     "optionen": [
+      "nein",
+      "ja"
+     ],
+     "loesung": "nein",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist der Großbuchstabe J achsensymmetrisch?",
+     "optionen": [
+      "nein",
+      "ja"
+     ],
+     "loesung": "nein",
+     "erklaerung": "Achsensymmetrisch: Man kann ihn so falten, dass beide Hälften genau aufeinanderliegen."
+    },
+    {
+     "id": "gsym-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist eine Spiegelachse?",
+     "optionen": [
+      "eine Linie, an der man eine Figur spiegeln oder falten kann",
+      "ein Spiegel im Bad",
+      "eine gebogene Linie",
+      "ein Punkt"
+     ],
+     "loesung": "eine Linie, an der man eine Figur spiegeln oder falten kann",
+     "erklaerung": "Beide Seiten sehen gleich aus, nur gespiegelt."
+    },
+    {
+     "id": "gsym-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Bild ist symmetrisch?",
+     "optionen": [
+      "🦋",
+      "🐌",
+      "🦒",
+      "🐢"
+     ],
+     "loesung": "🦋",
+     "erklaerung": "Ein Schmetterling hat zwei gleiche Flügel."
+    },
+    {
+     "id": "gsym-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Spiegelachsen hat ein Quadrat?",
+     "loesung": 4,
+     "erklaerung": "Zwei durch die Mitten der Seiten, zwei durch die Ecken."
+    },
+    {
+     "id": "gsym-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Spiegelachsen hat ein Rechteck, das kein Quadrat ist?",
+     "loesung": 2,
+     "erklaerung": "Nur waagerecht und senkrecht durch die Mitte."
+    },
+    {
+     "id": "gsym-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Spiegelachsen hat ein gleichseitiges Dreieck?",
+     "loesung": 3,
+     "erklaerung": "Von jeder Ecke zur Mitte der gegenüberliegenden Seite."
+    },
+    {
+     "id": "gsym-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort sieht im Spiegel gleich aus, wenn man es senkrecht spiegelt?",
+     "optionen": [
+      "OTTO",
+      "ANNA",
+      "MAMA",
+      "PAPA"
+     ],
+     "loesung": "OTTO",
+     "erklaerung": "O, T und O sind symmetrisch und die Reihenfolge bleibt gleich."
+    },
+    {
+     "id": "gsym-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt beim Spiegeln ein Punkt, der 3 Kästchen links von der Achse liegt?",
+     "optionen": [
+      "3 Kästchen rechts von der Achse",
+      "direkt auf der Achse",
+      "6 Kästchen rechts",
+      "3 Kästchen oberhalb"
+     ],
+     "loesung": "3 Kästchen rechts von der Achse",
+     "erklaerung": "Gleicher Abstand auf der anderen Seite."
+    },
+    {
+     "id": "gsym-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Hat ein Kreis Spiegelachsen?",
+     "optionen": [
+      "ja, unendlich viele",
+      "nein, keine",
+      "genau eine",
+      "genau vier"
+     ],
+     "loesung": "ja, unendlich viele",
+     "erklaerung": "Jede Gerade durch den Mittelpunkt ist eine Spiegelachse."
+    },
+    {
+     "id": "gsym-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Das Gesicht eines Menschen ist ungefähr symmetrisch.",
+     "optionen": [
+      "Links und rechts sehen ungefähr gleich aus.",
+      "Menschen haben nur ein Auge.",
+      "Symmetrie gibt es nur in Mathe."
+     ],
+     "begruendung": "Links und rechts sehen ungefähr gleich aus.",
+     "loesung": true,
+     "erklaerung": "In der Natur ist Symmetrie selten ganz genau."
+    },
+    {
+     "id": "gsym-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form ist achsensymmetrisch?",
+     "optionen": [
+      "❤️",
+      "🐌",
+      "🦒",
+      "🦆"
+     ],
+     "loesung": "❤️",
+     "erklaerung": "Ein Herz kann man in der Mitte falten."
+    }
+   ],
+   "leitidee": "Raum und Form",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-lage",
+   "titel": "Lage und Orientierung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "glag-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was liegt direkt rechts neben 🍌? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍇",
+      "🍎",
+      "🍓"
+     ],
+     "loesung": "🍇",
+     "erklaerung": "Rechts ist die Seite, mit der die meisten schreiben."
+    },
+    {
+     "id": "glag-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was liegt direkt links neben 🍌? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍎",
+      "🍇",
+      "🍓"
+     ],
+     "loesung": "🍎",
+     "erklaerung": "Links ist die andere Seite."
+    },
+    {
+     "id": "glag-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was liegt direkt rechts neben 🍇? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍓",
+      "🍌",
+      "🍐"
+     ],
+     "loesung": "🍓",
+     "erklaerung": "Rechts ist die Seite, mit der die meisten schreiben."
+    },
+    {
+     "id": "glag-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was liegt direkt links neben 🍇? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍌",
+      "🍓",
+      "🍐"
+     ],
+     "loesung": "🍌",
+     "erklaerung": "Links ist die andere Seite."
+    },
+    {
+     "id": "glag-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was liegt direkt rechts neben 🍓? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍐",
+      "🍇",
+      "🍎"
+     ],
+     "loesung": "🍐",
+     "erklaerung": "Rechts ist die Seite, mit der die meisten schreiben."
+    },
+    {
+     "id": "glag-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was liegt direkt links neben 🍓? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍇",
+      "🍐",
+      "🍎"
+     ],
+     "loesung": "🍇",
+     "erklaerung": "Links ist die andere Seite."
+    },
+    {
+     "id": "glag-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Obst ist ganz links? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍎",
+      "🍐",
+      "🍇"
+     ],
+     "loesung": "🍎",
+     "erklaerung": "Ganz links ist am Anfang der Reihe."
+    },
+    {
+     "id": "glag-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Obst ist in der Mitte? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "🍇",
+      "🍎",
+      "🍐"
+     ],
+     "loesung": "🍇",
+     "erklaerung": "Zwei links davon, zwei rechts davon."
+    },
+    {
+     "id": "glag-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Das wievielte Obst ist 🍓? 🍎 🍌 🍇 🍓 🍐",
+     "optionen": [
+      "das vierte",
+      "das dritte",
+      "das fünfte",
+      "das zweite"
+     ],
+     "loesung": "das vierte",
+     "erklaerung": "Zähle von links: 1, 2, 3, 4."
+    },
+    {
+     "id": "glag-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der Vogel sitzt auf dem Dach. Wo ist der Vogel?",
+     "optionen": [
+      "oben",
+      "unten",
+      "innen",
+      "hinter dem Haus"
+     ],
+     "loesung": "oben",
+     "erklaerung": "„auf“ heißt oben auf etwas."
+    },
+    {
+     "id": "glag-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katze liegt unter dem Tisch. Wo ist der Tisch?",
+     "optionen": [
+      "über der Katze",
+      "unter der Katze",
+      "neben der Katze",
+      "in der Katze"
+     ],
+     "loesung": "über der Katze",
+     "erklaerung": "Wenn die Katze unten ist, ist der Tisch oben."
+    },
+    {
+     "id": "glag-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Du stehst vor dem Haus und drehst dich um. Wo ist jetzt das Haus?",
+     "optionen": [
+      "hinter dir",
+      "vor dir",
+      "links von dir",
+      "über dir"
+     ],
+     "loesung": "hinter dir",
+     "erklaerung": "Umdrehen tauscht vorne und hinten."
+    },
+    {
+     "id": "glag-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Gehe 2 Felder nach oben und 1 Feld nach rechts. Wo landest du von Feld B2 aus? (Buchstabe = Spalte, Zahl = Zeile, oben = größere Zahl)",
+     "optionen": [
+      "C4",
+      "A4",
+      "C1",
+      "B3"
+     ],
+     "loesung": "C4",
+     "erklaerung": "Rechts: B → C. Oben: 2 → 4."
+    },
+    {
+     "id": "glag-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Gegenteil von „links“?",
+     "optionen": [
+      "rechts",
+      "oben",
+      "hinten",
+      "unten"
+     ],
+     "loesung": "rechts",
+     "erklaerung": "Paare: links–rechts, oben–unten, vorne–hinten."
+    },
+    {
+     "id": "glag-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Lena sitzt Tom gegenüber. Tom hebt die rechte Hand. Auf welcher Seite sieht Lena die Hand?",
+     "optionen": [
+      "links",
+      "rechts",
+      "oben",
+      "hinter Tom"
+     ],
+     "loesung": "links",
+     "erklaerung": "Wer gegenübersitzt, sieht die Seiten vertauscht."
+    },
+    {
+     "id": "glag-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der Ball liegt im Korb. Wo ist der Ball?",
+     "optionen": [
+      "innen",
+      "außen",
+      "oben auf dem Dach",
+      "weit weg"
+     ],
+     "loesung": "innen",
+     "erklaerung": "„im“ heißt innen drin."
+    },
+    {
+     "id": "glag-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Das Bild hängt über dem Sofa. Was ist unten?",
+     "optionen": [
+      "das Sofa",
+      "das Bild",
+      "die Decke",
+      "die Lampe"
+     ],
+     "loesung": "das Sofa",
+     "erklaerung": "Über = oben, also ist das Sofa unten."
+    },
+    {
+     "id": "glag-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welcher Hand schreiben die meisten Menschen?",
+     "optionen": [
+      "mit der rechten",
+      "mit der linken",
+      "mit beiden"
+     ],
+     "loesung": "mit der rechten",
+     "erklaerung": "Es gibt aber auch viele Linkshänder."
+    },
+    {
+     "id": "glag-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Tom steht zwischen Lisa und Ben. Lisa steht links. Wo steht Ben?",
+     "optionen": [
+      "rechts von Tom",
+      "links von Lisa",
+      "hinter Lisa",
+      "auf Tom"
+     ],
+     "loesung": "rechts von Tom",
+     "erklaerung": "„zwischen“: einer links, einer rechts."
+    },
+    {
+     "id": "glag-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Hund läuft um den Baum herum. Wo ist der Baum?",
+     "optionen": [
+      "in der Mitte",
+      "auf dem Hund",
+      "unter dem Hund",
+      "nicht da"
+     ],
+     "loesung": "in der Mitte",
+     "erklaerung": "„um … herum“ heißt im Kreis um etwas."
+    }
+   ],
+   "leitidee": "Raum und Form",
+   "klassen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gs-daten",
+   "titel": "Daten, Tabellen und Zufall",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-plusminus20"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdat-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Lieblingstiere der Klasse 2b: Hund |||| ||| (8), Katze |||| | (6), Pferd |||| (5), Hamster ||| (3). Welches Tier ist am beliebtesten?",
+     "optionen": [
+      "Hund",
+      "Katze",
+      "Pferd",
+      "Hamster"
+     ],
+     "loesung": "Hund",
+     "erklaerung": "Hund hat die meisten Striche."
+    },
+    {
+     "id": "gdat-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Lieblingstiere der Klasse 2b: Hund |||| ||| (8), Katze |||| | (6), Pferd |||| (5), Hamster ||| (3). Wie viele Kinder mögen Katzen am liebsten?",
+     "loesung": 6,
+     "erklaerung": "Fünf Striche und einer: 6."
+    },
+    {
+     "id": "gdat-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Lieblingstiere der Klasse 2b: Hund |||| ||| (8), Katze |||| | (6), Pferd |||| (5), Hamster ||| (3). Wie viele Kinder wurden gefragt?",
+     "loesung": 22,
+     "erklaerung": "8 + 6 + 5 + 3 = 22."
+    },
+    {
+     "id": "gdat-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Lieblingstiere der Klasse 2b: Hund |||| ||| (8), Katze |||| | (6), Pferd |||| (5), Hamster ||| (3). Wie viele Kinder mehr mögen Hunde als Hamster?",
+     "loesung": 5,
+     "erklaerung": "8 − 3 = 5."
+    },
+    {
+     "id": "gdat-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie schreibt man 7 als Strichliste?",
+     "optionen": [
+      "|||| ||",
+      "|||||||",
+      "||||| ||",
+      "|| ||||| |"
+     ],
+     "loesung": "|||| ||",
+     "erklaerung": "Immer fünf Striche bündeln: der fünfte geht quer."
+    },
+    {
+     "id": "gdat-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist das sicher, möglich oder unmöglich? Morgen geht die Sonne auf.",
+     "optionen": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "loesung": "sicher",
+     "erklaerung": "Sicher: passiert immer. Möglich: kann passieren. Unmöglich: passiert nie."
+    },
+    {
+     "id": "gdat-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist das sicher, möglich oder unmöglich? Mit einem Würfel eine 7 würfeln.",
+     "optionen": [
+      "unmöglich",
+      "sicher",
+      "möglich"
+     ],
+     "loesung": "unmöglich",
+     "erklaerung": "Sicher: passiert immer. Möglich: kann passieren. Unmöglich: passiert nie."
+    },
+    {
+     "id": "gdat-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist das sicher, möglich oder unmöglich? Mit einem Würfel eine 6 würfeln.",
+     "optionen": [
+      "möglich",
+      "sicher",
+      "unmöglich"
+     ],
+     "loesung": "möglich",
+     "erklaerung": "Sicher: passiert immer. Möglich: kann passieren. Unmöglich: passiert nie."
+    },
+    {
+     "id": "gdat-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist das sicher, möglich oder unmöglich? Aus einer Tüte mit nur roten Kugeln eine rote Kugel ziehen.",
+     "optionen": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "loesung": "sicher",
+     "erklaerung": "Sicher: passiert immer. Möglich: kann passieren. Unmöglich: passiert nie."
+    },
+    {
+     "id": "gdat-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ist das sicher, möglich oder unmöglich? Aus einer Tüte mit nur roten Kugeln eine blaue Kugel ziehen.",
+     "optionen": [
+      "unmöglich",
+      "sicher",
+      "möglich"
+     ],
+     "loesung": "unmöglich",
+     "erklaerung": "Sicher: passiert immer. Möglich: kann passieren. Unmöglich: passiert nie."
+    },
+    {
+     "id": "gdat-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ist das sicher, möglich oder unmöglich? Beim Münzwurf kommt Kopf.",
+     "optionen": [
+      "möglich",
+      "sicher",
+      "unmöglich"
+     ],
+     "loesung": "möglich",
+     "erklaerung": "Sicher: passiert immer. Möglich: kann passieren. Unmöglich: passiert nie."
+    },
+    {
+     "id": "gdat-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Tüte sind 8 rote und 2 blaue Kugeln. Welche Farbe ziehst du wahrscheinlich?",
+     "optionen": [
+      "rot",
+      "blau",
+      "beide gleich wahrscheinlich"
+     ],
+     "loesung": "rot",
+     "erklaerung": "Es gibt viel mehr rote Kugeln."
+    },
+    {
+     "id": "gdat-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Bei welchem Glücksrad gewinnst du am wahrscheinlichsten? (Gewinnfelder grün)",
+     "optionen": [
+      "6 von 8 Feldern grün",
+      "2 von 8 Feldern grün",
+      "1 von 8 Feldern grün",
+      "4 von 8 Feldern grün"
+     ],
+     "loesung": "6 von 8 Feldern grün",
+     "erklaerung": "Je mehr Gewinnfelder, desto wahrscheinlicher."
+    },
+    {
+     "id": "gdat-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele verschiedene Zahlen kann ein Würfel zeigen?",
+     "loesung": 6,
+     "erklaerung": "1, 2, 3, 4, 5, 6."
+    },
+    {
+     "id": "gdat-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was zeigt ein Säulendiagramm?",
+     "optionen": [
+      "Anzahlen als unterschiedlich hohe Säulen",
+      "eine Landkarte",
+      "eine Uhrzeit",
+      "eine Rechenaufgabe"
+     ],
+     "loesung": "Anzahlen als unterschiedlich hohe Säulen",
+     "erklaerung": "Je höher die Säule, desto mehr."
+    },
+    {
+     "id": "gdat-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Montag 4 ☀️, Dienstag 2 ☀️, Mittwoch 5 ☀️ Sonnenstunden. Wie viele Stunden schien die Sonne insgesamt?",
+     "loesung": 11,
+     "erklaerung": "4 + 2 + 5 = 11."
+    },
+    {
+     "id": "gdat-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Lisa würfelt 10-mal und hat 3-mal eine 6. Wie oft hatte sie keine 6?",
+     "loesung": 7,
+     "erklaerung": "10 − 3 = 7."
+    },
+    {
+     "id": "gdat-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist eine Strichliste?",
+     "optionen": [
+      "eine Liste, in der man mit Strichen zählt",
+      "eine Einkaufsliste",
+      "eine Uhr",
+      "ein Lineal"
+     ],
+     "loesung": "eine Liste, in der man mit Strichen zählt",
+     "erklaerung": "Fünf Striche werden gebündelt."
+    },
+    {
+     "id": "gdat-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Striche sind das? |||| |||| ||",
+     "loesung": 12,
+     "erklaerung": "5 + 5 + 2 = 12."
+    },
+    {
+     "id": "gdat-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Farbe ziehst du sicher, wenn in der Tüte nur grüne Kugeln sind?",
+     "optionen": [
+      "grün",
+      "rot",
+      "blau"
+     ],
+     "loesung": "grün",
+     "erklaerung": "Andere Farben sind unmöglich."
+    }
+   ],
+   "leitidee": "Daten und Zufall",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-sachaufgaben",
+   "titel": "Sachaufgaben",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "gs-plusminus100",
+    "gs-einmaleins"
+   ],
+   "aufgaben": [
+    {
+     "id": "gsac-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Im Bus sitzen 23 Kinder. An der Haltestelle steigen 8 aus und 5 ein. Wie viele Kinder sitzen jetzt im Bus?",
+     "loesung": 20,
+     "erklaerung": "23 − 8 + 5 = 20.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bäcker backt 6 Bleche mit je 8 Brötchen. Wie viele Brötchen sind das?",
+     "loesung": 48,
+     "erklaerung": "6 · 8 = 48.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Oma ist 68 Jahre alt, Mia ist 9. Wie viele Jahre ist Oma älter?",
+     "loesung": 59,
+     "erklaerung": "68 − 9 = 59.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Kinoticket kostet 7 €. Wie viel kosten 4 Tickets?",
+     "loesung": 28,
+     "erklaerung": "4 · 7 = 28 €.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "36 Kinder sollen sich auf 4 Tische verteilen. Wie viele sitzen an jedem Tisch?",
+     "loesung": 9,
+     "erklaerung": "36 : 4 = 9.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Buch hat 120 Seiten. Tom hat schon 75 Seiten gelesen. Wie viele Seiten fehlen noch?",
+     "loesung": 45,
+     "erklaerung": "120 − 75 = 45.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einem Korb sind 3 Reihen mit je 7 Eiern. 4 Eier gehen kaputt. Wie viele sind noch heil?",
+     "loesung": 17,
+     "erklaerung": "3 · 7 = 21, 21 − 4 = 17.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Fahrrad kostet 250 €. Paul hat schon 175 € gespart. Wie viel fehlt noch?",
+     "loesung": 75,
+     "erklaerung": "250 − 175 = 75 €.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Jeden Tag liest Anna 15 Minuten. Wie viele Minuten liest sie in einer Woche?",
+     "loesung": 105,
+     "erklaerung": "7 · 15 = 105 Minuten.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Klasse hat 28 Kinder. Die Hälfte sind Mädchen. Wie viele Mädchen sind es?",
+     "loesung": 14,
+     "erklaerung": "28 : 2 = 14.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Zug hat 8 Wagen mit je 60 Plätzen. Wie viele Plätze hat der Zug?",
+     "loesung": 480,
+     "erklaerung": "8 · 60 = 480.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Max kauft 3 Hefte zu je 2 € und einen Stift für 3 €. Wie viel bezahlt er?",
+     "loesung": 9,
+     "erklaerung": "3 · 2 + 3 = 9 €.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Garten ist 9 m lang und 6 m breit. Wie viele Meter Zaun braucht man rundherum?",
+     "loesung": 30,
+     "erklaerung": "9 + 6 + 9 + 6 = 30 m.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Lea hat 50 Sticker. Sie verschenkt 12 an Ben und 9 an Ida. Wie viele hat sie noch?",
+     "loesung": 29,
+     "erklaerung": "50 − 12 − 9 = 29.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Glas Saft hat 200 ml. Wie viele Gläser kann man aus 1 Liter (1000 ml) füllen?",
+     "loesung": 5,
+     "erklaerung": "1000 : 200 = 5.",
+     "tags": [
+      "sachaufgabe"
+     ]
+    },
+    {
+     "id": "gsac-016",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Bringe die Schritte beim Lösen einer Sachaufgabe in die richtige Reihenfolge.",
+     "loesung": [
+      "Aufgabe genau lesen",
+      "Frage finden",
+      "rechnen",
+      "Antwortsatz schreiben"
+     ],
+     "erklaerung": "Am Ende immer prüfen: Passt die Antwort zur Frage?"
+    },
+    {
+     "id": "gsac-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Rechnung passt? „Ein Paket Nudeln kostet 2 €. Mama kauft 5 Pakete.“",
+     "optionen": [
+      "5 · 2",
+      "5 + 2",
+      "5 − 2",
+      "5 : 2"
+     ],
+     "loesung": "5 · 2",
+     "erklaerung": "Mehrmals der gleiche Preis: malnehmen."
+    },
+    {
+     "id": "gsac-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Angabe brauchst du NICHT? „Tim ist 9 Jahre alt. Er hat 3 Hunde. Jeder Hund frisst 2 Dosen am Tag. Wie viele Dosen brauchen alle Hunde?“",
+     "optionen": [
+      "Tim ist 9 Jahre alt.",
+      "Er hat 3 Hunde.",
+      "Jeder Hund frisst 2 Dosen.",
+      "alle Angaben werden gebraucht"
+     ],
+     "loesung": "Tim ist 9 Jahre alt.",
+     "erklaerung": "3 · 2 = 6 Dosen. Das Alter ist unwichtig."
+    },
+    {
+     "id": "gsac-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Antwortsatz passt zu „Wie viele Äpfel hat Ben?“ (Ergebnis 7)",
+     "optionen": [
+      "Ben hat 7 Äpfel.",
+      "7.",
+      "Äpfel sind lecker.",
+      "Ben ist 7."
+     ],
+     "loesung": "Ben hat 7 Äpfel.",
+     "erklaerung": "Ein Antwortsatz greift die Frage auf."
+    },
+    {
+     "id": "gsac-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Hund frisst jeden Tag 2 Dosen Futter. Wie viele Dosen frisst er in einer Woche?",
+     "loesung": 14,
+     "erklaerung": "7 · 2 = 14."
+    }
+   ],
+   "leitidee": "Zahlen und Operationen",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  }
+ ]
+}

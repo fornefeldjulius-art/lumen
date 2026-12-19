@@ -1,0 +1,1790 @@
+{
+ "id": "abi-chemie",
+ "titel": "Abitur Chemie: Grundlagen",
+ "stufe": "abitur",
+ "fach": "chemie",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Chemie",
+ "knoten": [
+  {
+   "id": "achem-atombau",
+   "titel": "Atombau und Periodensystem",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "nw-atom"
+   ],
+   "aufgaben": [
+    {
+     "id": "acat-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Neutronen hat ein Atom Chlor-35?",
+     "loesung": 18,
+     "erklaerung": "Massenzahl 35 − Ordnungszahl 17 = 18 Neutronen.",
+     "tags": [
+      "nukleonen"
+     ]
+    },
+    {
+     "id": "acat-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Neutronen hat ein Atom Kohlenstoff-14?",
+     "loesung": 8,
+     "erklaerung": "Massenzahl 14 − Ordnungszahl 6 = 8 Neutronen.",
+     "tags": [
+      "nukleonen"
+     ]
+    },
+    {
+     "id": "acat-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Neutronen hat ein Atom Natrium-23?",
+     "loesung": 12,
+     "erklaerung": "Massenzahl 23 − Ordnungszahl 11 = 12 Neutronen.",
+     "tags": [
+      "nukleonen"
+     ]
+    },
+    {
+     "id": "acat-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Neutronen hat ein Atom Uran-238?",
+     "loesung": 146,
+     "erklaerung": "Massenzahl 238 − Ordnungszahl 92 = 146 Neutronen.",
+     "tags": [
+      "nukleonen"
+     ]
+    },
+    {
+     "id": "acat-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Protonen hat ein Sauerstoff-Atom?",
+     "loesung": 8,
+     "erklaerung": "Die Ordnungszahl gibt die Protonenzahl an: 8."
+    },
+    {
+     "id": "acat-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Protonen hat ein Magnesium-Atom?",
+     "loesung": 12,
+     "erklaerung": "Die Ordnungszahl gibt die Protonenzahl an: 12."
+    },
+    {
+     "id": "acat-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Protonen hat ein Eisen-Atom?",
+     "loesung": 26,
+     "erklaerung": "Die Ordnungszahl gibt die Protonenzahl an: 26."
+    },
+    {
+     "id": "acat-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Valenzelektronen hat Natrium (Hauptgruppe I)?",
+     "loesung": 1,
+     "erklaerung": "Bei Hauptgruppenelementen entspricht die Hauptgruppennummer der Zahl der Valenzelektronen."
+    },
+    {
+     "id": "acat-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Valenzelektronen hat Kohlenstoff (Hauptgruppe IV)?",
+     "loesung": 4,
+     "erklaerung": "Bei Hauptgruppenelementen entspricht die Hauptgruppennummer der Zahl der Valenzelektronen."
+    },
+    {
+     "id": "acat-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Valenzelektronen hat Chlor (Hauptgruppe VII)?",
+     "loesung": 7,
+     "erklaerung": "Bei Hauptgruppenelementen entspricht die Hauptgruppennummer der Zahl der Valenzelektronen."
+    },
+    {
+     "id": "acat-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Isotope?",
+     "optionen": [
+      "Atome eines Elements mit gleicher Protonen-, aber verschiedener Neutronenzahl",
+      "Atome mit verschiedener Protonenzahl",
+      "geladene Atome",
+      "Moleküle aus gleichen Atomen"
+     ],
+     "loesung": "Atome eines Elements mit gleicher Protonen-, aber verschiedener Neutronenzahl",
+     "erklaerung": "Beispiel: C-12 und C-14."
+    },
+    {
+     "id": "acat-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie ändert sich die Elektronegativität im Periodensystem?",
+     "optionen": [
+      "Sie nimmt in einer Periode nach rechts zu und in einer Gruppe nach unten ab.",
+      "Sie ist für alle Elemente gleich.",
+      "Sie nimmt nach links zu.",
+      "Sie nimmt nach unten zu."
+     ],
+     "loesung": "Sie nimmt in einer Periode nach rechts zu und in einer Gruppe nach unten ab.",
+     "erklaerung": "Fluor hat die höchste Elektronegativität."
+    },
+    {
+     "id": "acat-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Ion bildet Magnesium bevorzugt?",
+     "optionen": [
+      "Mg²⁺",
+      "Mg⁻",
+      "Mg²⁻",
+      "Mg⁺"
+     ],
+     "loesung": "Mg²⁺",
+     "erklaerung": "Abgabe der zwei Valenzelektronen: Edelgaskonfiguration."
+    },
+    {
+     "id": "acat-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Ion bildet Sauerstoff bevorzugt?",
+     "optionen": [
+      "O²⁻",
+      "O²⁺",
+      "O⁺",
+      "O³⁻"
+     ],
+     "loesung": "O²⁻",
+     "erklaerung": "Aufnahme von zwei Elektronen."
+    },
+    {
+     "id": "acat-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt die Periode eines Elements an?",
+     "optionen": [
+      "die Anzahl der besetzten Elektronenschalen",
+      "die Zahl der Neutronen",
+      "die Zahl der Valenzelektronen",
+      "die Masse"
+     ],
+     "loesung": "die Anzahl der besetzten Elektronenschalen",
+     "erklaerung": "Hauptgruppe: Valenzelektronen."
+    },
+    {
+     "id": "acat-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist die erste Ionisierungsenergie von Edelgasen besonders hoch?",
+     "optionen": [
+      "Sie haben eine voll besetzte, stabile Außenschale.",
+      "Sie haben keine Elektronen.",
+      "Sie sind Metalle.",
+      "Sie sind radioaktiv."
+     ],
+     "loesung": "Sie haben eine voll besetzte, stabile Außenschale.",
+     "erklaerung": "Edelgaskonfiguration."
+    },
+    {
+     "id": "acat-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo befindet sich fast die gesamte Masse eines Atoms?",
+     "optionen": [
+      "im Atomkern",
+      "in der Elektronenhülle",
+      "gleichmäßig verteilt",
+      "zwischen Kern und Hülle"
+     ],
+     "loesung": "im Atomkern",
+     "erklaerung": "Ergebnis des Rutherford-Streuversuchs."
+    },
+    {
+     "id": "acat-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Elementgruppe heißt Halogene?",
+     "optionen": [
+      "die VII. Hauptgruppe (z. B. Fluor, Chlor)",
+      "die I. Hauptgruppe",
+      "die Edelgase",
+      "die Übergangsmetalle"
+     ],
+     "loesung": "die VII. Hauptgruppe (z. B. Fluor, Chlor)",
+     "erklaerung": "Halogene bilden mit Metallen Salze."
+    },
+    {
+     "id": "acat-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Elektronen passen maximal in ein Orbital?",
+     "optionen": [
+      "2 (mit entgegengesetztem Spin)",
+      "8",
+      "1",
+      "18"
+     ],
+     "loesung": "2 (mit entgegengesetztem Spin)",
+     "erklaerung": "Pauli-Prinzip."
+    },
+    {
+     "id": "acat-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Teilchen ist elektrisch neutral?",
+     "optionen": [
+      "das Neutron",
+      "das Proton",
+      "das Elektron",
+      "das Chlorid-Ion"
+     ],
+     "loesung": "das Neutron",
+     "erklaerung": "Proton +, Elektron −."
+    }
+   ]
+  },
+  {
+   "id": "achem-bindung",
+   "titel": "Chemische Bindungen und Molekülstruktur",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "achem-atombau"
+   ],
+   "aufgaben": [
+    {
+     "id": "acbi-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bindung liegt in NaCl vor?",
+     "optionen": [
+      "Ionenbindung",
+      "polare Atombindung",
+      "unpolare Atombindung",
+      "Metallbindung"
+     ],
+     "loesung": "Ionenbindung",
+     "erklaerung": "Entscheidend ist der Unterschied der Elektronegativität und ob Metalle beteiligt sind.",
+     "tags": [
+      "bindung"
+     ]
+    },
+    {
+     "id": "acbi-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bindung liegt in H₂O vor?",
+     "optionen": [
+      "polare Atombindung",
+      "Ionenbindung",
+      "unpolare Atombindung",
+      "Metallbindung"
+     ],
+     "loesung": "polare Atombindung",
+     "erklaerung": "Entscheidend ist der Unterschied der Elektronegativität und ob Metalle beteiligt sind.",
+     "tags": [
+      "bindung"
+     ]
+    },
+    {
+     "id": "acbi-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bindung liegt in Cl₂ vor?",
+     "optionen": [
+      "unpolare Atombindung",
+      "Ionenbindung",
+      "polare Atombindung",
+      "Metallbindung"
+     ],
+     "loesung": "unpolare Atombindung",
+     "erklaerung": "Entscheidend ist der Unterschied der Elektronegativität und ob Metalle beteiligt sind.",
+     "tags": [
+      "bindung"
+     ]
+    },
+    {
+     "id": "acbi-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bindung liegt in Kupfer (Cu) vor?",
+     "optionen": [
+      "Metallbindung",
+      "Ionenbindung",
+      "polare Atombindung",
+      "unpolare Atombindung"
+     ],
+     "loesung": "Metallbindung",
+     "erklaerung": "Entscheidend ist der Unterschied der Elektronegativität und ob Metalle beteiligt sind.",
+     "tags": [
+      "bindung"
+     ]
+    },
+    {
+     "id": "acbi-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bindung liegt in CH₄ vor?",
+     "optionen": [
+      "nahezu unpolare Atombindung",
+      "Ionenbindung",
+      "polare Atombindung",
+      "unpolare Atombindung"
+     ],
+     "loesung": "nahezu unpolare Atombindung",
+     "erklaerung": "Entscheidend ist der Unterschied der Elektronegativität und ob Metalle beteiligt sind.",
+     "tags": [
+      "bindung"
+     ]
+    },
+    {
+     "id": "acbi-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bindung liegt in MgO vor?",
+     "optionen": [
+      "Ionenbindung",
+      "polare Atombindung",
+      "unpolare Atombindung",
+      "Metallbindung"
+     ],
+     "loesung": "Ionenbindung",
+     "erklaerung": "Entscheidend ist der Unterschied der Elektronegativität und ob Metalle beteiligt sind.",
+     "tags": [
+      "bindung"
+     ]
+    },
+    {
+     "id": "acbi-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche räumliche Struktur hat CH₄?",
+     "optionen": [
+      "tetraedrisch (etwa 109,5°)",
+      "gewinkelt (etwa 104,5°)",
+      "trigonal-pyramidal",
+      "linear"
+     ],
+     "loesung": "tetraedrisch (etwa 109,5°)",
+     "erklaerung": "Elektronenpaarabstoßungsmodell (EPA/VSEPR).",
+     "tags": [
+      "struktur"
+     ]
+    },
+    {
+     "id": "acbi-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche räumliche Struktur hat H₂O?",
+     "optionen": [
+      "gewinkelt (etwa 104,5°)",
+      "tetraedrisch (etwa 109,5°)",
+      "trigonal-pyramidal",
+      "linear"
+     ],
+     "loesung": "gewinkelt (etwa 104,5°)",
+     "erklaerung": "Elektronenpaarabstoßungsmodell (EPA/VSEPR).",
+     "tags": [
+      "struktur"
+     ]
+    },
+    {
+     "id": "acbi-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche räumliche Struktur hat NH₃?",
+     "optionen": [
+      "trigonal-pyramidal",
+      "tetraedrisch (etwa 109,5°)",
+      "gewinkelt (etwa 104,5°)",
+      "linear"
+     ],
+     "loesung": "trigonal-pyramidal",
+     "erklaerung": "Elektronenpaarabstoßungsmodell (EPA/VSEPR).",
+     "tags": [
+      "struktur"
+     ]
+    },
+    {
+     "id": "acbi-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche räumliche Struktur hat CO₂?",
+     "optionen": [
+      "linear",
+      "tetraedrisch (etwa 109,5°)",
+      "gewinkelt (etwa 104,5°)",
+      "trigonal-pyramidal"
+     ],
+     "loesung": "linear",
+     "erklaerung": "Elektronenpaarabstoßungsmodell (EPA/VSEPR).",
+     "tags": [
+      "struktur"
+     ]
+    },
+    {
+     "id": "acbi-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum hat Wasser einen ungewöhnlich hohen Siedepunkt?",
+     "optionen": [
+      "wegen Wasserstoffbrückenbindungen zwischen den Molekülen",
+      "wegen Ionenbindungen",
+      "weil es so schwer ist",
+      "wegen Metallbindungen"
+     ],
+     "loesung": "wegen Wasserstoffbrückenbindungen zwischen den Molekülen",
+     "erklaerung": "H₂S siedet trotz größerer Masse viel niedriger."
+    },
+    {
+     "id": "acbi-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Dipolmolekül?",
+     "optionen": [
+      "ein Molekül mit getrennten Ladungsschwerpunkten (δ+ und δ−)",
+      "ein Molekül aus zwei Atomen",
+      "ein geladenes Ion",
+      "ein Metall"
+     ],
+     "loesung": "ein Molekül mit getrennten Ladungsschwerpunkten (δ+ und δ−)",
+     "erklaerung": "CO₂ hat polare Bindungen, ist aber kein Dipol (linear, symmetrisch)."
+    },
+    {
+     "id": "acbi-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist CO₂ kein Dipol, obwohl die C=O-Bindungen polar sind?",
+     "optionen": [
+      "Das Molekül ist linear, die Ladungsschwerpunkte fallen zusammen.",
+      "C und O haben die gleiche Elektronegativität.",
+      "CO₂ ist ein Ion.",
+      "CO₂ hat keine Bindungen."
+     ],
+     "loesung": "Das Molekül ist linear, die Ladungsschwerpunkte fallen zusammen.",
+     "erklaerung": "Molekülgeometrie entscheidet."
+    },
+    {
+     "id": "acbi-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kräfte wirken zwischen unpolaren Molekülen wie Methan?",
+     "optionen": [
+      "Van-der-Waals-Kräfte (London-Kräfte)",
+      "Ionenbindungen",
+      "Wasserstoffbrücken",
+      "Metallbindungen"
+     ],
+     "loesung": "Van-der-Waals-Kräfte (London-Kräfte)",
+     "erklaerung": "Sie nehmen mit der Molekülgröße zu."
+    },
+    {
+     "id": "acbi-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum leiten Salze in Schmelze oder Lösung Strom?",
+     "optionen": [
+      "Die Ionen sind dann beweglich.",
+      "Weil Elektronen frei werden.",
+      "Weil Salze Metalle sind.",
+      "Salze leiten nie Strom."
+     ],
+     "loesung": "Die Ionen sind dann beweglich.",
+     "erklaerung": "Im festen Kristall sind die Ionen fixiert."
+    },
+    {
+     "id": "acbi-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Elektronen bilden eine Doppelbindung?",
+     "optionen": [
+      "4 (zwei Elektronenpaare)",
+      "2",
+      "6",
+      "8"
+     ],
+     "loesung": "4 (zwei Elektronenpaare)",
+     "erklaerung": "Einfachbindung: 1 Paar, Dreifachbindung: 3 Paare."
+    },
+    {
+     "id": "acbi-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Stoff löst sich gut in Wasser?",
+     "optionen": [
+      "Ethanol",
+      "Hexan",
+      "Öl",
+      "Iod"
+     ],
+     "loesung": "Ethanol",
+     "erklaerung": "„Ähnliches löst sich in Ähnlichem“: Ethanol bildet Wasserstoffbrücken."
+    },
+    {
+     "id": "acbi-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was erklärt die Verformbarkeit von Metallen?",
+     "optionen": [
+      "Die Atomrümpfe sind von einem beweglichen Elektronengas umgeben und können gegeneinander gleiten.",
+      "Metalle bestehen aus Molekülen.",
+      "Metalle haben Ionenbindungen.",
+      "Metalle sind flüssig."
+     ],
+     "loesung": "Die Atomrümpfe sind von einem beweglichen Elektronengas umgeben und können gegeneinander gleiten.",
+     "erklaerung": "Elektronengasmodell."
+    },
+    {
+     "id": "acbi-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Oktettregel?",
+     "optionen": [
+      "Atome streben acht Valenzelektronen (Edelgaskonfiguration) an.",
+      "Jedes Atom hat acht Protonen.",
+      "Moleküle haben acht Atome.",
+      "Bindungen sind acht pm lang."
+     ],
+     "loesung": "Atome streben acht Valenzelektronen (Edelgaskonfiguration) an.",
+     "erklaerung": "Wasserstoff strebt zwei Elektronen an."
+    },
+    {
+     "id": "acbi-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Je größer der Unterschied der Elektronegativität, desto polarer die Bindung.",
+     "optionen": [
+      "Das Elektronenpaar wird stärker zum elektronegativeren Atom gezogen.",
+      "Die Elektronegativität spielt keine Rolle.",
+      "Nur Metalle sind polar."
+     ],
+     "begruendung": "Das Elektronenpaar wird stärker zum elektronegativeren Atom gezogen.",
+     "loesung": true,
+     "erklaerung": "Ab etwa 1,7 spricht man meist von Ionenbindung."
+    }
+   ]
+  },
+  {
+   "id": "achem-gleichgewicht",
+   "titel": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "achem-bindung"
+   ],
+   "aufgaben": [
+    {
+     "id": "acgg-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A + B ⇌ C. Im Gleichgewicht: c(A) = 0,2 mol/l, c(B) = 0,3 mol/l, c(C) = 0,6 mol/l. Berechne K (in l/mol).",
+     "toleranz": 0.01,
+     "loesung": 10,
+     "erklaerung": "K = c(C) : (c(A) · c(B)) = 0,6 : (0,2 · 0,3) = 10.",
+     "tags": [
+      "mwg"
+     ]
+    },
+    {
+     "id": "acgg-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A + B ⇌ C. Im Gleichgewicht: c(A) = 0,5 mol/l, c(B) = 0,5 mol/l, c(C) = 1 mol/l. Berechne K (in l/mol).",
+     "toleranz": 0.01,
+     "loesung": 4,
+     "erklaerung": "K = c(C) : (c(A) · c(B)) = 1 : (0,5 · 0,5) = 4.",
+     "tags": [
+      "mwg"
+     ]
+    },
+    {
+     "id": "acgg-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A + B ⇌ C. Im Gleichgewicht: c(A) = 0,1 mol/l, c(B) = 0,4 mol/l, c(C) = 0,2 mol/l. Berechne K (in l/mol).",
+     "toleranz": 0.01,
+     "loesung": 5,
+     "erklaerung": "K = c(C) : (c(A) · c(B)) = 0,2 : (0,1 · 0,4) = 5.",
+     "tags": [
+      "mwg"
+     ]
+    },
+    {
+     "id": "acgg-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nach der RGT-Regel verdoppelt sich die Reaktionsgeschwindigkeit je 10 K. Um welchen Faktor steigt sie bei 10 K Temperaturerhöhung?",
+     "loesung": 2,
+     "erklaerung": "2^(10/10) = 2."
+    },
+    {
+     "id": "acgg-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nach der RGT-Regel verdoppelt sich die Reaktionsgeschwindigkeit je 10 K. Um welchen Faktor steigt sie bei 20 K Temperaturerhöhung?",
+     "loesung": 4,
+     "erklaerung": "2^(20/10) = 4."
+    },
+    {
+     "id": "acgg-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nach der RGT-Regel verdoppelt sich die Reaktionsgeschwindigkeit je 10 K. Um welchen Faktor steigt sie bei 30 K Temperaturerhöhung?",
+     "loesung": 8,
+     "erklaerung": "2^(30/10) = 8."
+    },
+    {
+     "id": "acgg-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bewirkt ein Katalysator?",
+     "optionen": [
+      "Er senkt die Aktivierungsenergie und beschleunigt die Einstellung des Gleichgewichts, ohne die Lage zu verändern.",
+      "Er verschiebt das Gleichgewicht zu den Produkten.",
+      "Er wird bei der Reaktion verbraucht.",
+      "Er erhöht die Aktivierungsenergie."
+     ],
+     "loesung": "Er senkt die Aktivierungsenergie und beschleunigt die Einstellung des Gleichgewichts, ohne die Lage zu verändern.",
+     "erklaerung": "Hin- und Rückreaktion werden gleich beschleunigt."
+    },
+    {
+     "id": "acgg-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das Prinzip von Le Chatelier?",
+     "optionen": [
+      "Ein Gleichgewicht weicht einem äußeren Zwang aus.",
+      "Gleichgewichte sind unveränderlich.",
+      "Katalysatoren verschieben Gleichgewichte.",
+      "Reaktionen laufen immer vollständig ab."
+     ],
+     "loesung": "Ein Gleichgewicht weicht einem äußeren Zwang aus.",
+     "erklaerung": "Zwang: Konzentration, Druck, Temperatur."
+    },
+    {
+     "id": "acgg-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "N₂ + 3 H₂ ⇌ 2 NH₃ ist exotherm. Wie wirkt eine Druckerhöhung?",
+     "optionen": [
+      "Mehr Ammoniak: Das Gleichgewicht verschiebt sich zur Seite mit weniger Gasteilchen.",
+      "Weniger Ammoniak",
+      "keine Wirkung",
+      "Die Reaktion stoppt."
+     ],
+     "loesung": "Mehr Ammoniak: Das Gleichgewicht verschiebt sich zur Seite mit weniger Gasteilchen.",
+     "erklaerung": "4 Gasteilchen links, 2 rechts."
+    },
+    {
+     "id": "acgg-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "N₂ + 3 H₂ ⇌ 2 NH₃ ist exotherm. Wie wirkt eine Temperaturerhöhung auf die Lage?",
+     "optionen": [
+      "Weniger Ammoniak: Die endotherme Rückreaktion wird begünstigt.",
+      "Mehr Ammoniak",
+      "keine Wirkung auf die Lage",
+      "Der Druck sinkt auf null."
+     ],
+     "loesung": "Weniger Ammoniak: Die endotherme Rückreaktion wird begünstigt.",
+     "erklaerung": "Darum braucht das Haber-Bosch-Verfahren einen Kompromiss mit Katalysator."
+    },
+    {
+     "id": "acgg-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gilt im dynamischen Gleichgewicht?",
+     "optionen": [
+      "Hin- und Rückreaktion laufen gleich schnell, die Konzentrationen bleiben konstant.",
+      "Alle Reaktionen sind beendet.",
+      "Nur die Hinreaktion läuft.",
+      "Die Konzentrationen sind alle gleich groß."
+     ],
+     "loesung": "Hin- und Rückreaktion laufen gleich schnell, die Konzentrationen bleiben konstant.",
+     "erklaerung": "Konstant heißt nicht gleich."
+    },
+    {
+     "id": "acgg-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet ein sehr großer Wert der Gleichgewichtskonstante K?",
+     "optionen": [
+      "Das Gleichgewicht liegt weit auf der Seite der Produkte.",
+      "Es liegt auf der Seite der Edukte.",
+      "Die Reaktion ist sehr schnell.",
+      "Die Reaktion ist endotherm."
+     ],
+     "loesung": "Das Gleichgewicht liegt weit auf der Seite der Produkte.",
+     "erklaerung": "K sagt nichts über die Geschwindigkeit."
+    },
+    {
+     "id": "acgg-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie verschiebt sich das Gleichgewicht, wenn man ein Produkt ständig entfernt?",
+     "optionen": [
+      "zu den Produkten; die Reaktion läuft weiter",
+      "zu den Edukten",
+      "gar nicht",
+      "Die Reaktion kehrt sich um."
+     ],
+     "loesung": "zu den Produkten; die Reaktion läuft weiter",
+     "erklaerung": "Technisch genutzt, z. B. Abdestillieren."
+    },
+    {
+     "id": "acgg-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Faktoren erhöhen die Reaktionsgeschwindigkeit?",
+     "optionen": [
+      "höhere Temperatur, höhere Konzentration, größere Oberfläche, Katalysator",
+      "niedrigere Temperatur",
+      "kleinere Oberfläche",
+      "Verdünnung"
+     ],
+     "loesung": "höhere Temperatur, höhere Konzentration, größere Oberfläche, Katalysator",
+     "erklaerung": "Mehr wirksame Zusammenstöße (Stoßtheorie)."
+    },
+    {
+     "id": "acgg-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet das MWG für 2 SO₂ + O₂ ⇌ 2 SO₃?",
+     "optionen": [
+      "K = c²(SO₃) / (c²(SO₂) · c(O₂))",
+      "K = c(SO₃) / (c(SO₂) · c(O₂))",
+      "K = c²(SO₂) · c(O₂) / c²(SO₃)",
+      "K = 2c(SO₃) / (2c(SO₂) + c(O₂))"
+     ],
+     "loesung": "K = c²(SO₃) / (c²(SO₂) · c(O₂))",
+     "erklaerung": "Koeffizienten werden zu Exponenten."
+    },
+    {
+     "id": "acgg-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Aktivierungsenergie?",
+     "optionen": [
+      "die Energie, die zum Starten einer Reaktion mindestens nötig ist",
+      "die bei der Reaktion frei werdende Energie",
+      "die Energie der Produkte",
+      "die Bindungsenergie im Atomkern"
+     ],
+     "loesung": "die Energie, die zum Starten einer Reaktion mindestens nötig ist",
+     "erklaerung": "Ein Katalysator senkt sie."
+    },
+    {
+     "id": "acgg-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Katalysator erhöht die Ausbeute im Gleichgewicht.",
+     "optionen": [
+      "Er beschleunigt nur die Einstellung, die Lage bleibt gleich.",
+      "Er verschiebt das Gleichgewicht immer nach rechts.",
+      "Er wird verbraucht."
+     ],
+     "begruendung": "Er beschleunigt nur die Einstellung, die Lage bleibt gleich.",
+     "loesung": false,
+     "erklaerung": "Hin- und Rückreaktion werden gleichermaßen beschleunigt."
+    },
+    {
+     "id": "acgg-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt eine Volumenvergrößerung (Druckabnahme) auf H₂ + I₂ ⇌ 2 HI (alles gasförmig)?",
+     "optionen": [
+      "keine Verschiebung, weil auf beiden Seiten gleich viele Gasteilchen stehen",
+      "mehr HI",
+      "weniger HI",
+      "Die Reaktion stoppt."
+     ],
+     "loesung": "keine Verschiebung, weil auf beiden Seiten gleich viele Gasteilchen stehen",
+     "erklaerung": "2 Teilchen links, 2 rechts."
+    },
+    {
+     "id": "acgg-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt die Zugabe eines Edukts auf ein Gleichgewicht?",
+     "optionen": [
+      "Es verschiebt sich zu den Produkten.",
+      "Es verschiebt sich zu den Edukten.",
+      "Es passiert nichts.",
+      "K ändert sich."
+     ],
+     "loesung": "Es verschiebt sich zu den Produkten.",
+     "erklaerung": "K bleibt bei konstanter Temperatur gleich."
+    },
+    {
+     "id": "acgg-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wovon hängt der Wert der Gleichgewichtskonstante K ab?",
+     "optionen": [
+      "nur von der Temperatur (für eine gegebene Reaktion)",
+      "von der Konzentration",
+      "vom Druck",
+      "vom Katalysator"
+     ],
+     "loesung": "nur von der Temperatur (für eine gegebene Reaktion)",
+     "erklaerung": "Konzentrations- und Druckänderungen verschieben die Lage, nicht K."
+    }
+   ]
+  },
+  {
+   "id": "achem-saeure",
+   "titel": "Säuren, Basen und pH-Wert",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "nw-saeuren",
+    "achem-gleichgewicht"
+   ],
+   "aufgaben": [
+    {
+     "id": "acsb-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,1 mol/l (vollständige Protolyse)?",
+     "toleranz": 0.01,
+     "loesung": 1,
+     "erklaerung": "pH = −lg(c(H₃O⁺)) = −lg(0,1) = 1.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,01 mol/l (vollständige Protolyse)?",
+     "toleranz": 0.01,
+     "loesung": 2,
+     "erklaerung": "pH = −lg(c(H₃O⁺)) = −lg(0,01) = 2.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,001 mol/l (vollständige Protolyse)?",
+     "toleranz": 0.01,
+     "loesung": 3,
+     "erklaerung": "pH = −lg(c(H₃O⁺)) = −lg(0,001) = 3.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,0001 mol/l (vollständige Protolyse)?",
+     "toleranz": 0.01,
+     "loesung": 4,
+     "erklaerung": "pH = −lg(c(H₃O⁺)) = −lg(0,0001) = 4.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Natronlauge mit c(NaOH) = 0,01 mol/l (bei 25 °C)?",
+     "toleranz": 0.01,
+     "loesung": 12,
+     "erklaerung": "pOH = 2, pH = 14 − pOH = 12.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Natronlauge mit c(NaOH) = 0,001 mol/l (bei 25 °C)?",
+     "toleranz": 0.01,
+     "loesung": 11,
+     "erklaerung": "pOH = 3, pH = 14 − pOH = 11.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat Natronlauge mit c(NaOH) = 0,1 mol/l (bei 25 °C)?",
+     "toleranz": 0.01,
+     "loesung": 13,
+     "erklaerung": "pOH = 1, pH = 14 − pOH = 13.",
+     "tags": [
+      "ph"
+     ]
+    },
+    {
+     "id": "acsb-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Lösung hat pH 3. Wie viel mal größer ist c(H₃O⁺) als bei pH 5?",
+     "loesung": 100,
+     "erklaerung": "10^(5−3) = 100."
+    },
+    {
+     "id": "acsb-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "20 ml Natronlauge (0,1 mol/l) werden mit Salzsäure (0,2 mol/l) titriert. Wie viel ml Salzsäure braucht man bis zum Äquivalenzpunkt?",
+     "einheit": "ml",
+     "loesung": 10,
+     "erklaerung": "n(NaOH) = 0,002 mol = n(HCl). V = 0,002 : 0,2 = 0,01 l = 10 ml."
+    },
+    {
+     "id": "acsb-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Säure nach Brønsted?",
+     "optionen": [
+      "ein Protonendonator",
+      "ein Protonenakzeptor",
+      "ein Elektronendonator",
+      "ein Stoff mit OH-Gruppe"
+     ],
+     "loesung": "ein Protonendonator",
+     "erklaerung": "Base: Protonenakzeptor."
+    },
+    {
+     "id": "acsb-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was entsteht bei der Neutralisation von Salzsäure mit Natronlauge?",
+     "optionen": [
+      "Wasser und Natriumchlorid",
+      "Wasserstoff und Sauerstoff",
+      "Chlorgas",
+      "nur Wasser"
+     ],
+     "loesung": "Wasser und Natriumchlorid",
+     "erklaerung": "H₃O⁺ + OH⁻ → 2 H₂O."
+    },
+    {
+     "id": "acsb-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Säure ist stärker?",
+     "optionen": [
+      "die mit dem kleineren pKs-Wert",
+      "die mit dem größeren pKs-Wert",
+      "die mit der größeren Masse",
+      "immer die organische"
+     ],
+     "loesung": "die mit dem kleineren pKs-Wert",
+     "erklaerung": "Kleiner pKs: stärkere Protolyse."
+    },
+    {
+     "id": "acsb-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Puffer?",
+     "optionen": [
+      "eine Lösung, deren pH-Wert sich bei Zugabe von Säure oder Base nur wenig ändert",
+      "eine starke Säure",
+      "ein Indikator",
+      "destilliertes Wasser"
+     ],
+     "loesung": "eine Lösung, deren pH-Wert sich bei Zugabe von Säure oder Base nur wenig ändert",
+     "erklaerung": "Meist schwache Säure und ihre korrespondierende Base."
+    },
+    {
+     "id": "acsb-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das konjugierte Basen-Teilchen von HCl?",
+     "optionen": [
+      "Cl⁻",
+      "H₃O⁺",
+      "OH⁻",
+      "H₂"
+     ],
+     "loesung": "Cl⁻",
+     "erklaerung": "Säure gibt H⁺ ab und wird zur korrespondierenden Base."
+    },
+    {
+     "id": "acsb-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welchen pH-Wert hat reines Wasser bei 25 °C?",
+     "optionen": [
+      "7",
+      "0",
+      "14",
+      "1"
+     ],
+     "loesung": "7",
+     "erklaerung": "c(H₃O⁺) = c(OH⁻) = 10⁻⁷ mol/l."
+    },
+    {
+     "id": "acsb-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt ein Indikator an?",
+     "optionen": [
+      "den pH-Bereich durch Farbänderung",
+      "die Temperatur",
+      "die Masse",
+      "die Konzentration von Salz"
+     ],
+     "loesung": "den pH-Bereich durch Farbänderung",
+     "erklaerung": "Beispiel: Phenolphthalein schlägt im basischen Bereich nach pink um."
+    },
+    {
+     "id": "acsb-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Ampholyt?",
+     "optionen": [
+      "ein Teilchen, das als Säure und als Base reagieren kann",
+      "ein starker Elektrolyt",
+      "ein Salz",
+      "ein Metall"
+     ],
+     "loesung": "ein Teilchen, das als Säure und als Base reagieren kann",
+     "erklaerung": "Beispiel: Wasser, Hydrogencarbonat."
+    },
+    {
+     "id": "acsb-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Äquivalenzpunkt einer Titration?",
+     "optionen": [
+      "der Punkt, an dem Säure und Base in äquivalenten Stoffmengen vorliegen",
+      "der Punkt mit pH 0",
+      "der Anfang der Titration",
+      "der Punkt der höchsten Temperatur"
+     ],
+     "loesung": "der Punkt, an dem Säure und Base in äquivalenten Stoffmengen vorliegen",
+     "erklaerung": "Bei starker Säure und starker Base liegt er bei pH 7."
+    },
+    {
+     "id": "acsb-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Lösung mit pH 2 ist doppelt so sauer wie eine mit pH 4.",
+     "optionen": [
+      "Sie hat eine 100-fach höhere H₃O⁺-Konzentration.",
+      "Der pH-Wert ist linear.",
+      "Beide sind gleich sauer."
+     ],
+     "begruendung": "Sie hat eine 100-fach höhere H₃O⁺-Konzentration.",
+     "loesung": false,
+     "erklaerung": "Die pH-Skala ist logarithmisch."
+    },
+    {
+     "id": "acsb-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Teilchen machen eine Lösung sauer?",
+     "optionen": [
+      "Oxonium-Ionen (H₃O⁺)",
+      "Hydroxid-Ionen (OH⁻)",
+      "Natrium-Ionen",
+      "Chlorid-Ionen"
+     ],
+     "loesung": "Oxonium-Ionen (H₃O⁺)",
+     "erklaerung": "Basisch: Überschuss an OH⁻."
+    }
+   ]
+  },
+  {
+   "id": "achem-redox",
+   "titel": "Redoxreaktionen und Elektrochemie",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "achem-saeure"
+   ],
+   "aufgaben": [
+    {
+     "id": "acre-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat S in H₂SO₄?",
+     "loesung": 6,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). S: 6.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat Mn in KMnO₄?",
+     "loesung": 7,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). Mn: 7.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat C in CO₂?",
+     "loesung": 4,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). C: 4.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat Fe in Fe₂O₃?",
+     "loesung": 3,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). Fe: 3.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat O in H₂O₂?",
+     "loesung": -1,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). O: −1.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat N in NH₃?",
+     "loesung": -3,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). N: −3.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Oxidationszahl hat C in CH₄?",
+     "loesung": -4,
+     "erklaerung": "Summe der Oxidationszahlen im neutralen Teilchen = 0 (H meist +I, O meist −II). C: −4.",
+     "tags": [
+      "oxidationszahl"
+     ]
+    },
+    {
+     "id": "acre-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Spannung liefert eine galvanische Zelle aus Zink (E° = −0,76 V) und Kupfer (E° = 0,34 V) unter Standardbedingungen?",
+     "toleranz": 0.01,
+     "einheit": "V",
+     "loesung": 1.1,
+     "erklaerung": "U = E°(Kathode) − E°(Anode) = 0,34 − (−0,76) = 1,1 V.",
+     "tags": [
+      "spannung"
+     ]
+    },
+    {
+     "id": "acre-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Spannung liefert eine galvanische Zelle aus Magnesium (E° = −2,37 V) und Kupfer (E° = 0,34 V) unter Standardbedingungen?",
+     "toleranz": 0.01,
+     "einheit": "V",
+     "loesung": 2.71,
+     "erklaerung": "U = E°(Kathode) − E°(Anode) = 0,34 − (−2,37) = 2,71 V.",
+     "tags": [
+      "spannung"
+     ]
+    },
+    {
+     "id": "acre-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Spannung liefert eine galvanische Zelle aus Zink (E° = −0,76 V) und Silber (E° = 0,8 V) unter Standardbedingungen?",
+     "toleranz": 0.01,
+     "einheit": "V",
+     "loesung": 1.56,
+     "erklaerung": "U = E°(Kathode) − E°(Anode) = 0,8 − (−0,76) = 1,56 V.",
+     "tags": [
+      "spannung"
+     ]
+    },
+    {
+     "id": "acre-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Oxidation?",
+     "optionen": [
+      "Elektronenabgabe",
+      "Elektronenaufnahme",
+      "Protonenabgabe",
+      "Protonenaufnahme"
+     ],
+     "loesung": "Elektronenabgabe",
+     "erklaerung": "Reduktion: Elektronenaufnahme."
+    },
+    {
+     "id": "acre-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo findet in einer galvanischen Zelle die Oxidation statt?",
+     "optionen": [
+      "an der Anode (Minuspol)",
+      "an der Kathode",
+      "in der Salzbrücke",
+      "nirgends"
+     ],
+     "loesung": "an der Anode (Minuspol)",
+     "erklaerung": "Beim Daniell-Element löst sich Zink an der Anode."
+    },
+    {
+     "id": "acre-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aufgabe hat die Salzbrücke?",
+     "optionen": [
+      "Ladungsausgleich durch Ionenwanderung zwischen den Halbzellen",
+      "Elektronen leiten",
+      "die Spannung erhöhen",
+      "Wasser trennen"
+     ],
+     "loesung": "Ladungsausgleich durch Ionenwanderung zwischen den Halbzellen",
+     "erklaerung": "Ohne sie kommt der Stromfluss zum Erliegen."
+    },
+    {
+     "id": "acre-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was geschieht bei der Elektrolyse?",
+     "optionen": [
+      "Eine Redoxreaktion wird durch äußere Spannung erzwungen.",
+      "Eine Reaktion liefert freiwillig Strom.",
+      "Ein Stoff löst sich ohne Reaktion.",
+      "Säure und Base neutralisieren sich."
+     ],
+     "loesung": "Eine Redoxreaktion wird durch äußere Spannung erzwungen.",
+     "erklaerung": "Umkehrung der galvanischen Zelle."
+    },
+    {
+     "id": "acre-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Metall ist ein stärkeres Reduktionsmittel?",
+     "optionen": [
+      "Zink (E° = −0,76 V)",
+      "Kupfer (E° = +0,34 V)",
+      "Silber (E° = +0,80 V)",
+      "Gold (E° = +1,50 V)"
+     ],
+     "loesung": "Zink (E° = −0,76 V)",
+     "erklaerung": "Je negativer E°, desto leichter gibt das Metall Elektronen ab."
+    },
+    {
+     "id": "acre-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum schützt eine Zinkschicht Eisen vor Rost?",
+     "optionen": [
+      "Zink ist unedler und wird statt des Eisens oxidiert (Opferanode).",
+      "Zink ist edler als Eisen.",
+      "Zink reagiert nicht mit Sauerstoff.",
+      "Zink macht Eisen magnetisch."
+     ],
+     "loesung": "Zink ist unedler und wird statt des Eisens oxidiert (Opferanode).",
+     "erklaerung": "Feuerverzinken."
+    },
+    {
+     "id": "acre-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert in einer Wasserstoff-Brennstoffzelle?",
+     "optionen": [
+      "Wasserstoff und Sauerstoff reagieren kontrolliert zu Wasser und liefern elektrische Energie.",
+      "Wasser wird in Wasserstoff gespalten.",
+      "Kohle wird verbrannt.",
+      "Uran wird gespalten."
+     ],
+     "loesung": "Wasserstoff und Sauerstoff reagieren kontrolliert zu Wasser und liefern elektrische Energie.",
+     "erklaerung": "Umkehrung der Wasserelektrolyse."
+    },
+    {
+     "id": "acre-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was unterscheidet einen Akkumulator von einer Batterie (Primärzelle)?",
+     "optionen": [
+      "Ein Akku kann durch Elektrolyse wieder aufgeladen werden.",
+      "Ein Akku hat keine Elektroden.",
+      "Batterien liefern keine Spannung.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Ein Akku kann durch Elektrolyse wieder aufgeladen werden.",
+     "erklaerung": "Beispiel: Lithium-Ionen-Akku."
+    },
+    {
+     "id": "acre-019",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne zu.",
+     "loesung": [
+      [
+       "Oxidationsmittel",
+       "nimmt Elektronen auf und wird reduziert"
+      ],
+      [
+       "Reduktionsmittel",
+       "gibt Elektronen ab und wird oxidiert"
+      ],
+      [
+       "Anode",
+       "Ort der Oxidation"
+      ],
+      [
+       "Kathode",
+       "Ort der Reduktion"
+      ]
+     ],
+     "erklaerung": "Merkhilfe: Anode – Oxidation (beides mit Vokal)."
+    },
+    {
+     "id": "acre-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei einer Redoxreaktion laufen Oxidation und Reduktion immer gleichzeitig ab.",
+     "optionen": [
+      "Die abgegebenen Elektronen müssen von einem anderen Teilchen aufgenommen werden.",
+      "Oxidation geht auch ohne Reduktion.",
+      "Redoxreaktionen gibt es nur in Batterien."
+     ],
+     "begruendung": "Die abgegebenen Elektronen müssen von einem anderen Teilchen aufgenommen werden.",
+     "loesung": true,
+     "erklaerung": "Elektronenübertragung."
+    }
+   ]
+  },
+  {
+   "id": "achem-organik",
+   "titel": "Organische Chemie",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "achem-bindung"
+   ],
+   "aufgaben": [
+    {
+     "id": "acor-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Wasserstoffatome hat ein Molekül Propan (C3H?)?",
+     "loesung": 8,
+     "erklaerung": "Alkane: CₙH₂ₙ₊₂ ⇒ 8.",
+     "tags": [
+      "alkane"
+     ]
+    },
+    {
+     "id": "acor-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Wasserstoffatome hat ein Molekül Pentan (C5H?)?",
+     "loesung": 12,
+     "erklaerung": "Alkane: CₙH₂ₙ₊₂ ⇒ 12.",
+     "tags": [
+      "alkane"
+     ]
+    },
+    {
+     "id": "acor-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Wasserstoffatome hat ein Molekül Octan (C8H?)?",
+     "loesung": 18,
+     "erklaerung": "Alkane: CₙH₂ₙ₊₂ ⇒ 18.",
+     "tags": [
+      "alkane"
+     ]
+    },
+    {
+     "id": "acor-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die molare Masse von Ethanol (C₂H₅OH) mit C = 12, H = 1, O = 16 g/mol.",
+     "einheit": "g/mol",
+     "loesung": 46,
+     "erklaerung": "2 · 12 + 6 · 1 + 1 · 16 = 46 g/mol.",
+     "tags": [
+      "molare-masse"
+     ]
+    },
+    {
+     "id": "acor-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die molare Masse von Glucose (C₆H₁₂O₆) mit C = 12, H = 1, O = 16 g/mol.",
+     "einheit": "g/mol",
+     "loesung": 180,
+     "erklaerung": "6 · 12 + 12 · 1 + 6 · 16 = 180 g/mol.",
+     "tags": [
+      "molare-masse"
+     ]
+    },
+    {
+     "id": "acor-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die molare Masse von Methan (CH₄) mit C = 12, H = 1, O = 16 g/mol.",
+     "einheit": "g/mol",
+     "loesung": 16,
+     "erklaerung": "1 · 12 + 4 · 1 = 16 g/mol.",
+     "tags": [
+      "molare-masse"
+     ]
+    },
+    {
+     "id": "acor-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die molare Masse von Essigsäure (CH₃COOH) mit C = 12, H = 1, O = 16 g/mol.",
+     "einheit": "g/mol",
+     "loesung": 60,
+     "erklaerung": "2 · 12 + 4 · 1 + 2 · 16 = 60 g/mol.",
+     "tags": [
+      "molare-masse"
+     ]
+    },
+    {
+     "id": "acor-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel Gramm sind 0,5 mol Glucose (M = 180 g/mol)?",
+     "einheit": "g",
+     "loesung": 90,
+     "erklaerung": "m = n · M = 0,5 · 180 = 90 g."
+    },
+    {
+     "id": "acor-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die funktionellen Gruppen zu.",
+     "loesung": [
+      [
+       "–OH",
+       "Hydroxygruppe (Alkohole)"
+      ],
+      [
+       "–COOH",
+       "Carboxygruppe (Carbonsäuren)"
+      ],
+      [
+       "–CHO",
+       "Aldehydgruppe"
+      ],
+      [
+       "–COO–",
+       "Estergruppe"
+      ]
+     ],
+     "erklaerung": "Funktionelle Gruppen bestimmen die Eigenschaften."
+    },
+    {
+     "id": "acor-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Reaktion ist typisch für Alkene?",
+     "optionen": [
+      "Addition an die Doppelbindung",
+      "radikalische Substitution",
+      "Neutralisation",
+      "Kernspaltung"
+     ],
+     "loesung": "Addition an die Doppelbindung",
+     "erklaerung": "Beispiel: Ethen + Brom → 1,2-Dibromethan (Entfärbung von Bromwasser)."
+    },
+    {
+     "id": "acor-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Reaktion ist typisch für Alkane mit Halogenen im Licht?",
+     "optionen": [
+      "radikalische Substitution",
+      "Addition",
+      "Eliminierung von Wasser",
+      "Polymerisation"
+     ],
+     "loesung": "radikalische Substitution",
+     "erklaerung": "Ein H-Atom wird durch ein Halogenatom ersetzt."
+    },
+    {
+     "id": "acor-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was entsteht bei der Veresterung?",
+     "optionen": [
+      "ein Ester und Wasser aus Alkohol und Carbonsäure",
+      "Alkohol und Säure aus Ester",
+      "nur Wasser",
+      "ein Alken"
+     ],
+     "loesung": "ein Ester und Wasser aus Alkohol und Carbonsäure",
+     "erklaerung": "Kondensationsreaktion, säurekatalysiert, Gleichgewichtsreaktion."
+    },
+    {
+     "id": "acor-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Isomere?",
+     "optionen": [
+      "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur",
+      "gleiche Stoffe mit verschiedener Masse",
+      "Atome mit verschiedener Neutronenzahl",
+      "Moleküle aus nur einem Element"
+     ],
+     "loesung": "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur",
+     "erklaerung": "Beispiel: Butan und 2-Methylpropan."
+    },
+    {
+     "id": "acor-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie heißt das Produkt der Oxidation von Ethanol (über Ethanal)?",
+     "optionen": [
+      "Essigsäure (Ethansäure)",
+      "Methan",
+      "Glucose",
+      "Ethen"
+     ],
+     "loesung": "Essigsäure (Ethansäure)",
+     "erklaerung": "Primärer Alkohol → Aldehyd → Carbonsäure."
+    },
+    {
+     "id": "acor-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Polyethen?",
+     "optionen": [
+      "ein Kunststoff aus vielen verknüpften Ethen-Einheiten (Polymerisation)",
+      "ein Alkohol",
+      "ein Zucker",
+      "ein Metall"
+     ],
+     "loesung": "ein Kunststoff aus vielen verknüpften Ethen-Einheiten (Polymerisation)",
+     "erklaerung": "Thermoplast: wird beim Erwärmen weich."
+    },
+    {
+     "id": "acor-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kunststoffart lässt sich nach dem Aushärten nicht mehr schmelzen?",
+     "optionen": [
+      "Duroplaste",
+      "Thermoplaste",
+      "Elastomere",
+      "alle Kunststoffe"
+     ],
+     "loesung": "Duroplaste",
+     "erklaerung": "Engmaschig vernetzt."
+    },
+    {
+     "id": "acor-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die allgemeine Summenformel der Alkene (eine Doppelbindung)?",
+     "optionen": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+     ],
+     "loesung": "CₙH₂ₙ",
+     "erklaerung": "Alkine: CₙH₂ₙ₋₂."
+    },
+    {
+     "id": "acor-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie heißt das Alkan mit vier Kohlenstoffatomen?",
+     "optionen": [
+      "Butan",
+      "Propan",
+      "Pentan",
+      "Ethan"
+     ],
+     "loesung": "Butan",
+     "erklaerung": "Methan, Ethan, Propan, Butan, Pentan …"
+    },
+    {
+     "id": "acor-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Siedetemperaturen der Alkane steigen mit der Kettenlänge.",
+     "optionen": [
+      "Die Van-der-Waals-Kräfte werden stärker.",
+      "Längere Ketten bilden Ionenbindungen.",
+      "Siedepunkte sind bei allen gleich."
+     ],
+     "begruendung": "Die Van-der-Waals-Kräfte werden stärker.",
+     "loesung": true,
+     "erklaerung": "Methan ist gasförmig, Octan flüssig."
+    },
+    {
+     "id": "acor-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine homologe Reihe?",
+     "optionen": [
+      "eine Reihe von Verbindungen, die sich jeweils um eine CH₂-Gruppe unterscheiden",
+      "Stoffe mit gleicher Masse",
+      "Isotope eines Elements",
+      "Salze einer Säure"
+     ],
+     "loesung": "eine Reihe von Verbindungen, die sich jeweils um eine CH₂-Gruppe unterscheiden",
+     "erklaerung": "Beispiel: Methan, Ethan, Propan …"
+    }
+   ]
+  }
+ ]
+}

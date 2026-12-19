@@ -1,0 +1,85 @@
+{
+ "id": "msa-englisch",
+ "name": "Englisch Mittlerer Schulabschluss",
+ "long": "Bundesweit nach den KMK-Bildungsstandards (2022): Hören, Lesen, Schreiben, Mediation, Grammatik, Wortschatz, Landeskunde",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "ZP10",
+   "Abschluss Klasse 9/10"
+  ],
+  "grades": [
+   9,
+   10
+  ]
+ },
+ "modi": [
+  {
+   "label": "Gemischt üben · alle Bereiche",
+   "n": 10,
+   "note": "Aufgaben reihum aus allen Bereichen. Ob Wörterbücher erlaubt sind und wie oft du Hörtexte hörst, legt dein Land fest."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Listening and reading",
+   "note": "Eigene Hörtexte (Sprachausgabe des Geräts) und ein Zeitschriftenartikel.",
+   "topics": [
+    "me-listening",
+    "me-reading"
+   ]
+  },
+  {
+   "title": "Writing",
+   "note": "E-Mails und Briefe, Meinungstext, Bericht, Geschichte. Mit Musterlösungen und Checklisten.",
+   "topics": [
+    "me-writing-mail",
+    "me-writing-texts"
+   ],
+   "writing": [
+    "w-en-email",
+    "w-en-letter",
+    "w-en-comment"
+   ]
+  },
+  {
+   "title": "Mediation",
+   "note": "Deutsche Informationen auf Englisch weitergeben.",
+   "topics": [
+    "me-mediation"
+   ]
+  },
+  {
+   "title": "Grammar",
+   "note": "Tenses, if-clauses, passive, reported speech, relative clauses, gerund and infinitive.",
+   "topics": [
+    "me-tenses",
+    "me-if",
+    "me-passive",
+    "me-reported",
+    "me-relative",
+    "me-gerund"
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "note": "School, work, environment, media, travel, society.",
+   "topics": [
+    "me-school",
+    "me-work",
+    "me-environment",
+    "me-media",
+    "me-travel",
+    "me-society"
+   ]
+  },
+  {
+   "title": "Countries",
+   "note": "The UK, the USA, Canada and Australia.",
+   "topics": [
+    "me-uk-usa",
+    "me-canada-australia"
+   ]
+  }
+ ]
+}

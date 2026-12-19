@@ -1,0 +1,3772 @@
+{
+ "id": "studium-brueckenkurs-mathe",
+ "titel": "Brückenkurs Mathe (Studienstart)",
+ "stufe": "studium",
+ "fach": "mathe",
+ "klassen": [],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "cosh – Mindestanforderungskatalog Mathematik (Version 3.0) für ein Studium der WiMINT-Fächer",
+ "knoten": [
+  {
+   "id": "bk-kompetenzen",
+   "titel": "Allgemeine Kompetenzen: Plausibilität, Logik, Überschlag",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "bkak-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Überschlage: 4,9 · 61 ≈ ?",
+     "optionen": [
+      "300",
+      "3.000",
+      "30",
+      "30.000"
+     ],
+     "loesung": "300",
+     "erklaerung": "Runden: 5 · 61 ≈ 300.",
+     "tags": [
+      "ueberschlag"
+     ]
+    },
+    {
+     "id": "bkak-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Überschlage: 19,8 · 0,51 ≈ ?",
+     "optionen": [
+      "10",
+      "100",
+      "1",
+      "1.000"
+     ],
+     "loesung": "10",
+     "erklaerung": "Runden: 20 · 0,5 ≈ 10.",
+     "tags": [
+      "ueberschlag"
+     ]
+    },
+    {
+     "id": "bkak-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Überschlage: 998 · 1,02 ≈ ?",
+     "optionen": [
+      "1.000",
+      "10.000",
+      "100",
+      "100.000"
+     ],
+     "loesung": "1.000",
+     "erklaerung": "Runden: 998 · 1 ≈ 1.000.",
+     "tags": [
+      "ueberschlag"
+     ]
+    },
+    {
+     "id": "bkak-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Überschlage: 0,31 · 0,29 ≈ ?",
+     "optionen": [
+      "0,09",
+      "0,9",
+      "0,009",
+      "9"
+     ],
+     "loesung": "0,09",
+     "erklaerung": "Runden: 0,3 · 0,3 ≈ 0,09.",
+     "tags": [
+      "ueberschlag"
+     ]
+    },
+    {
+     "id": "bkak-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Ergebnis sagt: Ein Mensch läuft mit 45 m/s. Was folgt?",
+     "optionen": [
+      "Das Ergebnis ist unplausibel; ein Rechen- oder Einheitenfehler ist wahrscheinlich.",
+      "Das ist eine normale Gehgeschwindigkeit.",
+      "Man muss nur runden.",
+      "Die Einheit ist egal."
+     ],
+     "loesung": "Das Ergebnis ist unplausibel; ein Rechen- oder Einheitenfehler ist wahrscheinlich.",
+     "erklaerung": "45 m/s sind 162 km/h. Menschen gehen etwa 1,4 m/s."
+    },
+    {
+     "id": "bkak-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m/s sind 72 km/h?",
+     "einheit": "m/s",
+     "loesung": 20,
+     "erklaerung": "72 : 3,6 = 20 m/s."
+    },
+    {
+     "id": "bkak-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele cm³ sind 1 Liter?",
+     "einheit": "cm³",
+     "loesung": 1000,
+     "erklaerung": "1 l = 1 dm³ = 1000 cm³."
+    },
+    {
+     "id": "bkak-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m² sind 1 km²?",
+     "einheit": "m²",
+     "loesung": 1000000,
+     "erklaerung": "(1000 m)² = 10⁶ m²."
+    },
+    {
+     "id": "bkak-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Verneinung von „Alle Studierenden bestehen die Klausur“?",
+     "optionen": [
+      "Mindestens eine Person besteht die Klausur nicht.",
+      "Alle fallen durch.",
+      "Niemand besteht.",
+      "Alle Studierenden bestehen nicht die Klausur, außer einer."
+     ],
+     "loesung": "Mindestens eine Person besteht die Klausur nicht.",
+     "erklaerung": "¬(∀x: A(x)) ⇔ ∃x: ¬A(x)."
+    },
+    {
+     "id": "bkak-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Verneinung von „Es gibt eine Primzahl, die gerade ist“?",
+     "optionen": [
+      "Alle Primzahlen sind ungerade.",
+      "Es gibt eine ungerade Primzahl.",
+      "Keine Zahl ist gerade.",
+      "Alle geraden Zahlen sind Primzahlen."
+     ],
+     "loesung": "Alle Primzahlen sind ungerade.",
+     "erklaerung": "¬(∃x: A(x)) ⇔ ∀x: ¬A(x)."
+    },
+    {
+     "id": "bkak-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Die Aussage „Wenn n durch 4 teilbar ist, dann ist n gerade“ ist wahr. Welche Aussage folgt?",
+     "optionen": [
+      "Wenn n ungerade ist, ist n nicht durch 4 teilbar.",
+      "Wenn n gerade ist, ist n durch 4 teilbar.",
+      "Wenn n nicht durch 4 teilbar ist, ist n ungerade.",
+      "Alle geraden Zahlen sind durch 4 teilbar."
+     ],
+     "loesung": "Wenn n ungerade ist, ist n nicht durch 4 teilbar.",
+     "erklaerung": "Kontraposition: (A ⇒ B) ⇔ (¬B ⇒ ¬A). Die Umkehrung gilt nicht (6 ist gerade)."
+    },
+    {
+     "id": "bkak-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie widerlegt man eine Allaussage wie „Alle Quadratzahlen sind gerade“?",
+     "optionen": [
+      "durch ein einziges Gegenbeispiel, z. B. 9",
+      "durch drei Beispiele, die stimmen",
+      "gar nicht",
+      "durch eine Umfrage"
+     ],
+     "loesung": "durch ein einziges Gegenbeispiel, z. B. 9",
+     "erklaerung": "Ein Gegenbeispiel genügt."
+    },
+    {
+     "id": "bkak-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wann ist „A ⇒ B“ falsch?",
+     "optionen": [
+      "nur wenn A wahr und B falsch ist",
+      "wenn A falsch ist",
+      "wenn B wahr ist",
+      "immer wenn A und B verschieden sind"
+     ],
+     "loesung": "nur wenn A wahr und B falsch ist",
+     "erklaerung": "Aus Falschem folgt Beliebiges (ex falso quodlibet)."
+    },
+    {
+     "id": "bkak-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet „notwendig“ in „Gerade zu sein ist notwendig dafür, durch 4 teilbar zu sein“?",
+     "optionen": [
+      "Ohne gerade zu sein, kann eine Zahl nicht durch 4 teilbar sein.",
+      "Jede gerade Zahl ist durch 4 teilbar.",
+      "Das ist hinreichend.",
+      "Es gibt keinen Zusammenhang."
+     ],
+     "loesung": "Ohne gerade zu sein, kann eine Zahl nicht durch 4 teilbar sein.",
+     "erklaerung": "B ist notwendig für A, wenn A ⇒ B gilt."
+    },
+    {
+     "id": "bkak-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 2 m lang und 50 cm breit. Wie groß ist die Fläche in m²?",
+     "einheit": "m²",
+     "loesung": 1,
+     "erklaerung": "2 m · 0,5 m = 1 m². Erst Einheiten angleichen."
+    },
+    {
+     "id": "bkak-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Größenordnung hat die Einwohnerzahl Deutschlands?",
+     "optionen": [
+      "etwa 10⁸ (rund 84 Millionen)",
+      "etwa 10⁶",
+      "etwa 10¹⁰",
+      "etwa 10⁴"
+     ],
+     "loesung": "etwa 10⁸ (rund 84 Millionen)",
+     "erklaerung": "84 Millionen = 8,4 · 10⁷, also Größenordnung 10⁷ bis 10⁸."
+    },
+    {
+     "id": "bkak-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Prüfling erhält bei der Fläche eines Kreises mit r = 2 cm das Ergebnis 12,6 cm. Was ist falsch?",
+     "optionen": [
+      "Die Einheit: Fläche wird in cm² angegeben (und π · 4 ≈ 12,6 cm² stimmt).",
+      "Der Zahlenwert ist viel zu groß.",
+      "Kreise haben keine Fläche.",
+      "Nichts."
+     ],
+     "loesung": "Die Einheit: Fläche wird in cm² angegeben (und π · 4 ≈ 12,6 cm² stimmt).",
+     "erklaerung": "Einheiten sind Teil des Ergebnisses."
+    },
+    {
+     "id": "bkak-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Sekunden hat ein Tag?",
+     "einheit": "s",
+     "loesung": 86400,
+     "erklaerung": "24 · 60 · 60 = 86.400."
+    },
+    {
+     "id": "bkak-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Aussage ist äquivalent zu „x² = 9“?",
+     "optionen": [
+      "x = 3 oder x = −3",
+      "x = 3",
+      "x = 3 und x = −3",
+      "x = 4,5"
+     ],
+     "loesung": "x = 3 oder x = −3",
+     "erklaerung": "Beim Wurzelziehen beide Vorzeichen beachten."
+    },
+    {
+     "id": "bkak-020",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Schritte beim Lösen einer Sachaufgabe.",
+     "loesung": [
+      "Größen und Gesuchtes notieren",
+      "mathematisches Modell aufstellen",
+      "rechnen",
+      "Ergebnis auf Plausibilität und Einheit prüfen"
+     ],
+     "erklaerung": "Modellieren – Rechnen – Interpretieren – Prüfen."
+    }
+   ],
+   "leitidee": "Allgemeine Kompetenzen"
+  },
+  {
+   "id": "bk-terme",
+   "titel": "Bruchrechnung und Termumformung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bk-kompetenzen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkte-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 2/3 + 5/6. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 1.5,
+     "erklaerung": "Ergebnis: 3/2.",
+     "tags": [
+      "bruch"
+     ]
+    },
+    {
+     "id": "bkte-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 7/12 − 3/8. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.20833333333333334,
+     "erklaerung": "Ergebnis: 5/24.",
+     "tags": [
+      "bruch"
+     ]
+    },
+    {
+     "id": "bkte-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 4/9 · 3/4. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.3333333333333333,
+     "erklaerung": "Ergebnis: 1/3.",
+     "tags": [
+      "bruch"
+     ]
+    },
+    {
+     "id": "bkte-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 5/8 : 15/16. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.6666666666666666,
+     "erklaerung": "Ergebnis: 2/3.",
+     "tags": [
+      "bruch"
+     ]
+    },
+    {
+     "id": "bkte-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 1/6 + 1/10. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.26666666666666666,
+     "erklaerung": "Ergebnis: 4/15.",
+     "tags": [
+      "bruch"
+     ]
+    },
+    {
+     "id": "bkte-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (3x + 2)²",
+     "optionen": [
+      "9x² + 12x + 4",
+      "9x² + 4",
+      "9x² + 6x + 4",
+      "3x² + 12x + 2"
+     ],
+     "loesung": "9x² + 12x + 4",
+     "erklaerung": "1. binomische Formel: (u + v)² = u² + 2uv + v².",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "bkte-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (2x + 5)²",
+     "optionen": [
+      "4x² + 20x + 25",
+      "4x² + 25",
+      "4x² + 10x + 25",
+      "2x² + 20x + 5"
+     ],
+     "loesung": "4x² + 20x + 25",
+     "erklaerung": "1. binomische Formel: (u + v)² = u² + 2uv + v².",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "bkte-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (4x + 1)²",
+     "optionen": [
+      "16x² + 8x + 1",
+      "16x² + 1",
+      "16x² + 4x + 1",
+      "4x² + 8x + 1"
+     ],
+     "loesung": "16x² + 8x + 1",
+     "erklaerung": "1. binomische Formel: (u + v)² = u² + 2uv + v².",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "bkte-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Faktorisiere: x² − 9",
+     "optionen": [
+      "(x − 3)(x + 3)",
+      "(x − 3)²",
+      "(x + 9)(x − 1)",
+      "x(x − 9)"
+     ],
+     "loesung": "(x − 3)(x + 3)",
+     "erklaerung": "3. binomische Formel rückwärts."
+    },
+    {
+     "id": "bkte-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Faktorisiere: x² + 5x + 6",
+     "optionen": [
+      "(x + 2)(x + 3)",
+      "(x + 1)(x + 6)",
+      "(x + 5)(x + 1)",
+      "(x − 2)(x − 3)"
+     ],
+     "loesung": "(x + 2)(x + 3)",
+     "erklaerung": "Zwei Zahlen mit Produkt 6 und Summe 5: 2 und 3."
+    },
+    {
+     "id": "bkte-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Kürze: (x² − 4) / (x + 2) für x ≠ −2",
+     "optionen": [
+      "x − 2",
+      "x + 2",
+      "x − 4",
+      "(x − 2)/(x + 2)"
+     ],
+     "loesung": "x − 2",
+     "erklaerung": "x² − 4 = (x − 2)(x + 2)."
+    },
+    {
+     "id": "bkte-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache: 1/x + 1/y",
+     "optionen": [
+      "(x + y)/(xy)",
+      "2/(x + y)",
+      "1/(x + y)",
+      "(x + y)/2"
+     ],
+     "loesung": "(x + y)/(xy)",
+     "erklaerung": "Hauptnenner xy."
+    },
+    {
+     "id": "bkte-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache: (a/b) : (c/d)",
+     "optionen": [
+      "ad/(bc)",
+      "ac/(bd)",
+      "ab/(cd)",
+      "bc/(ad)"
+     ],
+     "loesung": "ad/(bc)",
+     "erklaerung": "Mit dem Kehrwert malnehmen."
+    },
+    {
+     "id": "bkte-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "(a + b)² = a² + *b²*",
+     "loesung": "a² + 2ab + b²",
+     "erklaerung": "Das gemischte Glied 2ab fehlt."
+    },
+    {
+     "id": "bkte-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Klammer auf: −(3x − 2y + 1)",
+     "optionen": [
+      "−3x + 2y − 1",
+      "−3x − 2y + 1",
+      "3x − 2y − 1",
+      "−3x + 2y + 1"
+     ],
+     "loesung": "−3x + 2y − 1",
+     "erklaerung": "Minus vor der Klammer dreht alle Vorzeichen."
+    },
+    {
+     "id": "bkte-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 3 − 2 · (4 − 7)².",
+     "loesung": -15,
+     "erklaerung": "Klammer, Potenz, Punkt vor Strich: 3 − 2 · 9 = −15."
+    },
+    {
+     "id": "bkte-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Für welche x ist der Term 1/(x² − 1) nicht definiert?",
+     "optionen": [
+      "x = 1 und x = −1",
+      "nur x = 1",
+      "nur x = 0",
+      "für alle x"
+     ],
+     "loesung": "x = 1 und x = −1",
+     "erklaerung": "Der Nenner darf nicht 0 werden."
+    },
+    {
+     "id": "bkte-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne (2/3)⁻².",
+     "toleranz": 0.001,
+     "loesung": 2.25,
+     "erklaerung": "(3/2)² = 9/4 = 2,25."
+    },
+    {
+     "id": "bkte-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Hauptnenner von 1/6, 1/8 und 1/12?",
+     "optionen": [
+      "24",
+      "48",
+      "96",
+      "12"
+     ],
+     "loesung": "24",
+     "erklaerung": "kgV(6, 8, 12) = 24."
+    },
+    {
+     "id": "bkte-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache (x² − 2x)/x für x ≠ 0.",
+     "optionen": [
+      "x − 2",
+      "x − 2x",
+      "x²/x − 2",
+      "−x"
+     ],
+     "loesung": "x − 2",
+     "erklaerung": "x ausklammern und kürzen."
+    }
+   ],
+   "leitidee": "Elementare Algebra"
+  },
+  {
+   "id": "bk-potenzen-log",
+   "titel": "Potenzen, Wurzeln, Logarithmen",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bk-terme"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkpl-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne log_2(8).",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "2^3 = 8.",
+     "tags": [
+      "log"
+     ]
+    },
+    {
+     "id": "bkpl-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne log_3(81).",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "3^4 = 81.",
+     "tags": [
+      "log"
+     ]
+    },
+    {
+     "id": "bkpl-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne log_10(1.000).",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "10^3 = 1.000.",
+     "tags": [
+      "log"
+     ]
+    },
+    {
+     "id": "bkpl-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne log_5(1/25).",
+     "toleranz": 0.001,
+     "loesung": -2,
+     "erklaerung": "5^−2 = 1/25.",
+     "tags": [
+      "log"
+     ]
+    },
+    {
+     "id": "bkpl-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne log_2(1/8).",
+     "toleranz": 0.001,
+     "loesung": -3,
+     "erklaerung": "2^−3 = 1/8.",
+     "tags": [
+      "log"
+     ]
+    },
+    {
+     "id": "bkpl-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne log_4(2).",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "4^0,5 = 2.",
+     "tags": [
+      "log"
+     ]
+    },
+    {
+     "id": "bkpl-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne ln(e^2).",
+     "loesung": 2,
+     "erklaerung": "ln und e-Funktion heben sich auf.",
+     "tags": [
+      "ln"
+     ]
+    },
+    {
+     "id": "bkpl-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne ln(e^5).",
+     "loesung": 5,
+     "erklaerung": "ln und e-Funktion heben sich auf.",
+     "tags": [
+      "ln"
+     ]
+    },
+    {
+     "id": "bkpl-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne ln(e^−1).",
+     "loesung": -1,
+     "erklaerung": "ln und e-Funktion heben sich auf.",
+     "tags": [
+      "ln"
+     ]
+    },
+    {
+     "id": "bkpl-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 27^(1/3).",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "27^(1/3) = (3-te Wurzel aus 27)^1 = 3.",
+     "tags": [
+      "potenz"
+     ]
+    },
+    {
+     "id": "bkpl-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 16^(3/4).",
+     "toleranz": 0.001,
+     "loesung": 8,
+     "erklaerung": "16^(3/4) = (4-te Wurzel aus 16)^3 = 8.",
+     "tags": [
+      "potenz"
+     ]
+    },
+    {
+     "id": "bkpl-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 8^(−2/3).",
+     "toleranz": 0.001,
+     "loesung": 0.25,
+     "erklaerung": "8^(−2/3) = (3-te Wurzel aus 8)^-2 = 0,25.",
+     "tags": [
+      "potenz"
+     ]
+    },
+    {
+     "id": "bkpl-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 9^(3/2).",
+     "toleranz": 0.001,
+     "loesung": 27,
+     "erklaerung": "9^(3/2) = (2-te Wurzel aus 9)^3 = 27.",
+     "tags": [
+      "potenz"
+     ]
+    },
+    {
+     "id": "bkpl-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Regel ist richtig?",
+     "optionen": [
+      "log(a · b) = log(a) + log(b)",
+      "log(a + b) = log(a) · log(b)",
+      "log(a · b) = log(a) · log(b)",
+      "log(a / b) = log(a) / log(b)"
+     ],
+     "loesung": "log(a · b) = log(a) + log(b)",
+     "erklaerung": "Logarithmus verwandelt Produkte in Summen."
+    },
+    {
+     "id": "bkpl-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache √(x⁶) für x ≥ 0.",
+     "optionen": [
+      "x³",
+      "x⁴",
+      "x²",
+      "x^(1/6)"
+     ],
+     "loesung": "x³",
+     "erklaerung": "(x⁶)^(1/2) = x³."
+    },
+    {
+     "id": "bkpl-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache a^(1/2) · a^(1/3).",
+     "optionen": [
+      "a^(5/6)",
+      "a^(1/6)",
+      "a^(1/5)",
+      "a^(2/5)"
+     ],
+     "loesung": "a^(5/6)",
+     "erklaerung": "Exponenten addieren: 1/2 + 1/3 = 5/6."
+    },
+    {
+     "id": "bkpl-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist log(1) in jeder Basis b > 0, b ≠ 1?",
+     "optionen": [
+      "0",
+      "1",
+      "b",
+      "nicht definiert"
+     ],
+     "loesung": "0",
+     "erklaerung": "b⁰ = 1."
+    },
+    {
+     "id": "bkpl-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "√(9 + 16) = √9 + √16 = *7*",
+     "loesung": "5",
+     "erklaerung": "Die Wurzel einer Summe ist nicht die Summe der Wurzeln: √25 = 5."
+    },
+    {
+     "id": "bkpl-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe 2 · log(x) − log(y) als einen Logarithmus.",
+     "optionen": [
+      "log(x²/y)",
+      "log(2x − y)",
+      "log(x²) · log(y)",
+      "log(2x/y)"
+     ],
+     "loesung": "log(x²/y)",
+     "erklaerung": "Potenzregel und Quotientenregel."
+    },
+    {
+     "id": "bkpl-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Für welches x gilt 2ˣ = 32?",
+     "loesung": 5,
+     "erklaerung": "2⁵ = 32."
+    }
+   ],
+   "leitidee": "Elementare Algebra"
+  },
+  {
+   "id": "bk-prozent",
+   "titel": "Prozent- und Zinsrechnung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bk-terme"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkpz-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 15 % von 240?",
+     "toleranz": 0.001,
+     "loesung": 36,
+     "erklaerung": "240 · 0,15 = 36.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "bkpz-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 7,5 % von 80?",
+     "toleranz": 0.001,
+     "loesung": 6,
+     "erklaerung": "80 · 0,075 = 6.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "bkpz-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 120 % von 35?",
+     "toleranz": 0.001,
+     "loesung": 42,
+     "erklaerung": "35 · 1,2 = 42.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "bkpz-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 0,5 % von 2.000?",
+     "toleranz": 0.001,
+     "loesung": 10,
+     "erklaerung": "2.000 · 0,005 = 10.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "bkpz-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Wert ändert sich von 80 auf 100. Um wie viel Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 25,
+     "erklaerung": "(100 − 80) : 80 · 100 = 25 %.",
+     "tags": [
+      "aenderung"
+     ]
+    },
+    {
+     "id": "bkpz-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Wert ändert sich von 250 auf 200. Um wie viel Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": -20,
+     "erklaerung": "(200 − 250) : 250 · 100 = −20 %.",
+     "tags": [
+      "aenderung"
+     ]
+    },
+    {
+     "id": "bkpz-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Wert ändert sich von 40 auf 46. Um wie viel Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 15,
+     "erklaerung": "(46 − 40) : 40 · 100 = 15 %.",
+     "tags": [
+      "aenderung"
+     ]
+    },
+    {
+     "id": "bkpz-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Preis steigt um 20 % und sinkt dann um 20 %. Um wie viel Prozent ist er insgesamt gesunken?",
+     "einheit": "%",
+     "loesung": 4,
+     "erklaerung": "1,2 · 0,8 = 0,96: minus 4 %."
+    },
+    {
+     "id": "bkpz-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Anteil steigt von 10 % auf 12 %. Um wie viele Prozentpunkte?",
+     "einheit": "Prozentpunkte",
+     "loesung": 2,
+     "erklaerung": "12 − 10 = 2 Prozentpunkte (aber um 20 %)."
+    },
+    {
+     "id": "bkpz-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Anteil steigt von 10 % auf 12 %. Um wie viel Prozent?",
+     "einheit": "%",
+     "loesung": 20,
+     "erklaerung": "(12 − 10) : 10 = 20 %."
+    },
+    {
+     "id": "bkpz-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "1000 € werden 10 Jahre mit 3 % Zinseszins angelegt. Wie hoch ist das Kapital (auf ganze Euro)?",
+     "toleranz": 1,
+     "einheit": "€",
+     "loesung": 1344,
+     "erklaerung": "1000 · 1,03¹⁰ ≈ 1344 €."
+    },
+    {
+     "id": "bkpz-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Nach 19 % Mehrwertsteuer kostet ein Gerät 119 €. Wie hoch ist der Nettopreis?",
+     "einheit": "€",
+     "loesung": 100,
+     "erklaerung": "119 : 1,19 = 100 €."
+    },
+    {
+     "id": "bkpz-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Kapital verdoppelt sich ungefähr nach wie vielen Jahren bei 7 % Zins? (Faustregel 72 : p, auf ganze Jahre)",
+     "einheit": "Jahre",
+     "loesung": 10,
+     "erklaerung": "72 : 7 ≈ 10 Jahre (genau ≈ 10,2)."
+    },
+    {
+     "id": "bkpz-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Faktor beschreibt eine Abnahme um 15 %?",
+     "optionen": [
+      "0,85",
+      "1,15",
+      "0,15",
+      "−0,15"
+     ],
+     "loesung": "0,85",
+     "erklaerung": "100 % − 15 % = 85 %."
+    },
+    {
+     "id": "bkpz-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Preis wird um 25 % gesenkt. Um wie viel Prozent muss er steigen, um wieder den alten Wert zu erreichen?",
+     "optionen": [
+      "um 33⅓ %",
+      "um 25 %",
+      "um 20 %",
+      "um 50 %"
+     ],
+     "loesung": "um 33⅓ %",
+     "erklaerung": "0,75 · x = 1 ⇒ x = 4/3."
+    },
+    {
+     "id": "bkpz-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Prozent sind 3 von 8?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 37.5,
+     "erklaerung": "3 : 8 = 0,375 = 37,5 %."
+    },
+    {
+     "id": "bkpz-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bei einem jährlichen Zinssatz von 2 % werden die Zinsen monatlich gutgeschrieben. Wie hoch ist der effektive Jahreszins (auf zwei Nachkommastellen in %)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 2.02,
+     "erklaerung": "(1 + 0,02/12)¹² − 1 ≈ 2,02 %."
+    },
+    {
+     "id": "bkpz-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel Prozent sind 0,35?",
+     "einheit": "%",
+     "loesung": 35,
+     "erklaerung": "0,35 = 35/100."
+    },
+    {
+     "id": "bkpz-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Preis von 60 € wird um 15 % erhöht. Neuer Preis?",
+     "einheit": "€",
+     "loesung": 69,
+     "erklaerung": "60 · 1,15 = 69 €."
+    },
+    {
+     "id": "bkpz-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Nach einem Rabatt von 20 % kostet ein Artikel 48 €. Ursprünglicher Preis?",
+     "einheit": "€",
+     "loesung": 60,
+     "erklaerung": "48 : 0,8 = 60 €."
+    }
+   ],
+   "leitidee": "Elementare Algebra"
+  },
+  {
+   "id": "bk-gleichungen",
+   "titel": "Gleichungen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-terme",
+    "bk-potenzen-log"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkgl-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − 5x + 6 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "x = (−b ± √(b² − 4ac)) : 2a = (5 ± 1) : 2. Lösungen 2 und 3.",
+     "tags": [
+      "quadratisch"
+     ]
+    },
+    {
+     "id": "bkgl-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 2x² − 3x − 2 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "x = (−b ± √(b² − 4ac)) : 2a = (3 ± 5) : 4. Lösungen −0,5 und 2.",
+     "tags": [
+      "quadratisch"
+     ]
+    },
+    {
+     "id": "bkgl-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² + 2x − 15 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "x = (−b ± √(b² − 4ac)) : 2a = (−2 ± 8) : 2. Lösungen −5 und 3.",
+     "tags": [
+      "quadratisch"
+     ]
+    },
+    {
+     "id": "bkgl-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 3x² − 12x + 9 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "x = (−b ± √(b² − 4ac)) : 2a = (12 ± 6) : 6. Lösungen 1 und 3.",
+     "tags": [
+      "quadratisch"
+     ]
+    },
+    {
+     "id": "bkgl-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − x − 12 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "x = (−b ± √(b² − 4ac)) : 2a = (1 ± 7) : 2. Lösungen −3 und 4.",
+     "tags": [
+      "quadratisch"
+     ]
+    },
+    {
+     "id": "bkgl-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 3(x − 2) = 2x + 5.",
+     "loesung": 11,
+     "erklaerung": "3x − 6 = 2x + 5 ⇒ x = 11."
+    },
+    {
+     "id": "bkgl-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse √(x + 7) = x − 5.",
+     "loesung": 9,
+     "erklaerung": "Quadrieren: x + 7 = x² − 10x + 25 ⇒ x² − 11x + 18 = 0 ⇒ x = 9 oder x = 2. Probe: x = 2 ergibt √9 = −3, falsch. Also x = 9."
+    },
+    {
+     "id": "bkgl-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 2/(x − 1) = 1/(x + 2). (x ≠ 1, x ≠ −2)",
+     "loesung": -5,
+     "erklaerung": "2(x + 2) = x − 1 ⇒ 2x + 4 = x − 1 ⇒ x = −5."
+    },
+    {
+     "id": "bkgl-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Löse 3ˣ = 20 (auf zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 2.73,
+     "erklaerung": "x = ln 20 : ln 3 ≈ 2,73."
+    },
+    {
+     "id": "bkgl-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse e^(2x) = 1.",
+     "loesung": 0,
+     "erklaerung": "e^(2x) = e⁰ ⇒ x = 0."
+    },
+    {
+     "id": "bkgl-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse |x − 3| = 5. Gib die negative Lösung an.",
+     "loesung": -2,
+     "erklaerung": "x − 3 = 5 oder x − 3 = −5 ⇒ x = 8 oder x = −2."
+    },
+    {
+     "id": "bkgl-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x⁴ − 5x² + 4 = 0. Gib die größte Lösung an.",
+     "loesung": 2,
+     "erklaerung": "Substitution z = x²: z² − 5z + 4 = 0 ⇒ z = 1 oder 4 ⇒ x = ±1, ±2."
+    },
+    {
+     "id": "bkgl-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Warum muss man bei Wurzelgleichungen eine Probe machen?",
+     "optionen": [
+      "Quadrieren ist keine Äquivalenzumformung; es können Scheinlösungen entstehen.",
+      "weil Wurzeln immer negativ sind",
+      "weil man sich oft verrechnet",
+      "muss man nicht"
+     ],
+     "loesung": "Quadrieren ist keine Äquivalenzumformung; es können Scheinlösungen entstehen.",
+     "erklaerung": "x = 2 im Beispiel oben ist eine Scheinlösung."
+    },
+    {
+     "id": "bkgl-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele reelle Lösungen hat x² + 4 = 0?",
+     "optionen": [
+      "keine",
+      "eine",
+      "zwei",
+      "unendlich viele"
+     ],
+     "loesung": "keine",
+     "erklaerung": "x² = −4 hat keine reelle Lösung."
+    },
+    {
+     "id": "bkgl-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse ln(x) = 0.",
+     "loesung": 1,
+     "erklaerung": "e⁰ = 1."
+    },
+    {
+     "id": "bkgl-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Umformung ist KEINE Äquivalenzumformung?",
+     "optionen": [
+      "beide Seiten mit x multiplizieren (x könnte 0 sein)",
+      "auf beiden Seiten 5 addieren",
+      "beide Seiten durch 2 teilen",
+      "beide Seiten mit −1 multiplizieren"
+     ],
+     "loesung": "beide Seiten mit x multiplizieren (x könnte 0 sein)",
+     "erklaerung": "Multiplikation mit 0 kann Lösungen hinzufügen."
+    },
+    {
+     "id": "bkgl-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "x² = 25, also x = *5*.",
+     "loesung": "±5",
+     "erklaerung": "Auch x = −5 ist eine Lösung."
+    },
+    {
+     "id": "bkgl-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 5 − 2x = 3x − 10.",
+     "loesung": 3,
+     "erklaerung": "15 = 5x ⇒ x = 3."
+    },
+    {
+     "id": "bkgl-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 2ˣ⁺¹ = 16.",
+     "loesung": 3,
+     "erklaerung": "2⁴ = 16 ⇒ x + 1 = 4."
+    },
+    {
+     "id": "bkgl-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse log₂(x) = 5.",
+     "loesung": 32,
+     "erklaerung": "x = 2⁵."
+    }
+   ],
+   "leitidee": "Elementare Algebra"
+  },
+  {
+   "id": "bk-ungleichungen",
+   "titel": "Ungleichungen und Beträge",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-gleichungen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkug-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 3x − 4 < 8.",
+     "optionen": [
+      "x < 4",
+      "x > 4",
+      "x < 4/3",
+      "x > 12"
+     ],
+     "loesung": "x < 4",
+     "erklaerung": "3x < 12 ⇒ x < 4."
+    },
+    {
+     "id": "bkug-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse −2x ≤ 6.",
+     "optionen": [
+      "x ≥ −3",
+      "x ≤ −3",
+      "x ≥ 3",
+      "x ≤ 3"
+     ],
+     "loesung": "x ≥ −3",
+     "erklaerung": "Beim Teilen durch eine negative Zahl dreht sich das Ungleichheitszeichen."
+    },
+    {
+     "id": "bkug-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse |x| < 3.",
+     "optionen": [
+      "−3 < x < 3",
+      "x < 3",
+      "x > −3",
+      "x < −3 oder x > 3"
+     ],
+     "loesung": "−3 < x < 3",
+     "erklaerung": "Abstand zu 0 kleiner als 3."
+    },
+    {
+     "id": "bkug-004",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse |x − 2| ≥ 1.",
+     "optionen": [
+      "x ≤ 1 oder x ≥ 3",
+      "1 ≤ x ≤ 3",
+      "x ≥ 3",
+      "x ≤ 1"
+     ],
+     "loesung": "x ≤ 1 oder x ≥ 3",
+     "erklaerung": "Abstand zu 2 mindestens 1."
+    },
+    {
+     "id": "bkug-005",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² < 9.",
+     "optionen": [
+      "−3 < x < 3",
+      "x < 3",
+      "x < ±3",
+      "x > 3 oder x < −3"
+     ],
+     "loesung": "−3 < x < 3",
+     "erklaerung": "Die Parabel liegt zwischen den Nullstellen unter 9."
+    },
+    {
+     "id": "bkug-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − 5x + 6 > 0.",
+     "optionen": [
+      "x < 2 oder x > 3",
+      "2 < x < 3",
+      "x > 2",
+      "x < 3"
+     ],
+     "loesung": "x < 2 oder x > 3",
+     "erklaerung": "Nullstellen 2 und 3, nach oben geöffnete Parabel."
+    },
+    {
+     "id": "bkug-007",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse (x − 1)/(x + 2) ≥ 0.",
+     "optionen": [
+      "x < −2 oder x ≥ 1",
+      "x ≥ 1",
+      "−2 < x ≤ 1",
+      "x > −2"
+     ],
+     "loesung": "x < −2 oder x ≥ 1",
+     "erklaerung": "Zähler und Nenner gleiches Vorzeichen, Nenner ≠ 0."
+    },
+    {
+     "id": "bkug-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne |−7| + |3 − 5|.",
+     "loesung": 9,
+     "erklaerung": "7 + 2 = 9."
+    },
+    {
+     "id": "bkug-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet |a − b| geometrisch?",
+     "optionen": [
+      "den Abstand von a und b auf dem Zahlenstrahl",
+      "die Summe von a und b",
+      "das Produkt",
+      "den Mittelwert"
+     ],
+     "loesung": "den Abstand von a und b auf dem Zahlenstrahl",
+     "erklaerung": "Darum ist |a − b| = |b − a|."
+    },
+    {
+     "id": "bkug-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Intervall beschreibt 2 ≤ x < 5?",
+     "optionen": [
+      "[2; 5)",
+      "(2; 5]",
+      "[2; 5]",
+      "(2; 5)"
+     ],
+     "loesung": "[2; 5)",
+     "erklaerung": "Eckige Klammer: Grenze gehört dazu."
+    },
+    {
+     "id": "bkug-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 5 − x > 2x + 2.",
+     "optionen": [
+      "x < 1",
+      "x > 1",
+      "x < 3",
+      "x > −1"
+     ],
+     "loesung": "x < 1",
+     "erklaerung": "3 > 3x ⇒ x < 1."
+    },
+    {
+     "id": "bkug-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Für welche x gilt |2x + 1| = 2x + 1?",
+     "optionen": [
+      "für x ≥ −1/2",
+      "für alle x",
+      "für x ≤ −1/2",
+      "nie"
+     ],
+     "loesung": "für x ≥ −1/2",
+     "erklaerung": "Der Betrag ändert nichts, wenn der Inhalt nicht negativ ist."
+    },
+    {
+     "id": "bkug-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Aus a < b folgt a² < b² für alle reellen Zahlen.",
+     "optionen": [
+      "Gegenbeispiel: −3 < 1, aber 9 > 1.",
+      "Quadrieren erhält immer die Reihenfolge.",
+      "Es gilt nur für ganze Zahlen."
+     ],
+     "begruendung": "Gegenbeispiel: −3 < 1, aber 9 > 1.",
+     "loesung": false,
+     "erklaerung": "Quadrieren ist nur für nichtnegative Zahlen monoton."
+    },
+    {
+     "id": "bkug-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahlen erfüllen x² ≥ 0?",
+     "optionen": [
+      "alle reellen Zahlen",
+      "nur positive Zahlen",
+      "nur 0",
+      "keine"
+     ],
+     "loesung": "alle reellen Zahlen",
+     "erklaerung": "Quadrate sind nie negativ."
+    },
+    {
+     "id": "bkug-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 1/x > 2 (x ≠ 0).",
+     "optionen": [
+      "0 < x < 1/2",
+      "x < 1/2",
+      "x > 1/2",
+      "x < 0"
+     ],
+     "loesung": "0 < x < 1/2",
+     "erklaerung": "Für x < 0 ist 1/x negativ. Für x > 0: 1 > 2x."
+    },
+    {
+     "id": "bkug-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse |x + 4| ≤ 0.",
+     "optionen": [
+      "x = −4",
+      "keine Lösung",
+      "x ≥ −4",
+      "alle x"
+     ],
+     "loesung": "x = −4",
+     "erklaerung": "Ein Betrag ist nur dann ≤ 0, wenn er 0 ist."
+    },
+    {
+     "id": "bkug-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist |−3,5|?",
+     "optionen": [
+      "3,5",
+      "−3,5",
+      "0",
+      "7"
+     ],
+     "loesung": "3,5",
+     "erklaerung": "Der Betrag ist der Abstand zu 0."
+    },
+    {
+     "id": "bkug-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele ganze Zahlen erfüllen |x| ≤ 2?",
+     "loesung": 5,
+     "erklaerung": "−2, −1, 0, 1, 2."
+    },
+    {
+     "id": "bkug-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Für welche x gilt √(x − 3) als reelle Zahl?",
+     "optionen": [
+      "x ≥ 3",
+      "x > 3",
+      "x ≤ 3",
+      "alle x"
+     ],
+     "loesung": "x ≥ 3",
+     "erklaerung": "Der Radikand muss ≥ 0 sein."
+    },
+    {
+     "id": "bkug-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 2 ≤ 3x + 2 ≤ 8.",
+     "optionen": [
+      "0 ≤ x ≤ 2",
+      "2 ≤ x ≤ 8",
+      "0 ≤ x ≤ 6",
+      "1 ≤ x ≤ 3"
+     ],
+     "loesung": "0 ≤ x ≤ 2",
+     "erklaerung": "Überall 2 abziehen und durch 3 teilen."
+    }
+   ],
+   "leitidee": "Elementare Algebra"
+  },
+  {
+   "id": "bk-geometrie",
+   "titel": "Elementare Geometrie",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bk-kompetenzen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkge-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Katheten 5 und 12: Wie lang ist die Hypotenuse?",
+     "loesung": 13,
+     "erklaerung": "√(5² + 12²) = 13.",
+     "tags": [
+      "pythagoras"
+     ]
+    },
+    {
+     "id": "bkge-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Katheten 8 und 15: Wie lang ist die Hypotenuse?",
+     "loesung": 17,
+     "erklaerung": "√(8² + 15²) = 17.",
+     "tags": [
+      "pythagoras"
+     ]
+    },
+    {
+     "id": "bkge-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Katheten 9 und 40: Wie lang ist die Hypotenuse?",
+     "loesung": 41,
+     "erklaerung": "√(9² + 40²) = 41.",
+     "tags": [
+      "pythagoras"
+     ]
+    },
+    {
+     "id": "bkge-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Katheten 12 und 35: Wie lang ist die Hypotenuse?",
+     "loesung": 37,
+     "erklaerung": "√(12² + 35²) = 37.",
+     "tags": [
+      "pythagoras"
+     ]
+    },
+    {
+     "id": "bkge-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Flächeninhalt eines Kreises mit r = 3?",
+     "optionen": [
+      "9π",
+      "6π",
+      "3π",
+      "27π"
+     ],
+     "loesung": "9π",
+     "erklaerung": "A = πr²."
+    },
+    {
+     "id": "bkge-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Flächeninhalt eines Kreises mit r = 5?",
+     "optionen": [
+      "25π",
+      "10π",
+      "5π",
+      "125π"
+     ],
+     "loesung": "25π",
+     "erklaerung": "A = πr²."
+    },
+    {
+     "id": "bkge-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Volumen einer Kugel mit r = 3?",
+     "optionen": [
+      "36π",
+      "108π",
+      "18π",
+      "27π"
+     ],
+     "loesung": "36π",
+     "erklaerung": "V = (4/3)πr³."
+    },
+    {
+     "id": "bkge-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Volumen einer Kugel mit r = 6?",
+     "optionen": [
+      "288π",
+      "864π",
+      "144π",
+      "216π"
+     ],
+     "loesung": "288π",
+     "erklaerung": "V = (4/3)πr³."
+    },
+    {
+     "id": "bkge-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Zylinder hat r = 2 und h = 5. Wie groß ist das Volumen in Vielfachen von π?",
+     "loesung": 20,
+     "erklaerung": "V = πr²h = 20π."
+    },
+    {
+     "id": "bkge-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Strahlensatz: SA = 4, SB = 10, AC = 6 (AC ∥ BD). Wie lang ist BD?",
+     "loesung": 15,
+     "erklaerung": "BD : AC = SB : SA ⇒ BD = 6 · 10 : 4 = 15."
+    },
+    {
+     "id": "bkge-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Winkelsumme im Dreieck (in Grad)?",
+     "einheit": "°",
+     "loesung": 180,
+     "erklaerung": "α + β + γ = 180°."
+    },
+    {
+     "id": "bkge-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Winkelsumme im Sechseck (in Grad)?",
+     "einheit": "°",
+     "loesung": 720,
+     "erklaerung": "(n − 2) · 180° = 4 · 180° = 720°."
+    },
+    {
+     "id": "bkge-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quadrat hat die Diagonale 10. Wie groß ist seine Fläche?",
+     "loesung": 50,
+     "erklaerung": "A = d² : 2 = 50."
+    },
+    {
+     "id": "bkge-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein gleichseitiges Dreieck hat die Seite 2. Wie hoch ist es (auf drei Nachkommastellen)?",
+     "toleranz": 0.001,
+     "loesung": 1.732,
+     "erklaerung": "h = (√3/2) · a = √3 ≈ 1,732."
+    },
+    {
+     "id": "bkge-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie ändert sich die Fläche, wenn alle Längen verdreifacht werden?",
+     "optionen": [
+      "Sie wird 9-mal so groß.",
+      "Sie wird 3-mal so groß.",
+      "Sie wird 27-mal so groß.",
+      "Sie bleibt gleich."
+     ],
+     "loesung": "Sie wird 9-mal so groß.",
+     "erklaerung": "Flächen skalieren mit k²."
+    },
+    {
+     "id": "bkge-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was gilt im Thaleskreis?",
+     "optionen": [
+      "Ein Dreieck über dem Durchmesser mit dritter Ecke auf dem Kreis ist rechtwinklig.",
+      "Alle Dreiecke im Kreis sind gleichseitig.",
+      "Der Umfang ist immer 2π.",
+      "Die Winkelsumme ist 360°."
+     ],
+     "loesung": "Ein Dreieck über dem Durchmesser mit dritter Ecke auf dem Kreis ist rechtwinklig.",
+     "erklaerung": "Satz des Thales."
+    },
+    {
+     "id": "bkge-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck hat Umfang 20 und eine Seite 6. Wie groß ist der Flächeninhalt?",
+     "loesung": 24,
+     "erklaerung": "Andere Seite: 10 − 6 = 4. A = 24."
+    },
+    {
+     "id": "bkge-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Kosinussatz?",
+     "optionen": [
+      "c² = a² + b² − 2ab · cos(γ)",
+      "c² = a² + b²",
+      "a/sin α = b/sin β = 2ab",
+      "c = a + b − cos γ"
+     ],
+     "loesung": "c² = a² + b² − 2ab · cos(γ)",
+     "erklaerung": "Für γ = 90° ergibt sich der Satz des Pythagoras."
+    },
+    {
+     "id": "bkge-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel hat das Volumen 27. Wie lang ist die Kante?",
+     "loesung": 3,
+     "erklaerung": "∛27 = 3."
+    },
+    {
+     "id": "bkge-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie lang ist die Raumdiagonale eines Würfels mit Kante 1 (auf drei Nachkommastellen)?",
+     "toleranz": 0.001,
+     "loesung": 1.732,
+     "erklaerung": "d = √3 ≈ 1,732."
+    }
+   ],
+   "leitidee": "Geometrie und Trigonometrie"
+  },
+  {
+   "id": "bk-trigonometrie",
+   "titel": "Trigonometrie und Bogenmaß",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-geometrie"
+   ],
+   "aufgaben": [
+    {
+     "id": "bktr-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 180° im Bogenmaß?",
+     "optionen": [
+      "π",
+      "π/2",
+      "π/3",
+      "π/4"
+     ],
+     "loesung": "π",
+     "erklaerung": "x = 180° · π / 180°.",
+     "tags": [
+      "bogenmass"
+     ]
+    },
+    {
+     "id": "bktr-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 90° im Bogenmaß?",
+     "optionen": [
+      "π/2",
+      "π",
+      "π/3",
+      "π/4"
+     ],
+     "loesung": "π/2",
+     "erklaerung": "x = 90° · π / 180°.",
+     "tags": [
+      "bogenmass"
+     ]
+    },
+    {
+     "id": "bktr-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 60° im Bogenmaß?",
+     "optionen": [
+      "π/3",
+      "π",
+      "π/2",
+      "π/4"
+     ],
+     "loesung": "π/3",
+     "erklaerung": "x = 60° · π / 180°.",
+     "tags": [
+      "bogenmass"
+     ]
+    },
+    {
+     "id": "bktr-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 45° im Bogenmaß?",
+     "optionen": [
+      "π/4",
+      "π",
+      "π/2",
+      "π/3"
+     ],
+     "loesung": "π/4",
+     "erklaerung": "x = 45° · π / 180°.",
+     "tags": [
+      "bogenmass"
+     ]
+    },
+    {
+     "id": "bktr-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 30° im Bogenmaß?",
+     "optionen": [
+      "π/6",
+      "π",
+      "π/2",
+      "π/3"
+     ],
+     "loesung": "π/6",
+     "erklaerung": "x = 30° · π / 180°.",
+     "tags": [
+      "bogenmass"
+     ]
+    },
+    {
+     "id": "bktr-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 360° im Bogenmaß?",
+     "optionen": [
+      "2π",
+      "π",
+      "π/2",
+      "π/3"
+     ],
+     "loesung": "2π",
+     "erklaerung": "x = 360° · π / 180°.",
+     "tags": [
+      "bogenmass"
+     ]
+    },
+    {
+     "id": "bktr-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist sin(0)?",
+     "optionen": [
+      "0",
+      "1/2",
+      "√2/2",
+      "√3/2"
+     ],
+     "loesung": "0",
+     "erklaerung": "sin(0) = 0, cos(0) = 1.",
+     "tags": [
+      "werte"
+     ]
+    },
+    {
+     "id": "bktr-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist sin(π/6)?",
+     "optionen": [
+      "1/2",
+      "0",
+      "√2/2",
+      "√3/2"
+     ],
+     "loesung": "1/2",
+     "erklaerung": "sin(π/6) = 1/2, cos(π/6) = √3/2.",
+     "tags": [
+      "werte"
+     ]
+    },
+    {
+     "id": "bktr-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist sin(π/4)?",
+     "optionen": [
+      "√2/2",
+      "0",
+      "1/2",
+      "√3/2"
+     ],
+     "loesung": "√2/2",
+     "erklaerung": "sin(π/4) = √2/2, cos(π/4) = √2/2.",
+     "tags": [
+      "werte"
+     ]
+    },
+    {
+     "id": "bktr-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist sin(π/3)?",
+     "optionen": [
+      "√3/2",
+      "0",
+      "1/2",
+      "√2/2"
+     ],
+     "loesung": "√3/2",
+     "erklaerung": "sin(π/3) = √3/2, cos(π/3) = 1/2.",
+     "tags": [
+      "werte"
+     ]
+    },
+    {
+     "id": "bktr-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist sin(π/2)?",
+     "optionen": [
+      "1",
+      "0",
+      "1/2",
+      "√2/2"
+     ],
+     "loesung": "1",
+     "erklaerung": "sin(π/2) = 1, cos(π/2) = 0.",
+     "tags": [
+      "werte"
+     ]
+    },
+    {
+     "id": "bktr-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Beziehung gilt für alle x?",
+     "optionen": [
+      "sin²(x) + cos²(x) = 1",
+      "sin(x) + cos(x) = 1",
+      "sin(x) · cos(x) = 1",
+      "tan(x) = cos(x)/sin(x)"
+     ],
+     "loesung": "sin²(x) + cos²(x) = 1",
+     "erklaerung": "Trigonometrischer Pythagoras (Einheitskreis)."
+    },
+    {
+     "id": "bktr-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Periode hat sin(x)?",
+     "optionen": [
+      "2π",
+      "π",
+      "π/2",
+      "360"
+     ],
+     "loesung": "2π",
+     "erklaerung": "sin(x + 2π) = sin(x)."
+    },
+    {
+     "id": "bktr-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist tan(x)?",
+     "optionen": [
+      "sin(x)/cos(x)",
+      "cos(x)/sin(x)",
+      "sin(x) · cos(x)",
+      "1/sin(x)"
+     ],
+     "loesung": "sin(x)/cos(x)",
+     "erklaerung": "Definiert für cos(x) ≠ 0."
+    },
+    {
+     "id": "bktr-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Für wie viele x im Intervall [0; 2π) gilt sin(x) = 1/2?",
+     "loesung": 2,
+     "erklaerung": "x = π/6 und x = 5π/6."
+    },
+    {
+     "id": "bktr-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist cos(π)?",
+     "optionen": [
+      "−1",
+      "1",
+      "0",
+      "1/2"
+     ],
+     "loesung": "−1",
+     "erklaerung": "Punkt (−1 | 0) auf dem Einheitskreis."
+    },
+    {
+     "id": "bktr-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein rechtwinkliges Dreieck hat die Hypotenuse 10 und α = 30°. Wie lang ist die Gegenkathete?",
+     "loesung": 5,
+     "erklaerung": "10 · sin(30°) = 5."
+    },
+    {
+     "id": "bktr-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Einheitskreis?",
+     "optionen": [
+      "ein Kreis mit Radius 1 um den Ursprung; ein Punkt darauf hat die Koordinaten (cos x | sin x)",
+      "ein Kreis mit Umfang 1",
+      "ein Kreis mit Fläche 1",
+      "ein Kreis um (1 | 1)"
+     ],
+     "loesung": "ein Kreis mit Radius 1 um den Ursprung; ein Punkt darauf hat die Koordinaten (cos x | sin x)",
+     "erklaerung": "Damit lassen sich sin und cos für alle Winkel definieren."
+    },
+    {
+     "id": "bktr-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie lang ist ein Kreisbogen mit Radius 3 und Mittelpunktswinkel π/2 (in Vielfachen von π, Dezimalzahl)?",
+     "toleranz": 0.001,
+     "loesung": 1.5,
+     "erklaerung": "b = r · x = 3 · π/2 = 1,5π."
+    },
+    {
+     "id": "bktr-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Symmetrie hat cos(x)?",
+     "optionen": [
+      "achsensymmetrisch: cos(−x) = cos(x)",
+      "punktsymmetrisch: cos(−x) = −cos(x)",
+      "keine",
+      "periodisch mit π"
+     ],
+     "loesung": "achsensymmetrisch: cos(−x) = cos(x)",
+     "erklaerung": "sin ist dagegen punktsymmetrisch."
+    }
+   ],
+   "leitidee": "Geometrie und Trigonometrie"
+  },
+  {
+   "id": "bk-funktionen",
+   "titel": "Funktionen und ihre Eigenschaften",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-gleichungen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkfu-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der maximale Definitionsbereich von f(x) = √(x − 2)?",
+     "optionen": [
+      "x ≥ 2",
+      "x > 2",
+      "alle reellen Zahlen",
+      "x ≤ 2"
+     ],
+     "loesung": "x ≥ 2",
+     "erklaerung": "Radikand ≥ 0."
+    },
+    {
+     "id": "bkfu-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der maximale Definitionsbereich von f(x) = ln(x + 1)?",
+     "optionen": [
+      "x > −1",
+      "x ≥ −1",
+      "x > 0",
+      "alle reellen Zahlen"
+     ],
+     "loesung": "x > −1",
+     "erklaerung": "Argument des Logarithmus > 0."
+    },
+    {
+     "id": "bkfu-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Wertebereich von f(x) = eˣ?",
+     "optionen": [
+      "(0; ∞)",
+      "ℝ",
+      "[0; ∞)",
+      "(1; ∞)"
+     ],
+     "loesung": "(0; ∞)",
+     "erklaerung": "eˣ ist immer positiv."
+    },
+    {
+     "id": "bkfu-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie lautet die Umkehrfunktion von f(x) = 2x + 3?",
+     "optionen": [
+      "f⁻¹(x) = (x − 3)/2",
+      "f⁻¹(x) = 2x − 3",
+      "f⁻¹(x) = 1/(2x + 3)",
+      "f⁻¹(x) = (x + 3)/2"
+     ],
+     "loesung": "f⁻¹(x) = (x − 3)/2",
+     "erklaerung": "y = 2x + 3 nach x auflösen und Variablen tauschen."
+    },
+    {
+     "id": "bkfu-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie lautet die Umkehrfunktion von f(x) = eˣ?",
+     "optionen": [
+      "ln(x)",
+      "1/eˣ",
+      "e⁻ˣ",
+      "x · e"
+     ],
+     "loesung": "ln(x)",
+     "erklaerung": "ln und e-Funktion sind Umkehrfunktionen."
+    },
+    {
+     "id": "bkfu-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = x² und g(x) = x + 1. Was ist f(g(x))?",
+     "optionen": [
+      "(x + 1)²",
+      "x² + 1",
+      "x³ + x²",
+      "2x + 1"
+     ],
+     "loesung": "(x + 1)²",
+     "erklaerung": "Erst g, dann f."
+    },
+    {
+     "id": "bkfu-007",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = x² und g(x) = x + 1. Was ist g(f(x))?",
+     "optionen": [
+      "x² + 1",
+      "(x + 1)²",
+      "x² + x",
+      "2x"
+     ],
+     "loesung": "x² + 1",
+     "erklaerung": "Erst f, dann g. Verkettung ist nicht kommutativ."
+    },
+    {
+     "id": "bkfu-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = 2x² − 3x + 1. Berechne f(2).",
+     "loesung": 3,
+     "erklaerung": "Einsetzen: 3."
+    },
+    {
+     "id": "bkfu-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = x³ − 1. Berechne f(−1).",
+     "loesung": -2,
+     "erklaerung": "Einsetzen: −2."
+    },
+    {
+     "id": "bkfu-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = −x + 4. Berechne f(3).",
+     "loesung": 1,
+     "erklaerung": "Einsetzen: 1."
+    },
+    {
+     "id": "bkfu-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Funktion ist streng monoton fallend?",
+     "optionen": [
+      "f(x) = e⁻ˣ",
+      "f(x) = eˣ",
+      "f(x) = x²",
+      "f(x) = ln(x)"
+     ],
+     "loesung": "f(x) = e⁻ˣ",
+     "erklaerung": "Für wachsende x wird e⁻ˣ immer kleiner."
+    },
+    {
+     "id": "bkfu-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Funktion ist gerade (achsensymmetrisch)?",
+     "optionen": [
+      "f(x) = x⁴ − x²",
+      "f(x) = x³",
+      "f(x) = x + 1",
+      "f(x) = eˣ"
+     ],
+     "loesung": "f(x) = x⁴ − x²",
+     "erklaerung": "f(−x) = f(x)."
+    },
+    {
+     "id": "bkfu-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist lim (x → ∞) 1/x?",
+     "optionen": [
+      "0",
+      "1",
+      "∞",
+      "existiert nicht"
+     ],
+     "loesung": "0",
+     "erklaerung": "Der Bruch wird beliebig klein."
+    },
+    {
+     "id": "bkfu-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist lim (x → ∞) (3x² + 1)/(x² − 2)?",
+     "optionen": [
+      "3",
+      "1",
+      "0",
+      "∞"
+     ],
+     "loesung": "3",
+     "erklaerung": "Gleicher Grad: Quotient der Leitkoeffizienten."
+    },
+    {
+     "id": "bkfu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie verschiebt sich der Graph von f(x) = (x − 2)² gegenüber y = x²?",
+     "optionen": [
+      "um 2 nach rechts",
+      "um 2 nach links",
+      "um 2 nach oben",
+      "um 2 nach unten"
+     ],
+     "loesung": "um 2 nach rechts",
+     "erklaerung": "f(x − a): Verschiebung um a nach rechts."
+    },
+    {
+     "id": "bkfu-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Funktion hat bei x = 0 eine Polstelle?",
+     "optionen": [
+      "f(x) = 1/x²",
+      "f(x) = x²",
+      "f(x) = eˣ",
+      "f(x) = sin(x)"
+     ],
+     "loesung": "f(x) = 1/x²",
+     "erklaerung": "Der Nenner wird 0."
+    },
+    {
+     "id": "bkfu-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wo schneidet f(x) = 2x − 6 die x-Achse?",
+     "loesung": 3,
+     "erklaerung": "2x − 6 = 0 ⇒ x = 3."
+    },
+    {
+     "id": "bkfu-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist eine Funktion?",
+     "optionen": [
+      "eine Zuordnung, die jedem x aus dem Definitionsbereich genau ein y zuordnet",
+      "jede Gleichung mit x und y",
+      "eine Gerade",
+      "eine Tabelle mit Zahlen"
+     ],
+     "loesung": "eine Zuordnung, die jedem x aus dem Definitionsbereich genau ein y zuordnet",
+     "erklaerung": "Ein Kreis ist deshalb kein Funktionsgraph."
+    },
+    {
+     "id": "bkfu-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Nullstellen hat f(x) = x(x − 4)?",
+     "optionen": [
+      "0 und 4",
+      "nur 4",
+      "−4 und 0",
+      "0 und −4 und 4"
+     ],
+     "loesung": "0 und 4",
+     "erklaerung": "Satz vom Nullprodukt."
+    },
+    {
+     "id": "bkfu-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Funktion ist umkehrbar auf ganz ℝ?",
+     "optionen": [
+      "f(x) = x³",
+      "f(x) = x²",
+      "f(x) = |x|",
+      "f(x) = cos(x)"
+     ],
+     "loesung": "f(x) = x³",
+     "erklaerung": "Nur streng monotone Funktionen sind auf ℝ umkehrbar."
+    }
+   ],
+   "leitidee": "Analysis"
+  },
+  {
+   "id": "bk-ableitung",
+   "titel": "Differenzialrechnung",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-funktionen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkab-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = 3x³ − 2x + 1. Berechne f′(1).",
+     "loesung": 7,
+     "erklaerung": "f′(x) = 9x² − 2.",
+     "tags": [
+      "potenzregel"
+     ]
+    },
+    {
+     "id": "bkab-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = x³ − 4x². Berechne f′(2).",
+     "loesung": -4,
+     "erklaerung": "f′(x) = 3x² − 8x.",
+     "tags": [
+      "potenzregel"
+     ]
+    },
+    {
+     "id": "bkab-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = 5x². Berechne f′(−1).",
+     "loesung": -10,
+     "erklaerung": "f′(x) = 10x.",
+     "tags": [
+      "potenzregel"
+     ]
+    },
+    {
+     "id": "bkab-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = 2x² − x + 3. Berechne f′(0).",
+     "loesung": -1,
+     "erklaerung": "f′(x) = 4x − 1.",
+     "tags": [
+      "potenzregel"
+     ]
+    },
+    {
+     "id": "bkab-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = x · ln(x)?",
+     "optionen": [
+      "ln(x) + 1",
+      "1/x",
+      "ln(x)",
+      "x/ln(x)"
+     ],
+     "loesung": "ln(x) + 1",
+     "erklaerung": "Produktregel: 1 · ln(x) + x · (1/x)."
+    },
+    {
+     "id": "bkab-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = sin(3x)?",
+     "optionen": [
+      "3cos(3x)",
+      "cos(3x)",
+      "−3cos(3x)",
+      "3sin(3x)"
+     ],
+     "loesung": "3cos(3x)",
+     "erklaerung": "Kettenregel."
+    },
+    {
+     "id": "bkab-007",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = (x + 1)/(x − 1)?",
+     "optionen": [
+      "−2/(x − 1)²",
+      "2/(x − 1)²",
+      "1",
+      "(2x)/(x − 1)²"
+     ],
+     "loesung": "−2/(x − 1)²",
+     "erklaerung": "Quotientenregel: ((x − 1) − (x + 1))/(x − 1)²."
+    },
+    {
+     "id": "bkab-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = e^(x²)?",
+     "optionen": [
+      "2x · e^(x²)",
+      "e^(x²)",
+      "x² · e^(x²−1)",
+      "2e^(x²)"
+     ],
+     "loesung": "2x · e^(x²)",
+     "erklaerung": "Äußere mal innere Ableitung."
+    },
+    {
+     "id": "bkab-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = √x?",
+     "optionen": [
+      "1/(2√x)",
+      "√x/2",
+      "2√x",
+      "−1/(2√x)"
+     ],
+     "loesung": "1/(2√x)",
+     "erklaerung": "x^(1/2) → (1/2)x^(−1/2)."
+    },
+    {
+     "id": "bkab-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Steigung der Tangente an f(x) = x³ bei x = 2?",
+     "loesung": 12,
+     "erklaerung": "f′(x) = 3x², f′(2) = 12."
+    },
+    {
+     "id": "bkab-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wo hat f(x) = x² − 6x + 5 ein Minimum (x-Wert)?",
+     "loesung": 3,
+     "erklaerung": "f′(x) = 2x − 6 = 0 ⇒ x = 3."
+    },
+    {
+     "id": "bkab-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = x³ − 3x. Welchen y-Wert hat der lokale Hochpunkt?",
+     "loesung": 2,
+     "erklaerung": "f′ = 3x² − 3 = 0 ⇒ x = ±1, Hochpunkt bei −1: f(−1) = −1 + 3 = 2."
+    },
+    {
+     "id": "bkab-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet f′(x₀) = 0 und f″(x₀) > 0?",
+     "optionen": [
+      "lokales Minimum bei x₀",
+      "lokales Maximum",
+      "Wendepunkt",
+      "Nullstelle"
+     ],
+     "loesung": "lokales Minimum bei x₀",
+     "erklaerung": "Hinreichendes Kriterium."
+    },
+    {
+     "id": "bkab-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie lautet die Tangentengleichung an f in x₀?",
+     "optionen": [
+      "y = f(x₀) + f′(x₀)(x − x₀)",
+      "y = f′(x₀) · x",
+      "y = f(x) − f(x₀)",
+      "y = f″(x₀)(x − x₀)"
+     ],
+     "loesung": "y = f(x₀) + f′(x₀)(x − x₀)",
+     "erklaerung": "Punkt-Steigungs-Form."
+    },
+    {
+     "id": "bkab-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was beschreibt die Ableitung anschaulich?",
+     "optionen": [
+      "die momentane Änderungsrate (Steigung)",
+      "die Fläche unter dem Graphen",
+      "den Mittelwert",
+      "die Nullstellen"
+     ],
+     "loesung": "die momentane Änderungsrate (Steigung)",
+     "erklaerung": "Differenzenquotient → Differenzialquotient."
+    },
+    {
+     "id": "bkab-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = 4x². Berechne f″(x).",
+     "loesung": 8,
+     "erklaerung": "f′ = 8x, f″ = 8."
+    },
+    {
+     "id": "bkab-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = ln(x² + 1)?",
+     "optionen": [
+      "2x/(x² + 1)",
+      "1/(x² + 1)",
+      "2x · ln(x² + 1)",
+      "1/(2x)"
+     ],
+     "loesung": "2x/(x² + 1)",
+     "erklaerung": "Kettenregel: (1/u) · u′."
+    },
+    {
+     "id": "bkab-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Ableitung von f(x) = 1/x ist f′(x) = *1/x²*.",
+     "loesung": "−1/x²",
+     "erklaerung": "x^(−1) → −x^(−2)."
+    },
+    {
+     "id": "bkab-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ableitung von f(x) = cos(x)?",
+     "optionen": [
+      "−sin(x)",
+      "sin(x)",
+      "−cos(x)",
+      "cos(x)"
+     ],
+     "loesung": "−sin(x)",
+     "erklaerung": "sin′ = cos, cos′ = −sin."
+    },
+    {
+     "id": "bkab-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = eˣ + x². Berechne f′(0).",
+     "loesung": 1,
+     "erklaerung": "f′(x) = eˣ + 2x, f′(0) = 1."
+    }
+   ],
+   "leitidee": "Analysis"
+  },
+  {
+   "id": "bk-integral",
+   "titel": "Integralrechnung",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-ableitung"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkin-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 0 bis 2 über 3x dx.",
+     "toleranz": 0.001,
+     "loesung": 6,
+     "erklaerung": "Stammfunktion (3/2)x², Differenz 6.",
+     "tags": [
+      "bestimmt"
+     ]
+    },
+    {
+     "id": "bkin-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 1 bis 4 über x² dx.",
+     "toleranz": 0.001,
+     "loesung": 21,
+     "erklaerung": "Stammfunktion (1/3)x³, Differenz 21.",
+     "tags": [
+      "bestimmt"
+     ]
+    },
+    {
+     "id": "bkin-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 0 bis 1 über 6x² − 2x + 1 dx.",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "Stammfunktion 2x³ − x² + x, Differenz 2.",
+     "tags": [
+      "bestimmt"
+     ]
+    },
+    {
+     "id": "bkin-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von -2 bis 2 über 4x³ dx.",
+     "toleranz": 0.001,
+     "loesung": 0,
+     "erklaerung": "Stammfunktion x⁴, Differenz 0.",
+     "tags": [
+      "bestimmt"
+     ]
+    },
+    {
+     "id": "bkin-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 2 bis 6 über x + 1 dx.",
+     "toleranz": 0.001,
+     "loesung": 20,
+     "erklaerung": "Stammfunktion (1/2)x² + x, Differenz 20.",
+     "tags": [
+      "bestimmt"
+     ]
+    },
+    {
+     "id": "bkin-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Stammfunktion von f(x) = x³?",
+     "optionen": [
+      "x⁴/4 + C",
+      "3x²",
+      "x⁴ + C",
+      "4x⁴"
+     ],
+     "loesung": "x⁴/4 + C",
+     "erklaerung": "Exponent + 1, durch neuen Exponenten teilen."
+    },
+    {
+     "id": "bkin-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Stammfunktion von f(x) = 1/x (x > 0)?",
+     "optionen": [
+      "ln(x) + C",
+      "−1/x² + C",
+      "x⁰ + C",
+      "eˣ + C"
+     ],
+     "loesung": "ln(x) + C",
+     "erklaerung": "(ln x)′ = 1/x."
+    },
+    {
+     "id": "bkin-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Stammfunktion von f(x) = e^(3x)?",
+     "optionen": [
+      "e^(3x)/3 + C",
+      "3e^(3x) + C",
+      "e^(3x) + C",
+      "e^(4x)/4 + C"
+     ],
+     "loesung": "e^(3x)/3 + C",
+     "erklaerung": "Lineare Substitution: durch die innere Ableitung teilen."
+    },
+    {
+     "id": "bkin-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Stammfunktion von f(x) = cos(2x)?",
+     "optionen": [
+      "sin(2x)/2 + C",
+      "2sin(2x) + C",
+      "−sin(2x)/2 + C",
+      "sin(x²) + C"
+     ],
+     "loesung": "sin(2x)/2 + C",
+     "erklaerung": "Probe durch Ableiten."
+    },
+    {
+     "id": "bkin-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 0 bis π über sin(x) dx.",
+     "loesung": 2,
+     "erklaerung": "[−cos x] von 0 bis π = 1 + 1 = 2."
+    },
+    {
+     "id": "bkin-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 1 bis e über (1/x) dx.",
+     "loesung": 1,
+     "erklaerung": "ln(e) − ln(1) = 1."
+    },
+    {
+     "id": "bkin-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Fläche zwischen f(x) = x und g(x) = x² auf [0; 1] (als Dezimalzahl, drei Nachkommastellen).",
+     "toleranz": 0.001,
+     "loesung": 0.167,
+     "erklaerung": "Integral von 0 bis 1 über (x − x²) = 1/2 − 1/3 = 1/6 ≈ 0,167."
+    },
+    {
+     "id": "bkin-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was gilt für das Integral von −a bis a über eine ungerade Funktion?",
+     "optionen": [
+      "Es ist 0.",
+      "Es ist doppelt so groß wie von 0 bis a.",
+      "Es ist immer positiv.",
+      "Es existiert nicht."
+     ],
+     "loesung": "Es ist 0.",
+     "erklaerung": "Die Flächen heben sich auf."
+    },
+    {
+     "id": "bkin-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was besagt der Hauptsatz der Differenzial- und Integralrechnung?",
+     "optionen": [
+      "Das Integral von a bis b über f ist F(b) − F(a) für jede Stammfunktion F.",
+      "Jede Funktion ist integrierbar.",
+      "Ableitung und Integral sind dasselbe.",
+      "Integrale sind immer positiv."
+     ],
+     "loesung": "Das Integral von a bis b über f ist F(b) − F(a) für jede Stammfunktion F.",
+     "erklaerung": "Integrieren kehrt das Ableiten um."
+    },
+    {
+     "id": "bkin-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das Integral von 0 bis 1 über 2x · e^(x²) dx (auf drei Nachkommastellen).",
+     "toleranz": 0.001,
+     "loesung": 1.718,
+     "erklaerung": "Substitution: [e^(x²)] von 0 bis 1 = e − 1 ≈ 1,718."
+    },
+    {
+     "id": "bkin-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Fläche hat das Integral von 0 bis 2 über (−3) dx?",
+     "optionen": [
+      "Das Integral ist −6, die Fläche 6.",
+      "Fläche −6",
+      "Fläche 0",
+      "Fläche 3"
+     ],
+     "loesung": "Das Integral ist −6, die Fläche 6.",
+     "erklaerung": "Unter der x-Achse ist das Integral negativ."
+    },
+    {
+     "id": "bkin-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Integrale sind linear: ∫(af + bg) = a∫f + b∫g.",
+     "optionen": [
+      "Summen und Faktoren lassen sich auseinanderziehen.",
+      "Das gilt nur für Polynome.",
+      "Integrale sind nie linear."
+     ],
+     "begruendung": "Summen und Faktoren lassen sich auseinanderziehen.",
+     "loesung": true,
+     "erklaerung": "Grundregel für alle Rechnungen."
+    },
+    {
+     "id": "bkin-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Methode passt zu ∫ x · eˣ dx?",
+     "optionen": [
+      "partielle Integration",
+      "lineare Substitution allein",
+      "Potenzregel",
+      "Partialbruchzerlegung"
+     ],
+     "loesung": "partielle Integration",
+     "erklaerung": "u = x, v′ = eˣ ⇒ (x − 1)eˣ + C."
+    },
+    {
+     "id": "bkin-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Mittelwert von f(x) = x² auf [0; 3]?",
+     "loesung": 3,
+     "erklaerung": "(1/3) · ∫₀³ x² dx = (1/3) · 9 = 3."
+    },
+    {
+     "id": "bkin-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Stammfunktion von f(x) = 5?",
+     "optionen": [
+      "5x + C",
+      "5 + C",
+      "0",
+      "x⁵ + C"
+     ],
+     "loesung": "5x + C",
+     "erklaerung": "Konstante mal x."
+    }
+   ],
+   "leitidee": "Analysis"
+  },
+  {
+   "id": "bk-lgs",
+   "titel": "Lineare Gleichungssysteme",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bk-gleichungen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bklg-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System x + y + z = 6; 2x − y + z = 2; x + 2y − z = 7. Wie groß ist x?",
+     "loesung": 2,
+     "erklaerung": "Gauß−Verfahren: x = 2, y = 3, z = 1.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System x + y + z = 6; 2x − y + z = 2; x + 2y − z = 7. Wie groß ist y?",
+     "loesung": 3,
+     "erklaerung": "Gauß−Verfahren: x = 2, y = 3, z = 1.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System x + y + z = 6; 2x − y + z = 2; x + 2y − z = 7. Wie groß ist z?",
+     "loesung": 1,
+     "erklaerung": "Gauß−Verfahren: x = 2, y = 3, z = 1.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System x + 2y = −1; 1y + 3z = 5; 2x + z = 4. Wie groß ist x?",
+     "loesung": 1,
+     "erklaerung": "Gauß−Verfahren: x = 1, y = −1, z = 2.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System x + 2y = −1; 1y + 3z = 5; 2x + z = 4. Wie groß ist y?",
+     "loesung": -1,
+     "erklaerung": "Gauß−Verfahren: x = 1, y = −1, z = 2.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System x + 2y = −1; 1y + 3z = 5; 2x + z = 4. Wie groß ist z?",
+     "loesung": 2,
+     "erklaerung": "Gauß−Verfahren: x = 1, y = −1, z = 2.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System 3x + y − z = 1; x − 2y + z = −3; 2x + 3y + 2z = 8. Wie groß ist x?",
+     "loesung": 0,
+     "erklaerung": "Gauß−Verfahren: x = 0, y = 2, z = 1.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System 3x + y − z = 1; x − 2y + z = −3; 2x + 3y + 2z = 8. Wie groß ist y?",
+     "loesung": 2,
+     "erklaerung": "Gauß−Verfahren: x = 0, y = 2, z = 1.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das System 3x + y − z = 1; x − 2y + z = −3; 2x + 3y + 2z = 8. Wie groß ist z?",
+     "loesung": 1,
+     "erklaerung": "Gauß−Verfahren: x = 0, y = 2, z = 1.",
+     "tags": [
+      "gauss"
+     ]
+    },
+    {
+     "id": "bklg-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 2x + y = 7 und x − y = 2. Wie groß ist x?",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "x = 3, y = 1."
+    },
+    {
+     "id": "bklg-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse 3x + 2y = 12 und x + 4y = 14. Wie groß ist x?",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "x = 2, y = 3."
+    },
+    {
+     "id": "bklg-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Lösungen hat ein LGS, dessen Stufenform die Zeile 0 = 3 enthält?",
+     "optionen": [
+      "keine",
+      "genau eine",
+      "unendlich viele",
+      "drei"
+     ],
+     "loesung": "keine",
+     "erklaerung": "Widerspruch."
+    },
+    {
+     "id": "bklg-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein LGS mit 3 Variablen hat nach dem Gauß-Verfahren nur 2 unabhängige Gleichungen und keinen Widerspruch. Was folgt?",
+     "optionen": [
+      "unendlich viele Lösungen mit einem freien Parameter",
+      "keine Lösung",
+      "genau eine Lösung",
+      "genau zwei Lösungen"
+     ],
+     "loesung": "unendlich viele Lösungen mit einem freien Parameter",
+     "erklaerung": "Anzahl Variablen − Rang = Anzahl freier Parameter."
+    },
+    {
+     "id": "bklg-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Für welches a hat x + y = 1, 2x + 2y = a unendlich viele Lösungen?",
+     "optionen": [
+      "a = 2",
+      "a = 1",
+      "a = 0",
+      "für kein a"
+     ],
+     "loesung": "a = 2",
+     "erklaerung": "Die zweite Gleichung muss das Doppelte der ersten sein."
+    },
+    {
+     "id": "bklg-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Umformung ist im Gauß-Verfahren erlaubt?",
+     "optionen": [
+      "ein Vielfaches einer Zeile zu einer anderen addieren",
+      "eine Zeile quadrieren",
+      "eine Zeile mit 0 multiplizieren",
+      "nur eine Variable umbenennen"
+     ],
+     "loesung": "ein Vielfaches einer Zeile zu einer anderen addieren",
+     "erklaerung": "Auch: Zeilen tauschen, mit Zahl ≠ 0 multiplizieren."
+    },
+    {
+     "id": "bklg-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was gilt für ein homogenes LGS (alle rechten Seiten 0)?",
+     "optionen": [
+      "Es hat immer mindestens die Lösung (0 | 0 | 0).",
+      "Es hat nie eine Lösung.",
+      "Es hat genau eine von 0 verschiedene Lösung.",
+      "Es ist immer unlösbar."
+     ],
+     "loesung": "Es hat immer mindestens die Lösung (0 | 0 | 0).",
+     "erklaerung": "Die triviale Lösung existiert immer."
+    },
+    {
+     "id": "bklg-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "x + y = 10, x − y = 2. Wie groß ist y?",
+     "loesung": 4,
+     "erklaerung": "2y = 8 ⇒ y = 4."
+    },
+    {
+     "id": "bklg-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Matrix-Schreibweise eines LGS?",
+     "optionen": [
+      "A · x = b",
+      "A + x = b",
+      "x · b = A",
+      "A = b · x²"
+     ],
+     "loesung": "A · x = b",
+     "erklaerung": "Koeffizientenmatrix mal Lösungsvektor ergibt rechte Seite."
+    },
+    {
+     "id": "bklg-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wann hat ein quadratisches LGS genau eine Lösung?",
+     "optionen": [
+      "wenn die Determinante der Koeffizientenmatrix ≠ 0 ist",
+      "wenn alle Einträge positiv sind",
+      "wenn b = 0 ist",
+      "immer"
+     ],
+     "loesung": "wenn die Determinante der Koeffizientenmatrix ≠ 0 ist",
+     "erklaerung": "det ≠ 0 ⇔ Matrix invertierbar."
+    },
+    {
+     "id": "bklg-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "2x + y = 7 und x − y = 2. Wie groß ist x?",
+     "loesung": 3,
+     "erklaerung": "Addieren: 3x = 9."
+    }
+   ],
+   "leitidee": "Lineare Algebra und Analytische Geometrie"
+  },
+  {
+   "id": "bk-vektoren",
+   "titel": "Vektorgeometrie",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-lgs",
+    "bk-geometrie"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkve-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Skalarprodukt von (1 | 2 | 2) und (2 | −1 | 0)?",
+     "loesung": 0,
+     "erklaerung": "Komponentenweise multiplizieren und addieren."
+    },
+    {
+     "id": "bkve-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Skalarprodukt von (3 | 0 | 4) und (1 | 1 | 1)?",
+     "loesung": 7,
+     "erklaerung": "Komponentenweise multiplizieren und addieren."
+    },
+    {
+     "id": "bkve-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Skalarprodukt von (2 | 3 | −1) und (4 | −2 | 2)?",
+     "loesung": 0,
+     "erklaerung": "Komponentenweise multiplizieren und addieren."
+    },
+    {
+     "id": "bkve-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Länge von (1 | 2 | 2)?",
+     "loesung": 3,
+     "erklaerung": "√(1 + 4 + 4) = 3."
+    },
+    {
+     "id": "bkve-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Länge von (3 | 0 | 4)?",
+     "loesung": 5,
+     "erklaerung": "√(9 + 0 + 16) = 5."
+    },
+    {
+     "id": "bkve-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Länge von (2 | 6 | 9)?",
+     "loesung": 11,
+     "erklaerung": "√(4 + 36 + 81) = 11."
+    },
+    {
+     "id": "bkve-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Kreuzprodukt (1 | 0 | 0) × (0 | 1 | 0)?",
+     "optionen": [
+      "(0 | 0 | 1)",
+      "(0 | 0 | −1)",
+      "(0 | 0 | 0)",
+      "(1 | 1 | 0)"
+     ],
+     "loesung": "(0 | 0 | 1)",
+     "erklaerung": "Der Ergebnisvektor steht senkrecht auf beiden."
+    },
+    {
+     "id": "bkve-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Kreuzprodukt (1 | 2 | 3) × (4 | 5 | 6)?",
+     "optionen": [
+      "(−3 | 6 | −3)",
+      "(3 | −6 | 3)",
+      "(0 | 0 | 0)",
+      "(5 | 7 | 9)"
+     ],
+     "loesung": "(−3 | 6 | −3)",
+     "erklaerung": "Der Ergebnisvektor steht senkrecht auf beiden."
+    },
+    {
+     "id": "bkve-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wann sind zwei Vektoren orthogonal?",
+     "optionen": [
+      "wenn ihr Skalarprodukt 0 ist",
+      "wenn sie gleich lang sind",
+      "wenn ihr Kreuzprodukt 0 ist",
+      "wenn sie parallel sind"
+     ],
+     "loesung": "wenn ihr Skalarprodukt 0 ist",
+     "erklaerung": "cos 90° = 0."
+    },
+    {
+     "id": "bkve-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Für welches t ist (t | 1 | 2) orthogonal zu (3 | −3 | 0)?",
+     "loesung": 1,
+     "erklaerung": "3t − 3 = 0 ⇒ t = 1."
+    },
+    {
+     "id": "bkve-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Parameterform einer Geraden durch A(1 | 0 | 2) und B(3 | 1 | 2)?",
+     "optionen": [
+      "x = (1 | 0 | 2) + t · (2 | 1 | 0)",
+      "x = (1 | 0 | 2) + t · (3 | 1 | 2)",
+      "x = (2 | 1 | 0) + t · (1 | 0 | 2)",
+      "x = t · (1 | 0 | 2)"
+     ],
+     "loesung": "x = (1 | 0 | 2) + t · (2 | 1 | 0)",
+     "erklaerung": "Stützvektor A, Richtung B − A."
+    },
+    {
+     "id": "bkve-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Vektor ist ein Normalenvektor der Ebene 2x − y + 3z = 7?",
+     "optionen": [
+      "(2 | −1 | 3)",
+      "(7 | 0 | 0)",
+      "(2 | 1 | 3)",
+      "(1 | 1 | 1)"
+     ],
+     "loesung": "(2 | −1 | 3)",
+     "erklaerung": "Koeffizienten der Koordinatenform."
+    },
+    {
+     "id": "bkve-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Abstand des Ursprungs von der Ebene x + 2y + 2z = 6?",
+     "loesung": 2,
+     "erklaerung": "|−6| : √9 = 2."
+    },
+    {
+     "id": "bkve-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Abstand der Punkte (1 | 1 | 1) und (4 | 5 | 1)?",
+     "loesung": 5,
+     "erklaerung": "√(9 + 16 + 0) = 5."
+    },
+    {
+     "id": "bkve-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Winkel zwischen (1 | 0 | 0) und (1 | 1 | 0) in Grad?",
+     "einheit": "°",
+     "loesung": 45,
+     "erklaerung": "cos α = 1/√2 ⇒ 45°."
+    },
+    {
+     "id": "bkve-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet lineare Unabhängigkeit dreier Vektoren im ℝ³?",
+     "optionen": [
+      "Keiner lässt sich als Linearkombination der anderen schreiben; sie spannen den Raum auf.",
+      "Sie sind alle gleich lang.",
+      "Sie stehen paarweise senkrecht.",
+      "Ihr Skalarprodukt ist 1."
+     ],
+     "loesung": "Keiner lässt sich als Linearkombination der anderen schreiben; sie spannen den Raum auf.",
+     "erklaerung": "Prüfung z. B. über die Determinante ≠ 0."
+    },
+    {
+     "id": "bkve-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Mittelpunkt von A(2 | 4 | 6) und B(0 | 0 | 2): Wie groß ist die z-Koordinate?",
+     "loesung": 4,
+     "erklaerung": "(6 + 2) : 2 = 4."
+    },
+    {
+     "id": "bkve-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie berechnet man den Flächeninhalt des von a und b aufgespannten Parallelogramms?",
+     "optionen": [
+      "|a × b|",
+      "a · b",
+      "|a| + |b|",
+      "|a| · |b|"
+     ],
+     "loesung": "|a × b|",
+     "erklaerung": "Betrag des Kreuzprodukts."
+    },
+    {
+     "id": "bkve-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Das Skalarprodukt zweier Vektoren ist wieder ein Vektor.",
+     "optionen": [
+      "Es ist eine Zahl.",
+      "Es ist eine Matrix.",
+      "Es ist immer 0."
+     ],
+     "begruendung": "Es ist eine Zahl.",
+     "loesung": false,
+     "erklaerung": "Das Kreuzprodukt liefert einen Vektor."
+    },
+    {
+     "id": "bkve-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Komponenten hat ein Vektor im ℝ³?",
+     "loesung": 3,
+     "erklaerung": "x, y, z."
+    }
+   ],
+   "leitidee": "Lineare Algebra und Analytische Geometrie"
+  },
+  {
+   "id": "bk-stochastik",
+   "titel": "Stochastik und Statistik",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bk-kompetenzen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bkst-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Möglichkeiten gibt es, 2 aus 6 auszuwählen (ohne Reihenfolge)?",
+     "loesung": 15,
+     "erklaerung": "(6 über 2) = 15."
+    },
+    {
+     "id": "bkst-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Anordnungen hat das Wort ABCDE?",
+     "loesung": 120,
+     "erklaerung": "5! = 120."
+    },
+    {
+     "id": "bkst-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele 4-stellige PINs aus den Ziffern 0–9 gibt es?",
+     "loesung": 10000,
+     "erklaerung": "10⁴."
+    },
+    {
+     "id": "bkst-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "P(Augensumme 7) bei zwei Würfeln? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.16666666666666666,
+     "erklaerung": "6 günstige von 36 Ergebnissen."
+    },
+    {
+     "id": "bkst-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "P(mindestens eine 6 bei drei Würfen)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.421,
+     "erklaerung": "1 − (5/6)³ ≈ 0,421."
+    },
+    {
+     "id": "bkst-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "P(A) = 0,4, P(B) = 0,5, A und B unabhängig. Wie groß ist P(A ∩ B)?",
+     "toleranz": 0.001,
+     "loesung": 0.2,
+     "erklaerung": "0,4 · 0,5."
+    },
+    {
+     "id": "bkst-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,1. Wie groß ist P(A ∪ B)?",
+     "toleranz": 0.001,
+     "loesung": 0.8,
+     "erklaerung": "P(A) + P(B) − P(A ∩ B)."
+    },
+    {
+     "id": "bkst-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "P(A ∩ B) = 0,12, P(B) = 0,3. Wie groß ist P(A | B)?",
+     "toleranz": 0.001,
+     "loesung": 0.4,
+     "erklaerung": "0,12 : 0,3."
+    },
+    {
+     "id": "bkst-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X nimmt 1, 2, 3 mit P 0,2; 0,5; 0,3 an. E(X)?",
+     "toleranz": 0.001,
+     "loesung": 2.1,
+     "erklaerung": "0,2 + 1 + 0,9 = 2,1."
+    },
+    {
+     "id": "bkst-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ~ B(20; 0,25). E(X)?",
+     "loesung": 5,
+     "erklaerung": "n · p."
+    },
+    {
+     "id": "bkst-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "X ~ B(100; 0,5). Standardabweichung?",
+     "loesung": 5,
+     "erklaerung": "√(100 · 0,25) = 5."
+    },
+    {
+     "id": "bkst-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Arithmetisches Mittel von 2, 4, 4, 4, 5, 5, 7, 9?",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "Summe 40 : 8."
+    },
+    {
+     "id": "bkst-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Median von 2, 4, 4, 4, 5, 5, 7, 9?",
+     "toleranz": 0.001,
+     "loesung": 4.5,
+     "erklaerung": "Mittlerer Wert der geordneten Liste."
+    },
+    {
+     "id": "bkst-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Arithmetisches Mittel von 1, 3, 3, 8, 10?",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "Summe 25 : 5."
+    },
+    {
+     "id": "bkst-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Median von 1, 3, 3, 8, 10?",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "Mittlerer Wert der geordneten Liste."
+    },
+    {
+     "id": "bkst-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Standardabweichung (Population) von 2, 4, 4, 4, 5, 5, 7, 9?",
+     "loesung": 2,
+     "erklaerung": "Mittel 5, Varianz (9+1+1+1+0+0+4+16)/8 = 4, also σ = 2."
+    },
+    {
+     "id": "bkst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was misst der Korrelationskoeffizient r?",
+     "optionen": [
+      "die Stärke eines linearen Zusammenhangs zweier Merkmale (−1 bis 1)",
+      "die Ursache eines Zusammenhangs",
+      "den Mittelwert",
+      "die Anzahl der Daten"
+     ],
+     "loesung": "die Stärke eines linearen Zusammenhangs zweier Merkmale (−1 bis 1)",
+     "erklaerung": "Korrelation ist keine Kausalität."
+    },
+    {
+     "id": "bkst-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine hohe Korrelation beweist, dass ein Merkmal das andere verursacht.",
+     "optionen": [
+      "Korrelation zeigt nur einen Zusammenhang, keine Ursache.",
+      "Korrelation ist immer kausal.",
+      "Korrelation gibt es nur bei Zufall."
+     ],
+     "begruendung": "Korrelation zeigt nur einen Zusammenhang, keine Ursache.",
+     "loesung": false,
+     "erklaerung": "Beispiel: Eisverkauf und Sonnenbrand hängen beide vom Wetter ab."
+    },
+    {
+     "id": "bkst-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Lageparameter ist robust gegen Ausreißer?",
+     "optionen": [
+      "der Median",
+      "das arithmetische Mittel",
+      "die Spannweite",
+      "die Varianz"
+     ],
+     "loesung": "der Median",
+     "erklaerung": "Ein extremer Wert verschiebt den Median kaum."
+    },
+    {
+     "id": "bkst-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "P(Kopf) beim fairen Münzwurf?",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Laplace: 1 von 2."
+    }
+   ],
+   "leitidee": "Stochastik"
+  }
+ ]
+}

@@ -33,6 +33,14 @@ braucht den Lumen-Code, spielt dieselben Aufgaben und schickt das Ergebnis als L
 den Vergleich. Es gibt keinen Server: alles steckt im Link. Hinweis fürs iPhone: Links aus Nachrichten öffnen in Safari,
 nicht in der App auf dem Home-Bildschirm.
 
+## Lernpakete und Länder-Profile (Lernstoff-Plan)
+
+Neuer Lernstoff kommt als Paket nach `content/packs/` (Format in `content/FORMAT.md`), Prüfungsregeln pro Bundesland
+stehen in `content/laender/`. Prüfen mit `node scripts/check-content.js`. Pakete erscheinen automatisch als Punkte auf
+der Karte im Bereich ihres Fachs. Selbsttest aller Paketaufgaben: `tools/selftest.html` (mit `?paket=…` für ein
+einzelnes Testpaket). Pakete erzeugen: `python tools/pack_abi_ma_analysis.py`, `pack_abi_de_literatur.py`, `pack_abi_en_skills.py`, `pack_gs_mathe.py`, `pack_studium_brueckenkurs.py`, `pack_studium_statistik.py`, `pack_studium_bwl.py`, `pack_studium_vwl.py`, `pack_studium_programmieren.py` usw. (Baukasten `tools/packkit.py`),
+Zahlen gegenrechnen: `python tools/verify_math.py`.
+
 ## Prüfungstrainer-Module
 
 Jedes Modul ist eine JSON-Datei in `data/modules/` und steht in `data/modules/index.json`. Ein neues Modul braucht
@@ -91,7 +99,7 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 
 ## Für Entwicklung
 
-- Neue Fassung online stellen (Git Bash, im Projektordner): `cp -r index.html manifest.webmanifest sw.js README.md css js data icons vendor upload/`,
+- Neue Fassung online stellen (Git Bash, im Projektordner): `cp -r index.html manifest.webmanifest sw.js README.md css js data content icons vendor upload/`,
   dann `cd upload && git add -A && git commit -m "Update" && git push`. Bei geänderten JS/CSS-Dateien in `sw.js` die
   Cache-Version hochzählen (`lumen-v4` …), damit alle Geräte sicher die neue Fassung bekommen.
 

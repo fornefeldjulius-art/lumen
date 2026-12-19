@@ -6,14 +6,20 @@ export function textCard(text, { open = true } = {}) {
   const card = h('div', 'text-card' + (open ? ' open' : ''));
   const head = h('button', 'text-head');
   const title = h('span', null, text.title);
-  const kind = h('span', 'muted small', (text.kind ? text.kind + ' · ' : '') + text.lines.length + ' Zeilen');
+  // Leere Zeilen trennen Strophen: Sie werden als Abstand gezeigt und nicht mitgezählt
+  const count = text.lines.filter(l => l !== '').length;
+  const verse = /gedicht|lyrik/i.test(text.kind || '');
+  const kind = h('span', 'muted small', (text.kind ? text.kind + ' · ' : '') + count + (verse ? ' Verse' : ' Zeilen'));
   const tog = h('span', 'text-tog', open ? 'Zuklappen' : 'Text zeigen');
   const left = h('span', 'stack-s'); left.style.gap = '2px'; left.append(title, kind);
   head.append(left, tog);
   const body = h('div', 'text-body');
-  text.lines.forEach((line, i) => {
+  let n = 0;
+  text.lines.forEach(line => {
+    if (line === '') { body.append(h('div', 'tl-gap')); return; }
+    n++;
     const row = h('div', 'tl');
-    row.append(h('span', 'tn', (i + 1) % 5 === 0 ? String(i + 1) : ''), h('span', 'tt', line));
+    row.append(h('span', 'tn', n % 5 === 0 ? String(n) : ''), h('span', 'tt', line));
     body.append(row);
   });
   if (text.source) body.append(h('p', 'text-src', text.source));
@@ -77,7 +83,8 @@ export function audioCard(audio) {
   card.append(h('h3', null, audio.title));
   const row = h('div', 'row');
   const play = h('button', 'btn primary', 'Anhören');
-  const info = h('span', 'muted small', 'In der Prüfung hörst du jeden Text zweimal.');
+  // Hinweis zur Prüfung nur, wenn er für den Hörtext belegt ist (ZP10-Hörtexte haben kein eigenes Feld, Paket-Hörtexte schon)
+  const info = h('span', 'muted small', audio.hint !== undefined ? audio.hint : (audio.fromPack ? 'Du kannst den Text beliebig oft abspielen.' : 'In der Prüfung hörst du jeden Text zweimal.'));
   row.append(play, info);
   card.append(row);
   let plays = 0, stop = null;

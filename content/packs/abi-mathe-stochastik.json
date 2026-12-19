@@ -1,0 +1,2177 @@
+{
+ "id": "abi-mathe-stochastik",
+ "titel": "Abitur Mathe: Stochastik",
+ "stufe": "abitur",
+ "fach": "mathe",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Mathematik (Leitidee Daten und Zufall)",
+ "knoten": [
+  {
+   "id": "st-kombinatorik",
+   "titel": "Zählen und Kombinatorik",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-wahrsch"
+   ],
+   "aufgaben": [
+    {
+     "id": "stko-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Auf wie viele Arten kann man 4 verschiedene Bücher nebeneinander ins Regal stellen?",
+     "loesung": 24,
+     "erklaerung": "4! = 24.",
+     "tags": [
+      "fakultaet"
+     ]
+    },
+    {
+     "id": "stko-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Auf wie viele Arten kann man 5 verschiedene Bücher nebeneinander ins Regal stellen?",
+     "loesung": 120,
+     "erklaerung": "5! = 120.",
+     "tags": [
+      "fakultaet"
+     ]
+    },
+    {
+     "id": "stko-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Auf wie viele Arten kann man 6 verschiedene Bücher nebeneinander ins Regal stellen?",
+     "loesung": 720,
+     "erklaerung": "6! = 720.",
+     "tags": [
+      "fakultaet"
+     ]
+    },
+    {
+     "id": "stko-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Möglichkeiten gibt es, 2 aus 5 Personen auszuwählen (ohne Reihenfolge)?",
+     "loesung": 10,
+     "erklaerung": "Binomialkoeffizient (5 über 2) = 10.",
+     "tags": [
+      "binomialkoeffizient"
+     ]
+    },
+    {
+     "id": "stko-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Möglichkeiten gibt es, 3 aus 6 Personen auszuwählen (ohne Reihenfolge)?",
+     "loesung": 20,
+     "erklaerung": "Binomialkoeffizient (6 über 3) = 20.",
+     "tags": [
+      "binomialkoeffizient"
+     ]
+    },
+    {
+     "id": "stko-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Möglichkeiten gibt es, 2 aus 10 Personen auszuwählen (ohne Reihenfolge)?",
+     "loesung": 45,
+     "erklaerung": "Binomialkoeffizient (10 über 2) = 45.",
+     "tags": [
+      "binomialkoeffizient"
+     ]
+    },
+    {
+     "id": "stko-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Möglichkeiten gibt es, 3 aus 8 Personen auszuwählen (ohne Reihenfolge)?",
+     "loesung": 56,
+     "erklaerung": "Binomialkoeffizient (8 über 3) = 56.",
+     "tags": [
+      "binomialkoeffizient"
+     ]
+    },
+    {
+     "id": "stko-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Möglichkeiten gibt es, 6 aus 49 Personen auszuwählen (ohne Reihenfolge)?",
+     "loesung": 13983816,
+     "erklaerung": "Binomialkoeffizient (49 über 6) = 13.983.816.",
+     "tags": [
+      "binomialkoeffizient"
+     ]
+    },
+    {
+     "id": "stko-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einem Lauf mit 5 Teilnehmern werden Gold, Silber und Bronze vergeben. Wie viele Siegerlisten sind möglich?",
+     "loesung": 60,
+     "erklaerung": "Mit Reihenfolge, ohne Wiederholung: 5 · 4 · 3 = 60."
+    },
+    {
+     "id": "stko-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einem Lauf mit 10 Teilnehmern werden Gold, Silber und Bronze vergeben. Wie viele Siegerlisten sind möglich?",
+     "loesung": 720,
+     "erklaerung": "Mit Reihenfolge, ohne Wiederholung: 10 · 9 · 8 = 720."
+    },
+    {
+     "id": "stko-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einem Lauf mit 8 Teilnehmern werden Gold, Silber und Bronze vergeben (hier nur Gold und Silber). Wie viele Siegerlisten sind möglich?",
+     "loesung": 56,
+     "erklaerung": "Mit Reihenfolge, ohne Wiederholung: 8 · 7 = 56."
+    },
+    {
+     "id": "stko-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Code besteht aus 4 Zeichen, jedes aus 10 Möglichkeiten. Wie viele Codes gibt es?",
+     "loesung": 10000,
+     "erklaerung": "Mit Reihenfolge und Wiederholung: 10^4 = 10.000."
+    },
+    {
+     "id": "stko-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Code besteht aus 8 Zeichen, jedes aus 2 Möglichkeiten. Wie viele Codes gibt es?",
+     "loesung": 256,
+     "erklaerung": "Mit Reihenfolge und Wiederholung: 2^8 = 256."
+    },
+    {
+     "id": "stko-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Code besteht aus 2 Zeichen, jedes aus 26 Möglichkeiten. Wie viele Codes gibt es?",
+     "loesung": 676,
+     "erklaerung": "Mit Reihenfolge und Wiederholung: 26^2 = 676."
+    },
+    {
+     "id": "stko-015",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jeder Situation die passende Formel zu.",
+     "loesung": [
+      [
+       "PIN mit 4 Ziffern",
+       "10⁴"
+      ],
+      [
+       "5 Personen in einer Reihe",
+       "5!"
+      ],
+      [
+       "3 aus 10 in ein Team",
+       "(10 über 3)"
+      ],
+      [
+       "Platz 1 bis 3 bei 10 Läufern",
+       "10 · 9 · 8"
+      ]
+     ],
+     "erklaerung": "Fragen: Kommt es auf die Reihenfolge an? Darf sich etwas wiederholen?"
+    },
+    {
+     "id": "stko-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welchen Wert hat (n über 0)?",
+     "optionen": [
+      "1",
+      "0",
+      "n",
+      "n!"
+     ],
+     "loesung": "1",
+     "erklaerung": "Es gibt genau eine Möglichkeit, nichts auszuwählen."
+    },
+    {
+     "id": "stko-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Gleichung stimmt?",
+     "optionen": [
+      "(10 über 3) = (10 über 7)",
+      "(10 über 3) = (10 über 4)",
+      "(10 über 3) = 10 · 3",
+      "(10 über 3) = 3!"
+     ],
+     "loesung": "(10 über 3) = (10 über 7)",
+     "erklaerung": "Drei auswählen ist dasselbe wie sieben weglassen: (n über k) = (n über n − k)."
+    },
+    {
+     "id": "stko-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Beim Lotto „6 aus 49“ kommt es auf die Reihenfolge der gezogenen Zahlen an.",
+     "optionen": [
+      "Gewonnen wird mit den richtigen Zahlen, egal in welcher Reihenfolge.",
+      "Die Reihenfolge entscheidet über den Gewinn.",
+      "Beim Lotto gibt es keine Reihenfolge."
+     ],
+     "begruendung": "Gewonnen wird mit den richtigen Zahlen, egal in welcher Reihenfolge.",
+     "loesung": false,
+     "erklaerung": "Darum rechnet man mit (49 über 6)."
+    },
+    {
+     "id": "stko-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele verschiedene Wörter (auch sinnlose) kann man aus den Buchstaben von OTTO bilden?",
+     "loesung": 6,
+     "erklaerung": "4! : (2! · 2!) = 24 : 4 = 6, weil O und T jeweils doppelt sind."
+    },
+    {
+     "id": "stko-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Möglichkeiten gibt es, aus 4 Hosen und 5 T-Shirts ein Outfit (eine Hose, ein T-Shirt) zu wählen?",
+     "loesung": 20,
+     "erklaerung": "Produktregel: 4 · 5 = 20."
+    }
+   ]
+  },
+  {
+   "id": "st-baumdiagramm",
+   "titel": "Baumdiagramme und Pfadregeln",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "st-kombinatorik"
+   ],
+   "aufgaben": [
+    {
+     "id": "stba-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 3 rote und 2 blaue Kugeln. Du ziehst zweimal mit Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.36,
+     "erklaerung": "Pfadregel: (3/5) · (3/5) = 9/25 ≈ 0,36.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 3 rote und 2 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.3,
+     "erklaerung": "(3/5) · (2/4) = 3/10 ≈ 0,3.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 3 rote und 2 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zwei verschiedene Farben)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.6,
+     "erklaerung": "Zwei Pfade: rot–blau und blau–rot, je (3/5) · (2/4). Summe: 3/5 ≈ 0,6.",
+     "tags": [
+      "summenregel"
+     ]
+    },
+    {
+     "id": "stba-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 4 rote und 6 blaue Kugeln. Du ziehst zweimal mit Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.16,
+     "erklaerung": "Pfadregel: (4/10) · (4/10) = 4/25 ≈ 0,16.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 4 rote und 6 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.133,
+     "erklaerung": "(4/10) · (3/9) = 2/15 ≈ 0,133.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 4 rote und 6 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zwei verschiedene Farben)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.533,
+     "erklaerung": "Zwei Pfade: rot–blau und blau–rot, je (4/10) · (6/9). Summe: 8/15 ≈ 0,533.",
+     "tags": [
+      "summenregel"
+     ]
+    },
+    {
+     "id": "stba-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 5 rote und 5 blaue Kugeln. Du ziehst zweimal mit Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.25,
+     "erklaerung": "Pfadregel: (5/10) · (5/10) = 1/4 ≈ 0,25.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 5 rote und 5 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.222,
+     "erklaerung": "(5/10) · (4/9) = 2/9 ≈ 0,222.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 5 rote und 5 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zwei verschiedene Farben)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.556,
+     "erklaerung": "Zwei Pfade: rot–blau und blau–rot, je (5/10) · (5/9). Summe: 5/9 ≈ 0,556.",
+     "tags": [
+      "summenregel"
+     ]
+    },
+    {
+     "id": "stba-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 2 rote und 8 blaue Kugeln. Du ziehst zweimal mit Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.04,
+     "erklaerung": "Pfadregel: (2/10) · (2/10) = 1/25 ≈ 0,04.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 2 rote und 8 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zweimal rot)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.022,
+     "erklaerung": "(2/10) · (1/9) = 1/45 ≈ 0,022.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "stba-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einer Urne sind 2 rote und 8 blaue Kugeln. Du ziehst zweimal ohne Zurücklegen. Wie groß ist P(zwei verschiedene Farben)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.356,
+     "erklaerung": "Zwei Pfade: rot–blau und blau–rot, je (2/10) · (8/9). Summe: 16/45 ≈ 0,356.",
+     "tags": [
+      "summenregel"
+     ]
+    },
+    {
+     "id": "stba-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Münze wird dreimal geworfen. Wie groß ist P(dreimal Kopf)?",
+     "toleranz": 0.001,
+     "loesung": 0.125,
+     "erklaerung": "(1/2)³ = 1/8 = 0,125."
+    },
+    {
+     "id": "stba-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel wird zweimal geworfen. Wie groß ist P(mindestens eine Sechs)? (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.306,
+     "erklaerung": "Gegenereignis „keine Sechs“: 1 − (5/6)² = 11/36 ≈ 0,306."
+    },
+    {
+     "id": "stba-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was besagt die Pfadmultiplikationsregel?",
+     "optionen": [
+      "Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten entlang des Pfades.",
+      "Man addiert alle Wahrscheinlichkeiten eines Pfades.",
+      "Alle Pfade sind gleich wahrscheinlich.",
+      "Man multipliziert die Wahrscheinlichkeiten aller Pfade."
+     ],
+     "loesung": "Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten entlang des Pfades.",
+     "erklaerung": "Die Summenregel addiert dann die Wahrscheinlichkeiten mehrerer Pfade."
+    },
+    {
+     "id": "stba-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei jedem Knoten eines Baumdiagramms ergeben die Wahrscheinlichkeiten der abgehenden Äste zusammen 1.",
+     "optionen": [
+      "Von einem Knoten aus tritt sicher genau eines der Ergebnisse ein.",
+      "Weil alle Äste gleich wahrscheinlich sind.",
+      "Das gilt nur bei Münzwürfen."
+     ],
+     "begruendung": "Von einem Knoten aus tritt sicher genau eines der Ergebnisse ein.",
+     "loesung": true,
+     "erklaerung": "Daran kannst du fehlende Astwahrscheinlichkeiten berechnen."
+    },
+    {
+     "id": "stba-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wann ändert sich die Wahrscheinlichkeit auf der zweiten Stufe?",
+     "optionen": [
+      "beim Ziehen ohne Zurücklegen",
+      "beim Ziehen mit Zurücklegen",
+      "beim Münzwurf",
+      "nie"
+     ],
+     "loesung": "beim Ziehen ohne Zurücklegen",
+     "erklaerung": "Ohne Zurücklegen fehlt eine Kugel in der Urne."
+    },
+    {
+     "id": "stba-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "P(A) = 0,3. Wie groß ist P(nicht A)?",
+     "toleranz": 0.001,
+     "loesung": 0.7,
+     "erklaerung": "Gegenereignis: 1 − 0,3 = 0,7."
+    },
+    {
+     "id": "stba-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Glücksrad hat die Felder Rot (P = 0,5), Blau (P = 0,3) und Grün (P = 0,2). Es wird zweimal gedreht. Wie groß ist P(zweimal Blau)?",
+     "toleranz": 0.001,
+     "loesung": 0.09,
+     "erklaerung": "0,3 · 0,3 = 0,09."
+    },
+    {
+     "id": "stba-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Glücksrad hat die Felder Rot (P = 0,5), Blau (P = 0,3) und Grün (P = 0,2). Es wird zweimal gedreht. Wie groß ist P(beide gleich)?",
+     "toleranz": 0.001,
+     "loesung": 0.38,
+     "erklaerung": "0,5² + 0,3² + 0,2² = 0,25 + 0,09 + 0,04 = 0,38."
+    }
+   ]
+  },
+  {
+   "id": "st-bedingt",
+   "titel": "Bedingte Wahrscheinlichkeit und Vierfeldertafel",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "st-baumdiagramm"
+   ],
+   "aufgaben": [
+    {
+     "id": "stbe-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,4, P_A(B) = 0,75 und P_nicht A(B) = 0,2. Berechne P(B). (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.42,
+     "erklaerung": "Totale Wahrscheinlichkeit: 0,4 · 0,75 + 0,6 · 0,2 = 0,42.",
+     "tags": [
+      "totale-wahrscheinlichkeit"
+     ]
+    },
+    {
+     "id": "stbe-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,4, P_A(B) = 0,75 und P_nicht A(B) = 0,2. Berechne P_B(A). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.714,
+     "erklaerung": "Satz von Bayes: P(A ∩ B) : P(B) = 0,3 : 0,42 ≈ 0,714.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "stbe-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,1, P_A(B) = 0,9 und P_nicht A(B) = 0,05. Berechne P(B). (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.135,
+     "erklaerung": "Totale Wahrscheinlichkeit: 0,1 · 0,9 + 0,9 · 0,05 = 0,135.",
+     "tags": [
+      "totale-wahrscheinlichkeit"
+     ]
+    },
+    {
+     "id": "stbe-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,1, P_A(B) = 0,9 und P_nicht A(B) = 0,05. Berechne P_B(A). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.667,
+     "erklaerung": "Satz von Bayes: P(A ∩ B) : P(B) = 0,09 : 0,135 ≈ 0,667.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "stbe-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,02, P_A(B) = 0,95 und P_nicht A(B) = 0,1. Berechne P(B). (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.117,
+     "erklaerung": "Totale Wahrscheinlichkeit: 0,02 · 0,95 + 0,98 · 0,1 = 0,117.",
+     "tags": [
+      "totale-wahrscheinlichkeit"
+     ]
+    },
+    {
+     "id": "stbe-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,02, P_A(B) = 0,95 und P_nicht A(B) = 0,1. Berechne P_B(A). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.162,
+     "erklaerung": "Satz von Bayes: P(A ∩ B) : P(B) = 0,019 : 0,117 ≈ 0,162.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "stbe-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,6, P_A(B) = 0,5 und P_nicht A(B) = 0,25. Berechne P(B). (auf drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.4,
+     "erklaerung": "Totale Wahrscheinlichkeit: 0,6 · 0,5 + 0,4 · 0,25 = 0,4.",
+     "tags": [
+      "totale-wahrscheinlichkeit"
+     ]
+    },
+    {
+     "id": "stbe-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,6, P_A(B) = 0,5 und P_nicht A(B) = 0,25. Berechne P_B(A). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.75,
+     "erklaerung": "Satz von Bayes: P(A ∩ B) : P(B) = 0,3 : 0,4 ≈ 0,75.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "stbe-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Vierfeldertafel: P(A ∩ B) = 0,2 und P(A) = 0,5. Berechne P_A(B).",
+     "toleranz": 0.001,
+     "loesung": 0.4,
+     "erklaerung": "P_A(B) = P(A ∩ B) : P(A) = 0,2 : 0,5 = 0,4."
+    },
+    {
+     "id": "stbe-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Vierfeldertafel: P(A) = 0,6, P(B) = 0,5, P(A ∩ B) = 0,3. Wie groß ist P(nicht A ∩ nicht B)?",
+     "toleranz": 0.001,
+     "loesung": 0.2,
+     "erklaerung": "P(A ∪ B) = 0,6 + 0,5 − 0,3 = 0,8. Also P(nicht A ∩ nicht B) = 1 − 0,8 = 0,2."
+    },
+    {
+     "id": "stbe-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Klasse sind 60 % Mädchen. 50 % der Mädchen und 25 % der Jungen spielen ein Instrument. Wie viel Prozent der Klasse spielen ein Instrument?",
+     "einheit": "%",
+     "loesung": 40,
+     "erklaerung": "0,6 · 0,5 + 0,4 · 0,25 = 0,3 + 0,1 = 0,4 = 40 %."
+    },
+    {
+     "id": "stbe-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wann sind A und B stochastisch unabhängig?",
+     "optionen": [
+      "wenn P(A ∩ B) = P(A) · P(B)",
+      "wenn P(A ∩ B) = 0",
+      "wenn P(A) + P(B) = 1",
+      "wenn P(A) = P(B)"
+     ],
+     "loesung": "wenn P(A ∩ B) = P(A) · P(B)",
+     "erklaerung": "Gleichwertig: P_A(B) = P(B). Das Eintreten von A ändert nichts an B."
+    },
+    {
+     "id": "stbe-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "P_A(B) und P_B(A) sind immer gleich.",
+     "optionen": [
+      "Sie haben dieselbe Schnittmenge, aber verschiedene Bezugsgrößen P(A) und P(B).",
+      "Weil A und B vertauschbar sind.",
+      "Weil bedingte Wahrscheinlichkeiten immer 0,5 sind."
+     ],
+     "begruendung": "Sie haben dieselbe Schnittmenge, aber verschiedene Bezugsgrößen P(A) und P(B).",
+     "loesung": false,
+     "erklaerung": "Typischer Fehler bei medizinischen Tests: P(krank | positiv) ist oft viel kleiner als P(positiv | krank)."
+    },
+    {
+     "id": "stbe-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "P(A) = 0,5, P(B) = 0,4 und P(A ∩ B) = 0,2: A und B sind unabhängig.",
+     "optionen": [
+      "0,5 · 0,4 = 0,2 = P(A ∩ B)",
+      "0,5 + 0,4 ist kleiner als 1.",
+      "P(A) ist größer als P(B)."
+     ],
+     "begruendung": "0,5 · 0,4 = 0,2 = P(A ∩ B)",
+     "loesung": true,
+     "erklaerung": "Die Produktregel ist genau erfüllt."
+    },
+    {
+     "id": "stbe-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Test erkennt eine seltene Krankheit (0,1 %) fast immer. Warum ist ein positiver Test trotzdem oft ein Fehlalarm?",
+     "optionen": [
+      "Weil es viel mehr Gesunde gibt, von denen einige falsch positiv getestet werden.",
+      "Weil der Test schlecht ist.",
+      "Weil Kranke nie erkannt werden.",
+      "Weil bedingte Wahrscheinlichkeiten immer klein sind."
+     ],
+     "loesung": "Weil es viel mehr Gesunde gibt, von denen einige falsch positiv getestet werden.",
+     "erklaerung": "Die vielen Gesunden erzeugen absolut mehr falsch positive als richtig positive Ergebnisse."
+    },
+    {
+     "id": "stbe-016",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Schreibweisen ihrer Bedeutung zu.",
+     "loesung": [
+      [
+       "P(A ∩ B)",
+       "A und B treten ein"
+      ],
+      [
+       "P(A ∪ B)",
+       "A oder B (oder beide)"
+      ],
+      [
+       "P_A(B)",
+       "B, wenn A schon eingetreten ist"
+      ],
+      [
+       "P(nicht A)",
+       "A tritt nicht ein"
+      ]
+     ],
+     "erklaerung": "In Vierfeldertafeln stehen in den inneren Feldern die Schnittwahrscheinlichkeiten."
+    },
+    {
+     "id": "stbe-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Vierfeldertafel ist P(A ∩ B) = 0,12 und P(A ∩ nicht B) = 0,28. Wie groß ist P(A)?",
+     "toleranz": 0.001,
+     "loesung": 0.4,
+     "erklaerung": "Zeilensumme: 0,12 + 0,28 = 0,4."
+    },
+    {
+     "id": "stbe-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "30 % der Schüler fahren Bus. Von ihnen kommen 10 % zu spät, von den anderen 5 %. Wie groß ist P(zu spät) in Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 6.5,
+     "erklaerung": "0,3 · 0,1 + 0,7 · 0,05 = 0,03 + 0,035 = 0,065 = 6,5 %."
+    },
+    {
+     "id": "stbe-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "P(A) = 0,25 und P_A(B) = 0,8. Wie groß ist P(A ∩ B)?",
+     "toleranz": 0.001,
+     "loesung": 0.2,
+     "erklaerung": "P(A ∩ B) = P(A) · P_A(B) = 0,25 · 0,8 = 0,2."
+    },
+    {
+     "id": "stbe-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einem Baumdiagramm steht auf dem zweiten Ast die Wahrscheinlichkeit 0,9. Was bedeutet sie?",
+     "optionen": [
+      "eine bedingte Wahrscheinlichkeit, unter der Bedingung des ersten Astes",
+      "P(A ∩ B)",
+      "die Wahrscheinlichkeit des ganzen Pfades",
+      "P(B) insgesamt"
+     ],
+     "loesung": "eine bedingte Wahrscheinlichkeit, unter der Bedingung des ersten Astes",
+     "erklaerung": "Ab der zweiten Stufe stehen auf den Ästen bedingte Wahrscheinlichkeiten."
+    }
+   ]
+  },
+  {
+   "id": "st-zufallsgroessen",
+   "titel": "Zufallsgrößen und Erwartungswert",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "st-baumdiagramm"
+   ],
+   "aufgaben": [
+    {
+     "id": "stzg-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = 0) = 0,25, P(X = 1) = 0,5, P(X = 2) = 0,25. Berechne E(X).",
+     "toleranz": 0.001,
+     "loesung": 1,
+     "erklaerung": "E(X) = 0 · 0,25 + 1 · 0,5 + 2 · 0,25 = 1.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stzg-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = 0) = 0,25, P(X = 1) = 0,5, P(X = 2) = 0,25. Berechne die Varianz V(X). (auf zwei Nachkommastellen)",
+     "toleranz": 0.01,
+     "loesung": 0.5,
+     "erklaerung": "E(X) = 1. V(X) = Summe von (x − E(X))² · P(X = x) ≈ 0,5.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "stzg-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = 1) = 0,1, P(X = 2) = 0,2, P(X = 3) = 0,3, P(X = 4) = 0,4. Berechne E(X).",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "E(X) = 1 · 0,1 + 2 · 0,2 + 3 · 0,3 + 4 · 0,4 = 3.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stzg-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = −2) = 0,5, P(X = 0) = 0,3, P(X = 5) = 0,2. Berechne E(X).",
+     "toleranz": 0.001,
+     "loesung": 0,
+     "erklaerung": "E(X) = −2 · 0,5 + 0 · 0,3 + 5 · 0,2 = 0.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stzg-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = −2) = 0,5, P(X = 0) = 0,3, P(X = 5) = 0,2. Berechne die Varianz V(X). (auf zwei Nachkommastellen)",
+     "toleranz": 0.01,
+     "loesung": 7,
+     "erklaerung": "E(X) = 0. V(X) = Summe von (x − E(X))² · P(X = x) ≈ 7.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "stzg-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = 0) = 0,7, P(X = 10) = 0,25, P(X = 100) = 0,05. Berechne E(X).",
+     "toleranz": 0.001,
+     "loesung": 7.5,
+     "erklaerung": "E(X) = 0 · 0,7 + 10 · 0,25 + 100 · 0,05 = 7,5.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stzg-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = 1) = 0,6, P(X = 3) = 0,4. Berechne E(X).",
+     "toleranz": 0.001,
+     "loesung": 1.8,
+     "erklaerung": "E(X) = 1 · 0,6 + 3 · 0,4 = 1,8.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stzg-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Zufallsgröße X hat die Verteilung P(X = 1) = 0,6, P(X = 3) = 0,4. Berechne die Varianz V(X). (auf zwei Nachkommastellen)",
+     "toleranz": 0.01,
+     "loesung": 0.96,
+     "erklaerung": "E(X) = 1,8. V(X) = Summe von (x − E(X))² · P(X = x) ≈ 0,96.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "stzg-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein fairer Würfel wird geworfen. Welchen Erwartungswert hat die Augenzahl?",
+     "toleranz": 0.001,
+     "loesung": 3.5,
+     "erklaerung": "(1 + 2 + 3 + 4 + 5 + 6) : 6 = 21 : 6 = 3,5."
+    },
+    {
+     "id": "stzg-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einem Spiel gewinnt man mit Wahrscheinlichkeit 0,2 genau 10 €, sonst nichts. Wie hoch muss der Einsatz sein, damit das Spiel fair ist?",
+     "einheit": "€",
+     "loesung": 2,
+     "erklaerung": "Erwarteter Gewinn: 0,2 · 10 € = 2 €. Fair ist ein Einsatz von 2 €."
+    },
+    {
+     "id": "stzg-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Glücksrad: Mit P = 0,1 gibt es 20 €, mit P = 0,3 gibt es 5 €, sonst nichts. Der Einsatz ist 4 €. Welchen Gewinn erwartest du pro Spiel (negativ = Verlust)?",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": -0.5,
+     "erklaerung": "0,1 · 20 + 0,3 · 5 − 4 = 2 + 1,5 − 4 = −0,5 €."
+    },
+    {
+     "id": "stzg-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet E(X) = 0 bei einem Glücksspiel (X = Gewinn minus Einsatz)?",
+     "optionen": [
+      "Das Spiel ist fair.",
+      "Man gewinnt nie.",
+      "Man verliert immer.",
+      "Das Spiel ist verboten."
+     ],
+     "loesung": "Das Spiel ist fair.",
+     "erklaerung": "Auf lange Sicht gleichen sich Gewinne und Verluste aus."
+    },
+    {
+     "id": "stzg-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Erwartungswert muss ein Wert sein, den X tatsächlich annehmen kann.",
+     "optionen": [
+      "Beim Würfel ist E(X) = 3,5, die Augenzahl 3,5 gibt es aber nicht.",
+      "E(X) ist immer der häufigste Wert.",
+      "E(X) ist immer eine ganze Zahl."
+     ],
+     "begruendung": "Beim Würfel ist E(X) = 3,5, die Augenzahl 3,5 gibt es aber nicht.",
+     "loesung": false,
+     "erklaerung": "E(X) ist ein Mittelwert auf lange Sicht."
+    },
+    {
+     "id": "stzg-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was beschreibt die Standardabweichung σ?",
+     "optionen": [
+      "wie stark die Werte im Mittel um den Erwartungswert streuen",
+      "den häufigsten Wert",
+      "die Summe aller Wahrscheinlichkeiten",
+      "den größten Wert"
+     ],
+     "loesung": "wie stark die Werte im Mittel um den Erwartungswert streuen",
+     "erklaerung": "σ = √V(X)."
+    },
+    {
+     "id": "stzg-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Varianz einer Zufallsgröße ist 16. Wie groß ist die Standardabweichung?",
+     "loesung": 4,
+     "erklaerung": "σ = √16 = 4."
+    },
+    {
+     "id": "stzg-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "P(X = 0) = 0,3, P(X = 1) = 0,5 und P(X = 2) = a. Bestimme a.",
+     "toleranz": 0.001,
+     "loesung": 0.2,
+     "erklaerung": "Alle Wahrscheinlichkeiten ergeben zusammen 1: a = 1 − 0,3 − 0,5 = 0,2."
+    },
+    {
+     "id": "stzg-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Münzen werden geworfen, X ist die Anzahl Kopf. Wie groß ist E(X)?",
+     "loesung": 1,
+     "erklaerung": "P(X = 0) = 0,25, P(X = 1) = 0,5, P(X = 2) = 0,25. E(X) = 0,5 + 0,5 = 1."
+    },
+    {
+     "id": "stzg-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "E(X) = 4. Wie groß ist E(3X + 2)?",
+     "loesung": 14,
+     "erklaerung": "Der Erwartungswert ist linear: 3 · 4 + 2 = 14."
+    },
+    {
+     "id": "stzg-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "V(X) = 4. Wie groß ist V(3X + 2)?",
+     "loesung": 36,
+     "erklaerung": "V(aX + b) = a² · V(X) = 9 · 4 = 36. Die Verschiebung um 2 ändert die Streuung nicht."
+    },
+    {
+     "id": "stzg-020",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Begriffe zu.",
+     "loesung": [
+      [
+       "Erwartungswert",
+       "Mittelwert auf lange Sicht"
+      ],
+      [
+       "Varianz",
+       "mittlere quadratische Abweichung"
+      ],
+      [
+       "Standardabweichung",
+       "Wurzel aus der Varianz"
+      ],
+      [
+       "Wahrscheinlichkeitsverteilung",
+       "Tabelle aller Werte mit Wahrscheinlichkeiten"
+      ]
+     ],
+     "erklaerung": "Diese Begriffe gehören zu jeder Zufallsgröße."
+    }
+   ]
+  },
+  {
+   "id": "st-binomial",
+   "titel": "Binomialverteilung",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "st-zufallsgroessen",
+    "st-kombinatorik"
+   ],
+   "aufgaben": [
+    {
+     "id": "stbi-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 4 und p = 0,5. Berechne P(X = 2). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.375,
+     "erklaerung": "P(X = 2) = (4 über 2) · 0,5^2 · 0,5^2 = 6 · … ≈ 0,375.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 5 und p = 0,5. Berechne P(X = 1). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.156,
+     "erklaerung": "P(X = 1) = (5 über 1) · 0,5^1 · 0,5^4 = 5 · … ≈ 0,156.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 10 und p = 0,2. Berechne P(X = 3). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.201,
+     "erklaerung": "P(X = 3) = (10 über 3) · 0,2^3 · 0,8^7 = 120 · … ≈ 0,201.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 6 und p = 0,5. Berechne P(X = 6). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.016,
+     "erklaerung": "P(X = 6) = (6 über 6) · 0,5^6 · 0,5^0 = 1 · … ≈ 0,016.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 8 und p = 0,25. Berechne P(X = 2). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.311,
+     "erklaerung": "P(X = 2) = (8 über 2) · 0,25^2 · 0,75^6 = 28 · … ≈ 0,311.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 20 und p = 0,1. Berechne P(X = 4). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.09,
+     "erklaerung": "P(X = 4) = (20 über 4) · 0,1^4 · 0,9^16 = 4845 · … ≈ 0,09.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 12 und p = 0,5. Berechne P(X = 6). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.226,
+     "erklaerung": "P(X = 6) = (12 über 6) · 0,5^6 · 0,5^6 = 924 · … ≈ 0,226.",
+     "tags": [
+      "bernoulli-formel"
+     ]
+    },
+    {
+     "id": "stbi-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 100 und p = 0,3. Berechne den Erwartungswert.",
+     "toleranz": 0.001,
+     "loesung": 30,
+     "erklaerung": "E(X) = n · p = 100 · 0,3 = 30.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stbi-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 50 und p = 0,5. Berechne den Erwartungswert.",
+     "toleranz": 0.001,
+     "loesung": 25,
+     "erklaerung": "E(X) = n · p = 50 · 0,5 = 25.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stbi-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 200 und p = 0,1. Berechne den Erwartungswert.",
+     "toleranz": 0.001,
+     "loesung": 20,
+     "erklaerung": "E(X) = n · p = 200 · 0,1 = 20.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stbi-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 25 und p = 0,2. Berechne den Erwartungswert.",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "E(X) = n · p = 25 · 0,2 = 5.",
+     "tags": [
+      "erwartungswert"
+     ]
+    },
+    {
+     "id": "stbi-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 100 und p = 0,5. Berechne die Standardabweichung σ.",
+     "loesung": 5,
+     "erklaerung": "σ = √(n · p · (1 − p)) = √(100 · 0,5 · 0,5) = √25 = 5.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "stbi-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 400 und p = 0,5. Berechne die Standardabweichung σ.",
+     "loesung": 10,
+     "erklaerung": "σ = √(n · p · (1 − p)) = √(400 · 0,5 · 0,5) = √100 = 10.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "stbi-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 100 und p = 0,2. Berechne die Standardabweichung σ.",
+     "loesung": 4,
+     "erklaerung": "σ = √(n · p · (1 − p)) = √(100 · 0,2 · 0,8) = √16 = 4.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "stbi-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Bedingung gehört zu einer Bernoulli-Kette?",
+     "optionen": [
+      "Die Trefferwahrscheinlichkeit ist bei jeder Stufe gleich.",
+      "Es gibt drei mögliche Ergebnisse pro Stufe.",
+      "Die Stufen hängen voneinander ab.",
+      "Die Anzahl der Stufen ist zufällig."
+     ],
+     "loesung": "Die Trefferwahrscheinlichkeit ist bei jeder Stufe gleich.",
+     "erklaerung": "Bernoulli-Kette: n unabhängige Stufen mit je zwei Ergebnissen und konstantem p."
+    },
+    {
+     "id": "stbi-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ziehen ohne Zurücklegen aus einer kleinen Urne kann man mit der Binomialverteilung beschreiben.",
+     "optionen": [
+      "Ohne Zurücklegen ändert sich p von Zug zu Zug.",
+      "Weil es immer zwei Farben gibt.",
+      "Die Binomialverteilung gilt für alle Urnen."
+     ],
+     "begruendung": "Ohne Zurücklegen ändert sich p von Zug zu Zug.",
+     "loesung": false,
+     "erklaerung": "Nur bei sehr großen Gesamtmengen ist das näherungsweise erlaubt."
+    },
+    {
+     "id": "stbi-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt bei einer Binomialverteilung mit n = 20 und p = 0,3 der größte Balken?",
+     "optionen": [
+      "bei k = 6",
+      "bei k = 3",
+      "bei k = 10",
+      "bei k = 0"
+     ],
+     "loesung": "bei k = 6",
+     "erklaerung": "Der größte Balken liegt beim Erwartungswert n · p = 6 oder direkt daneben."
+    },
+    {
+     "id": "stbi-018",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne zu: Wie verändert sich das Histogramm einer Binomialverteilung?",
+     "loesung": [
+      [
+       "n größer",
+       "breiter und flacher"
+      ],
+      [
+       "p = 0,5",
+       "symmetrisch"
+      ],
+      [
+       "p klein",
+       "linksschief (Gipfel links)"
+      ],
+      [
+       "p groß",
+       "rechtsschief (Gipfel rechts)"
+      ]
+     ],
+     "erklaerung": "Der Gipfel liegt immer bei n · p."
+    },
+    {
+     "id": "stbi-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 3 und p = 0,5. Berechne P(X = 3).",
+     "toleranz": 0.001,
+     "loesung": 0.125,
+     "erklaerung": "0,5³ = 0,125."
+    },
+    {
+     "id": "stbi-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 4 und p = 0,5. Berechne P(X = 0).",
+     "toleranz": 0.0005,
+     "loesung": 0.0625,
+     "erklaerung": "0,5⁴ = 1/16 = 0,0625."
+    }
+   ]
+  },
+  {
+   "id": "st-binomial-kumuliert",
+   "titel": "Kumulierte Wahrscheinlichkeiten und Mindestanzahl",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "st-binomial"
+   ],
+   "aufgaben": [
+    {
+     "id": "stbk-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 10 und p = 0,5. Berechne P(X ≤ 3). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.172,
+     "erklaerung": "Summe P(X = 0) + … + P(X = 3) ≈ 0,172 (Taschenrechner: binomcdf).",
+     "tags": [
+      "hoechstens"
+     ]
+    },
+    {
+     "id": "stbk-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 20 und p = 0,3. Berechne P(X ≤ 5). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.416,
+     "erklaerung": "Summe P(X = 0) + … + P(X = 5) ≈ 0,416 (Taschenrechner: binomcdf).",
+     "tags": [
+      "hoechstens"
+     ]
+    },
+    {
+     "id": "stbk-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 50 und p = 0,2. Berechne P(X ≤ 10). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.584,
+     "erklaerung": "Summe P(X = 0) + … + P(X = 10) ≈ 0,584 (Taschenrechner: binomcdf).",
+     "tags": [
+      "hoechstens"
+     ]
+    },
+    {
+     "id": "stbk-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 15 und p = 0,1. Berechne P(X ≤ 2). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.816,
+     "erklaerung": "Summe P(X = 0) + … + P(X = 2) ≈ 0,816 (Taschenrechner: binomcdf).",
+     "tags": [
+      "hoechstens"
+     ]
+    },
+    {
+     "id": "stbk-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 10 und p = 0,5. Berechne P(X ≥ 7). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.172,
+     "erklaerung": "P(X ≥ 7) = 1 − P(X ≤ 6) ≈ 0,172.",
+     "tags": [
+      "mindestens"
+     ]
+    },
+    {
+     "id": "stbk-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 20 und p = 0,3. Berechne P(X ≥ 8). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.228,
+     "erklaerung": "P(X ≥ 8) = 1 − P(X ≤ 7) ≈ 0,228.",
+     "tags": [
+      "mindestens"
+     ]
+    },
+    {
+     "id": "stbk-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 30 und p = 0,05. Berechne P(X ≥ 3). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.188,
+     "erklaerung": "P(X ≥ 3) = 1 − P(X ≤ 2) ≈ 0,188.",
+     "tags": [
+      "mindestens"
+     ]
+    },
+    {
+     "id": "stbk-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die Trefferwahrscheinlichkeit ist 0,1. Wie oft musst du mindestens versuchen, damit du mit mindestens 90 % Wahrscheinlichkeit wenigstens einen Treffer hast?",
+     "loesung": 22,
+     "erklaerung": "1 − 0,9ⁿ ≥ 0,9, also 0,9ⁿ ≤ 0,1. n ≥ ln(0,1) : ln(0,9) ≈ 21,85, also n = 22.",
+     "tags": [
+      "dreimal-mindestens"
+     ]
+    },
+    {
+     "id": "stbk-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die Trefferwahrscheinlichkeit ist 0,2. Wie oft musst du mindestens versuchen, damit du mit mindestens 95 % Wahrscheinlichkeit wenigstens einen Treffer hast?",
+     "loesung": 14,
+     "erklaerung": "1 − 0,8ⁿ ≥ 0,95, also 0,8ⁿ ≤ 0,05. n ≥ ln(0,05) : ln(0,8) ≈ 13,43, also n = 14.",
+     "tags": [
+      "dreimal-mindestens"
+     ]
+    },
+    {
+     "id": "stbk-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die Trefferwahrscheinlichkeit ist 0,05. Wie oft musst du mindestens versuchen, damit du mit mindestens 90 % Wahrscheinlichkeit wenigstens einen Treffer hast?",
+     "loesung": 45,
+     "erklaerung": "1 − 0,95ⁿ ≥ 0,9, also 0,95ⁿ ≤ 0,1. n ≥ ln(0,1) : ln(0,95) ≈ 44,89, also n = 45.",
+     "tags": [
+      "dreimal-mindestens"
+     ]
+    },
+    {
+     "id": "stbk-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die Trefferwahrscheinlichkeit ist 0,5. Wie oft musst du mindestens versuchen, damit du mit mindestens 99 % Wahrscheinlichkeit wenigstens einen Treffer hast?",
+     "loesung": 7,
+     "erklaerung": "1 − 0,5ⁿ ≥ 0,99, also 0,5ⁿ ≤ 0,01. n ≥ ln(0,01) : ln(0,5) ≈ 6,64, also n = 7.",
+     "tags": [
+      "dreimal-mindestens"
+     ]
+    },
+    {
+     "id": "stbk-012",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Übersetze die Formulierungen.",
+     "loesung": [
+      [
+       "höchstens 4",
+       "P(X ≤ 4)"
+      ],
+      [
+       "mindestens 4",
+       "1 − P(X ≤ 3)"
+      ],
+      [
+       "weniger als 4",
+       "P(X ≤ 3)"
+      ],
+      [
+       "mehr als 4",
+       "1 − P(X ≤ 4)"
+      ]
+     ],
+     "erklaerung": "Achtung bei „weniger als“ und „mehr als“: Die Grenze gehört nicht dazu."
+    },
+    {
+     "id": "stbk-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Übersetze die Formulierungen.",
+     "loesung": [
+      [
+       "genau 4",
+       "P(X = 4)"
+      ],
+      [
+       "zwischen 3 und 6 (einschließlich)",
+       "P(X ≤ 6) − P(X ≤ 2)"
+      ],
+      [
+       "mindestens einer",
+       "1 − P(X = 0)"
+      ],
+      [
+       "keiner",
+       "P(X = 0)"
+      ]
+     ],
+     "erklaerung": "Intervalle bildest du als Differenz zweier kumulierter Wahrscheinlichkeiten."
+    },
+    {
+     "id": "stbk-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie berechnest du P(X ≥ 1) am schnellsten?",
+     "optionen": [
+      "1 − P(X = 0)",
+      "P(X = 1)",
+      "P(X ≤ 1)",
+      "n · p"
+     ],
+     "loesung": "1 − P(X = 0)",
+     "erklaerung": "Das Gegenereignis von „mindestens ein Treffer“ ist „kein Treffer“."
+    },
+    {
+     "id": "stbk-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "P(X > 5) = 1 − P(X ≤ *4*)",
+     "loesung": "5",
+     "erklaerung": "„Mehr als 5“ heißt 6 oder mehr. Das Gegenereignis ist „höchstens 5“."
+    },
+    {
+     "id": "stbk-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 3 und p = 0,5. Berechne P(X ≥ 1).",
+     "toleranz": 0.001,
+     "loesung": 0.875,
+     "erklaerung": "1 − 0,5³ = 1 − 0,125 = 0,875."
+    },
+    {
+     "id": "stbk-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist binomialverteilt mit n = 2 und p = 0,1. Berechne P(X ≤ 1).",
+     "toleranz": 0.001,
+     "loesung": 0.99,
+     "erklaerung": "1 − P(X = 2) = 1 − 0,01 = 0,99."
+    },
+    {
+     "id": "stbk-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Multiple-Choice-Test hat 10 Fragen mit je 4 Antworten. Jemand rät nur. Wie groß ist P(mindestens 5 richtig)? (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.078,
+     "erklaerung": "X ~ B(10; 0,25). P(X ≥ 5) = 1 − P(X ≤ 4) ≈ 0,078."
+    },
+    {
+     "id": "stbk-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist binomialverteilt mit n = 20 und p = 0,5. Berechne P(8 ≤ X ≤ 12). (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.737,
+     "erklaerung": "P(X ≤ 12) − P(X ≤ 7) ≈ 0,737."
+    },
+    {
+     "id": "stbk-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was liefert die Taschenrechner-Funktion binomcdf(n, p, k)?",
+     "optionen": [
+      "P(X ≤ k)",
+      "P(X = k)",
+      "P(X ≥ k)",
+      "den Erwartungswert"
+     ],
+     "loesung": "P(X ≤ k)",
+     "erklaerung": "cdf steht für kumulierte Verteilung: alle Werte bis k zusammen."
+    }
+   ]
+  },
+  {
+   "id": "st-normalverteilung",
+   "titel": "Normalverteilung",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "st-binomial"
+   ],
+   "aufgaben": [
+    {
+     "id": "stno-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 100 und σ = 15. Berechne P(X ≤ 115). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.841,
+     "erklaerung": "z = (115 − 100) : 15 = 1. P(X ≤ 115) = Φ(1) ≈ 0,841 (Taschenrechner: normalcdf).",
+     "tags": [
+      "normalcdf"
+     ]
+    },
+    {
+     "id": "stno-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 100 und σ = 15. Berechne P(X ≤ 85). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.159,
+     "erklaerung": "z = (85 − 100) : 15 = −1. P(X ≤ 85) = Φ(−1) ≈ 0,159 (Taschenrechner: normalcdf).",
+     "tags": [
+      "normalcdf"
+     ]
+    },
+    {
+     "id": "stno-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 170 und σ = 10. Berechne P(X ≤ 190). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.977,
+     "erklaerung": "z = (190 − 170) : 10 = 2. P(X ≤ 190) = Φ(2) ≈ 0,977 (Taschenrechner: normalcdf).",
+     "tags": [
+      "normalcdf"
+     ]
+    },
+    {
+     "id": "stno-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 50 und σ = 5. Berechne P(X ≤ 45). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.159,
+     "erklaerung": "z = (45 − 50) : 5 = −1. P(X ≤ 45) = Φ(−1) ≈ 0,159 (Taschenrechner: normalcdf).",
+     "tags": [
+      "normalcdf"
+     ]
+    },
+    {
+     "id": "stno-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 500 und σ = 20. Berechne P(X ≤ 530). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.933,
+     "erklaerung": "z = (530 − 500) : 20 = 1,5. P(X ≤ 530) = Φ(1,5) ≈ 0,933 (Taschenrechner: normalcdf).",
+     "tags": [
+      "normalcdf"
+     ]
+    },
+    {
+     "id": "stno-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 100 und σ = 15. Berechne P(85 ≤ X ≤ 115). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.683,
+     "erklaerung": "Φ((115 − 100) : 15) − Φ((85 − 100) : 15) ≈ 0,683."
+    },
+    {
+     "id": "stno-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 50 und σ = 5. Berechne P(40 ≤ X ≤ 60). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.954,
+     "erklaerung": "Φ((60 − 50) : 5) − Φ((40 − 50) : 5) ≈ 0,954."
+    },
+    {
+     "id": "stno-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ist normalverteilt mit μ = 20 und σ = 2. Berechne P(17 ≤ X ≤ 23). (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.866,
+     "erklaerung": "Φ((23 − 20) : 2) − Φ((17 − 20) : 2) ≈ 0,866."
+    },
+    {
+     "id": "stno-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt das Maximum der Glockenkurve einer Normalverteilung?",
+     "optionen": [
+      "beim Erwartungswert μ",
+      "bei μ + σ",
+      "bei 0",
+      "am rechten Rand"
+     ],
+     "loesung": "beim Erwartungswert μ",
+     "erklaerung": "Die Kurve ist symmetrisch zu x = μ."
+    },
+    {
+     "id": "stno-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was passiert mit der Glockenkurve, wenn σ größer wird?",
+     "optionen": [
+      "Sie wird breiter und flacher.",
+      "Sie wird schmaler und höher.",
+      "Sie verschiebt sich nach rechts.",
+      "Sie bleibt gleich."
+     ],
+     "loesung": "Sie wird breiter und flacher.",
+     "erklaerung": "Die Fläche unter der Kurve bleibt immer 1."
+    },
+    {
+     "id": "stno-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Etwa wie viel Prozent der Werte liegen bei einer Normalverteilung im Intervall [μ − σ; μ + σ]?",
+     "optionen": [
+      "etwa 68 %",
+      "etwa 50 %",
+      "etwa 95 %",
+      "etwa 99,7 %"
+     ],
+     "loesung": "etwa 68 %",
+     "erklaerung": "σ-Regeln: 68 % in ±σ, 95 % in ±2σ, 99,7 % in ±3σ."
+    },
+    {
+     "id": "stno-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Etwa wie viel Prozent der Werte liegen bei einer Normalverteilung im Intervall [μ − 2σ; μ + 2σ]?",
+     "optionen": [
+      "etwa 95 %",
+      "etwa 68 %",
+      "etwa 75 %",
+      "etwa 99,7 %"
+     ],
+     "loesung": "etwa 95 %",
+     "erklaerung": "σ-Regeln: 68 % in ±σ, 95 % in ±2σ, 99,7 % in ±3σ."
+    },
+    {
+     "id": "stno-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einer stetigen Zufallsgröße ist P(X = 100) = 0.",
+     "optionen": [
+      "Einem einzelnen Punkt entspricht keine Fläche unter der Dichtefunktion.",
+      "Weil 100 kein Erwartungswert ist.",
+      "Weil stetige Größen nur ganze Zahlen annehmen."
+     ],
+     "begruendung": "Einem einzelnen Punkt entspricht keine Fläche unter der Dichtefunktion.",
+     "loesung": true,
+     "erklaerung": "Deshalb ist bei Normalverteilungen P(X ≤ 100) = P(X < 100)."
+    },
+    {
+     "id": "stno-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist normalverteilt mit μ = 80. Wie groß ist P(X ≤ 80)?",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Wegen der Symmetrie liegt genau die Hälfte der Fläche links von μ."
+    },
+    {
+     "id": "stno-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "IQ-Werte sind etwa normalverteilt mit μ = 100 und σ = 15. Wie viel Prozent haben einen IQ über 130? (auf eine Nachkommastelle)",
+     "toleranz": 0.1,
+     "einheit": "%",
+     "loesung": 2.3,
+     "erklaerung": "z = (130 − 100) : 15 = 2. 1 − Φ(2) ≈ 0,023 = 2,3 %."
+    },
+    {
+     "id": "stno-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wann darf man eine Binomialverteilung gut durch eine Normalverteilung annähern?",
+     "optionen": [
+      "wenn σ = √(n · p · (1 − p)) größer als 3 ist",
+      "wenn n kleiner als 10 ist",
+      "wenn p = 0 ist",
+      "immer"
+     ],
+     "loesung": "wenn σ = √(n · p · (1 − p)) größer als 3 ist",
+     "erklaerung": "Diese Faustregel (Laplace-Bedingung) sorgt für eine glockenförmige Verteilung."
+    },
+    {
+     "id": "stno-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Füllmengen sind normalverteilt mit μ = 500 ml und σ = 4 ml. Wie groß ist P(X < 492)? (auf drei Nachkommastellen)",
+     "toleranz": 0.002,
+     "loesung": 0.023,
+     "erklaerung": "z = (492 − 500) : 4 = −2. Φ(−2) ≈ 0,023."
+    },
+    {
+     "id": "stno-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist normalverteilt mit μ = 10 und σ = 2. Welcher z-Wert gehört zu x = 14?",
+     "loesung": 2,
+     "erklaerung": "z = (14 − 10) : 2 = 2."
+    },
+    {
+     "id": "stno-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "X ist normalverteilt mit μ = 60 und σ = 8. In welchem Intervall [μ − σ; μ + σ] liegen etwa 68 % der Werte? Gib die obere Grenze an.",
+     "loesung": 68,
+     "erklaerung": "μ + σ = 60 + 8 = 68."
+    },
+    {
+     "id": "stno-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was gibt die Fläche unter der Dichtefunktion zwischen a und b an?",
+     "optionen": [
+      "P(a ≤ X ≤ b)",
+      "den Wert der Dichte bei a",
+      "den Erwartungswert",
+      "die Standardabweichung"
+     ],
+     "loesung": "P(a ≤ X ≤ b)",
+     "erklaerung": "Die Gesamtfläche unter der Dichtefunktion ist 1."
+    }
+   ],
+   "niveau": "erhoeht"
+  },
+  {
+   "id": "st-hypothesentest",
+   "titel": "Hypothesentests",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "st-binomial-kumuliert"
+   ],
+   "aufgaben": [
+    {
+     "id": "stht-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Rechtsseitiger Test: H₀: p ≤ 0,5, n = 50, Signifikanzniveau 5 %. Ab welcher Trefferzahl k wird H₀ abgelehnt?",
+     "loesung": 32,
+     "erklaerung": "Gesucht ist das kleinste k mit P(X ≥ k) ≤ 0,05 für p = 0,5. P(X ≥ 32) ≈ 0,032, P(X ≥ 31) ≈ 0,059. Ablehnungsbereich {32; …; 50}.",
+     "tags": [
+      "ablehnungsbereich"
+     ]
+    },
+    {
+     "id": "stht-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Rechtsseitiger Test: H₀: p ≤ 0,2, n = 100, Signifikanzniveau 5 %. Ab welcher Trefferzahl k wird H₀ abgelehnt?",
+     "loesung": 28,
+     "erklaerung": "Gesucht ist das kleinste k mit P(X ≥ k) ≤ 0,05 für p = 0,2. P(X ≥ 28) ≈ 0,034, P(X ≥ 27) ≈ 0,056. Ablehnungsbereich {28; …; 100}.",
+     "tags": [
+      "ablehnungsbereich"
+     ]
+    },
+    {
+     "id": "stht-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Rechtsseitiger Test: H₀: p ≤ 0,3, n = 20, Signifikanzniveau 10 %. Ab welcher Trefferzahl k wird H₀ abgelehnt?",
+     "loesung": 10,
+     "erklaerung": "Gesucht ist das kleinste k mit P(X ≥ k) ≤ 0,1 für p = 0,3. P(X ≥ 10) ≈ 0,048, P(X ≥ 9) ≈ 0,113. Ablehnungsbereich {10; …; 20}.",
+     "tags": [
+      "ablehnungsbereich"
+     ]
+    },
+    {
+     "id": "stht-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Rechtsseitiger Test: H₀: p ≤ 0,5, n = 100, Signifikanzniveau 1 %. Ab welcher Trefferzahl k wird H₀ abgelehnt?",
+     "loesung": 63,
+     "erklaerung": "Gesucht ist das kleinste k mit P(X ≥ k) ≤ 0,01 für p = 0,5. P(X ≥ 63) ≈ 0,006, P(X ≥ 62) ≈ 0,01. Ablehnungsbereich {63; …; 100}.",
+     "tags": [
+      "ablehnungsbereich"
+     ]
+    },
+    {
+     "id": "stht-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Linksseitiger Test: H₀: p ≥ 0,5, n = 50, Signifikanzniveau 5 %. Bis zu welcher Trefferzahl k wird H₀ abgelehnt?",
+     "loesung": 18,
+     "erklaerung": "Gesucht ist das größte k mit P(X ≤ k) ≤ 0,05. P(X ≤ 18) ≈ 0,032, P(X ≤ 19) ≈ 0,059. Ablehnungsbereich {0; …; 18}.",
+     "tags": [
+      "ablehnungsbereich"
+     ]
+    },
+    {
+     "id": "stht-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Linksseitiger Test: H₀: p ≥ 0,3, n = 100, Signifikanzniveau 5 %. Bis zu welcher Trefferzahl k wird H₀ abgelehnt?",
+     "loesung": 22,
+     "erklaerung": "Gesucht ist das größte k mit P(X ≤ k) ≤ 0,05. P(X ≤ 22) ≈ 0,048, P(X ≤ 23) ≈ 0,076. Ablehnungsbereich {0; …; 22}.",
+     "tags": [
+      "ablehnungsbereich"
+     ]
+    },
+    {
+     "id": "stht-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ein Fehler 1. Art?",
+     "optionen": [
+      "H₀ wird abgelehnt, obwohl H₀ stimmt.",
+      "H₀ wird angenommen, obwohl H₀ falsch ist.",
+      "Ein Rechenfehler in der Auswertung.",
+      "Die Stichprobe ist zu klein."
+     ],
+     "loesung": "H₀ wird abgelehnt, obwohl H₀ stimmt.",
+     "erklaerung": "Seine Wahrscheinlichkeit ist höchstens das Signifikanzniveau α."
+    },
+    {
+     "id": "stht-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ein Fehler 2. Art?",
+     "optionen": [
+      "H₀ wird nicht abgelehnt, obwohl H₀ falsch ist.",
+      "H₀ wird abgelehnt, obwohl H₀ stimmt.",
+      "Man wählt das falsche Signifikanzniveau.",
+      "Man testet zu oft."
+     ],
+     "loesung": "H₀ wird nicht abgelehnt, obwohl H₀ falsch ist.",
+     "erklaerung": "Seine Wahrscheinlichkeit hängt vom wahren p ab."
+    },
+    {
+     "id": "stht-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Hersteller behauptet: Höchstens 5 % der Teile sind defekt. Ein Kunde will zeigen, dass es mehr sind. Welche Nullhypothese wählt er?",
+     "optionen": [
+      "H₀: p ≤ 0,05",
+      "H₀: p > 0,05",
+      "H₀: p = 0,5",
+      "H₀: p ≥ 0,95"
+     ],
+     "loesung": "H₀: p ≤ 0,05",
+     "erklaerung": "Man stellt als H₀ das auf, was man widerlegen will. Die Ablehnung ist dann die gut abgesicherte Aussage."
+    },
+    {
+     "id": "stht-010",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wird H₀ nicht abgelehnt, ist damit bewiesen, dass H₀ stimmt.",
+     "optionen": [
+      "Die Daten sprechen nur nicht deutlich genug gegen H₀.",
+      "Ein Test beweist immer die Nullhypothese.",
+      "Weil α klein ist."
+     ],
+     "begruendung": "Die Daten sprechen nur nicht deutlich genug gegen H₀.",
+     "loesung": false,
+     "erklaerung": "Ein Test kann H₀ nur mit kleiner Irrtumswahrscheinlichkeit widerlegen, nie beweisen."
+    },
+    {
+     "id": "stht-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was passiert, wenn man das Signifikanzniveau von 5 % auf 1 % senkt?",
+     "optionen": [
+      "Der Ablehnungsbereich wird kleiner.",
+      "Der Ablehnungsbereich wird größer.",
+      "Der Fehler 1. Art wird wahrscheinlicher.",
+      "Nichts."
+     ],
+     "loesung": "Der Ablehnungsbereich wird kleiner.",
+     "erklaerung": "Man lehnt seltener ab: Fehler 1. Art seltener, Fehler 2. Art häufiger."
+    },
+    {
+     "id": "stht-012",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bringe die Schritte eines Hypothesentests in die richtige Reihenfolge.",
+     "loesung": [
+      "Nullhypothese und Signifikanzniveau festlegen",
+      "Zufallsgröße und Verteilung angeben",
+      "Ablehnungsbereich bestimmen",
+      "Stichprobe auswerten und entscheiden"
+     ],
+     "erklaerung": "Der Ablehnungsbereich wird festgelegt, bevor man auf die Daten schaut."
+    },
+    {
+     "id": "stht-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne zu: Welcher Test passt?",
+     "loesung": [
+      [
+       "Man will zeigen, dass p größer geworden ist",
+       "rechtsseitig, H₀: p ≤ p₀"
+      ],
+      [
+       "Man will zeigen, dass p kleiner geworden ist",
+       "linksseitig, H₀: p ≥ p₀"
+      ],
+      [
+       "Man will zeigen, dass p sich verändert hat",
+       "zweiseitig, H₀: p = p₀"
+      ]
+     ],
+     "erklaerung": "Der Ablehnungsbereich liegt auf der Seite der Vermutung."
+    },
+    {
+     "id": "stht-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Signifikanzniveau von 5 % bedeutet: Der Fehler 1. Art hat höchstens welche Wahrscheinlichkeit (in Prozent)?",
+     "einheit": "%",
+     "loesung": 5,
+     "erklaerung": "Das Signifikanzniveau ist die obere Grenze für die Irrtumswahrscheinlichkeit beim Ablehnen."
+    },
+    {
+     "id": "stht-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Warum wählt man bei einem Medikamententest oft ein sehr kleines Signifikanzniveau?",
+     "optionen": [
+      "Ein Fehler 1. Art (unwirksames Mittel gilt als wirksam) hätte schwere Folgen.",
+      "Damit der Test billiger wird.",
+      "Damit man häufiger ablehnt.",
+      "Weil 5 % verboten sind."
+     ],
+     "loesung": "Ein Fehler 1. Art (unwirksames Mittel gilt als wirksam) hätte schwere Folgen.",
+     "erklaerung": "Welche Fehlerart schlimmer ist, bestimmt die Wahl von α."
+    },
+    {
+     "id": "stht-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie verkleinert man beide Fehlerwahrscheinlichkeiten gleichzeitig?",
+     "optionen": [
+      "durch einen größeren Stichprobenumfang",
+      "durch ein größeres α",
+      "durch ein kleineres α",
+      "gar nicht"
+     ],
+     "loesung": "durch einen größeren Stichprobenumfang",
+     "erklaerung": "Bei festem n geht das Verkleinern des einen Fehlers zu Lasten des anderen."
+    },
+    {
+     "id": "stht-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Ablehnungsbereich eines Tests?",
+     "optionen": [
+      "die Trefferzahlen, bei denen man H₀ verwirft",
+      "alle möglichen Trefferzahlen",
+      "die Trefferzahlen, die H₀ bestätigen",
+      "das Signifikanzniveau"
+     ],
+     "loesung": "die Trefferzahlen, bei denen man H₀ verwirft",
+     "erklaerung": "Er wird so gewählt, dass er unter H₀ höchstens mit Wahrscheinlichkeit α eintritt."
+    },
+    {
+     "id": "stht-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel soll auf zu viele Sechsen getestet werden. Welche Hypothese wird H₀?",
+     "optionen": [
+      "H₀: p ≤ 1/6",
+      "H₀: p > 1/6",
+      "H₀: p = 1/2",
+      "H₀: p ≥ 1/6"
+     ],
+     "loesung": "H₀: p ≤ 1/6",
+     "erklaerung": "Die Vermutung „zu viele Sechsen“ steht in H₁, also H₀: p ≤ 1/6."
+    },
+    {
+     "id": "stht-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einem rechtsseitigen Test liegt der Ablehnungsbereich bei großen Trefferzahlen.",
+     "optionen": [
+      "Viele Treffer sprechen gegen H₀: p ≤ p₀.",
+      "Rechtsseitig heißt: kleine Trefferzahlen.",
+      "Der Ablehnungsbereich liegt immer in der Mitte."
+     ],
+     "begruendung": "Viele Treffer sprechen gegen H₀: p ≤ p₀.",
+     "loesung": true,
+     "erklaerung": "Linksseitige Tests lehnen bei kleinen Trefferzahlen ab."
+    },
+    {
+     "id": "stht-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "H₀: p ≤ 0,5, n = 50, Ablehnungsbereich {32; …; 50}. Wie groß ist die Wahrscheinlichkeit für einen Fehler 1. Art (bei p = 0,5)? (auf drei Nachkommastellen)",
+     "toleranz": 0.0015,
+     "loesung": 0.032,
+     "erklaerung": "P(X ≥ 32) für p = 0,5 ≈ 0,032."
+    }
+   ]
+  }
+ ]
+}

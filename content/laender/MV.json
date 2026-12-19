@@ -1,0 +1,24 @@
+{
+ "land": "MV",
+ "name": "Mecklenburg-Vorpommern",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Mittlere Reife",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

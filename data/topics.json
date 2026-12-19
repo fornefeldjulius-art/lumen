@@ -1,1975 +1,1980 @@
 {
-  "version": 1,
-  "subjects": [
-    {
-      "id": "de",
-      "name": "Deutsch",
-      "priority": 2
-    },
-    {
-      "id": "ma",
-      "name": "Mathe",
-      "priority": 1
-    },
-    {
-      "id": "en",
-      "name": "Englisch",
-      "priority": 1
-    },
-    {
-      "id": "nw",
-      "name": "Naturwissenschaften",
-      "priority": 1
-    },
-    {
-      "id": "ges",
-      "name": "Gesellschaft",
-      "priority": 1
-    },
-    {
-      "id": "wi",
-      "name": "Wirtschaft",
-      "priority": 1
-    },
-    {
-      "id": "lo",
-      "name": "Logik",
-      "priority": 1
-    },
-    {
-      "id": "ge",
-      "name": "Gedächtnis",
-      "priority": 1
-    },
-    {
-      "id": "aw",
-      "name": "Allgemeinwissen",
-      "priority": 1
-    },
-    {
-      "id": "own",
-      "name": "Eigene Fächer",
-      "priority": 1
-    }
-  ],
-  "topics": [
-    {
-      "id": "de-dassdas",
-      "subject": "de",
-      "name": "das / dass",
-      "file": "de-dassdas.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "skills": [
-        "dassdas"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-komma",
-      "subject": "de",
-      "name": "Kommas",
-      "file": "de-komma.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "skills": [
-        "komma"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-gross",
-      "subject": "de",
-      "name": "Groß und klein",
-      "file": "de-gross.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "skills": [
-        "gross"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-zeiten",
-      "subject": "de",
-      "name": "Zeitformen",
-      "file": "de-zeiten.json",
-      "requires": [],
-      "grades": [
-        5,
-        9
-      ],
-      "skills": [
-        "grammatik"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-zusammen",
-      "subject": "de",
-      "name": "Getrennt und zusammen",
-      "file": "de-zusammen.json",
-      "requires": [
-        "de-gross"
-      ],
-      "grades": [
-        6,
-        10
-      ],
-      "skills": [
-        "gross"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-satzglieder",
-      "subject": "de",
-      "name": "Satzglieder",
-      "file": "de-satzglieder.json",
-      "requires": [
-        "de-komma"
-      ],
-      "grades": [
-        5,
-        9
-      ],
-      "skills": [
-        "grammatik"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-passiv",
-      "subject": "de",
-      "name": "Aktiv und Passiv",
-      "file": "de-passiv.json",
-      "requires": [
-        "de-zeiten"
-      ],
-      "grades": [
-        7,
-        10
-      ],
-      "skills": [
-        "grammatik"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-konjunktiv",
-      "subject": "de",
-      "name": "Konjunktiv I",
-      "file": "de-konjunktiv.json",
-      "requires": [
-        "de-zeiten"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "grammatik"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-lesen",
-      "subject": "de",
-      "name": "Sachtexte verstehen",
-      "file": "de-lesen.json",
-      "requires": [],
-      "grades": [
-        7,
-        10
-      ],
-      "skills": [
-        "lesen"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-operatoren",
-      "subject": "de",
-      "name": "Operatoren",
-      "file": "de-operatoren.json",
-      "requires": [],
-      "grades": [
-        8,
-        13
-      ],
-      "skills": [
-        "schreiben",
-        "lesen"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "de-schreiben",
-      "subject": "de",
-      "name": "Schreibtraining",
-      "file": "de-schreiben.json",
-      "requires": [
-        "de-operatoren"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "skills": [
-        "schreiben"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "abi-de-analyse",
-      "subject": "de",
-      "name": "Abi: Textanalyse und Interpretation",
-      "file": "abi-de-analyse.json",
-      "requires": [],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [
-        "lesen",
-        "schreiben"
-      ],
-      "level": 3
-    },
-    {
-      "id": "abi-de-eroerterung",
-      "subject": "de",
-      "name": "Abi: Erörterung",
-      "file": "abi-de-eroerterung.json",
-      "requires": [
-        "abi-de-analyse"
-      ],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [
-        "schreiben"
-      ],
-      "level": 3
-    },
-    {
-      "id": "ma-kopf",
-      "subject": "ma",
-      "name": "Kopfrechnen",
-      "file": "ma-kopf.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "skills": [
-        "brueche"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-prozent",
-      "subject": "ma",
-      "name": "Prozent und Zinsen",
-      "file": "ma-prozent.json",
-      "requires": [],
-      "grades": [
-        6,
-        10
-      ],
-      "skills": [
-        "prozent",
-        "text"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-terme",
-      "subject": "ma",
-      "name": "Terme und Gleichungen",
-      "file": "ma-terme.json",
-      "requires": [],
-      "grades": [
-        7,
-        10
-      ],
-      "skills": [
-        "gleichungen",
-        "text"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-potenzen",
-      "subject": "ma",
-      "name": "Potenzen",
-      "file": "ma-potenzen.json",
-      "requires": [
-        "ma-kopf"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-flaechen",
-      "subject": "ma",
-      "name": "Flächen und Körper",
-      "file": "ma-flaechen.json",
-      "requires": [
-        "ma-kopf"
-      ],
-      "grades": [
-        6,
-        10
-      ],
-      "skills": [
-        "geometrie"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-pythagoras",
-      "subject": "ma",
-      "name": "Pythagoras",
-      "file": "ma-pythagoras.json",
-      "requires": [
-        "ma-potenzen"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "geometrie"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-wahrsch",
-      "subject": "ma",
-      "name": "Wahrscheinlichkeit",
-      "file": "ma-wahrsch.json",
-      "requires": [
-        "ma-prozent"
-      ],
-      "grades": [
-        7,
-        10
-      ],
-      "skills": [],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-linear",
-      "subject": "ma",
-      "name": "Lineare Funktionen",
-      "file": "ma-linear.json",
-      "requires": [
-        "ma-terme"
-      ],
-      "part": 2,
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "funktionen"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-quadratisch",
-      "subject": "ma",
-      "name": "Quadratische Funktionen",
-      "file": "ma-quadratisch.json",
-      "requires": [
-        "ma-linear"
-      ],
-      "part": 2,
-      "grades": [
-        9,
-        11
-      ],
-      "skills": [
-        "funktionen"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-exponentiell",
-      "subject": "ma",
-      "name": "Exponentielles Wachstum",
-      "file": "ma-exponentiell.json",
-      "requires": [
-        "ma-prozent"
-      ],
-      "part": 2,
-      "grades": [
-        9,
-        11
-      ],
-      "skills": [
-        "funktionen",
-        "prozent"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-trigo",
-      "subject": "ma",
-      "name": "Trigonometrie",
-      "file": "ma-trigo.json",
-      "requires": [
-        "ma-pythagoras"
-      ],
-      "part": 2,
-      "grades": [
-        9,
-        11
-      ],
-      "skills": [
-        "geometrie"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ma-statistik",
-      "subject": "ma",
-      "name": "Statistik und Diagramme",
-      "file": "ma-statistik.json",
-      "requires": [],
-      "part": 2,
-      "grades": [
-        7,
-        10
-      ],
-      "skills": [
-        "text"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "abi-ma-analysis",
-      "subject": "ma",
-      "name": "Abi: Analysis",
-      "file": "abi-ma-analysis.json",
-      "requires": [
-        "ma-quadratisch"
-      ],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [
-        "funktionen"
-      ],
-      "level": 3
-    },
-    {
-      "id": "abi-ma-stochastik",
-      "subject": "ma",
-      "name": "Abi: Stochastik",
-      "file": "abi-ma-stochastik.json",
-      "requires": [
-        "ma-wahrsch"
-      ],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [],
-      "level": 3
-    },
-    {
-      "id": "abi-ma-geometrie",
-      "subject": "ma",
-      "name": "Abi: Analytische Geometrie",
-      "file": "abi-ma-geometrie.json",
-      "requires": [
-        "ma-pythagoras"
-      ],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [
-        "geometrie"
-      ],
-      "level": 3
-    },
-    {
-      "id": "en-everyday",
-      "subject": "en",
-      "name": "School & everyday life",
-      "file": "en-everyday.json",
-      "requires": [],
-      "grades": [
-        5,
-        8
-      ],
-      "skills": [
-        "vokabeln"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-feelings",
-      "subject": "en",
-      "name": "Feelings & character",
-      "file": "en-feelings.json",
-      "requires": [],
-      "grades": [
-        6,
-        9
-      ],
-      "skills": [
-        "vokabeln"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-travel",
-      "subject": "en",
-      "name": "Travel: UK & Canada",
-      "file": "en-travel.json",
-      "requires": [],
-      "grades": [
-        6,
-        10
-      ],
-      "skills": [
-        "vokabeln"
-      ],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-media",
-      "subject": "en",
-      "name": "Media & technology",
-      "file": "en-media.json",
-      "requires": [
-        "en-everyday"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "vokabeln"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-environment",
-      "subject": "en",
-      "name": "Environment",
-      "file": "en-environment.json",
-      "requires": [
-        "en-travel"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "vokabeln"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-falsefriends",
-      "subject": "en",
-      "name": "False friends",
-      "file": "en-falsefriends.json",
-      "requires": [
-        "en-feelings"
-      ],
-      "grades": [
-        7,
-        10
-      ],
-      "skills": [
-        "vokabeln"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-lesen",
-      "subject": "en",
-      "name": "Reading",
-      "file": "en-lesen.json",
-      "requires": [],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "lesen"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-hoeren",
-      "subject": "en",
-      "name": "Listening",
-      "file": "en-hoeren.json",
-      "requires": [],
-      "grades": [
-        8,
-        10
-      ],
-      "skills": [
-        "hoeren"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-grammar",
-      "subject": "en",
-      "name": "Grammar",
-      "file": "en-grammar.json",
-      "requires": [
-        "en-everyday"
-      ],
-      "grades": [
-        6,
-        10
-      ],
-      "skills": [
-        "grammatik",
-        "zeiten"
-      ],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "en-schreiben",
-      "subject": "en",
-      "name": "Writing",
-      "file": "en-schreiben.json",
-      "requires": [],
-      "grades": [
-        7,
-        13
-      ],
-      "skills": [
-        "schreiben"
-      ],
-      "level": 3,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "abi-en-analysis",
-      "subject": "en",
-      "name": "Abi: Text analysis",
-      "file": "abi-en-analysis.json",
-      "requires": [
-        "en-lesen"
-      ],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [
-        "lesen",
-        "schreiben"
-      ],
-      "level": 3
-    },
-    {
-      "id": "abi-en-comment",
-      "subject": "en",
-      "name": "Abi: Comment and argumentation",
-      "file": "abi-en-comment.json",
-      "requires": [
-        "en-schreiben"
-      ],
-      "grades": [
-        11,
-        13
-      ],
-      "schools": [
-        "Gymnasium",
-        "Gesamtschule",
-        "Berufskolleg",
-        "Sonstige"
-      ],
-      "skills": [
-        "schreiben"
-      ],
-      "level": 3
-    },
-    {
-      "id": "nw-zelle",
-      "subject": "nw",
-      "name": "Bio: Zellen",
-      "file": "nw-zelle.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 1,
-      "fach": "bio"
-    },
-    {
-      "id": "nw-oekologie",
-      "subject": "nw",
-      "name": "Bio: Ökologie",
-      "file": "nw-oekologie.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge"
-      ],
-      "level": 1,
-      "fach": "bio"
-    },
-    {
-      "id": "nw-mensch",
-      "subject": "nw",
-      "name": "Bio: Der menschliche Körper",
-      "file": "nw-mensch.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 1,
-      "fach": "bio"
-    },
-    {
-      "id": "nw-genetik",
-      "subject": "nw",
-      "name": "Bio: Genetik und Evolution",
-      "file": "nw-genetik.json",
-      "requires": [
-        "nw-zelle"
-      ],
-      "grades": [
-        9,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge"
-      ],
-      "level": 3,
-      "fach": "bio"
-    },
-    {
-      "id": "nw-atom",
-      "subject": "nw",
-      "name": "Chemie: Atome und Periodensystem",
-      "file": "nw-atom.json",
-      "requires": [],
-      "grades": [
-        7,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 1,
-      "fach": "ch"
-    },
-    {
-      "id": "nw-reaktion",
-      "subject": "nw",
-      "name": "Chemie: Stoffe und Reaktionen",
-      "file": "nw-reaktion.json",
-      "requires": [
-        "nw-atom"
-      ],
-      "grades": [
-        7,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "formeln"
-      ],
-      "level": 2,
-      "fach": "ch"
-    },
-    {
-      "id": "nw-saeuren",
-      "subject": "nw",
-      "name": "Chemie: Säuren und Basen",
-      "file": "nw-saeuren.json",
-      "requires": [
-        "nw-atom"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 2,
-      "fach": "ch"
-    },
-    {
-      "id": "nw-mechanik",
-      "subject": "nw",
-      "name": "Physik: Bewegung und Kraft",
-      "file": "nw-mechanik.json",
-      "requires": [],
-      "grades": [
-        6,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen",
-        "formeln"
-      ],
-      "level": 1,
-      "fach": "ph"
-    },
-    {
-      "id": "nw-strom",
-      "subject": "nw",
-      "name": "Physik: Strom und Spannung",
-      "file": "nw-strom.json",
-      "requires": [
-        "nw-mechanik"
-      ],
-      "grades": [
-        7,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen",
-        "formeln"
-      ],
-      "level": 2,
-      "fach": "ph"
-    },
-    {
-      "id": "nw-energie",
-      "subject": "nw",
-      "name": "Physik: Energie",
-      "file": "nw-energie.json",
-      "requires": [
-        "nw-mechanik"
-      ],
-      "grades": [
-        7,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen"
-      ],
-      "level": 2,
-      "fach": "ph"
-    },
-    {
-      "id": "ges-antike",
-      "subject": "ges",
-      "name": "Geschichte: Frühzeit und Antike",
-      "file": "ges-antike.json",
-      "requires": [],
-      "grades": [
-        5,
-        8
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "daten"
-      ],
-      "level": 1,
-      "fach": "gesch"
-    },
-    {
-      "id": "ges-mittelalter",
-      "subject": "ges",
-      "name": "Geschichte: Mittelalter",
-      "file": "ges-mittelalter.json",
-      "requires": [
-        "ges-antike"
-      ],
-      "grades": [
-        6,
-        8
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "daten"
-      ],
-      "level": 1,
-      "fach": "gesch"
-    },
-    {
-      "id": "ges-neuzeit",
-      "subject": "ges",
-      "name": "Geschichte: Entdeckungen, Reformation, Revolution",
-      "file": "ges-neuzeit.json",
-      "requires": [
-        "ges-mittelalter"
-      ],
-      "grades": [
-        7,
-        9
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "daten",
-        "zusammenhaenge"
-      ],
-      "level": 2,
-      "fach": "gesch"
-    },
-    {
-      "id": "ges-19jh",
-      "subject": "ges",
-      "name": "Geschichte: Industrialisierung und Kaiserreich",
-      "file": "ges-19jh.json",
-      "requires": [
-        "ges-neuzeit"
-      ],
-      "grades": [
-        8,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge"
-      ],
-      "level": 2,
-      "fach": "gesch"
-    },
-    {
-      "id": "ges-ns",
-      "subject": "ges",
-      "name": "Geschichte: Weimarer Republik und Nationalsozialismus",
-      "file": "ges-ns.json",
-      "requires": [
-        "ges-19jh"
-      ],
-      "grades": [
-        9,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge",
-        "quellen"
-      ],
-      "level": 3,
-      "fach": "gesch"
-    },
-    {
-      "id": "ges-brd",
-      "subject": "ges",
-      "name": "Geschichte: Teilung und Einheit",
-      "file": "ges-brd.json",
-      "requires": [
-        "ges-ns"
-      ],
-      "grades": [
-        9,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "daten",
-        "zusammenhaenge"
-      ],
-      "level": 3,
-      "fach": "gesch"
-    },
-    {
-      "id": "ges-demokratie",
-      "subject": "ges",
-      "name": "Politik: Demokratie und Grundgesetz",
-      "file": "ges-demokratie.json",
-      "requires": [],
-      "grades": [
-        7,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "system",
-        "begriffe"
-      ],
-      "level": 2,
-      "fach": "pol"
-    },
-    {
-      "id": "ges-eu",
-      "subject": "ges",
-      "name": "Politik: Europäische Union",
-      "file": "ges-eu.json",
-      "requires": [
-        "ges-demokratie"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "system"
-      ],
-      "level": 2,
-      "fach": "pol"
-    },
-    {
-      "id": "ges-klima",
-      "subject": "ges",
-      "name": "Erdkunde: Klima und Klimawandel",
-      "file": "ges-klima.json",
-      "requires": [],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "klima"
-      ],
-      "level": 2,
-      "fach": "erd"
-    },
-    {
-      "id": "ges-global",
-      "subject": "ges",
-      "name": "Erdkunde: Globalisierung und Bevölkerung",
-      "file": "ges-global.json",
-      "requires": [
-        "ges-klima"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge",
-        "begriffe"
-      ],
-      "level": 3,
-      "fach": "erd"
-    },
-    {
-      "id": "wi-geld",
-      "subject": "wi",
-      "name": "Geld und Taschengeld",
-      "file": "wi-geld.json",
-      "requires": [],
-      "grades": [
-        5,
-        10
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen"
-      ],
-      "level": 1,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-markt",
-      "subject": "wi",
-      "name": "Markt, Angebot und Nachfrage",
-      "file": "wi-markt.json",
-      "requires": [
-        "wi-geld"
-      ],
-      "grades": [
-        7,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge"
-      ],
-      "level": 2,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-unternehmen",
-      "subject": "wi",
-      "name": "Unternehmen und Gründung",
-      "file": "wi-unternehmen.json",
-      "requires": [
-        "wi-markt"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 2,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-lohn",
-      "subject": "wi",
-      "name": "Arbeit, Lohn und Steuern",
-      "file": "wi-lohn.json",
-      "requires": [
-        "wi-geld"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen",
-        "begriffe"
-      ],
-      "level": 2,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-bank",
-      "subject": "wi",
-      "name": "Bank, Sparen und Kredit",
-      "file": "wi-bank.json",
-      "requires": [
-        "wi-geld"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen"
-      ],
-      "level": 2,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-verbraucher",
-      "subject": "wi",
-      "name": "Verbraucherrechte",
-      "file": "wi-verbraucher.json",
-      "requires": [],
-      "grades": [
-        7,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 2,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-beruf",
-      "subject": "wi",
-      "name": "Berufsorientierung",
-      "file": "wi-beruf.json",
-      "requires": [],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "begriffe"
-      ],
-      "level": 1,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-kalkulation",
-      "subject": "wi",
-      "name": "Preise, Rabatte, Kalkulation",
-      "file": "wi-kalkulation.json",
-      "requires": [
-        "wi-geld"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "rechnen"
-      ],
-      "level": 3,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-nachhaltig",
-      "subject": "wi",
-      "name": "Wirtschaft und Nachhaltigkeit",
-      "file": "wi-nachhaltig.json",
-      "requires": [
-        "wi-markt"
-      ],
-      "grades": [
-        8,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge"
-      ],
-      "level": 3,
-      "fach": "wi"
-    },
-    {
-      "id": "wi-staat",
-      "subject": "wi",
-      "name": "Staat, Steuern und Sozialstaat",
-      "file": "wi-staat.json",
-      "requires": [
-        "wi-lohn"
-      ],
-      "grades": [
-        9,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "zusammenhaenge"
-      ],
-      "level": 3,
-      "fach": "wi"
-    },
-    {
-      "id": "lo-reihen",
-      "subject": "lo",
-      "name": "Zahlenreihen",
-      "file": "lo-reihen.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "skills": [],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "lo-muster",
-      "subject": "lo",
-      "name": "Muster und Analogien",
-      "file": "lo-muster.json",
-      "requires": [
-        "lo-reihen"
-      ],
-      "grades": [
-        5,
-        13
-      ],
-      "skills": [],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "lo-raetsel",
-      "subject": "lo",
-      "name": "Denkrätsel",
-      "file": "lo-raetsel.json",
-      "requires": [],
-      "special": "riddle",
-      "grades": [
-        5,
-        13
-      ],
-      "skills": [],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "lo-schluss",
-      "subject": "lo",
-      "name": "Logisch schließen",
-      "file": "lo-schluss.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "lo-kalender",
-      "subject": "lo",
-      "name": "Wochentage und Kalender",
-      "file": "lo-kalender.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "lo-uhrzeit",
-      "subject": "lo",
-      "name": "Uhrzeiten und Dauer",
-      "file": "lo-uhrzeit.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "lo-buchstaben",
-      "subject": "lo",
-      "name": "Buchstabenfolgen",
-      "file": "lo-buchstaben.json",
-      "requires": [
-        "lo-reihen"
-      ],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "lo-codes",
-      "subject": "lo",
-      "name": "Codes knacken",
-      "file": "lo-codes.json",
-      "requires": [
-        "lo-buchstaben"
-      ],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "lo-kombi",
-      "subject": "lo",
-      "name": "Möglichkeiten zählen",
-      "file": "lo-kombi.json",
-      "requires": [
-        "lo-kalender"
-      ],
-      "grades": [
-        7,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 3
-    },
-    {
-      "id": "lo-matrix",
-      "subject": "lo",
-      "name": "Zahlenmatrizen",
-      "file": "lo-matrix.json",
-      "requires": [
-        "lo-reihen"
-      ],
-      "grades": [
-        7,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 3
-    },
-    {
-      "id": "ge-zahlen",
-      "subject": "ge",
-      "name": "Zahlenfolgen merken",
-      "file": "ge-zahlen.json",
-      "requires": [],
-      "special": "memory-digits",
-      "grades": [
-        5,
-        13
-      ],
-      "skills": [],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ge-muster",
-      "subject": "ge",
-      "name": "Muster nachtippen",
-      "file": "ge-muster.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "skills": [],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "ge-rueckwaerts",
-      "subject": "ge",
-      "name": "Zahlen rückwärts",
-      "file": "ge-rueckwaerts.json",
-      "requires": [
-        "ge-zahlen"
-      ],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "ge-buchstaben",
-      "subject": "ge",
-      "name": "Buchstaben merken",
-      "file": "ge-buchstaben.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "ge-reihenfolge",
-      "subject": "ge",
-      "name": "Reihenfolgen merken",
-      "file": "ge-reihenfolge.json",
-      "requires": [
-        "ge-muster"
-      ],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "ge-paare",
-      "subject": "ge",
-      "name": "Memory-Paare",
-      "file": "ge-paare.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "ge-kette",
-      "subject": "ge",
-      "name": "Rechenketten im Kopf",
-      "file": "ge-kette.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "ge-woerter",
-      "subject": "ge",
-      "name": "Wortlisten merken",
-      "file": "ge-woerter.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "ge-einkauf",
-      "subject": "ge",
-      "name": "Einkaufslisten merken",
-      "file": "ge-einkauf.json",
-      "requires": [
-        "ge-woerter"
-      ],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "ge-namen",
-      "subject": "ge",
-      "name": "Namen und Fakten merken",
-      "file": "ge-namen.json",
-      "requires": [
-        "ge-woerter"
-      ],
-      "grades": [
-        7,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 3
-    },
-    {
-      "id": "aw-erdkunde",
-      "subject": "aw",
-      "name": "Erdkunde",
-      "file": "aw-erdkunde.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "skills": [],
-      "level": 1,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "aw-ukcanada",
-      "subject": "aw",
-      "name": "UK und Kanada",
-      "file": "aw-ukcanada.json",
-      "requires": [],
-      "grades": [
-        7,
-        13
-      ],
-      "skills": [],
-      "level": 2,
-      "schools": [
-        "all"
-      ]
-    },
-    {
-      "id": "aw-europa",
-      "subject": "aw",
-      "name": "Europa: Länder und Hauptstädte",
-      "file": "aw-europa.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "karten"
-      ],
-      "level": 1,
-      "fach": "erd"
-    },
-    {
-      "id": "aw-welt",
-      "subject": "aw",
-      "name": "Welt: Länder und Kontinente",
-      "file": "aw-welt.json",
-      "requires": [
-        "aw-europa"
-      ],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [
-        "karten"
-      ],
-      "level": 2,
-      "fach": "erd"
-    },
-    {
-      "id": "aw-weltall",
-      "subject": "aw",
-      "name": "Weltall und Sonnensystem",
-      "file": "aw-weltall.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "aw-kultur",
-      "subject": "aw",
-      "name": "Kunst, Musik und Literatur",
-      "file": "aw-kultur.json",
-      "requires": [],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "aw-sport",
-      "subject": "aw",
-      "name": "Sport",
-      "file": "aw-sport.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1
-    },
-    {
-      "id": "aw-erfindungen",
-      "subject": "aw",
-      "name": "Erfindungen und Technik",
-      "file": "aw-erfindungen.json",
-      "requires": [],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    },
-    {
-      "id": "aw-redewendungen",
-      "subject": "aw",
-      "name": "Redewendungen",
-      "file": "aw-redewendungen.json",
-      "requires": [],
-      "grades": [
-        5,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 1,
-      "fach": "de"
-    },
-    {
-      "id": "aw-medien",
-      "subject": "aw",
-      "name": "Medien und Internet",
-      "file": "aw-medien.json",
-      "requires": [],
-      "grades": [
-        6,
-        13
-      ],
-      "schools": [
-        "all"
-      ],
-      "skills": [],
-      "level": 2
-    }
-  ]
+ "version": 1,
+ "subjects": [
+  {
+   "id": "de",
+   "name": "Deutsch",
+   "priority": 2
+  },
+  {
+   "id": "ma",
+   "name": "Mathe",
+   "priority": 1
+  },
+  {
+   "id": "en",
+   "name": "Englisch",
+   "priority": 1
+  },
+  {
+   "id": "nw",
+   "name": "Naturwissenschaften",
+   "priority": 1
+  },
+  {
+   "id": "ges",
+   "name": "Gesellschaft",
+   "priority": 1
+  },
+  {
+   "id": "wi",
+   "name": "Wirtschaft",
+   "priority": 1
+  },
+  {
+   "id": "lo",
+   "name": "Logik",
+   "priority": 1
+  },
+  {
+   "id": "ge",
+   "name": "Gedächtnis",
+   "priority": 1
+  },
+  {
+   "id": "aw",
+   "name": "Allgemeinwissen",
+   "priority": 1
+  },
+  {
+   "id": "stu",
+   "name": "Studium",
+   "priority": 1
+  },
+  {
+   "id": "own",
+   "name": "Eigene Fächer",
+   "priority": 1
+  }
+ ],
+ "topics": [
+  {
+   "id": "de-dassdas",
+   "subject": "de",
+   "name": "das / dass",
+   "file": "de-dassdas.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "skills": [
+    "dassdas"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-komma",
+   "subject": "de",
+   "name": "Kommas",
+   "file": "de-komma.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "skills": [
+    "komma"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-gross",
+   "subject": "de",
+   "name": "Groß und klein",
+   "file": "de-gross.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "skills": [
+    "gross"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-zeiten",
+   "subject": "de",
+   "name": "Zeitformen",
+   "file": "de-zeiten.json",
+   "requires": [],
+   "grades": [
+    5,
+    9
+   ],
+   "skills": [
+    "grammatik"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-zusammen",
+   "subject": "de",
+   "name": "Getrennt und zusammen",
+   "file": "de-zusammen.json",
+   "requires": [
+    "de-gross"
+   ],
+   "grades": [
+    6,
+    10
+   ],
+   "skills": [
+    "gross"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-satzglieder",
+   "subject": "de",
+   "name": "Satzglieder",
+   "file": "de-satzglieder.json",
+   "requires": [
+    "de-komma"
+   ],
+   "grades": [
+    5,
+    9
+   ],
+   "skills": [
+    "grammatik"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-passiv",
+   "subject": "de",
+   "name": "Aktiv und Passiv",
+   "file": "de-passiv.json",
+   "requires": [
+    "de-zeiten"
+   ],
+   "grades": [
+    7,
+    10
+   ],
+   "skills": [
+    "grammatik"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-konjunktiv",
+   "subject": "de",
+   "name": "Konjunktiv I",
+   "file": "de-konjunktiv.json",
+   "requires": [
+    "de-zeiten"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "grammatik"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-lesen",
+   "subject": "de",
+   "name": "Sachtexte verstehen",
+   "file": "de-lesen.json",
+   "requires": [],
+   "grades": [
+    7,
+    10
+   ],
+   "skills": [
+    "lesen"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-operatoren",
+   "subject": "de",
+   "name": "Operatoren",
+   "file": "de-operatoren.json",
+   "requires": [],
+   "grades": [
+    8,
+    13
+   ],
+   "skills": [
+    "schreiben",
+    "lesen"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "de-schreiben",
+   "subject": "de",
+   "name": "Schreibtraining",
+   "file": "de-schreiben.json",
+   "requires": [
+    "de-operatoren"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "skills": [
+    "schreiben"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "abi-de-analyse",
+   "subject": "de",
+   "name": "Abi: Textanalyse und Interpretation",
+   "file": "abi-de-analyse.json",
+   "requires": [],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [
+    "lesen",
+    "schreiben"
+   ],
+   "level": 3
+  },
+  {
+   "id": "abi-de-eroerterung",
+   "subject": "de",
+   "name": "Abi: Erörterung",
+   "file": "abi-de-eroerterung.json",
+   "requires": [
+    "abi-de-analyse"
+   ],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [
+    "schreiben"
+   ],
+   "level": 3
+  },
+  {
+   "id": "ma-kopf",
+   "subject": "ma",
+   "name": "Kopfrechnen",
+   "file": "ma-kopf.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "skills": [
+    "brueche"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-prozent",
+   "subject": "ma",
+   "name": "Prozent und Zinsen",
+   "file": "ma-prozent.json",
+   "requires": [],
+   "grades": [
+    6,
+    10
+   ],
+   "skills": [
+    "prozent",
+    "text"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-terme",
+   "subject": "ma",
+   "name": "Terme und Gleichungen",
+   "file": "ma-terme.json",
+   "requires": [],
+   "grades": [
+    7,
+    10
+   ],
+   "skills": [
+    "gleichungen",
+    "text"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-potenzen",
+   "subject": "ma",
+   "name": "Potenzen",
+   "file": "ma-potenzen.json",
+   "requires": [
+    "ma-kopf"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-flaechen",
+   "subject": "ma",
+   "name": "Flächen und Körper",
+   "file": "ma-flaechen.json",
+   "requires": [
+    "ma-kopf"
+   ],
+   "grades": [
+    6,
+    10
+   ],
+   "skills": [
+    "geometrie"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-pythagoras",
+   "subject": "ma",
+   "name": "Pythagoras",
+   "file": "ma-pythagoras.json",
+   "requires": [
+    "ma-potenzen"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "geometrie"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-wahrsch",
+   "subject": "ma",
+   "name": "Wahrscheinlichkeit",
+   "file": "ma-wahrsch.json",
+   "requires": [
+    "ma-prozent"
+   ],
+   "grades": [
+    7,
+    10
+   ],
+   "skills": [],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-linear",
+   "subject": "ma",
+   "name": "Lineare Funktionen",
+   "file": "ma-linear.json",
+   "requires": [
+    "ma-terme"
+   ],
+   "part": 2,
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "funktionen"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-quadratisch",
+   "subject": "ma",
+   "name": "Quadratische Funktionen",
+   "file": "ma-quadratisch.json",
+   "requires": [
+    "ma-linear"
+   ],
+   "part": 2,
+   "grades": [
+    9,
+    11
+   ],
+   "skills": [
+    "funktionen"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-exponentiell",
+   "subject": "ma",
+   "name": "Exponentielles Wachstum",
+   "file": "ma-exponentiell.json",
+   "requires": [
+    "ma-prozent"
+   ],
+   "part": 2,
+   "grades": [
+    9,
+    11
+   ],
+   "skills": [
+    "funktionen",
+    "prozent"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-trigo",
+   "subject": "ma",
+   "name": "Trigonometrie",
+   "file": "ma-trigo.json",
+   "requires": [
+    "ma-pythagoras"
+   ],
+   "part": 2,
+   "grades": [
+    9,
+    11
+   ],
+   "skills": [
+    "geometrie"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ma-statistik",
+   "subject": "ma",
+   "name": "Statistik und Diagramme",
+   "file": "ma-statistik.json",
+   "requires": [],
+   "part": 2,
+   "grades": [
+    7,
+    10
+   ],
+   "skills": [
+    "text"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "abi-ma-analysis",
+   "subject": "ma",
+   "name": "Abi: Analysis",
+   "file": "abi-ma-analysis.json",
+   "requires": [
+    "ma-quadratisch"
+   ],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [
+    "funktionen"
+   ],
+   "level": 3
+  },
+  {
+   "id": "abi-ma-stochastik",
+   "subject": "ma",
+   "name": "Abi: Stochastik",
+   "file": "abi-ma-stochastik.json",
+   "requires": [
+    "ma-wahrsch"
+   ],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [],
+   "level": 3
+  },
+  {
+   "id": "abi-ma-geometrie",
+   "subject": "ma",
+   "name": "Abi: Analytische Geometrie",
+   "file": "abi-ma-geometrie.json",
+   "requires": [
+    "ma-pythagoras"
+   ],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [
+    "geometrie"
+   ],
+   "level": 3
+  },
+  {
+   "id": "en-everyday",
+   "subject": "en",
+   "name": "School & everyday life",
+   "file": "en-everyday.json",
+   "requires": [],
+   "grades": [
+    5,
+    8
+   ],
+   "skills": [
+    "vokabeln"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-feelings",
+   "subject": "en",
+   "name": "Feelings & character",
+   "file": "en-feelings.json",
+   "requires": [],
+   "grades": [
+    6,
+    9
+   ],
+   "skills": [
+    "vokabeln"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-travel",
+   "subject": "en",
+   "name": "Travel: UK & Canada",
+   "file": "en-travel.json",
+   "requires": [],
+   "grades": [
+    6,
+    10
+   ],
+   "skills": [
+    "vokabeln"
+   ],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-media",
+   "subject": "en",
+   "name": "Media & technology",
+   "file": "en-media.json",
+   "requires": [
+    "en-everyday"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "vokabeln"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-environment",
+   "subject": "en",
+   "name": "Environment",
+   "file": "en-environment.json",
+   "requires": [
+    "en-travel"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "vokabeln"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-falsefriends",
+   "subject": "en",
+   "name": "False friends",
+   "file": "en-falsefriends.json",
+   "requires": [
+    "en-feelings"
+   ],
+   "grades": [
+    7,
+    10
+   ],
+   "skills": [
+    "vokabeln"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-lesen",
+   "subject": "en",
+   "name": "Reading",
+   "file": "en-lesen.json",
+   "requires": [],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "lesen"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-hoeren",
+   "subject": "en",
+   "name": "Listening",
+   "file": "en-hoeren.json",
+   "requires": [],
+   "grades": [
+    8,
+    10
+   ],
+   "skills": [
+    "hoeren"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-grammar",
+   "subject": "en",
+   "name": "Grammar",
+   "file": "en-grammar.json",
+   "requires": [
+    "en-everyday"
+   ],
+   "grades": [
+    6,
+    10
+   ],
+   "skills": [
+    "grammatik",
+    "zeiten"
+   ],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "en-schreiben",
+   "subject": "en",
+   "name": "Writing",
+   "file": "en-schreiben.json",
+   "requires": [],
+   "grades": [
+    7,
+    13
+   ],
+   "skills": [
+    "schreiben"
+   ],
+   "level": 3,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "abi-en-analysis",
+   "subject": "en",
+   "name": "Abi: Text analysis",
+   "file": "abi-en-analysis.json",
+   "requires": [
+    "en-lesen"
+   ],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [
+    "lesen",
+    "schreiben"
+   ],
+   "level": 3
+  },
+  {
+   "id": "abi-en-comment",
+   "subject": "en",
+   "name": "Abi: Comment and argumentation",
+   "file": "abi-en-comment.json",
+   "requires": [
+    "en-schreiben"
+   ],
+   "grades": [
+    11,
+    13
+   ],
+   "schools": [
+    "Gymnasium",
+    "Gesamtschule",
+    "Berufskolleg",
+    "Sonstige"
+   ],
+   "skills": [
+    "schreiben"
+   ],
+   "level": 3
+  },
+  {
+   "id": "nw-zelle",
+   "subject": "nw",
+   "name": "Bio: Zellen",
+   "file": "nw-zelle.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 1,
+   "fach": "bio"
+  },
+  {
+   "id": "nw-oekologie",
+   "subject": "nw",
+   "name": "Bio: Ökologie",
+   "file": "nw-oekologie.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge"
+   ],
+   "level": 1,
+   "fach": "bio"
+  },
+  {
+   "id": "nw-mensch",
+   "subject": "nw",
+   "name": "Bio: Der menschliche Körper",
+   "file": "nw-mensch.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 1,
+   "fach": "bio"
+  },
+  {
+   "id": "nw-genetik",
+   "subject": "nw",
+   "name": "Bio: Genetik und Evolution",
+   "file": "nw-genetik.json",
+   "requires": [
+    "nw-zelle"
+   ],
+   "grades": [
+    9,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge"
+   ],
+   "level": 3,
+   "fach": "bio"
+  },
+  {
+   "id": "nw-atom",
+   "subject": "nw",
+   "name": "Chemie: Atome und Periodensystem",
+   "file": "nw-atom.json",
+   "requires": [],
+   "grades": [
+    7,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 1,
+   "fach": "ch"
+  },
+  {
+   "id": "nw-reaktion",
+   "subject": "nw",
+   "name": "Chemie: Stoffe und Reaktionen",
+   "file": "nw-reaktion.json",
+   "requires": [
+    "nw-atom"
+   ],
+   "grades": [
+    7,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "formeln"
+   ],
+   "level": 2,
+   "fach": "ch"
+  },
+  {
+   "id": "nw-saeuren",
+   "subject": "nw",
+   "name": "Chemie: Säuren und Basen",
+   "file": "nw-saeuren.json",
+   "requires": [
+    "nw-atom"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 2,
+   "fach": "ch"
+  },
+  {
+   "id": "nw-mechanik",
+   "subject": "nw",
+   "name": "Physik: Bewegung und Kraft",
+   "file": "nw-mechanik.json",
+   "requires": [],
+   "grades": [
+    6,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen",
+    "formeln"
+   ],
+   "level": 1,
+   "fach": "ph"
+  },
+  {
+   "id": "nw-strom",
+   "subject": "nw",
+   "name": "Physik: Strom und Spannung",
+   "file": "nw-strom.json",
+   "requires": [
+    "nw-mechanik"
+   ],
+   "grades": [
+    7,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen",
+    "formeln"
+   ],
+   "level": 2,
+   "fach": "ph"
+  },
+  {
+   "id": "nw-energie",
+   "subject": "nw",
+   "name": "Physik: Energie",
+   "file": "nw-energie.json",
+   "requires": [
+    "nw-mechanik"
+   ],
+   "grades": [
+    7,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen"
+   ],
+   "level": 2,
+   "fach": "ph"
+  },
+  {
+   "id": "ges-antike",
+   "subject": "ges",
+   "name": "Geschichte: Frühzeit und Antike",
+   "file": "ges-antike.json",
+   "requires": [],
+   "grades": [
+    5,
+    8
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "daten"
+   ],
+   "level": 1,
+   "fach": "gesch"
+  },
+  {
+   "id": "ges-mittelalter",
+   "subject": "ges",
+   "name": "Geschichte: Mittelalter",
+   "file": "ges-mittelalter.json",
+   "requires": [
+    "ges-antike"
+   ],
+   "grades": [
+    6,
+    8
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "daten"
+   ],
+   "level": 1,
+   "fach": "gesch"
+  },
+  {
+   "id": "ges-neuzeit",
+   "subject": "ges",
+   "name": "Geschichte: Entdeckungen, Reformation, Revolution",
+   "file": "ges-neuzeit.json",
+   "requires": [
+    "ges-mittelalter"
+   ],
+   "grades": [
+    7,
+    9
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "daten",
+    "zusammenhaenge"
+   ],
+   "level": 2,
+   "fach": "gesch"
+  },
+  {
+   "id": "ges-19jh",
+   "subject": "ges",
+   "name": "Geschichte: Industrialisierung und Kaiserreich",
+   "file": "ges-19jh.json",
+   "requires": [
+    "ges-neuzeit"
+   ],
+   "grades": [
+    8,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge"
+   ],
+   "level": 2,
+   "fach": "gesch"
+  },
+  {
+   "id": "ges-ns",
+   "subject": "ges",
+   "name": "Geschichte: Weimarer Republik und Nationalsozialismus",
+   "file": "ges-ns.json",
+   "requires": [
+    "ges-19jh"
+   ],
+   "grades": [
+    9,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge",
+    "quellen"
+   ],
+   "level": 3,
+   "fach": "gesch"
+  },
+  {
+   "id": "ges-brd",
+   "subject": "ges",
+   "name": "Geschichte: Teilung und Einheit",
+   "file": "ges-brd.json",
+   "requires": [
+    "ges-ns"
+   ],
+   "grades": [
+    9,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "daten",
+    "zusammenhaenge"
+   ],
+   "level": 3,
+   "fach": "gesch"
+  },
+  {
+   "id": "ges-demokratie",
+   "subject": "ges",
+   "name": "Politik: Demokratie und Grundgesetz",
+   "file": "ges-demokratie.json",
+   "requires": [],
+   "grades": [
+    7,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "system",
+    "begriffe"
+   ],
+   "level": 2,
+   "fach": "pol"
+  },
+  {
+   "id": "ges-eu",
+   "subject": "ges",
+   "name": "Politik: Europäische Union",
+   "file": "ges-eu.json",
+   "requires": [
+    "ges-demokratie"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "system"
+   ],
+   "level": 2,
+   "fach": "pol"
+  },
+  {
+   "id": "ges-klima",
+   "subject": "ges",
+   "name": "Erdkunde: Klima und Klimawandel",
+   "file": "ges-klima.json",
+   "requires": [],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "klima"
+   ],
+   "level": 2,
+   "fach": "erd"
+  },
+  {
+   "id": "ges-global",
+   "subject": "ges",
+   "name": "Erdkunde: Globalisierung und Bevölkerung",
+   "file": "ges-global.json",
+   "requires": [
+    "ges-klima"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge",
+    "begriffe"
+   ],
+   "level": 3,
+   "fach": "erd"
+  },
+  {
+   "id": "wi-geld",
+   "subject": "wi",
+   "name": "Geld und Taschengeld",
+   "file": "wi-geld.json",
+   "requires": [],
+   "grades": [
+    5,
+    10
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen"
+   ],
+   "level": 1,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-markt",
+   "subject": "wi",
+   "name": "Markt, Angebot und Nachfrage",
+   "file": "wi-markt.json",
+   "requires": [
+    "wi-geld"
+   ],
+   "grades": [
+    7,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge"
+   ],
+   "level": 2,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-unternehmen",
+   "subject": "wi",
+   "name": "Unternehmen und Gründung",
+   "file": "wi-unternehmen.json",
+   "requires": [
+    "wi-markt"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 2,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-lohn",
+   "subject": "wi",
+   "name": "Arbeit, Lohn und Steuern",
+   "file": "wi-lohn.json",
+   "requires": [
+    "wi-geld"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen",
+    "begriffe"
+   ],
+   "level": 2,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-bank",
+   "subject": "wi",
+   "name": "Bank, Sparen und Kredit",
+   "file": "wi-bank.json",
+   "requires": [
+    "wi-geld"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen"
+   ],
+   "level": 2,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-verbraucher",
+   "subject": "wi",
+   "name": "Verbraucherrechte",
+   "file": "wi-verbraucher.json",
+   "requires": [],
+   "grades": [
+    7,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 2,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-beruf",
+   "subject": "wi",
+   "name": "Berufsorientierung",
+   "file": "wi-beruf.json",
+   "requires": [],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "begriffe"
+   ],
+   "level": 1,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-kalkulation",
+   "subject": "wi",
+   "name": "Preise, Rabatte, Kalkulation",
+   "file": "wi-kalkulation.json",
+   "requires": [
+    "wi-geld"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "rechnen"
+   ],
+   "level": 3,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-nachhaltig",
+   "subject": "wi",
+   "name": "Wirtschaft und Nachhaltigkeit",
+   "file": "wi-nachhaltig.json",
+   "requires": [
+    "wi-markt"
+   ],
+   "grades": [
+    8,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge"
+   ],
+   "level": 3,
+   "fach": "wi"
+  },
+  {
+   "id": "wi-staat",
+   "subject": "wi",
+   "name": "Staat, Steuern und Sozialstaat",
+   "file": "wi-staat.json",
+   "requires": [
+    "wi-lohn"
+   ],
+   "grades": [
+    9,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "zusammenhaenge"
+   ],
+   "level": 3,
+   "fach": "wi"
+  },
+  {
+   "id": "lo-reihen",
+   "subject": "lo",
+   "name": "Zahlenreihen",
+   "file": "lo-reihen.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "skills": [],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "lo-muster",
+   "subject": "lo",
+   "name": "Muster und Analogien",
+   "file": "lo-muster.json",
+   "requires": [
+    "lo-reihen"
+   ],
+   "grades": [
+    5,
+    13
+   ],
+   "skills": [],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "lo-raetsel",
+   "subject": "lo",
+   "name": "Denkrätsel",
+   "file": "lo-raetsel.json",
+   "requires": [],
+   "special": "riddle",
+   "grades": [
+    5,
+    13
+   ],
+   "skills": [],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "lo-schluss",
+   "subject": "lo",
+   "name": "Logisch schließen",
+   "file": "lo-schluss.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "lo-kalender",
+   "subject": "lo",
+   "name": "Wochentage und Kalender",
+   "file": "lo-kalender.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "lo-uhrzeit",
+   "subject": "lo",
+   "name": "Uhrzeiten und Dauer",
+   "file": "lo-uhrzeit.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "lo-buchstaben",
+   "subject": "lo",
+   "name": "Buchstabenfolgen",
+   "file": "lo-buchstaben.json",
+   "requires": [
+    "lo-reihen"
+   ],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "lo-codes",
+   "subject": "lo",
+   "name": "Codes knacken",
+   "file": "lo-codes.json",
+   "requires": [
+    "lo-buchstaben"
+   ],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "lo-kombi",
+   "subject": "lo",
+   "name": "Möglichkeiten zählen",
+   "file": "lo-kombi.json",
+   "requires": [
+    "lo-kalender"
+   ],
+   "grades": [
+    7,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 3
+  },
+  {
+   "id": "lo-matrix",
+   "subject": "lo",
+   "name": "Zahlenmatrizen",
+   "file": "lo-matrix.json",
+   "requires": [
+    "lo-reihen"
+   ],
+   "grades": [
+    7,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 3
+  },
+  {
+   "id": "ge-zahlen",
+   "subject": "ge",
+   "name": "Zahlenfolgen merken",
+   "file": "ge-zahlen.json",
+   "requires": [],
+   "special": "memory-digits",
+   "grades": [
+    5,
+    13
+   ],
+   "skills": [],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ge-muster",
+   "subject": "ge",
+   "name": "Muster nachtippen",
+   "file": "ge-muster.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "skills": [],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "ge-rueckwaerts",
+   "subject": "ge",
+   "name": "Zahlen rückwärts",
+   "file": "ge-rueckwaerts.json",
+   "requires": [
+    "ge-zahlen"
+   ],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "ge-buchstaben",
+   "subject": "ge",
+   "name": "Buchstaben merken",
+   "file": "ge-buchstaben.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "ge-reihenfolge",
+   "subject": "ge",
+   "name": "Reihenfolgen merken",
+   "file": "ge-reihenfolge.json",
+   "requires": [
+    "ge-muster"
+   ],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "ge-paare",
+   "subject": "ge",
+   "name": "Memory-Paare",
+   "file": "ge-paare.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "ge-kette",
+   "subject": "ge",
+   "name": "Rechenketten im Kopf",
+   "file": "ge-kette.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "ge-woerter",
+   "subject": "ge",
+   "name": "Wortlisten merken",
+   "file": "ge-woerter.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "ge-einkauf",
+   "subject": "ge",
+   "name": "Einkaufslisten merken",
+   "file": "ge-einkauf.json",
+   "requires": [
+    "ge-woerter"
+   ],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "ge-namen",
+   "subject": "ge",
+   "name": "Namen und Fakten merken",
+   "file": "ge-namen.json",
+   "requires": [
+    "ge-woerter"
+   ],
+   "grades": [
+    7,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 3
+  },
+  {
+   "id": "aw-erdkunde",
+   "subject": "aw",
+   "name": "Erdkunde",
+   "file": "aw-erdkunde.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "skills": [],
+   "level": 1,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "aw-ukcanada",
+   "subject": "aw",
+   "name": "UK und Kanada",
+   "file": "aw-ukcanada.json",
+   "requires": [],
+   "grades": [
+    7,
+    13
+   ],
+   "skills": [],
+   "level": 2,
+   "schools": [
+    "all"
+   ]
+  },
+  {
+   "id": "aw-europa",
+   "subject": "aw",
+   "name": "Europa: Länder und Hauptstädte",
+   "file": "aw-europa.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "karten"
+   ],
+   "level": 1,
+   "fach": "erd"
+  },
+  {
+   "id": "aw-welt",
+   "subject": "aw",
+   "name": "Welt: Länder und Kontinente",
+   "file": "aw-welt.json",
+   "requires": [
+    "aw-europa"
+   ],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [
+    "karten"
+   ],
+   "level": 2,
+   "fach": "erd"
+  },
+  {
+   "id": "aw-weltall",
+   "subject": "aw",
+   "name": "Weltall und Sonnensystem",
+   "file": "aw-weltall.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "aw-kultur",
+   "subject": "aw",
+   "name": "Kunst, Musik und Literatur",
+   "file": "aw-kultur.json",
+   "requires": [],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "aw-sport",
+   "subject": "aw",
+   "name": "Sport",
+   "file": "aw-sport.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1
+  },
+  {
+   "id": "aw-erfindungen",
+   "subject": "aw",
+   "name": "Erfindungen und Technik",
+   "file": "aw-erfindungen.json",
+   "requires": [],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  },
+  {
+   "id": "aw-redewendungen",
+   "subject": "aw",
+   "name": "Redewendungen",
+   "file": "aw-redewendungen.json",
+   "requires": [],
+   "grades": [
+    5,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 1,
+   "fach": "de"
+  },
+  {
+   "id": "aw-medien",
+   "subject": "aw",
+   "name": "Medien und Internet",
+   "file": "aw-medien.json",
+   "requires": [],
+   "grades": [
+    6,
+    13
+   ],
+   "schools": [
+    "all"
+   ],
+   "skills": [],
+   "level": 2
+  }
+ ]
 }

@@ -1,0 +1,1428 @@
+{
+ "id": "abi-physik",
+ "titel": "Abitur Physik: Grundlagen",
+ "stufe": "abitur",
+ "fach": "physik",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Physik",
+ "knoten": [
+  {
+   "id": "aphy-mechanik",
+   "titel": "Mechanik",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "nw-mechanik"
+   ],
+   "aufgaben": [
+    {
+     "id": "apme-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 2 m/s². Welche Geschwindigkeit hat es nach 5 s?",
+     "toleranz": 0.01,
+     "einheit": "m/s",
+     "loesung": 10,
+     "erklaerung": "v = a · t = 10 m/s."
+    },
+    {
+     "id": "apme-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 2 m/s². Welche Strecke legt es in 5 s zurück?",
+     "toleranz": 0.01,
+     "einheit": "m",
+     "loesung": 25,
+     "erklaerung": "s = ½ · a · t² = 25 m."
+    },
+    {
+     "id": "apme-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 3 m/s². Welche Geschwindigkeit hat es nach 4 s?",
+     "toleranz": 0.01,
+     "einheit": "m/s",
+     "loesung": 12,
+     "erklaerung": "v = a · t = 12 m/s."
+    },
+    {
+     "id": "apme-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 3 m/s². Welche Strecke legt es in 4 s zurück?",
+     "toleranz": 0.01,
+     "einheit": "m",
+     "loesung": 24,
+     "erklaerung": "s = ½ · a · t² = 24 m."
+    },
+    {
+     "id": "apme-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 1,5 m/s². Welche Geschwindigkeit hat es nach 10 s?",
+     "toleranz": 0.01,
+     "einheit": "m/s",
+     "loesung": 15,
+     "erklaerung": "v = a · t = 15 m/s."
+    },
+    {
+     "id": "apme-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 1,5 m/s². Welche Strecke legt es in 10 s zurück?",
+     "toleranz": 0.01,
+     "einheit": "m",
+     "loesung": 75,
+     "erklaerung": "s = ½ · a · t² = 75 m."
+    },
+    {
+     "id": "apme-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Stein fällt aus 5 m Höhe (ohne Luftwiderstand, g = 9,81 m/s²). Mit welcher Geschwindigkeit trifft er auf (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "m/s",
+     "loesung": 9.9,
+     "erklaerung": "Energieerhaltung: m·g·h = ½·m·v² ⇒ v = √(2gh) ≈ 9,9 m/s.",
+     "tags": [
+      "energie"
+     ]
+    },
+    {
+     "id": "apme-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Stein fällt aus 20 m Höhe (ohne Luftwiderstand, g = 9,81 m/s²). Mit welcher Geschwindigkeit trifft er auf (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "m/s",
+     "loesung": 19.8,
+     "erklaerung": "Energieerhaltung: m·g·h = ½·m·v² ⇒ v = √(2gh) ≈ 19,8 m/s.",
+     "tags": [
+      "energie"
+     ]
+    },
+    {
+     "id": "apme-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Stein fällt aus 45 m Höhe (ohne Luftwiderstand, g = 9,81 m/s²). Mit welcher Geschwindigkeit trifft er auf (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "m/s",
+     "loesung": 29.7,
+     "erklaerung": "Energieerhaltung: m·g·h = ½·m·v² ⇒ v = √(2gh) ≈ 29,7 m/s.",
+     "tags": [
+      "energie"
+     ]
+    },
+    {
+     "id": "apme-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kraft beschleunigt einen Körper der Masse 1.200 kg mit 2 m/s²?",
+     "toleranz": 0.01,
+     "einheit": "N",
+     "loesung": 2400,
+     "erklaerung": "F = m · a = 2.400 N.",
+     "tags": [
+      "newton"
+     ]
+    },
+    {
+     "id": "apme-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kraft beschleunigt einen Körper der Masse 80 kg mit 0,5 m/s²?",
+     "toleranz": 0.01,
+     "einheit": "N",
+     "loesung": 40,
+     "erklaerung": "F = m · a = 40 N.",
+     "tags": [
+      "newton"
+     ]
+    },
+    {
+     "id": "apme-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kraft beschleunigt einen Körper der Masse 0,5 kg mit 10 m/s²?",
+     "toleranz": 0.01,
+     "einheit": "N",
+     "loesung": 5,
+     "erklaerung": "F = m · a = 5 N.",
+     "tags": [
+      "newton"
+     ]
+    },
+    {
+     "id": "apme-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche kinetische Energie hat ein Körper mit m = 2 kg und v = 3 m/s?",
+     "einheit": "J",
+     "loesung": 9,
+     "erklaerung": "E = ½ · m · v² = 9 J.",
+     "tags": [
+      "energie"
+     ]
+    },
+    {
+     "id": "apme-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche kinetische Energie hat ein Körper mit m = 1.000 kg und v = 20 m/s?",
+     "einheit": "J",
+     "loesung": 200000,
+     "erklaerung": "E = ½ · m · v² = 200.000 J.",
+     "tags": [
+      "energie"
+     ]
+    },
+    {
+     "id": "apme-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Wagen (2 kg, 3 m/s) stößt vollkommen unelastisch auf einen ruhenden Wagen (1 kg). Wie schnell bewegen sich beide danach?",
+     "einheit": "m/s",
+     "loesung": 2,
+     "erklaerung": "Impulserhaltung: 2 · 3 = 3 · v ⇒ v = 2 m/s."
+    },
+    {
+     "id": "apme-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Körper (m = 0,5 kg) bewegt sich mit 4 m/s auf einer Kreisbahn mit r = 2 m. Wie groß ist die Zentripetalkraft?",
+     "einheit": "N",
+     "loesung": 4,
+     "erklaerung": "F = m · v² / r = 0,5 · 16 / 2 = 4 N."
+    },
+    {
+     "id": "apme-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kran hebt 500 kg in 10 s um 12 m. Welche Leistung braucht er mindestens (g = 9,81 m/s², auf ganze Watt)?",
+     "toleranz": 1,
+     "einheit": "W",
+     "loesung": 5886,
+     "erklaerung": "P = m·g·h / t = 500 · 9,81 · 12 / 10 ≈ 5886 W."
+    },
+    {
+     "id": "apme-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das erste Newtonsche Gesetz?",
+     "optionen": [
+      "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine resultierende Kraft wirkt.",
+      "F = m · a",
+      "actio = reactio",
+      "Energie bleibt erhalten"
+     ],
+     "loesung": "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine resultierende Kraft wirkt.",
+     "erklaerung": "Trägheitsprinzip."
+    },
+    {
+     "id": "apme-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das dritte Newtonsche Gesetz?",
+     "optionen": [
+      "Übt A eine Kraft auf B aus, übt B eine gleich große, entgegengesetzte Kraft auf A aus.",
+      "Kräfte addieren sich nie.",
+      "Schwere Körper fallen schneller.",
+      "Energie ist Kraft mal Zeit."
+     ],
+     "loesung": "Übt A eine Kraft auf B aus, übt B eine gleich große, entgegengesetzte Kraft auf A aus.",
+     "erklaerung": "Wechselwirkungsprinzip."
+    },
+    {
+     "id": "apme-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ohne Luftwiderstand fallen ein schwerer und ein leichter Körper gleich schnell.",
+     "optionen": [
+      "Die Fallbeschleunigung ist für alle Körper gleich.",
+      "Schwere Körper fallen immer schneller.",
+      "Leichte Körper fallen schneller."
+     ],
+     "begruendung": "Die Fallbeschleunigung ist für alle Körper gleich.",
+     "loesung": true,
+     "erklaerung": "Galilei; Hammer und Feder auf dem Mond."
+    }
+   ]
+  },
+  {
+   "id": "aphy-felder",
+   "titel": "Elektrische, magnetische und Gravitationsfelder",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "aphy-mechanik",
+    "nw-strom"
+   ],
+   "aufgaben": [
+    {
+     "id": "apfe-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "An einem Plattenkondensator liegen 200 V, der Plattenabstand ist 4 cm. Wie groß ist die Feldstärke E (in V/m)?",
+     "toleranz": 0.01,
+     "einheit": "V/m",
+     "loesung": 5000,
+     "erklaerung": "E = U / d = 200 V / 0,04 m = 5.000 V/m.",
+     "tags": [
+      "kondensator"
+     ]
+    },
+    {
+     "id": "apfe-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "An einem Plattenkondensator liegen 1.000 V, der Plattenabstand ist 5 cm. Wie groß ist die Feldstärke E (in V/m)?",
+     "toleranz": 0.01,
+     "einheit": "V/m",
+     "loesung": 20000,
+     "erklaerung": "E = U / d = 1.000 V / 0,05 m = 20.000 V/m.",
+     "tags": [
+      "kondensator"
+     ]
+    },
+    {
+     "id": "apfe-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "An einem Plattenkondensator liegen 50 V, der Plattenabstand ist 1 cm. Wie groß ist die Feldstärke E (in V/m)?",
+     "toleranz": 0.01,
+     "einheit": "V/m",
+     "loesung": 5000,
+     "erklaerung": "E = U / d = 50 V / 0,01 m = 5.000 V/m.",
+     "tags": [
+      "kondensator"
+     ]
+    },
+    {
+     "id": "apfe-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kondensator trägt bei 100 V die Ladung 2 µC. Wie groß ist seine Kapazität in µF?",
+     "toleranz": 0.0001,
+     "einheit": "µF",
+     "loesung": 0.02,
+     "erklaerung": "C = Q / U = 0,02 µF."
+    },
+    {
+     "id": "apfe-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kondensator trägt bei 50 V die Ladung 5 µC. Wie groß ist seine Kapazität in µF?",
+     "toleranz": 0.0001,
+     "einheit": "µF",
+     "loesung": 0.1,
+     "erklaerung": "C = Q / U = 0,1 µF."
+    },
+    {
+     "id": "apfe-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Abstand zweier Ladungen wird auf das 2-Fache geändert. Auf das Wievielfache ändert sich die Coulombkraft?",
+     "toleranz": 0.001,
+     "loesung": 0.25,
+     "erklaerung": "F ~ 1/r²: (1/2)² = 0,25.",
+     "tags": [
+      "coulomb"
+     ]
+    },
+    {
+     "id": "apfe-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Abstand zweier Ladungen wird auf das 3-Fache geändert. Auf das Wievielfache ändert sich die Coulombkraft?",
+     "toleranz": 0.001,
+     "loesung": 0.1111,
+     "erklaerung": "F ~ 1/r²: (1/3)² = 0,1111.",
+     "tags": [
+      "coulomb"
+     ]
+    },
+    {
+     "id": "apfe-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Abstand zweier Ladungen wird auf das 0,5-Fache geändert. Auf das Wievielfache ändert sich die Coulombkraft?",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "F ~ 1/r²: (1/0,5)² = 4.",
+     "tags": [
+      "coulomb"
+     ]
+    },
+    {
+     "id": "apfe-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Elektron durchläuft eine Spannung von 100 V. Welche Energie gewinnt es (in eV)?",
+     "einheit": "eV",
+     "loesung": 100,
+     "erklaerung": "W = e · U = 100 eV."
+    },
+    {
+     "id": "apfe-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Elektron (q = 1,6 · 10⁻¹⁹ C) fliegt mit 10⁶ m/s senkrecht durch ein Magnetfeld mit B = 0,01 T. Wie groß ist die Lorentzkraft (in 10⁻¹⁵ N)?",
+     "toleranz": 0.01,
+     "loesung": 1.6,
+     "erklaerung": "F = q · v · B = 1,6 · 10⁻¹⁹ · 10⁶ · 0,01 = 1,6 · 10⁻¹⁵ N."
+    },
+    {
+     "id": "apfe-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie verlaufen die Feldlinien zwischen den Platten eines geladenen Plattenkondensators?",
+     "optionen": [
+      "parallel und gleichmäßig von Plus nach Minus (homogenes Feld)",
+      "kreisförmig",
+      "von Minus nach Plus und gebogen",
+      "gar nicht"
+     ],
+     "loesung": "parallel und gleichmäßig von Plus nach Minus (homogenes Feld)",
+     "erklaerung": "Außerhalb ist das Feld nahezu null."
+    },
+    {
+     "id": "apfe-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Richtung hat die Lorentzkraft?",
+     "optionen": [
+      "senkrecht zur Bewegungsrichtung und zum Magnetfeld",
+      "parallel zur Bewegung",
+      "entlang der Feldlinien",
+      "immer nach unten"
+     ],
+     "loesung": "senkrecht zur Bewegungsrichtung und zum Magnetfeld",
+     "erklaerung": "Drei-Finger-Regel (UVW)."
+    },
+    {
+     "id": "apfe-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt die Lenzsche Regel?",
+     "optionen": [
+      "Der Induktionsstrom ist so gerichtet, dass er seiner Ursache entgegenwirkt.",
+      "Der Strom verstärkt immer die Ursache.",
+      "Induktion gibt es nur bei Gleichstrom.",
+      "Magnetfelder erzeugen nie Strom."
+     ],
+     "loesung": "Der Induktionsstrom ist so gerichtet, dass er seiner Ursache entgegenwirkt.",
+     "erklaerung": "Folge der Energieerhaltung."
+    },
+    {
+     "id": "apfe-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann wird in einer Spule eine Spannung induziert?",
+     "optionen": [
+      "wenn sich der magnetische Fluss durch die Spule ändert",
+      "nur wenn ein konstantes Magnetfeld vorhanden ist",
+      "wenn sie erwärmt wird",
+      "nie"
+     ],
+     "loesung": "wenn sich der magnetische Fluss durch die Spule ändert",
+     "erklaerung": "U_ind = −N · ΔΦ/Δt."
+    },
+    {
+     "id": "apfe-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie ändert sich die Gravitationskraft zwischen Erde und Satellit, wenn der Abstand vom Erdmittelpunkt verdoppelt wird?",
+     "optionen": [
+      "Sie sinkt auf ein Viertel.",
+      "Sie halbiert sich.",
+      "Sie bleibt gleich.",
+      "Sie verdoppelt sich."
+     ],
+     "loesung": "Sie sinkt auf ein Viertel.",
+     "erklaerung": "F ~ 1/r²."
+    },
+    {
+     "id": "apfe-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Feld in der Physik?",
+     "optionen": [
+      "ein Raumbereich, in dem auf geeignete Körper Kräfte wirken",
+      "eine Fläche auf dem Acker",
+      "ein elektrischer Leiter",
+      "eine Spule"
+     ],
+     "loesung": "ein Raumbereich, in dem auf geeignete Körper Kräfte wirken",
+     "erklaerung": "Feldstärke = Kraft pro Probeladung bzw. Probemasse."
+    },
+    {
+     "id": "apfe-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verändert sich die Kapazität eines Plattenkondensators, wenn der Plattenabstand halbiert wird?",
+     "optionen": [
+      "Sie verdoppelt sich.",
+      "Sie halbiert sich.",
+      "Sie bleibt gleich.",
+      "Sie vervierfacht sich."
+     ],
+     "loesung": "Sie verdoppelt sich.",
+     "erklaerung": "C = ε₀ · εᵣ · A / d."
+    },
+    {
+     "id": "apfe-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Magnetische Feldlinien sind geschlossen.",
+     "optionen": [
+      "Es gibt keine magnetischen Einzelpole.",
+      "Sie beginnen am Nordpol und enden im Nichts.",
+      "Sie existieren nur in Spulen."
+     ],
+     "begruendung": "Es gibt keine magnetischen Einzelpole.",
+     "loesung": true,
+     "erklaerung": "Elektrische Feldlinien beginnen und enden dagegen an Ladungen."
+    },
+    {
+     "id": "apfe-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Auf eine Ladung von 2 · 10⁻⁶ C wirkt im elektrischen Feld eine Kraft von 0,01 N. Wie groß ist die Feldstärke in V/m?",
+     "einheit": "V/m",
+     "loesung": 5000,
+     "erklaerung": "E = F / q = 0,01 / (2 · 10⁻⁶) = 5000 V/m."
+    },
+    {
+     "id": "apfe-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie bewegt sich ein Elektron, das senkrecht in ein homogenes Magnetfeld fliegt?",
+     "optionen": [
+      "auf einer Kreisbahn",
+      "geradeaus weiter",
+      "auf einer Parabel",
+      "es bleibt stehen"
+     ],
+     "loesung": "auf einer Kreisbahn",
+     "erklaerung": "Die Lorentzkraft wirkt als Zentripetalkraft."
+    }
+   ]
+  },
+  {
+   "id": "aphy-wellen",
+   "titel": "Schwingungen und Wellen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "aphy-mechanik"
+   ],
+   "aufgaben": [
+    {
+     "id": "apwe-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Eine Schwingung hat die Frequenz 50 Hz. Wie groß ist die Periodendauer T (in s)?",
+     "toleranz": 0.0001,
+     "einheit": "s",
+     "loesung": 0.02,
+     "erklaerung": "T = 1 / f = 0,02 s."
+    },
+    {
+     "id": "apwe-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Eine Schwingung hat die Frequenz 440 Hz. Wie groß ist die Periodendauer T (in s)?",
+     "toleranz": 0.0001,
+     "einheit": "s",
+     "loesung": 0.0022727272727272726,
+     "erklaerung": "T = 1 / f = 0,002273 s."
+    },
+    {
+     "id": "apwe-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Eine Schwingung hat die Frequenz 0,5 Hz. Wie groß ist die Periodendauer T (in s)?",
+     "toleranz": 0.0001,
+     "einheit": "s",
+     "loesung": 2,
+     "erklaerung": "T = 1 / f = 2 s."
+    },
+    {
+     "id": "apwe-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Schall in Luft hat die Frequenz 340 Hz, die Ausbreitungsgeschwindigkeit ist 340 m/s. Wie groß ist die Wellenlänge (in m)?",
+     "toleranz": 0.001,
+     "einheit": "m",
+     "loesung": 1,
+     "erklaerung": "λ = c / f = 1 m.",
+     "tags": [
+      "wellenlaenge"
+     ]
+    },
+    {
+     "id": "apwe-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Schall in Luft hat die Frequenz 1.700 Hz, die Ausbreitungsgeschwindigkeit ist 340 m/s. Wie groß ist die Wellenlänge (in m)?",
+     "toleranz": 0.001,
+     "einheit": "m",
+     "loesung": 0.2,
+     "erklaerung": "λ = c / f = 0,2 m.",
+     "tags": [
+      "wellenlaenge"
+     ]
+    },
+    {
+     "id": "apwe-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Radiowelle hat die Frequenz 100.000.000 Hz, die Ausbreitungsgeschwindigkeit ist 300.000.000 m/s. Wie groß ist die Wellenlänge (in m)?",
+     "toleranz": 0.001,
+     "einheit": "m",
+     "loesung": 3,
+     "erklaerung": "λ = c / f = 3 m.",
+     "tags": [
+      "wellenlaenge"
+     ]
+    },
+    {
+     "id": "apwe-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist die Periodendauer eines Fadenpendels mit l = 1 m (kleine Auslenkung, auf zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "s",
+     "loesung": 2.01,
+     "erklaerung": "T = 2π · √(l/g) ≈ 2,01 s.",
+     "tags": [
+      "pendel"
+     ]
+    },
+    {
+     "id": "apwe-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist die Periodendauer eines Fadenpendels mit l = 0,25 m (kleine Auslenkung, auf zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "s",
+     "loesung": 1,
+     "erklaerung": "T = 2π · √(l/g) ≈ 1 s.",
+     "tags": [
+      "pendel"
+     ]
+    },
+    {
+     "id": "apwe-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist die Periodendauer eines Fadenpendels mit l = 4 m (kleine Auslenkung, auf zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "s",
+     "loesung": 4.01,
+     "erklaerung": "T = 2π · √(l/g) ≈ 4,01 s.",
+     "tags": [
+      "pendel"
+     ]
+    },
+    {
+     "id": "apwe-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Federpendel hat m = 0,5 kg und D = 50 N/m. Wie groß ist die Periodendauer (auf zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "s",
+     "loesung": 0.63,
+     "erklaerung": "T = 2π · √(m/D) ≈ 0,63 s."
+    },
+    {
+     "id": "apwe-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Federpendel hat m = 2 kg und D = 200 N/m. Wie groß ist die Periodendauer (auf zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "s",
+     "loesung": 0.63,
+     "erklaerung": "T = 2π · √(m/D) ≈ 0,63 s."
+    },
+    {
+     "id": "apwe-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann tritt bei zwei Wellen konstruktive Interferenz auf?",
+     "optionen": [
+      "bei einem Gangunterschied von einem ganzzahligen Vielfachen der Wellenlänge",
+      "bei einem Gangunterschied von λ/2",
+      "nie",
+      "nur bei Schall"
+     ],
+     "loesung": "bei einem Gangunterschied von einem ganzzahligen Vielfachen der Wellenlänge",
+     "erklaerung": "Destruktiv: Gangunterschied (k + ½) · λ."
+    },
+    {
+     "id": "apwe-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was unterscheidet Longitudinal- von Transversalwellen?",
+     "optionen": [
+      "Longitudinal: Schwingung in Ausbreitungsrichtung. Transversal: senkrecht dazu.",
+      "Es gibt keinen Unterschied.",
+      "Longitudinalwellen sind immer Licht.",
+      "Transversalwellen gibt es nur im Wasser."
+     ],
+     "loesung": "Longitudinal: Schwingung in Ausbreitungsrichtung. Transversal: senkrecht dazu.",
+     "erklaerung": "Schall in Luft: longitudinal. Licht: transversal."
+    },
+    {
+     "id": "apwe-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt der Doppelspaltversuch mit Licht?",
+     "optionen": [
+      "Licht hat Welleneigenschaften (Interferenz).",
+      "Licht besteht nur aus Teilchen.",
+      "Licht ist unendlich schnell.",
+      "Licht wird nicht gebeugt."
+     ],
+     "loesung": "Licht hat Welleneigenschaften (Interferenz).",
+     "erklaerung": "Helle und dunkle Streifen."
+    },
+    {
+     "id": "apwe-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie ändert sich der Streifenabstand beim Doppelspalt, wenn man rotes statt blaues Licht verwendet?",
+     "optionen": [
+      "Er wird größer.",
+      "Er wird kleiner.",
+      "Er bleibt gleich.",
+      "Es gibt keine Streifen mehr."
+     ],
+     "loesung": "Er wird größer.",
+     "erklaerung": "Größere Wellenlänge ⇒ größerer Abstand."
+    },
+    {
+     "id": "apwe-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt der Doppler-Effekt?",
+     "optionen": [
+      "die Frequenzänderung bei Bewegung von Sender oder Empfänger",
+      "die Reflexion an Wänden",
+      "die Brechung an Glas",
+      "die Dämpfung einer Schwingung"
+     ],
+     "loesung": "die Frequenzänderung bei Bewegung von Sender oder Empfänger",
+     "erklaerung": "Ein näherkommender Krankenwagen klingt höher."
+    },
+    {
+     "id": "apwe-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine stehende Welle?",
+     "optionen": [
+      "die Überlagerung zweier gegenläufiger Wellen gleicher Frequenz mit festen Knoten und Bäuchen",
+      "eine Welle, die sich nicht bewegt, weil sie gedämpft ist",
+      "eine Welle im Vakuum",
+      "eine Schallwelle in Wasser"
+     ],
+     "loesung": "die Überlagerung zweier gegenläufiger Wellen gleicher Frequenz mit festen Knoten und Bäuchen",
+     "erklaerung": "Beispiel: Gitarrensaite."
+    },
+    {
+     "id": "apwe-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Resonanz?",
+     "optionen": [
+      "starkes Mitschwingen, wenn die Erregerfrequenz der Eigenfrequenz entspricht",
+      "das Abklingen einer Schwingung",
+      "eine Reflexion",
+      "eine Brechung"
+     ],
+     "loesung": "starkes Mitschwingen, wenn die Erregerfrequenz der Eigenfrequenz entspricht",
+     "erklaerung": "Kann Brücken gefährden."
+    },
+    {
+     "id": "apwe-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Schall breitet sich im Vakuum aus.",
+     "optionen": [
+      "Schall braucht ein Medium.",
+      "Schall ist schneller als Licht.",
+      "Im Vakuum ist Schall lauter."
+     ],
+     "begruendung": "Schall braucht ein Medium.",
+     "loesung": false,
+     "erklaerung": "Licht dagegen breitet sich im Vakuum aus."
+    },
+    {
+     "id": "apwe-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Amplitude einer Schwingung?",
+     "optionen": [
+      "die maximale Auslenkung aus der Ruhelage",
+      "die Anzahl der Schwingungen pro Sekunde",
+      "die Dauer einer Schwingung",
+      "die Ausbreitungsgeschwindigkeit"
+     ],
+     "loesung": "die maximale Auslenkung aus der Ruhelage",
+     "erklaerung": "Frequenz: Schwingungen pro Sekunde."
+    }
+   ]
+  },
+  {
+   "id": "aphy-quanten",
+   "titel": "Quantenphysik",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "aphy-wellen"
+   ],
+   "aufgaben": [
+    {
+     "id": "apqu-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Energie hat ein Photon mit f = 5 · 10¹⁴ Hz (h = 6,626 · 10⁻³⁴ Js)? Gib das Ergebnis in 10⁻¹⁹ J an (zwei Nachkommastellen).",
+     "toleranz": 0.02,
+     "loesung": 3.31,
+     "erklaerung": "E = h · f = 3,31 · 10⁻¹⁹ J.",
+     "tags": [
+      "photon"
+     ]
+    },
+    {
+     "id": "apqu-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Energie hat ein Photon mit f = 6 · 10¹⁴ Hz (h = 6,626 · 10⁻³⁴ Js)? Gib das Ergebnis in 10⁻¹⁹ J an (zwei Nachkommastellen).",
+     "toleranz": 0.02,
+     "loesung": 3.98,
+     "erklaerung": "E = h · f = 3,98 · 10⁻¹⁹ J.",
+     "tags": [
+      "photon"
+     ]
+    },
+    {
+     "id": "apqu-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Energie hat ein Photon mit f = 10 · 10¹⁴ Hz (h = 6,626 · 10⁻³⁴ Js)? Gib das Ergebnis in 10⁻¹⁹ J an (zwei Nachkommastellen).",
+     "toleranz": 0.02,
+     "loesung": 6.63,
+     "erklaerung": "E = h · f = 6,63 · 10⁻¹⁹ J.",
+     "tags": [
+      "photon"
+     ]
+    },
+    {
+     "id": "apqu-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Energie hat ein Photon mit λ = 500 nm in eV (h = 6,626 · 10⁻³⁴ Js, c = 3 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C; zwei Nachkommastellen)?",
+     "toleranz": 0.02,
+     "einheit": "eV",
+     "loesung": 2.48,
+     "erklaerung": "E = h·c/λ ≈ 2,48 eV."
+    },
+    {
+     "id": "apqu-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Energie hat ein Photon mit λ = 400 nm in eV (h = 6,626 · 10⁻³⁴ Js, c = 3 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C; zwei Nachkommastellen)?",
+     "toleranz": 0.02,
+     "einheit": "eV",
+     "loesung": 3.1,
+     "erklaerung": "E = h·c/λ ≈ 3,1 eV."
+    },
+    {
+     "id": "apqu-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Licht mit Photonenenergie 3 eV trifft auf ein Metall mit Austrittsarbeit 2,3 eV. Welche maximale kinetische Energie haben die Elektronen (eV)?",
+     "toleranz": 0.01,
+     "einheit": "eV",
+     "loesung": 0.7,
+     "erklaerung": "E_kin = h·f − W_A = 0,7 eV.",
+     "tags": [
+      "fotoeffekt"
+     ]
+    },
+    {
+     "id": "apqu-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Licht mit Photonenenergie 4,5 eV trifft auf ein Metall mit Austrittsarbeit 2,1 eV. Welche maximale kinetische Energie haben die Elektronen (eV)?",
+     "toleranz": 0.01,
+     "einheit": "eV",
+     "loesung": 2.4,
+     "erklaerung": "E_kin = h·f − W_A = 2,4 eV.",
+     "tags": [
+      "fotoeffekt"
+     ]
+    },
+    {
+     "id": "apqu-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wovon hängt die maximale Energie der Fotoelektronen ab?",
+     "optionen": [
+      "von der Frequenz des Lichts",
+      "von der Intensität des Lichts",
+      "von der Beleuchtungsdauer",
+      "von der Größe der Platte"
+     ],
+     "loesung": "von der Frequenz des Lichts",
+     "erklaerung": "Die Intensität bestimmt nur die Anzahl der Elektronen."
+    },
+    {
+     "id": "apqu-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt der Fotoeffekt?",
+     "optionen": [
+      "Licht gibt Energie in Portionen (Photonen) ab.",
+      "Licht ist nur eine Welle.",
+      "Elektronen sind Wellen ohne Masse.",
+      "Metalle leuchten."
+     ],
+     "loesung": "Licht gibt Energie in Portionen (Photonen) ab.",
+     "erklaerung": "Einstein erhielt dafür 1921 den Nobelpreis."
+    },
+    {
+     "id": "apqu-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt die de-Broglie-Wellenlänge?",
+     "optionen": [
+      "die Wellenlänge, die einem Teilchen mit Impuls p zugeordnet wird: λ = h / p",
+      "die Wellenlänge des Lichts",
+      "die Größe eines Atoms",
+      "die Geschwindigkeit eines Elektrons"
+     ],
+     "loesung": "die Wellenlänge, die einem Teilchen mit Impuls p zugeordnet wird: λ = h / p",
+     "erklaerung": "Elektronen zeigen Interferenz."
+    },
+    {
+     "id": "apqu-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt die Heisenbergsche Unbestimmtheitsrelation?",
+     "optionen": [
+      "Ort und Impuls eines Quantenobjekts sind nicht gleichzeitig beliebig genau bestimmt.",
+      "Messgeräte sind ungenau.",
+      "Elektronen haben keinen Ort.",
+      "Licht ist unendlich schnell."
+     ],
+     "loesung": "Ort und Impuls eines Quantenobjekts sind nicht gleichzeitig beliebig genau bestimmt.",
+     "erklaerung": "Δx · Δp ≥ h/(4π)."
+    },
+    {
+     "id": "apqu-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was beobachtet man, wenn Elektronen einzeln durch einen Doppelspalt fliegen?",
+     "optionen": [
+      "Nach vielen Elektronen entsteht trotzdem ein Interferenzmuster.",
+      "Es entstehen nur zwei Streifen.",
+      "Die Elektronen verschwinden.",
+      "Es entsteht gar kein Muster."
+     ],
+     "loesung": "Nach vielen Elektronen entsteht trotzdem ein Interferenzmuster.",
+     "erklaerung": "Wahrscheinlichkeitsdeutung der Quantenphysik."
+    },
+    {
+     "id": "apqu-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert mit dem Interferenzmuster, wenn man misst, durch welchen Spalt jedes Elektron fliegt?",
+     "optionen": [
+      "Es verschwindet.",
+      "Es wird schärfer.",
+      "Es verdoppelt sich.",
+      "Nichts."
+     ],
+     "loesung": "Es verschwindet.",
+     "erklaerung": "Welcher-Weg-Information zerstört die Interferenz."
+    },
+    {
+     "id": "apqu-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Welle-Teilchen-Dualismus?",
+     "optionen": [
+      "Quantenobjekte zeigen je nach Experiment Wellen- oder Teilcheneigenschaften.",
+      "Wellen und Teilchen sind dasselbe.",
+      "Nur Licht ist eine Welle.",
+      "Nur Elektronen sind Teilchen."
+     ],
+     "loesung": "Quantenobjekte zeigen je nach Experiment Wellen- oder Teilcheneigenschaften.",
+     "erklaerung": "Beides sind Modelle für dasselbe Objekt."
+    },
+    {
+     "id": "apqu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Einheit hat das Plancksche Wirkungsquantum h?",
+     "optionen": [
+      "Js (Joule mal Sekunde)",
+      "J/s (Watt)",
+      "eV/m",
+      "N/m"
+     ],
+     "loesung": "Js (Joule mal Sekunde)",
+     "erklaerung": "h ≈ 6,626 · 10⁻³⁴ Js."
+    },
+    {
+     "id": "apqu-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Mit sehr hellem rotem Licht kann man immer Elektronen aus jedem Metall lösen.",
+     "optionen": [
+      "Unterhalb der Grenzfrequenz löst auch helles Licht keine Elektronen.",
+      "Helles Licht hat immer genug Energie.",
+      "Rotes Licht hat die höchste Energie."
+     ],
+     "begruendung": "Unterhalb der Grenzfrequenz löst auch helles Licht keine Elektronen.",
+     "loesung": false,
+     "erklaerung": "Entscheidend ist die Energie des einzelnen Photons."
+    },
+    {
+     "id": "apqu-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Austrittsarbeit?",
+     "optionen": [
+      "die Mindestenergie, um ein Elektron aus dem Metall zu lösen",
+      "die Energie eines Photons",
+      "die Spannung einer Batterie",
+      "die Arbeit beim Heben eines Körpers"
+     ],
+     "loesung": "die Mindestenergie, um ein Elektron aus dem Metall zu lösen",
+     "erklaerung": "Sie hängt vom Metall ab."
+    },
+    {
+     "id": "apqu-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie ändert sich die de-Broglie-Wellenlänge eines Elektrons, wenn sich sein Impuls verdoppelt?",
+     "optionen": [
+      "Sie halbiert sich.",
+      "Sie verdoppelt sich.",
+      "Sie bleibt gleich.",
+      "Sie vervierfacht sich."
+     ],
+     "loesung": "Sie halbiert sich.",
+     "erklaerung": "λ = h / p."
+    },
+    {
+     "id": "apqu-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Farbe hat Licht mit der höchsten Photonenenergie im sichtbaren Bereich?",
+     "optionen": [
+      "violett",
+      "rot",
+      "gelb",
+      "grün"
+     ],
+     "loesung": "violett",
+     "erklaerung": "Kürzeste Wellenlänge, höchste Frequenz."
+    },
+    {
+     "id": "apqu-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Photon hat die Energie 3,3 · 10⁻¹⁹ J. Welche Frequenz hat es in 10¹⁴ Hz (h = 6,6 · 10⁻³⁴ Js)?",
+     "toleranz": 0.01,
+     "loesung": 5,
+     "erklaerung": "f = E / h = 3,3 · 10⁻¹⁹ / 6,6 · 10⁻³⁴ = 5 · 10¹⁴ Hz."
+    }
+   ]
+  },
+  {
+   "id": "aphy-kern",
+   "titel": "Atom- und Kernphysik",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "aphy-quanten"
+   ],
+   "aufgaben": [
+    {
+     "id": "apke-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Elektron im Wasserstoffatom springt von n = 3 nach n = 2 (Eₙ = −13,6 eV / n²). Welche Energie hat das Photon (eV, zwei Nachkommastellen)?",
+     "toleranz": 0.02,
+     "einheit": "eV",
+     "loesung": 1.89,
+     "erklaerung": "ΔE = 13,6 · (1/2² − 1/3²) ≈ 1,89 eV.",
+     "tags": [
+      "bohr"
+     ]
+    },
+    {
+     "id": "apke-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Elektron im Wasserstoffatom springt von n = 2 nach n = 1 (Eₙ = −13,6 eV / n²). Welche Energie hat das Photon (eV, zwei Nachkommastellen)?",
+     "toleranz": 0.02,
+     "einheit": "eV",
+     "loesung": 10.2,
+     "erklaerung": "ΔE = 13,6 · (1/1² − 1/2²) ≈ 10,2 eV.",
+     "tags": [
+      "bohr"
+     ]
+    },
+    {
+     "id": "apke-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Elektron im Wasserstoffatom springt von n = 4 nach n = 2 (Eₙ = −13,6 eV / n²). Welche Energie hat das Photon (eV, zwei Nachkommastellen)?",
+     "toleranz": 0.02,
+     "einheit": "eV",
+     "loesung": 2.55,
+     "erklaerung": "ΔE = 13,6 · (1/2² − 1/4²) ≈ 2,55 eV.",
+     "tags": [
+      "bohr"
+     ]
+    },
+    {
+     "id": "apke-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Probe enthält 800 radioaktive Kerne mit der Halbwertszeit 5 Tage. Wie viele sind nach 15 Tagen noch nicht zerfallen?",
+     "loesung": 100,
+     "erklaerung": "N = N₀ · (½)^(t/T) = 800 · (½)^3 = 100.",
+     "tags": [
+      "halbwertszeit"
+     ]
+    },
+    {
+     "id": "apke-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Probe enthält 1.000 radioaktive Kerne mit der Halbwertszeit 8 Tage. Wie viele sind nach 24 Tagen noch nicht zerfallen?",
+     "loesung": 125,
+     "erklaerung": "N = N₀ · (½)^(t/T) = 1.000 · (½)^3 = 125.",
+     "tags": [
+      "halbwertszeit"
+     ]
+    },
+    {
+     "id": "apke-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Probe enthält 6.400 radioaktive Kerne mit der Halbwertszeit 2 Tage. Wie viele sind nach 10 Tagen noch nicht zerfallen?",
+     "loesung": 200,
+     "erklaerung": "N = N₀ · (½)^(t/T) = 6.400 · (½)^5 = 200.",
+     "tags": [
+      "halbwertszeit"
+     ]
+    },
+    {
+     "id": "apke-007",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Strahlungsarten zu.",
+     "loesung": [
+      [
+       "α-Strahlung",
+       "Heliumkerne, durch Papier abschirmbar"
+      ],
+      [
+       "β⁻-Strahlung",
+       "Elektronen, durch einige mm Aluminium abschirmbar"
+      ],
+      [
+       "γ-Strahlung",
+       "energiereiche Photonen, Blei schwächt sie"
+      ]
+     ],
+     "erklaerung": "Die Durchdringungsfähigkeit nimmt von α über β zu γ zu."
+    },
+    {
+     "id": "apke-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert beim β⁻-Zerfall im Kern?",
+     "optionen": [
+      "Ein Neutron wandelt sich in ein Proton um, ein Elektron (und ein Antineutrino) wird ausgesandt.",
+      "Ein Proton wird zu einem Neutron.",
+      "Ein Heliumkern wird ausgesandt.",
+      "Der Kern spaltet sich in zwei Teile."
+     ],
+     "loesung": "Ein Neutron wandelt sich in ein Proton um, ein Elektron (und ein Antineutrino) wird ausgesandt.",
+     "erklaerung": "Die Ordnungszahl steigt um 1."
+    },
+    {
+     "id": "apke-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie ändern sich Massen- und Ordnungszahl beim α-Zerfall?",
+     "optionen": [
+      "Massenzahl −4, Ordnungszahl −2",
+      "Massenzahl −2, Ordnungszahl −4",
+      "beide +1",
+      "keine Änderung"
+     ],
+     "loesung": "Massenzahl −4, Ordnungszahl −2",
+     "erklaerung": "Ein Heliumkern (2 p, 2 n) verlässt den Kern."
+    },
+    {
+     "id": "apke-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Radium-226 (Ordnungszahl 88) zerfällt durch α-Zerfall. Welche Ordnungszahl hat der Tochterkern?",
+     "loesung": 86,
+     "erklaerung": "88 − 2 = 86 (Radon)."
+    },
+    {
+     "id": "apke-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Woher stammt die Energie der Sonne?",
+     "optionen": [
+      "aus der Kernfusion von Wasserstoff zu Helium",
+      "aus Kernspaltung von Uran",
+      "aus Verbrennung",
+      "aus Reibung"
+     ],
+     "loesung": "aus der Kernfusion von Wasserstoff zu Helium",
+     "erklaerung": "Massendefekt: E = Δm · c²."
+    },
+    {
+     "id": "apke-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was erklärt das Bohrsche Atommodell?",
+     "optionen": [
+      "die Linienspektren durch diskrete Energieniveaus der Elektronen",
+      "die Radioaktivität",
+      "die Kernfusion",
+      "die Gravitation"
+     ],
+     "loesung": "die Linienspektren durch diskrete Energieniveaus der Elektronen",
+     "erklaerung": "Photonenenergie = Differenz zweier Niveaus."
+    },
+    {
+     "id": "apke-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Massendefekt?",
+     "optionen": [
+      "Die Masse eines Kerns ist kleiner als die Summe der Massen seiner Nukleonen.",
+      "Kerne haben keine Masse.",
+      "Elektronen sind schwerer als Protonen.",
+      "Neutronen verlieren Masse."
+     ],
+     "loesung": "Die Masse eines Kerns ist kleiner als die Summe der Massen seiner Nukleonen.",
+     "erklaerung": "Die fehlende Masse entspricht der Bindungsenergie."
+    },
+    {
+     "id": "apke-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Einheit der Aktivität?",
+     "optionen": [
+      "Becquerel (1 Zerfall pro Sekunde)",
+      "Sievert",
+      "Gray",
+      "Joule"
+     ],
+     "loesung": "Becquerel (1 Zerfall pro Sekunde)",
+     "erklaerung": "Sievert: Äquivalentdosis."
+    },
+    {
+     "id": "apke-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum setzen Kernspaltung schwerer Kerne und Kernfusion leichter Kerne Energie frei?",
+     "optionen": [
+      "Weil die Bindungsenergie pro Nukleon zum Eisen hin zunimmt.",
+      "Weil Masse dabei entsteht.",
+      "Weil Elektronen freigesetzt werden.",
+      "Weil Neutronen schneller werden."
+     ],
+     "loesung": "Weil die Bindungsenergie pro Nukleon zum Eisen hin zunimmt.",
+     "erklaerung": "Maximum der Bindungsenergie pro Nukleon bei Eisen/Nickel."
+    },
+    {
+     "id": "apke-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was löst eine Kettenreaktion bei der Spaltung von U-235 aus?",
+     "optionen": [
+      "die bei jeder Spaltung freigesetzten Neutronen",
+      "die Wärme",
+      "die Elektronen",
+      "die γ-Strahlung"
+     ],
+     "loesung": "die bei jeder Spaltung freigesetzten Neutronen",
+     "erklaerung": "Im Reaktor wird sie mit Steuerstäben kontrolliert."
+    },
+    {
+     "id": "apke-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Energie entspricht einem Massendefekt von 1 · 10⁻³⁰ kg (c = 3 · 10⁸ m/s)? Gib das Ergebnis in 10⁻¹³ J an.",
+     "toleranz": 0.01,
+     "loesung": 0.9,
+     "erklaerung": "E = m · c² = 10⁻³⁰ · 9 · 10¹⁶ = 9 · 10⁻¹⁴ J = 0,9 · 10⁻¹³ J."
+    },
+    {
+     "id": "apke-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Man kann vorhersagen, wann ein einzelner radioaktiver Kern zerfällt.",
+     "optionen": [
+      "Der Zerfall ist zufällig; nur für viele Kerne gilt die Halbwertszeit statistisch.",
+      "Jeder Kern zerfällt genau nach einer Halbwertszeit.",
+      "Kerne zerfallen nie."
+     ],
+     "begruendung": "Der Zerfall ist zufällig; nur für viele Kerne gilt die Halbwertszeit statistisch.",
+     "loesung": false,
+     "erklaerung": "Zufallsprozess."
+    },
+    {
+     "id": "apke-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Woraus besteht ein Atomkern?",
+     "optionen": [
+      "aus Protonen und Neutronen",
+      "aus Elektronen",
+      "aus Photonen",
+      "nur aus Protonen"
+     ],
+     "loesung": "aus Protonen und Neutronen",
+     "erklaerung": "Zusammen heißen sie Nukleonen."
+    },
+    {
+     "id": "apke-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Isotope in der Kernphysik?",
+     "optionen": [
+      "Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl",
+      "Kerne mit verschiedener Protonenzahl",
+      "Elektronen in verschiedenen Schalen",
+      "zerfallene Kerne"
+     ],
+     "loesung": "Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl",
+     "erklaerung": "Beispiel: U-235 und U-238."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "brueckenkurs-mathe",
+ "name": "Brückenkurs Mathe",
+ "long": "Für den Studienstart in WiMINT-Fächern, gegliedert nach dem cosh-Mindestanforderungskatalog (Version 3.0)",
+ "region": "Studium",
+ "suggest": {
+  "stages": [
+   "studium"
+  ]
+ },
+ "modi": [
+  {
+   "label": "Einstiegstest · 12 Aufgaben",
+   "n": 12,
+   "einstieg": true,
+   "note": "Je zwei Aufgaben aus jedem Bereich. Danach siehst du, wo du Lücken hast."
+  },
+  {
+   "label": "Gemischt üben",
+   "n": 10,
+   "note": "Aufgaben reihum aus allen Bereichen."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Allgemeine Kompetenzen",
+   "note": "Überschlagen, Einheiten, Plausibilität, mathematische Logik.",
+   "topics": [
+    "bk-kompetenzen"
+   ]
+  },
+  {
+   "title": "Elementare Algebra",
+   "note": "Brüche, Terme, Potenzen, Logarithmen, Prozent, Gleichungen, Ungleichungen.",
+   "topics": [
+    "bk-terme",
+    "bk-potenzen-log",
+    "bk-prozent",
+    "bk-gleichungen",
+    "bk-ungleichungen"
+   ]
+  },
+  {
+   "title": "Geometrie und Trigonometrie",
+   "note": "Flächen, Körper, Strahlensätze, Bogenmaß, Einheitskreis.",
+   "topics": [
+    "bk-geometrie",
+    "bk-trigonometrie"
+   ]
+  },
+  {
+   "title": "Analysis",
+   "note": "Funktionen, Ableitungen, Integrale.",
+   "topics": [
+    "bk-funktionen",
+    "bk-ableitung",
+    "bk-integral"
+   ]
+  },
+  {
+   "title": "Lineare Algebra und Analytische Geometrie",
+   "note": "Gleichungssysteme, Vektoren, Geraden, Ebenen.",
+   "topics": [
+    "bk-lgs",
+    "bk-vektoren"
+   ]
+  },
+  {
+   "title": "Stochastik",
+   "note": "Kombinatorik, Wahrscheinlichkeit, Kennzahlen.",
+   "topics": [
+    "bk-stochastik"
+   ]
+  }
+ ],
+ "modiTitel": "Einstieg und Training"
+}

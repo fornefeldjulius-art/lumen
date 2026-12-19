@@ -1,0 +1,75 @@
+{
+ "id": "msa-deutsch",
+ "name": "Deutsch Mittlerer Schulabschluss",
+ "long": "Bundesweit nach den KMK-Bildungsstandards (2022): Lesen, Schreiben, Sprache",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "ZP10",
+   "Abschluss Klasse 9/10"
+  ],
+  "grades": [
+   9,
+   10
+  ]
+ },
+ "modi": [
+  {
+   "label": "Gemischt üben · alle Bereiche",
+   "n": 10,
+   "note": "Aufgaben reihum aus Lesen, Schreiben und Sprache. Schreibaufgaben findest du unten in den Bereichen."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Lesen: Sachtexte, Literatur, Diagramme",
+   "note": "Leseverstehen mit eigenen Übungstexten, sprachliche Mittel, Operatoren.",
+   "topics": [
+    "md-operatoren",
+    "md-lesen-sachtext",
+    "md-lesen-literatur",
+    "md-diagramme",
+    "md-stilmittel"
+   ]
+  },
+  {
+   "title": "Schreiben",
+   "note": "Inhaltsangabe, Textanalyse, informierender Text, Erörterung, Stellungnahme. Mit Musterlösungen und Checklisten.",
+   "topics": [
+    "md-inhaltsangabe",
+    "md-textanalyse",
+    "md-informieren",
+    "md-eroerterung",
+    "md-stellungnahme"
+   ],
+   "writing": [
+    "w-de-4a",
+    "w-de-4b",
+    "w-de-sn"
+   ]
+  },
+  {
+   "title": "Rechtschreibung",
+   "note": "Komma, das/dass, Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung, Fremdwörter. Ob ein Wörterbuch erlaubt ist, legt dein Land fest.",
+   "topics": [
+    "md-komma",
+    "md-dassdas",
+    "md-gross",
+    "md-getrennt",
+    "md-fremdwoerter"
+   ]
+  },
+  {
+   "title": "Grammatik",
+   "note": "Wortarten, Satzglieder, Satzarten, Zeitformen, Aktiv und Passiv, Konjunktiv und indirekte Rede.",
+   "topics": [
+    "md-wortarten",
+    "md-satzglieder",
+    "md-satzarten",
+    "md-zeitformen",
+    "md-passiv",
+    "md-konjunktiv"
+   ]
+  }
+ ]
+}

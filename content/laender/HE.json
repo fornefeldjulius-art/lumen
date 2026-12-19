@@ -1,0 +1,24 @@
+{
+ "land": "HE",
+ "name": "Hessen",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Mittlerer Abschluss (Zentrale Abschlussarbeiten)",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

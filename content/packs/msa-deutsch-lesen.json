@@ -1,0 +1,3295 @@
+{
+ "id": "msa-deutsch-lesen",
+ "titel": "Deutsch MSA: Lesen und Schreiben",
+ "stufe": "abschluss10",
+ "fach": "deutsch",
+ "klassen": [
+  9,
+  10
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards für den Ersten und den Mittleren Schulabschluss Deutsch (2022): Lesen, Schreiben",
+ "texte": {
+  "t-mikroplastik": {
+   "titel": "Mikroplastik – klein, aber überall (Übungstext)",
+   "art": "Sachtext",
+   "zeilen": [
+    "Mikroplastik nennt man Kunststoffteilchen, die kleiner als fünf",
+    "Millimeter sind. Manche werden absichtlich hergestellt, etwa als",
+    "Schleifmittel in Reinigungsprodukten. Die meisten entstehen aber,",
+    "wenn größere Kunststoffteile zerfallen oder abgerieben werden.",
+    "Eine der größten Quellen in Deutschland ist der Abrieb von",
+    "Autoreifen. Auch beim Waschen von Kleidung aus Kunstfasern lösen",
+    "sich winzige Fasern, die über das Abwasser in Flüsse und Meere",
+    "gelangen können. Kläranlagen halten zwar einen großen Teil zurück,",
+    "aber nicht alles. Inzwischen findet man Mikroplastik fast überall:",
+    "im Meer, im Boden und sogar in der Luft. Wie stark es Menschen",
+    "schadet, ist noch nicht ausreichend erforscht. Fachleute raten",
+    "deshalb, Kunststoffmüll zu vermeiden, Kleidung aus Kunstfasern nicht",
+    "unnötig oft zu waschen und öfter Bus, Bahn oder Fahrrad zu nutzen."
+   ]
+  },
+  "t-jacke": {
+   "titel": "Die Jacke (Übungstext, Kurzgeschichte)",
+   "art": "Kurzgeschichte",
+   "zeilen": [
+    "Als ich an diesem Morgen an der Bushaltestelle stand, trug ich",
+    "die alte Jacke meines Bruders. Sie war mir zu groß, die Ärmel",
+    "reichten fast bis zu den Fingerspitzen. Die anderen standen in",
+    "kleinen Gruppen zusammen und lachten. Niemand sah zu mir herüber.",
+    "Ich zog die Schultern hoch und tat so, als würde ich auf mein",
+    "Handy schauen. Der Akku war seit gestern leer.",
+    "Mein Bruder hatte die Jacke getragen, bis er auszog. „Die hält",
+    "warm, auch wenn alles andere kalt ist“, hatte er gesagt.",
+    "Plötzlich stand Mia neben mir. „Coole Jacke“, sagte sie.",
+    "Ich wusste nicht, ob sie es ernst meinte. Dann lächelte sie,",
+    "und ich merkte, dass mir zum ersten Mal an diesem Morgen warm war."
+   ]
+  },
+  "t-freizeit": {
+   "titel": "Umfrage: Freizeit von Jugendlichen (erfundene Zahlen, nur zur Übung)",
+   "art": "Diagramm als Tabelle",
+   "zeilen": [
+    "500 Jugendliche wurden gefragt: Was machst du in deiner Freizeit",
+    "mindestens einmal pro Woche? (Mehrfachnennungen möglich)",
+    "Freunde treffen: 78 %",
+    "Musik hören: 71 %",
+    "Sport: 54 %",
+    "Videospiele: 47 %",
+    "Bücher lesen: 23 %",
+    "Bei derselben Umfrage vor acht Jahren gaben 31 % „Bücher lesen“ an."
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "md-operatoren",
+   "titel": "Operatoren in Prüfungsaufgaben",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-operatoren"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdop-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „benennen“?",
+     "optionen": [
+      "Informationen ohne Erklärung knapp angeben",
+      "Sachverhalte genau und sachlich darstellen",
+      "das Wichtigste knapp in eigenen Worten wiedergeben",
+      "Gründe und Zusammenhänge verständlich machen"
+     ],
+     "loesung": "Informationen ohne Erklärung knapp angeben",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „beschreiben“?",
+     "optionen": [
+      "Sachverhalte genau und sachlich darstellen",
+      "das Wichtigste knapp in eigenen Worten wiedergeben",
+      "Gründe und Zusammenhänge verständlich machen",
+      "etwas erklären und mit Beispielen veranschaulichen"
+     ],
+     "loesung": "Sachverhalte genau und sachlich darstellen",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „zusammenfassen“?",
+     "optionen": [
+      "das Wichtigste knapp in eigenen Worten wiedergeben",
+      "Gründe und Zusammenhänge verständlich machen",
+      "etwas erklären und mit Beispielen veranschaulichen",
+      "eine Aussage durch Argumente stützen"
+     ],
+     "loesung": "das Wichtigste knapp in eigenen Worten wiedergeben",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „erklären“?",
+     "optionen": [
+      "Gründe und Zusammenhänge verständlich machen",
+      "etwas erklären und mit Beispielen veranschaulichen",
+      "eine Aussage durch Argumente stützen",
+      "Gemeinsamkeiten und Unterschiede herausarbeiten"
+     ],
+     "loesung": "Gründe und Zusammenhänge verständlich machen",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „erläutern“?",
+     "optionen": [
+      "etwas erklären und mit Beispielen veranschaulichen",
+      "eine Aussage durch Argumente stützen",
+      "Gemeinsamkeiten und Unterschiede herausarbeiten",
+      "eine eigene, begründete Meinung formulieren"
+     ],
+     "loesung": "etwas erklären und mit Beispielen veranschaulichen",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „begründen“?",
+     "optionen": [
+      "eine Aussage durch Argumente stützen",
+      "Gemeinsamkeiten und Unterschiede herausarbeiten",
+      "eine eigene, begründete Meinung formulieren",
+      "die Bedeutung von etwas am Text begründet erschließen"
+     ],
+     "loesung": "eine Aussage durch Argumente stützen",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „vergleichen“?",
+     "optionen": [
+      "Gemeinsamkeiten und Unterschiede herausarbeiten",
+      "eine eigene, begründete Meinung formulieren",
+      "die Bedeutung von etwas am Text begründet erschließen",
+      "Inhalt, Aufbau und Sprache untersuchen und ihre Wirkung zeigen"
+     ],
+     "loesung": "Gemeinsamkeiten und Unterschiede herausarbeiten",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „Stellung nehmen“?",
+     "optionen": [
+      "eine eigene, begründete Meinung formulieren",
+      "Informationen ohne Erklärung knapp angeben",
+      "Sachverhalte genau und sachlich darstellen",
+      "das Wichtigste knapp in eigenen Worten wiedergeben"
+     ],
+     "loesung": "eine eigene, begründete Meinung formulieren",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „deuten“?",
+     "optionen": [
+      "die Bedeutung von etwas am Text begründet erschließen",
+      "Sachverhalte genau und sachlich darstellen",
+      "das Wichtigste knapp in eigenen Worten wiedergeben",
+      "Gründe und Zusammenhänge verständlich machen"
+     ],
+     "loesung": "die Bedeutung von etwas am Text begründet erschließen",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „analysieren“?",
+     "optionen": [
+      "Inhalt, Aufbau und Sprache untersuchen und ihre Wirkung zeigen",
+      "das Wichtigste knapp in eigenen Worten wiedergeben",
+      "Gründe und Zusammenhänge verständlich machen",
+      "etwas erklären und mit Beispielen veranschaulichen"
+     ],
+     "loesung": "Inhalt, Aufbau und Sprache untersuchen und ihre Wirkung zeigen",
+     "erklaerung": "Lies jede Aufgabe genau: Der Operator sagt, was eine vollständige Antwort ist.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "mdop-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Aufgaben der passenden Antwortform zu.",
+     "loesung": [
+      [
+       "Benenne zwei Gründe.",
+       "zwei kurze Stichworte reichen"
+      ],
+      [
+       "Erkläre, warum …",
+       "ganze Sätze mit „weil“ oder „deshalb“"
+      ],
+      [
+       "Belege am Text.",
+       "Zitat mit Zeilenangabe"
+      ],
+      [
+       "Nimm Stellung.",
+       "eigene Meinung mit Begründung"
+      ]
+     ],
+     "erklaerung": "Gute Antworten passen genau zum Operator."
+    },
+    {
+     "id": "mdop-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Aufgabe sagt: „Belege deine Antwort am Text.“ Was musst du tun?",
+     "optionen": [
+      "eine passende Textstelle zitieren und die Zeile angeben",
+      "den ganzen Text abschreiben",
+      "deine Meinung schreiben",
+      "eine Überschrift erfinden"
+     ],
+     "loesung": "eine passende Textstelle zitieren und die Zeile angeben",
+     "erklaerung": "Beispiel: „Niemand sah zu mir herüber“ (Z. 4)."
+    },
+    {
+     "id": "mdop-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Ankreuzaufgaben im Leseverstehen wichtig?",
+     "optionen": [
+      "genau so viele Kreuze setzen, wie verlangt sind",
+      "möglichst viele Kreuze setzen",
+      "immer die längste Antwort wählen",
+      "gar nichts ankreuzen"
+     ],
+     "loesung": "genau so viele Kreuze setzen, wie verlangt sind",
+     "erklaerung": "Zu viele Kreuze machen eine Antwort meist falsch."
+    },
+    {
+     "id": "mdop-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen „erklären“ und „erläutern“?",
+     "optionen": [
+      "Beim Erläutern kommen Beispiele dazu.",
+      "Es gibt keinen Unterschied.",
+      "Erklären ist immer länger.",
+      "Erläutern verlangt nur Stichworte."
+     ],
+     "loesung": "Beim Erläutern kommen Beispiele dazu.",
+     "erklaerung": "Erläutern = erklären + veranschaulichen."
+    },
+    {
+     "id": "mdop-015",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei „Stellung nehmen“ reicht der Satz „Ich finde das gut.“",
+     "optionen": [
+      "Die Meinung muss begründet werden.",
+      "Eine Meinung braucht nie Gründe.",
+      "Man darf keine Meinung haben."
+     ],
+     "begruendung": "Die Meinung muss begründet werden.",
+     "loesung": false,
+     "erklaerung": "Mindestens ein, besser zwei Gründe mit Beispiel."
+    },
+    {
+     "id": "mdop-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit einer Aufgabe um, die du nicht verstehst?",
+     "optionen": [
+      "den Operator markieren, die Aufgabe in eigenen Worten umformulieren und erst dann antworten",
+      "sie sofort überspringen und nie wieder ansehen",
+      "irgendetwas schreiben",
+      "den Text ein drittes Mal abschreiben"
+     ],
+     "loesung": "den Operator markieren, die Aufgabe in eigenen Worten umformulieren und erst dann antworten",
+     "erklaerung": "Oft hilft es, Schlüsselwörter in Aufgabe und Text zu verbinden."
+    },
+    {
+     "id": "mdop-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Beim Operator „benennen“ schreibt man eine *ausführliche* Erklärung.",
+     "loesung": "knappe Angabe ohne",
+     "erklaerung": "Benennen heißt knapp angeben, ohne Erklärung."
+    },
+    {
+     "id": "mdop-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aufgabe verlangt einen eigenen Text mit Einleitung, Hauptteil und Schluss?",
+     "optionen": [
+      "Verfasse einen informierenden Text für die Schülerzeitung.",
+      "Kreuze die richtige Antwort an.",
+      "Benenne den Ort der Handlung.",
+      "Unterstreiche das Schlüsselwort."
+     ],
+     "loesung": "Verfasse einen informierenden Text für die Schülerzeitung.",
+     "erklaerung": "Schreibaufgaben verlangen einen zusammenhängenden Text."
+    },
+    {
+     "id": "mdop-019",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Operatoren ihrer Schwierigkeit zu.",
+     "loesung": [
+      [
+       "benennen",
+       "wiedergeben"
+      ],
+      [
+       "erklären",
+       "Zusammenhänge herstellen"
+      ],
+      [
+       "Stellung nehmen",
+       "beurteilen und werten"
+      ]
+     ],
+     "erklaerung": "Je höher der Anspruch, desto mehr eigene Gedanken sind gefragt."
+    },
+    {
+     "id": "mdop-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „untersuchen“?",
+     "optionen": [
+      "etwas gezielt nach Gesichtspunkten prüfen und Ergebnisse darstellen",
+      "etwas abschreiben",
+      "eine Meinung äußern",
+      "ein Bild malen"
+     ],
+     "loesung": "etwas gezielt nach Gesichtspunkten prüfen und Ergebnisse darstellen",
+     "erklaerung": "Oft mit Vorgabe: „Untersuche die Sprache des Textes.“"
+    }
+   ],
+   "leitidee": "Lesen"
+  },
+  {
+   "id": "md-lesen-sachtext",
+   "titel": "Leseverstehen: Sachtexte",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-lesen"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdls-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist laut Text Mikroplastik?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Kunststoffteilchen, die kleiner als fünf Millimeter sind",
+      "Kunststoffteile, die größer als fünf Zentimeter sind",
+      "Glas und Metall im Meer",
+      "jede Art von Müll"
+     ],
+     "loesung": "Kunststoffteilchen, die kleiner als fünf Millimeter sind",
+     "erklaerung": "Z. 1 f.: Definition am Anfang des Textes."
+    },
+    {
+     "id": "mdls-002",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie entsteht der größte Teil des Mikroplastiks?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "wenn größere Kunststoffteile zerfallen oder abgerieben werden",
+      "nur in Reinigungsmitteln",
+      "in Kläranlagen",
+      "durch Fischfang"
+     ],
+     "loesung": "wenn größere Kunststoffteile zerfallen oder abgerieben werden",
+     "erklaerung": "Z. 3 f.: „Die meisten entstehen aber, wenn …“"
+    },
+    {
+     "id": "mdls-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Quelle nennt der Text als eine der größten in Deutschland?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "den Abrieb von Autoreifen",
+      "Kosmetik",
+      "Kläranlagen",
+      "Fahrräder"
+     ],
+     "loesung": "den Abrieb von Autoreifen",
+     "erklaerung": "Z. 5 f."
+    },
+    {
+     "id": "mdls-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gelangen Fasern aus Kleidung in Flüsse und Meere?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "über das Abwasser nach dem Waschen",
+      "durch die Luft beim Tragen",
+      "durch Recycling",
+      "gar nicht"
+     ],
+     "loesung": "über das Abwasser nach dem Waschen",
+     "erklaerung": "Z. 6–8."
+    },
+    {
+     "id": "mdls-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sagt der Text über Kläranlagen?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Sie halten einen großen Teil zurück, aber nicht alles.",
+      "Sie halten alles zurück.",
+      "Sie erzeugen Mikroplastik.",
+      "Sie werden nicht erwähnt."
+     ],
+     "loesung": "Sie halten einen großen Teil zurück, aber nicht alles.",
+     "erklaerung": "Z. 8 f.: „zwar … aber“ zeigt die Einschränkung."
+    },
+    {
+     "id": "mdls-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aussage über die Gefahr für Menschen stimmt laut Text?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Sie ist noch nicht ausreichend erforscht.",
+      "Mikroplastik ist für Menschen völlig harmlos.",
+      "Mikroplastik macht nachweislich krank.",
+      "Der Text äußert sich dazu nicht."
+     ],
+     "loesung": "Sie ist noch nicht ausreichend erforscht.",
+     "erklaerung": "Z. 10 f.: Vorsicht bei Antworten, die mehr behaupten als der Text."
+    },
+    {
+     "id": "mdls-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Absicht verfolgt der Text vor allem?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "informieren und Tipps zum Vermeiden geben",
+      "unterhalten",
+      "eine Geschichte erzählen",
+      "für ein Produkt werben"
+     ],
+     "loesung": "informieren und Tipps zum Vermeiden geben",
+     "erklaerung": "Sachlicher Stil, Fakten, Ratschläge am Ende."
+    },
+    {
+     "id": "mdls-008",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Überschrift passt am besten zu Z. 9–10?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Mikroplastik ist fast überall",
+      "Plastik im Supermarkt",
+      "Autos werden teurer",
+      "Fische lieben Plastik"
+     ],
+     "loesung": "Mikroplastik ist fast überall",
+     "erklaerung": "Meer, Boden, Luft: fast überall."
+    },
+    {
+     "id": "mdls-009",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Rat folgt NICHT aus dem Text?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "nur noch Kleidung aus Kunstfasern kaufen",
+      "Kunststoffmüll vermeiden",
+      "Kleidung aus Kunstfasern nicht unnötig oft waschen",
+      "öfter Bus, Bahn oder Fahrrad nutzen"
+     ],
+     "loesung": "nur noch Kleidung aus Kunstfasern kaufen",
+     "erklaerung": "Lies Verneinungen in Aufgaben besonders genau."
+    },
+    {
+     "id": "mdls-010",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Schritte einer Lesemethode für Sachtexte.",
+     "loesung": [
+      "Überschrift und Bilder ansehen, Thema vermuten",
+      "Text einmal ganz lesen",
+      "Schlüsselwörter markieren und unbekannte Wörter klären",
+      "Abschnitte zusammenfassen"
+     ],
+     "erklaerung": "Mit einer festen Methode verstehst du auch schwierige Texte."
+    },
+    {
+     "id": "mdls-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Schlüsselwort?",
+     "optionen": [
+      "ein Wort, das für das Verständnis eines Abschnitts besonders wichtig ist",
+      "das erste Wort eines Textes",
+      "ein Wort, das man nicht versteht",
+      "ein Wort in einer Fremdsprache"
+     ],
+     "loesung": "ein Wort, das für das Verständnis eines Abschnitts besonders wichtig ist",
+     "erklaerung": "Markiere sparsam: nur das Wichtigste."
+    },
+    {
+     "id": "mdls-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie erschließt du ein unbekanntes Wort?",
+     "optionen": [
+      "aus dem Zusammenhang, durch Wortbausteine oder im Wörterbuch",
+      "überspringen und nie wieder darüber nachdenken",
+      "raten ohne Hinweise",
+      "den Text abbrechen"
+     ],
+     "loesung": "aus dem Zusammenhang, durch Wortbausteine oder im Wörterbuch",
+     "erklaerung": "Beispiel: „Abrieb“ → abreiben."
+    },
+    {
+     "id": "mdls-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Woran erkennst du einen Sachtext?",
+     "optionen": [
+      "er informiert über Tatsachen, meist sachlich und genau",
+      "er reimt sich",
+      "er hat Figuren und eine Handlung",
+      "er enthält nur Dialoge"
+     ],
+     "loesung": "er informiert über Tatsachen, meist sachlich und genau",
+     "erklaerung": "Literarische Texte erzählen dagegen erfundene Geschichten."
+    },
+    {
+     "id": "mdls-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Laut Text halten Kläranlagen das Mikroplastik *vollständig* zurück.",
+     "loesung": "nur teilweise",
+     "erklaerung": "Z. 8 f.: „einen großen Teil …, aber nicht alles“."
+    },
+    {
+     "id": "mdls-015",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „ausreichend erforscht“ (Z. 11)?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Es gibt genug wissenschaftliche Untersuchungen, um sicher zu urteilen.",
+      "Es wurde schon einmal gesehen.",
+      "Es ist verboten.",
+      "Es ist sehr teuer."
+     ],
+     "loesung": "Es gibt genug wissenschaftliche Untersuchungen, um sicher zu urteilen.",
+     "erklaerung": "Hier steht: noch nicht ausreichend, also unsicher."
+    },
+    {
+     "id": "mdls-016",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wofür wird Mikroplastik laut Text manchmal absichtlich hergestellt?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "als Schleifmittel in Reinigungsprodukten",
+      "als Dünger",
+      "als Treibstoff",
+      "als Lebensmittel"
+     ],
+     "loesung": "als Schleifmittel in Reinigungsprodukten",
+     "erklaerung": "Z. 2 f."
+    },
+    {
+     "id": "mdls-017",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo findet man Mikroplastik laut Text inzwischen?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "im Meer, im Boden und in der Luft",
+      "nur im Meer",
+      "nur in Kläranlagen",
+      "nur in Autos"
+     ],
+     "loesung": "im Meer, im Boden und in der Luft",
+     "erklaerung": "Z. 9 f."
+    },
+    {
+     "id": "mdls-018",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat das Wort „zwar“ in Z. 8?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Es leitet eine Einschränkung ein, die mit „aber“ fortgesetzt wird.",
+      "Es leitet eine Begründung ein.",
+      "Es beendet den Text.",
+      "Es zeigt eine Frage an."
+     ],
+     "loesung": "Es leitet eine Einschränkung ein, die mit „aber“ fortgesetzt wird.",
+     "erklaerung": "„zwar … aber“: Etwas stimmt, aber nicht ganz."
+    },
+    {
+     "id": "mdls-019",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum raten Fachleute laut Text zur Vorsicht?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "weil die Folgen für Menschen noch nicht ausreichend erforscht sind",
+      "weil Mikroplastik verboten ist",
+      "weil Autos teuer sind",
+      "weil Kläranlagen schließen"
+     ],
+     "loesung": "weil die Folgen für Menschen noch nicht ausreichend erforscht sind",
+     "erklaerung": "Z. 10–12: „deshalb“ verbindet Grund und Rat."
+    },
+    {
+     "id": "mdls-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Definition in einem Sachtext?",
+     "optionen": [
+      "eine genaue Erklärung, was ein Begriff bedeutet",
+      "eine Meinung",
+      "eine Geschichte",
+      "eine Überschrift"
+     ],
+     "loesung": "eine genaue Erklärung, was ein Begriff bedeutet",
+     "erklaerung": "Beispiel: Z. 1 f. definiert Mikroplastik."
+    }
+   ],
+   "leitidee": "Lesen"
+  },
+  {
+   "id": "md-lesen-literatur",
+   "titel": "Leseverstehen: literarische Texte",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-lesen-sachtext"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdll-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wer erzählt die Geschichte?",
+     "text": "t-jacke",
+     "optionen": [
+      "ein Ich-Erzähler",
+      "ein allwissender Erzähler",
+      "Mia",
+      "der Bruder"
+     ],
+     "loesung": "ein Ich-Erzähler",
+     "erklaerung": "Erkennbar an „ich“ und „mir“."
+    },
+    {
+     "id": "mdll-002",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo spielt die Geschichte?",
+     "text": "t-jacke",
+     "optionen": [
+      "an einer Bushaltestelle",
+      "in der Schule",
+      "zu Hause",
+      "im Bus"
+     ],
+     "loesung": "an einer Bushaltestelle",
+     "erklaerung": "Z. 1."
+    },
+    {
+     "id": "mdll-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie fühlt sich der Erzähler am Anfang?",
+     "text": "t-jacke",
+     "optionen": [
+      "einsam und unsicher",
+      "fröhlich und stolz",
+      "wütend",
+      "gelangweilt und müde"
+     ],
+     "loesung": "einsam und unsicher",
+     "erklaerung": "Niemand sieht zu ihm, er zieht die Schultern hoch (Z. 4 f.)."
+    },
+    {
+     "id": "mdll-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum schaut der Erzähler auf sein Handy, obwohl der Akku leer ist?",
+     "text": "t-jacke",
+     "optionen": [
+      "um nicht allein und unbeschäftigt zu wirken",
+      "weil er eine Nachricht erwartet",
+      "weil er Musik hört",
+      "weil er die Uhrzeit wissen will"
+     ],
+     "loesung": "um nicht allein und unbeschäftigt zu wirken",
+     "erklaerung": "Z. 5 f.: „tat so, als würde ich …“"
+    },
+    {
+     "id": "mdll-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was erfährt man in Z. 7 f.?",
+     "text": "t-jacke",
+     "optionen": [
+      "Eine Rückblende erzählt, was der Bruder über die Jacke gesagt hat.",
+      "Eine Vorausdeutung auf das Ende.",
+      "Was Mia denkt.",
+      "Wie das Wetter wird."
+     ],
+     "loesung": "Eine Rückblende erzählt, was der Bruder über die Jacke gesagt hat.",
+     "erklaerung": "Plusquamperfekt: „hatte gesagt“."
+    },
+    {
+     "id": "mdll-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wofür steht die Jacke in der Geschichte?",
+     "text": "t-jacke",
+     "optionen": [
+      "für Schutz und die Verbindung zum Bruder",
+      "für Reichtum",
+      "für Mode",
+      "für das Wetter"
+     ],
+     "loesung": "für Schutz und die Verbindung zum Bruder",
+     "erklaerung": "Der Satz des Bruders gibt der Jacke eine besondere Bedeutung."
+    },
+    {
+     "id": "mdll-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo liegt der Wendepunkt der Geschichte?",
+     "text": "t-jacke",
+     "optionen": [
+      "als Mia plötzlich neben dem Erzähler steht (Z. 9)",
+      "als er an der Haltestelle ankommt (Z. 1)",
+      "als der Bus kommt",
+      "als der Bruder auszieht"
+     ],
+     "loesung": "als Mia plötzlich neben dem Erzähler steht (Z. 9)",
+     "erklaerung": "„Plötzlich“ markiert die Wende."
+    },
+    {
+     "id": "mdll-008",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet der letzte Satz („dass mir zum ersten Mal an diesem Morgen warm war“)?",
+     "text": "t-jacke",
+     "optionen": [
+      "Der Erzähler fühlt sich angenommen, die Wärme ist auch ein Gefühl.",
+      "Die Sonne kommt heraus.",
+      "Er zieht die Jacke aus.",
+      "Er ist krank."
+     ],
+     "loesung": "Der Erzähler fühlt sich angenommen, die Wärme ist auch ein Gefühl.",
+     "erklaerung": "Doppeldeutigkeit: körperliche und seelische Wärme. Sie knüpft an den Satz des Bruders an."
+    },
+    {
+     "id": "mdll-009",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Merkmal einer Kurzgeschichte zeigt der Anfang?",
+     "text": "t-jacke",
+     "optionen": [
+      "unvermittelter Einstieg in eine Alltagssituation",
+      "eine ausführliche Vorstellung aller Figuren",
+      "ein Märchenbeginn „Es war einmal“",
+      "eine Inhaltsangabe"
+     ],
+     "loesung": "unvermittelter Einstieg in eine Alltagssituation",
+     "erklaerung": "Kurzgeschichten beginnen oft mitten im Geschehen."
+    },
+    {
+     "id": "mdll-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Merkmale der Kurzgeschichte zu.",
+     "loesung": [
+      [
+       "Anfang",
+       "unvermittelter Einstieg"
+      ],
+      [
+       "Handlung",
+       "kurzer Ausschnitt aus dem Alltag"
+      ],
+      [
+       "Figuren",
+       "wenige, oft namenlos oder nur angedeutet"
+      ],
+      [
+       "Schluss",
+       "oft offen"
+      ]
+     ],
+     "erklaerung": "Merkmale helfen beim Einordnen und Deuten."
+    },
+    {
+     "id": "mdll-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Symbol in einem literarischen Text?",
+     "optionen": [
+      "ein Gegenstand, der für etwas Größeres steht",
+      "ein Satzzeichen",
+      "die Überschrift",
+      "ein Fremdwort"
+     ],
+     "loesung": "ein Gegenstand, der für etwas Größeres steht",
+     "erklaerung": "Beispiel: die Jacke für Schutz und Verbundenheit."
+    },
+    {
+     "id": "mdll-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie kannst du Gefühle einer Figur belegen, wenn sie nicht direkt genannt werden?",
+     "optionen": [
+      "über Verhalten, Körpersprache und Gedanken der Figur im Text",
+      "gar nicht",
+      "nur über die Überschrift",
+      "mit eigenen Erlebnissen"
+     ],
+     "loesung": "über Verhalten, Körpersprache und Gedanken der Figur im Text",
+     "erklaerung": "Beispiel: „Ich zog die Schultern hoch“ zeigt Unsicherheit."
+    },
+    {
+     "id": "mdll-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein offenes Ende?",
+     "optionen": [
+      "ein Schluss, bei dem wichtige Fragen unbeantwortet bleiben",
+      "ein Happy End",
+      "ein Schluss mit Hochzeit",
+      "der erste Satz"
+     ],
+     "loesung": "ein Schluss, bei dem wichtige Fragen unbeantwortet bleiben",
+     "erklaerung": "Der Leser denkt die Geschichte selbst weiter."
+    },
+    {
+     "id": "mdll-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Erzählt wird die Geschichte *auktorial*.",
+     "loesung": "aus der Ich-Perspektive",
+     "erklaerung": "Ein Ich-Erzähler erzählt nur, was er selbst erlebt und denkt."
+    },
+    {
+     "id": "mdll-015",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat der Satz „Der Akku war seit gestern leer.“ (Z. 6)?",
+     "text": "t-jacke",
+     "optionen": [
+      "Er zeigt, dass das Handy nur ein Vorwand ist, und verstärkt die Einsamkeit.",
+      "Er erklärt die Technik des Handys.",
+      "Er ist für die Geschichte unwichtig.",
+      "Er kündigt einen Anruf an."
+     ],
+     "loesung": "Er zeigt, dass das Handy nur ein Vorwand ist, und verstärkt die Einsamkeit.",
+     "erklaerung": "Kurze Sätze am Absatzende wirken oft wie eine Pointe."
+    },
+    {
+     "id": "mdll-016",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe einen kurzen inneren Monolog (5–7 Sätze) des Erzählers, nachdem Mia „Coole Jacke“ gesagt hat.",
+     "checkliste": [
+      "Ich-Form und Präsens",
+      "Gedanken passen zur Situation (Unsicherheit, Hoffnung)",
+      "Bezug zur Jacke und zum Bruder",
+      "Sprache wie gedacht: Fragen, kurze Sätze"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "Meint sie das ernst? Oder lacht sie gleich mit den anderen über mich? Die Jacke ist doch viel zu groß. Aber sie lächelt, und es sieht nicht spöttisch aus. Vielleicht findet sie die Jacke wirklich gut. Jonas wäre stolz, wenn er wüsste, dass jemand seine alte Jacke cool findet. Ich sollte etwas sagen, irgendwas, bevor der Bus kommt.",
+     "erklaerung": "Vergleiche mit der Musterlösung. Andere Ideen sind gut, wenn sie zum Text passen."
+    },
+    {
+     "id": "mdll-017",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verhalten sich die anderen Jugendlichen an der Haltestelle?",
+     "text": "t-jacke",
+     "optionen": [
+      "Sie stehen in Gruppen, lachen und beachten den Erzähler nicht.",
+      "Sie sprechen ihn an.",
+      "Sie warten schweigend.",
+      "Sie sind nicht da."
+     ],
+     "loesung": "Sie stehen in Gruppen, lachen und beachten den Erzähler nicht.",
+     "erklaerung": "Z. 3 f."
+    },
+    {
+     "id": "mdll-018",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist dem Erzähler die Jacke zu groß?",
+     "text": "t-jacke",
+     "optionen": [
+      "weil sie seinem älteren Bruder gehörte",
+      "weil sie neu gekauft ist",
+      "weil sie Mia gehört",
+      "weil sie eingelaufen ist"
+     ],
+     "loesung": "weil sie seinem älteren Bruder gehörte",
+     "erklaerung": "Z. 1–3 und 7."
+    },
+    {
+     "id": "mdll-019",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist der Erzähler unsicher, wie Mias Satz gemeint ist?",
+     "text": "t-jacke",
+     "optionen": [
+      "weil er Spott erwartet und sich selbst unwohl in der Jacke fühlt",
+      "weil Mia eine Fremdsprache spricht",
+      "weil er schlecht hört",
+      "weil Mia schreit"
+     ],
+     "loesung": "weil er Spott erwartet und sich selbst unwohl in der Jacke fühlt",
+     "erklaerung": "Z. 10."
+    },
+    {
+     "id": "mdll-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Autor und Erzähler?",
+     "optionen": [
+      "Der Autor schreibt den Text, der Erzähler ist eine Stimme im Text.",
+      "Es gibt keinen Unterschied.",
+      "Der Erzähler bekommt das Honorar.",
+      "Der Autor ist immer eine Figur."
+     ],
+     "loesung": "Der Autor schreibt den Text, der Erzähler ist eine Stimme im Text.",
+     "erklaerung": "Schreibe: „Der Erzähler …“, nicht „Der Autor erlebt …“."
+    }
+   ],
+   "leitidee": "Lesen"
+  },
+  {
+   "id": "md-diagramme",
+   "titel": "Diagramme und Tabellen auswerten",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-lesen-sachtext"
+   ],
+   "aufgaben": [
+    {
+     "id": "mddg-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Freizeitbeschäftigung wurde am häufigsten genannt?",
+     "text": "t-freizeit",
+     "optionen": [
+      "Freunde treffen",
+      "Musik hören",
+      "Sport",
+      "Videospiele"
+     ],
+     "loesung": "Freunde treffen",
+     "erklaerung": "78 % ist der höchste Wert."
+    },
+    {
+     "id": "mddg-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Um wie viele Prozentpunkte liegt Sport vor Videospielen?",
+     "text": "t-freizeit",
+     "optionen": [
+      "7 Prozentpunkte",
+      "7 Prozent",
+      "54 Prozentpunkte",
+      "101 Prozentpunkte"
+     ],
+     "loesung": "7 Prozentpunkte",
+     "erklaerung": "54 % − 47 % = 7 Prozentpunkte."
+    },
+    {
+     "id": "mddg-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele der 500 Befragten treiben mindestens einmal pro Woche Sport?",
+     "text": "t-freizeit",
+     "optionen": [
+      "270",
+      "54",
+      "230",
+      "500"
+     ],
+     "loesung": "270",
+     "erklaerung": "54 % von 500 = 270."
+    },
+    {
+     "id": "mddg-004",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ergeben die Prozentwerte zusammen mehr als 100 %?",
+     "text": "t-freizeit",
+     "optionen": [
+      "Mehrfachnennungen waren möglich.",
+      "Die Zahlen sind falsch.",
+      "Es wurden mehr als 500 Personen befragt.",
+      "Prozente kann man nie addieren."
+     ],
+     "loesung": "Mehrfachnennungen waren möglich.",
+     "erklaerung": "Eine Person kann mehrere Antworten geben."
+    },
+    {
+     "id": "mddg-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie hat sich der Anteil „Bücher lesen“ im Vergleich zu vor acht Jahren verändert?",
+     "text": "t-freizeit",
+     "optionen": [
+      "Er ist um 8 Prozentpunkte gesunken.",
+      "Er ist um 8 Prozentpunkte gestiegen.",
+      "Er ist gleich geblieben.",
+      "Er hat sich verdoppelt."
+     ],
+     "loesung": "Er ist um 8 Prozentpunkte gesunken.",
+     "erklaerung": "31 % → 23 %."
+    },
+    {
+     "id": "mddg-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aussage lässt sich aus der Umfrage NICHT ableiten?",
+     "text": "t-freizeit",
+     "optionen": [
+      "Jugendliche, die Videospiele spielen, lesen keine Bücher.",
+      "Mehr als die Hälfte treibt Sport.",
+      "Musik hören ist beliebter als Sport.",
+      "Bücher lesen wurde am seltensten genannt."
+     ],
+     "loesung": "Jugendliche, die Videospiele spielen, lesen keine Bücher.",
+     "erklaerung": "Über Zusammenhänge zwischen einzelnen Antworten sagt die Tabelle nichts."
+    },
+    {
+     "id": "mddg-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aussage ist richtig?",
+     "text": "t-freizeit",
+     "optionen": [
+      "Gut drei Viertel treffen sich wöchentlich mit Freunden.",
+      "Genau die Hälfte hört Musik.",
+      "Fast alle spielen Videospiele.",
+      "Niemand liest Bücher."
+     ],
+     "loesung": "Gut drei Viertel treffen sich wöchentlich mit Freunden.",
+     "erklaerung": "78 % sind etwas mehr als drei Viertel (75 %)."
+    },
+    {
+     "id": "mddg-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Diagrammarten ihrer typischen Verwendung zu.",
+     "loesung": [
+      [
+       "Kreisdiagramm",
+       "Anteile an einem Ganzen"
+      ],
+      [
+       "Liniendiagramm",
+       "Entwicklung über die Zeit"
+      ],
+      [
+       "Säulendiagramm",
+       "Vergleich von Mengen"
+      ],
+      [
+       "Tabelle",
+       "genaue Einzelwerte"
+      ]
+     ],
+     "erklaerung": "Die Diagrammart passt zur Aussage."
+    },
+    {
+     "id": "mddg-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Prozent und Prozentpunkten?",
+     "optionen": [
+      "Prozentpunkte sind der Abstand zweier Prozentwerte, Prozent ein Anteil.",
+      "Es gibt keinen Unterschied.",
+      "Prozentpunkte sind immer größer.",
+      "Prozent gibt es nur bei Geld."
+     ],
+     "loesung": "Prozentpunkte sind der Abstand zweier Prozentwerte, Prozent ein Anteil.",
+     "erklaerung": "Von 31 % auf 23 %: minus 8 Prozentpunkte, aber etwa 26 % weniger Leser."
+    },
+    {
+     "id": "mddg-010",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Schritte beim Auswerten eines Diagramms.",
+     "loesung": [
+      "Thema, Quelle und Zeitpunkt nennen",
+      "Art des Diagramms und Achsen beschreiben",
+      "wichtigste Werte und Auffälligkeiten nennen",
+      "Ergebnis zusammenfassen und deuten"
+     ],
+     "erklaerung": "Erst beschreiben, dann deuten."
+    },
+    {
+     "id": "mddg-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was solltest du bei einer Umfrage immer prüfen?",
+     "optionen": [
+      "wer befragt wurde, wie viele und wann",
+      "nur die Farbe der Grafik",
+      "nur die höchste Zahl",
+      "nichts"
+     ],
+     "loesung": "wer befragt wurde, wie viele und wann",
+     "erklaerung": "Kleine oder einseitige Stichproben sind wenig aussagekräftig."
+    },
+    {
+     "id": "mddg-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie formulierst du einen Vergleich zweier Werte sachlich?",
+     "optionen": [
+      "Mit 71 % liegt Musikhören deutlich vor Sport (54 %).",
+      "Musik ist voll besser als Sport.",
+      "Sport ist doof.",
+      "Die Zahlen sind irgendwie anders."
+     ],
+     "loesung": "Mit 71 % liegt Musikhören deutlich vor Sport (54 %).",
+     "erklaerung": "Werte nennen und mit passenden Verben vergleichen."
+    },
+    {
+     "id": "mddg-013",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Anteil „Bücher lesen“ ist um 8 *Prozent* gesunken.",
+     "loesung": "Prozentpunkte",
+     "erklaerung": "Bei Differenzen von Prozentwerten spricht man von Prozentpunkten."
+    },
+    {
+     "id": "mddg-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formulierung beschreibt eine steigende Linie in einem Liniendiagramm?",
+     "optionen": [
+      "Der Wert nimmt im Zeitraum stetig zu.",
+      "Der Wert ist rot.",
+      "Der Wert bleibt immer gleich.",
+      "Der Wert halbiert sich sofort."
+     ],
+     "loesung": "Der Wert nimmt im Zeitraum stetig zu.",
+     "erklaerung": "Weitere: steigt leicht, sinkt deutlich, bleibt annähernd konstant."
+    },
+    {
+     "id": "mddg-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum können Diagramme täuschen?",
+     "optionen": [
+      "Abgeschnittene Achsen oder verzerrte Maßstäbe lassen Unterschiede größer wirken.",
+      "Diagramme zeigen immer die Wahrheit.",
+      "Weil Zahlen lügen.",
+      "Weil Farben Werte verändern."
+     ],
+     "loesung": "Abgeschnittene Achsen oder verzerrte Maßstäbe lassen Unterschiede größer wirken.",
+     "erklaerung": "Achsenbeginn und Einteilung prüfen."
+    },
+    {
+     "id": "mddg-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel sind 50 %?",
+     "optionen": [
+      "die Hälfte",
+      "ein Viertel",
+      "ein Drittel",
+      "alles"
+     ],
+     "loesung": "die Hälfte",
+     "erklaerung": "25 % = ein Viertel, 75 % = drei Viertel."
+    },
+    {
+     "id": "mddg-017",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Jugendliche wurden befragt?",
+     "text": "t-freizeit",
+     "optionen": [
+      "500",
+      "78",
+      "100",
+      "5000"
+     ],
+     "loesung": "500",
+     "erklaerung": "Z. 1."
+    },
+    {
+     "id": "mddg-018",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Etwa wie viel Prozent weniger Jugendliche lesen heute Bücher als vor acht Jahren?",
+     "text": "t-freizeit",
+     "optionen": [
+      "etwa ein Viertel weniger",
+      "genau 8 % weniger",
+      "die Hälfte weniger",
+      "gleich viele"
+     ],
+     "loesung": "etwa ein Viertel weniger",
+     "erklaerung": "8 von 31 sind etwa 26 %: also gut ein Viertel weniger Leser."
+    },
+    {
+     "id": "mddg-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Werte die Umfrage in 4–6 Sätzen aus (Thema, wichtigste Werte, Auffälligkeit).",
+     "checkliste": [
+      "Thema und Befragte genannt",
+      "wichtigste Werte korrekt",
+      "Vergleich mit passenden Formulierungen",
+      "Auffälligkeit (Lesen) genannt",
+      "Hinweis auf Mehrfachnennungen"
+     ],
+     "umfang": "4–6 Sätze",
+     "loesung": "Die Umfrage zeigt, womit 500 befragte Jugendliche mindestens einmal pro Woche ihre Freizeit verbringen. Am häufigsten nennen sie das Treffen mit Freunden (78 %), knapp dahinter folgt Musikhören (71 %). Etwas mehr als die Hälfte treibt Sport (54 %), knapp die Hälfte spielt Videospiele (47 %). Bücher lesen wird mit 23 % am seltensten genannt. Auffällig ist, dass dieser Wert seit der Umfrage vor acht Jahren um 8 Prozentpunkte gesunken ist. Da Mehrfachnennungen möglich waren, ergeben die Werte zusammen mehr als 100 %.",
+     "erklaerung": "Prüfe besonders, ob du Prozent und Prozentpunkte richtig verwendet hast."
+    },
+    {
+     "id": "mddg-020",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Befragte gaben „Bücher lesen“ an?",
+     "text": "t-freizeit",
+     "optionen": [
+      "115",
+      "23",
+      "230",
+      "155"
+     ],
+     "loesung": "115",
+     "erklaerung": "23 % von 500 = 115."
+    }
+   ],
+   "leitidee": "Lesen"
+  },
+  {
+   "id": "md-inhaltsangabe",
+   "titel": "Inhaltsangabe",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "md-lesen-literatur"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdia-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform schreibt man eine Inhaltsangabe?",
+     "optionen": [
+      "im Präsens",
+      "im Präteritum",
+      "im Futur",
+      "im Plusquamperfekt"
+     ],
+     "loesung": "im Präsens",
+     "erklaerung": "Vorzeitiges im Perfekt."
+    },
+    {
+     "id": "mdia-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in die Einleitung einer Inhaltsangabe?",
+     "optionen": [
+      "Textsorte, Titel, Autor, Erscheinungsjahr und Thema",
+      "die spannendste Stelle",
+      "die eigene Meinung",
+      "ein Zitat"
+     ],
+     "loesung": "Textsorte, Titel, Autor, Erscheinungsjahr und Thema",
+     "erklaerung": "Beispiel: In der Kurzgeschichte „Die Jacke“ geht es um …"
+    },
+    {
+     "id": "mdia-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gibt man wörtliche Rede in der Inhaltsangabe wieder?",
+     "optionen": [
+      "in indirekter Rede oder umschrieben",
+      "wörtlich mit Anführungszeichen",
+      "gar nicht, auch nicht sinngemäß",
+      "im Präteritum"
+     ],
+     "loesung": "in indirekter Rede oder umschrieben",
+     "erklaerung": "Mia sagt, sie finde die Jacke cool."
+    },
+    {
+     "id": "mdia-004",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In eine Inhaltsangabe gehört die eigene Meinung zum Text.",
+     "optionen": [
+      "Sie ist sachlich und ohne Wertung.",
+      "Die Meinung ist das Wichtigste.",
+      "Sie besteht nur aus Meinungen."
+     ],
+     "begruendung": "Sie ist sachlich und ohne Wertung.",
+     "loesung": false,
+     "erklaerung": "Wertungen gehören in eine Stellungnahme."
+    },
+    {
+     "id": "mdia-005",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Erzähler *stand* allein an der Bushaltestelle.",
+     "loesung": "steht",
+     "erklaerung": "Inhaltsangaben stehen im Präsens."
+    },
+    {
+     "id": "mdia-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gibst du „Coole Jacke“, sagte sie. in der Inhaltsangabe wieder?",
+     "optionen": [
+      "Mia lobt seine Jacke.",
+      "„Coole Jacke“, sagte sie.",
+      "Mia sagte: Coole Jacke!",
+      "Mia sagte, dass die Jacke cool war."
+     ],
+     "loesung": "Mia lobt seine Jacke.",
+     "erklaerung": "Keine wörtliche Rede, Präsens, sinngemäß."
+    },
+    {
+     "id": "mdia-007",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Teile einer Inhaltsangabe.",
+     "loesung": [
+      "Einleitung mit Basisinformationen und Thema",
+      "Hauptteil: Handlungsschritte in sinnvoller Reihenfolge",
+      "Schluss: kurze Deutung oder Ausgang, ohne Wertung"
+     ],
+     "erklaerung": "Manche Aufgaben verlangen nur Einleitung und Hauptteil."
+    },
+    {
+     "id": "mdia-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz passt in eine Inhaltsangabe?",
+     "optionen": [
+      "Der Erzähler wartet allein an der Bushaltestelle und fühlt sich ausgeschlossen.",
+      "Plötzlich! Mia steht da!",
+      "Ich finde den Erzähler total sympathisch.",
+      "„Coole Jacke“, sagte sie."
+     ],
+     "loesung": "Der Erzähler wartet allein an der Bushaltestelle und fühlt sich ausgeschlossen.",
+     "erklaerung": "Sachlich, Präsens, ohne Spannung und Wertung."
+    },
+    {
+     "id": "mdia-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel Text gehört in eine Inhaltsangabe?",
+     "optionen": [
+      "nur das Wesentliche, deutlich kürzer als der Originaltext",
+      "genauso viel wie im Original",
+      "mehr als im Original",
+      "nur ein Wort"
+     ],
+     "loesung": "nur das Wesentliche, deutlich kürzer als der Originaltext",
+     "erklaerung": "Nebensächliches weglassen."
+    },
+    {
+     "id": "mdia-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie formulierst du ein Thema, das über die Handlung hinausgeht?",
+     "optionen": [
+      "Es geht um das Gefühl, nicht dazuzugehören, und um eine kleine Geste der Anerkennung.",
+      "Es geht um eine Jacke.",
+      "Es geht um einen Bus.",
+      "Es geht um einen Akku."
+     ],
+     "loesung": "Es geht um das Gefühl, nicht dazuzugehören, und um eine kleine Geste der Anerkennung.",
+     "erklaerung": "Das Thema benennt den Kern, nicht nur Gegenstände."
+    },
+    {
+     "id": "mdia-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Umformungen für die Inhaltsangabe zu.",
+     "loesung": [
+      [
+       "„Ich komme mit!“, rief sie.",
+       "Sie kündigt an, dass sie mitkomme."
+      ],
+      [
+       "Er hatte Angst.",
+       "Er hat Angst."
+      ],
+      [
+       "Peng! Die Tür flog auf.",
+       "Die Tür wird aufgestoßen."
+      ]
+     ],
+     "erklaerung": "Präsens, indirekte Rede, sachliche Sprache."
+    },
+    {
+     "id": "mdia-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzanfänge helfen, Handlungsschritte zu verbinden?",
+     "optionen": [
+      "Zunächst, daraufhin, schließlich",
+      "Plötzlich!!!, Wow, Krass",
+      "Ich, ich, ich",
+      "Und dann und dann"
+     ],
+     "loesung": "Zunächst, daraufhin, schließlich",
+     "erklaerung": "Abwechslungsreiche Überleitungen machen den Text flüssig."
+    },
+    {
+     "id": "mdia-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „sachlich“ in der Inhaltsangabe?",
+     "optionen": [
+      "neutral, ohne Gefühle des Schreibers und ohne Ausschmückung",
+      "möglichst spannend",
+      "mit vielen Ausrufezeichen",
+      "mit Umgangssprache"
+     ],
+     "loesung": "neutral, ohne Gefühle des Schreibers und ohne Ausschmückung",
+     "erklaerung": "Der Leser soll schnell erfahren, worum es geht."
+    },
+    {
+     "id": "mdia-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Der Bruder hat gesagt, die Jacke *hält* warm.",
+     "loesung": "halte",
+     "erklaerung": "Indirekte Rede: Konjunktiv I."
+    },
+    {
+     "id": "mdia-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie formulierst du, was vor der Handlung passiert ist?",
+     "optionen": [
+      "im Perfekt: Der Bruder hat die Jacke getragen, bis er ausgezogen ist.",
+      "im Futur",
+      "im Präteritum mit wörtlicher Rede",
+      "gar nicht"
+     ],
+     "loesung": "im Perfekt: Der Bruder hat die Jacke getragen, bis er ausgezogen ist.",
+     "erklaerung": "Vorzeitigkeit zur Gegenwart im Präsens: Perfekt."
+    },
+    {
+     "id": "mdia-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zitate mit Zeilenangaben gehören in jede Inhaltsangabe.",
+     "optionen": [
+      "Eine Inhaltsangabe gibt den Inhalt in eigenen Worten wieder.",
+      "Ohne Zitate ist sie falsch.",
+      "Nur Zitate sind erlaubt."
+     ],
+     "begruendung": "Eine Inhaltsangabe gibt den Inhalt in eigenen Worten wieder.",
+     "loesung": false,
+     "erklaerung": "Zitate brauchst du in der Analyse, nicht in der Inhaltsangabe."
+    },
+    {
+     "id": "mdia-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie beginnt ein guter Einleitungssatz?",
+     "optionen": [
+      "In der Kurzgeschichte „Die Jacke“ geht es um einen Jugendlichen, der …",
+      "Es war einmal …",
+      "Ich habe einen Text gelesen.",
+      "Die Geschichte ist gut."
+     ],
+     "loesung": "In der Kurzgeschichte „Die Jacke“ geht es um einen Jugendlichen, der …",
+     "erklaerung": "Textsorte, Titel und Thema in einem Satz."
+    },
+    {
+     "id": "mdia-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Information ist für die Inhaltsangabe von „Die Jacke“ am unwichtigsten?",
+     "optionen": [
+      "dass die Ärmel fast bis zu den Fingerspitzen reichen",
+      "dass der Erzähler allein wartet",
+      "dass die Jacke dem Bruder gehörte",
+      "dass Mia ihn anspricht"
+     ],
+     "loesung": "dass die Ärmel fast bis zu den Fingerspitzen reichen",
+     "erklaerung": "Details ohne Bedeutung für die Handlung weglassen."
+    },
+    {
+     "id": "mdia-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe eine Inhaltsangabe (5–7 Sätze) zur Kurzgeschichte „Die Jacke“.",
+     "checkliste": [
+      "Einleitung mit Textsorte, Titel und Thema",
+      "Präsens",
+      "indirekte Rede statt wörtlicher Rede",
+      "wesentliche Handlungsschritte in sinnvoller Reihenfolge",
+      "sachlich, ohne Wertung"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "In der Kurzgeschichte „Die Jacke“ geht es um einen Jugendlichen, der sich ausgeschlossen fühlt und durch eine kleine Geste Anerkennung erfährt. Der Ich-Erzähler wartet morgens an einer Bushaltestelle und trägt die zu große Jacke seines älteren Bruders. Die anderen Jugendlichen stehen in Gruppen zusammen und beachten ihn nicht, deshalb tut er so, als schaue er auf sein Handy, obwohl der Akku leer ist. Er erinnert sich daran, dass sein Bruder gesagt hat, die Jacke halte warm, auch wenn alles andere kalt sei. Plötzlich spricht ihn ein Mädchen namens Mia an und lobt seine Jacke. Als sie lächelt, fühlt sich der Erzähler zum ersten Mal an diesem Morgen wohl.",
+     "erklaerung": "Vergleiche Satz für Satz mit der Musterlösung."
+    },
+    {
+     "id": "mdia-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Angabe gehört NICHT in die Einleitung einer Inhaltsangabe?",
+     "optionen": [
+      "eine Bewertung, wie gut der Text ist",
+      "der Titel",
+      "die Textsorte",
+      "das Thema"
+     ],
+     "loesung": "eine Bewertung, wie gut der Text ist",
+     "erklaerung": "Bewertungen gehören nicht in die Inhaltsangabe."
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "md-textanalyse",
+   "titel": "Einen literarischen Text analysieren",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "md-inhaltsangabe",
+    "md-stilmittel"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdta-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne den Aufbau einer Textanalyse.",
+     "loesung": [
+      "Einleitung mit Basisinformationen und Deutungshypothese",
+      "kurze Inhaltsangabe",
+      "Analyse: Figuren, Erzählweise, Sprache mit Belegen",
+      "Schluss: Ergebnis und eigene Einschätzung"
+     ],
+     "erklaerung": "Die Aufgabe kann einzelne Schwerpunkte vorgeben."
+    },
+    {
+     "id": "mdta-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Deutungshypothese?",
+     "optionen": [
+      "eine erste Vermutung, was der Text aussagen will",
+      "die Zusammenfassung der Handlung",
+      "die Meinung über den Autor",
+      "eine Liste der Figuren"
+     ],
+     "loesung": "eine erste Vermutung, was der Text aussagen will",
+     "erklaerung": "Sie wird im Hauptteil am Text geprüft."
+    },
+    {
+     "id": "mdta-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie ist ein guter Analyse-Satz aufgebaut?",
+     "optionen": [
+      "Aussage + Beleg mit Zeilenangabe + Erklärung der Wirkung",
+      "nur ein Zitat",
+      "nur eine Meinung",
+      "nur ein Fachbegriff"
+     ],
+     "loesung": "Aussage + Beleg mit Zeilenangabe + Erklärung der Wirkung",
+     "erklaerung": "Beispiel: Der Erzähler fühlt sich ausgeschlossen, denn „niemand sah zu [ihm] herüber“ (Z. 4)."
+    },
+    {
+     "id": "mdta-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Frage hilft bei der Figurencharakterisierung?",
+     "optionen": [
+      "Wie verhält sich die Figur und was zeigt das über sie?",
+      "Wie heißt der Autor?",
+      "Wann wurde der Text gedruckt?",
+      "Wie viele Seiten hat der Text?"
+     ],
+     "loesung": "Wie verhält sich die Figur und was zeigt das über sie?",
+     "erklaerung": "Äußeres, Verhalten, Gedanken, Beziehungen."
+    },
+    {
+     "id": "mdta-005",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Deutung passt zur Jacke in „Die Jacke“?",
+     "optionen": [
+      "Sie verbindet den Erzähler mit seinem Bruder und gibt ihm Halt, wenn er sich allein fühlt.",
+      "Sie zeigt, dass der Erzähler reich ist.",
+      "Sie ist nur ein Kleidungsstück ohne Bedeutung.",
+      "Sie zeigt, dass es Winter ist."
+     ],
+     "loesung": "Sie verbindet den Erzähler mit seinem Bruder und gibt ihm Halt, wenn er sich allein fühlt.",
+     "erklaerung": "Der Satz des Bruders (Z. 7 f.) lädt die Jacke mit Bedeutung auf."
+    },
+    {
+     "id": "mdta-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt man bei der Erzählweise?",
+     "optionen": [
+      "Erzählform, Erzählverhalten und Zeitgestaltung",
+      "nur die Länge des Textes",
+      "nur die Überschrift",
+      "nur den Wohnort des Autors"
+     ],
+     "loesung": "Erzählform, Erzählverhalten und Zeitgestaltung",
+     "erklaerung": "Ich- oder Er-Erzählung, Innensicht, Rückblenden."
+    },
+    {
+     "id": "mdta-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung haben viele kurze Sätze?",
+     "optionen": [
+      "Sie können Spannung, Unsicherheit oder Hektik ausdrücken.",
+      "Sie machen den Text immer lustig.",
+      "Sie haben keine Wirkung.",
+      "Sie verlangsamen die Handlung immer."
+     ],
+     "loesung": "Sie können Spannung, Unsicherheit oder Hektik ausdrücken.",
+     "erklaerung": "Beispiel: „Plötzlich stand Mia neben mir.“"
+    },
+    {
+     "id": "mdta-008",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In der Analyse schreibt man: Der *Autor* zieht die Schultern hoch.",
+     "loesung": "Erzähler",
+     "erklaerung": "Erzähler und Autor sind nicht dieselbe Person."
+    },
+    {
+     "id": "mdta-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in den Schluss einer Textanalyse?",
+     "optionen": [
+      "die Ergebnisse bündeln, die Deutungshypothese prüfen und eventuell kurz Stellung nehmen",
+      "eine neue Inhaltsangabe",
+      "neue Zitate ohne Erklärung",
+      "eine Fortsetzung der Geschichte"
+     ],
+     "loesung": "die Ergebnisse bündeln, die Deutungshypothese prüfen und eventuell kurz Stellung nehmen",
+     "erklaerung": "Kein neuer Analyseaspekt im Schluss."
+    },
+    {
+     "id": "mdta-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verbindest du Absätze in der Analyse?",
+     "optionen": [
+      "mit Überleitungen, die den Zusammenhang zeigen",
+      "mit „und dann“",
+      "gar nicht",
+      "mit Ausrufezeichen"
+     ],
+     "loesung": "mit Überleitungen, die den Zusammenhang zeigen",
+     "erklaerung": "Beispiel: „Diese Unsicherheit zeigt sich auch in seinem Verhalten …“"
+    },
+    {
+     "id": "mdta-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei der Analyse sprachlicher Mittel wichtig?",
+     "optionen": [
+      "Mittel benennen, belegen und seine Wirkung im Zusammenhang erklären",
+      "möglichst viele Mittel aufzählen",
+      "nur Fremdwörter suchen",
+      "nur Reime zählen"
+     ],
+     "loesung": "Mittel benennen, belegen und seine Wirkung im Zusammenhang erklären",
+     "erklaerung": "Lieber drei gut erklärte Mittel als zehn aufgezählte."
+    },
+    {
+     "id": "mdta-012",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Textanalyse besteht vor allem aus einer langen Nacherzählung.",
+     "optionen": [
+      "Der Schwerpunkt liegt auf Untersuchung und Deutung.",
+      "Nacherzählen ist das Ziel.",
+      "Analysen haben keine Inhaltsangabe."
+     ],
+     "begruendung": "Der Schwerpunkt liegt auf Untersuchung und Deutung.",
+     "loesung": false,
+     "erklaerung": "Die Inhaltsangabe ist nur ein kurzer Teil."
+    },
+    {
+     "id": "mdta-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform schreibt man eine Textanalyse?",
+     "optionen": [
+      "im Präsens",
+      "im Präteritum",
+      "im Futur",
+      "im Perfekt"
+     ],
+     "loesung": "im Präsens",
+     "erklaerung": "Wie Inhaltsangabe und Interpretation."
+    },
+    {
+     "id": "mdta-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Stelle in „Die Jacke“ zeigt am deutlichsten die Veränderung des Erzählers?",
+     "optionen": [
+      "der letzte Satz: „dass mir zum ersten Mal an diesem Morgen warm war“",
+      "„Die Ärmel reichten fast bis zu den Fingerspitzen.“",
+      "„Der Akku war seit gestern leer.“",
+      "„Als ich an diesem Morgen …“"
+     ],
+     "loesung": "der letzte Satz: „dass mir zum ersten Mal an diesem Morgen warm war“",
+     "erklaerung": "Von Kälte/Einsamkeit zu Wärme/Zugehörigkeit."
+    },
+    {
+     "id": "mdta-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie zitierst du richtig?",
+     "optionen": [
+      "Der Erzähler „zog die Schultern hoch“ (Z. 5).",
+      "Der Erzähler zog die Schultern hoch, Zeile fünf oder so.",
+      "„Zog Schultern“",
+      "Der Erzähler (Z. 5) Schultern."
+     ],
+     "loesung": "Der Erzähler „zog die Schultern hoch“ (Z. 5).",
+     "erklaerung": "Wörtlich, in Anführungszeichen, mit Zeilenangabe."
+    },
+    {
+     "id": "mdta-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Innensicht“?",
+     "optionen": [
+      "Man erfährt Gedanken und Gefühle einer Figur.",
+      "Die Geschichte spielt in einem Haus.",
+      "Man sieht nur das Äußere.",
+      "Die Figur schaut aus dem Fenster."
+     ],
+     "loesung": "Man erfährt Gedanken und Gefühle einer Figur.",
+     "erklaerung": "Ich-Erzähler bieten meist eine starke Innensicht."
+    },
+    {
+     "id": "mdta-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die Rückblende in Z. 7 f. steht im *Präteritum*.",
+     "loesung": "Plusquamperfekt",
+     "erklaerung": "„hatte getragen“, „hatte gesagt“: Plusquamperfekt zeigt Vorzeitigkeit."
+    },
+    {
+     "id": "mdta-018",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Analysiere in 5–7 Sätzen, wie in „Die Jacke“ die Einsamkeit des Erzählers dargestellt wird. Nutze mindestens zwei Belege.",
+     "checkliste": [
+      "Kernaussage im ersten Satz",
+      "mindestens zwei Belege mit Zeilenangabe",
+      "Mittel/Verhalten benannt",
+      "Wirkung erklärt",
+      "Präsens, sachlich"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "Die Kurzgeschichte stellt die Einsamkeit des Ich-Erzählers vor allem über Gegensätze und sein Verhalten dar. Während die anderen „in kleinen Gruppen zusammen[stehen] und [lachen]“ (Z. 3 f.), steht er allein, und „[n]iemand [sieht] zu [ihm] herüber“ (Z. 4). Seine Unsicherheit zeigt sich in der Körpersprache, denn er „zog die Schultern hoch“ (Z. 5). Das Handy dient nur als Vorwand, wie der kurze Satz „Der Akku war seit gestern leer.“ (Z. 6) deutlich macht. Die zu große Jacke des Bruders unterstreicht, dass er sich in dieser Situation nicht zu Hause fühlt. Erst Mias Ansprache durchbricht diese Isolation.",
+     "erklaerung": "Achte darauf, jeden Beleg zu erklären."
+    },
+    {
+     "id": "mdta-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Frage stellst du bei der Untersuchung des Aufbaus einer Kurzgeschichte?",
+     "optionen": [
+      "Wo liegt der Wendepunkt und wie ist das Ende gestaltet?",
+      "Wie viele Wörter hat der Text?",
+      "Welche Schrift wird verwendet?",
+      "Wer hat den Text gedruckt?"
+     ],
+     "loesung": "Wo liegt der Wendepunkt und wie ist das Ende gestaltet?",
+     "erklaerung": "Anfang, Wendepunkt, Schluss."
+    },
+    {
+     "id": "mdta-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie kannst du deine Analyse mit einer eigenen Einschätzung abschließen?",
+     "optionen": [
+      "Ich halte das offene Ende für gelungen, weil es die Unsicherheit des Erzählers spürbar macht.",
+      "Der Text ist gut.",
+      "Mir egal.",
+      "Die Geschichte ist zu kurz."
+     ],
+     "loesung": "Ich halte das offene Ende für gelungen, weil es die Unsicherheit des Erzählers spürbar macht.",
+     "erklaerung": "Auch die eigene Einschätzung wird begründet."
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "md-informieren",
+   "titel": "Einen informierenden Text schreiben",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "md-lesen-sachtext",
+    "md-diagramme"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdin-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Arbeitsschritte für einen informierenden Text aus Materialien.",
+     "loesung": [
+      "Aufgabe lesen: Adressat, Zweck, Textsorte",
+      "Materialien lesen und Wichtiges markieren",
+      "Gliederung planen und Materialien zuordnen",
+      "Text schreiben und überarbeiten"
+     ],
+     "erklaerung": "Die Aufgabe bestimmt, was wichtig ist."
+    },
+    {
+     "id": "mdin-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Ziel eines informierenden Textes?",
+     "optionen": [
+      "Leser sachlich und verständlich über ein Thema aufklären",
+      "die eigene Meinung durchsetzen",
+      "eine spannende Geschichte erzählen",
+      "ein Produkt verkaufen"
+     ],
+     "loesung": "Leser sachlich und verständlich über ein Thema aufklären",
+     "erklaerung": "Wertungen und Fantasie gehören nicht hinein."
+    },
+    {
+     "id": "mdin-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Überschrift passt zu einem informierenden Artikel über Mikroplastik?",
+     "optionen": [
+      "Mikroplastik: Woher es kommt und was jeder tun kann",
+      "Plastik ist voll eklig!",
+      "Mein Wochenende",
+      "Material 1"
+     ],
+     "loesung": "Mikroplastik: Woher es kommt und was jeder tun kann",
+     "erklaerung": "Informativ und neugierig machend."
+    },
+    {
+     "id": "mdin-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit Informationen aus Materialien um?",
+     "optionen": [
+      "Wichtiges auswählen, in eigenen Worten wiedergeben und die Quelle nennen",
+      "alles wörtlich abschreiben",
+      "nur das erste Material nutzen",
+      "Zahlen erfinden"
+     ],
+     "loesung": "Wichtiges auswählen, in eigenen Worten wiedergeben und die Quelle nennen",
+     "erklaerung": "Beispiel: Laut M2 entstehen die meisten Teilchen durch Abrieb."
+    },
+    {
+     "id": "mdin-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Adressatenbezug?",
+     "optionen": [
+      "Sprache und Inhalt an die Leser anpassen, z. B. an Mitschüler der 7. Klasse",
+      "den Adressaten auf den Umschlag schreiben",
+      "immer „Sie“ schreiben",
+      "nur für Lehrer schreiben"
+     ],
+     "loesung": "Sprache und Inhalt an die Leser anpassen, z. B. an Mitschüler der 7. Klasse",
+     "erklaerung": "Schwierige Fachwörter erklären, passende Beispiele wählen."
+    },
+    {
+     "id": "mdin-006",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Information gehört in einen informierenden Text für jüngere Schüler zuerst?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "was Mikroplastik ist",
+      "dass Kläranlagen nicht alles zurückhalten",
+      "welche Fachleute es gibt",
+      "wie viele Autos es gibt"
+     ],
+     "loesung": "was Mikroplastik ist",
+     "erklaerung": "Erst klären, worum es geht, dann Ursachen und Folgen."
+    },
+    {
+     "id": "mdin-007",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Gliederung passt zu einem Artikel über den Text?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "Was ist Mikroplastik? – Woher kommt es? – Wo findet man es? – Was kann man tun?",
+      "Meinung – Gegenmeinung – Fazit",
+      "Einleitung – Höhepunkt – Pointe",
+      "Tabelle – Bild – Rätsel"
+     ],
+     "loesung": "Was ist Mikroplastik? – Woher kommt es? – Wo findet man es? – Was kann man tun?",
+     "erklaerung": "Eine Gliederung in Leitfragen ist für Leser leicht zu verstehen."
+    },
+    {
+     "id": "mdin-008",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einen informierenden Text gehört vor allem die eigene Meinung.",
+     "optionen": [
+      "Er stellt Sachverhalte sachlich dar; Wertungen höchstens am Schluss.",
+      "Meinungen sind das Ziel.",
+      "Er enthält keine Fakten."
+     ],
+     "begruendung": "Er stellt Sachverhalte sachlich dar; Wertungen höchstens am Schluss.",
+     "loesung": false,
+     "erklaerung": "Meinungen gehören in Stellungnahme oder Erörterung."
+    },
+    {
+     "id": "mdin-009",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im informierenden Text schreibt man Zahlen aus den Materialien *ohne* Quellenangabe.",
+     "loesung": "mit",
+     "erklaerung": "Leser sollen nachvollziehen können, woher die Information stammt."
+    },
+    {
+     "id": "mdin-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz ist sachlich und passt in einen informierenden Text?",
+     "optionen": [
+      "Ein großer Teil des Mikroplastiks entsteht durch den Abrieb von Autoreifen.",
+      "Autofahrer sind schuld an allem!",
+      "Ich hasse Plastik.",
+      "Mikroplastik ist das Schlimmste überhaupt."
+     ],
+     "loesung": "Ein großer Teil des Mikroplastiks entsteht durch den Abrieb von Autoreifen.",
+     "erklaerung": "Sachlich, ohne Übertreibung."
+    },
+    {
+     "id": "mdin-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie baust du ein Diagramm in deinen Text ein?",
+     "optionen": [
+      "die wichtigste Aussage in einem Satz nennen und die Quelle angeben",
+      "das Diagramm abzeichnen",
+      "alle Zahlen auflisten",
+      "es weglassen"
+     ],
+     "loesung": "die wichtigste Aussage in einem Satz nennen und die Quelle angeben",
+     "erklaerung": "Beispiel: Laut einer Umfrage (M3) treffen 78 % der Jugendlichen wöchentlich Freunde."
+    },
+    {
+     "id": "mdin-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in den Schluss eines informierenden Textes?",
+     "optionen": [
+      "eine kurze Zusammenfassung oder ein Ausblick",
+      "ein neues Thema",
+      "eine Liste aller Materialien",
+      "eine Beleidigung"
+     ],
+     "loesung": "eine kurze Zusammenfassung oder ein Ausblick",
+     "erklaerung": "Zum Beispiel ein praktischer Tipp für die Leser."
+    },
+    {
+     "id": "mdin-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzverknüpfungen helfen in Sachtexten?",
+     "optionen": [
+      "außerdem, deshalb, zum Beispiel, dagegen",
+      "plötzlich, auf einmal, wow",
+      "es war einmal",
+      "und dann, und dann"
+     ],
+     "loesung": "außerdem, deshalb, zum Beispiel, dagegen",
+     "erklaerung": "Sie zeigen Zusammenhänge zwischen Informationen."
+    },
+    {
+     "id": "mdin-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Zeitform passt meist zu einem informierenden Text?",
+     "optionen": [
+      "Präsens",
+      "Futur II",
+      "Plusquamperfekt",
+      "Präteritum durchgehend"
+     ],
+     "loesung": "Präsens",
+     "erklaerung": "Für Vergangenes Perfekt oder Präteritum."
+    },
+    {
+     "id": "mdin-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Material enthält eine Information, die nicht zur Aufgabe passt. Was tust du?",
+     "optionen": [
+      "Du lässt sie weg.",
+      "Du musst sie trotzdem einbauen.",
+      "Du erfindest eine passende Information.",
+      "Du schreibst das Material ab."
+     ],
+     "loesung": "Du lässt sie weg.",
+     "erklaerung": "Auswahl gehört zur Leistung."
+    },
+    {
+     "id": "mdin-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie erklärst du ein Fachwort für jüngere Leser?",
+     "optionen": [
+      "direkt danach in einfachen Worten, z. B. in Klammern oder mit „das heißt“",
+      "gar nicht",
+      "mit einem noch schwierigeren Wort",
+      "nur in einer Fußnote am Ende"
+     ],
+     "loesung": "direkt danach in einfachen Worten, z. B. in Klammern oder mit „das heißt“",
+     "erklaerung": "Beispiel: Kunstfasern (also Stoffe aus Plastik wie Polyester)."
+    },
+    {
+     "id": "mdin-017",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Tipp aus dem Text eignet sich als Schluss eines Artikels für Schüler?",
+     "text": "t-mikroplastik",
+     "optionen": [
+      "öfter Bus, Bahn oder Fahrrad nutzen und Plastikmüll vermeiden",
+      "Kläranlagen bauen",
+      "Mikroplastik erforschen",
+      "Autoreifen herstellen"
+     ],
+     "loesung": "öfter Bus, Bahn oder Fahrrad nutzen und Plastikmüll vermeiden",
+     "erklaerung": "Ein Tipp, den die Leser selbst umsetzen können."
+    },
+    {
+     "id": "mdin-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen einem Bericht und einem informierenden Artikel?",
+     "optionen": [
+      "Ein Bericht schildert ein Ereignis, ein informierender Artikel erklärt ein Thema umfassender.",
+      "Es gibt keinen Unterschied.",
+      "Ein Bericht ist immer erfunden.",
+      "Ein Artikel hat nie Überschriften."
+     ],
+     "loesung": "Ein Bericht schildert ein Ereignis, ein informierender Artikel erklärt ein Thema umfassender.",
+     "erklaerung": "Beide sind sachlich."
+    },
+    {
+     "id": "mdin-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe für die Schülerzeitung einen informierenden Absatz (5–7 Sätze) über Mikroplastik. Nutze den Text „Mikroplastik – klein, aber überall“.",
+     "checkliste": [
+      "passende Überschrift",
+      "Begriff erklärt",
+      "Ursachen und Verbreitung genannt",
+      "sachlich, Präsens, eigene Worte",
+      "Schluss mit praktischen Tipps"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "Mikroplastik – klein, aber überall: Mikroplastik nennt man Kunststoffteilchen, die kleiner als fünf Millimeter sind. Die meisten entstehen, wenn größere Plastikteile zerfallen oder abgerieben werden; eine der größten Quellen in Deutschland ist der Abrieb von Autoreifen. Auch beim Waschen von Kleidung aus Kunstfasern lösen sich winzige Fasern, die über das Abwasser in Flüsse und Meere gelangen können, weil Kläranlagen nicht alles zurückhalten. Heute findet man Mikroplastik fast überall, sogar in der Luft. Wie sehr es Menschen schadet, ist noch nicht ausreichend erforscht. Jeder kann aber etwas tun: weniger Plastikmüll erzeugen, Kleidung nicht unnötig oft waschen und öfter Bus, Bahn oder Fahrrad nutzen.",
+     "erklaerung": "Prüfe, ob ein Mitschüler ohne den Originaltext alles verstehen würde."
+    },
+    {
+     "id": "mdin-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Einstieg weckt bei einem informierenden Artikel Interesse?",
+     "optionen": [
+      "Wusstest du, dass sich beim Waschen von Kunstfaserkleidung winzige Plastikfasern lösen?",
+      "In diesem Text geht es um ein Thema.",
+      "Hallo.",
+      "Material 1 sagt …"
+     ],
+     "loesung": "Wusstest du, dass sich beim Waschen von Kunstfaserkleidung winzige Plastikfasern lösen?",
+     "erklaerung": "Eine Frage oder überraschende Tatsache macht neugierig."
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "md-eroerterung",
+   "titel": "Erörterung",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "md-stellungnahme"
+   ],
+   "aufgaben": [
+    {
+     "id": "mder-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Erörterung?",
+     "optionen": [
+      "eine Abwägung von Argumenten zu einer Streitfrage mit begründetem Ergebnis",
+      "eine Nacherzählung",
+      "eine Bildbeschreibung",
+      "ein Gedicht"
+     ],
+     "loesung": "eine Abwägung von Argumenten zu einer Streitfrage mit begründetem Ergebnis",
+     "erklaerung": "Lineare Erörterung: eine Seite. Dialektische Erörterung: Pro und Kontra."
+    },
+    {
+     "id": "mder-002",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Formen der Erörterung zu.",
+     "loesung": [
+      [
+       "lineare Erörterung",
+       "Argumente für eine Position, gesteigert"
+      ],
+      [
+       "dialektische Erörterung",
+       "Pro und Kontra abwägen"
+      ],
+      [
+       "textgebundene Erörterung",
+       "sich mit den Argumenten eines Textes auseinandersetzen"
+      ]
+     ],
+     "erklaerung": "Die Aufgabenstellung verrät, welche Form gefragt ist."
+    },
+    {
+     "id": "mder-003",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne den Aufbau eines vollständigen Arguments.",
+     "loesung": [
+      "Behauptung",
+      "Begründung",
+      "Beispiel",
+      "Schlussfolgerung"
+     ],
+     "erklaerung": "Das nennt man auch Argumentationskette."
+    },
+    {
+     "id": "mder-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Reihenfolge ordnet man die Argumente der eigenen Position?",
+     "optionen": [
+      "vom schwächsten zum stärksten",
+      "vom stärksten zum schwächsten",
+      "zufällig",
+      "alphabetisch"
+     ],
+     "loesung": "vom schwächsten zum stärksten",
+     "erklaerung": "Das Wichtigste kommt zum Schluss und bleibt im Gedächtnis."
+    },
+    {
+     "id": "mder-005",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Überleitungen ihrer Funktion zu.",
+     "loesung": [
+      [
+       "Außerdem …",
+       "weiteres Argument"
+      ],
+      [
+       "Dagegen spricht …",
+       "Gegenargument"
+      ],
+      [
+       "Zum Beispiel …",
+       "Beispiel"
+      ],
+      [
+       "Insgesamt …",
+       "Fazit"
+      ]
+     ],
+     "erklaerung": "Überleitungen machen den roten Faden sichtbar."
+    },
+    {
+     "id": "mder-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Einleitung passt zur Frage „Sollen Handys in der Schule verboten werden?“",
+     "optionen": [
+      "An vielen Schulen wird derzeit diskutiert, ob Handys im Unterricht verboten werden sollen.",
+      "Handys sind blöd.",
+      "Ich habe ein Handy.",
+      "Es war einmal ein Handy."
+     ],
+     "loesung": "An vielen Schulen wird derzeit diskutiert, ob Handys im Unterricht verboten werden sollen.",
+     "erklaerung": "Einleitung: Anlass und Fragestellung."
+    },
+    {
+     "id": "mder-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Gegenargument?",
+     "optionen": [
+      "ein Argument für die andere Seite der Streitfrage",
+      "ein falsches Argument",
+      "ein Beispiel",
+      "die Einleitung"
+     ],
+     "loesung": "ein Argument für die andere Seite der Streitfrage",
+     "erklaerung": "Gute Erörterungen nehmen Gegenargumente ernst."
+    },
+    {
+     "id": "mder-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie entkräftest du ein Gegenargument?",
+     "optionen": [
+      "Zwar …, aber …",
+      "Das ist falsch, Punkt.",
+      "Das sagen nur Dumme.",
+      "Gar nicht."
+     ],
+     "loesung": "Zwar …, aber …",
+     "erklaerung": "Erst einräumen, dann begründet widersprechen."
+    },
+    {
+     "id": "mder-009",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Schluss einer Erörterung bringt man ein neues starkes Argument.",
+     "optionen": [
+      "Der Schluss zieht ein Fazit aus den Argumenten.",
+      "Der Schluss ist für neue Argumente da.",
+      "Eine Erörterung hat keinen Schluss."
+     ],
+     "begruendung": "Der Schluss zieht ein Fazit aus den Argumenten.",
+     "loesung": false,
+     "erklaerung": "Fazit, eigene Position, eventuell Ausblick."
+    },
+    {
+     "id": "mder-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was macht ein Beispiel überzeugend?",
+     "optionen": [
+      "es ist konkret und passt genau zum Argument",
+      "es ist möglichst lang",
+      "es ist ausgedacht und übertrieben",
+      "es hat mit dem Thema nichts zu tun"
+     ],
+     "loesung": "es ist konkret und passt genau zum Argument",
+     "erklaerung": "Beispiel: Eigene Erfahrungen, Zahlen, bekannte Fälle."
+    },
+    {
+     "id": "mder-011",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das stärkste Argument steht in der linearen Erörterung am *Anfang*.",
+     "loesung": "Ende",
+     "erklaerung": "Steigerung: vom schwächsten zum stärksten."
+    },
+    {
+     "id": "mder-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Sprache passt zur Erörterung?",
+     "optionen": [
+      "sachlich, begründend, ohne Beleidigungen",
+      "Jugendsprache mit vielen Emojis",
+      "Reime",
+      "Befehle"
+     ],
+     "loesung": "sachlich, begründend, ohne Beleidigungen",
+     "erklaerung": "Auch die eigene Meinung wird sachlich vertreten."
+    },
+    {
+     "id": "mder-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welches Argument ist am stärksten?",
+     "optionen": [
+      "Studien zeigen, dass ständige Benachrichtigungen die Konzentration stören; Lehrkräfte berichten Ähnliches.",
+      "Handys nerven.",
+      "Mein Freund findet das auch.",
+      "Das war schon immer so."
+     ],
+     "loesung": "Studien zeigen, dass ständige Benachrichtigungen die Konzentration stören; Lehrkräfte berichten Ähnliches.",
+     "erklaerung": "Belegte Argumente überzeugen mehr als Meinungen."
+    },
+    {
+     "id": "mder-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Scheinargument?",
+     "optionen": [
+      "eine Aussage, die wie eine Begründung klingt, aber nichts begründet",
+      "ein besonders gutes Argument",
+      "ein Argument mit Zahlen",
+      "eine Frage"
+     ],
+     "loesung": "eine Aussage, die wie eine Begründung klingt, aber nichts begründet",
+     "erklaerung": "Beispiel: „Das machen alle so.“"
+    },
+    {
+     "id": "mder-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dient eine Stoffsammlung vor dem Schreiben?",
+     "optionen": [
+      "Argumente und Beispiele sammeln und ordnen",
+      "den Text zu verlängern",
+      "die Rechtschreibung zu prüfen",
+      "die Note zu berechnen"
+     ],
+     "loesung": "Argumente und Beispiele sammeln und ordnen",
+     "erklaerung": "Z. B. als Tabelle mit Pro und Kontra."
+    },
+    {
+     "id": "mder-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie formulierst du ein abwägendes Fazit?",
+     "optionen": [
+      "Insgesamt überwiegen für mich die Gründe gegen ein Verbot, sinnvolle Regeln halte ich aber für nötig.",
+      "Fertig.",
+      "Handys sind halt so.",
+      "Ich weiß nicht."
+     ],
+     "loesung": "Insgesamt überwiegen für mich die Gründe gegen ein Verbot, sinnvolle Regeln halte ich aber für nötig.",
+     "erklaerung": "Ergebnis + Begründung + eventuell Kompromiss."
+    },
+    {
+     "id": "mder-017",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Argumenttypen zu.",
+     "loesung": [
+      [
+       "Faktenargument",
+       "Laut einer Umfrage …"
+      ],
+      [
+       "Erfahrungsargument",
+       "Ich habe selbst erlebt, dass …"
+      ],
+      [
+       "Autoritätsargument",
+       "Die Schulleiterin betont, dass …"
+      ],
+      [
+       "Wertargument",
+       "Jeder hat ein Recht auf …"
+      ]
+     ],
+     "erklaerung": "Abwechslung macht deine Argumentation stärker."
+    },
+    {
+     "id": "mder-018",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe einen Argumentabschnitt (4–6 Sätze) zur Frage „Sollen Hausaufgaben abgeschafft werden?“ mit Behauptung, Begründung, Beispiel und Schlussfolgerung.",
+     "checkliste": [
+      "Behauptung klar formuliert",
+      "Begründung mit „weil/denn“ oder Erklärung",
+      "konkretes Beispiel",
+      "Schlussfolgerung mit Rückbezug",
+      "sachliche Sprache"
+     ],
+     "umfang": "4–6 Sätze",
+     "loesung": "Ein wichtiges Argument gegen die Abschaffung von Hausaufgaben ist, dass man durch Üben Gelerntes festigt. Was im Unterricht nur einmal erklärt wird, vergisst man schnell, wenn man es nicht selbst anwendet. Wer zum Beispiel Mathematikaufgaben zu Hause noch einmal allein löst, merkt sofort, wo er noch Fehler macht. So kann er in der nächsten Stunde gezielt nachfragen. Deshalb sollten Hausaufgaben nicht abgeschafft, sondern sinnvoll und in angemessenem Umfang gestellt werden.",
+     "erklaerung": "Deine Position darf anders sein. Wichtig ist die vollständige Argumentationskette."
+    },
+    {
+     "id": "mder-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Streitfrage?",
+     "optionen": [
+      "eine Frage, auf die es begründete Antworten für verschiedene Seiten gibt",
+      "eine Frage mit nur einer richtigen Antwort",
+      "eine Mathefrage",
+      "eine Frage nach dem Weg"
+     ],
+     "loesung": "eine Frage, auf die es begründete Antworten für verschiedene Seiten gibt",
+     "erklaerung": "Beispiel: Sollen Schulen eine Uniform einführen?"
+    },
+    {
+     "id": "mder-020",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In der dialektischen Erörterung nennt man *nur* Argumente für die eigene Seite.",
+     "loesung": "auch Gegenargumente und",
+     "erklaerung": "Dialektisch heißt: Pro und Kontra abwägen."
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "md-stellungnahme",
+   "titel": "Stellungnahme und Leserbrief",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-operatoren"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdsn-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Stellungnahme?",
+     "optionen": [
+      "ein Text, in dem man seine Meinung zu einer Frage begründet darlegt",
+      "eine Inhaltsangabe",
+      "ein Bericht ohne Meinung",
+      "eine Geschichte"
+     ],
+     "loesung": "ein Text, in dem man seine Meinung zu einer Frage begründet darlegt",
+     "erklaerung": "Sie ist kürzer als eine Erörterung."
+    },
+    {
+     "id": "mdsn-002",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne den Aufbau einer Stellungnahme.",
+     "loesung": [
+      "Einleitung: Thema und eigene Position",
+      "Argumente mit Begründung und Beispiel",
+      "ggf. Gegenargument entkräften",
+      "Schluss: Position bekräftigen, Appell oder Ausblick"
+     ],
+     "erklaerung": "Die eigene Position steht schon am Anfang fest."
+    },
+    {
+     "id": "mdsn-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie beginnt ein Leserbrief an eine Zeitung?",
+     "optionen": [
+      "Sehr geehrte Damen und Herren, mit Interesse habe ich Ihren Artikel „…“ gelesen.",
+      "Hi Leute!",
+      "Hallo Zeitung!",
+      "Liebes Tagebuch,"
+     ],
+     "loesung": "Sehr geehrte Damen und Herren, mit Interesse habe ich Ihren Artikel „…“ gelesen.",
+     "erklaerung": "Formelle Anrede und Bezug auf den Artikel."
+    },
+    {
+     "id": "mdsn-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie endet ein formeller Brief?",
+     "optionen": [
+      "Mit freundlichen Grüßen und Name",
+      "Tschüss!",
+      "Liebe Grüße, dein …",
+      "Ende."
+     ],
+     "loesung": "Mit freundlichen Grüßen und Name",
+     "erklaerung": "Die Grußformel steht ohne Komma am Ende."
+    },
+    {
+     "id": "mdsn-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formulierung leitet die eigene Meinung ein?",
+     "optionen": [
+      "Meiner Meinung nach …",
+      "Es war einmal …",
+      "Laut Wetterbericht …",
+      "Erstens die Inhaltsangabe …"
+     ],
+     "loesung": "Meiner Meinung nach …",
+     "erklaerung": "Auch: Ich bin der Ansicht, dass …; Ich halte es für richtig, dass …"
+    },
+    {
+     "id": "mdsn-006",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einem Leserbrief darf man die Verfasser des Artikels beleidigen, wenn man anderer Meinung ist.",
+     "optionen": [
+      "Kritik muss sachlich und höflich bleiben.",
+      "Beleidigungen sind erlaubt.",
+      "Leserbriefe sind immer anonym."
+     ],
+     "begruendung": "Kritik muss sachlich und höflich bleiben.",
+     "loesung": false,
+     "erklaerung": "Sachliche Kritik überzeugt mehr."
+    },
+    {
+     "id": "mdsn-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Appell am Ende einer Stellungnahme?",
+     "optionen": [
+      "eine Aufforderung an die Leser, etwas zu tun",
+      "eine Frage nach der Uhrzeit",
+      "eine Inhaltsangabe",
+      "eine Tabelle"
+     ],
+     "loesung": "eine Aufforderung an die Leser, etwas zu tun",
+     "erklaerung": "Beispiel: Lassen Sie uns gemeinsam Regeln finden!"
+    },
+    {
+     "id": "mdsn-008",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Mit freundlichen *Gruß*, Lea Krause",
+     "loesung": "Grüßen",
+     "erklaerung": "Die feste Formel lautet: Mit freundlichen Grüßen."
+    },
+    {
+     "id": "mdsn-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du in einem Leserbrief auf den Artikel ein?",
+     "optionen": [
+      "die Hauptaussage kurz nennen und dann begründet zustimmen oder widersprechen",
+      "den ganzen Artikel abschreiben",
+      "den Artikel nicht erwähnen",
+      "nur die Überschrift kritisieren"
+     ],
+     "loesung": "die Hauptaussage kurz nennen und dann begründet zustimmen oder widersprechen",
+     "erklaerung": "Bezug auf den Artikel ist Pflicht."
+    },
+    {
+     "id": "mdsn-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Anrede passt in einen Brief an die Schulleiterin Frau Yilmaz?",
+     "optionen": [
+      "Sehr geehrte Frau Yilmaz,",
+      "Hey Frau Yilmaz!",
+      "Liebe Schulleitung, hi",
+      "Yo,"
+     ],
+     "loesung": "Sehr geehrte Frau Yilmaz,",
+     "erklaerung": "Formelle Anrede mit Komma; danach klein weiterschreiben."
+    },
+    {
+     "id": "mdsn-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie schreibt man nach der Anrede „Sehr geehrte Frau Yilmaz,“ weiter?",
+     "optionen": [
+      "klein, z. B. „mit großem Interesse …“",
+      "immer groß",
+      "mit einem Ausrufezeichen",
+      "in einer neuen Sprache"
+     ],
+     "loesung": "klein, z. B. „mit großem Interesse …“",
+     "erklaerung": "Nach dem Komma geht der Satz klein weiter (außer bei Nomen)."
+    },
+    {
+     "id": "mdsn-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was macht eine Stellungnahme besonders überzeugend?",
+     "optionen": [
+      "nachvollziehbare Gründe, passende Beispiele und ein klarer Aufbau",
+      "möglichst viele Ausrufezeichen",
+      "Großbuchstaben",
+      "Drohungen"
+     ],
+     "loesung": "nachvollziehbare Gründe, passende Beispiele und ein klarer Aufbau",
+     "erklaerung": "Leser sollen deine Position verstehen, auch wenn sie anderer Meinung sind."
+    },
+    {
+     "id": "mdsn-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Höflichkeitsform verwendet man im formellen Brief?",
+     "optionen": [
+      "Sie, Ihnen, Ihr (großgeschrieben)",
+      "du, dir, dein",
+      "ihr, euch",
+      "man"
+     ],
+     "loesung": "Sie, Ihnen, Ihr (großgeschrieben)",
+     "erklaerung": "Die Höflichkeitsform schreibt man immer groß."
+    },
+    {
+     "id": "mdsn-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich danke *ihnen* für Ihre Antwort.",
+     "loesung": "Ihnen",
+     "erklaerung": "Höflichkeitsform: großgeschrieben."
+    },
+    {
+     "id": "mdsn-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lang ist eine Stellungnahme in der Prüfung meist?",
+     "optionen": [
+      "so lang, wie für eine klare Position mit zwei bis drei Begründungen nötig",
+      "ein einziger Satz",
+      "zehn Seiten",
+      "egal, Hauptsache lang"
+     ],
+     "loesung": "so lang, wie für eine klare Position mit zwei bis drei Begründungen nötig",
+     "erklaerung": "Qualität vor Länge."
+    },
+    {
+     "id": "mdsn-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wörter zeigen eine Begründung?",
+     "optionen": [
+      "weil, denn, da, deshalb",
+      "aber, obwohl",
+      "zuerst, dann",
+      "und, oder"
+     ],
+     "loesung": "weil, denn, da, deshalb",
+     "erklaerung": "Konjunktionen machen Begründungen sichtbar."
+    },
+    {
+     "id": "mdsn-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz zeigt eine abwägende Stellungnahme?",
+     "optionen": [
+      "Zwar spart eine Schuluniform morgens Zeit, aber sie schränkt die Persönlichkeit ein.",
+      "Schuluniformen sind einfach blöd.",
+      "Ich weiß es nicht.",
+      "Alle tragen das, also ist es gut."
+     ],
+     "loesung": "Zwar spart eine Schuluniform morgens Zeit, aber sie schränkt die Persönlichkeit ein.",
+     "erklaerung": "Zwar … aber … zeigt, dass du beide Seiten bedacht hast."
+    },
+    {
+     "id": "mdsn-018",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Teile eines Leserbriefs.",
+     "loesung": [
+      [
+       "Betreff",
+       "Ihr Artikel „Handyverbot“ vom 3. März"
+      ],
+      [
+       "Anrede",
+       "Sehr geehrte Damen und Herren,"
+      ],
+      [
+       "Hauptteil",
+       "Meinung mit Begründungen"
+      ],
+      [
+       "Grußformel",
+       "Mit freundlichen Grüßen"
+      ]
+     ],
+     "erklaerung": "Ort, Datum und Absender stehen oben."
+    },
+    {
+     "id": "mdsn-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe eine kurze Stellungnahme (5–7 Sätze) zur Frage: „Sollte der Unterricht an deiner Schule erst um 9 Uhr beginnen?“",
+     "checkliste": [
+      "Position am Anfang",
+      "zwei Begründungen",
+      "Gegenargument eingeräumt und entkräftet (zwar … aber)",
+      "Schluss mit Bekräftigung oder Appell",
+      "sachliche Sprache"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "Ich bin der Meinung, dass der Unterricht erst um 9 Uhr beginnen sollte. Viele Jugendliche werden abends spät müde und sind deshalb morgens unausgeschlafen. Wer müde ist, kann sich in den ersten Stunden schlechter konzentrieren und lernt weniger. Zwar endet der Schultag dann später, aber dafür nutzen wir die Zeit im Unterricht besser. Außerdem gäbe es morgens weniger Stress und weniger Verspätungen. Deshalb sollte unsere Schule einen späteren Beginn zumindest ausprobieren.",
+     "erklaerung": "Deine Meinung darf anders sein. Prüfe die Begründungen."
+    },
+    {
+     "id": "mdsn-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo stehen Ort und Datum in einem formellen Brief?",
+     "optionen": [
+      "oben rechts",
+      "ganz unten links",
+      "in der Betreffzeile",
+      "nirgends"
+     ],
+     "loesung": "oben rechts",
+     "erklaerung": "Beispiel: Köln, 3. März 2026"
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "md-stilmittel",
+   "titel": "Sprachliche Mittel erkennen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-lesen-literatur"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdsm-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Sein Herz war aus Stein.“",
+     "optionen": [
+      "Metapher",
+      "Vergleich",
+      "Hyperbel",
+      "Aufzählung"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Bild ohne „wie“: Er ist gefühllos.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Sie rannte schnell wie ein Wiesel.“",
+     "optionen": [
+      "Vergleich",
+      "Anapher",
+      "Lautmalerei",
+      "Metapher"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Bild mit „wie“.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Die Sonne lacht vom Himmel.“",
+     "optionen": [
+      "Personifikation",
+      "Ironie",
+      "Ellipse",
+      "Anapher"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Die Sonne bekommt menschliche Eigenschaften.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Wind und Wetter“",
+     "optionen": [
+      "Alliteration",
+      "Gegensatz (Antithese)",
+      "Personifikation",
+      "Ironie"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Gleicher Anfangslaut.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Wir lachen. Wir weinen. Wir leben.“",
+     "optionen": [
+      "Anapher",
+      "Vergleich",
+      "rhetorische Frage",
+      "Gegensatz (Antithese)"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Wiederholung am Satzanfang.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Ich warte schon eine Ewigkeit!“",
+     "optionen": [
+      "Hyperbel",
+      "Anapher",
+      "Aufzählung",
+      "Vergleich"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Starke Übertreibung.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Wer will schon verlieren?“",
+     "optionen": [
+      "rhetorische Frage",
+      "Lautmalerei",
+      "Metapher",
+      "Anapher"
+     ],
+     "loesung": "rhetorische Frage",
+     "erklaerung": "Frage, deren Antwort klar ist.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Na, das hast du ja toll gemacht! (nach einem Fehler)“",
+     "optionen": [
+      "Ironie",
+      "Ellipse",
+      "Alliteration",
+      "Lautmalerei"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Man meint das Gegenteil.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Zisch! Peng! Bumm!“",
+     "optionen": [
+      "Lautmalerei",
+      "Personifikation",
+      "rhetorische Frage",
+      "Ellipse"
+     ],
+     "loesung": "Lautmalerei",
+     "erklaerung": "Wörter ahmen Geräusche nach.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Er kaufte Brot, Milch, Käse, Eier und Butter.“",
+     "optionen": [
+      "Aufzählung",
+      "Hyperbel",
+      "Gegensatz (Antithese)",
+      "Personifikation"
+     ],
+     "loesung": "Aufzählung",
+     "erklaerung": "Viele Dinge hintereinander.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Arm und reich, jung und alt“",
+     "optionen": [
+      "Gegensatz (Antithese)",
+      "Lautmalerei",
+      "Vergleich",
+      "Hyperbel"
+     ],
+     "loesung": "Gegensatz (Antithese)",
+     "erklaerung": "Gegensätze stehen nebeneinander.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt vor? „Und dann? Stille.“",
+     "optionen": [
+      "Ellipse",
+      "Metapher",
+      "Anapher",
+      "Lautmalerei"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Unvollständiger Satz.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "mdsm-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung hat eine Anapher in einer Rede?",
+     "optionen": [
+      "Sie macht Aussagen eindringlich und einprägsam.",
+      "Sie verwirrt die Zuhörer.",
+      "Sie verkürzt die Rede.",
+      "Sie hat keine Wirkung."
+     ],
+     "loesung": "Sie macht Aussagen eindringlich und einprägsam.",
+     "erklaerung": "Wiederholung verstärkt."
+    },
+    {
+     "id": "mdsm-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bewirkt eine Personifikation in der Naturbeschreibung?",
+     "optionen": [
+      "Die Natur wirkt lebendig und gefühlvoll.",
+      "Die Natur wirkt technisch.",
+      "Der Text wird kürzer.",
+      "Es entsteht ein Reim."
+     ],
+     "loesung": "Die Natur wirkt lebendig und gefühlvoll.",
+     "erklaerung": "Beispiel: „Die Bäume flüstern.“"
+    },
+    {
+     "id": "mdsm-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz beschreibt ein sprachliches Mittel richtig?",
+     "optionen": [
+      "Der Vergleich „schnell wie ein Wiesel“ betont, wie flink die Figur ist.",
+      "Da ist ein Vergleich.",
+      "Der Satz ist schön.",
+      "Wiesel sind Tiere."
+     ],
+     "loesung": "Der Vergleich „schnell wie ein Wiesel“ betont, wie flink die Figur ist.",
+     "erklaerung": "Mittel + Beleg + Wirkung."
+    },
+    {
+     "id": "mdsm-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Mittel in „Sein Herz war aus Stein“ heißt *Vergleich*.",
+     "loesung": "Metapher",
+     "erklaerung": "Ohne „wie“ ist es eine Metapher."
+    },
+    {
+     "id": "mdsm-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Neologismus?",
+     "optionen": [
+      "ein neu gebildetes Wort",
+      "ein sehr altes Wort",
+      "ein Fremdwort",
+      "ein Schimpfwort"
+     ],
+     "loesung": "ein neu gebildetes Wort",
+     "erklaerung": "Beispiel: „Handyhalsschmerz“."
+    },
+    {
+     "id": "mdsm-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Mittel findest du oft in Werbung?",
+     "optionen": [
+      "Alliteration, z. B. „Milch macht müde Männer munter“",
+      "Fußnoten",
+      "Inhaltsangaben",
+      "Gedichtstrophen mit 14 Versen"
+     ],
+     "loesung": "Alliteration, z. B. „Milch macht müde Männer munter“",
+     "erklaerung": "Gleicher Anlaut bleibt im Gedächtnis."
+    },
+    {
+     "id": "mdsm-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Woran erkennst du einen Vergleich?",
+     "optionen": [
+      "an den Wörtern „wie“ oder „als ob“",
+      "an einem Fragezeichen",
+      "an einem Reim",
+      "an Großbuchstaben"
+     ],
+     "loesung": "an den Wörtern „wie“ oder „als ob“",
+     "erklaerung": "Ohne Vergleichswort: Metapher."
+    },
+    {
+     "id": "mdsm-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel zeigt der Satz „Die Häuser starrten mich mit leeren Fenstern an.“?",
+     "optionen": [
+      "Personifikation",
+      "Hyperbel",
+      "Alliteration",
+      "Aufzählung"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Häuser „starren“ wie Menschen: Die Umgebung wirkt bedrohlich."
+    }
+   ],
+   "leitidee": "Lesen"
+  }
+ ]
+}

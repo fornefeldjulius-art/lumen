@@ -1,0 +1,2416 @@
+{
+ "id": "msa-englisch-skills",
+ "titel": "Englisch MSA: Listening, Reading, Writing, Mediation, Countries",
+ "stufe": "abschluss10",
+ "fach": "englisch",
+ "klassen": [
+  9,
+  10
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards für den Ersten und den Mittleren Schulabschluss Englisch (2022): kommunikative und interkulturelle Kompetenzen",
+ "texte": {
+  "t-inventors": {
+   "titel": "Young inventors (practice text, magazine article)",
+   "art": "Magazine article",
+   "zeilen": [
+    "When fifteen-year-old Priya from Leicester noticed how much food",
+    "was thrown away in her school canteen, she decided to do something",
+    "about it. Together with two friends she built a simple app that",
+    "shows the canteen staff how many students are planning to eat each",
+    "day. Students tap a button in the morning, and the cooks prepare",
+    "only as much as they need. After three months, the amount of",
+    "wasted food had dropped by almost half. Priya’s idea won a national",
+    "competition for young inventors, and now other schools want to",
+    "try it. “We didn’t need expensive technology,” she says. “We just",
+    "needed to ask the right question.” Her next project? She wants to",
+    "find out why so many school uniforms end up in the bin."
+   ]
+  },
+  "t-austausch": {
+   "titel": "Schüleraustausch – das musst du wissen (Übungstext für die Mediation)",
+   "art": "Info-Text (Deutsch)",
+   "zeilen": [
+    "Bei unserem Austausch mit der Partnerschule in Leeds wohnen die",
+    "englischen Gäste zehn Tage in deutschen Familien. Sie besuchen",
+    "vormittags mit ihren Gastgeschwistern den Unterricht. Nachmittags",
+    "gibt es Ausflüge, zum Beispiel ins Schokoladenmuseum. Das Essen",
+    "ist in den Familien inbegriffen, Taschengeld müssen die Gäste",
+    "selbst mitbringen. Wichtig: In Deutschland beginnt die Schule",
+    "meist um 8 Uhr und endet oft schon mittags. Eine Schuluniform",
+    "gibt es bei uns nicht."
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "me-listening",
+   "titel": "Listening comprehension",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "en-hoeren"
+   ],
+   "aufgaben": [
+    {
+     "id": "meli-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Who is calling Jonas?",
+     "hoertext": "h-hostfamily",
+     "optionen": [
+      "his host mum",
+      "his teacher",
+      "a taxi driver",
+      "his own mother"
+     ],
+     "loesung": "his host mum",
+     "erklaerung": "“This is Sarah Carter, your host mum.”"
+    },
+    {
+     "id": "meli-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Where will the family pick Jonas up?",
+     "hoertext": "h-hostfamily",
+     "optionen": [
+      "at Gatwick Airport",
+      "at Brighton station",
+      "at the bus stop",
+      "at Heathrow Airport"
+     ],
+     "loesung": "at Gatwick Airport",
+     "erklaerung": "Selective listening: places."
+    },
+    {
+     "id": "meli-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "At what time will they meet?",
+     "hoertext": "h-hostfamily",
+     "optionen": [
+      "at 3:30 p.m.",
+      "at 3 p.m.",
+      "at 2:30 p.m.",
+      "at 4:30 p.m."
+     ],
+     "loesung": "at 3:30 p.m.",
+     "erklaerung": "“half past three” = 3:30."
+    },
+    {
+     "id": "meli-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What should Jonas do if his flight is late?",
+     "hoertext": "h-hostfamily",
+     "optionen": [
+      "send a text message",
+      "call the airport",
+      "take a taxi",
+      "wait at the gate"
+     ],
+     "loesung": "send a text message",
+     "erklaerung": "“please send a text to this number”."
+    },
+    {
+     "id": "meli-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How old is Lily?",
+     "hoertext": "h-hostfamily",
+     "optionen": [
+      "fourteen",
+      "eleven",
+      "sixteen",
+      "forty"
+     ],
+     "loesung": "fourteen",
+     "erklaerung": "Lily is fourteen, Max is eleven."
+    },
+    {
+     "id": "meli-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why should Jonas bring a warm jacket?",
+     "hoertext": "h-hostfamily",
+     "optionen": [
+      "It is often windy by the sea.",
+      "It always snows in Brighton.",
+      "The house has no heating.",
+      "They will go skiing."
+     ],
+     "loesung": "It is often windy by the sea.",
+     "erklaerung": "Listen for reasons after the request."
+    },
+    {
+     "id": "meli-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What kind of text is it?",
+     "hoertext": "h-camp",
+     "optionen": [
+      "an advert for a summer camp",
+      "a news report",
+      "a weather forecast",
+      "a phone call"
+     ],
+     "loesung": "an advert for a summer camp",
+     "erklaerung": "Adverts try to persuade listeners."
+    },
+    {
+     "id": "meli-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who can go to the camp?",
+     "hoertext": "h-camp",
+     "optionen": [
+      "young people aged 13 to 17",
+      "children under 10",
+      "adults only",
+      "families with babies"
+     ],
+     "loesung": "young people aged 13 to 17",
+     "erklaerung": "“between thirteen and seventeen”."
+    },
+    {
+     "id": "meli-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When does the programme start?",
+     "hoertext": "h-camp",
+     "optionen": [
+      "on 5 July",
+      "on 15 June",
+      "at the end of May",
+      "on 7 May"
+     ],
+     "loesung": "on 5 July",
+     "erklaerung": "“starts on the fifth of July”."
+    },
+    {
+     "id": "meli-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What did the camper like best?",
+     "hoertext": "h-camp",
+     "optionen": [
+      "sleeping under the stars and making new friends",
+      "the food",
+      "using her phone all day",
+      "the long bus journey"
+     ],
+     "loesung": "sleeping under the stars and making new friends",
+     "erklaerung": "Listen carefully to the second speaker."
+    },
+    {
+     "id": "meli-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which statement about phones is correct?",
+     "hoertext": "h-camp",
+     "optionen": [
+      "They are only allowed in the evening.",
+      "They are not allowed at all.",
+      "They can be used all day.",
+      "They must be bought at the camp."
+     ],
+     "loesung": "They are only allowed in the evening.",
+     "erklaerung": "Detailed listening: restrictions."
+    },
+    {
+     "id": "meli-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How much does the camp cost?",
+     "hoertext": "h-camp",
+     "optionen": [
+      "900 Canadian dollars including meals",
+      "900 Canadian dollars without meals",
+      "90 Canadian dollars",
+      "1,900 US dollars"
+     ],
+     "loesung": "900 Canadian dollars including meals",
+     "erklaerung": "“nine hundred Canadian dollars, including all meals”."
+    },
+    {
+     "id": "meli-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Where does Chloe volunteer?",
+     "hoertext": "h-volunteer",
+     "optionen": [
+      "at a beach clean-up group in Sydney",
+      "at an animal hospital",
+      "in a school canteen",
+      "at a surf school"
+     ],
+     "loesung": "at a beach clean-up group in Sydney",
+     "erklaerung": "Global understanding."
+    },
+    {
+     "id": "meli-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why did Chloe join the group?",
+     "hoertext": "h-volunteer",
+     "optionen": [
+      "She saw a turtle with plastic around its neck.",
+      "Her parents made her do it.",
+      "She wanted to win a prize.",
+      "Her school offered credits."
+     ],
+     "loesung": "She saw a turtle with plastic around its neck.",
+     "erklaerung": "Listen for the reason."
+    },
+    {
+     "id": "meli-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How often does the group meet?",
+     "hoertext": "h-volunteer",
+     "optionen": [
+      "every second Sunday",
+      "every Sunday",
+      "twice a week",
+      "once a year"
+     ],
+     "loesung": "every second Sunday",
+     "erklaerung": "“Every second Sunday” = alle zwei Wochen sonntags."
+    },
+    {
+     "id": "meli-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What do they find most often?",
+     "hoertext": "h-volunteer",
+     "optionen": [
+      "bottle caps and cigarette ends",
+      "plastic bags and shoes",
+      "glass bottles",
+      "fishing nets"
+     ],
+     "loesung": "bottle caps and cigarette ends",
+     "erklaerung": "Detail."
+    },
+    {
+     "id": "meli-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is Chloe’s advice to other teenagers?",
+     "hoertext": "h-volunteer",
+     "optionen": [
+      "Start small and pick up what you see.",
+      "Save the whole ocean first.",
+      "Do not go to the beach.",
+      "Join a big company."
+     ],
+     "loesung": "Start small and pick up what you see.",
+     "erklaerung": "Attitude and message at the end."
+    },
+    {
+     "id": "meli-018",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the listening strategies.",
+     "loesung": [
+      [
+       "before listening",
+       "read the questions and underline key words"
+      ],
+      [
+       "while listening",
+       "note key words and numbers"
+      ],
+      [
+       "after listening",
+       "check your answers and complete gaps"
+      ]
+     ],
+     "erklaerung": "A plan helps you stay calm."
+    },
+    {
+     "id": "meli-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why should you be careful with numbers in listening tasks?",
+     "optionen": [
+      "Similar numbers (fifteen/fifty, 3:30/3:00) are often used as distractors.",
+      "Numbers are never important.",
+      "Numbers are always said twice.",
+      "Numbers are only in adverts."
+     ],
+     "loesung": "Similar numbers (fifteen/fifty, 3:30/3:00) are often used as distractors.",
+     "erklaerung": "Write numbers down immediately as digits."
+    },
+    {
+     "id": "meli-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “gist” mean?",
+     "optionen": [
+      "the main idea",
+      "a small detail",
+      "a grammar rule",
+      "a speaker’s name"
+     ],
+     "loesung": "the main idea",
+     "erklaerung": "Global listening = listening for gist."
+    }
+   ],
+   "leitidee": "Hören"
+  },
+  {
+   "id": "me-reading",
+   "titel": "Reading comprehension",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "en-lesen"
+   ],
+   "aufgaben": [
+    {
+     "id": "merd-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What problem did Priya notice?",
+     "text": "t-inventors",
+     "optionen": [
+      "A lot of food was thrown away in her school canteen.",
+      "Her school had no canteen.",
+      "Students were always hungry.",
+      "The canteen was too expensive."
+     ],
+     "loesung": "A lot of food was thrown away in her school canteen.",
+     "erklaerung": "ll. 1–2."
+    },
+    {
+     "id": "merd-002",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Who helped Priya build the app?",
+     "text": "t-inventors",
+     "optionen": [
+      "two friends",
+      "her teacher",
+      "a big company",
+      "her parents"
+     ],
+     "loesung": "two friends",
+     "erklaerung": "l. 3."
+    },
+    {
+     "id": "merd-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How does the app work?",
+     "text": "t-inventors",
+     "optionen": [
+      "Students tap a button in the morning so the cooks know how many will eat.",
+      "It orders food from restaurants.",
+      "It counts the calories in each meal.",
+      "It sends photos of food to parents."
+     ],
+     "loesung": "Students tap a button in the morning so the cooks know how many will eat.",
+     "erklaerung": "ll. 3–6."
+    },
+    {
+     "id": "merd-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What happened after three months?",
+     "text": "t-inventors",
+     "optionen": [
+      "Food waste had dropped by almost half.",
+      "The canteen closed.",
+      "Food waste doubled.",
+      "The app stopped working."
+     ],
+     "loesung": "Food waste had dropped by almost half.",
+     "erklaerung": "ll. 6–7."
+    },
+    {
+     "id": "merd-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What did Priya’s idea win?",
+     "text": "t-inventors",
+     "optionen": [
+      "a national competition for young inventors",
+      "a cooking contest",
+      "a football trophy",
+      "nothing"
+     ],
+     "loesung": "a national competition for young inventors",
+     "erklaerung": "ll. 7–8."
+    },
+    {
+     "id": "merd-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What does Priya mean by “We just needed to ask the right question”?",
+     "text": "t-inventors",
+     "optionen": [
+      "Good ideas come from understanding the problem, not from expensive technology.",
+      "They needed to ask the teacher for permission.",
+      "The app asks students many questions.",
+      "She did not know the answer."
+     ],
+     "loesung": "Good ideas come from understanding the problem, not from expensive technology.",
+     "erklaerung": "Inferring meaning from a quotation."
+    },
+    {
+     "id": "merd-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is Priya’s next project about?",
+     "text": "t-inventors",
+     "optionen": [
+      "why so many school uniforms are thrown away",
+      "building a new canteen",
+      "selling the app",
+      "growing vegetables"
+     ],
+     "loesung": "why so many school uniforms are thrown away",
+     "erklaerung": "ll. 10–11."
+    },
+    {
+     "id": "merd-008",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "True or false: Priya is from Leicester.",
+     "text": "t-inventors",
+     "optionen": [
+      "true",
+      "false",
+      "not in the text"
+     ],
+     "loesung": "true",
+     "erklaerung": "l. 1."
+    },
+    {
+     "id": "merd-009",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which word best describes Priya?",
+     "text": "t-inventors",
+     "optionen": [
+      "creative",
+      "lazy",
+      "rude",
+      "shy"
+     ],
+     "loesung": "creative",
+     "erklaerung": "She notices a problem and finds a simple solution."
+    },
+    {
+     "id": "merd-010",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “dropped” (l. 7) mean here?",
+     "text": "t-inventors",
+     "optionen": [
+      "went down",
+      "fell on the floor",
+      "went up",
+      "stayed the same"
+     ],
+     "loesung": "went down",
+     "erklaerung": "Context helps: the amount of wasted food became smaller."
+    },
+    {
+     "id": "merd-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the reading techniques.",
+     "loesung": [
+      [
+       "skimming",
+       "reading quickly to get the general idea"
+      ],
+      [
+       "scanning",
+       "looking quickly for specific information"
+      ],
+      [
+       "detailed reading",
+       "reading carefully to understand everything"
+      ]
+     ],
+     "erklaerung": "Choose the technique that fits the task."
+    },
+    {
+     "id": "merd-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “not in the text” mean in a true/false/not given task?",
+     "optionen": [
+      "The text gives no information about it.",
+      "The statement is false.",
+      "The statement is true.",
+      "The text is missing."
+     ],
+     "loesung": "The text gives no information about it.",
+     "erklaerung": "Do not use your own knowledge to answer."
+    },
+    {
+     "id": "merd-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How can you guess the meaning of an unknown word?",
+     "optionen": [
+      "from the context, word families or similar German words",
+      "skip the whole text",
+      "always look it up first",
+      "ignore all unknown words in the questions"
+     ],
+     "loesung": "from the context, word families or similar German words",
+     "erklaerung": "Example: “inventor” – to invent – Erfinder."
+    },
+    {
+     "id": "merd-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is a headline?",
+     "optionen": [
+      "the title of a newspaper or magazine article",
+      "the last line of a text",
+      "a footnote",
+      "a picture"
+     ],
+     "loesung": "the title of a newspaper or magazine article",
+     "erklaerung": "Headlines summarize the main idea."
+    },
+    {
+     "id": "merd-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which headline fits the article best?",
+     "optionen": [
+      "Teen’s Simple App Cuts School Food Waste",
+      "New Canteen Opens in Leicester",
+      "Students Refuse School Food",
+      "School Uniforms Are Banned"
+     ],
+     "loesung": "Teen’s Simple App Cuts School Food Waste",
+     "erklaerung": "The headline should summarise the main point."
+    },
+    {
+     "id": "merd-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why should you underline key words in the questions?",
+     "optionen": [
+      "to find the matching information in the text quickly",
+      "to make the page look nice",
+      "because teachers like colours",
+      "to count the words"
+     ],
+     "loesung": "to find the matching information in the text quickly",
+     "erklaerung": "Key words often appear in the text in a similar form."
+    },
+    {
+     "id": "merd-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In reading tasks, you always have to answer in complete sentences.",
+     "optionen": [
+      "Often short answers or key words are enough; follow the instructions.",
+      "Always write a paragraph.",
+      "Never write anything."
+     ],
+     "begruendung": "Often short answers or key words are enough; follow the instructions.",
+     "loesung": false,
+     "erklaerung": "Read the task: “Answer in note form” means key words."
+    },
+    {
+     "id": "merd-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a synonym for “cheap”?",
+     "optionen": [
+      "inexpensive",
+      "expensive",
+      "rich",
+      "heavy"
+     ],
+     "loesung": "inexpensive",
+     "erklaerung": "Questions often use synonyms of words in the text."
+    },
+    {
+     "id": "merd-019",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In the article, what does “bin” (l. 11) mean?",
+     "text": "t-inventors",
+     "optionen": [
+      "rubbish container (Mülleimer)",
+      "a box for books",
+      "a cupboard",
+      "a school bag"
+     ],
+     "loesung": "rubbish container (Mülleimer)",
+     "erklaerung": "British English: bin; American English: trash can."
+    },
+    {
+     "id": "merd-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the main purpose of the article?",
+     "optionen": [
+      "to inform readers about a young inventor and her idea",
+      "to sell an app",
+      "to complain about school food",
+      "to tell a fairy tale"
+     ],
+     "loesung": "to inform readers about a young inventor and her idea",
+     "erklaerung": "Magazine articles often inform and entertain."
+    }
+   ],
+   "leitidee": "Lesen"
+  },
+  {
+   "id": "me-writing-mail",
+   "titel": "Writing emails and letters",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "en-schreiben"
+   ],
+   "aufgaben": [
+    {
+     "id": "mewm-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the beginnings and endings of emails and letters.",
+     "loesung": [
+      [
+       "Hi Sam,",
+       "Best wishes / See you soon,"
+      ],
+      [
+       "Dear Mrs Brown,",
+       "Yours sincerely,"
+      ],
+      [
+       "Dear Sir or Madam,",
+       "Yours faithfully,"
+      ]
+     ],
+     "erklaerung": "Informal: friends. Formal: people you do not know or officials (British usage)."
+    },
+    {
+     "id": "mewm-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase is good for starting an informal email?",
+     "optionen": [
+      "Thanks for your email – it was great to hear from you!",
+      "I am writing to complain about …",
+      "With reference to your advertisement …",
+      "Dear Sir or Madam,"
+     ],
+     "loesung": "Thanks for your email – it was great to hear from you!",
+     "erklaerung": "Informal emails are friendly and personal."
+    },
+    {
+     "id": "mewm-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase starts a formal email?",
+     "optionen": [
+      "I am writing to enquire about …",
+      "What’s up?",
+      "Guess what!",
+      "Hey there!"
+     ],
+     "loesung": "I am writing to enquire about …",
+     "erklaerung": "Formal: clear purpose in the first sentence."
+    },
+    {
+     "id": "mewm-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is too informal for a letter to a company?",
+     "optionen": [
+      "Gimme more info, ok?",
+      "I would be grateful for further information.",
+      "Could you please send me details?",
+      "I look forward to hearing from you."
+     ],
+     "loesung": "Gimme more info, ok?",
+     "erklaerung": "Avoid slang and short forms in formal letters."
+    },
+    {
+     "id": "mewm-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase ends a formal letter politely?",
+     "optionen": [
+      "I look forward to hearing from you.",
+      "Write back soon, ok?",
+      "Bye!",
+      "Hugs and kisses"
+     ],
+     "loesung": "I look forward to hearing from you.",
+     "erklaerung": "Followed by “Yours sincerely/faithfully,” and your name."
+    },
+    {
+     "id": "mewm-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What should you do if a writing task lists several points to include?",
+     "optionen": [
+      "cover every point in its own paragraph or sentence",
+      "choose only your favourite point",
+      "write a poem",
+      "ignore the points"
+     ],
+     "loesung": "cover every point in its own paragraph or sentence",
+     "erklaerung": "Missing points cost marks."
+    },
+    {
+     "id": "mewm-007",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Dear Sir or Madam, … Yours *sincerely*, Anna Weber",
+     "loesung": "faithfully",
+     "erklaerung": "With “Dear Sir or Madam” use “Yours faithfully” (British usage)."
+    },
+    {
+     "id": "mewm-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you write the date in British English?",
+     "optionen": [
+      "3 May 2026",
+      "3.5.2026",
+      "2026 May 3",
+      "May 2026 3rd"
+     ],
+     "loesung": "3 May 2026",
+     "erklaerung": "Americans often write May 3, 2026."
+    },
+    {
+     "id": "mewm-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is a polite request?",
+     "optionen": [
+      "Would it be possible to change my booking?",
+      "Change my booking now.",
+      "You must change my booking.",
+      "I want a change."
+     ],
+     "loesung": "Would it be possible to change my booking?",
+     "erklaerung": "Modal verbs make requests polite."
+    },
+    {
+     "id": "mewm-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a subject line in an email?",
+     "optionen": [
+      "a short summary of what the email is about",
+      "the greeting",
+      "the signature",
+      "the first paragraph"
+     ],
+     "loesung": "a short summary of what the email is about",
+     "erklaerung": "Example: “Question about the summer camp”."
+    },
+    {
+     "id": "mewm-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase can you use to ask for information?",
+     "optionen": [
+      "Could you tell me …?",
+      "Tell me!",
+      "I know already.",
+      "Never mind."
+     ],
+     "loesung": "Could you tell me …?",
+     "erklaerung": "Also: I would like to know …"
+    },
+    {
+     "id": "mewm-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces a complaint politely?",
+     "optionen": [
+      "I am writing to complain about the poor service I received.",
+      "Your service is rubbish!",
+      "You idiots!",
+      "Whatever, fix it."
+     ],
+     "loesung": "I am writing to complain about the poor service I received.",
+     "erklaerung": "Stay polite even when complaining."
+    },
+    {
+     "id": "mewm-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which linking word adds a further point in a letter?",
+     "optionen": [
+      "Furthermore",
+      "However",
+      "Although",
+      "Therefore"
+     ],
+     "loesung": "Furthermore",
+     "erklaerung": "Also: In addition, Moreover, Besides."
+    },
+    {
+     "id": "mewm-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In formal letters you should use contractions like “I’m” and “don’t”.",
+     "optionen": [
+      "Formal letters use full forms like “I am” and “do not”.",
+      "Contractions are always more polite.",
+      "Contractions are required."
+     ],
+     "begruendung": "Formal letters use full forms like “I am” and “do not”.",
+     "loesung": false,
+     "erklaerung": "In informal emails, contractions are fine."
+    },
+    {
+     "id": "mewm-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What do you write in the first paragraph of a reply to a friend?",
+     "optionen": [
+      "thanks for their message and a reaction to their news",
+      "your address",
+      "a list of complaints",
+      "the weather forecast only"
+     ],
+     "loesung": "thanks for their message and a reaction to their news",
+     "erklaerung": "Then answer their questions."
+    },
+    {
+     "id": "mewm-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase can you use to give advice in an email to a friend?",
+     "optionen": [
+      "If I were you, I would …",
+      "You must do this now.",
+      "I don’t care.",
+      "That’s your problem."
+     ],
+     "loesung": "If I were you, I would …",
+     "erklaerung": "Friendly advice: Why don’t you …? / You could …"
+    },
+    {
+     "id": "mewm-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “P.S.” mean at the end of an email?",
+     "optionen": [
+      "something added after the main message",
+      "please sign",
+      "private secret",
+      "the subject"
+     ],
+     "loesung": "something added after the main message",
+     "erklaerung": "From Latin: post scriptum."
+    },
+    {
+     "id": "mewm-018",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write an email (6–8 sentences) to your English host family. Thank them for the invitation, introduce yourself and ask two questions.",
+     "checkliste": [
+      "greeting and ending fit the addressee",
+      "thanks for the invitation",
+      "short self-introduction",
+      "two clear questions",
+      "friendly but polite tone"
+     ],
+     "umfang": "6–8 sentences",
+     "loesung": "Dear Mr and Mrs Carter, thank you very much for inviting me to stay with you in July. My name is Jonas, I am fifteen years old and I live in Cologne with my parents and my little sister. In my free time I play basketball and I love taking photos. I am really looking forward to seeing Brighton and improving my English. I have two questions: Do I need to bring a towel, and is there anything I should not eat at your house? Please also tell Lily and Max that I am bringing some German chocolate for them. Best wishes, Jonas",
+     "erklaerung": "Check spelling of names and whether you answered all points of the task."
+    },
+    {
+     "id": "mewm-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write a formal email (5–7 sentences) to Camp Maple Lake asking for information about the summer programme.",
+     "checkliste": [
+      "formal greeting and ending (Dear Sir or Madam … Yours faithfully)",
+      "reason for writing in the first sentence",
+      "polite questions with Could you … / I would like to know …",
+      "no contractions or slang",
+      "clear paragraphs"
+     ],
+     "umfang": "5–7 sentences",
+     "loesung": "Dear Sir or Madam, I am writing to enquire about your two-week summer programme in July. I heard your advert on the radio and I am very interested in taking part. Could you please tell me whether the price includes the journey from the airport? I would also like to know how many participants there are in each group. Finally, I would be grateful if you could send me a packing list. I look forward to hearing from you. Yours faithfully, Lea Schmidt",
+     "erklaerung": "Formal emails are short and clear. Every sentence has a purpose."
+    },
+    {
+     "id": "mewm-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase can you use to apologise in an email?",
+     "optionen": [
+      "I am sorry for not replying sooner.",
+      "Sorry not sorry.",
+      "It is your fault.",
+      "Whatever."
+     ],
+     "loesung": "I am sorry for not replying sooner.",
+     "erklaerung": "Also: I apologise for any inconvenience (formal)."
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "me-writing-texts",
+   "titel": "Writing: opinion, report and story",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "me-writing-mail"
+   ],
+   "aufgaben": [
+    {
+     "id": "mewt-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Order the parts of an opinion text.",
+     "loesung": [
+      "introduction: topic and your opinion",
+      "first argument with example",
+      "second argument with example",
+      "conclusion: sum up your opinion"
+     ],
+     "erklaerung": "One paragraph per argument."
+    },
+    {
+     "id": "mewt-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces your opinion?",
+     "optionen": [
+      "In my opinion, …",
+      "Once upon a time, …",
+      "Yours faithfully, …",
+      "At 7 p.m. the police …"
+     ],
+     "loesung": "In my opinion, …",
+     "erklaerung": "Also: I think …, I believe …, From my point of view, …"
+    },
+    {
+     "id": "mewt-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces a counter-argument?",
+     "optionen": [
+      "On the other hand, …",
+      "Firstly, …",
+      "For example, …",
+      "In conclusion, …"
+     ],
+     "loesung": "On the other hand, …",
+     "erklaerung": "Also: However, …, Some people say that …"
+    },
+    {
+     "id": "mewt-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is typical of a report?",
+     "optionen": [
+      "facts in a clear order, answering who, what, where, when and why",
+      "personal feelings and jokes",
+      "rhymes",
+      "dialogues only"
+     ],
+     "loesung": "facts in a clear order, answering who, what, where, when and why",
+     "erklaerung": "Reports are objective."
+    },
+    {
+     "id": "mewt-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which tense is usually used for a report about a past event?",
+     "optionen": [
+      "simple past",
+      "simple present",
+      "will-future",
+      "present progressive"
+     ],
+     "loesung": "simple past",
+     "erklaerung": "The accident happened at 8 a.m."
+    },
+    {
+     "id": "mewt-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What makes a story exciting?",
+     "optionen": [
+      "a clear conflict, suspense and vivid descriptions",
+      "a list of facts",
+      "no characters",
+      "only one sentence"
+     ],
+     "loesung": "a clear conflict, suspense and vivid descriptions",
+     "erklaerung": "Show feelings with actions: Her hands were shaking."
+    },
+    {
+     "id": "mewt-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence creates suspense?",
+     "optionen": [
+      "Suddenly, the lights went out and someone screamed.",
+      "It was a normal day.",
+      "I went home and ate dinner.",
+      "The weather was fine."
+     ],
+     "loesung": "Suddenly, the lights went out and someone screamed.",
+     "erklaerung": "Words like “suddenly” and short sentences build tension."
+    },
+    {
+     "id": "mewt-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the linking words.",
+     "loesung": [
+      [
+       "Firstly",
+       "starting a list of arguments"
+      ],
+      [
+       "For example",
+       "giving an example"
+      ],
+      [
+       "However",
+       "showing contrast"
+      ],
+      [
+       "To sum up",
+       "concluding"
+      ]
+     ],
+     "erklaerung": "Linking words structure your text."
+    },
+    {
+     "id": "mewt-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which conclusion is strongest?",
+     "optionen": [
+      "All in all, a later school start would help students learn better, so schools should try it.",
+      "That’s it.",
+      "I don’t know.",
+      "Some people think this, some think that."
+     ],
+     "loesung": "All in all, a later school start would help students learn better, so schools should try it.",
+     "erklaerung": "Repeat your opinion and give a final thought."
+    },
+    {
+     "id": "mewt-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “show, don’t tell” mean in creative writing?",
+     "optionen": [
+      "describe actions and details instead of naming feelings directly",
+      "use only dialogue",
+      "write very short texts",
+      "tell the reader the ending first"
+     ],
+     "loesung": "describe actions and details instead of naming feelings directly",
+     "erklaerung": "“Her knees were shaking” instead of “She was afraid”."
+    },
+    {
+     "id": "mewt-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which word is more precise than “nice”?",
+     "optionen": [
+      "fascinating",
+      "good",
+      "ok",
+      "thing"
+     ],
+     "loesung": "fascinating",
+     "erklaerung": "Varied vocabulary improves your mark."
+    },
+    {
+     "id": "mewt-012",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In an opinion text, you should give reasons for your opinion.",
+     "optionen": [
+      "Opinions without reasons are not convincing.",
+      "Reasons are not allowed.",
+      "Only facts are allowed, no opinions."
+     ],
+     "begruendung": "Opinions without reasons are not convincing.",
+     "loesung": true,
+     "erklaerung": "Opinion + reason + example."
+    },
+    {
+     "id": "mewt-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What belongs in the first sentence of a report for the school website?",
+     "optionen": [
+      "the most important facts: what happened, when and where",
+      "a joke",
+      "your opinion of the teachers",
+      "a poem"
+     ],
+     "loesung": "the most important facts: what happened, when and where",
+     "erklaerung": "Readers want the key facts first."
+    },
+    {
+     "id": "mewt-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Yesterday our class *visit* the Science Museum.",
+     "loesung": "visited",
+     "erklaerung": "Reports about the past use the simple past."
+    },
+    {
+     "id": "mewt-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence uses direct speech correctly in a story?",
+     "optionen": [
+      "“Run!” shouted Tom.",
+      "Run! shouted Tom.",
+      "“Run! shouted Tom.”",
+      "Tom shouted, run."
+     ],
+     "loesung": "“Run!” shouted Tom.",
+     "erklaerung": "Quotation marks around the words spoken."
+    },
+    {
+     "id": "mewt-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you continue a story given in an exam?",
+     "optionen": [
+      "keep the characters, setting and style and develop the conflict",
+      "start a completely new story",
+      "write a summary",
+      "change the names of all characters"
+     ],
+     "loesung": "keep the characters, setting and style and develop the conflict",
+     "erklaerung": "Your continuation must fit the beginning."
+    },
+    {
+     "id": "mewt-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase can start a story?",
+     "optionen": [
+      "It was a cold and foggy morning when …",
+      "In conclusion, …",
+      "Dear Sir or Madam, …",
+      "Firstly, …"
+     ],
+     "loesung": "It was a cold and foggy morning when …",
+     "erklaerung": "Set the scene: time, place, atmosphere."
+    },
+    {
+     "id": "mewt-018",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write an opinion text (6–8 sentences): “Should mobile phones be allowed at school?”",
+     "checkliste": [
+      "introduction with your opinion",
+      "two arguments with examples",
+      "a counter-argument",
+      "linking words (Firstly, However …)",
+      "conclusion"
+     ],
+     "umfang": "6–8 sentences",
+     "loesung": "Mobile phones are part of our everyday lives, but should they be allowed at school? In my opinion, they should be allowed, but only with clear rules. Firstly, phones can be useful for learning, for example when we look up words or do research. Secondly, students can contact their parents in an emergency. On the other hand, some people say that phones distract students in class. However, this problem can be solved if phones stay in our bags during lessons. To sum up, phones at school can be helpful as long as everyone follows the rules.",
+     "erklaerung": "Your opinion can be different. Check if you gave reasons and examples."
+    },
+    {
+     "id": "mewt-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write the end of a story (5–7 sentences) that begins: “When Mia opened the old box in her grandmother’s attic, she couldn’t believe her eyes …”",
+     "checkliste": [
+      "fits the beginning (box, attic, grandmother)",
+      "a clear development with suspense",
+      "feelings shown through actions",
+      "past tenses used correctly",
+      "a satisfying or open ending"
+     ],
+     "umfang": "5–7 sentences",
+     "loesung": "Inside the box there was a bundle of letters tied with a red ribbon. Mia carefully opened the first one. It was a letter from her grandmother to a boy called Daniel, written in 1962. Her heart was beating fast as she read the last line: “I will wait for you at the station.” Suddenly, she heard footsteps on the stairs. “I see you found my secret,” her grandmother said with a smile. Then she sat down next to Mia and began to tell the story of her first love.",
+     "erklaerung": "Compare structure and tenses. Your story can be completely different."
+    },
+    {
+     "id": "mewt-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which headline fits a report about a school charity run?",
+     "optionen": [
+      "Students Raise £2,000 in Charity Run",
+      "My Favourite Day Ever!!!",
+      "Once Upon a Time",
+      "Dear Readers"
+     ],
+     "loesung": "Students Raise £2,000 in Charity Run",
+     "erklaerung": "Report headlines are short and factual."
+    }
+   ],
+   "leitidee": "Schreiben"
+  },
+  {
+   "id": "me-mediation",
+   "titel": "Mediation (German → English)",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "me-writing-mail"
+   ],
+   "aufgaben": [
+    {
+     "id": "memd2-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Your English exchange partner asks: How long will I stay in Germany?",
+     "text": "t-austausch",
+     "optionen": [
+      "ten days",
+      "two weeks",
+      "one month",
+      "three days"
+     ],
+     "loesung": "ten days",
+     "erklaerung": "Z. 1 f.: zehn Tage."
+    },
+    {
+     "id": "memd2-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What will the guests do in the mornings?",
+     "text": "t-austausch",
+     "optionen": [
+      "go to lessons with their host brothers or sisters",
+      "go on trips",
+      "sleep late",
+      "work in a factory"
+     ],
+     "loesung": "go to lessons with their host brothers or sisters",
+     "erklaerung": "Z. 2 f."
+    },
+    {
+     "id": "memd2-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which afternoon trip is mentioned?",
+     "text": "t-austausch",
+     "optionen": [
+      "a visit to the chocolate museum",
+      "a football match",
+      "a boat trip",
+      "a concert"
+     ],
+     "loesung": "a visit to the chocolate museum",
+     "erklaerung": "Z. 4."
+    },
+    {
+     "id": "memd2-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What do the guests have to bring?",
+     "text": "t-austausch",
+     "optionen": [
+      "their own pocket money",
+      "their own food",
+      "a school uniform",
+      "bedding"
+     ],
+     "loesung": "their own pocket money",
+     "erklaerung": "Z. 4 f.: Essen ist inbegriffen, Taschengeld nicht."
+    },
+    {
+     "id": "memd2-005",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is different from many British schools, according to the text?",
+     "text": "t-austausch",
+     "optionen": [
+      "School often ends at lunchtime and there is no school uniform.",
+      "School starts at 10 a.m.",
+      "Lessons are in English.",
+      "There is no homework."
+     ],
+     "loesung": "School often ends at lunchtime and there is no school uniform.",
+     "erklaerung": "Z. 6–8."
+    },
+    {
+     "id": "memd2-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the main aim of a mediation task?",
+     "optionen": [
+      "to pass on the important information in English for a certain person and purpose",
+      "to translate every word",
+      "to write your own opinion",
+      "to correct the German text"
+     ],
+     "loesung": "to pass on the important information in English for a certain person and purpose",
+     "erklaerung": "Select, summarise, adapt."
+    },
+    {
+     "id": "memd2-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you explain “Schokoladenmuseum”?",
+     "optionen": [
+      "a museum about chocolate",
+      "a sweet shop",
+      "a chocolate factory only",
+      "a German school"
+     ],
+     "loesung": "a museum about chocolate",
+     "erklaerung": "Simple paraphrase is enough."
+    },
+    {
+     "id": "memd2-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How can you explain “Taschengeld” if you don’t know the word “pocket money”?",
+     "optionen": [
+      "money that you can spend on yourself, e.g. for snacks or souvenirs",
+      "bag money",
+      "school money",
+      "Euro"
+     ],
+     "loesung": "money that you can spend on yourself, e.g. for snacks or souvenirs",
+     "erklaerung": "Paraphrasing helps when you lack a word."
+    },
+    {
+     "id": "memd2-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which information from the German text would you leave out for a partner who only asks about food?",
+     "optionen": [
+      "the trip to the chocolate museum",
+      "that food is included in the families",
+      "nothing, everything about food is important",
+      "that meals are provided"
+     ],
+     "loesung": "the trip to the chocolate museum",
+     "erklaerung": "Only what the addressee needs."
+    },
+    {
+     "id": "memd2-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence starts a mediation email well?",
+     "optionen": [
+      "Hi Ella, you asked me about the exchange, so here are the most important facts.",
+      "In the German text it says …",
+      "Bei unserem Austausch …",
+      "The author of the text claims that …"
+     ],
+     "loesung": "Hi Ella, you asked me about the exchange, so here are the most important facts.",
+     "erklaerung": "Refer to the situation, not to “the text”."
+    },
+    {
+     "id": "memd2-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In mediation, you should keep the German words if you do not know the English ones.",
+     "optionen": [
+      "Explain or paraphrase them in English.",
+      "German words are always fine.",
+      "Leave the sentence out completely."
+     ],
+     "begruendung": "Explain or paraphrase them in English.",
+     "loesung": false,
+     "erklaerung": "The reader may not understand German."
+    },
+    {
+     "id": "memd2-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How do you explain “Gastgeschwister”?",
+     "optionen": [
+      "the children of your host family",
+      "brothers who are guests",
+      "German teachers",
+      "exchange students from Spain"
+     ],
+     "loesung": "the children of your host family",
+     "erklaerung": "Explain the meaning, not the word parts."
+    },
+    {
+     "id": "memd2-013",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In mediation, you pass on *all* details of the German text.",
+     "loesung": "the relevant",
+     "erklaerung": "Mediation means selecting what the addressee needs."
+    },
+    {
+     "id": "memd2-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which style fits an email to your exchange partner?",
+     "optionen": [
+      "informal and friendly, but clear",
+      "very formal like a business letter",
+      "German",
+      "only bullet points without sentences"
+     ],
+     "loesung": "informal and friendly, but clear",
+     "erklaerung": "Hi … / Best wishes …"
+    },
+    {
+     "id": "memd2-015",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Order the steps of a mediation task.",
+     "loesung": [
+      "read the task: who, why, which text type",
+      "mark the relevant information in the German text",
+      "make notes in English",
+      "write the text and check it"
+     ],
+     "erklaerung": "The task tells you what is relevant."
+    },
+    {
+     "id": "memd2-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How would you explain that German school “often ends at lunchtime”?",
+     "optionen": [
+      "Lessons usually finish around 1 p.m., so we have the afternoon free.",
+      "School is closed at lunch.",
+      "We eat lunch at school all day.",
+      "School ends at midnight."
+     ],
+     "loesung": "Lessons usually finish around 1 p.m., so we have the afternoon free.",
+     "erklaerung": "Add a short explanation for the reader."
+    },
+    {
+     "id": "memd2-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why might your English partner find the information about school uniforms interesting?",
+     "optionen": [
+      "because school uniforms are common in Britain",
+      "because uniforms are forbidden in Britain",
+      "because they work in a shop",
+      "because uniforms are cheap"
+     ],
+     "loesung": "because school uniforms are common in Britain",
+     "erklaerung": "Cultural differences are worth explaining."
+    },
+    {
+     "id": "memd2-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which word is English for “inbegriffen”?",
+     "optionen": [
+      "included",
+      "inside",
+      "invented",
+      "invited"
+     ],
+     "loesung": "included",
+     "erklaerung": "Meals are included."
+    },
+    {
+     "id": "memd2-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write an email (5–7 sentences) to your exchange partner Ella from Leeds. Pass on the information from the German text.",
+     "checkliste": [
+      "informal email format",
+      "all relevant facts: duration, mornings, trips, food, money, school times, uniform",
+      "German terms explained, no German words",
+      "friendly tone",
+      "no irrelevant details"
+     ],
+     "umfang": "5–7 sentences",
+     "loesung": "Hi Ella, you asked me about our exchange, so here are the most important facts. You will stay with my family for ten days. In the mornings, you will come to lessons with me, and in the afternoons there are trips, for example to a chocolate museum. All your meals are included, but you should bring some pocket money for souvenirs and snacks. By the way, our school usually starts at 8 a.m. and often finishes at lunchtime, so we have lots of free time. And don’t worry, we don’t wear school uniforms! Best wishes, Lena",
+     "erklaerung": "Check: Could Ella understand everything without knowing German?"
+    },
+    {
+     "id": "memd2-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “Ausflug” mean in English?",
+     "optionen": [
+      "trip / excursion",
+      "outflow",
+      "flight",
+      "outing of a secret"
+     ],
+     "loesung": "trip / excursion",
+     "erklaerung": "A school trip, a day trip."
+    }
+   ],
+   "leitidee": "Sprachmittlung"
+  },
+  {
+   "id": "me-uk-usa",
+   "titel": "The UK and the USA",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "aw-ukcanada"
+   ],
+   "aufgaben": [
+    {
+     "id": "meuu-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the parts of the UK with their capitals.",
+     "loesung": [
+      [
+       "England",
+       "London"
+      ],
+      [
+       "Scotland",
+       "Edinburgh"
+      ],
+      [
+       "Wales",
+       "Cardiff"
+      ],
+      [
+       "Northern Ireland",
+       "Belfast"
+      ]
+     ],
+     "erklaerung": "The UK consists of four countries."
+    },
+    {
+     "id": "meuu-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the currency of the UK?",
+     "optionen": [
+      "the pound sterling (£)",
+      "the euro",
+      "the dollar",
+      "the franc"
+     ],
+     "loesung": "the pound sterling (£)",
+     "erklaerung": "The UK never introduced the euro."
+    },
+    {
+     "id": "meuu-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "On which side of the road do people drive in the UK?",
+     "optionen": [
+      "on the left",
+      "on the right",
+      "in the middle",
+      "it depends on the day"
+     ],
+     "loesung": "on the left",
+     "erklaerung": "Also in Ireland, Australia and India."
+    },
+    {
+     "id": "meuu-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who has been the British monarch since 2022?",
+     "optionen": [
+      "King Charles III",
+      "Queen Elizabeth II",
+      "Prince William",
+      "King George VI"
+     ],
+     "loesung": "King Charles III",
+     "erklaerung": "Queen Elizabeth II died in September 2022."
+    },
+    {
+     "id": "meuu-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “Big Ben”?",
+     "optionen": [
+      "the great bell in the clock tower of the Houses of Parliament in London",
+      "a famous football player",
+      "a London bus",
+      "a river"
+     ],
+     "loesung": "the great bell in the clock tower of the Houses of Parliament in London",
+     "erklaerung": "The tower itself has been called the Elizabeth Tower since 2012."
+    },
+    {
+     "id": "meuu-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the NHS?",
+     "optionen": [
+      "the British public health service",
+      "a TV channel",
+      "a school exam",
+      "a political party"
+     ],
+     "loesung": "the British public health service",
+     "erklaerung": "National Health Service, founded in 1948."
+    },
+    {
+     "id": "meuu-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "How many states does the USA have?",
+     "optionen": [
+      "50",
+      "48",
+      "52",
+      "13"
+     ],
+     "loesung": "50",
+     "erklaerung": "The last two states were Alaska and Hawaii (1959)."
+    },
+    {
+     "id": "meuu-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the capital of the USA?",
+     "optionen": [
+      "Washington, D.C.",
+      "New York City",
+      "Los Angeles",
+      "Chicago"
+     ],
+     "loesung": "Washington, D.C.",
+     "erklaerung": "D.C. = District of Columbia."
+    },
+    {
+     "id": "meuu-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When is Independence Day in the USA?",
+     "optionen": [
+      "4 July",
+      "14 July",
+      "1 January",
+      "31 October"
+     ],
+     "loesung": "4 July",
+     "erklaerung": "On 4 July 1776, the Declaration of Independence was adopted."
+    },
+    {
+     "id": "meuu-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When is Thanksgiving celebrated in the USA?",
+     "optionen": [
+      "on the fourth Thursday in November",
+      "on 25 December",
+      "on the first Monday in May",
+      "on 4 July"
+     ],
+     "loesung": "on the fourth Thursday in November",
+     "erklaerung": "Families meet for a big meal, often turkey."
+    },
+    {
+     "id": "meuu-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the years of an American high school.",
+     "loesung": [
+      [
+       "9th grade",
+       "freshman"
+      ],
+      [
+       "10th grade",
+       "sophomore"
+      ],
+      [
+       "11th grade",
+       "junior"
+      ],
+      [
+       "12th grade",
+       "senior"
+      ]
+     ],
+     "erklaerung": "You often see these words in American films and texts."
+    },
+    {
+     "id": "meuu-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who gave the Statue of Liberty to the USA?",
+     "optionen": [
+      "France",
+      "Britain",
+      "Germany",
+      "Spain"
+     ],
+     "loesung": "France",
+     "erklaerung": "It was dedicated in 1886 in New York Harbor."
+    },
+    {
+     "id": "meuu-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match British and American English.",
+     "loesung": [
+      [
+       "flat",
+       "apartment"
+      ],
+      [
+       "lift",
+       "elevator"
+      ],
+      [
+       "holiday",
+       "vacation"
+      ],
+      [
+       "biscuit",
+       "cookie"
+      ]
+     ],
+     "erklaerung": "Both varieties are correct; stay consistent in your text."
+    },
+    {
+     "id": "meuu-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who is the head of government in the UK?",
+     "optionen": [
+      "the Prime Minister",
+      "the President",
+      "the King",
+      "the Mayor of London"
+     ],
+     "loesung": "the Prime Minister",
+     "erklaerung": "The monarch is head of state."
+    },
+    {
+     "id": "meuu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who is the head of state and government in the USA?",
+     "optionen": [
+      "the President",
+      "the Prime Minister",
+      "the King",
+      "the Governor of Texas"
+     ],
+     "loesung": "the President",
+     "erklaerung": "The President is elected every four years."
+    },
+    {
+     "id": "meuu-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Great Britain and the UK are exactly the same.",
+     "optionen": [
+      "The UK also includes Northern Ireland.",
+      "Great Britain is larger than the UK.",
+      "Both include Ireland."
+     ],
+     "begruendung": "The UK also includes Northern Ireland.",
+     "loesung": false,
+     "erklaerung": "Great Britain = England, Scotland, Wales."
+    },
+    {
+     "id": "meuu-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a typical feature of many British schools?",
+     "optionen": [
+      "pupils wear school uniforms",
+      "there are no exams",
+      "school starts at noon",
+      "there are no teachers"
+     ],
+     "loesung": "pupils wear school uniforms",
+     "erklaerung": "Uniforms are much less common in German schools."
+    },
+    {
+     "id": "meuu-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What was the Brexit referendum about (2016)?",
+     "optionen": [
+      "whether the UK should leave the European Union",
+      "whether Scotland should join the USA",
+      "whether the UK should use the euro",
+      "whether London should be the capital"
+     ],
+     "loesung": "whether the UK should leave the European Union",
+     "erklaerung": "The UK left the EU on 31 January 2020."
+    },
+    {
+     "id": "meuu-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "People in the UK drive on the *right*.",
+     "loesung": "left",
+     "erklaerung": "In the UK, cars drive on the left."
+    },
+    {
+     "id": "meuu-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which city is famous for Hollywood?",
+     "optionen": [
+      "Los Angeles",
+      "Boston",
+      "Chicago",
+      "Washington"
+     ],
+     "loesung": "Los Angeles",
+     "erklaerung": "Hollywood is a district of Los Angeles."
+    }
+   ],
+   "leitidee": "Landeskunde"
+  },
+  {
+   "id": "me-canada-australia",
+   "titel": "Canada and Australia",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-uk-usa"
+   ],
+   "aufgaben": [
+    {
+     "id": "meca-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the capital of Canada?",
+     "optionen": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+     ],
+     "loesung": "Ottawa",
+     "erklaerung": "Toronto is the largest city."
+    },
+    {
+     "id": "meca-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which two languages are official in Canada?",
+     "optionen": [
+      "English and French",
+      "English and Spanish",
+      "French and German",
+      "English and Chinese"
+     ],
+     "loesung": "English and French",
+     "erklaerung": "Most French speakers live in Quebec."
+    },
+    {
+     "id": "meca-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In which Canadian province do most French speakers live?",
+     "optionen": [
+      "Quebec",
+      "Ontario",
+      "British Columbia",
+      "Alberta"
+     ],
+     "loesung": "Quebec",
+     "erklaerung": "Montreal and Quebec City are there."
+    },
+    {
+     "id": "meca-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is on the Canadian flag?",
+     "optionen": [
+      "a red maple leaf",
+      "a kangaroo",
+      "stars and stripes",
+      "a lion"
+     ],
+     "loesung": "a red maple leaf",
+     "erklaerung": "The maple leaf is a national symbol."
+    },
+    {
+     "id": "meca-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who are the Indigenous peoples of Canada?",
+     "optionen": [
+      "First Nations, Inuit and Métis",
+      "Aboriginal Australians",
+      "Māori",
+      "Celts"
+     ],
+     "loesung": "First Nations, Inuit and Métis",
+     "erklaerung": "They lived in Canada long before European settlers arrived."
+    },
+    {
+     "id": "meca-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How big is Canada compared to other countries?",
+     "optionen": [
+      "It is the second-largest country in the world by area.",
+      "It is smaller than Germany.",
+      "It is the smallest country in North America.",
+      "It is the largest country in Europe."
+     ],
+     "loesung": "It is the second-largest country in the world by area.",
+     "erklaerung": "Only Russia is larger."
+    },
+    {
+     "id": "meca-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the capital of Australia?",
+     "optionen": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+     ],
+     "loesung": "Canberra",
+     "erklaerung": "Sydney is the largest city."
+    },
+    {
+     "id": "meca-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is Uluru?",
+     "optionen": [
+      "a huge sandstone rock in central Australia, sacred to Aboriginal people",
+      "a beach in Sydney",
+      "a type of kangaroo",
+      "a city on the coast"
+     ],
+     "loesung": "a huge sandstone rock in central Australia, sacred to Aboriginal people",
+     "erklaerung": "Climbing Uluru has been banned since 2019."
+    },
+    {
+     "id": "meca-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the Great Barrier Reef?",
+     "optionen": [
+      "the world’s largest coral reef system, off the coast of Queensland",
+      "a desert",
+      "a mountain range",
+      "a famous bridge"
+     ],
+     "loesung": "the world’s largest coral reef system, off the coast of Queensland",
+     "erklaerung": "It is threatened by rising sea temperatures."
+    },
+    {
+     "id": "meca-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who are the Indigenous peoples of Australia?",
+     "optionen": [
+      "Aboriginal and Torres Strait Islander peoples",
+      "First Nations and Inuit",
+      "Māori",
+      "Native Americans"
+     ],
+     "loesung": "Aboriginal and Torres Strait Islander peoples",
+     "erklaerung": "Their cultures are among the oldest living cultures in the world."
+    },
+    {
+     "id": "meca-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the Outback?",
+     "optionen": [
+      "the large, dry and sparsely populated interior of Australia",
+      "a famous restaurant",
+      "a beach",
+      "the capital"
+     ],
+     "loesung": "the large, dry and sparsely populated interior of Australia",
+     "erklaerung": "Most Australians live near the coast."
+    },
+    {
+     "id": "meca-012",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the animals with their country.",
+     "loesung": [
+      [
+       "kangaroo",
+       "Australia"
+      ],
+      [
+       "moose",
+       "Canada"
+      ],
+      [
+       "koala",
+       "Australia (eats eucalyptus leaves)"
+      ],
+      [
+       "beaver",
+       "Canada (national animal)"
+      ]
+     ],
+     "erklaerung": "Both countries have very different nature."
+    },
+    {
+     "id": "meca-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why is Australia Day (26 January) controversial?",
+     "optionen": [
+      "Many Indigenous Australians see it as the start of colonisation and call it “Invasion Day”.",
+      "Because it is in winter.",
+      "Because nobody knows when it is.",
+      "Because it is a religious holiday."
+     ],
+     "loesung": "Many Indigenous Australians see it as the start of colonisation and call it “Invasion Day”.",
+     "erklaerung": "There is a debate about changing the date."
+    },
+    {
+     "id": "meca-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In what season is Christmas in Australia?",
+     "optionen": [
+      "summer",
+      "winter",
+      "autumn",
+      "spring"
+     ],
+     "loesung": "summer",
+     "erklaerung": "Australia is in the southern hemisphere."
+    },
+    {
+     "id": "meca-015",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Canada is part of the USA.",
+     "optionen": [
+      "Canada is an independent country north of the USA.",
+      "Canada is a US state.",
+      "Canada belongs to Australia."
+     ],
+     "begruendung": "Canada is an independent country north of the USA.",
+     "loesung": false,
+     "erklaerung": "Canada has its own government in Ottawa."
+    },
+    {
+     "id": "meca-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why do Australia and Canada have the British monarch as head of state?",
+     "optionen": [
+      "Both were British colonies and are members of the Commonwealth.",
+      "Because they were conquered by Germany.",
+      "Because they use the pound.",
+      "Because they are part of the UK."
+     ],
+     "loesung": "Both were British colonies and are members of the Commonwealth.",
+     "erklaerung": "Both are independent constitutional monarchies."
+    },
+    {
+     "id": "meca-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The capital of Australia is *Sydney*.",
+     "loesung": "Canberra",
+     "erklaerung": "Sydney is the largest city; Canberra is the capital."
+    },
+    {
+     "id": "meca-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sport is very popular in Canada?",
+     "optionen": [
+      "ice hockey",
+      "cricket",
+      "baseball only in Australia",
+      "sumo"
+     ],
+     "loesung": "ice hockey",
+     "erklaerung": "Canada also loves lacrosse, its official summer sport."
+    },
+    {
+     "id": "meca-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase is typical Australian English for “afternoon”?",
+     "optionen": [
+      "arvo",
+      "eh",
+      "y’all",
+      "innit"
+     ],
+     "loesung": "arvo",
+     "erklaerung": "“See you this arvo!”"
+    },
+    {
+     "id": "meca-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What does the term “multicultural society” describe in Canada and Australia?",
+     "optionen": [
+      "many people from different cultural backgrounds live together",
+      "everyone has the same culture",
+      "nobody speaks English",
+      "only tourists live there"
+     ],
+     "loesung": "many people from different cultural backgrounds live together",
+     "erklaerung": "Immigration has shaped both countries."
+    }
+   ],
+   "leitidee": "Landeskunde"
+  }
+ ],
+ "hoertexte": {
+  "h-hostfamily": {
+   "titel": "Voicemail from a host family (fictional)",
+   "kontext": "Context 1 · Phone message",
+   "stimmen": {
+    "A": "Mrs Carter"
+   },
+   "zeilen": [
+    [
+     "A",
+     "Hello Jonas, this is Sarah Carter, your host mum in Brighton. We are really looking forward to meeting you!"
+    ],
+    [
+     "A",
+     "Just a few things before you arrive. We will pick you up at Gatwick Airport on Saturday at half past three."
+    ],
+    [
+     "A",
+     "Look for a red car and a sign with your name on it. If your flight is late, please send a text to this number."
+    ],
+    [
+     "A",
+     "You will share the house with our two children, Lily, who is fourteen, and Max, who is eleven, and our old dog Biscuit."
+    ],
+    [
+     "A",
+     "Oh, and please bring a warm jacket. It is often windy by the sea, even in summer. See you soon, bye!"
+    ]
+   ]
+  },
+  "h-camp": {
+   "titel": "Radio advert: summer camp in Canada (fictional)",
+   "kontext": "Context 2 · Radio advert",
+   "stimmen": {
+    "A": "Announcer",
+    "B": "Camper"
+   },
+   "zeilen": [
+    [
+     "A",
+     "Are you between thirteen and seventeen and looking for an adventure? Then come to Camp Maple Lake in Ontario!"
+    ],
+    [
+     "A",
+     "Our two-week programme starts on the fifth of July. Go canoeing, hiking and learn to build a fire safely."
+    ],
+    [
+     "B",
+     "Last year I was there for the first time. The best part was sleeping under the stars and making new friends from all over the world."
+    ],
+    [
+     "A",
+     "The price is nine hundred Canadian dollars, including all meals. Phones are allowed only in the evening."
+    ],
+    [
+     "A",
+     "Places are limited, so book now on our website before the end of May."
+    ]
+   ]
+  },
+  "h-volunteer": {
+   "titel": "Interview: a teen volunteer in Australia (fictional)",
+   "kontext": "Context 3 · Interview",
+   "stimmen": {
+    "A": "Reporter",
+    "B": "Chloe"
+   },
+   "zeilen": [
+    [
+     "A",
+     "Chloe, you are sixteen and you volunteer at a beach clean-up group in Sydney. How did you start?"
+    ],
+    [
+     "B",
+     "Two years ago I saw a turtle with plastic around its neck. That really upset me, so I joined the group."
+    ],
+    [
+     "A",
+     "How often do you meet?"
+    ],
+    [
+     "B",
+     "Every second Sunday, early in the morning, before the beach gets busy."
+    ],
+    [
+     "A",
+     "What do you find most often?"
+    ],
+    [
+     "B",
+     "Bottle caps and cigarette ends. Last month we collected more than four thousand cigarette ends in just two hours."
+    ],
+    [
+     "A",
+     "What would you tell other teenagers?"
+    ],
+    [
+     "B",
+     "Start small. You do not have to save the whole ocean. Just pick up what you see."
+    ]
+   ]
+  }
+ }
+}

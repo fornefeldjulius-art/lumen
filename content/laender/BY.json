@@ -1,0 +1,38 @@
+{
+ "land": "BY",
+ "name": "Bayern",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Realschulabschluss (zentrale Prüfung in Deutsch, Englisch, Mathe und Profilfach)",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abschluss10-2",
+   "name": "Mittlerer Schulabschluss an der Mittelschule",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": "Angabe aus dem Lernstoff-Plan, noch nicht mit dem Kultusministerium abgeglichen",
+   "regeln": [
+    "5 Prüfungsfächer, 3 auf erhöhtem und 2 auf grundlegendem Niveau",
+    "3 Fächer schriftlich, 2 mündlich",
+    "Nur eines der Fächer Deutsch oder Mathe ist als schriftliches Prüfungsfach Pflicht"
+   ]
+  }
+ ]
+}

@@ -178,9 +178,11 @@ export function sanitizeProfile(p) {
   const diff = {};
   for (const [k, v] of Object.entries(isObj(p.difficulties) ? p.difficulties : {})) if (idOk(k)) diff[k] = list(v, 20);
   return {
-    name: str(p.name, 30), land: str(p.land, 40), school: str(p.school, 30), grade: num(p.grade, 5, 13) || 9,
+    name: str(p.name, 30), land: str(p.land, 40), school: str(p.school, 30), grade: num(p.grade, 1, 13) || 9,
     subjects: list(p.subjects), custom: list(p.custom, 20), examTypes: list(p.examTypes, 10), difficulties: diff,
-    minutes: [10, 20, 30].includes(p.minutes) ? p.minutes : 20, modules: list(p.modules, 20),
+    minutes: [5, 10, 20, 30].includes(p.minutes) ? p.minutes : 20, modules: list(p.modules, 20), focus: list(p.focus, 20, 80), kidMode: p.kidMode !== false, readAloud: !!p.readAloud,
+    stage: ['grundschule', 'sek1', 'oberstufe', 'studium', 'beruf'].includes(p.stage) ? p.stage : (num(p.grade, 1, 13) <= 4 ? 'grundschule' : num(p.grade, 1, 13) >= 11 ? 'oberstufe' : 'sek1'),
+    studyField: str(p.studyField, 60), semester: num(p.semester, 1, 20) || 1,
     onboarded: !!p.onboarded, placed: !!p.placed,
   };
 }
@@ -192,7 +194,7 @@ export function sanitizeOwn(o) {
     .map(s => ({ id: s.id, name: str(s.name, 40) || 'Eigenes Fach' }));
   out.topics = (Array.isArray(o.topics) ? o.topics : []).filter(t => isObj(t) && idOk(t.id)).slice(0, 300).map(t => ({
     id: t.id, subject: idOk(t.subject) ? t.subject : '', name: str(t.name, 60) || 'Eigenes Thema',
-    kind: t.kind === 'qa' ? 'qa' : 'vocab', langA: str(t.langA, 20), langB: str(t.langB, 20), created: num(t.created),
+    kind: ['qa', 'term'].includes(t.kind) ? t.kind : 'vocab', langA: str(t.langA, 20), langB: str(t.langB, 20), created: num(t.created),
     cards: (Array.isArray(t.cards) ? t.cards : []).filter(c => isObj(c) && idOk(c.id)).slice(0, 2000)
       .map(c => ({ id: c.id, a: str(c.a, 300), b: str(c.b, 300), ex: str(c.ex, 300) })).filter(c => c.a && c.b),
   }));

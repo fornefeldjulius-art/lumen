@@ -1,0 +1,101 @@
+{
+ "id": "studium-grundlagen",
+ "name": "Studium: Grundlagen",
+ "long": "Wissenschaftliches Arbeiten, Statistik, BWL, VWL und Programmieren für die ersten Semester",
+ "region": "Studium",
+ "suggest": {
+  "stages": [
+   "studium"
+  ]
+ },
+ "modiTitel": "Training",
+ "modi": [
+  {
+   "label": "Gemischt üben",
+   "n": 10,
+   "note": "Aufgaben reihum aus allen Bereichen."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Wissenschaftliches Arbeiten",
+   "note": "Thema, Recherche, Quellen, Zitieren, Literaturverzeichnis, Aufbau, Schreiben, Plagiate, Methoden, Präsentieren. Regeln deiner Hochschule und deines Fachs haben Vorrang.",
+   "topics": [
+    "wa-thema",
+    "wa-recherche",
+    "wa-quellen",
+    "wa-zitieren",
+    "wa-literatur",
+    "wa-aufbau",
+    "wa-schreiben",
+    "wa-plagiat",
+    "wa-methoden",
+    "wa-praesentation"
+   ]
+  },
+  {
+   "title": "Statistik",
+   "note": "Lage, Streuung, Skalen, Grafiken, Korrelation, Regression, Wahrscheinlichkeit, Verteilungen, Konfidenzintervalle, Tests.",
+   "topics": [
+    "sta-lage",
+    "sta-streuung",
+    "sta-skalen",
+    "sta-grafik",
+    "sta-korrelation",
+    "sta-regression",
+    "sta-wahrscheinlichkeit",
+    "sta-verteilungen",
+    "sta-schaetzen",
+    "sta-tests"
+   ]
+  },
+  {
+   "title": "BWL",
+   "note": "Grundbegriffe, Rechtsformen, Kosten, Deckungsbeitrag, Bilanz, GuV, Buchführung, Marketing, Investition, Organisation.",
+   "topics": [
+    "bwl-grundbegriffe",
+    "bwl-rechtsformen",
+    "bwl-kosten",
+    "bwl-kalkulation",
+    "bwl-bilanz",
+    "bwl-guv",
+    "bwl-buchfuehrung",
+    "bwl-marketing",
+    "bwl-investition",
+    "bwl-organisation"
+   ]
+  },
+  {
+   "title": "VWL",
+   "note": "Knappheit, Angebot und Nachfrage, Gleichgewicht, Elastizität, Marktformen, Geld und Inflation, BIP, Konjunktur, Staat, Außenhandel.",
+   "topics": [
+    "vwl-grundbegriffe",
+    "vwl-angebot-nachfrage",
+    "vwl-gleichgewicht",
+    "vwl-elastizitaet",
+    "vwl-marktformen",
+    "vwl-geld",
+    "vwl-bip",
+    "vwl-konjunktur",
+    "vwl-staat",
+    "vwl-aussenhandel"
+   ]
+  },
+  {
+   "title": "Programmieren",
+   "note": "Variablen, Operatoren, Verzweigungen, Schleifen, Funktionen, Listen, Strings, Datenstrukturen, Algorithmen, Fehler. Beispiele in Python 3.",
+   "topics": [
+    "prg-variablen",
+    "prg-operatoren",
+    "prg-bedingungen",
+    "prg-schleifen",
+    "prg-funktionen",
+    "prg-listen",
+    "prg-strings",
+    "prg-datenstrukturen",
+    "prg-algorithmen",
+    "prg-fehler"
+   ]
+  }
+ ]
+}

@@ -92,7 +92,10 @@ export function subjectStats(subjectId, today = dayNum()) {
 export function isUnlocked(id) {
   const t = content.byTopic[id];
   if (!t) return false;
-  return !t.requires || t.requires.length === 0 || S().unlocked.includes(id);
+  if (!t.requires || t.requires.length === 0 || S().unlocked.includes(id)) return true;
+  // Kindermodus: Themen der eigenen und früherer Klassen sind sofort offen
+  const p = S().profile;
+  return kidMode() && t.stufe === 'grundschule' && t.grades && p && t.grades[0] <= p.grade;
 }
 export function refreshUnlocks() {
   const fresh = [];
@@ -159,16 +162,30 @@ function prio(topicId) {
 
 // ---------- Profil: Relevanz eines Themas ----------
 // 1 = normal, kleiner = außerhalb von Klasse/Schulform/Fächern, größer = angekreuzte Schwierigkeit.
+// Kindermodus: Klasse 1–4 (abschaltbar im Eltern-Bereich). Dann gibt es nur Grundschul-Themen, sonst keine.
+export function kidMode() { const p = S().profile; return !!p && p.grade <= 4 && p.kidMode !== false; }
+export function visibleTopic(t) {
+  if (!t) return false;
+  if (t.own) return true;
+  if (kidMode()) return t.stufe === 'grundschule';
+  const st = (S().profile || {}).stage;
+  // Studium: Studienpakete plus Logik, Gedächtnis, Allgemeinwissen. Schule: alles außer Grundschule und Studium.
+  if (st === 'studium') return t.stufe === 'studium' || ['lo', 'ge', 'aw'].includes(t.subject);
+  return t.stufe !== 'grundschule' && t.stufe !== 'studium';
+}
 export function topicFach(t) { return t.fach || (['de', 'ma', 'en'].includes(t.subject) ? t.subject : null); }
 export function topicRelevant(id) {
   const t = content.byTopic[id];
-  if (!t) return 0;
+  if (!t || !visibleTopic(t)) return 0;
   const p = S().profile;
   if (!p || t.own) return t.own ? 1.2 : 1;
   let w = 1;
   const fach = topicFach(t);
   if (fach && !p.subjects.includes(fach)) w *= 0.15;
-  if (t.grades) { if (p.grade < t.grades[0]) w *= 0.25; else if (p.grade > t.grades[1]) w *= 0.6; }
+  if (t.grades) {
+    if (p.grade < t.grades[0]) { if (kidMode()) return 0; w *= 0.25; } // Kinder bekommen nichts aus höheren Klassen
+    else if (p.grade > t.grades[1]) w *= 0.6;
+  }
   if (t.schools && !t.schools.includes('all') && !t.schools.includes(p.school)) w *= 0.4;
   const diffs = (p.difficulties || {})[fach] || [];
   if (t.skills && t.skills.some(k => diffs.includes(k))) w *= 2;
@@ -266,13 +283,13 @@ export function buildRound({ bonus = false } = {}) {
 
   // Tiefen-Aufgabe (nicht in der Bonusrunde)
   let deep = null;
-  if (!bonus) {
+  if (!bonus && !kidMode()) {
     deep = deepItems(today, used, Math.min(420, budget * 0.4));
     if (deep) spent += deep.secs;
   }
   // Gedächtnisspiel (misst die Gedächtnisspanne)
   const mem = content.topics.find(t => t.special === 'memory-digits' && isUnlocked(t.id));
-  if (mem && !bonus) add(pickTask(mem.id, used), 'memory');
+  if (mem && !bonus && !kidMode()) add(pickTask(mem.id, used), 'memory');
 
   const rest = budget - spent;
   let kind = 'day';
@@ -339,7 +356,7 @@ export function buildRound({ bonus = false } = {}) {
   // Reihenfolge: gemischt, Tiefen-Aufgabe nach etwa einem Drittel als Block
   const mixed = interleave(items);
   if (deep) mixed.splice(Math.min(mixed.length, Math.round(mixed.length / 3)), 0, ...deep.tasks.map(t => ({ id: t.id, kind: 'deep' })));
-  const riddle = bonus ? null : riddleOfDay(today);
+  const riddle = bonus || kidMode() ? null : riddleOfDay(today);
   const round = {
     date: dayKey(today),
     kind: bonus ? 'bonus' : kind,

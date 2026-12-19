@@ -1,0 +1,24 @@
+{
+ "land": "NI",
+ "name": "Niedersachsen",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Sekundarabschluss I (Abschlussarbeiten)",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

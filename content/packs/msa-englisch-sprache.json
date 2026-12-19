@@ -1,0 +1,4030 @@
+{
+ "id": "msa-englisch-sprache",
+ "titel": "Englisch MSA: Grammar and Vocabulary",
+ "stufe": "abschluss10",
+ "fach": "englisch",
+ "klassen": [
+  9,
+  10
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards für den Ersten und den Mittleren Schulabschluss Englisch (2022): sprachliche Mittel",
+ "knoten": [
+  {
+   "id": "me-tenses",
+   "titel": "Tenses",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "en-grammar"
+   ],
+   "aufgaben": [
+    {
+     "id": "metn-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "She ___ to school by bike every day.",
+     "optionen": [
+      "goes",
+      "is going",
+      "went"
+     ],
+     "loesung": "goes",
+     "erklaerung": "Simple present for habits; signal: every day."
+    },
+    {
+     "id": "metn-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Look! It ___ outside.",
+     "optionen": [
+      "is raining",
+      "rains",
+      "rained"
+     ],
+     "loesung": "is raining",
+     "erklaerung": "Present progressive for actions happening now; signal: Look!"
+    },
+    {
+     "id": "metn-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "I ___ my homework yesterday evening.",
+     "optionen": [
+      "did",
+      "have done",
+      "do"
+     ],
+     "loesung": "did",
+     "erklaerung": "Simple past for finished actions with a past time expression."
+    },
+    {
+     "id": "metn-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "We ___ in Hamburg since 2019.",
+     "optionen": [
+      "have lived",
+      "live",
+      "lived"
+     ],
+     "loesung": "have lived",
+     "erklaerung": "Present perfect with “since” for actions that started in the past and continue."
+    },
+    {
+     "id": "metn-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "While I ___ TV, the phone rang.",
+     "optionen": [
+      "was watching",
+      "watched",
+      "am watching"
+     ],
+     "loesung": "was watching",
+     "erklaerung": "Past progressive for an action in progress when something else happened."
+    },
+    {
+     "id": "metn-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "When we arrived at the cinema, the film ___ already ___.",
+     "optionen": [
+      "had … started",
+      "has … started",
+      "was … starting"
+     ],
+     "loesung": "had … started",
+     "erklaerung": "Past perfect: something happened before another past event."
+    },
+    {
+     "id": "metn-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Last summer we ___ to Scotland.",
+     "optionen": [
+      "went",
+      "have gone",
+      "go"
+     ],
+     "loesung": "went",
+     "erklaerung": "Simple past; signal: last summer."
+    },
+    {
+     "id": "metn-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "He ___ never ___ to Canada.",
+     "optionen": [
+      "has … been",
+      "did … be",
+      "is … been"
+     ],
+     "loesung": "has … been",
+     "erklaerung": "Present perfect for experiences; signal: never."
+    },
+    {
+     "id": "metn-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Look at those dark clouds! It ___ rain.",
+     "optionen": [
+      "is going to",
+      "will",
+      "is"
+     ],
+     "loesung": "is going to",
+     "erklaerung": "“going to” for predictions based on what you can see."
+    },
+    {
+     "id": "metn-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "They ___ football when it started to rain.",
+     "optionen": [
+      "were playing",
+      "played",
+      "have played"
+     ],
+     "loesung": "were playing",
+     "erklaerung": "Past progressive for a longer action interrupted by a shorter one."
+    },
+    {
+     "id": "metn-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "You look cold. How long ___ you ___ for the bus?",
+     "optionen": [
+      "have … been waiting",
+      "are … waiting",
+      "did … wait"
+     ],
+     "loesung": "have … been waiting",
+     "erklaerung": "Present perfect progressive: an action that started in the past and is still going on."
+    },
+    {
+     "id": "metn-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "She usually drinks coffee, but today she ___ tea.",
+     "optionen": [
+      "is drinking",
+      "drinks",
+      "drank"
+     ],
+     "loesung": "is drinking",
+     "erklaerung": "Contrast: usually (simple present) – today (present progressive)."
+    },
+    {
+     "id": "metn-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "I ___ seen him yet.",
+     "optionen": [
+      "haven’t",
+      "didn’t",
+      "don’t"
+     ],
+     "loesung": "haven’t",
+     "erklaerung": "Present perfect with “yet” in negative sentences."
+    },
+    {
+     "id": "metn-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Columbus ___ America in 1492.",
+     "optionen": [
+      "reached",
+      "has reached",
+      "reaches"
+     ],
+     "loesung": "reached",
+     "erklaerung": "Simple past for a finished event at a definite time in the past."
+    },
+    {
+     "id": "metn-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Don’t worry, I ___ you with your project tomorrow.",
+     "optionen": [
+      "will help",
+      "help",
+      "helped"
+     ],
+     "loesung": "will help",
+     "erklaerung": "“will” for spontaneous decisions and promises."
+    },
+    {
+     "id": "metn-016",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the signal words with the tenses.",
+     "loesung": [
+      [
+       "yesterday",
+       "simple past"
+      ],
+      [
+       "since, for",
+       "present perfect"
+      ],
+      [
+       "at the moment",
+       "present progressive"
+      ],
+      [
+       "every day",
+       "simple present"
+      ]
+     ],
+     "erklaerung": "Signal words help you choose the right tense."
+    },
+    {
+     "id": "metn-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is correct?",
+     "optionen": [
+      "I have known her for five years.",
+      "I know her for five years.",
+      "I am knowing her for five years.",
+      "I knew her since five years."
+     ],
+     "loesung": "I have known her for five years.",
+     "erklaerung": "Present perfect + for/since. “know” is not used in the progressive form."
+    },
+    {
+     "id": "metn-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is correct?",
+     "optionen": [
+      "Yesterday I saw a great film.",
+      "Yesterday I have seen a great film.",
+      "Yesterday I see a great film.",
+      "Yesterday I have saw a great film."
+     ],
+     "loesung": "Yesterday I saw a great film.",
+     "erklaerung": "With “yesterday” you need the simple past."
+    },
+    {
+     "id": "metn-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the past participle of “write”?",
+     "optionen": [
+      "written",
+      "wrote",
+      "writed",
+      "writing"
+     ],
+     "loesung": "written",
+     "erklaerung": "write – wrote – written."
+    },
+    {
+     "id": "metn-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence uses the past perfect correctly?",
+     "optionen": [
+      "After she had finished her work, she went home.",
+      "After she has finished her work, she went home.",
+      "After she finished had her work, she went home.",
+      "After she had finish her work, she goes home."
+     ],
+     "loesung": "After she had finished her work, she went home.",
+     "erklaerung": "had + past participle for the earlier of two past actions."
+    }
+   ],
+   "leitidee": "Grammatik"
+  },
+  {
+   "id": "me-if",
+   "titel": "Conditional sentences (if-clauses)",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-tenses"
+   ],
+   "aufgaben": [
+    {
+     "id": "meif-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If it rains tomorrow, we ___ at home.",
+     "optionen": [
+      "will stay",
+      "would stay",
+      "stayed"
+     ],
+     "loesung": "will stay",
+     "erklaerung": "Type 1: if + simple present, will + infinitive (real possibility)."
+    },
+    {
+     "id": "meif-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If I ___ rich, I would travel around the world.",
+     "optionen": [
+      "were",
+      "am",
+      "will be"
+     ],
+     "loesung": "were",
+     "erklaerung": "Type 2: if + simple past (“were” is preferred for all persons), would + infinitive."
+    },
+    {
+     "id": "meif-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If you had studied, you ___ the test.",
+     "optionen": [
+      "would have passed",
+      "would pass",
+      "will pass"
+     ],
+     "loesung": "would have passed",
+     "erklaerung": "Type 3: if + past perfect, would have + past participle (past, no longer possible)."
+    },
+    {
+     "id": "meif-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If you heat ice, it ___.",
+     "optionen": [
+      "melts",
+      "would melt",
+      "melted"
+     ],
+     "loesung": "melts",
+     "erklaerung": "Zero conditional for general truths: simple present in both parts."
+    },
+    {
+     "id": "meif-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If I ___ you, I would apologise.",
+     "optionen": [
+      "were",
+      "am",
+      "be"
+     ],
+     "loesung": "were",
+     "erklaerung": "Advice: “If I were you …”."
+    },
+    {
+     "id": "meif-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "She would come to the party if she ___ more time.",
+     "optionen": [
+      "had",
+      "has",
+      "will have"
+     ],
+     "loesung": "had",
+     "erklaerung": "Type 2: if + simple past."
+    },
+    {
+     "id": "meif-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If we ___ the bus, we will be late.",
+     "optionen": [
+      "miss",
+      "missed",
+      "will miss"
+     ],
+     "loesung": "miss",
+     "erklaerung": "Type 1: no “will” in the if-clause."
+    },
+    {
+     "id": "meif-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "If he had left earlier, he ___ the train.",
+     "optionen": [
+      "would have caught",
+      "would catch",
+      "caught"
+     ],
+     "loesung": "would have caught",
+     "erklaerung": "Type 3: would have + past participle."
+    },
+    {
+     "id": "meif-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What would you do if you ___ a million euros?",
+     "optionen": [
+      "won",
+      "win",
+      "will win"
+     ],
+     "loesung": "won",
+     "erklaerung": "Type 2: unlikely situation, simple past in the if-clause."
+    },
+    {
+     "id": "meif-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "If they ___ harder, they would have won the match.",
+     "optionen": [
+      "had trained",
+      "trained",
+      "have trained"
+     ],
+     "loesung": "had trained",
+     "erklaerung": "Type 3: past perfect in the if-clause."
+    },
+    {
+     "id": "meif-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Unless you hurry, you ___ the bus.",
+     "optionen": [
+      "will miss",
+      "would miss",
+      "missed"
+     ],
+     "loesung": "will miss",
+     "erklaerung": "“unless” = “if … not”; type 1."
+    },
+    {
+     "id": "meif-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "If I see her, I ___ her the news.",
+     "optionen": [
+      "will tell",
+      "would tell",
+      "told"
+     ],
+     "loesung": "will tell",
+     "erklaerung": "Type 1."
+    },
+    {
+     "id": "meif-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the conditional types with their meaning.",
+     "loesung": [
+      [
+       "Type 1",
+       "real and possible in the future"
+      ],
+      [
+       "Type 2",
+       "unlikely or imaginary in the present"
+      ],
+      [
+       "Type 3",
+       "imaginary in the past, can no longer happen"
+      ]
+     ],
+     "erklaerung": "Check the tense in the if-clause first."
+    },
+    {
+     "id": "meif-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is a type 2 conditional?",
+     "optionen": [
+      "If I had a dog, I would walk it every day.",
+      "If I have time, I will call you.",
+      "If I had known, I would have helped.",
+      "If you mix red and blue, you get purple."
+     ],
+     "loesung": "If I had a dog, I would walk it every day.",
+     "erklaerung": "if + simple past, would + infinitive."
+    },
+    {
+     "id": "meif-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "If it *will* rain, we will stay inside.",
+     "loesung": "rains",
+     "erklaerung": "No “will” in the if-clause of type 1 sentences."
+    },
+    {
+     "id": "meif-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence expresses regret about the past?",
+     "optionen": [
+      "If I had listened to you, I wouldn’t have made that mistake.",
+      "If I listen to you, I won’t make mistakes.",
+      "If I listened to you, I wouldn’t make mistakes.",
+      "I listen to you if you speak."
+     ],
+     "loesung": "If I had listened to you, I wouldn’t have made that mistake.",
+     "erklaerung": "Type 3 talks about things that did not happen."
+    },
+    {
+     "id": "meif-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Where do you put a comma in conditional sentences?",
+     "optionen": [
+      "after the if-clause when it comes first",
+      "always before “if”",
+      "never",
+      "after every verb"
+     ],
+     "loesung": "after the if-clause when it comes first",
+     "erklaerung": "If it rains, we stay inside. / We stay inside if it rains."
+    },
+    {
+     "id": "meif-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Complete: “I would buy a new phone if …”",
+     "optionen": [
+      "… I had enough money.",
+      "… I have enough money.",
+      "… I will have enough money.",
+      "… I had had enough money tomorrow."
+     ],
+     "loesung": "… I had enough money.",
+     "erklaerung": "Type 2: simple past after “if”."
+    },
+    {
+     "id": "meif-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In type 1 sentences, “will” is used in both parts.",
+     "optionen": [
+      "The if-clause uses the simple present.",
+      "Both parts always need will.",
+      "Type 1 has no main clause."
+     ],
+     "begruendung": "The if-clause uses the simple present.",
+     "loesung": false,
+     "erklaerung": "If it rains (simple present), we will stay (will-future)."
+    },
+    {
+     "id": "meif-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is a mixed conditional (past condition, present result)?",
+     "optionen": [
+      "If I had slept more, I wouldn’t be so tired now.",
+      "If I sleep more, I won’t be tired.",
+      "If I slept more, I wouldn’t be tired.",
+      "If I had slept more, I wouldn’t have been tired."
+     ],
+     "loesung": "If I had slept more, I wouldn’t be so tired now.",
+     "erklaerung": "Mixed conditionals combine type 3 and type 2."
+    }
+   ],
+   "leitidee": "Grammatik"
+  },
+  {
+   "id": "me-passive",
+   "titel": "The passive",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-tenses"
+   ],
+   "aufgaben": [
+    {
+     "id": "mepa-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "English ___ all over the world.",
+     "optionen": [
+      "is spoken",
+      "speaks",
+      "is speaking"
+     ],
+     "loesung": "is spoken",
+     "erklaerung": "Simple present passive: am/is/are + past participle."
+    },
+    {
+     "id": "mepa-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The bridge ___ in 1990.",
+     "optionen": [
+      "was built",
+      "built",
+      "has built"
+     ],
+     "loesung": "was built",
+     "erklaerung": "Simple past passive: was/were + past participle."
+    },
+    {
+     "id": "mepa-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The letters ___ yet.",
+     "optionen": [
+      "haven’t been sent",
+      "didn’t send",
+      "aren’t sending"
+     ],
+     "loesung": "haven’t been sent",
+     "erklaerung": "Present perfect passive: have/has been + past participle."
+    },
+    {
+     "id": "mepa-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "A new sports hall ___ next year.",
+     "optionen": [
+      "will be built",
+      "will build",
+      "is building"
+     ],
+     "loesung": "will be built",
+     "erklaerung": "Future passive: will be + past participle."
+    },
+    {
+     "id": "mepa-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The thief ___ by the police yesterday.",
+     "optionen": [
+      "was caught",
+      "caught",
+      "is caught"
+     ],
+     "loesung": "was caught",
+     "erklaerung": "Simple past passive with “by” for the agent."
+    },
+    {
+     "id": "mepa-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "These cars ___ in Germany.",
+     "optionen": [
+      "are made",
+      "make",
+      "are making"
+     ],
+     "loesung": "are made",
+     "erklaerung": "Simple present passive."
+    },
+    {
+     "id": "mepa-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The homework must ___ by Friday.",
+     "optionen": [
+      "be done",
+      "do",
+      "been done"
+     ],
+     "loesung": "be done",
+     "erklaerung": "Modal + be + past participle."
+    },
+    {
+     "id": "mepa-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The film ___ by millions of people since it came out.",
+     "optionen": [
+      "has been watched",
+      "was watching",
+      "watched"
+     ],
+     "loesung": "has been watched",
+     "erklaerung": "Present perfect passive; signal: since."
+    },
+    {
+     "id": "mepa-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The window ___ while we were out.",
+     "optionen": [
+      "was broken",
+      "broke",
+      "has broke"
+     ],
+     "loesung": "was broken",
+     "erklaerung": "Simple past passive."
+    },
+    {
+     "id": "mepa-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The classroom ___ every afternoon.",
+     "optionen": [
+      "is cleaned",
+      "cleans",
+      "is cleaning"
+     ],
+     "loesung": "is cleaned",
+     "erklaerung": "Simple present passive for routines."
+    },
+    {
+     "id": "mepa-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into the passive: “The students organise the party.”",
+     "optionen": [
+      "The party is organised by the students.",
+      "The students are organised by the party.",
+      "The party organises the students.",
+      "The party was organising by the students."
+     ],
+     "loesung": "The party is organised by the students.",
+     "erklaerung": "The object becomes the subject. Keep the tense. Leave out “by …” if the agent is unknown or unimportant.",
+     "tags": [
+      "passive"
+     ]
+    },
+    {
+     "id": "mepa-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into the passive: “Somebody stole my bike.”",
+     "optionen": [
+      "My bike was stolen.",
+      "My bike is stealing.",
+      "Somebody was stolen my bike.",
+      "My bike has stole."
+     ],
+     "loesung": "My bike was stolen.",
+     "erklaerung": "The object becomes the subject. Keep the tense. Leave out “by …” if the agent is unknown or unimportant.",
+     "tags": [
+      "passive"
+     ]
+    },
+    {
+     "id": "mepa-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into the passive: “They will open the new shop soon.”",
+     "optionen": [
+      "The new shop will be opened soon.",
+      "The new shop will open them.",
+      "The new shop is opened soon by will.",
+      "They will be opened the shop."
+     ],
+     "loesung": "The new shop will be opened soon.",
+     "erklaerung": "The object becomes the subject. Keep the tense. Leave out “by …” if the agent is unknown or unimportant.",
+     "tags": [
+      "passive"
+     ]
+    },
+    {
+     "id": "mepa-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into the passive: “Shakespeare wrote “Romeo and Juliet”.”",
+     "optionen": [
+      "“Romeo and Juliet” was written by Shakespeare.",
+      "Shakespeare was written by “Romeo and Juliet”.",
+      "“Romeo and Juliet” wrote Shakespeare.",
+      "“Romeo and Juliet” has written by Shakespeare."
+     ],
+     "loesung": "“Romeo and Juliet” was written by Shakespeare.",
+     "erklaerung": "The object becomes the subject. Keep the tense. Leave out “by …” if the agent is unknown or unimportant.",
+     "tags": [
+      "passive"
+     ]
+    },
+    {
+     "id": "mepa-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When is the passive often used?",
+     "optionen": [
+      "when the action is more important than the person who does it",
+      "when you want to stress who did something",
+      "only in questions",
+      "never in news reports"
+     ],
+     "loesung": "when the action is more important than the person who does it",
+     "erklaerung": "Typical in reports, instructions and science texts."
+    },
+    {
+     "id": "mepa-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The house was *build* in 1950.",
+     "loesung": "built",
+     "erklaerung": "Passive: be + past participle (build – built – built)."
+    },
+    {
+     "id": "mepa-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is in the passive?",
+     "optionen": [
+      "The results will be published next week.",
+      "The school will publish the results next week.",
+      "They are publishing the results.",
+      "She publishes results."
+     ],
+     "loesung": "The results will be published next week.",
+     "erklaerung": "will be + past participle."
+    },
+    {
+     "id": "mepa-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you name the person who does the action in a passive sentence?",
+     "optionen": [
+      "with “by”",
+      "with “from”",
+      "with “of”",
+      "you can never name it"
+     ],
+     "loesung": "with “by”",
+     "erklaerung": "The song was written by Ed."
+    },
+    {
+     "id": "mepa-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is correct?",
+     "optionen": [
+      "The problem is being discussed right now.",
+      "The problem is discussing right now.",
+      "The problem being discussed right now.",
+      "The problem is been discussed right now."
+     ],
+     "loesung": "The problem is being discussed right now.",
+     "erklaerung": "Present progressive passive: am/is/are being + past participle."
+    },
+    {
+     "id": "mepa-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the past participle of “speak”?",
+     "optionen": [
+      "spoken",
+      "spoke",
+      "speaked",
+      "speaking"
+     ],
+     "loesung": "spoken",
+     "erklaerung": "speak – spoke – spoken."
+    }
+   ],
+   "leitidee": "Grammatik"
+  },
+  {
+   "id": "me-reported",
+   "titel": "Reported speech",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "me-tenses"
+   ],
+   "aufgaben": [
+    {
+     "id": "mers-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: Anna said, “I am tired.”",
+     "optionen": [
+      "Anna said (that) she was tired.",
+      "Anna said she is tired.",
+      "Anna said I was tired.",
+      "Anna said she had been tire."
+     ],
+     "loesung": "Anna said (that) she was tired.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: Tom said, “I will help you.”",
+     "optionen": [
+      "Tom said he would help me.",
+      "Tom said he will help you.",
+      "Tom said I would help him.",
+      "Tom said he helps me."
+     ],
+     "loesung": "Tom said he would help me.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: She said, “I have finished my work.”",
+     "optionen": [
+      "She said she had finished her work.",
+      "She said she has finished my work.",
+      "She said she finished her work tomorrow.",
+      "She said I had finished her work."
+     ],
+     "loesung": "She said she had finished her work.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: They said, “We can come.”",
+     "optionen": [
+      "They said they could come.",
+      "They said we can come.",
+      "They said they can came.",
+      "They said they will come."
+     ],
+     "loesung": "They said they could come.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: Ben said, “I saw the film yesterday.”",
+     "optionen": [
+      "Ben said he had seen the film the day before.",
+      "Ben said he saw the film yesterday tomorrow.",
+      "Ben said I had seen the film.",
+      "Ben said he has seen the film today."
+     ],
+     "loesung": "Ben said he had seen the film the day before.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: He asked me, “Where do you live?”",
+     "optionen": [
+      "He asked me where I lived.",
+      "He asked me where do I live.",
+      "He asked me where did I live?",
+      "He asked me where you live."
+     ],
+     "loesung": "He asked me where I lived.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: She asked, “Are you hungry?”",
+     "optionen": [
+      "She asked if I was hungry.",
+      "She asked are you hungry.",
+      "She asked that I was hungry.",
+      "She asked if was I hungry."
+     ],
+     "loesung": "She asked if I was hungry.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: The teacher said, “Close the door!”",
+     "optionen": [
+      "The teacher told me to close the door.",
+      "The teacher told me close the door.",
+      "The teacher said that close the door.",
+      "The teacher told me closing the door."
+     ],
+     "loesung": "The teacher told me to close the door.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: Mum said, “Don’t be late!”",
+     "optionen": [
+      "Mum told us not to be late.",
+      "Mum told us don’t be late.",
+      "Mum told us to not late.",
+      "Mum said us not be late."
+     ],
+     "loesung": "Mum told us not to be late.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Change into reported speech: Lisa said, “I am going to call you.”",
+     "optionen": [
+      "Lisa said she was going to call me.",
+      "Lisa said she is going to call you.",
+      "Lisa said I was going to call her.",
+      "Lisa said she going to call me."
+     ],
+     "loesung": "Lisa said she was going to call me.",
+     "erklaerung": "After a past reporting verb, tenses move one step back (backshift); pronouns and time words change.",
+     "tags": [
+      "reported-speech"
+     ]
+    },
+    {
+     "id": "mers-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What usually happens to “I” in reported speech, e.g. Tom said, “I am hungry.”?",
+     "optionen": [
+      "It becomes “he”: Tom said he was hungry.",
+      "It stays “I”.",
+      "It becomes “you”.",
+      "It disappears."
+     ],
+     "loesung": "It becomes “he”: Tom said he was hungry.",
+     "erklaerung": "Pronouns change to fit the reporter’s point of view."
+    },
+    {
+     "id": "mers-012",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the time expressions in reported speech.",
+     "loesung": [
+      [
+       "today",
+       "that day"
+      ],
+      [
+       "tomorrow",
+       "the next day"
+      ],
+      [
+       "yesterday",
+       "the day before"
+      ],
+      [
+       "now",
+       "then"
+      ]
+     ],
+     "erklaerung": "Time and place words change when the situation changes."
+    },
+    {
+     "id": "mers-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the backshift.",
+     "loesung": [
+      [
+       "simple present",
+       "simple past"
+      ],
+      [
+       "simple past",
+       "past perfect"
+      ],
+      [
+       "will",
+       "would"
+      ],
+      [
+       "can",
+       "could"
+      ]
+     ],
+     "erklaerung": "This is called backshift of tenses."
+    },
+    {
+     "id": "mers-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which verb introduces a reported command?",
+     "optionen": [
+      "told (someone) to …",
+      "said that …",
+      "asked if …",
+      "wondered whether …"
+     ],
+     "loesung": "told (someone) to …",
+     "erklaerung": "He told me to wait."
+    },
+    {
+     "id": "mers-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which reported question is correct?",
+     "optionen": [
+      "She asked me where I lived.",
+      "She asked me where did I live.",
+      "She asked me where do I live?",
+      "She asked me where I live?"
+     ],
+     "loesung": "She asked me where I lived.",
+     "erklaerung": "In reported questions, there is no question word order and no “did”."
+    },
+    {
+     "id": "mers-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "When is backshift not necessary?",
+     "optionen": [
+      "when the reporting verb is in the present, e.g. “She says she is tired.”",
+      "never",
+      "always with questions",
+      "only with commands"
+     ],
+     "loesung": "when the reporting verb is in the present, e.g. “She says she is tired.”",
+     "erklaerung": "Present reporting verb → no tense change."
+    },
+    {
+     "id": "mers-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which word introduces a reported yes/no question?",
+     "optionen": [
+      "if or whether",
+      "that",
+      "what",
+      "to"
+     ],
+     "loesung": "if or whether",
+     "erklaerung": "He asked if/whether I was ready."
+    },
+    {
+     "id": "mers-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How does “here” usually change in reported speech?",
+     "optionen": [
+      "there",
+      "now",
+      "that",
+      "it"
+     ],
+     "loesung": "there",
+     "erklaerung": "He said, “I live here.” → He said he lived there."
+    },
+    {
+     "id": "mers-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which reporting verb fits: “You should see a doctor,” she said.",
+     "optionen": [
+      "She advised me to see a doctor.",
+      "She promised me to see a doctor.",
+      "She denied to see a doctor.",
+      "She asked if I see a doctor."
+     ],
+     "loesung": "She advised me to see a doctor.",
+     "erklaerung": "Reporting verbs like advise, warn, promise can replace “said”."
+    },
+    {
+     "id": "mers-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which pronoun is correct? Tom said to Lisa, “I like your idea.” → Tom told Lisa that he liked ___ idea.",
+     "optionen": [
+      "her",
+      "your",
+      "my",
+      "his"
+     ],
+     "loesung": "her",
+     "erklaerung": "Pronouns change from the reporter’s point of view."
+    }
+   ],
+   "leitidee": "Grammatik"
+  },
+  {
+   "id": "me-relative",
+   "titel": "Relative clauses",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-tenses"
+   ],
+   "aufgaben": [
+    {
+     "id": "merc-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The man ___ lives next door is a doctor.",
+     "optionen": [
+      "who",
+      "which",
+      "whose"
+     ],
+     "loesung": "who",
+     "erklaerung": "“who” for people."
+    },
+    {
+     "id": "merc-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The book ___ I read last week was boring.",
+     "optionen": [
+      "which",
+      "who",
+      "whose"
+     ],
+     "loesung": "which",
+     "erklaerung": "“which” (or that) for things."
+    },
+    {
+     "id": "merc-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "The girl ___ bike was stolen called the police.",
+     "optionen": [
+      "whose",
+      "who",
+      "which"
+     ],
+     "loesung": "whose",
+     "erklaerung": "“whose” shows possession."
+    },
+    {
+     "id": "merc-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "This is the town ___ I was born.",
+     "optionen": [
+      "where",
+      "which",
+      "who"
+     ],
+     "loesung": "where",
+     "erklaerung": "“where” for places."
+    },
+    {
+     "id": "merc-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Do you know the boy ___ is talking to Anna?",
+     "optionen": [
+      "who",
+      "which",
+      "where"
+     ],
+     "loesung": "who",
+     "erklaerung": "“who” for people."
+    },
+    {
+     "id": "merc-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "I will never forget the day ___ we met.",
+     "optionen": [
+      "when",
+      "where",
+      "who"
+     ],
+     "loesung": "when",
+     "erklaerung": "“when” for times."
+    },
+    {
+     "id": "merc-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "My sister, ___ lives in London, is a nurse.",
+     "optionen": [
+      "who",
+      "that",
+      "which"
+     ],
+     "loesung": "who",
+     "erklaerung": "Non-defining relative clauses: no “that”, commas before and after."
+    },
+    {
+     "id": "merc-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Our car, ___ was very old, broke down.",
+     "optionen": [
+      "which",
+      "that",
+      "who"
+     ],
+     "loesung": "which",
+     "erklaerung": "Non-defining relative clause about a thing: “which”."
+    },
+    {
+     "id": "merc-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "That’s the teacher ___ class I am in.",
+     "optionen": [
+      "whose",
+      "who",
+      "which"
+     ],
+     "loesung": "whose",
+     "erklaerung": "Possession: whose class."
+    },
+    {
+     "id": "merc-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The film ___ we watched last night was great.",
+     "optionen": [
+      "which",
+      "who",
+      "where"
+     ],
+     "loesung": "which",
+     "erklaerung": "Things: which/that. Here it could also be left out."
+    },
+    {
+     "id": "merc-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In which sentence can you leave out the relative pronoun?",
+     "optionen": [
+      "The book (that) I bought is great.",
+      "The man (who) lives here is nice.",
+      "My brother, (who) is 20, works in Leeds.",
+      "The girl (whose) dog barks is sad."
+     ],
+     "loesung": "The book (that) I bought is great.",
+     "erklaerung": "You can leave it out when it is the object of the relative clause (contact clause)."
+    },
+    {
+     "id": "merc-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the difference between defining and non-defining relative clauses?",
+     "optionen": [
+      "Defining clauses give necessary information; non-defining clauses add extra information between commas.",
+      "There is no difference.",
+      "Defining clauses always use “whose”.",
+      "Non-defining clauses never have a verb."
+     ],
+     "loesung": "Defining clauses give necessary information; non-defining clauses add extra information between commas.",
+     "erklaerung": "Non-defining clauses can be left out without changing the main meaning."
+    },
+    {
+     "id": "merc-013",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The woman *which* lives upstairs is very friendly.",
+     "loesung": "who",
+     "erklaerung": "“who” for people."
+    },
+    {
+     "id": "merc-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which relative pronoun do you use for animals and things?",
+     "optionen": [
+      "which (or that)",
+      "who",
+      "whose only",
+      "where"
+     ],
+     "loesung": "which (or that)",
+     "erklaerung": "Pets are sometimes referred to with “who”."
+    },
+    {
+     "id": "merc-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Combine: “I met a girl. Her father is a pilot.”",
+     "optionen": [
+      "I met a girl whose father is a pilot.",
+      "I met a girl who father is a pilot.",
+      "I met a girl which father is a pilot.",
+      "I met a girl, that her father is a pilot."
+     ],
+     "loesung": "I met a girl whose father is a pilot.",
+     "erklaerung": "“whose” replaces “her” (possession)."
+    },
+    {
+     "id": "merc-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Combine: “This is the café. We had our first date there.”",
+     "optionen": [
+      "This is the café where we had our first date.",
+      "This is the café which we had our first date.",
+      "This is the café who we had our first date.",
+      "This is the café when we had our first date there."
+     ],
+     "loesung": "This is the café where we had our first date.",
+     "erklaerung": "“where” for places."
+    },
+    {
+     "id": "merc-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "You can use “that” in non-defining relative clauses.",
+     "optionen": [
+      "Non-defining clauses use who or which, not that.",
+      "“that” is always correct.",
+      "Non-defining clauses have no pronoun."
+     ],
+     "begruendung": "Non-defining clauses use who or which, not that.",
+     "loesung": false,
+     "erklaerung": "My bike, which is new, is red. (not: that)"
+    },
+    {
+     "id": "merc-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is correct?",
+     "optionen": [
+      "The people who live next door are very loud.",
+      "The people which live next door are very loud.",
+      "The people whose live next door are very loud.",
+      "The people where live next door are very loud."
+     ],
+     "loesung": "The people who live next door are very loud.",
+     "erklaerung": "“who” for people."
+    },
+    {
+     "id": "merc-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which word fits? “The reason ___ I am late is the traffic.”",
+     "optionen": [
+      "why",
+      "which",
+      "where",
+      "whose"
+     ],
+     "loesung": "why",
+     "erklaerung": "“the reason why …”"
+    },
+    {
+     "id": "merc-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Where do you put commas in non-defining relative clauses?",
+     "optionen": [
+      "before and after the relative clause",
+      "never",
+      "only at the end of the sentence",
+      "before “that”"
+     ],
+     "loesung": "before and after the relative clause",
+     "erklaerung": "London, which is the capital, is huge."
+    }
+   ],
+   "leitidee": "Grammatik"
+  },
+  {
+   "id": "me-gerund",
+   "titel": "Gerund and infinitive",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "me-tenses"
+   ],
+   "aufgaben": [
+    {
+     "id": "megi-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "I really enjoy ___ in the sea.",
+     "optionen": [
+      "swimming",
+      "to swim",
+      "swim"
+     ],
+     "loesung": "swimming",
+     "erklaerung": "enjoy + gerund."
+    },
+    {
+     "id": "megi-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "She decided ___ a new job.",
+     "optionen": [
+      "to look for",
+      "looking for",
+      "look for"
+     ],
+     "loesung": "to look for",
+     "erklaerung": "decide + to-infinitive."
+    },
+    {
+     "id": "megi-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "He is very good at ___ the guitar.",
+     "optionen": [
+      "playing",
+      "to play",
+      "play"
+     ],
+     "loesung": "playing",
+     "erklaerung": "After prepositions: gerund."
+    },
+    {
+     "id": "megi-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "They want ___ a pizza.",
+     "optionen": [
+      "to order",
+      "ordering",
+      "order"
+     ],
+     "loesung": "to order",
+     "erklaerung": "want + to-infinitive."
+    },
+    {
+     "id": "megi-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "I’m looking forward to ___ you soon.",
+     "optionen": [
+      "seeing",
+      "see",
+      "saw"
+     ],
+     "loesung": "seeing",
+     "erklaerung": "“look forward to” + gerund (“to” is a preposition here)."
+    },
+    {
+     "id": "megi-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "You should avoid ___ too much sugar.",
+     "optionen": [
+      "eating",
+      "to eat",
+      "eat"
+     ],
+     "loesung": "eating",
+     "erklaerung": "avoid + gerund."
+    },
+    {
+     "id": "megi-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "We hope ___ you again next summer.",
+     "optionen": [
+      "to see",
+      "seeing",
+      "see"
+     ],
+     "loesung": "to see",
+     "erklaerung": "hope + to-infinitive."
+    },
+    {
+     "id": "megi-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Would you mind ___ the window?",
+     "optionen": [
+      "opening",
+      "to open",
+      "open"
+     ],
+     "loesung": "opening",
+     "erklaerung": "mind + gerund."
+    },
+    {
+     "id": "megi-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "She promised ___ on time.",
+     "optionen": [
+      "to be",
+      "being",
+      "be"
+     ],
+     "loesung": "to be",
+     "erklaerung": "promise + to-infinitive."
+    },
+    {
+     "id": "megi-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "My uncle gave up ___ last year.",
+     "optionen": [
+      "smoking",
+      "to smoke",
+      "smoke"
+     ],
+     "loesung": "smoking",
+     "erklaerung": "give up + gerund."
+    },
+    {
+     "id": "megi-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "He managed ___ the exam in the end.",
+     "optionen": [
+      "to pass",
+      "passing",
+      "pass"
+     ],
+     "loesung": "to pass",
+     "erklaerung": "manage + to-infinitive."
+    },
+    {
+     "id": "megi-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Thank you for ___ me with my homework.",
+     "optionen": [
+      "helping",
+      "to help",
+      "help"
+     ],
+     "loesung": "helping",
+     "erklaerung": "After the preposition “for”: gerund."
+    },
+    {
+     "id": "megi-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "I can’t afford ___ a new laptop.",
+     "optionen": [
+      "to buy",
+      "buying",
+      "buy"
+     ],
+     "loesung": "to buy",
+     "erklaerung": "afford + to-infinitive."
+    },
+    {
+     "id": "megi-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "She suggested ___ to the cinema.",
+     "optionen": [
+      "going",
+      "to go",
+      "go"
+     ],
+     "loesung": "going",
+     "erklaerung": "suggest + gerund."
+    },
+    {
+     "id": "megi-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is the difference between “He stopped smoking” and “He stopped to smoke”?",
+     "optionen": [
+      "He gave up smoking. / He interrupted what he was doing in order to smoke.",
+      "There is no difference.",
+      "Both mean he gave up smoking.",
+      "Both mean he started smoking."
+     ],
+     "loesung": "He gave up smoking. / He interrupted what he was doing in order to smoke.",
+     "erklaerung": "stop + gerund: aufhören; stop + to-infinitive: anhalten, um zu …"
+    },
+    {
+     "id": "megi-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What does “I remember locking the door” mean?",
+     "optionen": [
+      "I locked the door and I have a memory of it.",
+      "I must not forget to lock the door.",
+      "I never lock doors.",
+      "I am locking the door now."
+     ],
+     "loesung": "I locked the door and I have a memory of it.",
+     "erklaerung": "remember + gerund: sich erinnern; remember + to-infinitive: daran denken, etwas zu tun."
+    },
+    {
+     "id": "megi-017",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the verbs with the form that follows.",
+     "loesung": [
+      [
+       "enjoy",
+       "+ gerund"
+      ],
+      [
+       "decide",
+       "+ to-infinitive"
+      ],
+      [
+       "be interested in",
+       "+ gerund (after preposition)"
+      ],
+      [
+       "let (someone)",
+       "+ infinitive without to"
+      ]
+     ],
+     "erklaerung": "Learn verbs together with the form that follows."
+    },
+    {
+     "id": "megi-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is correct?",
+     "optionen": [
+      "I am interested in learning Spanish.",
+      "I am interested in to learn Spanish.",
+      "I am interested in learn Spanish.",
+      "I am interested to learning Spanish."
+     ],
+     "loesung": "I am interested in learning Spanish.",
+     "erklaerung": "After prepositions you always use the gerund."
+    },
+    {
+     "id": "megi-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence uses a gerund as the subject?",
+     "optionen": [
+      "Swimming is good for your health.",
+      "I want to swim.",
+      "She swims every day.",
+      "He has swum a lot."
+     ],
+     "loesung": "Swimming is good for your health.",
+     "erklaerung": "Gerunds can be the subject of a sentence."
+    },
+    {
+     "id": "megi-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is correct?",
+     "optionen": [
+      "It is important to drink enough water.",
+      "It is important drinking enough water.",
+      "It is important drink enough water.",
+      "It is important to drinking enough water."
+     ],
+     "loesung": "It is important to drink enough water.",
+     "erklaerung": "it is + adjective + to-infinitive."
+    }
+   ],
+   "leitidee": "Grammatik"
+  },
+  {
+   "id": "me-school",
+   "titel": "Vocabulary: school and education",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "en-everyday"
+   ],
+   "aufgaben": [
+    {
+     "id": "mesc-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “timetable” mean in German?",
+     "optionen": [
+      "Stundenplan",
+      "Schulfach",
+      "durch eine Prüfung fallen",
+      "Schulhalbjahr / Trimester"
+     ],
+     "loesung": "Stundenplan",
+     "erklaerung": "„timetable“ = Stundenplan.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “subject” mean in German?",
+     "optionen": [
+      "Schulfach",
+      "Hausaufgaben",
+      "Nachsitzen",
+      "Schulleiter(in)"
+     ],
+     "loesung": "Schulfach",
+     "erklaerung": "„subject“ = Schulfach.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “homework” mean in German?",
+     "optionen": [
+      "Hausaufgaben",
+      "Note",
+      "Schuluniform",
+      "wiederholen, lernen (für eine Prüfung)"
+     ],
+     "loesung": "Hausaufgaben",
+     "erklaerung": "„homework“ = Hausaufgaben.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “mark / grade” mean in German?",
+     "optionen": [
+      "Note",
+      "durch eine Prüfung fallen",
+      "Schulhalbjahr / Trimester",
+      "Stundenplan"
+     ],
+     "loesung": "Note",
+     "erklaerung": "„mark / grade“ = Note.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “to fail an exam” mean in German?",
+     "optionen": [
+      "durch eine Prüfung fallen",
+      "Nachsitzen",
+      "Schulleiter(in)",
+      "Schulfach"
+     ],
+     "loesung": "durch eine Prüfung fallen",
+     "erklaerung": "„to fail an exam“ = durch eine Prüfung fallen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “detention” mean in German?",
+     "optionen": [
+      "Nachsitzen",
+      "Schuluniform",
+      "wiederholen, lernen (für eine Prüfung)",
+      "Hausaufgaben"
+     ],
+     "loesung": "Nachsitzen",
+     "erklaerung": "„detention“ = Nachsitzen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “school uniform” mean in German?",
+     "optionen": [
+      "Schuluniform",
+      "Schulhalbjahr / Trimester",
+      "Stundenplan",
+      "Note"
+     ],
+     "loesung": "Schuluniform",
+     "erklaerung": "„school uniform“ = Schuluniform.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “term” mean in German?",
+     "optionen": [
+      "Schulhalbjahr / Trimester",
+      "Schulleiter(in)",
+      "Schulfach",
+      "durch eine Prüfung fallen"
+     ],
+     "loesung": "Schulhalbjahr / Trimester",
+     "erklaerung": "„term“ = Schulhalbjahr / Trimester.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “head teacher” mean in German?",
+     "optionen": [
+      "Schulleiter(in)",
+      "wiederholen, lernen (für eine Prüfung)",
+      "Hausaufgaben",
+      "Nachsitzen"
+     ],
+     "loesung": "Schulleiter(in)",
+     "erklaerung": "„head teacher“ = Schulleiter(in).",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “to revise” mean in German?",
+     "optionen": [
+      "wiederholen, lernen (für eine Prüfung)",
+      "Stundenplan",
+      "Note",
+      "Schuluniform"
+     ],
+     "loesung": "wiederholen, lernen (für eine Prüfung)",
+     "erklaerung": "„to revise“ = wiederholen, lernen (für eine Prüfung).",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the English words with the German meanings.",
+     "loesung": [
+      [
+       "timetable",
+       "Stundenplan"
+      ],
+      [
+       "homework",
+       "Hausaufgaben"
+      ],
+      [
+       "to fail an exam",
+       "durch eine Prüfung fallen"
+      ],
+      [
+       "school uniform",
+       "Schuluniform"
+      ]
+     ],
+     "erklaerung": "Learn words in phrases, e.g. with an example sentence."
+    },
+    {
+     "id": "mesc-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you say „Schulfach“ in English?",
+     "optionen": [
+      "subject",
+      "to fail an exam",
+      "term",
+      "timetable"
+     ],
+     "loesung": "subject",
+     "erklaerung": "„Schulfach“ = subject.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesc-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "I have to ___ for my maths exam tomorrow.",
+     "optionen": [
+      "revise",
+      "revisit",
+      "repeat",
+      "repair"
+     ],
+     "loesung": "revise",
+     "erklaerung": "The word “revise” fits the context."
+    },
+    {
+     "id": "mesc-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Our ___ says we have maths first thing on Monday.",
+     "optionen": [
+      "timetable",
+      "timeline",
+      "table",
+      "time zone"
+     ],
+     "loesung": "timetable",
+     "erklaerung": "The word “timetable” fits the context."
+    },
+    {
+     "id": "mesc-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "He got a good ___ in his English test.",
+     "optionen": [
+      "mark",
+      "note",
+      "point",
+      "sign"
+     ],
+     "loesung": "mark",
+     "erklaerung": "The word “mark” fits the context."
+    },
+    {
+     "id": "mesc-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In many British schools, pupils have to wear a school ___.",
+     "optionen": [
+      "uniform",
+      "costume",
+      "dress",
+      "suit"
+     ],
+     "loesung": "uniform",
+     "erklaerung": "The word “uniform” fits the context."
+    },
+    {
+     "id": "mesc-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "My favourite ___ is biology.",
+     "optionen": [
+      "subject",
+      "object",
+      "project",
+      "subway"
+     ],
+     "loesung": "subject",
+     "erklaerung": "The word “subject” fits the context."
+    },
+    {
+     "id": "mesc-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "If you are rude to the teacher, you might get a ___.",
+     "optionen": [
+      "detention",
+      "detection",
+      "direction",
+      "decision"
+     ],
+     "loesung": "detention",
+     "erklaerung": "The word “detention” fits the context."
+    },
+    {
+     "id": "mesc-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a false friend in “I got a good note”?",
+     "optionen": [
+      "“note” means Notiz; the correct word is “mark” or “grade”.",
+      "“good” is wrong.",
+      "“got” is wrong.",
+      "Nothing is wrong."
+     ],
+     "loesung": "“note” means Notiz; the correct word is “mark” or “grade”.",
+     "erklaerung": "False friends: note ≠ Note, become ≠ bekommen."
+    },
+    {
+     "id": "mesc-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “Abitur” in British English (roughly)?",
+     "optionen": [
+      "A levels",
+      "GCSEs",
+      "a degree",
+      "a diploma"
+     ],
+     "loesung": "A levels",
+     "erklaerung": "GCSEs are taken at about 16, A levels at about 18 in England."
+    }
+   ],
+   "leitidee": "Wortschatz"
+  },
+  {
+   "id": "me-work",
+   "titel": "Vocabulary: jobs and the world of work",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-school"
+   ],
+   "aufgaben": [
+    {
+     "id": "mewk-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “apprenticeship” mean in German?",
+     "optionen": [
+      "Ausbildung",
+      "Bewerbung",
+      "Arbeitgeber(in)",
+      "Praktikum / Berufserfahrung"
+     ],
+     "loesung": "Ausbildung",
+     "erklaerung": "„apprenticeship“ = Ausbildung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “application” mean in German?",
+     "optionen": [
+      "Bewerbung",
+      "Vorstellungsgespräch",
+      "Arbeitnehmer(in)",
+      "Teilzeit- oder Nebenjob"
+     ],
+     "loesung": "Bewerbung",
+     "erklaerung": "„application“ = Bewerbung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “job interview” mean in German?",
+     "optionen": [
+      "Vorstellungsgespräch",
+      "Gehalt",
+      "Lebenslauf",
+      "Fähigkeiten"
+     ],
+     "loesung": "Vorstellungsgespräch",
+     "erklaerung": "„job interview“ = Vorstellungsgespräch.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “salary” mean in German?",
+     "optionen": [
+      "Gehalt",
+      "Arbeitgeber(in)",
+      "Praktikum / Berufserfahrung",
+      "Ausbildung"
+     ],
+     "loesung": "Gehalt",
+     "erklaerung": "„salary“ = Gehalt.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “employer” mean in German?",
+     "optionen": [
+      "Arbeitgeber(in)",
+      "Arbeitnehmer(in)",
+      "Teilzeit- oder Nebenjob",
+      "Bewerbung"
+     ],
+     "loesung": "Arbeitgeber(in)",
+     "erklaerung": "„employer“ = Arbeitgeber(in).",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “employee” mean in German?",
+     "optionen": [
+      "Arbeitnehmer(in)",
+      "Lebenslauf",
+      "Fähigkeiten",
+      "Vorstellungsgespräch"
+     ],
+     "loesung": "Arbeitnehmer(in)",
+     "erklaerung": "„employee“ = Arbeitnehmer(in).",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “CV (curriculum vitae)” mean in German?",
+     "optionen": [
+      "Lebenslauf",
+      "Praktikum / Berufserfahrung",
+      "Ausbildung",
+      "Gehalt"
+     ],
+     "loesung": "Lebenslauf",
+     "erklaerung": "„CV (curriculum vitae)“ = Lebenslauf.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “work experience” mean in German?",
+     "optionen": [
+      "Praktikum / Berufserfahrung",
+      "Teilzeit- oder Nebenjob",
+      "Bewerbung",
+      "Arbeitgeber(in)"
+     ],
+     "loesung": "Praktikum / Berufserfahrung",
+     "erklaerung": "„work experience“ = Praktikum / Berufserfahrung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “part-time job” mean in German?",
+     "optionen": [
+      "Teilzeit- oder Nebenjob",
+      "Fähigkeiten",
+      "Vorstellungsgespräch",
+      "Arbeitnehmer(in)"
+     ],
+     "loesung": "Teilzeit- oder Nebenjob",
+     "erklaerung": "„part-time job“ = Teilzeit- oder Nebenjob.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “skills” mean in German?",
+     "optionen": [
+      "Fähigkeiten",
+      "Ausbildung",
+      "Gehalt",
+      "Lebenslauf"
+     ],
+     "loesung": "Fähigkeiten",
+     "erklaerung": "„skills“ = Fähigkeiten.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the English words with the German meanings.",
+     "loesung": [
+      [
+       "apprenticeship",
+       "Ausbildung"
+      ],
+      [
+       "job interview",
+       "Vorstellungsgespräch"
+      ],
+      [
+       "employer",
+       "Arbeitgeber(in)"
+      ],
+      [
+       "CV (curriculum vitae)",
+       "Lebenslauf"
+      ]
+     ],
+     "erklaerung": "Learn words in phrases, e.g. with an example sentence."
+    },
+    {
+     "id": "mewk-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you say „Bewerbung“ in English?",
+     "optionen": [
+      "application",
+      "employer",
+      "work experience",
+      "apprenticeship"
+     ],
+     "loesung": "application",
+     "erklaerung": "„Bewerbung“ = application.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mewk-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "I sent my ___ to the company last week.",
+     "optionen": [
+      "application",
+      "apply",
+      "appliance",
+      "appointment"
+     ],
+     "loesung": "application",
+     "erklaerung": "The word “application” fits the context."
+    },
+    {
+     "id": "mewk-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "She did two weeks of ___ at a hospital.",
+     "optionen": [
+      "work experience",
+      "work out",
+      "homework",
+      "housework"
+     ],
+     "loesung": "work experience",
+     "erklaerung": "The word “work experience” fits the context."
+    },
+    {
+     "id": "mewk-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Good communication ___ are important in this job.",
+     "optionen": [
+      "skills",
+      "skins",
+      "schools",
+      "scales"
+     ],
+     "loesung": "skills",
+     "erklaerung": "The word “skills” fits the context."
+    },
+    {
+     "id": "mewk-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "After school, he wants to do an ___ as a mechanic.",
+     "optionen": [
+      "apprenticeship",
+      "appointment",
+      "approach",
+      "appetite"
+     ],
+     "loesung": "apprenticeship",
+     "erklaerung": "The word “apprenticeship” fits the context."
+    },
+    {
+     "id": "mewk-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Please attach your ___ to the email.",
+     "optionen": [
+      "CV",
+      "TV",
+      "PC",
+      "DVD"
+     ],
+     "loesung": "CV",
+     "erklaerung": "The word “CV” fits the context."
+    },
+    {
+     "id": "mewk-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The company is a fair ___ and pays well.",
+     "optionen": [
+      "employer",
+      "employee",
+      "employment",
+      "empire"
+     ],
+     "loesung": "employer",
+     "erklaerung": "The word “employer” fits the context."
+    },
+    {
+     "id": "mewk-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase is suitable for a job application?",
+     "optionen": [
+      "I am writing to apply for the position of …",
+      "Hey, gimme the job!",
+      "Yo, what’s up?",
+      "I want money."
+     ],
+     "loesung": "I am writing to apply for the position of …",
+     "erklaerung": "Formal language in applications."
+    },
+    {
+     "id": "mewk-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which question might you hear in a job interview?",
+     "optionen": [
+      "What are your strengths and weaknesses?",
+      "What’s your favourite pizza?",
+      "Can you lend me money?",
+      "How old is your dog?"
+     ],
+     "loesung": "What are your strengths and weaknesses?",
+     "erklaerung": "Prepare answers with examples."
+    }
+   ],
+   "leitidee": "Wortschatz"
+  },
+  {
+   "id": "me-environment",
+   "titel": "Vocabulary: environment",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-school",
+    "en-environment"
+   ],
+   "aufgaben": [
+    {
+     "id": "meen-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “pollution” mean in German?",
+     "optionen": [
+      "Umweltverschmutzung",
+      "Klimawandel",
+      "schützen",
+      "Überschwemmung"
+     ],
+     "loesung": "Umweltverschmutzung",
+     "erklaerung": "„pollution“ = Umweltverschmutzung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “climate change” mean in German?",
+     "optionen": [
+      "Klimawandel",
+      "erneuerbare Energie",
+      "Treibhausgase",
+      "Art (Tier- oder Pflanzenart)"
+     ],
+     "loesung": "Klimawandel",
+     "erklaerung": "„climate change“ = Klimawandel.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “renewable energy” mean in German?",
+     "optionen": [
+      "erneuerbare Energie",
+      "Abfall, Müll",
+      "Dürre",
+      "verringern"
+     ],
+     "loesung": "erneuerbare Energie",
+     "erklaerung": "„renewable energy“ = erneuerbare Energie.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “waste” mean in German?",
+     "optionen": [
+      "Abfall, Müll",
+      "schützen",
+      "Überschwemmung",
+      "Umweltverschmutzung"
+     ],
+     "loesung": "Abfall, Müll",
+     "erklaerung": "„waste“ = Abfall, Müll.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “to protect” mean in German?",
+     "optionen": [
+      "schützen",
+      "Treibhausgase",
+      "Art (Tier- oder Pflanzenart)",
+      "Klimawandel"
+     ],
+     "loesung": "schützen",
+     "erklaerung": "„to protect“ = schützen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “greenhouse gases” mean in German?",
+     "optionen": [
+      "Treibhausgase",
+      "Dürre",
+      "verringern",
+      "erneuerbare Energie"
+     ],
+     "loesung": "Treibhausgase",
+     "erklaerung": "„greenhouse gases“ = Treibhausgase.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “drought” mean in German?",
+     "optionen": [
+      "Dürre",
+      "Überschwemmung",
+      "Umweltverschmutzung",
+      "Abfall, Müll"
+     ],
+     "loesung": "Dürre",
+     "erklaerung": "„drought“ = Dürre.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “flood” mean in German?",
+     "optionen": [
+      "Überschwemmung",
+      "Art (Tier- oder Pflanzenart)",
+      "Klimawandel",
+      "schützen"
+     ],
+     "loesung": "Überschwemmung",
+     "erklaerung": "„flood“ = Überschwemmung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “species” mean in German?",
+     "optionen": [
+      "Art (Tier- oder Pflanzenart)",
+      "verringern",
+      "erneuerbare Energie",
+      "Treibhausgase"
+     ],
+     "loesung": "Art (Tier- oder Pflanzenart)",
+     "erklaerung": "„species“ = Art (Tier- oder Pflanzenart).",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “to reduce” mean in German?",
+     "optionen": [
+      "verringern",
+      "Umweltverschmutzung",
+      "Abfall, Müll",
+      "Dürre"
+     ],
+     "loesung": "verringern",
+     "erklaerung": "„to reduce“ = verringern.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the English words with the German meanings.",
+     "loesung": [
+      [
+       "pollution",
+       "Umweltverschmutzung"
+      ],
+      [
+       "renewable energy",
+       "erneuerbare Energie"
+      ],
+      [
+       "to protect",
+       "schützen"
+      ],
+      [
+       "drought",
+       "Dürre"
+      ]
+     ],
+     "erklaerung": "Learn words in phrases, e.g. with an example sentence."
+    },
+    {
+     "id": "meen-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you say „Klimawandel“ in English?",
+     "optionen": [
+      "climate change",
+      "to protect",
+      "flood",
+      "pollution"
+     ],
+     "loesung": "climate change",
+     "erklaerung": "„Klimawandel“ = climate change.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "meen-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wind and solar power are forms of ___ energy.",
+     "optionen": [
+      "renewable",
+      "removable",
+      "reliable",
+      "remarkable"
+     ],
+     "loesung": "renewable",
+     "erklaerung": "The word “renewable” fits the context."
+    },
+    {
+     "id": "meen-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "We should ___ our use of plastic.",
+     "optionen": [
+      "reduce",
+      "produce",
+      "induce",
+      "introduce"
+     ],
+     "loesung": "reduce",
+     "erklaerung": "The word “reduce” fits the context."
+    },
+    {
+     "id": "meen-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Many ___ of animals are in danger of dying out.",
+     "optionen": [
+      "species",
+      "specials",
+      "spices",
+      "spaces"
+     ],
+     "loesung": "species",
+     "erklaerung": "The word “species” fits the context."
+    },
+    {
+     "id": "meen-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Cars produce a lot of air ___.",
+     "optionen": [
+      "pollution",
+      "population",
+      "position",
+      "politics"
+     ],
+     "loesung": "pollution",
+     "erklaerung": "The word “pollution” fits the context."
+    },
+    {
+     "id": "meen-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "After weeks without rain, the farmers suffered from a terrible ___.",
+     "optionen": [
+      "drought",
+      "draught",
+      "drawing",
+      "drop"
+     ],
+     "loesung": "drought",
+     "erklaerung": "The word “drought” fits the context."
+    },
+    {
+     "id": "meen-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Heavy rain caused a ___ in the village.",
+     "optionen": [
+      "flood",
+      "flute",
+      "food",
+      "floor"
+     ],
+     "loesung": "flood",
+     "erklaerung": "The word “flood” fits the context."
+    },
+    {
+     "id": "meen-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is a good argument for protecting the environment?",
+     "optionen": [
+      "Cleaner air reduces health problems such as asthma.",
+      "Nature is boring.",
+      "Cars are fast.",
+      "Plastic is cheap."
+     ],
+     "loesung": "Cleaner air reduces health problems such as asthma.",
+     "erklaerung": "Arguments need reasons and examples."
+    },
+    {
+     "id": "meen-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “to recycle” mean?",
+     "optionen": [
+      "to process used materials so they can be used again",
+      "to ride a bike",
+      "to throw everything away",
+      "to buy new things"
+     ],
+     "loesung": "to process used materials so they can be used again",
+     "erklaerung": "Paper, glass and metal are often recycled."
+    }
+   ],
+   "leitidee": "Wortschatz"
+  },
+  {
+   "id": "me-media",
+   "titel": "Vocabulary: media and technology",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-school",
+    "en-media"
+   ],
+   "aufgaben": [
+    {
+     "id": "memd-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “social media” mean in German?",
+     "optionen": [
+      "soziale Medien",
+      "Bildschirmzeit",
+      "Werbung, Anzeige",
+      "Sucht"
+     ],
+     "loesung": "soziale Medien",
+     "erklaerung": "„social media“ = soziale Medien.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “screen time” mean in German?",
+     "optionen": [
+      "Bildschirmzeit",
+      "posten, veröffentlichen",
+      "Cybermobbing",
+      "zuverlässige Quelle"
+     ],
+     "loesung": "Bildschirmzeit",
+     "erklaerung": "„screen time“ = Bildschirmzeit.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “to post” mean in German?",
+     "optionen": [
+      "posten, veröffentlichen",
+      "Privatsphäre",
+      "herunterladen",
+      "teilen"
+     ],
+     "loesung": "posten, veröffentlichen",
+     "erklaerung": "„to post“ = posten, veröffentlichen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “privacy” mean in German?",
+     "optionen": [
+      "Privatsphäre",
+      "Werbung, Anzeige",
+      "Sucht",
+      "soziale Medien"
+     ],
+     "loesung": "Privatsphäre",
+     "erklaerung": "„privacy“ = Privatsphäre.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “advertisement” mean in German?",
+     "optionen": [
+      "Werbung, Anzeige",
+      "Cybermobbing",
+      "zuverlässige Quelle",
+      "Bildschirmzeit"
+     ],
+     "loesung": "Werbung, Anzeige",
+     "erklaerung": "„advertisement“ = Werbung, Anzeige.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “cyberbullying” mean in German?",
+     "optionen": [
+      "Cybermobbing",
+      "herunterladen",
+      "teilen",
+      "posten, veröffentlichen"
+     ],
+     "loesung": "Cybermobbing",
+     "erklaerung": "„cyberbullying“ = Cybermobbing.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “to download” mean in German?",
+     "optionen": [
+      "herunterladen",
+      "Sucht",
+      "soziale Medien",
+      "Privatsphäre"
+     ],
+     "loesung": "herunterladen",
+     "erklaerung": "„to download“ = herunterladen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “addiction” mean in German?",
+     "optionen": [
+      "Sucht",
+      "zuverlässige Quelle",
+      "Bildschirmzeit",
+      "Werbung, Anzeige"
+     ],
+     "loesung": "Sucht",
+     "erklaerung": "„addiction“ = Sucht.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “reliable source” mean in German?",
+     "optionen": [
+      "zuverlässige Quelle",
+      "teilen",
+      "posten, veröffentlichen",
+      "Cybermobbing"
+     ],
+     "loesung": "zuverlässige Quelle",
+     "erklaerung": "„reliable source“ = zuverlässige Quelle.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “to share” mean in German?",
+     "optionen": [
+      "teilen",
+      "soziale Medien",
+      "Privatsphäre",
+      "herunterladen"
+     ],
+     "loesung": "teilen",
+     "erklaerung": "„to share“ = teilen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the English words with the German meanings.",
+     "loesung": [
+      [
+       "social media",
+       "soziale Medien"
+      ],
+      [
+       "to post",
+       "posten, veröffentlichen"
+      ],
+      [
+       "advertisement",
+       "Werbung, Anzeige"
+      ],
+      [
+       "to download",
+       "herunterladen"
+      ]
+     ],
+     "erklaerung": "Learn words in phrases, e.g. with an example sentence."
+    },
+    {
+     "id": "memd-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you say „Bildschirmzeit“ in English?",
+     "optionen": [
+      "screen time",
+      "advertisement",
+      "addiction",
+      "social media"
+     ],
+     "loesung": "screen time",
+     "erklaerung": "„Bildschirmzeit“ = screen time.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "memd-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Think before you ___ a photo online.",
+     "optionen": [
+      "post",
+      "past",
+      "paste",
+      "pass"
+     ],
+     "loesung": "post",
+     "erklaerung": "The word “post” fits the context."
+    },
+    {
+     "id": "memd-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Check if a website is a ___ source before you believe it.",
+     "optionen": [
+      "reliable",
+      "relaxing",
+      "relative",
+      "religious"
+     ],
+     "loesung": "reliable",
+     "erklaerung": "The word “reliable” fits the context."
+    },
+    {
+     "id": "memd-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Some apps collect data and do not respect your ___.",
+     "optionen": [
+      "privacy",
+      "private",
+      "prize",
+      "priority"
+     ],
+     "loesung": "privacy",
+     "erklaerung": "The word “privacy” fits the context."
+    },
+    {
+     "id": "memd-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Spending too much ___ time can affect your sleep.",
+     "optionen": [
+      "screen",
+      "scream",
+      "scene",
+      "screw"
+     ],
+     "loesung": "screen",
+     "erklaerung": "The word “screen” fits the context."
+    },
+    {
+     "id": "memd-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Many teenagers are victims of ___.",
+     "optionen": [
+      "cyberbullying",
+      "cycling",
+      "cyberspace",
+      "bulldozing"
+     ],
+     "loesung": "cyberbullying",
+     "erklaerung": "The word “cyberbullying” fits the context."
+    },
+    {
+     "id": "memd-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "You can ___ the app for free.",
+     "optionen": [
+      "download",
+      "downtown",
+      "downstairs",
+      "downfall"
+     ],
+     "loesung": "download",
+     "erklaerung": "The word “download” fits the context."
+    },
+    {
+     "id": "memd-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “fake news”?",
+     "optionen": [
+      "false information that is presented as news",
+      "news from yesterday",
+      "news about animals",
+      "a TV channel"
+     ],
+     "loesung": "false information that is presented as news",
+     "erklaerung": "Always check the source."
+    },
+    {
+     "id": "memd-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces a disadvantage of social media?",
+     "optionen": [
+      "One major drawback is that …",
+      "One major advantage is that …",
+      "Once upon a time …",
+      "Dear Sir or Madam …"
+     ],
+     "loesung": "One major drawback is that …",
+     "erklaerung": "Useful for comments and opinion texts."
+    }
+   ],
+   "leitidee": "Wortschatz"
+  },
+  {
+   "id": "me-travel",
+   "titel": "Vocabulary: travel and exchange",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "me-school",
+    "en-travel"
+   ],
+   "aufgaben": [
+    {
+     "id": "metv-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “luggage” mean in German?",
+     "optionen": [
+      "Gepäck",
+      "Abfahrt, Abflug",
+      "Rückfahrkarte",
+      "Verspätung"
+     ],
+     "loesung": "Gepäck",
+     "erklaerung": "„luggage“ = Gepäck.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “departure” mean in German?",
+     "optionen": [
+      "Abfahrt, Abflug",
+      "Ankunft",
+      "Unterkunft",
+      "Reisepass"
+     ],
+     "loesung": "Abfahrt, Abflug",
+     "erklaerung": "„departure“ = Abfahrt, Abflug.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “arrival” mean in German?",
+     "optionen": [
+      "Ankunft",
+      "Bahnsteig, Gleis",
+      "Besichtigungen",
+      "Gastfamilie"
+     ],
+     "loesung": "Ankunft",
+     "erklaerung": "„arrival“ = Ankunft.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “platform” mean in German?",
+     "optionen": [
+      "Bahnsteig, Gleis",
+      "Rückfahrkarte",
+      "Verspätung",
+      "Gepäck"
+     ],
+     "loesung": "Bahnsteig, Gleis",
+     "erklaerung": "„platform“ = Bahnsteig, Gleis.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “return ticket” mean in German?",
+     "optionen": [
+      "Rückfahrkarte",
+      "Unterkunft",
+      "Reisepass",
+      "Abfahrt, Abflug"
+     ],
+     "loesung": "Rückfahrkarte",
+     "erklaerung": "„return ticket“ = Rückfahrkarte.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “accommodation” mean in German?",
+     "optionen": [
+      "Unterkunft",
+      "Besichtigungen",
+      "Gastfamilie",
+      "Ankunft"
+     ],
+     "loesung": "Unterkunft",
+     "erklaerung": "„accommodation“ = Unterkunft.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “sightseeing” mean in German?",
+     "optionen": [
+      "Besichtigungen",
+      "Verspätung",
+      "Gepäck",
+      "Bahnsteig, Gleis"
+     ],
+     "loesung": "Besichtigungen",
+     "erklaerung": "„sightseeing“ = Besichtigungen.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “delay” mean in German?",
+     "optionen": [
+      "Verspätung",
+      "Reisepass",
+      "Abfahrt, Abflug",
+      "Rückfahrkarte"
+     ],
+     "loesung": "Verspätung",
+     "erklaerung": "„delay“ = Verspätung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “passport” mean in German?",
+     "optionen": [
+      "Reisepass",
+      "Gastfamilie",
+      "Ankunft",
+      "Unterkunft"
+     ],
+     "loesung": "Reisepass",
+     "erklaerung": "„passport“ = Reisepass.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “host family” mean in German?",
+     "optionen": [
+      "Gastfamilie",
+      "Gepäck",
+      "Bahnsteig, Gleis",
+      "Besichtigungen"
+     ],
+     "loesung": "Gastfamilie",
+     "erklaerung": "„host family“ = Gastfamilie.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the English words with the German meanings.",
+     "loesung": [
+      [
+       "luggage",
+       "Gepäck"
+      ],
+      [
+       "arrival",
+       "Ankunft"
+      ],
+      [
+       "return ticket",
+       "Rückfahrkarte"
+      ],
+      [
+       "sightseeing",
+       "Besichtigungen"
+      ]
+     ],
+     "erklaerung": "Learn words in phrases, e.g. with an example sentence."
+    },
+    {
+     "id": "metv-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you say „Abfahrt, Abflug“ in English?",
+     "optionen": [
+      "departure",
+      "return ticket",
+      "delay",
+      "luggage"
+     ],
+     "loesung": "departure",
+     "erklaerung": "„Abfahrt, Abflug“ = departure.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "metv-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The train to Leeds leaves from ___ 4.",
+     "optionen": [
+      "platform",
+      "platter",
+      "plate",
+      "plant"
+     ],
+     "loesung": "platform",
+     "erklaerung": "The word “platform” fits the context."
+    },
+    {
+     "id": "metv-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Our flight had a two-hour ___.",
+     "optionen": [
+      "delay",
+      "delight",
+      "display",
+      "deliver"
+     ],
+     "loesung": "delay",
+     "erklaerung": "The word “delay” fits the context."
+    },
+    {
+     "id": "metv-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Don’t forget your ___ when you travel abroad.",
+     "optionen": [
+      "passport",
+      "password",
+      "passenger",
+      "passage"
+     ],
+     "loesung": "passport",
+     "erklaerung": "The word “passport” fits the context."
+    },
+    {
+     "id": "metv-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "During the exchange, I stayed with a lovely host ___.",
+     "optionen": [
+      "family",
+      "familiar",
+      "famous",
+      "fan"
+     ],
+     "loesung": "family",
+     "erklaerung": "The word “family” fits the context."
+    },
+    {
+     "id": "metv-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Can I have a ___ ticket to Brighton, please?",
+     "optionen": [
+      "return",
+      "retire",
+      "remote",
+      "reward"
+     ],
+     "loesung": "return",
+     "erklaerung": "The word “return” fits the context."
+    },
+    {
+     "id": "metv-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "We had to carry our heavy ___ up the stairs.",
+     "optionen": [
+      "luggage",
+      "language",
+      "lunch",
+      "lounge"
+     ],
+     "loesung": "luggage",
+     "erklaerung": "The word “luggage” fits the context."
+    },
+    {
+     "id": "metv-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "How do you politely ask for directions?",
+     "optionen": [
+      "Excuse me, could you tell me the way to the station?",
+      "Where station?",
+      "Tell me the station now!",
+      "Station where is?"
+     ],
+     "loesung": "Excuse me, could you tell me the way to the station?",
+     "erklaerung": "Polite: Excuse me, could you …?"
+    },
+    {
+     "id": "metv-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “abroad” mean?",
+     "optionen": [
+      "in or to another country",
+      "on board a ship",
+      "very wide",
+      "at home"
+     ],
+     "loesung": "in or to another country",
+     "erklaerung": "I would like to study abroad."
+    }
+   ],
+   "leitidee": "Wortschatz"
+  },
+  {
+   "id": "me-society",
+   "titel": "Vocabulary: society and living together",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "me-media"
+   ],
+   "aufgaben": [
+    {
+     "id": "mesy-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “equality” mean in German?",
+     "optionen": [
+      "Gleichberechtigung, Gleichheit",
+      "Diskriminierung",
+      "obdachlos",
+      "Regierung"
+     ],
+     "loesung": "Gleichberechtigung, Gleichheit",
+     "erklaerung": "„equality“ = Gleichberechtigung, Gleichheit.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “discrimination” mean in German?",
+     "optionen": [
+      "Diskriminierung",
+      "Freiwillige(r)",
+      "Vorurteil",
+      "Wahl"
+     ],
+     "loesung": "Diskriminierung",
+     "erklaerung": "„discrimination“ = Diskriminierung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “volunteer” mean in German?",
+     "optionen": [
+      "Freiwillige(r)",
+      "Flüchtling, geflüchtete Person",
+      "Gemeinschaft",
+      "Rechte"
+     ],
+     "loesung": "Freiwillige(r)",
+     "erklaerung": "„volunteer“ = Freiwillige(r).",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “refugee” mean in German?",
+     "optionen": [
+      "Flüchtling, geflüchtete Person",
+      "obdachlos",
+      "Regierung",
+      "Gleichberechtigung, Gleichheit"
+     ],
+     "loesung": "Flüchtling, geflüchtete Person",
+     "erklaerung": "„refugee“ = Flüchtling, geflüchtete Person.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “homeless” mean in German?",
+     "optionen": [
+      "obdachlos",
+      "Vorurteil",
+      "Wahl",
+      "Diskriminierung"
+     ],
+     "loesung": "obdachlos",
+     "erklaerung": "„homeless“ = obdachlos.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “prejudice” mean in German?",
+     "optionen": [
+      "Vorurteil",
+      "Gemeinschaft",
+      "Rechte",
+      "Freiwillige(r)"
+     ],
+     "loesung": "Vorurteil",
+     "erklaerung": "„prejudice“ = Vorurteil.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “community” mean in German?",
+     "optionen": [
+      "Gemeinschaft",
+      "Regierung",
+      "Gleichberechtigung, Gleichheit",
+      "Flüchtling, geflüchtete Person"
+     ],
+     "loesung": "Gemeinschaft",
+     "erklaerung": "„community“ = Gemeinschaft.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “government” mean in German?",
+     "optionen": [
+      "Regierung",
+      "Wahl",
+      "Diskriminierung",
+      "obdachlos"
+     ],
+     "loesung": "Regierung",
+     "erklaerung": "„government“ = Regierung.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “election” mean in German?",
+     "optionen": [
+      "Wahl",
+      "Rechte",
+      "Freiwillige(r)",
+      "Vorurteil"
+     ],
+     "loesung": "Wahl",
+     "erklaerung": "„election“ = Wahl.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “rights” mean in German?",
+     "optionen": [
+      "Rechte",
+      "Gleichberechtigung, Gleichheit",
+      "Flüchtling, geflüchtete Person",
+      "Gemeinschaft"
+     ],
+     "loesung": "Rechte",
+     "erklaerung": "„rights“ = Rechte.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the English words with the German meanings.",
+     "loesung": [
+      [
+       "equality",
+       "Gleichberechtigung, Gleichheit"
+      ],
+      [
+       "volunteer",
+       "Freiwillige(r)"
+      ],
+      [
+       "homeless",
+       "obdachlos"
+      ],
+      [
+       "community",
+       "Gemeinschaft"
+      ]
+     ],
+     "erklaerung": "Learn words in phrases, e.g. with an example sentence."
+    },
+    {
+     "id": "mesy-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you say „Diskriminierung“ in English?",
+     "optionen": [
+      "discrimination",
+      "homeless",
+      "government",
+      "equality"
+     ],
+     "loesung": "discrimination",
+     "erklaerung": "„Diskriminierung“ = discrimination.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "mesy-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Many people work as ___ in charities without being paid.",
+     "optionen": [
+      "volunteers",
+      "voters",
+      "vultures",
+      "ventures"
+     ],
+     "loesung": "volunteers",
+     "erklaerung": "The word “volunteers” fits the context."
+    },
+    {
+     "id": "mesy-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Everyone should have the same ___ , no matter where they come from.",
+     "optionen": [
+      "rights",
+      "lights",
+      "nights",
+      "fights"
+     ],
+     "loesung": "rights",
+     "erklaerung": "The word “rights” fits the context."
+    },
+    {
+     "id": "mesy-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "It is wrong to judge people because of ___.",
+     "optionen": [
+      "prejudice",
+      "pressure",
+      "presence",
+      "precious"
+     ],
+     "loesung": "prejudice",
+     "erklaerung": "The word “prejudice” fits the context."
+    },
+    {
+     "id": "mesy-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The next general ___ will take place in two years.",
+     "optionen": [
+      "election",
+      "electricity",
+      "elevator",
+      "elegance"
+     ],
+     "loesung": "election",
+     "erklaerung": "The word “election” fits the context."
+    },
+    {
+     "id": "mesy-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Our local ___ organises a street party every summer.",
+     "optionen": [
+      "community",
+      "commuter",
+      "comedy",
+      "compass"
+     ],
+     "loesung": "community",
+     "erklaerung": "The word “community” fits the context."
+    },
+    {
+     "id": "mesy-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Women fought for ___ in the workplace.",
+     "optionen": [
+      "equality",
+      "quality",
+      "equipment",
+      "equator"
+     ],
+     "loesung": "equality",
+     "erklaerung": "The word “equality” fits the context."
+    },
+    {
+     "id": "mesy-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence expresses an opinion on society politely?",
+     "optionen": [
+      "In my opinion, more should be done to help homeless people.",
+      "Homeless people are stupid.",
+      "Whatever.",
+      "Nobody cares."
+     ],
+     "loesung": "In my opinion, more should be done to help homeless people.",
+     "erklaerung": "Opinions need respectful language and reasons."
+    },
+    {
+     "id": "mesy-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a “stereotype”?",
+     "optionen": [
+      "a fixed and oversimplified idea about a group of people",
+      "a music system",
+      "a type of letter",
+      "a true fact about everyone"
+     ],
+     "loesung": "a fixed and oversimplified idea about a group of people",
+     "erklaerung": "Stereotypes often lead to prejudice."
+    }
+   ],
+   "leitidee": "Wortschatz"
+  }
+ ]
+}

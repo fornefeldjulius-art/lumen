@@ -1,0 +1,59 @@
+{
+ "id": "abi-nawi",
+ "name": "Abitur Biologie, Chemie, Physik",
+ "long": "Grundlagen nach den KMK-Bildungsstandards. Seit 2025 gibt es auch für diese Fächer einen gemeinsamen Aufgabenpool.",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "Abitur"
+  ],
+  "grades": [
+   11,
+   13
+  ]
+ },
+ "modi": [
+  {
+   "label": "Gemischt üben · alle drei Fächer",
+   "n": 9,
+   "note": "Aufgaben reihum aus Biologie, Chemie und Physik."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Biologie",
+   "note": "Zelle, Stoffwechsel, Genetik, Neurobiologie, Ökologie, Evolution.",
+   "topics": [
+    "abio-zelle",
+    "abio-stoffwechsel",
+    "abio-genetik",
+    "abio-neuro",
+    "abio-oekologie",
+    "abio-evolution"
+   ]
+  },
+  {
+   "title": "Chemie",
+   "note": "Atombau, Bindungen, Gleichgewicht, Säuren und Basen, Redox und Elektrochemie, organische Chemie.",
+   "topics": [
+    "achem-atombau",
+    "achem-bindung",
+    "achem-gleichgewicht",
+    "achem-saeure",
+    "achem-redox",
+    "achem-organik"
+   ]
+  },
+  {
+   "title": "Physik",
+   "note": "Mechanik, Felder, Schwingungen und Wellen, Quantenphysik, Atom- und Kernphysik.",
+   "topics": [
+    "aphy-mechanik",
+    "aphy-felder",
+    "aphy-wellen",
+    "aphy-quanten",
+    "aphy-kern"
+   ]
+  }
+ ]
+}

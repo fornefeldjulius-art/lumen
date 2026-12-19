@@ -5,6 +5,8 @@ import { loadContent, content, syncOwn } from './content.js';
 import { renderOwn, renderOwnTopic } from './own.js';
 import { examCard, renderExamEdit, migrateExamDate } from './exams.js';
 import { renderTrainer, renderModule } from './trainer.js';
+import { renderParents } from './kids.js';
+import { kidMode } from './learn.js';
 import { buildRound, finishDay, previousDay, streak, topicStats, subjectStats, isUnlocked, refreshSet, refreshUnlocks, unlockHint, topicRec, weekTaskCount } from './learn.js';
 import { renderAlbum, albumCounts } from './album.js';
 import { openWriting, writingStatus } from './write.js';
@@ -60,7 +62,7 @@ function applyTheme() {
   document.querySelector('meta[name=theme-color]').setAttribute('content', dark ? '#0B1630' : '#F5F7FA');
 }
 
-const ROUTES = ['heute', 'karte', 'pruefen', 'mehr', 'album', 'duell', 'einrichtung', 'profil', 'stoff', 'pruefung', 'modul'];
+const ROUTES = ['heute', 'karte', 'pruefen', 'mehr', 'album', 'duell', 'einrichtung', 'profil', 'stoff', 'pruefung', 'modul', 'eltern'];
 function go(tab, arg) { navigate('/' + tab + (arg ? '/' + encodeURIComponent(arg) : '')); }
 
 function render(path) {
@@ -68,6 +70,7 @@ function render(path) {
   const tab = tabRaw === 'zap' ? 'pruefen' : ROUTES.includes(tabRaw) ? tabRaw : 'heute';
   const arg = argRaw ? decodeURIComponent(argRaw) : undefined;
   current = tab;
+  document.body.classList.toggle('kid', kidMode());
   if (activeMap) { activeMap.destroy(); activeMap = null; }
   tabbar.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === ({ album: 'mehr', duell: 'heute', profil: 'mehr', stoff: 'mehr', pruefung: 'pruefen', modul: 'pruefen' }[tab] || tab)));
   tabbar.classList.toggle('on-dark', tab === 'karte');
@@ -75,7 +78,7 @@ function render(path) {
   view.innerHTML = '';
   window.scrollTo(0, 0);
   tabbar.hidden = tab === 'einrichtung';
-  ({ heute, karte, pruefen: () => renderTrainer(view), modul: a => renderModule(view, a), mehr, album, pruefung: a => renderExamEdit(view, a), duell: id => renderDuel(view, id, ui), einrichtung: a => renderSetup(view, a), profil: () => renderProfile(view), stoff: a => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)) })[tab](arg);
+  ({ heute, karte, pruefen: () => renderTrainer(view), modul: a => renderModule(view, a), mehr, album, pruefung: a => renderExamEdit(view, a), duell: id => renderDuel(view, id, ui), einrichtung: a => renderSetup(view, a), eltern: () => renderParents(view), profil: () => renderProfile(view), stoff: a => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)) })[tab](arg);
   if (!['heute', 'karte', 'einrichtung'].includes(tab) && !view.querySelector('.back')) view.prepend(backBar('/heute', 'Start'));
 }
 
@@ -90,7 +93,8 @@ function heute() {
   const head = h('div', 'stack-s');
   head.append(h('p', 'eyebrow', dateLabel(new Date())), h('h1', null, greeting()));
   box.append(head);
-  box.append(examCard(() => go('pruefen')));
+  const kid = kidMode();
+  if (!kid) box.append(examCard(() => go('pruefen')));
 
   // kleine Karte als Fortschritts-Fenster
   const hero = h('div', 'card navy hero-map');
@@ -114,18 +118,19 @@ function heute() {
     const bar = h('div', 'bar'); const i = h('i'); i.style.width = (doneN / round.items.length * 100) + '%'; bar.append(i);
     card.append(bar, h('p', 'muted small', `${doneN} von ${round.items.length} geschafft. Du machst genau dort weiter.`));
   } else {
-    card.append(h('p', 'muted', 'Wiederholen, Schwachstellen stärken, etwas Neues und eine Tiefen-Aufgabe: ein Lesetext oder eine kleine Schreibaufgabe.'));
+    card.append(h('p', 'muted', kid ? 'Ein paar kurze Aufgaben. Du schaffst das! ⭐' : 'Wiederholen, Schwachstellen stärken, etwas Neues und eine Tiefen-Aufgabe: ein Lesetext oder eine kleine Schreibaufgabe.'));
   }
-  const btn = h('button', 'btn primary wide', round && doneN > 0 ? 'Weiterlernen' : isWeek ? 'Wochen-Check starten' : 'Runde starten');
+  const btn = h('button', 'btn primary wide', round && doneN > 0 ? 'Weiterlernen' : kid ? 'Los geht’s ▶' : isWeek ? 'Wochen-Check starten' : 'Runde starten');
   btn.onclick = startDaily;
   card.append(btn);
   box.append(card);
 
-  const riddle = h('div', 'card riddle-card stack-s');
-  riddle.append(h('span', 'riddle-badge', 'Tagesrätsel'), h('p', 'muted', 'Wartet am Ende der Runde auf dich.'));
-  box.append(riddle);
-
-  box.append(duelCard());
+  if (!kid) {
+    const riddle = h('div', 'card riddle-card stack-s');
+    riddle.append(h('span', 'riddle-badge', 'Tagesrätsel'), h('p', 'muted', 'Wartet am Ende der Runde auf dich.'));
+    box.append(riddle);
+    box.append(duelCard());
+  }
 
   const s = streak(today);
   const sl = h('p', 'muted small center');

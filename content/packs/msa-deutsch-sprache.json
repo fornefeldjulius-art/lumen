@@ -1,0 +1,3612 @@
+{
+ "id": "msa-deutsch-sprache",
+ "titel": "Deutsch MSA: Rechtschreibung und Grammatik",
+ "stufe": "abschluss10",
+ "fach": "deutsch",
+ "klassen": [
+  9,
+  10
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards für den Ersten und den Mittleren Schulabschluss Deutsch (2022): Sprache und Sprachgebrauch untersuchen",
+ "knoten": [
+  {
+   "id": "md-komma",
+   "titel": "Kommasetzung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-komma"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdkm-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ich weiß___ dass du recht hast.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Der Nebensatz mit „dass“ wird durch Komma abgetrennt."
+    },
+    {
+     "id": "mdkm-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Obwohl es regnete___ gingen wir spazieren.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Nebensatz („obwohl …“) und Hauptsatz werden durch Komma getrennt."
+    },
+    {
+     "id": "mdkm-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wir kaufen Brot___ Butter und Käse.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Aufzählung: Gleichrangige Teile trennt man durch Komma."
+    },
+    {
+     "id": "mdkm-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er kaufte Brot___ und Butter.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "kein Komma",
+     "erklaerung": "Vor „und“ in einer Aufzählung steht kein Komma."
+    },
+    {
+     "id": "mdkm-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Der Junge___ der dort steht, ist mein Bruder.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Relativsätze werden durch Kommas eingeschlossen."
+    },
+    {
+     "id": "mdkm-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ich glaube___ du hast recht.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Zwei Hauptsätze ohne Konjunktion werden durch Komma getrennt."
+    },
+    {
+     "id": "mdkm-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Lisa___ kommst du heute mit?",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Anreden werden durch Komma abgetrennt."
+    },
+    {
+     "id": "mdkm-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er ging nach Hause___ weil er müde war.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Vor „weil“ beginnt ein Nebensatz."
+    },
+    {
+     "id": "mdkm-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Er ging___ ohne sich zu verabschieden.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Infinitivgruppen mit „ohne … zu“ werden immer abgetrennt."
+    },
+    {
+     "id": "mdkm-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sie lernt fleißig___ um die Prüfung zu bestehen.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Infinitivgruppen mit „um … zu“ werden immer abgetrennt."
+    },
+    {
+     "id": "mdkm-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Buch ist spannend___ aber sehr lang.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Vor entgegensetzenden Konjunktionen wie „aber“ steht ein Komma."
+    },
+    {
+     "id": "mdkm-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sowohl Tom___ als auch Lea kommen mit.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "kein Komma",
+     "erklaerung": "Vor „als auch“ in „sowohl … als auch“ steht kein Komma."
+    },
+    {
+     "id": "mdkm-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Entweder du kommst mit___ oder du bleibst hier.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "kein Komma",
+     "erklaerung": "Vor „oder“ in „entweder … oder“ steht kein Komma."
+    },
+    {
+     "id": "mdkm-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Mein Opa, ein begeisterter Angler___ fährt jeden Sonntag an den See.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Einschübe (Appositionen) werden vorne und hinten durch Komma abgetrennt."
+    },
+    {
+     "id": "mdkm-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wenn du Zeit hast___ ruf mich an.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Der vorangestellte Nebensatz endet mit einem Komma."
+    },
+    {
+     "id": "mdkm-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Je länger ich warte___ desto nervöser werde ich.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Bei „je … desto“ steht ein Komma."
+    },
+    {
+     "id": "mdkm-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Lisa und Tom___ gehen ins Kino.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "kein Komma",
+     "erklaerung": "Subjekt und Prädikat trennt man nicht durch Komma."
+    },
+    {
+     "id": "mdkm-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sie schlief ein___ als der Film begann.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Vor „als“ beginnt hier ein Nebensatz."
+    },
+    {
+     "id": "mdkm-019",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ja___ ich komme mit.",
+     "einsetzen": [
+      ",",
+      ""
+     ],
+     "optionen": [
+      "Komma",
+      "kein Komma"
+     ],
+     "loesung": "Komma",
+     "erklaerung": "Bekräftigungen wie „ja“ oder „nein“ am Satzanfang werden abgetrennt."
+    },
+    {
+     "id": "mdkm-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wörter leiten häufig einen Nebensatz ein?",
+     "optionen": [
+      "dass, weil, obwohl, wenn, als",
+      "und, oder, sowie",
+      "der, die, das als Artikel",
+      "sehr, ganz, ziemlich"
+     ],
+     "loesung": "dass, weil, obwohl, wenn, als",
+     "erklaerung": "Im Nebensatz steht das konjugierte Verb am Ende."
+    },
+    {
+     "id": "mdkm-021",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Woran erkennst du einen Nebensatz?",
+     "optionen": [
+      "Das konjugierte Verb steht am Ende.",
+      "Er beginnt immer mit einem Nomen.",
+      "Er hat kein Verb.",
+      "Er steht immer am Satzanfang."
+     ],
+     "loesung": "Das konjugierte Verb steht am Ende.",
+     "erklaerung": "Beispiel: …, weil er müde *war*."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-dassdas",
+   "titel": "das oder dass",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-dassdas"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdds-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ich hoffe, ___ du kommst.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion: „dieses“ oder „welches“ passt nicht."
+    },
+    {
+     "id": "mdds-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Das Buch, ___ du mir geliehen hast, ist toll.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "das",
+     "erklaerung": "Relativpronomen: Probe „welches“ passt."
+    },
+    {
+     "id": "mdds-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er sagt, ___ es heute regnet.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion nach einem Verb des Sagens."
+    },
+    {
+     "id": "mdds-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ich weiß, ___ das nicht leicht ist.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion: Ersatz durch „dieses/welches“ unmöglich."
+    },
+    {
+     "id": "mdds-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Das Kind, ___ dort spielt, ist meine Schwester.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "das",
+     "erklaerung": "Relativpronomen: „welches dort spielt“."
+    },
+    {
+     "id": "mdds-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Es ist wichtig, ___ wir zusammenhalten.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion leitet den Nebensatz ein."
+    },
+    {
+     "id": "mdds-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er kaufte das Haus, ___ am See liegt.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "das",
+     "erklaerung": "Relativpronomen bezieht sich auf „das Haus“."
+    },
+    {
+     "id": "mdds-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Hast du ___ gesehen?",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "das",
+     "erklaerung": "Demonstrativpronomen: „dieses“ passt."
+    },
+    {
+     "id": "mdds-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich glaube nicht, ___ er das schafft.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion nach „glauben“."
+    },
+    {
+     "id": "mdds-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Problem ist, ___ niemand Zeit hat.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion: „welches niemand Zeit hat“ ergibt keinen Sinn."
+    },
+    {
+     "id": "mdds-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Weißt du, ___ das Konzert ausfällt?",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion; das zweite „das“ ist Artikel."
+    },
+    {
+     "id": "mdds-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Fahrrad, ___ vor der Tür steht, gehört mir.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "das",
+     "erklaerung": "Relativpronomen: „welches vor der Tür steht“."
+    },
+    {
+     "id": "mdds-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sie freut sich, ___ die Ferien beginnen.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "dass",
+     "erklaerung": "Konjunktion nach „sich freuen“."
+    },
+    {
+     "id": "mdds-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich mag das Lied, ___ gerade läuft.",
+     "optionen": [
+      "das",
+      "dass"
+     ],
+     "loesung": "das",
+     "erklaerung": "Relativpronomen bezieht sich auf „das Lied“."
+    },
+    {
+     "id": "mdds-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "___ du so früh kommst, freut mich.",
+     "optionen": [
+      "Das",
+      "Dass"
+     ],
+     "loesung": "Dass",
+     "erklaerung": "Konjunktion am Satzanfang, darum groß: „Dass“."
+    },
+    {
+     "id": "mdds-016",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "___ ist mein Fahrrad.",
+     "optionen": [
+      "Das",
+      "Dass"
+     ],
+     "loesung": "Das",
+     "erklaerung": "Demonstrativpronomen: „Dieses ist mein Fahrrad.“"
+    },
+    {
+     "id": "mdds-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Mit welcher Probe findest du heraus, ob „das“ richtig ist?",
+     "optionen": [
+      "Wenn „dieses“, „jenes“ oder „welches“ passt, schreibt man „das“.",
+      "Wenn „weil“ passt, schreibt man „das“.",
+      "Wenn der Satz kurz ist, schreibt man „das“.",
+      "Es gibt keine Probe."
+     ],
+     "loesung": "Wenn „dieses“, „jenes“ oder „welches“ passt, schreibt man „das“.",
+     "erklaerung": "Passt keine Ersatzform, ist es meist die Konjunktion „dass“."
+    },
+    {
+     "id": "mdds-018",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Verwendungen von „das“ zu.",
+     "loesung": [
+      [
+       "Das Auto ist neu.",
+       "Artikel"
+      ],
+      [
+       "Das stimmt.",
+       "Demonstrativpronomen"
+      ],
+      [
+       "Das Auto, das dort steht …",
+       "Relativpronomen"
+      ]
+     ],
+     "erklaerung": "Nur die Konjunktion schreibt man mit ss."
+    },
+    {
+     "id": "mdds-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich hoffe, *das* du bald wieder gesund bist.",
+     "loesung": "dass",
+     "erklaerung": "Konjunktion: „dieses du bald …“ passt nicht."
+    },
+    {
+     "id": "mdds-020",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Handy, *dass* ich verloren habe, war neu.",
+     "loesung": "das",
+     "erklaerung": "Relativpronomen: „welches ich verloren habe“."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-gross",
+   "titel": "Groß- und Kleinschreibung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-gross"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdgk-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Beim ___ musst du aufpassen.",
+     "optionen": [
+      "Laufen",
+      "laufen"
+     ],
+     "loesung": "Laufen",
+     "erklaerung": "Nominalisierung: „beim“ = bei dem (Artikel)."
+    },
+    {
+     "id": "mdgk-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wir wollen morgen ___.",
+     "optionen": [
+      "Laufen",
+      "laufen"
+     ],
+     "loesung": "laufen",
+     "erklaerung": "Verb: Was wollen wir tun?"
+    },
+    {
+     "id": "mdgk-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Das ___ an der Geschichte ist das Ende.",
+     "optionen": [
+      "Spannende",
+      "spannende"
+     ],
+     "loesung": "Spannende",
+     "erklaerung": "Nominalisiertes Adjektiv nach Artikel."
+    },
+    {
+     "id": "mdgk-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ich wünsche dir alles ___.",
+     "optionen": [
+      "Gute",
+      "gute"
+     ],
+     "loesung": "Gute",
+     "erklaerung": "Nach „alles“, „etwas“, „nichts“, „viel“ werden Adjektive großgeschrieben."
+    },
+    {
+     "id": "mdgk-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er hat etwas ___ erlebt.",
+     "optionen": [
+      "Schönes",
+      "schönes"
+     ],
+     "loesung": "Schönes",
+     "erklaerung": "Nach „etwas“: Nominalisierung."
+    },
+    {
+     "id": "mdgk-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wir treffen uns heute ___.",
+     "optionen": [
+      "Abend",
+      "abend"
+     ],
+     "loesung": "Abend",
+     "erklaerung": "Tageszeit nach „heute“, „gestern“, „morgen“: groß."
+    },
+    {
+     "id": "mdgk-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er kommt ___ spät nach Hause.",
+     "optionen": [
+      "abends",
+      "Abends"
+     ],
+     "loesung": "abends",
+     "erklaerung": "Adverbien auf -s schreibt man klein: abends, montags."
+    },
+    {
+     "id": "mdgk-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Das ist zum ___.",
+     "optionen": [
+      "Lachen",
+      "lachen"
+     ],
+     "loesung": "Lachen",
+     "erklaerung": "„zum“ = zu dem: Nominalisierung."
+    },
+    {
+     "id": "mdgk-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Herr Meier, können ___ mir bitte helfen?",
+     "optionen": [
+      "Sie",
+      "sie"
+     ],
+     "loesung": "Sie",
+     "erklaerung": "Höflichkeitsform: groß."
+    },
+    {
+     "id": "mdgk-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die ___ Mauer ist sehr lang.",
+     "optionen": [
+      "Chinesische",
+      "chinesische"
+     ],
+     "loesung": "Chinesische",
+     "erklaerung": "Teil eines Eigennamens: groß."
+    },
+    {
+     "id": "mdgk-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich esse gern ___ Essen.",
+     "optionen": [
+      "italienisches",
+      "Italienisches"
+     ],
+     "loesung": "italienisches",
+     "erklaerung": "Herkunftsadjektiv vor einem Nomen: klein."
+    },
+    {
+     "id": "mdgk-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sie mag das ___ am liebsten.",
+     "optionen": [
+      "Blau",
+      "blau"
+     ],
+     "loesung": "Blau",
+     "erklaerung": "Farbe mit Artikel: Nomen."
+    },
+    {
+     "id": "mdgk-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Er streicht die Wand ___ an.",
+     "optionen": [
+      "blau",
+      "Blau"
+     ],
+     "loesung": "blau",
+     "erklaerung": "Farbe als Adjektiv: Wie streicht er? blau."
+    },
+    {
+     "id": "mdgk-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im ___ ist er pünktlich.",
+     "optionen": [
+      "Allgemeinen",
+      "allgemeinen"
+     ],
+     "loesung": "Allgemeinen",
+     "erklaerung": "Feste Wendung „im Allgemeinen“: groß."
+    },
+    {
+     "id": "mdgk-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wir haben ___ gegessen.",
+     "optionen": [
+      "nichts",
+      "Nichts"
+     ],
+     "loesung": "nichts",
+     "erklaerung": "Pronomen: klein."
+    },
+    {
+     "id": "mdgk-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Am ___ fahren wir los.",
+     "optionen": [
+      "Montag",
+      "montag"
+     ],
+     "loesung": "Montag",
+     "erklaerung": "Wochentag als Nomen nach „am“: groß."
+    },
+    {
+     "id": "mdgk-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Signalwörter zeigen eine Nominalisierung an?",
+     "optionen": [
+      "Artikel (auch versteckt wie „beim“, „zum“) und Wörter wie „etwas“, „viel“, „nichts“",
+      "„und“ und „oder“",
+      "Satzzeichen",
+      "Verben im Präteritum"
+     ],
+     "loesung": "Artikel (auch versteckt wie „beim“, „zum“) und Wörter wie „etwas“, „viel“, „nichts“",
+     "erklaerung": "Nominalisierte Wörter schreibt man groß."
+    },
+    {
+     "id": "mdgk-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich wünsche dir viel *glück*.",
+     "loesung": "Glück",
+     "erklaerung": "Nomen werden großgeschrieben."
+    },
+    {
+     "id": "mdgk-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wir treffen uns *Montags* im Jugendzentrum.",
+     "loesung": "montags",
+     "erklaerung": "Adverb auf -s: klein."
+    },
+    {
+     "id": "mdgk-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann schreibt man „du“ in Briefen groß?",
+     "optionen": [
+      "Man darf es großschreiben, muss aber nicht.",
+      "immer",
+      "nie",
+      "nur am Satzanfang darf es klein sein"
+     ],
+     "loesung": "Man darf es großschreiben, muss aber nicht.",
+     "erklaerung": "Nur die Höflichkeitsform „Sie“ muss großgeschrieben werden."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-getrennt",
+   "titel": "Getrennt- und Zusammenschreibung",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "de-zusammen"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdgz-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Am Sonntag wollen wir ___.",
+     "optionen": [
+      "spazieren gehen",
+      "spazierengehen"
+     ],
+     "loesung": "spazieren gehen",
+     "erklaerung": "Verb + Verb: getrennt."
+    },
+    {
+     "id": "mdgz-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Sie kann gut ___.",
+     "optionen": [
+      "Rad fahren",
+      "radfahren"
+     ],
+     "loesung": "Rad fahren",
+     "erklaerung": "Nomen + Verb: meist getrennt."
+    },
+    {
+     "id": "mdgz-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er will beim Umzug ___.",
+     "optionen": [
+      "mithelfen",
+      "mit helfen"
+     ],
+     "loesung": "mithelfen",
+     "erklaerung": "Partikel + Verb: zusammen."
+    },
+    {
+     "id": "mdgz-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Kannst du den Text ___?",
+     "optionen": [
+      "zusammenfassen",
+      "zusammen fassen"
+     ],
+     "loesung": "zusammenfassen",
+     "erklaerung": "Neue Bedeutung (das Wichtigste knapp wiedergeben): zusammen."
+    },
+    {
+     "id": "mdgz-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wir wollen das Lied gemeinsam ___.",
+     "optionen": [
+      "zusammen singen",
+      "zusammensingen"
+     ],
+     "loesung": "zusammen singen",
+     "erklaerung": "„zusammen“ im Sinne von „gemeinsam“: getrennt."
+    },
+    {
+     "id": "mdgz-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Er möchte ___ lernen.",
+     "optionen": [
+      "Klavier spielen",
+      "klavierspielen"
+     ],
+     "loesung": "Klavier spielen",
+     "erklaerung": "Nomen + Verb: getrennt."
+    },
+    {
+     "id": "mdgz-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Das ___ macht mir Spaß.",
+     "optionen": [
+      "Fahrradfahren",
+      "Fahrrad fahren"
+     ],
+     "loesung": "Fahrradfahren",
+     "erklaerung": "Nominalisierung: zusammen und groß."
+    },
+    {
+     "id": "mdgz-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Du musst den Satz ___.",
+     "optionen": [
+      "zu Ende schreiben",
+      "zuendeschreiben"
+     ],
+     "loesung": "zu Ende schreiben",
+     "erklaerung": "Feste Fügung „zu Ende“: getrennt."
+    },
+    {
+     "id": "mdgz-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich bin ___ gekommen.",
+     "optionen": [
+      "zu Fuß",
+      "zufuß"
+     ],
+     "loesung": "zu Fuß",
+     "erklaerung": "Präposition + Nomen: getrennt."
+    },
+    {
+     "id": "mdgz-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Paket ist ___ angekommen.",
+     "optionen": [
+      "rechtzeitig",
+      "recht zeitig"
+     ],
+     "loesung": "rechtzeitig",
+     "erklaerung": "Ein Wort."
+    },
+    {
+     "id": "mdgz-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Er hat das Geld ___.",
+     "optionen": [
+      "zurückgegeben",
+      "zurück gegeben"
+     ],
+     "loesung": "zurückgegeben",
+     "erklaerung": "Partikel „zurück“ + Verb: zusammen."
+    },
+    {
+     "id": "mdgz-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Unsere Nachbarn wohnen ___.",
+     "optionen": [
+      "nebenan",
+      "neben an"
+     ],
+     "loesung": "nebenan",
+     "erklaerung": "Adverb: ein Wort."
+    },
+    {
+     "id": "mdgz-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wir sehen uns ___ wieder.",
+     "optionen": [
+      "irgendwann",
+      "irgend wann"
+     ],
+     "loesung": "irgendwann",
+     "erklaerung": "Zusammensetzungen mit „irgend-“: zusammen."
+    },
+    {
+     "id": "mdgz-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bitte ___ das Fenster ___.",
+     "optionen": [
+      "mach … auf",
+      "auf … mach"
+     ],
+     "loesung": "mach … auf",
+     "erklaerung": "Trennbares Verb „aufmachen“: Im Hauptsatz steht die Partikel am Ende."
+    },
+    {
+     "id": "mdgz-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Am Wochenende gehen wir ___.",
+     "optionen": [
+      "einkaufen",
+      "ein kaufen"
+     ],
+     "loesung": "einkaufen",
+     "erklaerung": "Ein Verb mit Vorsilbe „ein-“."
+    },
+    {
+     "id": "mdgz-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Er wird beim Wettbewerb ___.",
+     "optionen": [
+      "teilnehmen",
+      "teil nehmen"
+     ],
+     "loesung": "teilnehmen",
+     "erklaerung": "Verblasste Nomen wie „teil“ schreibt man mit dem Verb zusammen."
+    },
+    {
+     "id": "mdgz-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann schreibt man Verbindungen aus zwei Verben in der Regel?",
+     "optionen": [
+      "getrennt, z. B. „schwimmen gehen“",
+      "immer zusammen",
+      "mit Bindestrich",
+      "groß"
+     ],
+     "loesung": "getrennt, z. B. „schwimmen gehen“",
+     "erklaerung": "Als Nomen dagegen zusammen und groß: „das Schwimmengehen“."
+    },
+    {
+     "id": "mdgz-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Schreibung ist richtig?",
+     "optionen": [
+      "Wir sollten noch einmal darüber nachdenken.",
+      "Wir sollten noch einmal darüber nach denken.",
+      "Wir sollten noch einmal darüber nach-denken.",
+      "Wir sollten noch einmal darüber Nachdenken."
+     ],
+     "loesung": "Wir sollten noch einmal darüber nachdenken.",
+     "erklaerung": "„nachdenken“ ist ein Verb mit Partikel: zusammen."
+    },
+    {
+     "id": "mdgz-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wir gehen heute Nachmittag *Eislaufen*.",
+     "loesung": "eislaufen",
+     "erklaerung": "„eislaufen“ ist ein Verb mit verblasstem Nomen und wird klein und zusammengeschrieben."
+    },
+    {
+     "id": "mdgz-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum schreibt man „Das Spazierengehen tut gut“ zusammen?",
+     "optionen": [
+      "Weil die Verbindung als Nomen (mit Artikel) gebraucht wird.",
+      "Weil es ein Verb ist.",
+      "Weil es ein Adjektiv ist.",
+      "Weil es am Satzanfang steht."
+     ],
+     "loesung": "Weil die Verbindung als Nomen (mit Artikel) gebraucht wird.",
+     "erklaerung": "Nominalisierungen von Wortgruppen schreibt man zusammen und groß."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-fremdwoerter",
+   "titel": "Fremdwörter verstehen und richtig schreiben",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-gross"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdfw-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Kompromiss“?",
+     "optionen": [
+      "eine Einigung, bei der beide Seiten nachgeben",
+      "eine Begründung für eine Behauptung",
+      "der erste Schritt zu einer Handlung; Eigeninitiative",
+      "sachlich, nicht von persönlichen Gefühlen bestimmt"
+     ],
+     "loesung": "eine Einigung, bei der beide Seiten nachgeben",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Kompromiss“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Argument“?",
+     "optionen": [
+      "eine Begründung für eine Behauptung",
+      "wichtig, bedeutsam für eine Sache",
+      "die abschließende Zusammenfassung, das Ergebnis",
+      "von der persönlichen Sicht bestimmt"
+     ],
+     "loesung": "eine Begründung für eine Behauptung",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Argument“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „relevant“?",
+     "optionen": [
+      "wichtig, bedeutsam für eine Sache",
+      "eine Folge",
+      "eine vereinfachte, oft falsche Vorstellung",
+      "die Absicht"
+     ],
+     "loesung": "wichtig, bedeutsam für eine Sache",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „relevant“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Konsequenz“?",
+     "optionen": [
+      "eine Folge",
+      "das Gelten-Lassen anderer Meinungen und Lebensweisen",
+      "eine Vorhersage",
+      "eine Einigung, bei der beide Seiten nachgeben"
+     ],
+     "loesung": "eine Folge",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Konsequenz“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Toleranz“?",
+     "optionen": [
+      "das Gelten-Lassen anderer Meinungen und Lebensweisen",
+      "der erste Schritt zu einer Handlung; Eigeninitiative",
+      "sachlich, nicht von persönlichen Gefühlen bestimmt",
+      "eine Begründung für eine Behauptung"
+     ],
+     "loesung": "das Gelten-Lassen anderer Meinungen und Lebensweisen",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Toleranz“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Initiative“?",
+     "optionen": [
+      "der erste Schritt zu einer Handlung; Eigeninitiative",
+      "die abschließende Zusammenfassung, das Ergebnis",
+      "von der persönlichen Sicht bestimmt",
+      "wichtig, bedeutsam für eine Sache"
+     ],
+     "loesung": "der erste Schritt zu einer Handlung; Eigeninitiative",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Initiative“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Fazit“?",
+     "optionen": [
+      "die abschließende Zusammenfassung, das Ergebnis",
+      "eine vereinfachte, oft falsche Vorstellung",
+      "die Absicht",
+      "eine Folge"
+     ],
+     "loesung": "die abschließende Zusammenfassung, das Ergebnis",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Fazit“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Klischee“?",
+     "optionen": [
+      "eine vereinfachte, oft falsche Vorstellung",
+      "eine Vorhersage",
+      "eine Einigung, bei der beide Seiten nachgeben",
+      "das Gelten-Lassen anderer Meinungen und Lebensweisen"
+     ],
+     "loesung": "eine vereinfachte, oft falsche Vorstellung",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Klischee“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Prognose“?",
+     "optionen": [
+      "eine Vorhersage",
+      "sachlich, nicht von persönlichen Gefühlen bestimmt",
+      "eine Begründung für eine Behauptung",
+      "der erste Schritt zu einer Handlung; Eigeninitiative"
+     ],
+     "loesung": "eine Vorhersage",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Prognose“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „objektiv“?",
+     "optionen": [
+      "sachlich, nicht von persönlichen Gefühlen bestimmt",
+      "von der persönlichen Sicht bestimmt",
+      "wichtig, bedeutsam für eine Sache",
+      "die abschließende Zusammenfassung, das Ergebnis"
+     ],
+     "loesung": "sachlich, nicht von persönlichen Gefühlen bestimmt",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „objektiv“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „subjektiv“?",
+     "optionen": [
+      "von der persönlichen Sicht bestimmt",
+      "die Absicht",
+      "eine Folge",
+      "eine vereinfachte, oft falsche Vorstellung"
+     ],
+     "loesung": "von der persönlichen Sicht bestimmt",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „subjektiv“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Intention“?",
+     "optionen": [
+      "die Absicht",
+      "eine Einigung, bei der beide Seiten nachgeben",
+      "das Gelten-Lassen anderer Meinungen und Lebensweisen",
+      "eine Vorhersage"
+     ],
+     "loesung": "die Absicht",
+     "erklaerung": "Ein Fremdwort aus dem Wortschatz für Prüfungsaufgaben: „Intention“.",
+     "tags": [
+      "wortschatz"
+     ]
+    },
+    {
+     "id": "mdfw-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Er spielt mit viel Gefühl für ___.",
+     "optionen": [
+      "Rhythmus",
+      "Rytmus",
+      "Rhytmus"
+     ],
+     "loesung": "Rhythmus",
+     "erklaerung": "Fremdwörter mit th, ph, rh und Doppelkonsonanten muss man sich merken. Im Zweifel: Wörterbuch.",
+     "tags": [
+      "rechtschreibung"
+     ]
+    },
+    {
+     "id": "mdfw-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wir gehen heute ins ___.",
+     "optionen": [
+      "Theater",
+      "Teater",
+      "Theather"
+     ],
+     "loesung": "Theater",
+     "erklaerung": "Fremdwörter mit th, ph, rh und Doppelkonsonanten muss man sich merken. Im Zweifel: Wörterbuch.",
+     "tags": [
+      "rechtschreibung"
+     ]
+    },
+    {
+     "id": "mdfw-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In ___ lernen wir etwas über Kräfte.",
+     "optionen": [
+      "Physik",
+      "Füsik",
+      "Physick"
+     ],
+     "loesung": "Physik",
+     "erklaerung": "Fremdwörter mit th, ph, rh und Doppelkonsonanten muss man sich merken. Im Zweifel: Wörterbuch.",
+     "tags": [
+      "rechtschreibung"
+     ]
+    },
+    {
+     "id": "mdfw-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die ___ dauerte zwei Stunden.",
+     "optionen": [
+      "Diskussion",
+      "Diskusion",
+      "Diskution"
+     ],
+     "loesung": "Diskussion",
+     "erklaerung": "Fremdwörter mit th, ph, rh und Doppelkonsonanten muss man sich merken. Im Zweifel: Wörterbuch.",
+     "tags": [
+      "rechtschreibung"
+     ]
+    },
+    {
+     "id": "mdfw-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich habe großes ___ an dem Thema.",
+     "optionen": [
+      "Interesse",
+      "Interresse",
+      "Intresse"
+     ],
+     "loesung": "Interesse",
+     "erklaerung": "Fremdwörter mit th, ph, rh und Doppelkonsonanten muss man sich merken. Im Zweifel: Wörterbuch.",
+     "tags": [
+      "rechtschreibung"
+     ]
+    },
+    {
+     "id": "mdfw-018",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die ___ im Raum war angespannt.",
+     "optionen": [
+      "Atmosphäre",
+      "Athmosphäre",
+      "Atmosfäre"
+     ],
+     "loesung": "Atmosphäre",
+     "erklaerung": "Fremdwörter mit th, ph, rh und Doppelkonsonanten muss man sich merken. Im Zweifel: Wörterbuch.",
+     "tags": [
+      "rechtschreibung"
+     ]
+    },
+    {
+     "id": "mdfw-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie schlägst du ein Fremdwort im Wörterbuch nach, wenn du die Schreibung nicht kennst?",
+     "optionen": [
+      "unter verschiedenen möglichen Anfangsbuchstaben suchen, z. B. F und Ph",
+      "gar nicht",
+      "nur unter A",
+      "im Inhaltsverzeichnis"
+     ],
+     "loesung": "unter verschiedenen möglichen Anfangsbuchstaben suchen, z. B. F und Ph",
+     "erklaerung": "Beispiel: „Fotografie“ und „Photographie“."
+    },
+    {
+     "id": "mdfw-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Ironie“?",
+     "optionen": [
+      "etwas sagen und das Gegenteil meinen",
+      "eine Form von Eisen",
+      "eine wörtliche Rede",
+      "eine Wiederholung"
+     ],
+     "loesung": "etwas sagen und das Gegenteil meinen",
+     "erklaerung": "Oft am Tonfall oder Zusammenhang zu erkennen."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-wortarten",
+   "titel": "Wortarten",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "md-gross"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdwa-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Der HUND bellt laut.“",
+     "optionen": [
+      "Nomen",
+      "Verb",
+      "Pronomen",
+      "Präposition"
+     ],
+     "loesung": "Nomen",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Der Hund BELLT laut.“",
+     "optionen": [
+      "Verb",
+      "Adjektiv",
+      "Adverb",
+      "Konjunktion"
+     ],
+     "loesung": "Verb",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Der Hund bellt LAUT.“",
+     "optionen": [
+      "Adjektiv",
+      "Pronomen",
+      "Präposition",
+      "Artikel"
+     ],
+     "loesung": "Adjektiv",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „ER kommt morgen.“",
+     "optionen": [
+      "Pronomen",
+      "Adverb",
+      "Konjunktion",
+      "Nomen"
+     ],
+     "loesung": "Pronomen",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Er kommt MORGEN.“",
+     "optionen": [
+      "Adverb",
+      "Präposition",
+      "Artikel",
+      "Verb"
+     ],
+     "loesung": "Adverb",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Das Buch liegt AUF dem Tisch.“",
+     "optionen": [
+      "Präposition",
+      "Konjunktion",
+      "Nomen",
+      "Adjektiv"
+     ],
+     "loesung": "Präposition",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Ich bleibe zu Hause, WEIL ich krank bin.“",
+     "optionen": [
+      "Konjunktion",
+      "Artikel",
+      "Verb",
+      "Pronomen"
+     ],
+     "loesung": "Konjunktion",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „DAS Auto ist neu.“",
+     "optionen": [
+      "Artikel",
+      "Nomen",
+      "Adjektiv",
+      "Adverb"
+     ],
+     "loesung": "Artikel",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Die Kinder spielen DRAUSSEN.“",
+     "optionen": [
+      "Adverb",
+      "Verb",
+      "Pronomen",
+      "Konjunktion"
+     ],
+     "loesung": "Adverb",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Wir lernen für die PRÜFUNG.“",
+     "optionen": [
+      "Nomen",
+      "Pronomen",
+      "Präposition",
+      "Artikel"
+     ],
+     "loesung": "Nomen",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart hat das großgeschriebene Wort? „Sie liest ein SPANNENDES Buch.“",
+     "optionen": [
+      "Adjektiv",
+      "Adverb",
+      "Konjunktion",
+      "Nomen"
+     ],
+     "loesung": "Adjektiv",
+     "erklaerung": "Merke die Proben: Nomen haben einen Artikel, Verben lassen sich konjugieren, Adjektive steigern.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "mdwa-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortarten haben die großgeschriebenen Wörter? „Kommst du MIT DEM Bus?“",
+     "optionen": [
+      "Präposition und Artikel",
+      "Konjunktion und Pronomen",
+      "Adverb und Adjektiv",
+      "Verb und Nomen"
+     ],
+     "loesung": "Präposition und Artikel",
+     "erklaerung": "„mit“ ist eine Präposition, „dem“ ein Artikel im Dativ."
+    },
+    {
+     "id": "mdwa-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Proben den Wortarten zu.",
+     "loesung": [
+      [
+       "Kann einen Artikel bekommen",
+       "Nomen"
+      ],
+      [
+       "Lässt sich konjugieren (ich gehe, du gehst)",
+       "Verb"
+      ],
+      [
+       "Lässt sich steigern (schnell, schneller)",
+       "Adjektiv"
+      ],
+      [
+       "Verbindet Sätze oder Satzteile",
+       "Konjunktion"
+      ]
+     ],
+     "erklaerung": "Proben helfen, wenn du unsicher bist."
+    },
+    {
+     "id": "mdwa-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart sind „sehr“, „heute“ und „dort“?",
+     "optionen": [
+      "Adverbien",
+      "Adjektive",
+      "Präpositionen",
+      "Pronomen"
+     ],
+     "loesung": "Adverbien",
+     "erklaerung": "Adverbien sind nicht veränderbar und beschreiben Umstände."
+    },
+    {
+     "id": "mdwa-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Präposition verlangt den Dativ?",
+     "optionen": [
+      "mit",
+      "für",
+      "ohne",
+      "durch"
+     ],
+     "loesung": "mit",
+     "erklaerung": "Mit Dativ: aus, bei, mit, nach, seit, von, zu."
+    },
+    {
+     "id": "mdwa-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welchem Fall steht „den Hund“ in „Ich sehe den Hund“?",
+     "optionen": [
+      "Akkusativ",
+      "Nominativ",
+      "Dativ",
+      "Genitiv"
+     ],
+     "loesung": "Akkusativ",
+     "erklaerung": "Frage: Wen sehe ich?"
+    },
+    {
+     "id": "mdwa-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Steigerungsform ist richtig?",
+     "optionen": [
+      "gut – besser – am besten",
+      "gut – guter – am gutesten",
+      "gut – mehr gut – am meisten gut",
+      "gut – besser – am bessersten"
+     ],
+     "loesung": "gut – besser – am besten",
+     "erklaerung": "Unregelmäßige Steigerung: gut, viel, gern."
+    },
+    {
+     "id": "mdwa-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Form ist in der Standardsprache richtig?",
+     "optionen": [
+      "wegen des Regens",
+      "wegen dem Regen",
+      "wegen den Regen",
+      "wegen der Regen"
+     ],
+     "loesung": "wegen des Regens",
+     "erklaerung": "„wegen“ verlangt in der Standardsprache den Genitiv."
+    },
+    {
+     "id": "mdwa-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart ist „schnell“ in „Er läuft schnell“?",
+     "optionen": [
+      "Adjektiv (adverbial gebraucht)",
+      "Verb",
+      "Nomen",
+      "Präposition"
+     ],
+     "loesung": "Adjektiv (adverbial gebraucht)",
+     "erklaerung": "Im Deutschen bleibt es ein Adjektiv, auch wenn es ein Verb beschreibt."
+    },
+    {
+     "id": "mdwa-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wortart ist „und“?",
+     "optionen": [
+      "Konjunktion",
+      "Präposition",
+      "Adverb",
+      "Pronomen"
+     ],
+     "loesung": "Konjunktion",
+     "erklaerung": "Konjunktionen verbinden Wörter, Satzteile oder Sätze."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-satzglieder",
+   "titel": "Satzglieder",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-wortarten",
+    "de-satzglieder"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdsg-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „MEINE SCHWESTER liest ein Buch.“",
+     "optionen": [
+      "Subjekt",
+      "Prädikat",
+      "Adverbiale der Zeit",
+      "Adverbiale des Grundes"
+     ],
+     "loesung": "Subjekt",
+     "erklaerung": "Wer oder was liest? Meine Schwester.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Meine Schwester LIEST ein Buch.“",
+     "optionen": [
+      "Prädikat",
+      "Dativobjekt",
+      "Adverbiale der Art und Weise",
+      "Akkusativobjekt"
+     ],
+     "loesung": "Prädikat",
+     "erklaerung": "Das Prädikat ist das Verb des Satzes.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Meine Schwester liest EIN BUCH.“",
+     "optionen": [
+      "Akkusativobjekt",
+      "Adverbiale des Ortes",
+      "Subjekt",
+      "Adverbiale der Zeit"
+     ],
+     "loesung": "Akkusativobjekt",
+     "erklaerung": "Wen oder was liest sie? Ein Buch.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Ich schenke MEINEM VATER ein Hemd.“",
+     "optionen": [
+      "Dativobjekt",
+      "Adverbiale des Grundes",
+      "Akkusativobjekt",
+      "Adverbiale der Art und Weise"
+     ],
+     "loesung": "Dativobjekt",
+     "erklaerung": "Wem schenke ich etwas? Meinem Vater.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „AM MORGEN trinkt er Tee.“",
+     "optionen": [
+      "Adverbiale der Zeit",
+      "Prädikat",
+      "Adverbiale des Ortes",
+      "Subjekt"
+     ],
+     "loesung": "Adverbiale der Zeit",
+     "erklaerung": "Wann? Am Morgen.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Wir treffen uns IM PARK.“",
+     "optionen": [
+      "Adverbiale des Ortes",
+      "Dativobjekt",
+      "Adverbiale des Grundes",
+      "Akkusativobjekt"
+     ],
+     "loesung": "Adverbiale des Ortes",
+     "erklaerung": "Wo? Im Park.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Er spricht SEHR LEISE.“",
+     "optionen": [
+      "Adverbiale der Art und Weise",
+      "Adverbiale des Ortes",
+      "Prädikat",
+      "Adverbiale der Zeit"
+     ],
+     "loesung": "Adverbiale der Art und Weise",
+     "erklaerung": "Wie? Sehr leise.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „WEGEN DES REGENS fällt das Spiel aus.“",
+     "optionen": [
+      "Adverbiale des Grundes",
+      "Subjekt",
+      "Dativobjekt",
+      "Adverbiale der Art und Weise"
+     ],
+     "loesung": "Adverbiale des Grundes",
+     "erklaerung": "Warum? Wegen des Regens.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Die Lehrerin lobt DIE SCHÜLER.“",
+     "optionen": [
+      "Akkusativobjekt",
+      "Dativobjekt",
+      "Adverbiale der Art und Weise",
+      "Prädikat"
+     ],
+     "loesung": "Akkusativobjekt",
+     "erklaerung": "Wen lobt sie? Die Schüler.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „DER BUS kommt zu spät.“",
+     "optionen": [
+      "Subjekt",
+      "Adverbiale des Ortes",
+      "Prädikat",
+      "Adverbiale der Zeit"
+     ],
+     "loesung": "Subjekt",
+     "erklaerung": "Wer oder was kommt? Der Bus.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Er hilft SEINEM FREUND.“",
+     "optionen": [
+      "Dativobjekt",
+      "Adverbiale des Grundes",
+      "Akkusativobjekt",
+      "Adverbiale der Art und Weise"
+     ],
+     "loesung": "Dativobjekt",
+     "erklaerung": "„helfen“ verlangt den Dativ: Wem hilft er?",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied ist großgeschrieben? „Seit drei Jahren wohnt sie IN HAMBURG.“",
+     "optionen": [
+      "Adverbiale des Ortes",
+      "Prädikat",
+      "Adverbiale der Zeit",
+      "Subjekt"
+     ],
+     "loesung": "Adverbiale des Ortes",
+     "erklaerung": "Wo wohnt sie? In Hamburg.",
+     "tags": [
+      "satzglied"
+     ]
+    },
+    {
+     "id": "mdsg-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie findest du heraus, was ein Satzglied ist?",
+     "optionen": [
+      "mit der Umstellprobe: Was zusammen verschoben werden kann, ist ein Satzglied.",
+      "Jedes Wort ist ein Satzglied.",
+      "Man zählt die Buchstaben.",
+      "Nur Nomen sind Satzglieder."
+     ],
+     "loesung": "mit der Umstellprobe: Was zusammen verschoben werden kann, ist ein Satzglied.",
+     "erklaerung": "Beispiel: Meine Schwester | liest | ein Buch. → Ein Buch | liest | meine Schwester."
+    },
+    {
+     "id": "mdsg-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Mit welcher Frage findest du das Subjekt?",
+     "optionen": [
+      "Wer oder was?",
+      "Wen oder was?",
+      "Wem?",
+      "Wann?"
+     ],
+     "loesung": "Wer oder was?",
+     "erklaerung": "Das Subjekt steht im Nominativ."
+    },
+    {
+     "id": "mdsg-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Satzglieder hat der Satz „Am Abend schenkt Tom seiner Oma Blumen.“?",
+     "optionen": [
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "loesung": "5",
+     "erklaerung": "Am Abend | schenkt | Tom | seiner Oma | Blumen."
+    },
+    {
+     "id": "mdsg-016",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bringe die Satzglieder in eine typische Reihenfolge eines Aussagesatzes.",
+     "loesung": [
+      "Subjekt (Tom)",
+      "Prädikat (schenkt)",
+      "Dativobjekt (seiner Oma)",
+      "Akkusativobjekt (Blumen)"
+     ],
+     "erklaerung": "Im Aussagesatz steht das Prädikat an zweiter Stelle."
+    },
+    {
+     "id": "mdsg-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aussage über das Prädikat stimmt?",
+     "optionen": [
+      "Es kann aus mehreren Teilen bestehen, z. B. „hat … gelesen“.",
+      "Es ist immer ein Nomen.",
+      "Es steht immer am Satzende.",
+      "Ein Satz kann mehrere Subjekte, aber kein Prädikat haben."
+     ],
+     "loesung": "Es kann aus mehreren Teilen bestehen, z. B. „hat … gelesen“.",
+     "erklaerung": "Mehrteilige Prädikate bilden eine Satzklammer."
+    },
+    {
+     "id": "mdsg-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In „Er hilft seinem Freund“ ist „seinem Freund“ ein *Akkusativobjekt*.",
+     "loesung": "Dativobjekt",
+     "erklaerung": "Wem hilft er? → Dativ."
+    },
+    {
+     "id": "mdsg-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Attribut?",
+     "optionen": [
+      "eine nähere Bestimmung zu einem Nomen, z. B. „das ROTE Auto“",
+      "ein eigenes Satzglied",
+      "ein Verb",
+      "ein Satzzeichen"
+     ],
+     "loesung": "eine nähere Bestimmung zu einem Nomen, z. B. „das ROTE Auto“",
+     "erklaerung": "Attribute sind Teile eines Satzglieds."
+    },
+    {
+     "id": "mdsg-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzglied fehlt in „Ich gebe.“?",
+     "optionen": [
+      "die Objekte: wem und was",
+      "das Subjekt",
+      "das Prädikat",
+      "nichts"
+     ],
+     "loesung": "die Objekte: wem und was",
+     "erklaerung": "„geben“ verlangt ein Dativ- und ein Akkusativobjekt: Ich gebe dir das Buch."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-satzarten",
+   "titel": "Satzarten, Satzreihe und Satzgefüge",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-satzglieder",
+    "md-komma"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdsa-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Ich gehe nach Hause, weil ich müde bin.“",
+     "optionen": [
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Aufforderungssatz",
+      "Fragesatz"
+     ],
+     "loesung": "Satzgefüge (Hauptsatz + Nebensatz)",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Ich gehe nach Hause, und du bleibst hier.“",
+     "optionen": [
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Aufforderungssatz",
+      "Fragesatz"
+     ],
+     "loesung": "Satzreihe (Hauptsatz + Hauptsatz)",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Komm bitte sofort her!“",
+     "optionen": [
+      "Aufforderungssatz",
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Fragesatz"
+     ],
+     "loesung": "Aufforderungssatz",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Kommst du morgen mit?“",
+     "optionen": [
+      "Fragesatz",
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Aufforderungssatz"
+     ],
+     "loesung": "Fragesatz",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Der Zug fährt um acht Uhr ab.“",
+     "optionen": [
+      "Aussagesatz",
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Aufforderungssatz"
+     ],
+     "loesung": "Aussagesatz",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Obwohl es kalt war, gingen wir schwimmen.“",
+     "optionen": [
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Aufforderungssatz",
+      "Fragesatz"
+     ],
+     "loesung": "Satzgefüge (Hauptsatz + Nebensatz)",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Satzart liegt vor? „Es regnet, wir bleiben drinnen.“",
+     "optionen": [
+      "Satzreihe (Hauptsatz + Hauptsatz)",
+      "Satzgefüge (Hauptsatz + Nebensatz)",
+      "Aufforderungssatz",
+      "Fragesatz"
+     ],
+     "loesung": "Satzreihe (Hauptsatz + Hauptsatz)",
+     "erklaerung": "Achte auf die Stellung des Verbs und auf Satzzeichen.",
+     "tags": [
+      "satzart"
+     ]
+    },
+    {
+     "id": "mdsa-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Nebensatz liegt vor? „Das Buch, das ich lese, ist spannend.“",
+     "optionen": [
+      "Relativsatz",
+      "Konjunktionalsatz",
+      "indirekter Fragesatz",
+      "Hauptsatz"
+     ],
+     "loesung": "Relativsatz",
+     "erklaerung": "Relativsätze beziehen sich auf ein Nomen, Konjunktionalsätze beginnen mit einer Konjunktion, indirekte Fragesätze mit „ob“ oder einem Fragewort.",
+     "tags": [
+      "nebensatz"
+     ]
+    },
+    {
+     "id": "mdsa-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Nebensatz liegt vor? „Ich glaube, dass er kommt.“",
+     "optionen": [
+      "Konjunktionalsatz",
+      "Relativsatz",
+      "indirekter Fragesatz",
+      "Hauptsatz"
+     ],
+     "loesung": "Konjunktionalsatz",
+     "erklaerung": "Relativsätze beziehen sich auf ein Nomen, Konjunktionalsätze beginnen mit einer Konjunktion, indirekte Fragesätze mit „ob“ oder einem Fragewort.",
+     "tags": [
+      "nebensatz"
+     ]
+    },
+    {
+     "id": "mdsa-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Nebensatz liegt vor? „Er fragt, ob du Zeit hast.“",
+     "optionen": [
+      "indirekter Fragesatz",
+      "Relativsatz",
+      "Konjunktionalsatz",
+      "Hauptsatz"
+     ],
+     "loesung": "indirekter Fragesatz",
+     "erklaerung": "Relativsätze beziehen sich auf ein Nomen, Konjunktionalsätze beginnen mit einer Konjunktion, indirekte Fragesätze mit „ob“ oder einem Fragewort.",
+     "tags": [
+      "nebensatz"
+     ]
+    },
+    {
+     "id": "mdsa-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Nebensatz liegt vor? „Wenn es regnet, bleiben wir drinnen.“",
+     "optionen": [
+      "Konjunktionalsatz",
+      "Relativsatz",
+      "indirekter Fragesatz",
+      "Hauptsatz"
+     ],
+     "loesung": "Konjunktionalsatz",
+     "erklaerung": "Relativsätze beziehen sich auf ein Nomen, Konjunktionalsätze beginnen mit einer Konjunktion, indirekte Fragesätze mit „ob“ oder einem Fragewort.",
+     "tags": [
+      "nebensatz"
+     ]
+    },
+    {
+     "id": "mdsa-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Nebensatz liegt vor? „Die Frau, die dort wartet, ist meine Tante.“",
+     "optionen": [
+      "Relativsatz",
+      "Konjunktionalsatz",
+      "indirekter Fragesatz",
+      "Hauptsatz"
+     ],
+     "loesung": "Relativsatz",
+     "erklaerung": "Relativsätze beziehen sich auf ein Nomen, Konjunktionalsätze beginnen mit einer Konjunktion, indirekte Fragesätze mit „ob“ oder einem Fragewort.",
+     "tags": [
+      "nebensatz"
+     ]
+    },
+    {
+     "id": "mdsa-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Nebensatz liegt vor? „Ich weiß nicht, wann der Bus kommt.“",
+     "optionen": [
+      "indirekter Fragesatz",
+      "Relativsatz",
+      "Konjunktionalsatz",
+      "Hauptsatz"
+     ],
+     "loesung": "indirekter Fragesatz",
+     "erklaerung": "Relativsätze beziehen sich auf ein Nomen, Konjunktionalsätze beginnen mit einer Konjunktion, indirekte Fragesätze mit „ob“ oder einem Fragewort.",
+     "tags": [
+      "nebensatz"
+     ]
+    },
+    {
+     "id": "mdsa-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht das konjugierte Verb im Nebensatz?",
+     "optionen": [
+      "am Ende",
+      "an erster Stelle",
+      "an zweiter Stelle",
+      "es fehlt"
+     ],
+     "loesung": "am Ende",
+     "erklaerung": "Beispiel: …, weil ich müde *bin*."
+    },
+    {
+     "id": "mdsa-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht das konjugierte Verb im Aussagesatz?",
+     "optionen": [
+      "an zweiter Stelle",
+      "am Ende",
+      "an erster Stelle",
+      "irgendwo"
+     ],
+     "loesung": "an zweiter Stelle",
+     "erklaerung": "Beispiel: Morgen *fahre* ich nach Berlin."
+    },
+    {
+     "id": "mdsa-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie kannst du zwei kurze Hauptsätze sinnvoll zu einem Satzgefüge verbinden? „Es regnet. Wir bleiben drinnen.“",
+     "optionen": [
+      "Weil es regnet, bleiben wir drinnen.",
+      "Es regnet und, wir bleiben drinnen.",
+      "Es regnet weil wir drinnen bleiben.",
+      "Regnet es bleiben drinnen."
+     ],
+     "loesung": "Weil es regnet, bleiben wir drinnen.",
+     "erklaerung": "Die Konjunktion „weil“ macht den Zusammenhang deutlich."
+    },
+    {
+     "id": "mdsa-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz ist richtig gebaut?",
+     "optionen": [
+      "Ich bleibe zu Hause, weil ich krank bin.",
+      "Ich bleibe zu Hause, weil ich bin krank.",
+      "Ich bleibe zu Hause, weil bin ich krank.",
+      "Ich bleibe zu Hause weil, ich krank bin."
+     ],
+     "loesung": "Ich bleibe zu Hause, weil ich krank bin.",
+     "erklaerung": "Im Nebensatz steht das konjugierte Verb am Ende."
+    },
+    {
+     "id": "mdsa-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen „Satzreihe“ und „Satzgefüge“?",
+     "optionen": [
+      "Satzreihe: gleichrangige Hauptsätze. Satzgefüge: Hauptsatz mit untergeordnetem Nebensatz.",
+      "Es gibt keinen Unterschied.",
+      "Eine Satzreihe hat immer ein Fragezeichen.",
+      "Ein Satzgefüge hat nie ein Komma."
+     ],
+     "loesung": "Satzreihe: gleichrangige Hauptsätze. Satzgefüge: Hauptsatz mit untergeordnetem Nebensatz.",
+     "erklaerung": "Nebensätze können nicht allein stehen."
+    },
+    {
+     "id": "mdsa-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Satzzeichen steht am Ende eines Aufforderungssatzes?",
+     "optionen": [
+      "meist ein Ausrufezeichen",
+      "immer ein Fragezeichen",
+      "ein Doppelpunkt",
+      "ein Semikolon"
+     ],
+     "loesung": "meist ein Ausrufezeichen",
+     "erklaerung": "Bei schwacher Aufforderung auch ein Punkt: „Komm bitte her.“"
+    },
+    {
+     "id": "mdsa-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz enthält einen Relativsatz?",
+     "optionen": [
+      "Der Film, den wir gesehen haben, war spannend.",
+      "Wir sahen einen Film, weil es regnete.",
+      "Wir sahen einen Film und aßen Popcorn.",
+      "Sah sie den Film?"
+     ],
+     "loesung": "Der Film, den wir gesehen haben, war spannend.",
+     "erklaerung": "Relativsätze beginnen mit einem Relativpronomen (der, die, das, welcher)."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-zeitformen",
+   "titel": "Zeitformen (Tempora)",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-zeiten"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdzf-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Ich lese ein Buch.“",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Plusquamperfekt"
+     ],
+     "loesung": "Präsens",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Ich las ein Buch.“",
+     "optionen": [
+      "Präteritum",
+      "Perfekt",
+      "Plusquamperfekt",
+      "Futur I"
+     ],
+     "loesung": "Präteritum",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Ich habe ein Buch gelesen.“",
+     "optionen": [
+      "Perfekt",
+      "Plusquamperfekt",
+      "Futur I",
+      "Futur II"
+     ],
+     "loesung": "Perfekt",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Ich hatte ein Buch gelesen.“",
+     "optionen": [
+      "Plusquamperfekt",
+      "Futur I",
+      "Futur II",
+      "Präsens"
+     ],
+     "loesung": "Plusquamperfekt",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Ich werde ein Buch lesen.“",
+     "optionen": [
+      "Futur I",
+      "Futur II",
+      "Präsens",
+      "Präteritum"
+     ],
+     "loesung": "Futur I",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Ich werde ein Buch gelesen haben.“",
+     "optionen": [
+      "Futur II",
+      "Präsens",
+      "Präteritum",
+      "Perfekt"
+     ],
+     "loesung": "Futur II",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Wir fuhren nach Italien.“",
+     "optionen": [
+      "Präteritum",
+      "Perfekt",
+      "Plusquamperfekt",
+      "Futur I"
+     ],
+     "loesung": "Präteritum",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Sie ist nach Hause gegangen.“",
+     "optionen": [
+      "Perfekt",
+      "Plusquamperfekt",
+      "Futur I",
+      "Futur II"
+     ],
+     "loesung": "Perfekt",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Er war schon gegangen.“",
+     "optionen": [
+      "Plusquamperfekt",
+      "Futur I",
+      "Futur II",
+      "Präsens"
+     ],
+     "loesung": "Plusquamperfekt",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Satz? „Morgen werden wir gewinnen.“",
+     "optionen": [
+      "Futur I",
+      "Futur II",
+      "Präsens",
+      "Präteritum"
+     ],
+     "loesung": "Futur I",
+     "erklaerung": "Achte auf die Hilfsverben: haben/sein (Perfekt, Plusquamperfekt) und werden (Futur).",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gestern ___ wir ins Kino. (gehen, Präteritum)",
+     "optionen": [
+      "gingen",
+      "gangen",
+      "gehten"
+     ],
+     "loesung": "gingen",
+     "erklaerung": "Unregelmäßige Formen muss man lernen. Verben der Bewegung bilden das Perfekt oft mit „sein“.",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Er ___ den Brief schon ___. (schreiben, Plusquamperfekt)",
+     "optionen": [
+      "hatte … geschrieben",
+      "hat … geschrieben",
+      "war … geschrieben"
+     ],
+     "loesung": "hatte … geschrieben",
+     "erklaerung": "Unregelmäßige Formen muss man lernen. Verben der Bewegung bilden das Perfekt oft mit „sein“.",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sie ___ das Rennen ___. (gewinnen, Perfekt)",
+     "optionen": [
+      "hat … gewonnen",
+      "hatte … gewinnt",
+      "ist … gewonnen"
+     ],
+     "loesung": "hat … gewonnen",
+     "erklaerung": "Unregelmäßige Formen muss man lernen. Verben der Bewegung bilden das Perfekt oft mit „sein“.",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wir ___ um 8 Uhr ___. (ankommen, Perfekt)",
+     "optionen": [
+      "sind … angekommen",
+      "haben … angekommen",
+      "hatten … ankommt"
+     ],
+     "loesung": "sind … angekommen",
+     "erklaerung": "Unregelmäßige Formen muss man lernen. Verben der Bewegung bilden das Perfekt oft mit „sein“.",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Hund ___ laut. (bellen, Präteritum)",
+     "optionen": [
+      "bellte",
+      "boll",
+      "bellt"
+     ],
+     "loesung": "bellte",
+     "erklaerung": "Unregelmäßige Formen muss man lernen. Verben der Bewegung bilden das Perfekt oft mit „sein“.",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ich ___ dir morgen ___. (helfen, Futur I)",
+     "optionen": [
+      "werde … helfen",
+      "wurde … helfen",
+      "werde … geholfen"
+     ],
+     "loesung": "werde … helfen",
+     "erklaerung": "Unregelmäßige Formen muss man lernen. Verben der Bewegung bilden das Perfekt oft mit „sein“.",
+     "tags": [
+      "tempus"
+     ]
+    },
+    {
+     "id": "mdzf-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Zeitform nutzt man für etwas, das vor einem anderen vergangenen Ereignis geschah?",
+     "optionen": [
+      "Plusquamperfekt",
+      "Präsens",
+      "Futur I",
+      "Perfekt"
+     ],
+     "loesung": "Plusquamperfekt",
+     "erklaerung": "Beispiel: Nachdem er gegessen hatte, ging er."
+    },
+    {
+     "id": "mdzf-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Zeitform ist typisch für schriftliches Erzählen?",
+     "optionen": [
+      "Präteritum",
+      "Futur II",
+      "Präsens",
+      "Plusquamperfekt"
+     ],
+     "loesung": "Präteritum",
+     "erklaerung": "Im Mündlichen erzählt man meist im Perfekt."
+    },
+    {
+     "id": "mdzf-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gestern *bin* ich ein Eis gegessen.",
+     "loesung": "habe",
+     "erklaerung": "„essen“ bildet das Perfekt mit „haben“."
+    },
+    {
+     "id": "mdzf-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was drückt das Futur II aus?",
+     "optionen": [
+      "etwas, das in der Zukunft abgeschlossen sein wird",
+      "etwas, das gerade passiert",
+      "etwas lang Vergangenes",
+      "eine Bitte"
+     ],
+     "loesung": "etwas, das in der Zukunft abgeschlossen sein wird",
+     "erklaerung": "Beispiel: Bis morgen werde ich das Buch gelesen haben."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-passiv",
+   "titel": "Aktiv und Passiv",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "md-zeitformen",
+    "de-passiv"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdpa-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Satz im Passiv? „Der Koch bereitet das Essen zu.“",
+     "optionen": [
+      "Das Essen wird (vom Koch) zubereitet.",
+      "Das Essen hat den Koch zubereitet.",
+      "Der Koch wird zubereitet.",
+      "Das Essen bereitet zu."
+     ],
+     "loesung": "Das Essen wird (vom Koch) zubereitet.",
+     "erklaerung": "Das Akkusativobjekt wird zum Subjekt, das Verb steht mit „werden“ + Partizip II. Die Zeitform bleibt gleich.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Satz im Passiv? „Die Polizei fasste den Dieb.“",
+     "optionen": [
+      "Der Dieb wurde (von der Polizei) gefasst.",
+      "Der Dieb wird gefasst haben.",
+      "Die Polizei wurde gefasst.",
+      "Der Dieb fasste die Polizei."
+     ],
+     "loesung": "Der Dieb wurde (von der Polizei) gefasst.",
+     "erklaerung": "Das Akkusativobjekt wird zum Subjekt, das Verb steht mit „werden“ + Partizip II. Die Zeitform bleibt gleich.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Satz im Passiv? „Man repariert die Straße.“",
+     "optionen": [
+      "Die Straße wird repariert.",
+      "Die Straße repariert man wird.",
+      "Man wird repariert.",
+      "Die Straße hat repariert."
+     ],
+     "loesung": "Die Straße wird repariert.",
+     "erklaerung": "Das Akkusativobjekt wird zum Subjekt, das Verb steht mit „werden“ + Partizip II. Die Zeitform bleibt gleich.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Satz im Passiv? „Die Schüler haben das Plakat gestaltet.“",
+     "optionen": [
+      "Das Plakat ist (von den Schülern) gestaltet worden.",
+      "Das Plakat hat die Schüler gestaltet.",
+      "Das Plakat wurde gestalten.",
+      "Die Schüler sind gestaltet worden."
+     ],
+     "loesung": "Das Plakat ist (von den Schülern) gestaltet worden.",
+     "erklaerung": "Das Akkusativobjekt wird zum Subjekt, das Verb steht mit „werden“ + Partizip II. Die Zeitform bleibt gleich.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Satz im Passiv? „Viele Menschen lesen diese Zeitung.“",
+     "optionen": [
+      "Diese Zeitung wird von vielen Menschen gelesen.",
+      "Diese Zeitung liest viele Menschen.",
+      "Viele Menschen werden gelesen.",
+      "Diese Zeitung hat gelesen."
+     ],
+     "loesung": "Diese Zeitung wird von vielen Menschen gelesen.",
+     "erklaerung": "Das Akkusativobjekt wird zum Subjekt, das Verb steht mit „werden“ + Partizip II. Die Zeitform bleibt gleich.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster wird geöffnet.“",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Plusquamperfekt"
+     ],
+     "loesung": "Präsens",
+     "erklaerung": "Im Passiv-Perfekt heißt es „worden“, nicht „geworden“.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster wurde geöffnet.“",
+     "optionen": [
+      "Präteritum",
+      "Präsens",
+      "Perfekt",
+      "Plusquamperfekt"
+     ],
+     "loesung": "Präteritum",
+     "erklaerung": "Im Passiv-Perfekt heißt es „worden“, nicht „geworden“.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster ist geöffnet worden.“",
+     "optionen": [
+      "Perfekt",
+      "Präsens",
+      "Präteritum",
+      "Plusquamperfekt"
+     ],
+     "loesung": "Perfekt",
+     "erklaerung": "Im Passiv-Perfekt heißt es „worden“, nicht „geworden“.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster war geöffnet worden.“",
+     "optionen": [
+      "Plusquamperfekt",
+      "Präsens",
+      "Präteritum",
+      "Perfekt"
+     ],
+     "loesung": "Plusquamperfekt",
+     "erklaerung": "Im Passiv-Perfekt heißt es „worden“, nicht „geworden“.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster wird geöffnet werden.“",
+     "optionen": [
+      "Futur I",
+      "Präsens",
+      "Präteritum",
+      "Perfekt"
+     ],
+     "loesung": "Futur I",
+     "erklaerung": "Im Passiv-Perfekt heißt es „worden“, nicht „geworden“.",
+     "tags": [
+      "passiv"
+     ]
+    },
+    {
+     "id": "mdpa-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wann verwendet man das Passiv oft?",
+     "optionen": [
+      "wenn die Handlung wichtiger ist als die handelnde Person",
+      "wenn man eine Person besonders betonen will",
+      "nur in Gedichten",
+      "nie in Sachtexten"
+     ],
+     "loesung": "wenn die Handlung wichtiger ist als die handelnde Person",
+     "erklaerung": "Typisch für Anleitungen, Berichte und Sachtexte."
+    },
+    {
+     "id": "mdpa-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Vorgangs- und Zustandspassiv?",
+     "optionen": [
+      "Vorgangspassiv: „Die Tür wird geschlossen.“ Zustandspassiv: „Die Tür ist geschlossen.“",
+      "Es gibt keinen Unterschied.",
+      "Zustandspassiv gibt es nur im Englischen.",
+      "Vorgangspassiv steht immer im Futur."
+     ],
+     "loesung": "Vorgangspassiv: „Die Tür wird geschlossen.“ Zustandspassiv: „Die Tür ist geschlossen.“",
+     "erklaerung": "Das Zustandspassiv beschreibt das Ergebnis."
+    },
+    {
+     "id": "mdpa-013",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Auto ist gestern repariert *geworden*.",
+     "loesung": "worden",
+     "erklaerung": "Im Passiv-Perfekt: „ist … repariert worden“."
+    },
+    {
+     "id": "mdpa-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz steht im Aktiv?",
+     "optionen": [
+      "Die Klasse plant einen Ausflug.",
+      "Ein Ausflug wird geplant.",
+      "Ein Ausflug wurde geplant.",
+      "Ein Ausflug ist geplant worden."
+     ],
+     "loesung": "Die Klasse plant einen Ausflug.",
+     "erklaerung": "Im Aktiv handelt das Subjekt selbst."
+    },
+    {
+     "id": "mdpa-015",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einem Passivsatz muss immer genannt werden, wer handelt.",
+     "optionen": [
+      "Der Handelnde kann wegfallen: „Die Straße wird repariert.“",
+      "Das Passiv braucht immer „von“.",
+      "Passivsätze haben kein Subjekt."
+     ],
+     "begruendung": "Der Handelnde kann wegfallen: „Die Straße wird repariert.“",
+     "loesung": false,
+     "erklaerung": "Gerade das Weglassen ist oft der Grund für das Passiv."
+    },
+    {
+     "id": "mdpa-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung hat das Passiv in einem Bericht über einen Unfall?",
+     "optionen": [
+      "Es stellt das Geschehen sachlich in den Vordergrund.",
+      "Es macht den Text lustig.",
+      "Es betont die Gefühle des Schreibers.",
+      "Es hat keine Wirkung."
+     ],
+     "loesung": "Es stellt das Geschehen sachlich in den Vordergrund.",
+     "erklaerung": "Beispiel: „Zwei Personen wurden leicht verletzt.“"
+    },
+    {
+     "id": "mdpa-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Schule ___ 1965 ___. (bauen, Passiv Präteritum)",
+     "optionen": [
+      "wurde … gebaut",
+      "wird … gebaut",
+      "ist … gebaut worden"
+     ],
+     "loesung": "wurde … gebaut",
+     "erklaerung": "Passiv Präteritum: wurde + Partizip II."
+    },
+    {
+     "id": "mdpa-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Satz im Aktiv? „Der Brief wurde von Anna geschrieben.“",
+     "optionen": [
+      "Anna schrieb den Brief.",
+      "Anna wurde den Brief geschrieben.",
+      "Der Brief schrieb Anna.",
+      "Anna hat den Brief geschreibt."
+     ],
+     "loesung": "Anna schrieb den Brief.",
+     "erklaerung": "Der „von“-Teil wird zum Subjekt, die Zeitform bleibt Präteritum."
+    },
+    {
+     "id": "mdpa-019",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Kuchen ___ gerade ___. (backen, Passiv Präsens)",
+     "optionen": [
+      "wird … gebacken",
+      "wurde … gebacken",
+      "hat … gebacken"
+     ],
+     "loesung": "wird … gebacken",
+     "erklaerung": "Passiv Präsens: wird + Partizip II."
+    },
+    {
+     "id": "mdpa-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz ist ein Zustandspassiv?",
+     "optionen": [
+      "Die Geschäfte sind sonntags geschlossen.",
+      "Die Geschäfte werden um 20 Uhr geschlossen.",
+      "Man schließt die Geschäfte.",
+      "Die Verkäuferin schließt das Geschäft."
+     ],
+     "loesung": "Die Geschäfte sind sonntags geschlossen.",
+     "erklaerung": "Zustandspassiv: sein + Partizip II."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  },
+  {
+   "id": "md-konjunktiv",
+   "titel": "Konjunktiv und indirekte Rede",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "md-zeitformen",
+    "de-konjunktiv"
+   ],
+   "aufgaben": [
+    {
+     "id": "mdkj-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die indirekte Rede? Er sagt: „Ich bin müde.“",
+     "optionen": [
+      "Er sagt, er sei müde.",
+      "Er sagt, er ist müde.",
+      "Er sagt, ich sei müde.",
+      "Er sagt, er wäre gewesen müde."
+     ],
+     "loesung": "Er sagt, er sei müde.",
+     "erklaerung": "Indirekte Rede: Konjunktiv I, Pronomen anpassen. Ist der Konjunktiv I gleich dem Indikativ, nimmt man den Konjunktiv II.",
+     "tags": [
+      "indirekte-rede"
+     ]
+    },
+    {
+     "id": "mdkj-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die indirekte Rede? Sie sagt: „Ich habe keine Zeit.“",
+     "optionen": [
+      "Sie sagt, sie habe keine Zeit.",
+      "Sie sagt, sie hat keine Zeit.",
+      "Sie sagt, ich habe keine Zeit.",
+      "Sie sagt, sie hätte gehabt keine Zeit."
+     ],
+     "loesung": "Sie sagt, sie habe keine Zeit.",
+     "erklaerung": "Indirekte Rede: Konjunktiv I, Pronomen anpassen. Ist der Konjunktiv I gleich dem Indikativ, nimmt man den Konjunktiv II.",
+     "tags": [
+      "indirekte-rede"
+     ]
+    },
+    {
+     "id": "mdkj-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die indirekte Rede? Tom erklärt: „Ich komme später.“",
+     "optionen": [
+      "Tom erklärt, er komme später.",
+      "Tom erklärt, er kommt später.",
+      "Tom erklärt, ich komme später.",
+      "Tom erklärt, er kam später."
+     ],
+     "loesung": "Tom erklärt, er komme später.",
+     "erklaerung": "Indirekte Rede: Konjunktiv I, Pronomen anpassen. Ist der Konjunktiv I gleich dem Indikativ, nimmt man den Konjunktiv II.",
+     "tags": [
+      "indirekte-rede"
+     ]
+    },
+    {
+     "id": "mdkj-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die indirekte Rede? Die Lehrerin sagt: „Ihr könnt gehen.“",
+     "optionen": [
+      "Die Lehrerin sagt, wir könnten gehen.",
+      "Die Lehrerin sagt, ihr könnt gehen.",
+      "Die Lehrerin sagt, wir können gehen.",
+      "Die Lehrerin sagt, sie könne gehen."
+     ],
+     "loesung": "Die Lehrerin sagt, wir könnten gehen.",
+     "erklaerung": "Indirekte Rede: Konjunktiv I, Pronomen anpassen. Ist der Konjunktiv I gleich dem Indikativ, nimmt man den Konjunktiv II.",
+     "tags": [
+      "indirekte-rede"
+     ]
+    },
+    {
+     "id": "mdkj-005",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die indirekte Rede? Mia sagt: „Ich war krank.“",
+     "optionen": [
+      "Mia sagt, sie sei krank gewesen.",
+      "Mia sagt, sie war krank.",
+      "Mia sagt, sie wäre krank.",
+      "Mia sagt, ich sei krank gewesen."
+     ],
+     "loesung": "Mia sagt, sie sei krank gewesen.",
+     "erklaerung": "Indirekte Rede: Konjunktiv I, Pronomen anpassen. Ist der Konjunktiv I gleich dem Indikativ, nimmt man den Konjunktiv II.",
+     "tags": [
+      "indirekte-rede"
+     ]
+    },
+    {
+     "id": "mdkj-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die indirekte Rede? Er fragt: „Kommst du mit?“",
+     "optionen": [
+      "Er fragt, ob ich mitkomme.",
+      "Er fragt, kommst du mit.",
+      "Er fragt, dass ich mitkomme.",
+      "Er fragt, ob du mitkommst?"
+     ],
+     "loesung": "Er fragt, ob ich mitkomme.",
+     "erklaerung": "Indirekte Rede: Konjunktiv I, Pronomen anpassen. Ist der Konjunktiv I gleich dem Indikativ, nimmt man den Konjunktiv II.",
+     "tags": [
+      "indirekte-rede"
+     ]
+    },
+    {
+     "id": "mdkj-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Konjunktiv I von „er ist“?",
+     "optionen": [
+      "er sei",
+      "er ist",
+      "er wäre"
+     ],
+     "loesung": "er sei",
+     "erklaerung": "Konjunktiv I: Stamm + Endung -e. „er wäre“ ist der Konjunktiv II.",
+     "tags": [
+      "konjunktiv"
+     ]
+    },
+    {
+     "id": "mdkj-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Konjunktiv I von „sie hat“?",
+     "optionen": [
+      "sie habe",
+      "sie hat",
+      "sie hätte"
+     ],
+     "loesung": "sie habe",
+     "erklaerung": "Konjunktiv I: Stamm + Endung -e. „sie hätte“ ist der Konjunktiv II.",
+     "tags": [
+      "konjunktiv"
+     ]
+    },
+    {
+     "id": "mdkj-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Konjunktiv I von „er kommt“?",
+     "optionen": [
+      "er komme",
+      "er kommt",
+      "er käme"
+     ],
+     "loesung": "er komme",
+     "erklaerung": "Konjunktiv I: Stamm + Endung -e. „er käme“ ist der Konjunktiv II.",
+     "tags": [
+      "konjunktiv"
+     ]
+    },
+    {
+     "id": "mdkj-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Konjunktiv I von „sie kann“?",
+     "optionen": [
+      "sie könne",
+      "sie kann",
+      "sie könnte"
+     ],
+     "loesung": "sie könne",
+     "erklaerung": "Konjunktiv I: Stamm + Endung -e. „sie könnte“ ist der Konjunktiv II.",
+     "tags": [
+      "konjunktiv"
+     ]
+    },
+    {
+     "id": "mdkj-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Konjunktiv I von „er wird“?",
+     "optionen": [
+      "er werde",
+      "er wird",
+      "er würde"
+     ],
+     "loesung": "er werde",
+     "erklaerung": "Konjunktiv I: Stamm + Endung -e. „er würde“ ist der Konjunktiv II.",
+     "tags": [
+      "konjunktiv"
+     ]
+    },
+    {
+     "id": "mdkj-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet der Konjunktiv I von „sie muss“?",
+     "optionen": [
+      "sie müsse",
+      "sie muss",
+      "sie müsste"
+     ],
+     "loesung": "sie müsse",
+     "erklaerung": "Konjunktiv I: Stamm + Endung -e. „sie müsste“ ist der Konjunktiv II.",
+     "tags": [
+      "konjunktiv"
+     ]
+    },
+    {
+     "id": "mdkj-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum schreibt man „Sie sagen, sie hätten keine Zeit“ statt „… sie haben keine Zeit“?",
+     "optionen": [
+      "Der Konjunktiv I „haben“ gleicht dem Indikativ, deshalb nimmt man den Konjunktiv II.",
+      "Weil „haben“ falsch ist.",
+      "Weil es höflicher ist.",
+      "Weil es Vergangenheit ist."
+     ],
+     "loesung": "Der Konjunktiv I „haben“ gleicht dem Indikativ, deshalb nimmt man den Konjunktiv II.",
+     "erklaerung": "Ersatzform: Konjunktiv II (oder „würde“ + Infinitiv)."
+    },
+    {
+     "id": "mdkj-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu verwendet man den Konjunktiv II außer als Ersatzform?",
+     "optionen": [
+      "für Wünsche und Unwirkliches: „Wenn ich Zeit hätte, käme ich.“",
+      "für Befehle",
+      "für sichere Tatsachen",
+      "nur in Fragen"
+     ],
+     "loesung": "für Wünsche und Unwirkliches: „Wenn ich Zeit hätte, käme ich.“",
+     "erklaerung": "Konjunktiv II = Möglichkeitsform."
+    },
+    {
+     "id": "mdkj-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Der Bürgermeister betont, die Stadt *hat* genug Geld.",
+     "loesung": "habe",
+     "erklaerung": "Indirekte Rede in Berichten: Konjunktiv I."
+    },
+    {
+     "id": "mdkj-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum verwenden Zeitungen in Berichten die indirekte Rede?",
+     "optionen": [
+      "Sie zeigen, dass sie eine Aussage nur wiedergeben und sich nicht zu eigen machen.",
+      "Weil sie kürzer ist.",
+      "Weil wörtliche Rede verboten ist.",
+      "Weil sie lustiger klingt."
+     ],
+     "loesung": "Sie zeigen, dass sie eine Aussage nur wiedergeben und sich nicht zu eigen machen.",
+     "erklaerung": "Distanz zur Aussage ist journalistisch wichtig."
+    },
+    {
+     "id": "mdkj-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz drückt einen unwirklichen Wunsch aus?",
+     "optionen": [
+      "Wenn ich doch mehr Zeit hätte!",
+      "Ich habe mehr Zeit.",
+      "Er sagt, er habe Zeit.",
+      "Hast du Zeit?"
+     ],
+     "loesung": "Wenn ich doch mehr Zeit hätte!",
+     "erklaerung": "Konjunktiv II für Wünsche und Unwirkliches."
+    },
+    {
+     "id": "mdkj-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die höfliche Bitte mit Konjunktiv II?",
+     "optionen": [
+      "Könnten Sie mir bitte helfen?",
+      "Können Sie mir helfen!",
+      "Helfen Sie mir!",
+      "Sie helfen mir."
+     ],
+     "loesung": "Könnten Sie mir bitte helfen?",
+     "erklaerung": "Der Konjunktiv II macht Bitten höflicher."
+    },
+    {
+     "id": "mdkj-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sie sagt, sie *ist* gestern im Kino gewesen.",
+     "loesung": "sei",
+     "erklaerung": "Indirekte Rede: Konjunktiv I „sei“."
+    },
+    {
+     "id": "mdkj-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie wird aus „Er sagte: ‚Ich werde morgen kommen.‘“ indirekte Rede?",
+     "optionen": [
+      "Er sagte, er werde am nächsten Tag kommen.",
+      "Er sagte, ich werde morgen kommen.",
+      "Er sagte, er wird morgen kommen.",
+      "Er sagte, er kam am nächsten Tag."
+     ],
+     "loesung": "Er sagte, er werde am nächsten Tag kommen.",
+     "erklaerung": "Konjunktiv I und Zeitangaben aus Sicht des Berichtenden anpassen."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch"
+  }
+ ]
+}

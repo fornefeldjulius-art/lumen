@@ -1,0 +1,3065 @@
+{
+ "id": "studium-programmieren",
+ "titel": "Programmieren Grundlagen",
+ "stufe": "studium",
+ "fach": "informatik",
+ "klassen": [],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Grundlagen des Programmierens für Einführungsveranstaltungen; Beispiele in Python 3",
+ "knoten": [
+  {
+   "id": "prg-variablen",
+   "titel": "Variablen und Datentypen",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "prva-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Variable?",
+     "optionen": [
+      "ein Name, der auf einen gespeicherten Wert verweist",
+      "eine feste Zahl, die sich nie ändert",
+      "ein Fehler im Programm",
+      "eine Datei auf der Festplatte"
+     ],
+     "loesung": "ein Name, der auf einen gespeicherten Wert verweist",
+     "erklaerung": "Mit = weist man einer Variable einen Wert zu."
+    },
+    {
+     "id": "prva-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "int",
+      "float",
+      "str",
+      "bool"
+     ],
+     "code": "x = 42\nprint(type(x).__name__)",
+     "loesung": "int",
+     "erklaerung": "int: ganze Zahl, float: Kommazahl, str: Text, bool: Wahrheitswert, list: Liste.",
+     "tags": [
+      "typ"
+     ]
+    },
+    {
+     "id": "prva-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "float",
+      "int",
+      "str",
+      "bool"
+     ],
+     "code": "x = 3.14\nprint(type(x).__name__)",
+     "loesung": "float",
+     "erklaerung": "int: ganze Zahl, float: Kommazahl, str: Text, bool: Wahrheitswert, list: Liste.",
+     "tags": [
+      "typ"
+     ]
+    },
+    {
+     "id": "prva-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "str",
+      "int",
+      "float",
+      "bool"
+     ],
+     "code": "x = \"Hallo\"\nprint(type(x).__name__)",
+     "loesung": "str",
+     "erklaerung": "int: ganze Zahl, float: Kommazahl, str: Text, bool: Wahrheitswert, list: Liste.",
+     "tags": [
+      "typ"
+     ]
+    },
+    {
+     "id": "prva-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "bool",
+      "int",
+      "float",
+      "str"
+     ],
+     "code": "x = True\nprint(type(x).__name__)",
+     "loesung": "bool",
+     "erklaerung": "int: ganze Zahl, float: Kommazahl, str: Text, bool: Wahrheitswert, list: Liste.",
+     "tags": [
+      "typ"
+     ]
+    },
+    {
+     "id": "prva-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "list",
+      "int",
+      "float",
+      "str"
+     ],
+     "code": "x = [1, 2]\nprint(type(x).__name__)",
+     "loesung": "list",
+     "erklaerung": "int: ganze Zahl, float: Kommazahl, str: Text, bool: Wahrheitswert, list: Liste.",
+     "tags": [
+      "typ"
+     ]
+    },
+    {
+     "id": "prva-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = 5\na = a + 3\nprint(a)",
+     "loesung": 8,
+     "erklaerung": "a wird zuerst 5, dann 5 + 3 = 8."
+    },
+    {
+     "id": "prva-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = 2\nb = a\na = 7\nprint(b)",
+     "loesung": 2,
+     "erklaerung": "b bekommt den Wert 2; die spätere Änderung von a ändert b nicht. Ausgabe: 2."
+    },
+    {
+     "id": "prva-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "x = 4\ny = 6\nx, y = y, x\nprint(x)",
+     "loesung": 6,
+     "erklaerung": "x, y = y, x tauscht die Werte. x ist danach 6."
+    },
+    {
+     "id": "prva-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(int(\"12\") + 3)",
+     "loesung": 15,
+     "erklaerung": "int(\"12\") wandelt den Text in die Zahl 12 um: 12 + 3 = 15."
+    },
+    {
+     "id": "prva-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "123",
+      "15",
+      "123.0",
+      "Fehler"
+     ],
+     "code": "print(\"12\" + \"3\")",
+     "loesung": "123",
+     "erklaerung": "Zwei Texte werden aneinandergehängt: 123."
+    },
+    {
+     "id": "prva-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "777",
+      "21",
+      "7 7 7",
+      "Fehler"
+     ],
+     "code": "print(str(7) * 3)",
+     "loesung": "777",
+     "erklaerung": "Ein Text mal eine Zahl wiederholt den Text: 777."
+    },
+    {
+     "id": "prva-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(int(3.99))",
+     "loesung": 3,
+     "erklaerung": "int() schneidet die Nachkommastellen ab, es rundet nicht: 3."
+    },
+    {
+     "id": "prva-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "5.0",
+      "5",
+      "5,0",
+      "0.5"
+     ],
+     "code": "print(float(5))",
+     "loesung": "5.0",
+     "erklaerung": "float() macht aus 5 die Kommazahl 5.0."
+    },
+    {
+     "id": "prva-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "zaehler = 0\nzaehler += 1\nzaehler += 1\nprint(zaehler)",
+     "loesung": 2,
+     "erklaerung": "x += 1 ist kurz für x = x + 1. Ergebnis: 2."
+    },
+    {
+     "id": "prva-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Variablenname ist in Python gültig?",
+     "optionen": [
+      "anzahl_kunden",
+      "2anzahl",
+      "anzahl-kunden",
+      "class"
+     ],
+     "loesung": "anzahl_kunden",
+     "erklaerung": "Namen dürfen nicht mit einer Ziffer beginnen, keinen Bindestrich enthalten und keine Schlüsselwörter sein."
+    },
+    {
+     "id": "prva-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Python ist dynamisch typisiert“?",
+     "optionen": [
+      "Der Typ gehört zum Wert; eine Variable kann nacheinander Werte verschiedener Typen haben.",
+      "Variablen müssen immer mit Typ deklariert werden.",
+      "Python hat keine Datentypen.",
+      "Typen ändern sich zufällig."
+     ],
+     "loesung": "Der Typ gehört zum Wert; eine Variable kann nacheinander Werte verschiedener Typen haben.",
+     "erklaerung": "In Java oder C deklariert man den Typ fest (statische Typisierung)."
+    },
+    {
+     "id": "prva-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Wert hat den Typ bool?",
+     "optionen": [
+      "False",
+      "\"False\"",
+      "0.0",
+      "None"
+     ],
+     "loesung": "False",
+     "erklaerung": "bool kennt nur True und False."
+    },
+    {
+     "id": "prva-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wofür steht None in Python?",
+     "optionen": [
+      "für „kein Wert“",
+      "für die Zahl 0",
+      "für einen leeren Text",
+      "für einen Fehler"
+     ],
+     "loesung": "für „kein Wert“",
+     "erklaerung": "Funktionen ohne return geben None zurück."
+    },
+    {
+     "id": "prva-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In Python ist = ein Vergleich und == eine Zuweisung.",
+     "optionen": [
+      "Umgekehrt: = weist zu, == vergleicht.",
+      "Beide bedeuten dasselbe.",
+      "= gibt es in Python nicht."
+     ],
+     "begruendung": "Umgekehrt: = weist zu, == vergleicht.",
+     "loesung": false,
+     "erklaerung": "Ein häufiger Anfängerfehler."
+    },
+    {
+     "id": "prva-021",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Konstante (Konvention in Python)?",
+     "optionen": [
+      "eine Variable in GROSSBUCHSTABEN, deren Wert nicht verändert werden soll",
+      "eine Variable, die Python sperrt",
+      "ein Kommentar",
+      "eine Funktion"
+     ],
+     "loesung": "eine Variable in GROSSBUCHSTABEN, deren Wert nicht verändert werden soll",
+     "erklaerung": "Beispiel: MWST = 0.19."
+    },
+    {
+     "id": "prva-022",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Womit beginnt ein Kommentar in Python?",
+     "optionen": [
+      "#",
+      "//",
+      "--",
+      "%"
+     ],
+     "loesung": "#",
+     "erklaerung": "Kommentare werden nicht ausgeführt."
+    }
+   ]
+  },
+  {
+   "id": "prg-operatoren",
+   "titel": "Operatoren und Ausdrücke",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "prg-variablen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prop-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(17 // 5)",
+     "loesung": 3,
+     "erklaerung": "Ganzzahldivision: 17 // 5 = 3 (ohne Rest).",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(17 % 5)",
+     "loesung": 2,
+     "erklaerung": "Modulo liefert den Rest: 17 = 3 · 5 + 2, also 2.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(2 ** 5)",
+     "loesung": 32,
+     "erklaerung": "** ist die Potenz: 2⁵ = 32.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(3 + 4 * 2)",
+     "loesung": 11,
+     "erklaerung": "Punkt vor Strich: 4 · 2 = 8, dann + 3 = 11.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print((3 + 4) * 2)",
+     "loesung": 14,
+     "erklaerung": "Klammern zuerst: 7 · 2 = 14.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(10 - 2 - 3)",
+     "loesung": 5,
+     "erklaerung": "Von links nach rechts: (10 − 2) − 3 = 5.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(-7 // 2)",
+     "loesung": -4,
+     "erklaerung": "Ganzzahldivision rundet in Python nach unten (Richtung −∞): -4.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(2 ** 3 ** 2)",
+     "loesung": 512,
+     "erklaerung": "Potenzen werden von rechts ausgewertet: 2 ** 9 = 512.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "toleranz": 0.001,
+     "code": "print(7 / 2)",
+     "loesung": 3.5,
+     "erklaerung": "/ liefert immer eine Kommazahl: 3.5.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(100 % 7)",
+     "loesung": 2,
+     "erklaerung": "100 = 14 · 7 + 2, Rest 2.",
+     "tags": [
+      "arith"
+     ]
+    },
+    {
+     "id": "prop-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "False",
+      "True",
+      "Fehler",
+      "None"
+     ],
+     "code": "print(5 > 3 and 2 > 4)",
+     "loesung": "False",
+     "erklaerung": "and ist nur wahr, wenn beide Seiten wahr sind: False.",
+     "tags": [
+      "logik"
+     ]
+    },
+    {
+     "id": "prop-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "Fehler",
+      "None"
+     ],
+     "code": "print(5 > 3 or 2 > 4)",
+     "loesung": "True",
+     "erklaerung": "or ist wahr, wenn mindestens eine Seite wahr ist: True.",
+     "tags": [
+      "logik"
+     ]
+    },
+    {
+     "id": "prop-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "False",
+      "True",
+      "Fehler",
+      "None"
+     ],
+     "code": "print(not 3 == 3)",
+     "loesung": "False",
+     "erklaerung": "not kehrt den Wahrheitswert um: False.",
+     "tags": [
+      "logik"
+     ]
+    },
+    {
+     "id": "prop-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "Fehler",
+      "None"
+     ],
+     "code": "print(3 != 4)",
+     "loesung": "True",
+     "erklaerung": "!= heißt „ungleich“: True.",
+     "tags": [
+      "logik"
+     ]
+    },
+    {
+     "id": "prop-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "Fehler",
+      "None"
+     ],
+     "code": "print(1 < 5 < 10)",
+     "loesung": "True",
+     "erklaerung": "Verkettete Vergleiche: 1 < 5 und 5 < 10, also True.",
+     "tags": [
+      "logik"
+     ]
+    },
+    {
+     "id": "prop-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "False",
+      "True",
+      "Fehler",
+      "None"
+     ],
+     "code": "print(\"abc\" == \"ABC\")",
+     "loesung": "False",
+     "erklaerung": "Groß- und Kleinschreibung zählt: False.",
+     "tags": [
+      "logik"
+     ]
+    },
+    {
+     "id": "prop-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie prüft man, ob eine Zahl n gerade ist?",
+     "optionen": [
+      "n % 2 == 0",
+      "n / 2 == 0",
+      "n // 2 == 1",
+      "n ** 2 == 0"
+     ],
+     "loesung": "n % 2 == 0",
+     "erklaerung": "Gerade Zahlen haben beim Teilen durch 2 den Rest 0."
+    },
+    {
+     "id": "prop-018",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Operatoren zu.",
+     "loesung": [
+      [
+       "//",
+       "Ganzzahldivision"
+      ],
+      [
+       "%",
+       "Rest (Modulo)"
+      ],
+      [
+       "**",
+       "Potenz"
+      ],
+      [
+       "==",
+       "Vergleich auf Gleichheit"
+      ]
+     ],
+     "erklaerung": "Python-Schreibweise."
+    },
+    {
+     "id": "prop-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum gibt print(0.1 + 0.2 == 0.3) in Python False aus?",
+     "optionen": [
+      "Kommazahlen werden binär gespeichert und sind oft nicht exakt.",
+      "Python rechnet falsch.",
+      "Der Operator == geht nicht mit Zahlen.",
+      "0.3 ist kein float."
+     ],
+     "loesung": "Kommazahlen werden binär gespeichert und sind oft nicht exakt.",
+     "erklaerung": "Kommazahlen vergleicht man daher mit einer Toleranz."
+    },
+    {
+     "id": "prop-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Ausdruck 7 % 3 ergibt 2,333…",
+     "optionen": [
+      "% liefert den Rest der Division: 7 % 3 = 1.",
+      "% bedeutet Prozent.",
+      "% ist die normale Division."
+     ],
+     "begruendung": "% liefert den Rest der Division: 7 % 3 = 1.",
+     "loesung": false,
+     "erklaerung": "Division: 7 / 3."
+    }
+   ]
+  },
+  {
+   "id": "prg-bedingungen",
+   "titel": "Verzweigungen (if, elif, else)",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "prg-operatoren"
+   ],
+   "aufgaben": [
+    {
+     "id": "prbe-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "sehr gut",
+      "gut",
+      "bestanden",
+      "nicht bestanden"
+     ],
+     "code": "punkte = 95\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelif punkte >= 50:\n    print(\"bestanden\")\nelse:\n    print(\"nicht bestanden\")",
+     "loesung": "sehr gut",
+     "erklaerung": "Die erste zutreffende Bedingung von oben gewinnt. Bei 95 Punkten: sehr gut.",
+     "tags": [
+      "elif"
+     ]
+    },
+    {
+     "id": "prbe-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "gut",
+      "sehr gut",
+      "bestanden",
+      "nicht bestanden"
+     ],
+     "code": "punkte = 70\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelif punkte >= 50:\n    print(\"bestanden\")\nelse:\n    print(\"nicht bestanden\")",
+     "loesung": "gut",
+     "erklaerung": "Die erste zutreffende Bedingung von oben gewinnt. Bei 70 Punkten: gut.",
+     "tags": [
+      "elif"
+     ]
+    },
+    {
+     "id": "prbe-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "bestanden",
+      "sehr gut",
+      "gut",
+      "nicht bestanden"
+     ],
+     "code": "punkte = 69\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelif punkte >= 50:\n    print(\"bestanden\")\nelse:\n    print(\"nicht bestanden\")",
+     "loesung": "bestanden",
+     "erklaerung": "Die erste zutreffende Bedingung von oben gewinnt. Bei 69 Punkten: bestanden.",
+     "tags": [
+      "elif"
+     ]
+    },
+    {
+     "id": "prbe-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "bestanden",
+      "sehr gut",
+      "gut",
+      "nicht bestanden"
+     ],
+     "code": "punkte = 50\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelif punkte >= 50:\n    print(\"bestanden\")\nelse:\n    print(\"nicht bestanden\")",
+     "loesung": "bestanden",
+     "erklaerung": "Die erste zutreffende Bedingung von oben gewinnt. Bei 50 Punkten: bestanden.",
+     "tags": [
+      "elif"
+     ]
+    },
+    {
+     "id": "prbe-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "nicht bestanden",
+      "sehr gut",
+      "gut",
+      "bestanden"
+     ],
+     "code": "punkte = 12\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelif punkte >= 50:\n    print(\"bestanden\")\nelse:\n    print(\"nicht bestanden\")",
+     "loesung": "nicht bestanden",
+     "erklaerung": "Die erste zutreffende Bedingung von oben gewinnt. Bei 12 Punkten: nicht bestanden.",
+     "tags": [
+      "elif"
+     ]
+    },
+    {
+     "id": "prbe-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus? (Zeilen getrennt durch |)",
+     "optionen": [
+      "A | B",
+      "A",
+      "B",
+      "A | C"
+     ],
+     "code": "x = 5\nif x > 3:\n    print(\"A\")\nif x > 4:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "loesung": "A | B",
+     "erklaerung": "Zwei getrennte if-Blöcke: beide werden geprüft. Ausgabe: A | B."
+    },
+    {
+     "id": "prbe-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "A",
+      "A | B",
+      "B",
+      "C"
+     ],
+     "code": "x = 5\nif x > 3:\n    print(\"A\")\nelif x > 4:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "loesung": "A",
+     "erklaerung": "Bei elif wird nach dem ersten Treffer nicht weiter geprüft: A."
+    },
+    {
+     "id": "prbe-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "Einlass",
+      "kein Einlass",
+      "Einlass | kein Einlass",
+      "Fehler"
+     ],
+     "code": "alter = 16\nmit_eltern = True\nif alter >= 18 or mit_eltern:\n    print(\"Einlass\")\nelse:\n    print(\"kein Einlass\")",
+     "loesung": "Einlass",
+     "erklaerung": "alter >= 18 ist falsch, mit_eltern ist wahr; mit or reicht eins: Einlass."
+    },
+    {
+     "id": "prbe-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a, b, c = 7, 12, 9\ngroesste = a\nif b > groesste:\n    groesste = b\nif c > groesste:\n    groesste = c\nprint(groesste)",
+     "loesung": 12,
+     "erklaerung": "Das Maximum wird schrittweise aktualisiert: 12."
+    },
+    {
+     "id": "prbe-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "falsch",
+      "wahr",
+      "0",
+      "Fehler"
+     ],
+     "code": "n = 0\nif n:\n    print(\"wahr\")\nelse:\n    print(\"falsch\")",
+     "loesung": "falsch",
+     "erklaerung": "Die Zahl 0 gilt in Bedingungen als falsch: falsch."
+    },
+    {
+     "id": "prbe-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "FizzBuzz",
+      "Fizz",
+      "Buzz",
+      "15"
+     ],
+     "code": "x = 15\nif x % 3 == 0 and x % 5 == 0:\n    print(\"FizzBuzz\")\nelif x % 3 == 0:\n    print(\"Fizz\")\nelif x % 5 == 0:\n    print(\"Buzz\")\nelse:\n    print(x)",
+     "loesung": "FizzBuzz",
+     "erklaerung": "15 ist durch 3 und 5 teilbar: FizzBuzz."
+    },
+    {
+     "id": "prbe-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "Buzz",
+      "Fizz",
+      "10",
+      "FizzBuzz"
+     ],
+     "code": "x = 10\nif x % 3 == 0:\n    print(\"Fizz\")\nelif x % 5 == 0:\n    print(\"Buzz\")\nelse:\n    print(x)",
+     "loesung": "Buzz",
+     "erklaerung": "10 ist nicht durch 3, aber durch 5 teilbar: Buzz."
+    },
+    {
+     "id": "prbe-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Woran erkennt Python, welche Zeilen zu einem if-Block gehören?",
+     "optionen": [
+      "an der Einrückung",
+      "an geschweiften Klammern",
+      "an der Zeilennummer",
+      "an einem Semikolon"
+     ],
+     "loesung": "an der Einrückung",
+     "erklaerung": "In vielen anderen Sprachen markieren { } den Block."
+    },
+    {
+     "id": "prbe-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann wird der else-Zweig ausgeführt?",
+     "optionen": [
+      "wenn keine der vorherigen Bedingungen zutrifft",
+      "immer",
+      "nur bei Fehlern",
+      "wenn alle Bedingungen zutreffen"
+     ],
+     "loesung": "wenn keine der vorherigen Bedingungen zutrifft",
+     "erklaerung": "else hat keine eigene Bedingung."
+    },
+    {
+     "id": "prbe-015",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Prüfreihenfolge einer Verzweigung.",
+     "loesung": [
+      "if-Bedingung prüfen",
+      "elif-Bedingungen der Reihe nach prüfen",
+      "sonst else ausführen"
+     ],
+     "erklaerung": "Höchstens ein Zweig wird ausgeführt."
+    },
+    {
+     "id": "prbe-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Bedingung prüft korrekt, ob x zwischen 1 und 10 liegt (einschließlich)?",
+     "optionen": [
+      "1 <= x <= 10",
+      "1 < x < 10",
+      "x >= 1 or x <= 10",
+      "x == 1 and x == 10"
+     ],
+     "loesung": "1 <= x <= 10",
+     "erklaerung": "Mit or wäre fast jede Zahl erlaubt."
+    },
+    {
+     "id": "prbe-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein if-Block braucht immer einen else-Zweig.",
+     "optionen": [
+      "else ist optional.",
+      "Ohne else gibt es einen Fehler.",
+      "else muss vor if stehen."
+     ],
+     "begruendung": "else ist optional.",
+     "loesung": false,
+     "erklaerung": "Ohne else passiert bei falscher Bedingung einfach nichts."
+    },
+    {
+     "id": "prbe-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der bedingte Ausdruck in Python?",
+     "optionen": [
+      "wert = \"ja\" if x > 0 else \"nein\"",
+      "wert = x > 0 ? \"ja\" : \"nein\"",
+      "if x > 0 then \"ja\"",
+      "wert = case x > 0"
+     ],
+     "loesung": "wert = \"ja\" if x > 0 else \"nein\"",
+     "erklaerung": "Die Schreibweise mit ? : stammt aus Sprachen wie C oder Java."
+    },
+    {
+     "id": "prbe-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "Freibad",
+      "Kino",
+      "Freibad | Kino",
+      "Fehler"
+     ],
+     "code": "temp = 25\nregen = False\nif temp > 20 and not regen:\n    print(\"Freibad\")\nelse:\n    print(\"Kino\")",
+     "loesung": "Freibad",
+     "erklaerung": "Warm und kein Regen: beide Teile wahr, also Freibad."
+    },
+    {
+     "id": "prbe-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "mittel",
+      "groß",
+      "klein",
+      "groß | mittel"
+     ],
+     "code": "x = 7\nif x > 5:\n    if x > 10:\n        print(\"groß\")\n    else:\n        print(\"mittel\")\nelse:\n    print(\"klein\")",
+     "loesung": "mittel",
+     "erklaerung": "Verschachtelte Verzweigung: 7 > 5, aber nicht > 10: mittel."
+    }
+   ]
+  },
+  {
+   "id": "prg-schleifen",
+   "titel": "Schleifen (for, while)",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "prg-bedingungen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prsc-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus? (Zeilen getrennt durch |)",
+     "optionen": [
+      "0 | 1 | 2 | 3",
+      "1 | 2 | 3 | 4",
+      "0 | 1 | 2 | 3 | 4",
+      "4"
+     ],
+     "code": "for i in range(4):\n    print(i)",
+     "loesung": "0 | 1 | 2 | 3",
+     "erklaerung": "range(4) erzeugt 0, 1, 2, 3 (ohne 4): 0 | 1 | 2 | 3."
+    },
+    {
+     "id": "prsc-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus? (Zeilen getrennt durch |)",
+     "optionen": [
+      "2 | 5 | 8",
+      "2 | 5 | 8 | 11",
+      "2 | 3 | 4",
+      "3 | 6 | 9"
+     ],
+     "code": "for i in range(2, 10, 3):\n    print(i)",
+     "loesung": "2 | 5 | 8",
+     "erklaerung": "range(start, stop, schritt): 2, 5, 8 – die 10 ist nicht dabei: 2 | 5 | 8."
+    },
+    {
+     "id": "prsc-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "summe = 0\nfor i in range(1, 6):\n    summe += i\nprint(summe)",
+     "loesung": 15,
+     "erklaerung": "1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+     "id": "prsc-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "produkt = 1\nfor i in range(1, 5):\n    produkt *= i\nprint(produkt)",
+     "loesung": 24,
+     "erklaerung": "1 · 2 · 3 · 4 = 24 (4 Fakultät)."
+    },
+    {
+     "id": "prsc-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "n = 1\nwhile n < 50:\n    n = n * 2\nprint(n)",
+     "loesung": 64,
+     "erklaerung": "n verdoppelt sich: 1, 2, 4, …, 32, 64. Bei 64 bricht die Schleife ab: 64."
+    },
+    {
+     "id": "prsc-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "n = 10\nschritte = 0\nwhile n > 0:\n    n -= 3\n    schritte += 1\nprint(schritte)",
+     "loesung": 4,
+     "erklaerung": "n: 10 → 7 → 4 → 1 → −2, also 4 Durchläufe."
+    },
+    {
+     "id": "prsc-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "for i in range(10):\n    if i == 4:\n        break\nprint(i)",
+     "loesung": 4,
+     "erklaerung": "break beendet die Schleife sofort bei i = 4."
+    },
+    {
+     "id": "prsc-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "summe = 0\nfor i in range(6):\n    if i % 2 == 0:\n        continue\n    summe += i\nprint(summe)",
+     "loesung": 9,
+     "erklaerung": "continue überspringt gerade Zahlen: 1 + 3 + 5 = 9."
+    },
+    {
+     "id": "prsc-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "anzahl = 0\nfor zeichen in \"Banane\":\n    if zeichen == \"a\":\n        anzahl += 1\nprint(anzahl)",
+     "loesung": 2,
+     "erklaerung": "Kleines „a“ kommt zweimal vor, das große „B“ zählt nicht: 2."
+    },
+    {
+     "id": "prsc-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = 0\nfor i in range(3):\n    for j in range(4):\n        z += 1\nprint(z)",
+     "loesung": 12,
+     "erklaerung": "Verschachtelte Schleifen: 3 · 4 = 12 Durchläufe."
+    },
+    {
+     "id": "prsc-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "x = 0\nfor i in range(1, 4):\n    for j in range(i):\n        x += 1\nprint(x)",
+     "loesung": 6,
+     "erklaerung": "Innen 1 + 2 + 3 Durchläufe = 6."
+    },
+    {
+     "id": "prsc-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus? (Zeilen getrennt durch |)",
+     "optionen": [
+      "5 | 3 | 1",
+      "5 | 4 | 3 | 2 | 1",
+      "5 | 3 | 1 | -1",
+      "1 | 3 | 5"
+     ],
+     "code": "for i in range(5, 0, -2):\n    print(i)",
+     "loesung": "5 | 3 | 1",
+     "erklaerung": "Rückwärts in Zweierschritten: 5 | 3 | 1."
+    },
+    {
+     "id": "prsc-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wann verwendet man eher eine while-Schleife?",
+     "optionen": [
+      "wenn vorher nicht feststeht, wie oft wiederholt wird",
+      "wenn man genau 10 Wiederholungen braucht",
+      "nie",
+      "nur bei Texten"
+     ],
+     "loesung": "wenn vorher nicht feststeht, wie oft wiederholt wird",
+     "erklaerung": "for eignet sich, wenn man über eine Folge läuft."
+    },
+    {
+     "id": "prsc-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Endlosschleife?",
+     "optionen": [
+      "eine Schleife, deren Abbruchbedingung nie erfüllt wird",
+      "eine sehr schnelle Schleife",
+      "eine Schleife mit break",
+      "eine for-Schleife über eine Liste"
+     ],
+     "loesung": "eine Schleife, deren Abbruchbedingung nie erfüllt wird",
+     "erklaerung": "Beispiel: while True ohne break."
+    },
+    {
+     "id": "prsc-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bewirkt break?",
+     "optionen": [
+      "Es verlässt die innerste Schleife sofort.",
+      "Es überspringt nur den aktuellen Durchlauf.",
+      "Es beendet das ganze Programm.",
+      "Es startet die Schleife neu."
+     ],
+     "loesung": "Es verlässt die innerste Schleife sofort.",
+     "erklaerung": "continue springt zum nächsten Durchlauf."
+    },
+    {
+     "id": "prsc-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein „Off-by-one“-Fehler?",
+     "optionen": [
+      "eine Schleife läuft einmal zu oft oder zu wenig, oft wegen < statt <=",
+      "ein Fehler im Betriebssystem",
+      "eine Division durch null",
+      "ein falscher Variablenname"
+     ],
+     "loesung": "eine Schleife läuft einmal zu oft oder zu wenig, oft wegen < statt <=",
+     "erklaerung": "Typisch bei Grenzen von range() oder Listenindizes."
+    },
+    {
+     "id": "prsc-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "range(1, 5) enthält die Zahl 5.",
+     "optionen": [
+      "Der Endwert gehört nicht dazu: 1, 2, 3, 4.",
+      "range enthält immer den Endwert.",
+      "range beginnt immer bei 5."
+     ],
+     "begruendung": "Der Endwert gehört nicht dazu: 1, 2, 3, 4.",
+     "loesung": false,
+     "erklaerung": "Halboffenes Intervall [1; 5)."
+    },
+    {
+     "id": "prsc-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Akkumulator in einer Schleife?",
+     "optionen": [
+      "eine Variable, in der Ergebnisse schrittweise gesammelt werden, z. B. eine Summe",
+      "ein Fehler",
+      "eine Liste von Schleifen",
+      "ein Batteriespeicher"
+     ],
+     "loesung": "eine Variable, in der Ergebnisse schrittweise gesammelt werden, z. B. eine Summe",
+     "erklaerung": "Vor der Schleife wird er mit 0 (Summe) oder 1 (Produkt) belegt."
+    },
+    {
+     "id": "prsc-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "zahlen = [3, 8, 2, 9, 4]\ngroesste = zahlen[0]\nfor z in zahlen:\n    if z > groesste:\n        groesste = z\nprint(groesste)",
+     "loesung": 9,
+     "erklaerung": "Das Maximum wird beim Durchlaufen aktualisiert: 9."
+    },
+    {
+     "id": "prsc-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "i = 0\nwhile True:\n    i += 1\n    if i * i > 30:\n        break\nprint(i)",
+     "loesung": 6,
+     "erklaerung": "while True läuft, bis break greift: 6 · 6 = 36 > 30, also 6."
+    }
+   ]
+  },
+  {
+   "id": "prg-funktionen",
+   "titel": "Funktionen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "prg-schleifen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prfu-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def doppelt(x):\n    return 2 * x\n\nprint(doppelt(7))",
+     "loesung": 14,
+     "erklaerung": "Die Funktion gibt 2 · 7 = 14 zurück."
+    },
+    {
+     "id": "prfu-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def f(a, b=10):\n    return a + b\n\nprint(f(5))",
+     "loesung": 15,
+     "erklaerung": "b hat den Standardwert 10: 5 + 10 = 15."
+    },
+    {
+     "id": "prfu-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def f(a, b=10):\n    return a + b\n\nprint(f(5, 1))",
+     "loesung": 6,
+     "erklaerung": "Der übergebene Wert ersetzt den Standardwert: 5 + 1 = 6."
+    },
+    {
+     "id": "prfu-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def f(x):\n    x = x + 1\n    return x\n\nzahl = 5\nf(zahl)\nprint(zahl)",
+     "loesung": 5,
+     "erklaerung": "Das Ergebnis von f wird nicht gespeichert, und zahl selbst bleibt 5."
+    },
+    {
+     "id": "prfu-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus? (Zeilen getrennt durch |)",
+     "optionen": [
+      "Hallo Mia | None",
+      "Hallo Mia",
+      "Hallo Mia | Hallo Mia",
+      "Mia"
+     ],
+     "code": "def gruss(name):\n    print(\"Hallo \" + name)\n\nergebnis = gruss(\"Mia\")\nprint(ergebnis)",
+     "loesung": "Hallo Mia | None",
+     "erklaerung": "Die Funktion druckt etwas, gibt aber nichts zurück, also None: Hallo Mia | None."
+    },
+    {
+     "id": "prfu-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def fak(n):\n    if n <= 1:\n        return 1\n    return n * fak(n - 1)\n\nprint(fak(5))",
+     "loesung": 120,
+     "erklaerung": "Rekursion: 5 · 4 · 3 · 2 · 1 = 120."
+    },
+    {
+     "id": "prfu-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(7))",
+     "loesung": 13,
+     "erklaerung": "Fibonacci: 0, 1, 1, 2, 3, 5, 8, 13 → fib(7) = 13."
+    },
+    {
+     "id": "prfu-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def max2(a, b):\n    if a > b:\n        return a\n    return b\n\nprint(max2(3, 8) + max2(9, 4))",
+     "loesung": 17,
+     "erklaerung": "8 + 9 = 17."
+    },
+    {
+     "id": "prfu-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "x = 1\n\ndef f():\n    x = 5\n    return x\n\nf()\nprint(x)",
+     "loesung": 1,
+     "erklaerung": "Das x in der Funktion ist lokal; das globale x bleibt 1."
+    },
+    {
+     "id": "prfu-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def summe(liste):\n    s = 0\n    for z in liste:\n        s += z\n    return s\n\nprint(summe([4, 7, 1]))",
+     "loesung": 12,
+     "erklaerung": "4 + 7 + 1 = 12."
+    },
+    {
+     "id": "prfu-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(4072))",
+     "loesung": 13,
+     "erklaerung": "Quersumme rekursiv: 4 + 0 + 7 + 2 = 13."
+    },
+    {
+     "id": "prfu-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def teile(a, b):\n    return a // b, a % b\n\nq, r = teile(23, 5)\nprint(q + r)",
+     "loesung": 7,
+     "erklaerung": "teile liefert zwei Werte: 4 und 3, Summe 7."
+    },
+    {
+     "id": "prfu-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dienen Funktionen?",
+     "optionen": [
+      "Code wiederverwenden, Programme gliedern und Wiederholungen vermeiden",
+      "Programme langsamer machen",
+      "Variablen löschen",
+      "Kommentare ersetzen"
+     ],
+     "loesung": "Code wiederverwenden, Programme gliedern und Wiederholungen vermeiden",
+     "erklaerung": "Prinzip DRY: Don’t Repeat Yourself."
+    },
+    {
+     "id": "prfu-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Parameter und Argument?",
+     "optionen": [
+      "Parameter stehen in der Definition, Argumente sind die beim Aufruf übergebenen Werte.",
+      "Es gibt keinen Unterschied.",
+      "Argumente stehen in der Definition.",
+      "Parameter sind immer Texte."
+     ],
+     "loesung": "Parameter stehen in der Definition, Argumente sind die beim Aufruf übergebenen Werte.",
+     "erklaerung": "def f(x): … x ist Parameter. f(3): 3 ist Argument."
+    },
+    {
+     "id": "prfu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen print und return?",
+     "optionen": [
+      "print zeigt etwas an; return gibt einen Wert an den Aufrufer zurück.",
+      "Beide tun dasselbe.",
+      "return zeigt etwas am Bildschirm an.",
+      "print beendet die Funktion."
+     ],
+     "loesung": "print zeigt etwas an; return gibt einen Wert an den Aufrufer zurück.",
+     "erklaerung": "Mit dem zurückgegebenen Wert kann man weiterrechnen."
+    },
+    {
+     "id": "prfu-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was braucht jede rekursive Funktion, damit sie endet?",
+     "optionen": [
+      "einen Basisfall (Abbruchbedingung)",
+      "eine while-Schleife",
+      "eine globale Variable",
+      "mindestens drei Parameter"
+     ],
+     "loesung": "einen Basisfall (Abbruchbedingung)",
+     "erklaerung": "Ohne Basisfall: RecursionError."
+    },
+    {
+     "id": "prfu-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Gültigkeitsbereich (Scope) einer lokalen Variable?",
+     "optionen": [
+      "nur die Funktion, in der sie definiert ist",
+      "das ganze Programm",
+      "alle Dateien",
+      "nur die erste Zeile"
+     ],
+     "loesung": "nur die Funktion, in der sie definiert ist",
+     "erklaerung": "Außerhalb ist sie nicht sichtbar."
+    },
+    {
+     "id": "prfu-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Funktion ohne return-Anweisung gibt in Python None zurück.",
+     "optionen": [
+      "None ist der Standard-Rückgabewert.",
+      "Sie gibt 0 zurück.",
+      "Sie löst einen Fehler aus."
+     ],
+     "begruendung": "None ist der Standard-Rückgabewert.",
+     "loesung": true,
+     "erklaerung": "Häufige Ursache für „None“ in Ausgaben."
+    },
+    {
+     "id": "prfu-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Signatur einer Funktion?",
+     "optionen": [
+      "Name und Parameter der Funktion",
+      "der Rückgabewert allein",
+      "der Kommentar",
+      "die Laufzeit"
+     ],
+     "loesung": "Name und Parameter der Funktion",
+     "erklaerung": "Beispiel: preis(netto, steuer=0.19)."
+    },
+    {
+     "id": "prfu-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def f(x):\n    return x + 1\n\ndef g(x):\n    return x * 3\n\nprint(f(g(2)))",
+     "loesung": 7,
+     "erklaerung": "Von innen nach außen: g(2) = 6, f(6) = 7."
+    }
+   ]
+  },
+  {
+   "id": "prg-listen",
+   "titel": "Listen und Indizes",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "prg-schleifen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prli-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[0])",
+     "loesung": 4,
+     "erklaerung": "Indizes beginnen bei 0: 4.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[2])",
+     "loesung": 15,
+     "erklaerung": "Index 2 ist das dritte Element: 15.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[-1])",
+     "loesung": 42,
+     "erklaerung": "Index −1 ist das letzte Element: 42.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(len(z))",
+     "loesung": 6,
+     "erklaerung": "Die Liste hat 6 Elemente.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[1] + z[-2])",
+     "loesung": 31,
+     "erklaerung": "8 + 23 = 31.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(sum(z) // len(z))",
+     "loesung": 18,
+     "erklaerung": "Summe 108 // 6 = 18.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(max(z) - min(z))",
+     "loesung": 38,
+     "erklaerung": "42 − 4 = 38.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z.index(16))",
+     "loesung": 3,
+     "erklaerung": "16 steht an Index 3.",
+     "tags": [
+      "index"
+     ]
+    },
+    {
+     "id": "prli-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[8, 15]",
+      "[8, 15, 16]",
+      "[4, 8]",
+      "[15, 16]"
+     ],
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[1:3])",
+     "loesung": "[8, 15]",
+     "erklaerung": "Slicing [1:3]: Index 1 und 2, ohne 3: [8, 15].",
+     "tags": [
+      "slice"
+     ]
+    },
+    {
+     "id": "prli-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[4, 8]",
+      "[4, 8, 15]",
+      "[8, 15]",
+      "[4]"
+     ],
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[:2])",
+     "loesung": "[4, 8]",
+     "erklaerung": "Die ersten zwei Elemente: [4, 8].",
+     "tags": [
+      "slice"
+     ]
+    },
+    {
+     "id": "prli-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[4, 15, 23]",
+      "[8, 16, 42]",
+      "[4, 8]",
+      "[42, 16, 8]"
+     ],
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[::2])",
+     "loesung": "[4, 15, 23]",
+     "erklaerung": "Jedes zweite Element ab Index 0: [4, 15, 23].",
+     "tags": [
+      "slice"
+     ]
+    },
+    {
+     "id": "prli-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[42, 23]",
+      "[4, 8]",
+      "[23, 42]",
+      "[42]"
+     ],
+     "code": "z = [4, 8, 15, 16, 23, 42]\nprint(z[::-1][:2])",
+     "loesung": "[42, 23]",
+     "erklaerung": "Umgekehrt, dann die ersten zwei: [42, 23].",
+     "tags": [
+      "slice"
+     ]
+    },
+    {
+     "id": "prli-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = [1, 2]\na.append(3)\na.append([4])\nprint(len(a))",
+     "loesung": 4,
+     "erklaerung": "append fügt genau ein Element an – auch eine Liste zählt als eins: 4."
+    },
+    {
+     "id": "prli-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a))",
+     "loesung": 4,
+     "erklaerung": "b = a kopiert die Liste nicht; beide Namen zeigen auf dieselbe Liste: 4."
+    },
+    {
+     "id": "prli-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = [1, 2, 3]\nb = a.copy()\nb.append(4)\nprint(len(a))",
+     "loesung": 3,
+     "erklaerung": "copy() erzeugt eine neue Liste; a bleibt bei 3 Elementen."
+    },
+    {
+     "id": "prli-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[1, 2, 3]",
+      "[3, 1, 2]",
+      "[3, 2, 1]",
+      "None"
+     ],
+     "code": "a = [3, 1, 2]\na.sort()\nprint(a)",
+     "loesung": "[1, 2, 3]",
+     "erklaerung": "sort() sortiert die Liste aufsteigend: [1, 2, 3]."
+    },
+    {
+     "id": "prli-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "None",
+      "[1, 2, 3]",
+      "[3, 1, 2]",
+      "Fehler"
+     ],
+     "code": "a = [3, 1, 2]\nb = a.sort()\nprint(b)",
+     "loesung": "None",
+     "erklaerung": "sort() verändert die Liste und gibt None zurück: None."
+    },
+    {
+     "id": "prli-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[1, 4, 9, 16]",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9]",
+      "[2, 4, 6, 8]"
+     ],
+     "code": "quadrate = [x * x for x in range(1, 5)]\nprint(quadrate)",
+     "loesung": "[1, 4, 9, 16]",
+     "erklaerung": "List Comprehension: Quadrate von 1 bis 4: [1, 4, 9, 16]."
+    },
+    {
+     "id": "prli-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "[0, 3, 6, 9]",
+      "[3, 6, 9]",
+      "[0, 3, 6, 9, 12]",
+      "[1, 4, 7]"
+     ],
+     "code": "g = [x for x in range(10) if x % 3 == 0]\nprint(g)",
+     "loesung": "[0, 3, 6, 9]",
+     "erklaerung": "Nur Vielfache von 3 zwischen 0 und 9: [0, 3, 6, 9]."
+    },
+    {
+     "id": "prli-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert bei z[6], wenn z genau 6 Elemente hat?",
+     "optionen": [
+      "IndexError, denn der größte Index ist 5",
+      "Es kommt das letzte Element.",
+      "Es kommt None.",
+      "Es kommt das erste Element."
+     ],
+     "loesung": "IndexError, denn der größte Index ist 5",
+     "erklaerung": "Gültige Indizes: 0 bis len(z) − 1."
+    },
+    {
+     "id": "prli-021",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welchen Index hat das erste Element einer Liste in Python?",
+     "optionen": [
+      "0",
+      "1",
+      "−1",
+      "das hängt von der Liste ab"
+     ],
+     "loesung": "0",
+     "erklaerung": "Nullbasierte Indizierung wie in C und Java."
+    }
+   ]
+  },
+  {
+   "id": "prg-strings",
+   "titel": "Zeichenketten (Strings)",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "prg-listen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prst-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "I",
+      "n",
+      "Informatik",
+      "k"
+     ],
+     "code": "s = \"Informatik\"\nprint(s[0])",
+     "loesung": "I",
+     "erklaerung": "Erstes Zeichen: I.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "k",
+      "I",
+      "i",
+      "Informati"
+     ],
+     "code": "s = \"Informatik\"\nprint(s[-1])",
+     "loesung": "k",
+     "erklaerung": "Letztes Zeichen: k.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "for",
+      "nfo",
+      "form"
+     ],
+     "code": "s = \"Informatik\"\nprint(s[2:5])",
+     "loesung": "for",
+     "erklaerung": "Index 2 bis 4: for.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "INFORMATIK",
+      "informatik",
+      "Informatik",
+      "INFO"
+     ],
+     "code": "s = \"Informatik\"\nprint(s.upper())",
+     "loesung": "INFORMATIK",
+     "erklaerung": "upper() macht alles groß: INFORMATIK.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "code": "s = \"Informatik\"\nprint(s.lower().count(\"i\"))",
+     "loesung": "2",
+     "erklaerung": "Klein geschrieben gibt es 2 × „i“: 2.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "Informat!k",
+      "!nformat!k",
+      "Informatik",
+      "!nformatik"
+     ],
+     "code": "s = \"Informatik\"\nprint(s.replace(\"i\", \"!\"))",
+     "loesung": "Informat!k",
+     "erklaerung": "replace ersetzt nur das kleine „i“: Informat!k.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "kitamrofnI",
+      "Informatik",
+      "kitam",
+      "kitamrof"
+     ],
+     "code": "s = \"Informatik\"\nprint(s[::-1])",
+     "loesung": "kitamrofnI",
+     "erklaerung": "Rückwärts: kitamrofnI.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "Info",
+      "Fehler"
+     ],
+     "code": "s = \"Informatik\"\nprint(s.startswith(\"Info\"))",
+     "loesung": "True",
+     "erklaerung": "Der Text beginnt mit „Info“: True.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "5",
+      "mat"
+     ],
+     "code": "s = \"Informatik\"\nprint(\"mat\" in s)",
+     "loesung": "True",
+     "erklaerung": "„mat“ steckt in „Informatik“: True.",
+     "tags": [
+      "string"
+     ]
+    },
+    {
+     "id": "prst-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "s = \"Informatik\"\nprint(len(s))",
+     "loesung": 10,
+     "erklaerung": "„Informatik“ hat 10 Zeichen."
+    },
+    {
+     "id": "prst-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "s = \"Informatik\"\nprint(s.find(\"o\"))",
+     "loesung": 3,
+     "erklaerung": "„o“ steht an Index 3 (Zählung ab 0)."
+    },
+    {
+     "id": "prst-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "Ada ist 36 Jahre alt.",
+      "{name} ist {alter} Jahre alt.",
+      "Ada ist alter Jahre alt.",
+      "Fehler"
+     ],
+     "code": "name = \"Ada\"\nalter = 36\nprint(f\"{name} ist {alter} Jahre alt.\")",
+     "loesung": "Ada ist 36 Jahre alt.",
+     "erklaerung": "f-Strings setzen Werte in geschweiften Klammern ein: Ada ist 36 Jahre alt.."
+    },
+    {
+     "id": "prst-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "teile = \"rot,grün,blau\".split(\",\")\nprint(len(teile))",
+     "loesung": 3,
+     "erklaerung": "split(\",\") teilt an den Kommas in 3 Teile."
+    },
+    {
+     "id": "prst-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "a-b-c",
+      "abc",
+      "a b c",
+      "-a-b-c-"
+     ],
+     "code": "print(\"-\".join([\"a\", \"b\", \"c\"]))",
+     "loesung": "a-b-c",
+     "erklaerung": "join verbindet die Teile mit dem Trennzeichen: a-b-c."
+    },
+    {
+     "id": "prst-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "print(len(\"  Hallo  \".strip()))",
+     "loesung": 5,
+     "erklaerung": "strip() entfernt die Leerzeichen am Rand, übrig bleibt „Hallo“ mit 5 Zeichen."
+    },
+    {
+     "id": "prst-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "anna",
+      "Fehler"
+     ],
+     "code": "w = \"Anna\"\nprint(w.lower() == w.lower()[::-1])",
+     "loesung": "True",
+     "erklaerung": "Klein geschrieben ist „anna“ rückwärts gleich – ein Palindrom: True."
+    },
+    {
+     "id": "prst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Strings sind unveränderlich (immutable)“?",
+     "optionen": [
+      "Ein String kann nach dem Erzeugen nicht verändert werden; Methoden liefern neue Strings.",
+      "Strings können nie gelöscht werden.",
+      "Strings dürfen nur Großbuchstaben enthalten.",
+      "Strings sind immer leer."
+     ],
+     "loesung": "Ein String kann nach dem Erzeugen nicht verändert werden; Methoden liefern neue Strings.",
+     "erklaerung": "s[0] = \"X\" ergibt einen TypeError."
+    },
+    {
+     "id": "prst-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie liest man in Python eine Eingabe als ganze Zahl ein?",
+     "optionen": [
+      "int(input(\"Zahl: \"))",
+      "input(int(\"Zahl: \"))",
+      "input(\"Zahl: \") + 0",
+      "number(input())"
+     ],
+     "loesung": "int(input(\"Zahl: \"))",
+     "erklaerung": "input() liefert immer einen String."
+    },
+    {
+     "id": "prst-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "\"5\" + 5 ergibt in Python 10.",
+     "optionen": [
+      "Text und Zahl lassen sich so nicht addieren: TypeError.",
+      "Python wandelt automatisch um.",
+      "Das Ergebnis ist \"55\"."
+     ],
+     "begruendung": "Text und Zahl lassen sich so nicht addieren: TypeError.",
+     "loesung": false,
+     "erklaerung": "Erst umwandeln: int(\"5\") + 5."
+    },
+    {
+     "id": "prst-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "nemuL",
+      "Lumen",
+      "LUMEN"
+     ],
+     "code": "wort = \"Lumen\"\nergebnis = \"\"\nfor b in wort:\n    ergebnis = b + ergebnis\nprint(ergebnis)",
+     "loesung": "nemuL",
+     "erklaerung": "Jeder Buchstabe wird vorne angehängt, das kehrt das Wort um: nemuL."
+    }
+   ]
+  },
+  {
+   "id": "prg-datenstrukturen",
+   "titel": "Dictionaries, Mengen, Tupel, Stapel und Schlangen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "prg-listen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prds-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "toleranz": 0.001,
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\nprint(preise[\"Brot\"])",
+     "loesung": 2.2,
+     "erklaerung": "Zugriff über den Schlüssel: 2.2."
+    },
+    {
+     "id": "prds-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\nprint(len(preise))",
+     "loesung": 3,
+     "erklaerung": "Das Dictionary hat 3 Schlüssel-Wert-Paare."
+    },
+    {
+     "id": "prds-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\npreise[\"Käse\"] = 3.0\npreise[\"Apfel\"] = 0.6\nprint(len(preise))",
+     "loesung": 4,
+     "erklaerung": "Käse kommt neu dazu, Apfel wird nur überschrieben: 4 Einträge."
+    },
+    {
+     "id": "prds-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\nprint(preise.get(\"Butter\", 0))",
+     "loesung": 0,
+     "erklaerung": "get liefert den Ersatzwert, wenn der Schlüssel fehlt: 0."
+    },
+    {
+     "id": "prds-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "True",
+      "False",
+      "1.1",
+      "Milch"
+     ],
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\nprint(\"Milch\" in preise)",
+     "loesung": "True",
+     "erklaerung": "in prüft bei Dictionaries die Schlüssel: True."
+    },
+    {
+     "id": "prds-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "toleranz": 0.001,
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\nsumme = 0\nfor ware in preise:\n    summe += preise[ware]\nprint(round(summe, 2))",
+     "loesung": 3.8,
+     "erklaerung": "Die Schleife läuft über die Schlüssel: 0,5 + 2,2 + 1,1 = 3.8."
+    },
+    {
+     "id": "prds-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "woerter = [\"ja\", \"nein\", \"ja\", \"ja\"]\nh = {}\nfor w in woerter:\n    h[w] = h.get(w, 0) + 1\nprint(h[\"ja\"])",
+     "loesung": 3,
+     "erklaerung": "Häufigkeiten zählen mit einem Dictionary: „ja“ kommt 3-mal vor."
+    },
+    {
+     "id": "prds-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "m = {3, 1, 3, 2, 1}\nprint(len(m))",
+     "loesung": 3,
+     "erklaerung": "Mengen enthalten jedes Element nur einmal: 3."
+    },
+    {
+     "id": "prds-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(len(a & b))",
+     "loesung": 2,
+     "erklaerung": "& ist die Schnittmenge {2, 3}: 2 Elemente."
+    },
+    {
+     "id": "prds-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(len(a | b))",
+     "loesung": 4,
+     "erklaerung": "| ist die Vereinigung {1, 2, 3, 4}: 4 Elemente."
+    },
+    {
+     "id": "prds-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "stapel = []\nstapel.append(1)\nstapel.append(2)\nstapel.append(3)\nstapel.pop()\nprint(stapel.pop())",
+     "loesung": 2,
+     "erklaerung": "Stapel (LIFO): pop nimmt das zuletzt Hinzugefügte. Zuerst 3, dann 2."
+    },
+    {
+     "id": "prds-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "A",
+      "C",
+      "B",
+      "A | B | C"
+     ],
+     "code": "from collections import deque\nschlange = deque()\nschlange.append(\"A\")\nschlange.append(\"B\")\nschlange.append(\"C\")\nprint(schlange.popleft())",
+     "loesung": "A",
+     "erklaerung": "Schlange (FIFO): wer zuerst kommt, ist zuerst dran: A."
+    },
+    {
+     "id": "prds-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "punkt = (3, 4)\nx, y = punkt\nprint(x * y)",
+     "loesung": 12,
+     "erklaerung": "Ein Tupel wird entpackt: 3 · 4 = 12."
+    },
+    {
+     "id": "prds-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Datenstrukturen zu.",
+     "loesung": [
+      [
+       "Liste",
+       "geordnet, veränderbar, Zugriff über Index"
+      ],
+      [
+       "Tupel",
+       "geordnet, unveränderlich"
+      ],
+      [
+       "Dictionary",
+       "Zugriff über Schlüssel"
+      ],
+      [
+       "Menge (set)",
+       "ungeordnet, keine Duplikate"
+      ]
+     ],
+     "erklaerung": "Die Wahl hängt davon ab, wie man auf die Daten zugreift."
+    },
+    {
+     "id": "prds-015",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Prinzipien zu.",
+     "loesung": [
+      [
+       "Stapel (Stack)",
+       "LIFO: Last In, First Out"
+      ],
+      [
+       "Schlange (Queue)",
+       "FIFO: First In, First Out"
+      ],
+      [
+       "Prioritätswarteschlange",
+       "das Element mit der höchsten Priorität zuerst"
+      ]
+     ],
+     "erklaerung": "Beispiele: Rückgängig-Funktion (Stack), Druckerwarteschlange (Queue)."
+    },
+    {
+     "id": "prds-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Datenstruktur passt am besten für ein Telefonbuch (Name → Nummer)?",
+     "optionen": [
+      "Dictionary",
+      "Liste",
+      "Menge",
+      "Tupel"
+     ],
+     "loesung": "Dictionary",
+     "erklaerung": "Schneller Zugriff über den Namen als Schlüssel."
+    },
+    {
+     "id": "prds-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist die Suche „x in menge“ meist schneller als „x in liste“?",
+     "optionen": [
+      "Mengen nutzen Hashing und finden Elemente im Schnitt in konstanter Zeit; Listen werden linear durchsucht.",
+      "Mengen sind immer kleiner.",
+      "Listen sind sortiert.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Mengen nutzen Hashing und finden Elemente im Schnitt in konstanter Zeit; Listen werden linear durchsucht.",
+     "erklaerung": "Gleiches gilt für Schlüssel in Dictionaries."
+    },
+    {
+     "id": "prds-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert bei preise[\"Butter\"], wenn „Butter“ kein Schlüssel ist?",
+     "optionen": [
+      "KeyError",
+      "Es kommt 0.",
+      "Es kommt None.",
+      "Ein neuer Eintrag wird angelegt."
+     ],
+     "loesung": "KeyError",
+     "erklaerung": "Sicherer: preise.get(\"Butter\")."
+    },
+    {
+     "id": "prds-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Tupel können nach dem Erzeugen verändert werden.",
+     "optionen": [
+      "Tupel sind unveränderlich (immutable).",
+      "Tupel sind veränderbare Listen.",
+      "Tupel sind Mengen."
+     ],
+     "begruendung": "Tupel sind unveränderlich (immutable).",
+     "loesung": false,
+     "erklaerung": "Darum können sie als Dictionary-Schlüssel dienen."
+    },
+    {
+     "id": "prds-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "Apfel",
+      "Milch",
+      "Brot",
+      "0.5"
+     ],
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.2, \"Milch\": 1.1}\nprint(sorted(preise)[0])",
+     "loesung": "Apfel",
+     "erklaerung": "sorted über ein Dictionary sortiert die Schlüssel alphabetisch: Apfel."
+    }
+   ]
+  },
+  {
+   "id": "prg-algorithmen",
+   "titel": "Algorithmen: Suchen, Sortieren, Laufzeit",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "prg-funktionen",
+    "prg-listen"
+   ],
+   "aufgaben": [
+    {
+     "id": "pral-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def lineare_suche(liste, ziel):\n    schritte = 0\n    for i in range(len(liste)):\n        schritte += 1\n        if liste[i] == ziel:\n            return schritte\n    return schritte\n\nprint(lineare_suche([7, 3, 9, 4, 1, 8], 9))",
+     "loesung": 3,
+     "erklaerung": "Die lineare Suche vergleicht von vorn. Für 9 braucht sie 3 Vergleiche.",
+     "tags": [
+      "linear"
+     ]
+    },
+    {
+     "id": "pral-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def lineare_suche(liste, ziel):\n    schritte = 0\n    for i in range(len(liste)):\n        schritte += 1\n        if liste[i] == ziel:\n            return schritte\n    return schritte\n\nprint(lineare_suche([7, 3, 9, 4, 1, 8], 1))",
+     "loesung": 5,
+     "erklaerung": "Die lineare Suche vergleicht von vorn. Für 1 braucht sie 5 Vergleiche.",
+     "tags": [
+      "linear"
+     ]
+    },
+    {
+     "id": "pral-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def lineare_suche(liste, ziel):\n    schritte = 0\n    for i in range(len(liste)):\n        schritte += 1\n        if liste[i] == ziel:\n            return schritte\n    return schritte\n\nprint(lineare_suche([7, 3, 9, 4, 1, 8], 5))",
+     "loesung": 6,
+     "erklaerung": "Die lineare Suche vergleicht von vorn. Für 5 braucht sie 6 Vergleiche.",
+     "tags": [
+      "linear"
+     ]
+    },
+    {
+     "id": "pral-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def binaere_suche(liste, ziel):\n    links, rechts = 0, len(liste) - 1\n    schritte = 0\n    while links <= rechts:\n        mitte = (links + rechts) // 2\n        schritte += 1\n        if liste[mitte] == ziel:\n            return schritte\n        if liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return schritte\n\nprint(binaere_suche([2, 5, 8, 12, 16, 23, 38, 56, 72, 91], 16))",
+     "loesung": 1,
+     "erklaerung": "Die binäre Suche halbiert den Suchbereich in jedem Schritt. Für 16 braucht sie 1 Vergleiche.",
+     "tags": [
+      "binaer"
+     ]
+    },
+    {
+     "id": "pral-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def binaere_suche(liste, ziel):\n    links, rechts = 0, len(liste) - 1\n    schritte = 0\n    while links <= rechts:\n        mitte = (links + rechts) // 2\n        schritte += 1\n        if liste[mitte] == ziel:\n            return schritte\n        if liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return schritte\n\nprint(binaere_suche([2, 5, 8, 12, 16, 23, 38, 56, 72, 91], 23))",
+     "loesung": 3,
+     "erklaerung": "Die binäre Suche halbiert den Suchbereich in jedem Schritt. Für 23 braucht sie 3 Vergleiche.",
+     "tags": [
+      "binaer"
+     ]
+    },
+    {
+     "id": "pral-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "def binaere_suche(liste, ziel):\n    links, rechts = 0, len(liste) - 1\n    schritte = 0\n    while links <= rechts:\n        mitte = (links + rechts) // 2\n        schritte += 1\n        if liste[mitte] == ziel:\n            return schritte\n        if liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return schritte\n\nprint(binaere_suche([2, 5, 8, 12, 16, 23, 38, 56, 72, 91], 91))",
+     "loesung": 4,
+     "erklaerung": "Die binäre Suche halbiert den Suchbereich in jedem Schritt. Für 91 braucht sie 4 Vergleiche.",
+     "tags": [
+      "binaer"
+     ]
+    },
+    {
+     "id": "pral-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = [3, 1, 2]\ntausche = 0\nfor i in range(len(a)):\n    for j in range(len(a) - 1 - i):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\n            tausche += 1\nprint(tausche)",
+     "loesung": 2,
+     "erklaerung": "Bubblesort vertauscht benachbarte Elemente in falscher Reihenfolge. Anzahl der Tauschvorgänge für [3, 1, 2]: 2.",
+     "tags": [
+      "bubble"
+     ]
+    },
+    {
+     "id": "pral-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = [4, 3, 2, 1]\ntausche = 0\nfor i in range(len(a)):\n    for j in range(len(a) - 1 - i):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\n            tausche += 1\nprint(tausche)",
+     "loesung": 6,
+     "erklaerung": "Bubblesort vertauscht benachbarte Elemente in falscher Reihenfolge. Anzahl der Tauschvorgänge für [4, 3, 2, 1]: 6.",
+     "tags": [
+      "bubble"
+     ]
+    },
+    {
+     "id": "pral-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "a = [1, 2, 3, 4]\ntausche = 0\nfor i in range(len(a)):\n    for j in range(len(a) - 1 - i):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\n            tausche += 1\nprint(tausche)",
+     "loesung": 0,
+     "erklaerung": "Bubblesort vertauscht benachbarte Elemente in falscher Reihenfolge. Anzahl der Tauschvorgänge für [1, 2, 3, 4]: 0.",
+     "tags": [
+      "bubble"
+     ]
+    },
+    {
+     "id": "pral-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Voraussetzung hat die binäre Suche?",
+     "optionen": [
+      "Die Liste muss sortiert sein.",
+      "Die Liste muss kurz sein.",
+      "Die Liste darf nur Texte enthalten.",
+      "Keine."
+     ],
+     "loesung": "Die Liste muss sortiert sein.",
+     "erklaerung": "Sonst weiß man nicht, in welcher Hälfte man weitersuchen muss."
+    },
+    {
+     "id": "pral-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Laufzeiten (O-Notation) zu.",
+     "loesung": [
+      [
+       "lineare Suche",
+       "O(n)"
+      ],
+      [
+       "binäre Suche",
+       "O(log n)"
+      ],
+      [
+       "Bubblesort",
+       "O(n²)"
+      ],
+      [
+       "Zugriff auf Listenindex",
+       "O(1)"
+      ]
+     ],
+     "erklaerung": "O beschreibt, wie der Aufwand mit der Eingabegröße n wächst."
+    },
+    {
+     "id": "pral-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Vergleiche braucht eine binäre Suche in einer sortierten Liste mit 1024 Elementen höchstens (etwa log₂ n + 1)?",
+     "loesung": 11,
+     "erklaerung": "log₂ 1024 = 10, plus der letzte Vergleich: 11."
+    },
+    {
+     "id": "pral-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Vergleiche braucht eine lineare Suche in einer Liste mit 1000 Elementen im schlechtesten Fall?",
+     "loesung": 1000,
+     "erklaerung": "Im schlechtesten Fall steht das Ziel am Ende oder fehlt ganz."
+    },
+    {
+     "id": "pral-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Algorithmus?",
+     "optionen": [
+      "eine eindeutige, endliche Folge von Schritten zur Lösung eines Problems",
+      "ein Computerprogramm in Python",
+      "eine Datenbank",
+      "ein Fehler"
+     ],
+     "loesung": "eine eindeutige, endliche Folge von Schritten zur Lösung eines Problems",
+     "erklaerung": "Algorithmen kann man auch in Alltagssprache oder Pseudocode aufschreiben."
+    },
+    {
+     "id": "pral-015",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Schritte, um ein Programmierproblem zu lösen.",
+     "loesung": [
+      "Problem verstehen und Beispiele notieren",
+      "Algorithmus in Schritten planen",
+      "Code schreiben",
+      "mit Testfällen prüfen"
+     ],
+     "erklaerung": "Erst denken, dann tippen."
+    },
+    {
+     "id": "pral-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet O(n²) für die Laufzeit, wenn n verdoppelt wird?",
+     "optionen": [
+      "Die Laufzeit wird etwa vervierfacht.",
+      "Sie verdoppelt sich.",
+      "Sie bleibt gleich.",
+      "Sie halbiert sich."
+     ],
+     "loesung": "Die Laufzeit wird etwa vervierfacht.",
+     "erklaerung": "(2n)² = 4n²."
+    },
+    {
+     "id": "pral-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Pseudocode?",
+     "optionen": [
+      "eine sprachunabhängige, informelle Beschreibung eines Algorithmus",
+      "fehlerhafter Code",
+      "Maschinencode",
+      "ein Passwort"
+     ],
+     "loesung": "eine sprachunabhängige, informelle Beschreibung eines Algorithmus",
+     "erklaerung": "Hilft beim Planen vor dem Programmieren."
+    },
+    {
+     "id": "pral-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welches Sortierverfahren hat im Mittel die Laufzeit O(n log n)?",
+     "optionen": [
+      "Mergesort",
+      "Bubblesort",
+      "Selectionsort",
+      "Insertionsort"
+     ],
+     "loesung": "Mergesort",
+     "erklaerung": "Die anderen haben im Mittel O(n²)."
+    },
+    {
+     "id": "pral-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was macht Selectionsort?",
+     "optionen": [
+      "Es sucht wiederholt das kleinste Element und setzt es an die nächste Position.",
+      "Es vertauscht nur Nachbarn.",
+      "Es teilt die Liste in Hälften und mischt sie.",
+      "Es sortiert zufällig."
+     ],
+     "loesung": "Es sucht wiederholt das kleinste Element und setzt es an die nächste Position.",
+     "erklaerung": "Laufzeit O(n²)."
+    },
+    {
+     "id": "pral-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Testfall?",
+     "optionen": [
+      "eine Eingabe mit dem erwarteten Ergebnis, um ein Programm zu prüfen",
+      "ein Fehler im Programm",
+      "ein Kommentar",
+      "eine Schleife"
+     ],
+     "loesung": "eine Eingabe mit dem erwarteten Ergebnis, um ein Programm zu prüfen",
+     "erklaerung": "Wichtig: auch Randfälle wie leere Listen testen."
+    }
+   ]
+  },
+  {
+   "id": "prg-fehler",
+   "titel": "Fehler finden und behandeln",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "prg-funktionen"
+   ],
+   "aufgaben": [
+    {
+     "id": "prfe-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "ZeroDivisionError",
+      "SyntaxError",
+      "NameError",
+      "TypeError"
+     ],
+     "code": "print(10 / 0)",
+     "loesung": "ZeroDivisionError",
+     "erklaerung": "Division durch null ist nicht erlaubt.",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "IndexError",
+      "SyntaxError",
+      "NameError",
+      "TypeError"
+     ],
+     "code": "zahlen = [1, 2, 3]\nprint(zahlen[3])",
+     "loesung": "IndexError",
+     "erklaerung": "Die Liste hat nur die Indizes 0 bis 2.",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "NameError",
+      "SyntaxError",
+      "TypeError",
+      "IndexError"
+     ],
+     "code": "print(ergebniss)",
+     "loesung": "NameError",
+     "erklaerung": "Die Variable wurde nie definiert (Tippfehler?).",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "TypeError",
+      "SyntaxError",
+      "NameError",
+      "IndexError"
+     ],
+     "code": "print(\"Alter: \" + 16)",
+     "loesung": "TypeError",
+     "erklaerung": "Text und Zahl können nicht mit + verbunden werden.",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "ValueError",
+      "SyntaxError",
+      "NameError",
+      "TypeError"
+     ],
+     "code": "print(int(\"zwölf\"))",
+     "loesung": "ValueError",
+     "erklaerung": "Der Text lässt sich nicht in eine Zahl umwandeln.",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "KeyError",
+      "SyntaxError",
+      "NameError",
+      "TypeError"
+     ],
+     "code": "d = {\"a\": 1}\nprint(d[\"b\"])",
+     "loesung": "KeyError",
+     "erklaerung": "Den Schlüssel „b“ gibt es nicht.",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehler tritt auf?",
+     "optionen": [
+      "SyntaxError",
+      "NameError",
+      "TypeError",
+      "IndexError"
+     ],
+     "code": "exec(\"if True print(1)\")",
+     "loesung": "SyntaxError",
+     "erklaerung": "Nach der Bedingung fehlt der Doppelpunkt.",
+     "tags": [
+      "fehlerart"
+     ]
+    },
+    {
+     "id": "prfe-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "code": "try:\n    x = 10 / 0\nexcept ZeroDivisionError:\n    x = -1\nprint(x)",
+     "loesung": -1,
+     "erklaerung": "Der Fehler wird abgefangen, x bekommt den Ersatzwert -1."
+    },
+    {
+     "id": "prfe-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus? (Zeilen getrennt durch |)",
+     "optionen": [
+      "A | C | D",
+      "A | B | C | D",
+      "A | D",
+      "C | D"
+     ],
+     "code": "try:\n    print(\"A\")\n    int(\"x\")\n    print(\"B\")\nexcept ValueError:\n    print(\"C\")\nfinally:\n    print(\"D\")",
+     "loesung": "A | C | D",
+     "erklaerung": "Nach dem Fehler wird der Rest des try-Blocks übersprungen; finally läuft immer: A | C | D."
+    },
+    {
+     "id": "prfe-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "negativ",
+      "ok",
+      "-5",
+      "ValueError"
+     ],
+     "code": "def pruefe(alter):\n    if alter < 0:\n        raise ValueError(\"negativ\")\n    return alter\n\ntry:\n    pruefe(-5)\n    print(\"ok\")\nexcept ValueError as e:\n    print(e)",
+     "loesung": "negativ",
+     "erklaerung": "raise löst einen eigenen Fehler aus; except gibt die Meldung aus: negativ."
+    },
+    {
+     "id": "prfe-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Fehlerarten zu.",
+     "loesung": [
+      [
+       "Syntaxfehler",
+       "Code verstößt gegen die Regeln der Sprache"
+      ],
+      [
+       "Laufzeitfehler",
+       "Programm bricht beim Ausführen ab"
+      ],
+      [
+       "logischer Fehler",
+       "Programm läuft, liefert aber ein falsches Ergebnis"
+      ]
+     ],
+     "erklaerung": "Logische Fehler sind am schwersten zu finden."
+    },
+    {
+     "id": "prfe-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Debugging?",
+     "optionen": [
+      "das systematische Finden und Beheben von Fehlern in Programmen",
+      "das Schreiben von Kommentaren",
+      "das Löschen von Dateien",
+      "das Kaufen neuer Hardware"
+     ],
+     "loesung": "das systematische Finden und Beheben von Fehlern in Programmen",
+     "erklaerung": "Werkzeuge: Ausgaben mit print, Debugger mit Haltepunkten."
+    },
+    {
+     "id": "prfe-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Haltepunkt (Breakpoint)?",
+     "optionen": [
+      "eine Stelle, an der der Debugger das Programm anhält, damit man Variablen ansehen kann",
+      "das Ende des Programms",
+      "ein Syntaxfehler",
+      "eine Endlosschleife"
+     ],
+     "loesung": "eine Stelle, an der der Debugger das Programm anhält, damit man Variablen ansehen kann",
+     "erklaerung": "Danach geht man Schritt für Schritt weiter."
+    },
+    {
+     "id": "prfe-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist „Rubber Duck Debugging“?",
+     "optionen": [
+      "Man erklärt den Code Zeile für Zeile laut – oft fällt dabei der Fehler auf.",
+      "Man löscht den Code und beginnt neu.",
+      "Man lässt eine Ente programmieren.",
+      "Man testet nur am Wochenende."
+     ],
+     "loesung": "Man erklärt den Code Zeile für Zeile laut – oft fällt dabei der Fehler auf.",
+     "erklaerung": "Beim Erklären merkt man, wo die eigene Annahme nicht stimmt."
+    },
+    {
+     "id": "prfe-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sollte man als Erstes tun, wenn ein Programm eine Fehlermeldung (Traceback) ausgibt?",
+     "optionen": [
+      "die letzte Zeile mit Fehlerart und Zeilennummer lesen",
+      "den Computer neu starten",
+      "den ganzen Code löschen",
+      "die Meldung ignorieren"
+     ],
+     "loesung": "die letzte Zeile mit Fehlerart und Zeilennummer lesen",
+     "erklaerung": "Die Zeilennummer zeigt, wo der Fehler auftrat."
+    },
+    {
+     "id": "prfe-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Programm soll den Durchschnitt berechnen, liefert aber zu große Werte. Welcher Fehler ist das?",
+     "optionen": [
+      "ein logischer Fehler",
+      "ein Syntaxfehler",
+      "ein IndexError",
+      "ein Hardwarefehler"
+     ],
+     "loesung": "ein logischer Fehler",
+     "erklaerung": "Das Programm läuft, rechnet aber falsch – z. B. falsch geteilt."
+    },
+    {
+     "id": "prfe-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Mit try/except sollte man möglichst alle Fehler still verschlucken.",
+     "optionen": [
+      "Man fängt gezielt erwartbare Fehler ab und behandelt sie sinnvoll.",
+      "Alle Fehler zu verstecken ist gute Praxis.",
+      "try/except ist verboten."
+     ],
+     "begruendung": "Man fängt gezielt erwartbare Fehler ab und behandelt sie sinnvoll.",
+     "loesung": false,
+     "erklaerung": "Ein leeres except: versteckt echte Probleme."
+    },
+    {
+     "id": "prfe-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Unit-Test?",
+     "optionen": [
+      "ein automatischer Test, der eine kleine Einheit (z. B. eine Funktion) prüft",
+      "ein Test der ganzen Firma",
+      "ein Test mit Nutzern",
+      "ein Hardwaretest"
+     ],
+     "loesung": "ein automatischer Test, der eine kleine Einheit (z. B. eine Funktion) prüft",
+     "erklaerung": "In Python z. B. mit assert, unittest oder pytest."
+    },
+    {
+     "id": "prfe-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gibt das Programm aus?",
+     "optionen": [
+      "alle Tests bestanden",
+      "AssertionError",
+      "None",
+      "9 | 4"
+     ],
+     "code": "def quadrat(x):\n    return x * x\n\nassert quadrat(3) == 9\nassert quadrat(-2) == 4\nprint(\"alle Tests bestanden\")",
+     "loesung": "alle Tests bestanden",
+     "erklaerung": "Beide assert-Bedingungen sind wahr, also läuft das Programm weiter: alle Tests bestanden."
+    },
+    {
+     "id": "prfe-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein „Traceback“ in Python?",
+     "optionen": [
+      "die Fehlermeldung mit der Aufrufkette bis zur Stelle, an der der Fehler auftrat",
+      "ein Rückgängig-Knopf",
+      "eine Schleife",
+      "ein Kommentar"
+     ],
+     "loesung": "die Fehlermeldung mit der Aufrufkette bis zur Stelle, an der der Fehler auftrat",
+     "erklaerung": "Von unten nach oben lesen hilft."
+    }
+   ]
+  }
+ ]
+}

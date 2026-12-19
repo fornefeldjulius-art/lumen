@@ -1,7 +1,7 @@
 // Gehirn-Karte: Punkte und feine Linien auf Dunkelblau, leichte Kräfte-Simulation,
 // Verschieben mit einem Finger, Zoomen mit zwei Fingern (oder Mausrad).
 import { content } from './content.js';
-import { topicStats, subjectStats, isUnlocked, inFocus } from './learn.js';
+import { topicStats, subjectStats, isUnlocked, inFocus, visibleTopic } from './learn.js';
 import { dayNum, store } from './store.js';
 
 const LAYOUT_KEY = 'lumen.layout.v2';
@@ -43,7 +43,7 @@ export class BrainMap {
     const add = n => { nodes.push(n); byId[n.id] = n; return n; };
 
     const hub = add({ id: 'hub', kind: 'hub', r: 4, fixed: true, x: 0, y: 0, b: 0.5 });
-    const subs = content.subjects;
+    const subs = content.subjects.filter(s => s.id === 'own' || content.topics.some(t => t.subject === s.id && visibleTopic(t)));
     subs.forEach((s, k) => {
       const ang = -Math.PI / 2 + (k / subs.length) * Math.PI * 2;
       const st = subjectStats(s.id, today);
@@ -54,7 +54,7 @@ export class BrainMap {
       links.push({ a: hub, b: byId[s.id], len: 0, str: 0 });
     });
     for (const t of content.topics) {
-      if (!isUnlocked(t.id)) continue;
+      if (!isUnlocked(t.id) || !visibleTopic(t)) continue;
       const parent = byId[t.subject];
       const st = topicStats(t.id, today);
       const cached = cache[t.id];

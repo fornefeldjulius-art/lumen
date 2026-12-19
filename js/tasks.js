@@ -23,6 +23,7 @@ function question(el, task, text) {
     q.append(document.createTextNode(part));
   });
   el.append(q);
+  if (task.code) el.append(h('pre', 'code', task.code)); // Programmcode nur als Text
   if (task.hint) el.append(h('p', 'hint', task.hint));
   return q;
 }

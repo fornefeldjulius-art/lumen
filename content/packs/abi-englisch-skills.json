@@ -1,0 +1,2886 @@
+{
+ "id": "abi-englisch-skills",
+ "titel": "Abitur Englisch: Analysis, Writing, Mediation, Listening",
+ "stufe": "abitur",
+ "fach": "englisch",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Englisch (Schreiben, Sprachmittlung, Hör- und Leseverstehen, Text- und Medienkompetenz)",
+ "texte": {
+  "t-interview": {
+   "titel": "The Interview (practice text, extract)",
+   "art": "Short story",
+   "zeilen": [
+    "Maya had rehearsed the answers on the bus, twice. Now, in the",
+    "glass lobby of Hartley & Sons, every sentence seemed to dissolve.",
+    "The receptionist smiled the way people smile at children who are",
+    "lost in supermarkets. Maya smiled back and sat down on the edge",
+    "of a white leather sofa that looked as if nobody had ever dared",
+    "to sit on it. Her father had worked thirty years in a factory just",
+    "like the one in the photos on the wall. He would have called this",
+    "place a palace. What would he say if he saw her now, in a borrowed",
+    "blazer, pretending to belong? Somewhere a printer hummed. A door",
+    "opened. “Ms Patel? They’re ready for you.” Maya stood up, and for a",
+    "moment the floor felt very far away."
+   ]
+  },
+  "t-speech": {
+   "titel": "Speech to a youth climate assembly (practice text)",
+   "art": "Speech",
+   "zeilen": [
+    "Friends, we are told that we are too young to understand.",
+    "We are told that the problem is too big, too expensive, too",
+    "complicated. But let me ask you this: who will live in the",
+    "world that today’s decisions create? Not the people who make",
+    "them. Us. Last summer, the river in my hometown dried up for",
+    "the first time in living memory. The fish died. The farmers",
+    "waited for rain that never came. This is not a forecast; it is",
+    "a report. Scientists have warned us for decades. We have",
+    "listened. Now it is time for those in power to listen to us.",
+    "We do not ask for miracles. We ask for a plan, a budget and a",
+    "deadline. Together, we can turn anger into action."
+   ]
+  },
+  "t-ausbildung": {
+   "titel": "Ausbildung statt Studium? (Übungstext für die Mediation)",
+   "art": "Sachtext (Deutsch)",
+   "zeilen": [
+    "In Deutschland beginnen jedes Jahr Hunderttausende junge Menschen",
+    "eine duale Ausbildung. Dabei lernen sie an zwei Orten: im Betrieb,",
+    "wo sie praktisch arbeiten und ein Gehalt bekommen, und in der",
+    "Berufsschule, wo sie Theorie lernen. Eine Ausbildung dauert meist",
+    "zwei bis dreieinhalb Jahre. Viele Betriebe suchen inzwischen",
+    "dringend Nachwuchs, vor allem im Handwerk und in der Pflege.",
+    "Kritiker bemängeln allerdings, dass die Bezahlung in manchen",
+    "Berufen gering ist und Aufstiegschancen ungleich verteilt sind."
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "ae-operators",
+   "titel": "Operators and task types",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "en-schreiben"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeop-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “outline” ask you to do?",
+     "optionen": [
+      "give the main features or general principles in a structured way",
+      "give a concise account of the main points",
+      "give a detailed account of something",
+      "examine and explain specific aspects and how they work"
+     ],
+     "loesung": "give the main features or general principles in a structured way",
+     "erklaerung": "“outline” usually belongs to Anforderungsbereich I.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “summarize” ask you to do?",
+     "optionen": [
+      "give a concise account of the main points",
+      "give a detailed account of something",
+      "examine and explain specific aspects and how they work",
+      "investigate in detail and explain relationships"
+     ],
+     "loesung": "give a concise account of the main points",
+     "erklaerung": "“summarize” usually belongs to Anforderungsbereich I.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “describe” ask you to do?",
+     "optionen": [
+      "give a detailed account of something",
+      "examine and explain specific aspects and how they work",
+      "investigate in detail and explain relationships",
+      "describe and analyze a character’s features and their presentation"
+     ],
+     "loesung": "give a detailed account of something",
+     "erklaerung": "“describe” usually belongs to Anforderungsbereich I.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “analyze” ask you to do?",
+     "optionen": [
+      "examine and explain specific aspects and how they work",
+      "investigate in detail and explain relationships",
+      "describe and analyze a character’s features and their presentation",
+      "point out similarities and differences"
+     ],
+     "loesung": "examine and explain specific aspects and how they work",
+     "erklaerung": "“analyze” usually belongs to Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “examine” ask you to do?",
+     "optionen": [
+      "investigate in detail and explain relationships",
+      "describe and analyze a character’s features and their presentation",
+      "point out similarities and differences",
+      "consider in a balanced way and come to a well-founded judgement"
+     ],
+     "loesung": "investigate in detail and explain relationships",
+     "erklaerung": "“examine” usually belongs to Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “characterize” ask you to do?",
+     "optionen": [
+      "describe and analyze a character’s features and their presentation",
+      "point out similarities and differences",
+      "consider in a balanced way and come to a well-founded judgement",
+      "state your opinion on a topic and support it with arguments"
+     ],
+     "loesung": "describe and analyze a character’s features and their presentation",
+     "erklaerung": "“characterize” usually belongs to Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “compare” ask you to do?",
+     "optionen": [
+      "point out similarities and differences",
+      "consider in a balanced way and come to a well-founded judgement",
+      "state your opinion on a topic and support it with arguments",
+      "investigate arguments for and against and come to a conclusion"
+     ],
+     "loesung": "point out similarities and differences",
+     "erklaerung": "“compare” usually belongs to Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “assess” ask you to do?",
+     "optionen": [
+      "consider in a balanced way and come to a well-founded judgement",
+      "give the main features or general principles in a structured way",
+      "give a concise account of the main points",
+      "give a detailed account of something"
+     ],
+     "loesung": "consider in a balanced way and come to a well-founded judgement",
+     "erklaerung": "“assess” usually belongs to Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “comment” ask you to do?",
+     "optionen": [
+      "state your opinion on a topic and support it with arguments",
+      "give a concise account of the main points",
+      "give a detailed account of something",
+      "examine and explain specific aspects and how they work"
+     ],
+     "loesung": "state your opinion on a topic and support it with arguments",
+     "erklaerung": "“comment” usually belongs to Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the operator “discuss” ask you to do?",
+     "optionen": [
+      "investigate arguments for and against and come to a conclusion",
+      "give a detailed account of something",
+      "examine and explain specific aspects and how they work",
+      "investigate in detail and explain relationships"
+     ],
+     "loesung": "investigate arguments for and against and come to a conclusion",
+     "erklaerung": "“discuss” usually belongs to Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "aeop-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the operators with the Anforderungsbereiche.",
+     "loesung": [
+      [
+       "outline",
+       "I: reproduction"
+      ],
+      [
+       "analyze",
+       "II: reorganization and transfer"
+      ],
+      [
+       "evaluate",
+       "III: reflection and judgement"
+      ]
+     ],
+     "erklaerung": "The higher the level, the more independent thinking is expected."
+    },
+    {
+     "id": "aeop-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A task says: “Summarize the text.” Which feature is NOT expected?",
+     "optionen": [
+      "your personal opinion",
+      "the simple present",
+      "your own words",
+      "only the main points"
+     ],
+     "loesung": "your personal opinion",
+     "erklaerung": "A summary is neutral and short. Opinions belong in a comment."
+    },
+    {
+     "id": "aeop-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which tense do you use when you summarize or analyze a text?",
+     "optionen": [
+      "the simple present",
+      "the simple past",
+      "the present perfect progressive",
+      "the future perfect"
+     ],
+     "loesung": "the simple present",
+     "erklaerung": "Texts are discussed as if they happen now."
+    },
+    {
+     "id": "aeop-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is a “re-creation of text” task (creative writing)?",
+     "optionen": [
+      "You write a new text, e.g. a diary entry or interior monologue, that stays close to the original.",
+      "You translate the text into German.",
+      "You list all stylistic devices.",
+      "You copy the ending."
+     ],
+     "loesung": "You write a new text, e.g. a diary entry or interior monologue, that stays close to the original.",
+     "erklaerung": "Content, character and style must fit the source text."
+    },
+    {
+     "id": "aeop-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which word signals a mediation task?",
+     "optionen": [
+      "Explain to your English-speaking friend what the German article says about …",
+      "Analyze the narrative perspective.",
+      "Characterize the protagonist.",
+      "Summarize the speech."
+     ],
+     "loesung": "Explain to your English-speaking friend what the German article says about …",
+     "erklaerung": "Mediation means passing on information from German into English for a specific purpose."
+    },
+    {
+     "id": "aeop-016",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Order a typical three-part exam task.",
+     "loesung": [
+      "comprehension (summarize / outline)",
+      "analysis (analyze / examine)",
+      "evaluation or creative writing (comment / assess / write)"
+     ],
+     "erklaerung": "The three parts reflect the three Anforderungsbereiche."
+    },
+    {
+     "id": "aeop-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the difference between “describe” and “analyze”?",
+     "optionen": [
+      "Describing says what is there, analyzing explains how and why it works.",
+      "There is no difference.",
+      "Analyzing is shorter.",
+      "Describing needs quotes, analyzing does not."
+     ],
+     "loesung": "Describing says what is there, analyzing explains how and why it works.",
+     "erklaerung": "Analysis always includes the effect or function."
+    },
+    {
+     "id": "aeop-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In a summary, you *quote* long passages from the text.",
+     "loesung": "paraphrase",
+     "erklaerung": "Summaries use your own words and no direct quotations."
+    },
+    {
+     "id": "aeop-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase is typical of an introductory sentence?",
+     "optionen": [
+      "The short story “The Interview” deals with …",
+      "I really liked the text because …",
+      "Once upon a time …",
+      "First, let me tell you about my weekend."
+     ],
+     "loesung": "The short story “The Interview” deals with …",
+     "erklaerung": "Name text type, title, author (if given) and topic."
+    },
+    {
+     "id": "aeop-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “evaluate” ask you to do?",
+     "optionen": [
+      "judge something on the basis of criteria and give reasons",
+      "list facts without comment",
+      "copy the text",
+      "describe a picture"
+     ],
+     "loesung": "judge something on the basis of criteria and give reasons",
+     "erklaerung": "Anforderungsbereich III: you must come to a reasoned judgement."
+    }
+   ]
+  },
+  {
+   "id": "ae-fiction",
+   "titel": "Analysing fiction",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators",
+    "abi-en-analysis"
+   ],
+   "aufgaben": [
+    {
+     "id": "aefi-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What kind of narrator is used in the extract?",
+     "text": "t-interview",
+     "optionen": [
+      "a third-person limited narrator who stays close to Maya",
+      "a first-person narrator",
+      "an omniscient narrator who comments on all characters",
+      "a camera-eye narrator without any inner view"
+     ],
+     "loesung": "a third-person limited narrator who stays close to Maya",
+     "erklaerung": "We only learn Maya’s thoughts and feelings."
+    },
+    {
+     "id": "aefi-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which technique is used in ll. 8–9 (“What would he say if he saw her now …?”)?",
+     "text": "t-interview",
+     "optionen": [
+      "free indirect speech",
+      "direct speech",
+      "a flash-forward",
+      "a stage direction"
+     ],
+     "loesung": "free indirect speech",
+     "erklaerung": "Maya’s thoughts appear in the third person without “she thought”."
+    },
+    {
+     "id": "aefi-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the comparison in ll. 3–4 (“the way people smile at children who are lost in supermarkets”) suggest?",
+     "text": "t-interview",
+     "optionen": [
+      "Maya feels treated as if she did not belong there.",
+      "The receptionist is Maya’s mother.",
+      "Maya is a child.",
+      "The company sells toys."
+     ],
+     "loesung": "Maya feels treated as if she did not belong there.",
+     "erklaerung": "The simile shows a mixture of kindness and condescension."
+    },
+    {
+     "id": "aefi-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the function of the information about Maya’s father (ll. 6–8)?",
+     "text": "t-interview",
+     "optionen": [
+      "It introduces her working-class background and shows the contrast with the company.",
+      "It explains the plot of a crime story.",
+      "It shows that her father owns the company.",
+      "It is irrelevant to the story."
+     ],
+     "loesung": "It introduces her working-class background and shows the contrast with the company.",
+     "erklaerung": "Backstory deepens the theme of class and belonging."
+    },
+    {
+     "id": "aefi-005",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What could the “borrowed blazer” (ll. 8–9) symbolize?",
+     "text": "t-interview",
+     "optionen": [
+      "an identity Maya does not yet feel is her own",
+      "her love of fashion",
+      "that she stole the blazer",
+      "the company’s dress code"
+     ],
+     "loesung": "an identity Maya does not yet feel is her own",
+     "erklaerung": "Clothing is a classic symbol for social roles."
+    },
+    {
+     "id": "aefi-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How does the final sentence (“the floor felt very far away”) create tension?",
+     "text": "t-interview",
+     "optionen": [
+      "It expresses Maya’s nervousness through a physical, almost dizzy sensation.",
+      "It describes the architecture objectively.",
+      "It resolves the conflict.",
+      "It is a flashback."
+     ],
+     "loesung": "It expresses Maya’s nervousness through a physical, almost dizzy sensation.",
+     "erklaerung": "An open ending that leaves the outcome uncertain."
+    },
+    {
+     "id": "aefi-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase best describes the atmosphere in the lobby?",
+     "text": "t-interview",
+     "optionen": [
+      "cold, polished and intimidating",
+      "warm and chaotic",
+      "loud and cheerful",
+      "dark and dangerous"
+     ],
+     "loesung": "cold, polished and intimidating",
+     "erklaerung": "Glass, white leather and a sofa nobody dares to sit on."
+    },
+    {
+     "id": "aefi-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms.",
+     "loesung": [
+      [
+       "protagonist",
+       "main character"
+      ],
+      [
+       "setting",
+       "time and place of the action"
+      ],
+      [
+       "climax",
+       "turning point of highest tension"
+      ],
+      [
+       "foreshadowing",
+       "hints at later events"
+      ]
+     ],
+     "erklaerung": "Use these terms precisely in your analysis."
+    },
+    {
+     "id": "aefi-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the types of characterization.",
+     "loesung": [
+      [
+       "direct characterization",
+       "the narrator states traits explicitly"
+      ],
+      [
+       "indirect characterization",
+       "traits shown through actions and speech"
+      ],
+      [
+       "flat character",
+       "one-dimensional, does not change"
+      ],
+      [
+       "round character",
+       "complex, develops in the story"
+      ]
+     ],
+     "erklaerung": "In exams, combine textual evidence with interpretation."
+    },
+    {
+     "id": "aefi-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a “stream of consciousness”?",
+     "optionen": [
+      "a narrative technique imitating the unordered flow of a character’s thoughts",
+      "a river in the setting",
+      "a dialogue between two characters",
+      "a summary of the plot"
+     ],
+     "loesung": "a narrative technique imitating the unordered flow of a character’s thoughts",
+     "erklaerung": "Associated with writers like Virginia Woolf and James Joyce."
+    },
+    {
+     "id": "aefi-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a soliloquy in drama?",
+     "optionen": [
+      "a character speaking his or her thoughts aloud alone on stage",
+      "a song by the chorus",
+      "a stage direction",
+      "a dialogue between two lovers"
+     ],
+     "loesung": "a character speaking his or her thoughts aloud alone on stage",
+     "erklaerung": "Famous example: Hamlet’s “To be, or not to be”."
+    },
+    {
+     "id": "aefi-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How is a Shakespearean sonnet structured?",
+     "optionen": [
+      "three quatrains and a final rhyming couplet (14 lines)",
+      "two quatrains and two tercets",
+      "three stanzas of four lines",
+      "free verse without rhyme"
+     ],
+     "loesung": "three quatrains and a final rhyming couplet (14 lines)",
+     "erklaerung": "Rhyme scheme: abab cdcd efef gg."
+    },
+    {
+     "id": "aefi-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is iambic pentameter?",
+     "optionen": [
+      "a line of five iambs (unstressed–stressed)",
+      "a line of four trochees",
+      "a poem with five stanzas",
+      "a rhyme scheme"
+     ],
+     "loesung": "a line of five iambs (unstressed–stressed)",
+     "erklaerung": "Shakespeare wrote most of his verse in iambic pentameter."
+    },
+    {
+     "id": "aefi-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The narrator of a story is always the author.",
+     "optionen": [
+      "The narrator is a voice created by the author.",
+      "Authors always tell their own life.",
+      "Only poems have narrators."
+     ],
+     "begruendung": "The narrator is a voice created by the author.",
+     "loesung": false,
+     "erklaerung": "Write “the narrator describes …”, not “the author says …”."
+    },
+    {
+     "id": "aefi-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is an open ending?",
+     "optionen": [
+      "an ending that leaves important questions unanswered",
+      "a happy ending",
+      "an ending with a wedding",
+      "the first paragraph"
+     ],
+     "loesung": "an ending that leaves important questions unanswered",
+     "erklaerung": "Typical of short stories."
+    },
+    {
+     "id": "aefi-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In ll. 8–9, the narrator uses *direct* speech to show Maya’s thoughts.",
+     "loesung": "free indirect",
+     "erklaerung": "There are no quotation marks and no inquit formula."
+    },
+    {
+     "id": "aefi-017",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write an interior monologue (6–8 sentences) of Maya while she walks to the interview room. Stay close to the extract.",
+     "checkliste": [
+      "first person, present tense",
+      "thoughts fit the situation and character",
+      "reference to the father and the blazer",
+      "emotions shown (nervousness, hope)",
+      "style of thoughts: short sentences, questions"
+     ],
+     "umfang": "6–8 sentences",
+     "loesung": "Okay, breathe. Just walk, one step, then the next. Why is this corridor so long? Dad would laugh at me now, all nervous in a jacket that is not even mine. No, he would not laugh. He would be proud, and he would tell me to stand up straight. I know these answers, I practised them twice on the bus. They are just people behind that door, people who also had a first interview once. Come on, Maya, you belong here as much as anyone else.",
+     "erklaerung": "Compare your text with the model and the checklist. Different ideas are fine if they fit the extract."
+    },
+    {
+     "id": "aefi-018",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which word best describes Maya’s feelings in the extract?",
+     "text": "t-interview",
+     "optionen": [
+      "insecure",
+      "bored",
+      "arrogant",
+      "furious"
+     ],
+     "loesung": "insecure",
+     "erklaerung": "Rehearsed answers that “dissolve”, sitting “on the edge” of the sofa."
+    },
+    {
+     "id": "aefi-019",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is the central theme of the extract?",
+     "text": "t-interview",
+     "optionen": [
+      "social class and the feeling of (not) belonging",
+      "the dangers of public transport",
+      "friendship between colleagues",
+      "the history of a company"
+     ],
+     "loesung": "social class and the feeling of (not) belonging",
+     "erklaerung": "Father’s factory work, the “palace”, the borrowed blazer."
+    },
+    {
+     "id": "aefi-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a flashback?",
+     "optionen": [
+      "a scene or passage about events before the main action",
+      "a hint at future events",
+      "the climax",
+      "a dialogue"
+     ],
+     "loesung": "a scene or passage about events before the main action",
+     "erklaerung": "It provides background information."
+    }
+   ]
+  },
+  {
+   "id": "ae-nonfiction",
+   "titel": "Analysing non-fictional texts and speeches",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aenf-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the main aim of the speech?",
+     "text": "t-speech",
+     "optionen": [
+      "to persuade those in power to act on climate change and to motivate young people",
+      "to report the weather",
+      "to entertain with jokes",
+      "to explain how rivers form"
+     ],
+     "loesung": "to persuade those in power to act on climate change and to motivate young people",
+     "erklaerung": "It ends with a call to action."
+    },
+    {
+     "id": "aenf-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which device is used in “We are told that … We are told that …” (ll. 1–2)?",
+     "text": "t-speech",
+     "optionen": [
+      "anaphora",
+      "alliteration",
+      "simile",
+      "euphemism"
+     ],
+     "loesung": "anaphora",
+     "erklaerung": "The repetition creates rhythm and shows frustration."
+    },
+    {
+     "id": "aenf-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “too big, too expensive, too complicated” (ll. 2–3)?",
+     "text": "t-speech",
+     "optionen": [
+      "an enumeration in three parts (tricolon)",
+      "an oxymoron",
+      "a metaphor",
+      "understatement"
+     ],
+     "loesung": "an enumeration in three parts (tricolon)",
+     "erklaerung": "Groups of three are memorable and rhythmic."
+    },
+    {
+     "id": "aenf-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which type of appeal dominates in ll. 5–7 (the dried-up river)?",
+     "text": "t-speech",
+     "optionen": [
+      "pathos through a personal anecdote",
+      "logos through statistics",
+      "ethos through titles",
+      "humour"
+     ],
+     "loesung": "pathos through a personal anecdote",
+     "erklaerung": "Concrete images make the danger emotionally real."
+    },
+    {
+     "id": "aenf-005",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is the effect of “This is not a forecast; it is a report.” (ll. 7–8)?",
+     "text": "t-speech",
+     "optionen": [
+      "The antithesis stresses that climate change is already happening.",
+      "It shows that the speaker is a meteorologist.",
+      "It weakens the argument.",
+      "It is a joke."
+     ],
+     "loesung": "The antithesis stresses that climate change is already happening.",
+     "erklaerung": "Contrast makes the key message stand out."
+    },
+    {
+     "id": "aenf-006",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why does the speaker use “we” and “us” so often?",
+     "text": "t-speech",
+     "optionen": [
+      "to create a sense of community with the audience",
+      "to talk about the government",
+      "because the speaker is a group",
+      "to sound neutral"
+     ],
+     "loesung": "to create a sense of community with the audience",
+     "erklaerung": "Inclusive language unites speaker and audience."
+    },
+    {
+     "id": "aenf-007",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which device is used in “turn anger into action” (l. 11)?",
+     "text": "t-speech",
+     "optionen": [
+      "alliteration",
+      "personification",
+      "litotes",
+      "irony"
+     ],
+     "loesung": "alliteration",
+     "erklaerung": "The repeated “a” sound makes the final line memorable."
+    },
+    {
+     "id": "aenf-008",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the speaker demand in ll. 10–11?",
+     "text": "t-speech",
+     "optionen": [
+      "a plan, a budget and a deadline",
+      "miracles",
+      "more scientists",
+      "a new river"
+     ],
+     "loesung": "a plan, a budget and a deadline",
+     "erklaerung": "Concrete demands make the speech appear realistic."
+    },
+    {
+     "id": "aenf-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the persuasive appeals.",
+     "loesung": [
+      [
+       "ethos",
+       "credibility of the speaker"
+      ],
+      [
+       "pathos",
+       "appeal to emotions"
+      ],
+      [
+       "logos",
+       "appeal to reason and facts"
+      ]
+     ],
+     "erklaerung": "Strong speeches combine all three."
+    },
+    {
+     "id": "aenf-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the text types.",
+     "loesung": [
+      [
+       "news report",
+       "objective, facts first"
+      ],
+      [
+       "editorial",
+       "opinion of the newspaper on a current issue"
+      ],
+      [
+       "feature",
+       "in-depth, often personal and descriptive"
+      ],
+      [
+       "blog post",
+       "personal, informal online text"
+      ]
+     ],
+     "erklaerung": "Text type determines style and intention."
+    },
+    {
+     "id": "aenf-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the “inverted pyramid” in journalism?",
+     "optionen": [
+      "The most important facts come first, details later.",
+      "The headline is at the bottom.",
+      "Opinions come before facts.",
+      "The text is printed upside down."
+     ],
+     "loesung": "The most important facts come first, details later.",
+     "erklaerung": "Readers get the key information even if they stop reading early."
+    },
+    {
+     "id": "aenf-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the “tone” of a text describe?",
+     "optionen": [
+      "the writer’s attitude, e.g. ironic, critical, optimistic",
+      "the font size",
+      "the number of paragraphs",
+      "the reading time"
+     ],
+     "loesung": "the writer’s attitude, e.g. ironic, critical, optimistic",
+     "erklaerung": "Tone is created by word choice and sentence structure."
+    },
+    {
+     "id": "aenf-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How do you describe a line of argument?",
+     "optionen": [
+      "by showing how the writer’s claims, evidence and conclusions are connected",
+      "by listing every sentence",
+      "by counting the arguments only",
+      "by giving your own opinion"
+     ],
+     "loesung": "by showing how the writer’s claims, evidence and conclusions are connected",
+     "erklaerung": "Use verbs like “claims”, “illustrates”, “concludes”."
+    },
+    {
+     "id": "aenf-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The speaker supports the point about the river with *statistics*.",
+     "loesung": "an anecdote",
+     "erklaerung": "The dried-up river is a personal anecdote, not a statistic."
+    },
+    {
+     "id": "aenf-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase is suitable to introduce an analysis of a speech?",
+     "optionen": [
+      "In her speech, the speaker tries to convince her audience that …",
+      "This speech is boring because …",
+      "The speech has many words.",
+      "I would have said it differently."
+     ],
+     "loesung": "In her speech, the speaker tries to convince her audience that …",
+     "erklaerung": "Name speaker, occasion, audience and intention."
+    },
+    {
+     "id": "aenf-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A rhetorical question expects a real answer from the audience.",
+     "optionen": [
+      "It is used to make a point; the answer is implied.",
+      "The speaker waits for answers.",
+      "It is a question in a survey."
+     ],
+     "begruendung": "It is used to make a point; the answer is implied.",
+     "loesung": false,
+     "erklaerung": "Example: “Who will live in the world that today’s decisions create?”"
+    },
+    {
+     "id": "aenf-017",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which appeal is used in “Scientists have warned us for decades.” (l. 8)?",
+     "text": "t-speech",
+     "optionen": [
+      "an appeal to authority",
+      "an appeal to tradition",
+      "a personal attack",
+      "humour"
+     ],
+     "loesung": "an appeal to authority",
+     "erklaerung": "The speaker borrows credibility from experts."
+    },
+    {
+     "id": "aenf-018",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How is the speech structured?",
+     "text": "t-speech",
+     "optionen": [
+      "problem (dismissed youth) → evidence (anecdote, science) → demands → call to action",
+      "joke → story → song",
+      "statistics only",
+      "chronological report of a holiday"
+     ],
+     "loesung": "problem (dismissed youth) → evidence (anecdote, science) → demands → call to action",
+     "erklaerung": "Describe the line of argument with structural verbs."
+    },
+    {
+     "id": "aenf-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a feature article?",
+     "optionen": [
+      "a longer, in-depth article that often uses descriptive and personal elements",
+      "a short news flash",
+      "an advert",
+      "a weather report"
+     ],
+     "loesung": "a longer, in-depth article that often uses descriptive and personal elements",
+     "erklaerung": "Features go beyond the facts of the day."
+    },
+    {
+     "id": "aenf-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which language feature is typical of a tabloid headline?",
+     "optionen": [
+      "puns, exaggeration and emotional words",
+      "long, neutral sentences",
+      "footnotes",
+      "scientific terms"
+     ],
+     "loesung": "puns, exaggeration and emotional words",
+     "erklaerung": "Example: “Heat Hell Hits Town!”"
+    }
+   ]
+  },
+  {
+   "id": "ae-devices",
+   "titel": "Stylistic devices and their effects",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aede-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “The city never sleeps.”",
+     "optionen": [
+      "personification",
+      "metaphor",
+      "onomatopoeia",
+      "enumeration"
+     ],
+     "loesung": "personification",
+     "erklaerung": "The city is given human qualities.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “Her voice was music to his ears.”",
+     "optionen": [
+      "metaphor",
+      "understatement (litotes)",
+      "antithesis",
+      "personification"
+     ],
+     "loesung": "metaphor",
+     "erklaerung": "An implicit comparison without “like” or “as”.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “He fought like a lion.”",
+     "optionen": [
+      "simile",
+      "anaphora",
+      "irony",
+      "understatement (litotes)"
+     ],
+     "loesung": "simile",
+     "erklaerung": "A comparison with “like” or “as”.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “I’ve told you a million times.”",
+     "optionen": [
+      "hyperbole",
+      "allusion",
+      "metaphor",
+      "anaphora"
+     ],
+     "loesung": "hyperbole",
+     "erklaerung": "Exaggeration for emphasis.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “It was not the worst idea.” (meaning: a good idea)",
+     "optionen": [
+      "understatement (litotes)",
+      "parallelism",
+      "oxymoron",
+      "allusion"
+     ],
+     "loesung": "understatement (litotes)",
+     "erklaerung": "Saying less than is meant.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “deafening silence”",
+     "optionen": [
+      "oxymoron",
+      "simile",
+      "euphemism",
+      "parallelism"
+     ],
+     "loesung": "oxymoron",
+     "erklaerung": "Two contradictory words combined.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “Buzz, hiss, crash!”",
+     "optionen": [
+      "onomatopoeia",
+      "oxymoron",
+      "enumeration",
+      "simile"
+     ],
+     "loesung": "onomatopoeia",
+     "erklaerung": "Words that imitate sounds.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “Never again war, never again hatred, never again fear.”",
+     "optionen": [
+      "anaphora",
+      "antithesis",
+      "personification",
+      "oxymoron"
+     ],
+     "loesung": "anaphora",
+     "erklaerung": "Repetition at the beginning of phrases.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “He passed away last night.”",
+     "optionen": [
+      "euphemism",
+      "irony",
+      "hyperbole",
+      "antithesis"
+     ],
+     "loesung": "euphemism",
+     "erklaerung": "A mild expression for something unpleasant.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “rich and poor, young and old”",
+     "optionen": [
+      "antithesis",
+      "metaphor",
+      "onomatopoeia",
+      "irony"
+     ],
+     "loesung": "antithesis",
+     "erklaerung": "Opposites placed side by side.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “She is a real Romeo.”",
+     "optionen": [
+      "allusion",
+      "understatement (litotes)",
+      "antithesis",
+      "metaphor"
+     ],
+     "loesung": "allusion",
+     "erklaerung": "Reference to a well-known text or person.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “bread, butter, eggs, milk and cheese”",
+     "optionen": [
+      "enumeration",
+      "anaphora",
+      "parallelism",
+      "understatement (litotes)"
+     ],
+     "loesung": "enumeration",
+     "erklaerung": "A list that stresses amount or variety.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “What a lovely day!” (said during a storm)",
+     "optionen": [
+      "irony",
+      "allusion",
+      "simile",
+      "anaphora"
+     ],
+     "loesung": "irony",
+     "erklaerung": "The opposite of what is said is meant.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which stylistic device is used? “We came, we saw, we conquered.”",
+     "optionen": [
+      "parallelism",
+      "personification",
+      "oxymoron",
+      "allusion"
+     ],
+     "loesung": "parallelism",
+     "erklaerung": "The same sentence structure is repeated.",
+     "tags": [
+      "device"
+     ]
+    },
+    {
+     "id": "aede-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence analyzes a device correctly?",
+     "optionen": [
+      "The metaphor “a sea of faces” (l. 4) emphasizes how overwhelmed the narrator feels.",
+      "There is a metaphor in line 4.",
+      "The text has many nice words.",
+      "A sea of faces is a metaphor, which is nice."
+     ],
+     "loesung": "The metaphor “a sea of faces” (l. 4) emphasizes how overwhelmed the narrator feels.",
+     "erklaerung": "Device + quote + line + effect."
+    },
+    {
+     "id": "aede-016",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the verbs you can use to describe effects.",
+     "loesung": [
+      [
+       "emphasizes",
+       "makes something stand out"
+      ],
+      [
+       "evokes",
+       "calls up a feeling or image"
+      ],
+      [
+       "undermines",
+       "weakens a claim"
+      ],
+      [
+       "illustrates",
+       "gives a concrete example"
+      ]
+     ],
+     "erklaerung": "Varied verbs improve your analysis."
+    },
+    {
+     "id": "aede-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a symbol?",
+     "optionen": [
+      "a concrete object that stands for an abstract idea",
+      "a type of rhyme",
+      "a direct quotation",
+      "a list of words"
+     ],
+     "loesung": "a concrete object that stands for an abstract idea",
+     "erklaerung": "Example: a dove for peace, a borrowed blazer for a borrowed identity."
+    },
+    {
+     "id": "aede-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "“He fought like a lion” is a *metaphor*.",
+     "loesung": "simile",
+     "erklaerung": "With “like” or “as” it is a simile."
+    },
+    {
+     "id": "aede-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the effect of short sentences in a tense scene?",
+     "optionen": [
+      "They speed up the pace and create suspense.",
+      "They slow down the action.",
+      "They make the text funny.",
+      "They have no effect."
+     ],
+     "loesung": "They speed up the pace and create suspense.",
+     "erklaerung": "Example: “A door opened. Silence.”"
+    },
+    {
+     "id": "aede-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is a “climax” as a stylistic device?",
+     "optionen": [
+      "an arrangement of words or ideas in increasing importance",
+      "the end of a sentence",
+      "a type of rhyme",
+      "a lie"
+     ],
+     "loesung": "an arrangement of words or ideas in increasing importance",
+     "erklaerung": "Example: “It’s a crime, a scandal, a catastrophe.”"
+    }
+   ]
+  },
+  {
+   "id": "ae-film",
+   "titel": "Film analysis",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-fiction"
+   ],
+   "aufgaben": [
+    {
+     "id": "aefm-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the camera shots with their typical function.",
+     "loesung": [
+      [
+       "extreme long shot",
+       "shows the setting, e.g. a whole city"
+      ],
+      [
+       "medium shot",
+       "shows a person from the waist up, good for dialogue"
+      ],
+      [
+       "close-up",
+       "shows a face and emotions"
+      ],
+      [
+       "extreme close-up",
+       "shows a detail such as eyes or a hand"
+      ]
+     ],
+     "erklaerung": "The shot size controls how close the viewer feels."
+    },
+    {
+     "id": "aefm-002",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the camera angles with their effect.",
+     "loesung": [
+      [
+       "high angle",
+       "character looks small or weak"
+      ],
+      [
+       "low angle",
+       "character looks powerful or threatening"
+      ],
+      [
+       "eye-level",
+       "neutral, realistic view"
+      ],
+      [
+       "bird’s-eye view",
+       "overview from directly above"
+      ]
+     ],
+     "erklaerung": "Angles express power relationships."
+    },
+    {
+     "id": "aefm-003",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the camera movements.",
+     "loesung": [
+      [
+       "pan",
+       "camera turns horizontally on a fixed point"
+      ],
+      [
+       "tilt",
+       "camera moves up or down on a fixed point"
+      ],
+      [
+       "tracking shot",
+       "camera moves along with a character"
+      ],
+      [
+       "zoom",
+       "lens changes focal length to go closer or further"
+      ]
+     ],
+     "erklaerung": "Movement guides attention."
+    },
+    {
+     "id": "aefm-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is non-diegetic sound?",
+     "optionen": [
+      "sound only the audience hears, e.g. the film score or a voice-over",
+      "sound the characters hear",
+      "silence",
+      "dialogue between characters"
+     ],
+     "loesung": "sound only the audience hears, e.g. the film score or a voice-over",
+     "erklaerung": "Diegetic sound comes from the world of the story."
+    },
+    {
+     "id": "aefm-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is cross-cutting?",
+     "optionen": [
+      "alternating between two scenes happening at the same time",
+      "a very long take",
+      "cutting a scene out of the film",
+      "a fade to black"
+     ],
+     "loesung": "alternating between two scenes happening at the same time",
+     "erklaerung": "It builds suspense, e.g. in chase scenes."
+    },
+    {
+     "id": "aefm-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is low-key lighting typically used for?",
+     "optionen": [
+      "creating a dark, mysterious or threatening mood",
+      "comedy scenes in daylight",
+      "news programmes",
+      "advertising cereal"
+     ],
+     "loesung": "creating a dark, mysterious or threatening mood",
+     "erklaerung": "Strong contrasts between light and shadow."
+    },
+    {
+     "id": "aefm-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “mise-en-scène” refer to?",
+     "optionen": [
+      "everything placed in front of the camera: setting, props, costumes, lighting, actors",
+      "the editing of a film",
+      "the film music",
+      "the credits"
+     ],
+     "loesung": "everything placed in front of the camera: setting, props, costumes, lighting, actors",
+     "erklaerung": "It is literally “putting on stage”."
+    },
+    {
+     "id": "aefm-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a voice-over?",
+     "optionen": [
+      "a voice commenting on the action that is not spoken by a character on screen in that moment",
+      "subtitles",
+      "a dialogue in the scene",
+      "background noise"
+     ],
+     "loesung": "a voice commenting on the action that is not spoken by a character on screen in that moment",
+     "erklaerung": "Often used for a narrator’s perspective."
+    },
+    {
+     "id": "aefm-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "A character is filmed from a low angle in a close-up while dark music plays. What is the most likely effect?",
+     "optionen": [
+      "The character seems powerful and threatening.",
+      "The character seems weak and childlike.",
+      "The scene seems funny.",
+      "The scene seems neutral."
+     ],
+     "loesung": "The character seems powerful and threatening.",
+     "erklaerung": "Combine several filmic devices in your analysis."
+    },
+    {
+     "id": "aefm-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a fade-out?",
+     "optionen": [
+      "the image slowly turns dark, often marking the end of a scene",
+      "a sudden cut",
+      "a slow zoom",
+      "a song"
+     ],
+     "loesung": "the image slowly turns dark, often marking the end of a scene",
+     "erklaerung": "Fades signal time passing or an ending."
+    },
+    {
+     "id": "aefm-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you refer to evidence in a film analysis?",
+     "optionen": [
+      "with time codes, e.g. (00:12:30)",
+      "with page numbers",
+      "with line numbers",
+      "you do not need evidence"
+     ],
+     "loesung": "with time codes, e.g. (00:12:30)",
+     "erklaerung": "Time codes replace line numbers."
+    },
+    {
+     "id": "aefm-012",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Editing can change the meaning of a scene.",
+     "optionen": [
+      "The order and length of shots guide how viewers interpret them.",
+      "Editing only removes mistakes.",
+      "Meaning comes only from dialogue."
+     ],
+     "begruendung": "The order and length of shots guide how viewers interpret them.",
+     "loesung": true,
+     "erklaerung": "This is called the Kuleshov effect."
+    },
+    {
+     "id": "aefm-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is an establishing shot?",
+     "optionen": [
+      "a shot at the start of a scene that shows where it takes place",
+      "the last shot of a film",
+      "a shot of the director",
+      "a close-up of an object"
+     ],
+     "loesung": "a shot at the start of a scene that shows where it takes place",
+     "erklaerung": "Usually a long or extreme long shot."
+    },
+    {
+     "id": "aefm-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is a point-of-view shot?",
+     "optionen": [
+      "the camera shows what a character sees",
+      "the director’s opinion",
+      "a shot from above",
+      "an interview"
+     ],
+     "loesung": "the camera shows what a character sees",
+     "erklaerung": "It makes viewers identify with the character."
+    },
+    {
+     "id": "aefm-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A *high* angle makes a character look powerful.",
+     "loesung": "low",
+     "erklaerung": "From below, characters look big; from above, they look small."
+    },
+    {
+     "id": "aefm-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a montage sequence?",
+     "optionen": [
+      "a series of short shots that condenses time or shows a development",
+      "one long take without cuts",
+      "a scene with no sound",
+      "a list of actors"
+     ],
+     "loesung": "a series of short shots that condenses time or shows a development",
+     "erklaerung": "Classic example: a training montage."
+    },
+    {
+     "id": "aefm-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the soundtrack of a film?",
+     "optionen": [
+      "all the sound: music, dialogue and effects",
+      "only the dialogue",
+      "only the credits",
+      "the script"
+     ],
+     "loesung": "all the sound: music, dialogue and effects",
+     "erklaerung": "Often the word is used for the music only."
+    },
+    {
+     "id": "aefm-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a flashback in film?",
+     "optionen": [
+      "a scene showing events from the past",
+      "a scene showing the future",
+      "a technical error",
+      "the opening credits"
+     ],
+     "loesung": "a scene showing events from the past",
+     "erklaerung": "Often marked by changes in colour or sound."
+    },
+    {
+     "id": "aefm-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why might a director use a long take without cuts?",
+     "optionen": [
+      "to create realism and tension, as the viewer cannot escape the moment",
+      "to save money only",
+      "to show the credits",
+      "to make the film shorter"
+     ],
+     "loesung": "to create realism and tension, as the viewer cannot escape the moment",
+     "erklaerung": "Long takes feel immersive."
+    },
+    {
+     "id": "aefm-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a cut?",
+     "optionen": [
+      "the immediate change from one shot to the next",
+      "a slow fade",
+      "an error in the film",
+      "a deleted scene"
+     ],
+     "loesung": "the immediate change from one shot to the next",
+     "erklaerung": "The most common transition in film."
+    }
+   ]
+  },
+  {
+   "id": "ae-writing",
+   "titel": "Comment, argumentation and formal writing",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ae-nonfiction",
+    "abi-en-comment"
+   ],
+   "aufgaben": [
+    {
+     "id": "aewr-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Order the parts of a comment.",
+     "loesung": [
+      "introduction with a hook and the central question",
+      "arguments for your position with examples",
+      "counter-argument and refutation",
+      "conclusion with a clear position"
+     ],
+     "erklaerung": "Each argument gets its own paragraph."
+    },
+    {
+     "id": "aewr-002",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the linking words with their function.",
+     "loesung": [
+      [
+       "furthermore",
+       "adding"
+      ],
+      [
+       "nevertheless",
+       "contrasting"
+      ],
+      [
+       "consequently",
+       "result"
+      ],
+      [
+       "for instance",
+       "example"
+      ]
+     ],
+     "erklaerung": "Varied linking words improve coherence."
+    },
+    {
+     "id": "aewr-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence is in a formal register?",
+     "optionen": [
+      "It could be argued that the measure is insufficient.",
+      "That’s totally dumb, if you ask me.",
+      "Gonna be a disaster lol.",
+      "Whatever, it doesn’t matter."
+     ],
+     "loesung": "It could be argued that the measure is insufficient.",
+     "erklaerung": "Avoid slang, contractions and exaggerations in exam writing."
+    },
+    {
+     "id": "aewr-004",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In formal writing, you *should* use contractions like “don’t” and “can’t”.",
+     "loesung": "should not",
+     "erklaerung": "Write “do not” and “cannot” in formal texts."
+    },
+    {
+     "id": "aewr-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you start a formal letter to someone whose name you do not know?",
+     "optionen": [
+      "Dear Sir or Madam,",
+      "Hey guys,",
+      "Hi there!",
+      "Yo,"
+     ],
+     "loesung": "Dear Sir or Madam,",
+     "erklaerung": "End it with “Yours faithfully,”. If you know the name: “Dear Ms Smith, … Yours sincerely,”."
+    },
+    {
+     "id": "aewr-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which ending fits a formal letter that started with “Dear Ms Taylor”?",
+     "optionen": [
+      "Yours sincerely,",
+      "Yours faithfully,",
+      "Love,",
+      "Cheers,"
+     ],
+     "loesung": "Yours sincerely,",
+     "erklaerung": "Name known → “sincerely”, name unknown → “faithfully” (British usage)."
+    },
+    {
+     "id": "aewr-007",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is “hedging”?",
+     "optionen": [
+      "using cautious language such as “may”, “it seems”, “arguably”",
+      "shouting your opinion",
+      "repeating arguments",
+      "ending abruptly"
+     ],
+     "loesung": "using cautious language such as “may”, “it seems”, “arguably”",
+     "erklaerung": "It makes claims sound balanced and academic."
+    },
+    {
+     "id": "aewr-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How do you refute a counter-argument?",
+     "optionen": [
+      "Admittedly, … However, this view overlooks the fact that …",
+      "That is wrong.",
+      "Everybody knows that.",
+      "I do not care."
+     ],
+     "loesung": "Admittedly, … However, this view overlooks the fact that …",
+     "erklaerung": "Concede first, then show the weakness."
+    },
+    {
+     "id": "aewr-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a “hook” in an introduction?",
+     "optionen": [
+      "an interesting opening such as a question, fact or quotation",
+      "the last sentence",
+      "a list of sources",
+      "a summary of arguments"
+     ],
+     "loesung": "an interesting opening such as a question, fact or quotation",
+     "erklaerung": "It catches the reader’s attention."
+    },
+    {
+     "id": "aewr-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What belongs in a letter to the editor?",
+     "optionen": [
+      "reference to the article, your opinion with reasons, a polite tone",
+      "a summary of your holidays",
+      "only insults",
+      "a poem"
+     ],
+     "loesung": "reference to the article, your opinion with reasons, a polite tone",
+     "erklaerung": "Start with: “I am writing in response to your article …”"
+    },
+    {
+     "id": "aewr-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a typical feature of a speech compared to an essay?",
+     "optionen": [
+      "direct address of the audience and rhetorical devices for the ear",
+      "footnotes",
+      "no structure",
+      "tables and charts"
+     ],
+     "loesung": "direct address of the audience and rhetorical devices for the ear",
+     "erklaerung": "For example: “Ladies and gentlemen, …”, repetition, rhetorical questions."
+    },
+    {
+     "id": "aewr-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which conclusion is most effective?",
+     "optionen": [
+      "All things considered, a ban would treat the symptoms, not the cause; schools should teach responsible use instead.",
+      "That is all I wanted to say.",
+      "There are many opinions.",
+      "In conclusion, I have no opinion."
+     ],
+     "loesung": "All things considered, a ban would treat the symptoms, not the cause; schools should teach responsible use instead.",
+     "erklaerung": "A strong conclusion takes a clear position and adds a final thought."
+    },
+    {
+     "id": "aewr-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A comment should only contain arguments for your own side.",
+     "optionen": [
+      "Considering counter-arguments makes a comment more convincing.",
+      "Counter-arguments weaken every comment.",
+      "Comments have no arguments."
+     ],
+     "begruendung": "Considering counter-arguments makes a comment more convincing.",
+     "loesung": false,
+     "erklaerung": "A fair comment wins the reader’s trust."
+    },
+    {
+     "id": "aewr-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces your opinion?",
+     "optionen": [
+      "From my point of view, …",
+      "Once upon a time, …",
+      "Dear diary, …",
+      "Breaking news: …"
+     ],
+     "loesung": "From my point of view, …",
+     "erklaerung": "Also: In my opinion, I am convinced that, I strongly believe that."
+    },
+    {
+     "id": "aewr-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which word is more precise and formal than “a lot of”?",
+     "optionen": [
+      "numerous",
+      "tons of",
+      "loads of",
+      "heaps of"
+     ],
+     "loesung": "numerous",
+     "erklaerung": "Formal alternatives: a great deal of, considerable, numerous."
+    },
+    {
+     "id": "aewr-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How long is a paragraph in a good comment?",
+     "optionen": [
+      "one main idea, usually developed in several sentences",
+      "one sentence",
+      "a whole page",
+      "it does not matter"
+     ],
+     "loesung": "one main idea, usually developed in several sentences",
+     "erklaerung": "Topic sentence – explanation – example – conclusion."
+    },
+    {
+     "id": "aewr-017",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write a comment paragraph (6–8 sentences): “Should schools allow AI chatbots for homework?” Include a counter-argument and refute it.",
+     "checkliste": [
+      "clear position",
+      "argument with example",
+      "counter-argument introduced (Admittedly, …)",
+      "refutation (However, …)",
+      "formal register and linking words",
+      "conclusion"
+     ],
+     "umfang": "6–8 sentences",
+     "loesung": "Should students be allowed to use AI chatbots for their homework? In my view, they should, as long as clear rules apply. Firstly, chatbots are part of modern working life, so schools ought to teach students to use them critically. For instance, students could compare a chatbot’s answer with reliable sources and correct its mistakes. Admittedly, critics fear that students will simply copy answers. However, this risk can be reduced by tasks that require personal reflection or oral explanations. All things considered, banning chatbots would only push their use into secrecy, whereas sensible rules turn them into a learning tool.",
+     "erklaerung": "Compare honestly. In the exam, no dictionary is allowed in most states."
+    },
+    {
+     "id": "aewr-018",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write a formal letter to the editor (5–7 sentences) responding to an article that demands a total ban on mobile phones at schools.",
+     "checkliste": [
+      "formal salutation and ending",
+      "reference to the article",
+      "clear opinion with reasons",
+      "constructive suggestion",
+      "formal register, no contractions"
+     ],
+     "umfang": "5–7 sentences",
+     "loesung": "Dear Sir or Madam, I am writing in response to your article “Phones out!”, published on 3 March. While I agree that constant notifications distract students, I believe a total ban is the wrong answer. Schools should prepare young people for a digital world rather than shut it out. A better solution would be phone-free lessons combined with media education. In addition, students who help to create the rules are far more likely to respect them. Yours faithfully, Jonas Weber",
+     "erklaerung": "Check the salutation/ending pair: “Dear Sir or Madam” goes with “Yours faithfully”."
+    },
+    {
+     "id": "aewr-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase is suitable for an article headline in a school magazine?",
+     "optionen": [
+      "Phones in Class: Distraction or Opportunity?",
+      "my text about phones",
+      "PHONES!!!!",
+      "Part 1"
+     ],
+     "loesung": "Phones in Class: Distraction or Opportunity?",
+     "erklaerung": "Headlines should be short, clear and catchy."
+    },
+    {
+     "id": "aewr-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What makes a speech in an exam convincing?",
+     "optionen": [
+      "a clear message, addressing the audience directly and using rhetorical devices purposefully",
+      "as many facts as possible without structure",
+      "very long sentences",
+      "avoiding any opinion"
+     ],
+     "loesung": "a clear message, addressing the audience directly and using rhetorical devices purposefully",
+     "erklaerung": "Think of the occasion and audience given in the task."
+    }
+   ]
+  },
+  {
+   "id": "ae-mediation",
+   "titel": "Mediation (German → English)",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ae-writing"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeme-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Your English friend asks: Where do apprentices learn in the German system? What do you say?",
+     "text": "t-ausbildung",
+     "optionen": [
+      "at a company and at a vocational school",
+      "only at university",
+      "only at home online",
+      "only at a company"
+     ],
+     "loesung": "at a company and at a vocational school",
+     "erklaerung": "Z. 2–4: im Betrieb und in der Berufsschule."
+    },
+    {
+     "id": "aeme-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How would you best explain “duale Ausbildung” to someone from the UK?",
+     "text": "t-ausbildung",
+     "optionen": [
+      "a vocational training programme that combines paid work in a company with classes at a vocational school",
+      "a double university degree",
+      "a military service",
+      "a school for twins"
+     ],
+     "loesung": "a vocational training programme that combines paid work in a company with classes at a vocational school",
+     "erklaerung": "Explain cultural concepts instead of just translating them."
+    },
+    {
+     "id": "aeme-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How long does an apprenticeship usually take, according to the text?",
+     "text": "t-ausbildung",
+     "optionen": [
+      "two to three and a half years",
+      "six months",
+      "five years",
+      "one year"
+     ],
+     "loesung": "two to three and a half years",
+     "erklaerung": "Z. 4 f.: zwei bis dreieinhalb Jahre."
+    },
+    {
+     "id": "aeme-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which sectors are especially looking for trainees?",
+     "text": "t-ausbildung",
+     "optionen": [
+      "skilled trades and care work",
+      "banking and law",
+      "tourism and sport",
+      "film and music"
+     ],
+     "loesung": "skilled trades and care work",
+     "erklaerung": "„Handwerk“ = skilled trades / crafts, „Pflege“ = (nursing) care."
+    },
+    {
+     "id": "aeme-005",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which criticism does the text mention?",
+     "text": "t-ausbildung",
+     "optionen": [
+      "Some jobs are poorly paid and chances of promotion are unequal.",
+      "Apprenticeships are too short.",
+      "There are too many trainees.",
+      "Vocational schools are closing."
+     ],
+     "loesung": "Some jobs are poorly paid and chances of promotion are unequal.",
+     "erklaerung": "Z. 7 f.: geringe Bezahlung, ungleiche Aufstiegschancen."
+    },
+    {
+     "id": "aeme-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the most important rule in mediation?",
+     "optionen": [
+      "Pass on the relevant information for the given purpose and addressee, not a word-for-word translation.",
+      "Translate every sentence exactly.",
+      "Add as many of your own opinions as possible.",
+      "Write in German."
+     ],
+     "loesung": "Pass on the relevant information for the given purpose and addressee, not a word-for-word translation.",
+     "erklaerung": "Mediation = purpose-driven selection and adaptation."
+    },
+    {
+     "id": "aeme-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "You do not know the English word for “Berufsschule”. What do you do?",
+     "optionen": [
+      "paraphrase it, e.g. “a school where apprentices learn the theory of their job”",
+      "leave a gap",
+      "write the German word without explanation",
+      "skip the whole paragraph"
+     ],
+     "loesung": "paraphrase it, e.g. “a school where apprentices learn the theory of their job”",
+     "erklaerung": "Paraphrasing is a key mediation strategy."
+    },
+    {
+     "id": "aeme-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The task says: “Write an email to your exchange partner.” What must your text include?",
+     "optionen": [
+      "email conventions (greeting, ending), an informal but clear style and the relevant information",
+      "a formal business letter layout",
+      "only bullet points",
+      "a word-for-word translation"
+     ],
+     "loesung": "email conventions (greeting, ending), an informal but clear style and the relevant information",
+     "erklaerung": "Text type and addressee always come from the task."
+    },
+    {
+     "id": "aeme-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the German terms with good English explanations.",
+     "loesung": [
+      [
+       "Abitur",
+       "the German school-leaving exam that qualifies for university"
+      ],
+      [
+       "Ausbildung",
+       "vocational training / apprenticeship"
+      ],
+      [
+       "Gymnasium",
+       "academic secondary school (not a sports hall!)"
+      ],
+      [
+       "Pflege",
+       "nursing and care work"
+      ]
+     ],
+     "erklaerung": "False friends like “Gymnasium” need special care."
+    },
+    {
+     "id": "aeme-010",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In mediation, you should add every detail from the source text, even if it is not relevant to the task.",
+     "optionen": [
+      "Select only what is relevant for the task and addressee.",
+      "Completeness is the main criterion.",
+      "Details are never important."
+     ],
+     "begruendung": "Select only what is relevant for the task and addressee.",
+     "loesung": false,
+     "erklaerung": "Irrelevant details cost time and points."
+    },
+    {
+     "id": "aeme-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How do you handle German numbers and units in mediation?",
+     "optionen": [
+      "Adapt them to the reader if helpful, e.g. explain “Abitur” or convert grades only if it makes sense.",
+      "Delete all numbers.",
+      "Translate numbers into words.",
+      "Change numbers to make them more impressive."
+     ],
+     "loesung": "Adapt them to the reader if helpful, e.g. explain “Abitur” or convert grades only if it makes sense.",
+     "erklaerung": "Accuracy comes first; adaptation helps understanding."
+    },
+    {
+     "id": "aeme-012",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Order the steps of a mediation task.",
+     "loesung": [
+      "read the task: addressee, purpose, text type",
+      "mark relevant information in the German text",
+      "plan structure and paraphrase difficult terms",
+      "write the English text and check it"
+     ],
+     "erklaerung": "The task decides what is relevant."
+    },
+    {
+     "id": "aeme-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which opening fits an email to an English-speaking friend about German apprenticeships?",
+     "optionen": [
+      "Hi Sam, you asked me how apprenticeships work in Germany, so here is a quick overview.",
+      "Dear Sir or Madam, I hereby inform you …",
+      "Der Text handelt von …",
+      "In this article, the author claims …"
+     ],
+     "loesung": "Hi Sam, you asked me how apprenticeships work in Germany, so here is a quick overview.",
+     "erklaerung": "Refer to the situation given in the task."
+    },
+    {
+     "id": "aeme-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In mediation, you pass on *all* details of the source text.",
+     "loesung": "the relevant",
+     "erklaerung": "Mediation means selecting and adapting what is relevant for the task."
+    },
+    {
+     "id": "aeme-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which skill is NOT part of mediation?",
+     "optionen": [
+      "giving a detailed stylistic analysis of the German text",
+      "selecting relevant information",
+      "explaining cultural terms",
+      "adapting register to the addressee"
+     ],
+     "loesung": "giving a detailed stylistic analysis of the German text",
+     "erklaerung": "Analysis belongs to other task types."
+    },
+    {
+     "id": "aeme-016",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Write a short email (5–7 sentences) to your English friend Sam, who is thinking about doing an apprenticeship in Germany. Use the information from the German text.",
+     "checkliste": [
+      "email format (greeting, ending)",
+      "all relevant facts: two places, duration, demand, criticism",
+      "cultural terms explained, not just translated",
+      "informal but clear style",
+      "no irrelevant details"
+     ],
+     "umfang": "5–7 sentences",
+     "loesung": "Hi Sam, you asked me about apprenticeships in Germany, so here are the basics. Most of them follow the “dual system”: you work in a company, where you also get paid, and you attend a vocational school to learn the theory. An apprenticeship usually takes two to three and a half years. Right now, many companies are desperately looking for trainees, especially in skilled trades and in care work. On the downside, some jobs are not very well paid and it can be harder to get promoted in some fields. Let me know if you want me to find out more! Best, Lea",
+     "erklaerung": "Check whether someone who does not speak German would fully understand your email."
+    },
+    {
+     "id": "aeme-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What does “register” mean in mediation?",
+     "optionen": [
+      "the level of formality suitable for the addressee and situation",
+      "a list of names",
+      "the length of the text",
+      "the order of paragraphs"
+     ],
+     "loesung": "the level of formality suitable for the addressee and situation",
+     "erklaerung": "An email to a friend is informal, a letter to a company is formal."
+    },
+    {
+     "id": "aeme-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase helps to explain a German concept?",
+     "optionen": [
+      "In Germany, there is something called “Ausbildung”, which is a kind of …",
+      "Ausbildung is Ausbildung.",
+      "You know what it is.",
+      "I cannot explain this."
+     ],
+     "loesung": "In Germany, there is something called “Ausbildung”, which is a kind of …",
+     "erklaerung": "Name the term, then explain it in simple English."
+    },
+    {
+     "id": "aeme-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "The task asks for a blog post for international students. What changes compared to an email?",
+     "optionen": [
+      "a catchy title, a wider audience and a more public, but still personal style",
+      "a formal business letter layout",
+      "no paragraphs",
+      "only German words"
+     ],
+     "loesung": "a catchy title, a wider audience and a more public, but still personal style",
+     "erklaerung": "Text type and audience always shape the language."
+    },
+    {
+     "id": "aeme-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “false friend” mean?",
+     "optionen": [
+      "a word that looks similar in two languages but has a different meaning",
+      "an enemy in a story",
+      "a wrong translation app",
+      "a friend who lies"
+     ],
+     "loesung": "a word that looks similar in two languages but has a different meaning",
+     "erklaerung": "Examples: become ≠ bekommen, gymnasium ≠ Gymnasium."
+    }
+   ]
+  },
+  {
+   "id": "ae-listening",
+   "titel": "Listening comprehension",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "en-hoeren"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeli-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the interview mainly about?",
+     "hoertext": "h-repair",
+     "optionen": [
+      "a monthly event where volunteers help people repair things",
+      "a new library opening",
+      "a shop selling second-hand laptops",
+      "a course for engineers"
+     ],
+     "loesung": "a monthly event where volunteers help people repair things",
+     "erklaerung": "Global listening: What is the gist?"
+    },
+    {
+     "id": "aeli-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "When does the repair café take place?",
+     "hoertext": "h-repair",
+     "optionen": [
+      "on the first Saturday of every month",
+      "every Sunday",
+      "on the last Friday of the month",
+      "twice a week"
+     ],
+     "loesung": "on the first Saturday of every month",
+     "erklaerung": "Selective listening: listen for time expressions."
+    },
+    {
+     "id": "aeli-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How many volunteers are there at the moment?",
+     "hoertext": "h-repair",
+     "optionen": [
+      "twelve",
+      "three",
+      "thirty",
+      "twenty"
+     ],
+     "loesung": "twelve",
+     "erklaerung": "“At the moment twelve.” The three students are part of them."
+    },
+    {
+     "id": "aeli-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "According to Ellen, what is the main reason people come?",
+     "hoertext": "h-repair",
+     "optionen": [
+      "They are tired of throwing things away and want to learn how things work.",
+      "They only want to save money.",
+      "They want to meet engineers.",
+      "They need free coffee."
+     ],
+     "loesung": "They are tired of throwing things away and want to learn how things work.",
+     "erklaerung": "Saving money is mentioned, but “the main reason” is different."
+    },
+    {
+     "id": "aeli-005",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why are mobile phones hard to repair?",
+     "hoertext": "h-repair",
+     "optionen": [
+      "Many are glued together, so opening them breaks them.",
+      "Spare parts are too expensive.",
+      "The volunteers are not allowed to touch them.",
+      "People do not bring them."
+     ],
+     "loesung": "Many are glued together, so opening them breaks them.",
+     "erklaerung": "Detailed listening: listen for reasons (“so”, “because”)."
+    },
+    {
+     "id": "aeli-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Who is the guest in the podcast?",
+     "hoertext": "h-podcast",
+     "optionen": [
+      "a history teacher",
+      "a software developer",
+      "the school principal",
+      "a student"
+     ],
+     "loesung": "a history teacher",
+     "erklaerung": "Mr Alvarez teaches history."
+    },
+    {
+     "id": "aeli-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why does Mr Alvarez allow chatbots?",
+     "hoertext": "h-podcast",
+     "optionen": [
+      "Students will use them anyway, so he wants to teach critical use.",
+      "He wants to save time correcting homework.",
+      "The school forces him to.",
+      "He thinks chatbots are always right."
+     ],
+     "loesung": "Students will use them anyway, so he wants to teach critical use.",
+     "erklaerung": "Listen for the reason after the question “Why?”."
+    },
+    {
+     "id": "aeli-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How did he change his assignments?",
+     "hoertext": "h-podcast",
+     "optionen": [
+      "Students compare the chatbot’s answer with two primary sources and explain mistakes.",
+      "Students write everything by hand.",
+      "Students may only use one source.",
+      "He stopped giving homework."
+     ],
+     "loesung": "Students compare the chatbot’s answer with two primary sources and explain mistakes.",
+     "erklaerung": "Detail: “two primary sources” and “explain every mistake”."
+    },
+    {
+     "id": "aeli-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What happened last month?",
+     "hoertext": "h-podcast",
+     "optionen": [
+      "A chatbot invented a quote from a president.",
+      "A student was caught cheating.",
+      "The class visited a museum.",
+      "The school banned chatbots."
+     ],
+     "loesung": "A chatbot invented a quote from a president.",
+     "erklaerung": "The class “loved catching it”."
+    },
+    {
+     "id": "aeli-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is his attitude towards using chatbots in class?",
+     "hoertext": "h-podcast",
+     "optionen": [
+      "positive, but only with clear rules",
+      "completely negative",
+      "indifferent",
+      "enthusiastic without any limits"
+     ],
+     "loesung": "positive, but only with clear rules",
+     "erklaerung": "Attitude questions: listen for conditions like “but only”."
+    },
+    {
+     "id": "aeli-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the news report about?",
+     "hoertext": "h-news",
+     "optionen": [
+      "a heatwave and its effects",
+      "a football match",
+      "an election",
+      "a flood"
+     ],
+     "loesung": "a heatwave and its effects",
+     "erklaerung": "Global understanding."
+    },
+    {
+     "id": "aeli-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What temperature was reached in Millbrook?",
+     "hoertext": "h-news",
+     "optionen": [
+      "forty-one degrees",
+      "fourteen degrees",
+      "thirty-one degrees",
+      "eleven degrees"
+     ],
+     "loesung": "forty-one degrees",
+     "erklaerung": "Numbers often appear in distractors in similar forms."
+    },
+    {
+     "id": "aeli-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What has the council banned?",
+     "hoertext": "h-news",
+     "optionen": [
+      "the use of garden hoses",
+      "swimming in the river",
+      "all outdoor events",
+      "driving cars"
+     ],
+     "loesung": "the use of garden hoses",
+     "erklaerung": "Residents should also report leaking pipes."
+    },
+    {
+     "id": "aeli-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When should older people stay indoors?",
+     "hoertext": "h-news",
+     "optionen": [
+      "between 11 a.m. and 4 p.m.",
+      "all day",
+      "only in the evening",
+      "between 8 and 10 a.m."
+     ],
+     "loesung": "between 11 a.m. and 4 p.m.",
+     "erklaerung": "Detailed listening for times."
+    },
+    {
+     "id": "aeli-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What has happened to the number of heatstroke patients?",
+     "hoertext": "h-news",
+     "optionen": [
+      "It has doubled since last week.",
+      "It has halved.",
+      "It is the same as last year.",
+      "There are no patients."
+     ],
+     "loesung": "It has doubled since last week.",
+     "erklaerung": "“has doubled since last week”."
+    },
+    {
+     "id": "aeli-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What do forecasters expect?",
+     "hoertext": "h-news",
+     "optionen": [
+      "cooler weather from Sunday with a storm front",
+      "more heat for another month",
+      "snow on Saturday",
+      "no change"
+     ],
+     "loesung": "cooler weather from Sunday with a storm front",
+     "erklaerung": "Listen to the final sentence of news reports."
+    },
+    {
+     "id": "aeli-017",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the listening styles.",
+     "loesung": [
+      [
+       "global listening",
+       "understanding the main idea"
+      ],
+      [
+       "selective listening",
+       "picking out specific information"
+      ],
+      [
+       "detailed listening",
+       "understanding everything precisely"
+      ]
+     ],
+     "erklaerung": "Read the questions first to know which style is needed."
+    },
+    {
+     "id": "aeli-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What should you do before the recording starts?",
+     "optionen": [
+      "read the tasks and underline key words",
+      "close your eyes and relax",
+      "write your name only",
+      "translate the questions into German"
+     ],
+     "loesung": "read the tasks and underline key words",
+     "erklaerung": "Then you know what to listen for."
+    },
+    {
+     "id": "aeli-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why are distractors in listening tasks often mentioned in the recording?",
+     "optionen": [
+      "to test whether you understand details, not just recognise words",
+      "by mistake",
+      "to make the recording longer",
+      "to confuse the speaker"
+     ],
+     "loesung": "to test whether you understand details, not just recognise words",
+     "erklaerung": "Example: “Saving money” is mentioned, but it is not the main reason."
+    },
+    {
+     "id": "aeli-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "How can you use the second time you hear a recording best?",
+     "optionen": [
+      "check the answers you are unsure about and listen for missing details",
+      "start writing a summary",
+      "stop listening because you heard it already",
+      "translate the recording"
+     ],
+     "loesung": "check the answers you are unsure about and listen for missing details",
+     "erklaerung": "How often you hear a recording depends on your state’s rules. In Lumen you can replay it as often as you like."
+    }
+   ]
+  }
+ ],
+ "hoertexte": {
+  "h-repair": {
+   "titel": "Radio interview: the repair café (fictional)",
+   "kontext": "Context 1 · Local radio interview",
+   "stimmen": {
+    "A": "Host",
+    "B": "Organiser"
+   },
+   "zeilen": [
+    [
+     "A",
+     "Good morning and welcome back to Morning Talk. My guest today is Ellen Brooks, who runs the repair café in our town library."
+    ],
+    [
+     "B",
+     "Good morning. Thanks for having me."
+    ],
+    [
+     "A",
+     "So, Ellen, what exactly happens at a repair café?"
+    ],
+    [
+     "B",
+     "Once a month, on the first Saturday, people bring broken things: toasters, bikes, jackets, even laptops. Volunteers help them fix them, for free."
+    ],
+    [
+     "A",
+     "And how many volunteers do you have?"
+    ],
+    [
+     "B",
+     "At the moment twelve. Most of them are retired engineers, but last year three students from the sixth form joined us."
+    ],
+    [
+     "A",
+     "Why do you think people come?"
+    ],
+    [
+     "B",
+     "Partly to save money, of course. But I think the main reason is that people are tired of throwing things away. They want to learn how things work."
+    ],
+    [
+     "A",
+     "Is there anything you cannot repair?"
+    ],
+    [
+     "B",
+     "Mobile phones are the hardest. Many are glued together, so you cannot open them without breaking them."
+    ],
+    [
+     "A",
+     "Ellen Brooks, thank you very much."
+    ]
+   ]
+  },
+  "h-podcast": {
+   "titel": "Podcast: chatbots in the classroom (fictional)",
+   "kontext": "Context 2 · School podcast",
+   "stimmen": {
+    "A": "Student host",
+    "B": "Teacher"
+   },
+   "zeilen": [
+    [
+     "A",
+     "Hi everyone, this is Lincoln High’s podcast. Today I am talking to Mr Alvarez, who teaches history."
+    ],
+    [
+     "B",
+     "Hi, glad to be here."
+    ],
+    [
+     "A",
+     "Mr Alvarez, you allow students to use AI chatbots in your class. Why?"
+    ],
+    [
+     "B",
+     "Because they will use them anyway. I would rather teach them to use the tools critically than pretend the tools do not exist."
+    ],
+    [
+     "A",
+     "But aren’t you worried that students just copy the answers?"
+    ],
+    [
+     "B",
+     "Sure, that is a risk. So I changed my assignments. Students now have to compare the chatbot’s answer with two primary sources and explain every mistake they find."
+    ],
+    [
+     "A",
+     "And do they find mistakes?"
+    ],
+    [
+     "B",
+     "All the time. Last month, a chatbot invented a quote from a president. The class loved catching it."
+    ],
+    [
+     "A",
+     "Would you recommend this to other teachers?"
+    ],
+    [
+     "B",
+     "Yes, but only with clear rules. Without rules, it becomes a shortcut instead of a learning tool."
+    ]
+   ]
+  },
+  "h-news": {
+   "titel": "News report: heatwave and water (fictional)",
+   "kontext": "Context 3 · News report",
+   "stimmen": {
+    "A": "Newsreader"
+   },
+   "zeilen": [
+    [
+     "A",
+     "Here is the news. A heatwave has hit the south-east of the country for the eleventh day in a row."
+    ],
+    [
+     "A",
+     "In the small town of Millbrook, temperatures reached forty-one degrees yesterday afternoon."
+    ],
+    [
+     "A",
+     "The local council has banned the use of garden hoses and asked residents to report leaking pipes."
+    ],
+    [
+     "A",
+     "Hospitals say the number of patients with heatstroke has doubled since last week."
+    ],
+    [
+     "A",
+     "Older people are advised to stay indoors between eleven in the morning and four in the afternoon and to drink plenty of water."
+    ],
+    [
+     "A",
+     "Forecasters expect cooler weather from Sunday, when a storm front is set to arrive."
+    ]
+   ]
+  }
+ }
+}

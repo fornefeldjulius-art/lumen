@@ -1,0 +1,3932 @@
+{
+ "id": "gs-deutsch",
+ "titel": "Deutsch Grundschule",
+ "stufe": "grundschule",
+ "fach": "deutsch",
+ "klassen": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Deutsch Primarbereich (Sprechen und Zuhören, Schreiben, Lesen, Sprache und Sprachgebrauch untersuchen)",
+ "texte": {
+  "t-igel": {
+   "titel": "Paula und der Igel (Übungstext)",
+   "art": "Geschichte",
+   "zeilen": [
+    "Paula spielt im Garten.",
+    "Unter dem Busch raschelt es.",
+    "Ein kleiner Igel schaut heraus.",
+    "Er hat viele Stacheln und eine spitze Nase.",
+    "Paula holt eine Schale mit Wasser.",
+    "Der Igel trinkt und schnüffelt.",
+    "Dann läuft er langsam zurück unter den Busch.",
+    "Paula lächelt. Morgen will sie wieder nachsehen."
+   ]
+  },
+  "t-ausflug": {
+   "titel": "Der Ausflug zum Bauernhof (Übungstext)",
+   "art": "Geschichte",
+   "zeilen": [
+    "Am Mittwoch fährt die Klasse 3a mit dem Bus zu einem Bauernhof.",
+    "Bauer Kemal zeigt den Kindern den Kuhstall. Dort stehen zwölf Kühe.",
+    "Jede Kuh gibt jeden Tag viele Liter Milch.",
+    "Danach dürfen die Kinder die Hühner füttern.",
+    "Ben sammelt sieben Eier ein und legt sie vorsichtig in einen Korb.",
+    "Zum Schluss gibt es für alle ein Glas frische Milch.",
+    "Lina findet: Das war der schönste Ausflug des Jahres!"
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "gs-buchstaben",
+   "titel": "Buchstaben und Laute",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "gdbu-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🍎 Apfel?",
+     "optionen": [
+      "A",
+      "H",
+      "R"
+     ],
+     "loesung": "A",
+     "erklaerung": "Apfel beginnt mit A.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt ⚽ Ball?",
+     "optionen": [
+      "B",
+      "E",
+      "N"
+     ],
+     "loesung": "B",
+     "erklaerung": "Ball beginnt mit B.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt ☀️ Sonne?",
+     "optionen": [
+      "S",
+      "I",
+      "L"
+     ],
+     "loesung": "S",
+     "erklaerung": "Sonne beginnt mit S.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🐭 Maus?",
+     "optionen": [
+      "M",
+      "T",
+      "K"
+     ],
+     "loesung": "M",
+     "erklaerung": "Maus beginnt mit M.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🐶 Hund?",
+     "optionen": [
+      "H",
+      "R",
+      "A"
+     ],
+     "loesung": "H",
+     "erklaerung": "Hund beginnt mit H.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🍦 Eis?",
+     "optionen": [
+      "E",
+      "N",
+      "B"
+     ],
+     "loesung": "E",
+     "erklaerung": "Eis beginnt mit E.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🦔 Igel?",
+     "optionen": [
+      "I",
+      "L",
+      "S"
+     ],
+     "loesung": "I",
+     "erklaerung": "Igel beginnt mit I.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🍅 Tomate?",
+     "optionen": [
+      "T",
+      "K",
+      "M"
+     ],
+     "loesung": "T",
+     "erklaerung": "Tomate beginnt mit T.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🌹 Rose?",
+     "optionen": [
+      "R",
+      "A",
+      "H"
+     ],
+     "loesung": "R",
+     "erklaerung": "Rose beginnt mit R.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 👃 Nase?",
+     "optionen": [
+      "N",
+      "B",
+      "E"
+     ],
+     "loesung": "N",
+     "erklaerung": "Nase beginnt mit N.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🦁 Löwe?",
+     "optionen": [
+      "L",
+      "S",
+      "I"
+     ],
+     "loesung": "L",
+     "erklaerung": "Löwe beginnt mit L.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🐄 Kuh?",
+     "optionen": [
+      "K",
+      "M",
+      "T"
+     ],
+     "loesung": "K",
+     "erklaerung": "Kuh beginnt mit K.",
+     "tags": [
+      "anlaut"
+     ]
+    },
+    {
+     "id": "gdbu-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Buchstaben hat das Wort MAUS?",
+     "loesung": 4,
+     "erklaerung": "M – A – U – S: 4 Buchstaben."
+    },
+    {
+     "id": "gdbu-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Buchstaben hat das Wort HUND?",
+     "loesung": 4,
+     "erklaerung": "H – U – N – D: 4 Buchstaben."
+    },
+    {
+     "id": "gdbu-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Buchstaben hat das Wort OMA?",
+     "loesung": 3,
+     "erklaerung": "O – M – A: 3 Buchstaben."
+    },
+    {
+     "id": "gdbu-016",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Buchstaben hat das Wort SONNE?",
+     "loesung": 5,
+     "erklaerung": "S – O – N – N – E: 5 Buchstaben."
+    },
+    {
+     "id": "gdbu-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Buchstabe ist ein Selbstlaut (Vokal)?",
+     "optionen": [
+      "O",
+      "M",
+      "T",
+      "R"
+     ],
+     "loesung": "O",
+     "erklaerung": "Selbstlaute: A, E, I, O, U."
+    },
+    {
+     "id": "gdbu-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort reimt sich auf „Haus“?",
+     "optionen": [
+      "Maus",
+      "Hose",
+      "Hund",
+      "Hand"
+     ],
+     "loesung": "Maus",
+     "erklaerung": "Haus – Maus: Das Ende klingt gleich."
+    },
+    {
+     "id": "gdbu-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort reimt sich auf „Tisch“?",
+     "optionen": [
+      "Fisch",
+      "Tasse",
+      "Stuhl",
+      "Tür"
+     ],
+     "loesung": "Fisch",
+     "erklaerung": "Tisch – Fisch."
+    },
+    {
+     "id": "gdbu-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welchem Buchstaben beginnt 🐦 Vogel?",
+     "optionen": [
+      "V",
+      "F",
+      "W"
+     ],
+     "loesung": "V",
+     "erklaerung": "Man hört ein F, man schreibt aber V. Vogel ist ein Merkwort."
+    }
+   ],
+   "leitidee": "Lesen",
+   "klassen": [
+    1
+   ]
+  },
+  {
+   "id": "gs-silben",
+   "titel": "Silben",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-buchstaben"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdsi-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Banane“? Klatsche mit!",
+     "loesung": 3,
+     "erklaerung": "Ba-na-ne: 3 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Apfel“? Klatsche mit!",
+     "loesung": 2,
+     "erklaerung": "Ap-fel: 2 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Hund“? Klatsche mit!",
+     "loesung": 1,
+     "erklaerung": "Hund: 1 Silbe.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Schmetterling“? Klatsche mit!",
+     "loesung": 3,
+     "erklaerung": "Schmet-ter-ling: 3 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Telefon“? Klatsche mit!",
+     "loesung": 3,
+     "erklaerung": "Te-le-fon: 3 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Krokodil“? Klatsche mit!",
+     "loesung": 3,
+     "erklaerung": "Kro-ko-dil: 3 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Auto“? Klatsche mit!",
+     "loesung": 2,
+     "erklaerung": "Au-to: 2 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Schokolade“? Klatsche mit!",
+     "loesung": 4,
+     "erklaerung": "Scho-ko-la-de: 4 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Ball“? Klatsche mit!",
+     "loesung": 1,
+     "erklaerung": "Ball: 1 Silbe.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Elefant“? Klatsche mit!",
+     "loesung": 3,
+     "erklaerung": "E-le-fant: 3 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Sonnenblume“? Klatsche mit!",
+     "loesung": 4,
+     "erklaerung": "Son-nen-blu-me: 4 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Silben hat das Wort „Tomate“? Klatsche mit!",
+     "loesung": 3,
+     "erklaerung": "To-ma-te: 3 Silben.",
+     "tags": [
+      "silben"
+     ]
+    },
+    {
+     "id": "gdsi-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie trennt man „Hammer“?",
+     "optionen": [
+      "Ham-mer",
+      "Ha-mmer",
+      "Hamm-er"
+     ],
+     "loesung": "Ham-mer",
+     "erklaerung": "Beim Trennen hilft langsames Sprechen in Silben. „ck“ bleibt zusammen.",
+     "tags": [
+      "trennen"
+     ]
+    },
+    {
+     "id": "gdsi-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie trennt man „Sonne“?",
+     "optionen": [
+      "Son-ne",
+      "So-nne",
+      "Sonn-e"
+     ],
+     "loesung": "Son-ne",
+     "erklaerung": "Beim Trennen hilft langsames Sprechen in Silben. „ck“ bleibt zusammen.",
+     "tags": [
+      "trennen"
+     ]
+    },
+    {
+     "id": "gdsi-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie trennt man „Katze“?",
+     "optionen": [
+      "Kat-ze",
+      "Ka-tze",
+      "Katz-e"
+     ],
+     "loesung": "Kat-ze",
+     "erklaerung": "Beim Trennen hilft langsames Sprechen in Silben. „ck“ bleibt zusammen.",
+     "tags": [
+      "trennen"
+     ]
+    },
+    {
+     "id": "gdsi-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie trennt man „Zucker“?",
+     "optionen": [
+      "Zu-cker",
+      "Zuc-ker",
+      "Zuck-er"
+     ],
+     "loesung": "Zu-cker",
+     "erklaerung": "Beim Trennen hilft langsames Sprechen in Silben. „ck“ bleibt zusammen.",
+     "tags": [
+      "trennen"
+     ]
+    },
+    {
+     "id": "gdsi-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie trennt man „Lampe“?",
+     "optionen": [
+      "Lam-pe",
+      "La-mpe",
+      "Lamp-e"
+     ],
+     "loesung": "Lam-pe",
+     "erklaerung": "Beim Trennen hilft langsames Sprechen in Silben. „ck“ bleibt zusammen.",
+     "tags": [
+      "trennen"
+     ]
+    },
+    {
+     "id": "gdsi-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was hat jede Silbe?",
+     "optionen": [
+      "mindestens einen Selbstlaut (a, e, i, o, u, ä, ö, ü)",
+      "immer drei Buchstaben",
+      "einen großen Buchstaben",
+      "ein Komma"
+     ],
+     "loesung": "mindestens einen Selbstlaut (a, e, i, o, u, ä, ö, ü)",
+     "erklaerung": "Ohne Selbstlaut keine Silbe."
+    },
+    {
+     "id": "gdsi-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort hat zwei Silben?",
+     "optionen": [
+      "Ro-se",
+      "Ba-na-ne",
+      "Baum",
+      "Scho-ko-la-de"
+     ],
+     "loesung": "Ro-se",
+     "erklaerung": "Ro-se: zwei Silben."
+    },
+    {
+     "id": "gdsi-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort hat nur eine Silbe?",
+     "optionen": [
+      "Baum",
+      "Ga-bel",
+      "Re-gen",
+      "Le-ser"
+     ],
+     "loesung": "Baum",
+     "erklaerung": "Baum: einmal klatschen."
+    }
+   ],
+   "leitidee": "Schreiben",
+   "klassen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gs-woerter",
+   "titel": "Wörter lesen",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-buchstaben"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdwo-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🐱?",
+     "optionen": [
+      "Katze",
+      "Kasse",
+      "Tatze"
+     ],
+     "loesung": "Katze",
+     "erklaerung": "🐱 = Katze.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🏠?",
+     "optionen": [
+      "Haus",
+      "Hose",
+      "Maus"
+     ],
+     "loesung": "Haus",
+     "erklaerung": "🏠 = Haus.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🌳?",
+     "optionen": [
+      "Baum",
+      "Raum",
+      "Bein"
+     ],
+     "loesung": "Baum",
+     "erklaerung": "🌳 = Baum.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🐟?",
+     "optionen": [
+      "Fisch",
+      "Tisch",
+      "Fass"
+     ],
+     "loesung": "Fisch",
+     "erklaerung": "🐟 = Fisch.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🚗?",
+     "optionen": [
+      "Auto",
+      "Atom",
+      "Oma"
+     ],
+     "loesung": "Auto",
+     "erklaerung": "🚗 = Auto.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🍞?",
+     "optionen": [
+      "Brot",
+      "Boot",
+      "Brett"
+     ],
+     "loesung": "Brot",
+     "erklaerung": "🍞 = Brot.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🌙?",
+     "optionen": [
+      "Mond",
+      "Mund",
+      "Wand"
+     ],
+     "loesung": "Mond",
+     "erklaerung": "🌙 = Mond.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🐸?",
+     "optionen": [
+      "Frosch",
+      "Fresse",
+      "Flasche"
+     ],
+     "loesung": "Frosch",
+     "erklaerung": "🐸 = Frosch.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🎁?",
+     "optionen": [
+      "Geschenk",
+      "Gespenst",
+      "Geschirr"
+     ],
+     "loesung": "Geschenk",
+     "erklaerung": "🎁 = Geschenk.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt zum Bild 🦒?",
+     "optionen": [
+      "Giraffe",
+      "Gitarre",
+      "Gabel"
+     ],
+     "loesung": "Giraffe",
+     "erklaerung": "🦒 = Giraffe.",
+     "tags": [
+      "lesen"
+     ]
+    },
+    {
+     "id": "gdwo-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt nicht in die Reihe? Apfel – Birne – Banane – Hose",
+     "optionen": [
+      "Hose",
+      "Apfel",
+      "Birne",
+      "Banane"
+     ],
+     "loesung": "Hose",
+     "erklaerung": "Apfel, Birne und Banane sind Obst."
+    },
+    {
+     "id": "gdwo-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort passt nicht in die Reihe? Hund – Katze – Tisch – Pferd",
+     "optionen": [
+      "Tisch",
+      "Hund",
+      "Katze",
+      "Pferd"
+     ],
+     "loesung": "Tisch",
+     "erklaerung": "Hund, Katze und Pferd sind Tiere."
+    },
+    {
+     "id": "gdwo-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist versteckt? SONNEBALLHAUS",
+     "optionen": [
+      "Ball",
+      "Bus",
+      "Hand",
+      "Esel"
+     ],
+     "loesung": "Ball",
+     "erklaerung": "SONNE – BALL – HAUS."
+    },
+    {
+     "id": "gdwo-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Lies genau: Was passt? „Die Katze trinkt …“",
+     "optionen": [
+      "Milch",
+      "Mond",
+      "Mütze",
+      "Messer"
+     ],
+     "loesung": "Milch",
+     "erklaerung": "Eine Katze trinkt Milch."
+    },
+    {
+     "id": "gdwo-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ein Gegenteil von „groß“?",
+     "optionen": [
+      "klein",
+      "dick",
+      "lang",
+      "laut"
+     ],
+     "loesung": "klein",
+     "erklaerung": "groß – klein."
+    },
+    {
+     "id": "gdwo-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ein Gegenteil von „warm“?",
+     "optionen": [
+      "kalt",
+      "heiß",
+      "nass",
+      "hell"
+     ],
+     "loesung": "kalt",
+     "erklaerung": "warm – kalt."
+    },
+    {
+     "id": "gdwo-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Satz passt zum Bild 🐶⚽?",
+     "optionen": [
+      "Der Hund spielt mit dem Ball.",
+      "Die Katze schläft.",
+      "Der Hund isst Brot.",
+      "Der Ball fliegt zum Mond."
+     ],
+     "loesung": "Der Hund spielt mit dem Ball.",
+     "erklaerung": "Hund und Ball sind auf dem Bild."
+    },
+    {
+     "id": "gdwo-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort hat ein ei?",
+     "optionen": [
+      "Eis",
+      "Esel",
+      "Ente",
+      "Igel"
+     ],
+     "loesung": "Eis",
+     "erklaerung": "E-i-s: ei."
+    },
+    {
+     "id": "gdwo-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort hat ein au?",
+     "optionen": [
+      "Haus",
+      "Hose",
+      "Hut",
+      "Hemd"
+     ],
+     "loesung": "Haus",
+     "erklaerung": "H-au-s."
+    },
+    {
+     "id": "gdwo-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist eine Farbe?",
+     "optionen": [
+      "rot",
+      "rund",
+      "Rad",
+      "Rabe"
+     ],
+     "loesung": "rot",
+     "erklaerung": "Rot ist eine Farbe."
+    }
+   ],
+   "leitidee": "Lesen",
+   "klassen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gs-texte",
+   "titel": "Kurze Texte verstehen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-woerter"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdte-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo spielt Paula?",
+     "text": "t-igel",
+     "optionen": [
+      "im Garten",
+      "in der Schule",
+      "im Wald",
+      "im Zimmer"
+     ],
+     "loesung": "im Garten",
+     "erklaerung": "Zeile 1."
+    },
+    {
+     "id": "gdte-002",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Tier sieht Paula?",
+     "text": "t-igel",
+     "optionen": [
+      "einen Igel",
+      "eine Katze",
+      "einen Hasen",
+      "eine Maus"
+     ],
+     "loesung": "einen Igel",
+     "erklaerung": "Zeile 3."
+    },
+    {
+     "id": "gdte-003",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo versteckt sich der Igel?",
+     "text": "t-igel",
+     "optionen": [
+      "unter dem Busch",
+      "im Haus",
+      "auf dem Baum",
+      "im Teich"
+     ],
+     "loesung": "unter dem Busch",
+     "erklaerung": "Zeile 2 und 7."
+    },
+    {
+     "id": "gdte-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bringt Paula dem Igel?",
+     "text": "t-igel",
+     "optionen": [
+      "eine Schale mit Wasser",
+      "ein Stück Kuchen",
+      "Milch",
+      "einen Ball"
+     ],
+     "loesung": "eine Schale mit Wasser",
+     "erklaerung": "Zeile 5. Igel sollen Wasser und keine Milch bekommen."
+    },
+    {
+     "id": "gdte-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie sieht der Igel aus?",
+     "text": "t-igel",
+     "optionen": [
+      "Er hat viele Stacheln und eine spitze Nase.",
+      "Er hat lange Ohren.",
+      "Er hat Flügel.",
+      "Er ist ganz groß."
+     ],
+     "loesung": "Er hat viele Stacheln und eine spitze Nase.",
+     "erklaerung": "Zeile 4."
+    },
+    {
+     "id": "gdte-006",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie fühlt sich Paula am Ende?",
+     "text": "t-igel",
+     "optionen": [
+      "froh",
+      "wütend",
+      "traurig",
+      "ängstlich"
+     ],
+     "loesung": "froh",
+     "erklaerung": "Sie lächelt (Zeile 8)."
+    },
+    {
+     "id": "gdte-007",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was will Paula morgen machen?",
+     "text": "t-igel",
+     "optionen": [
+      "wieder nach dem Igel sehen",
+      "in den Urlaub fahren",
+      "den Igel mitnehmen",
+      "den Busch abschneiden"
+     ],
+     "loesung": "wieder nach dem Igel sehen",
+     "erklaerung": "Zeile 8."
+    },
+    {
+     "id": "gdte-008",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wohin fährt die Klasse 3a?",
+     "text": "t-ausflug",
+     "optionen": [
+      "zu einem Bauernhof",
+      "in den Zoo",
+      "ins Museum",
+      "ans Meer"
+     ],
+     "loesung": "zu einem Bauernhof",
+     "erklaerung": "Zeile 1."
+    },
+    {
+     "id": "gdte-009",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Womit fährt die Klasse?",
+     "text": "t-ausflug",
+     "optionen": [
+      "mit dem Bus",
+      "mit dem Zug",
+      "mit dem Fahrrad",
+      "zu Fuß"
+     ],
+     "loesung": "mit dem Bus",
+     "erklaerung": "Zeile 1."
+    },
+    {
+     "id": "gdte-010",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Kühe stehen im Stall?",
+     "text": "t-ausflug",
+     "optionen": [
+      "zwölf",
+      "sieben",
+      "drei",
+      "zwanzig"
+     ],
+     "loesung": "zwölf",
+     "erklaerung": "Zeile 2."
+    },
+    {
+     "id": "gdte-011",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Eier sammelt Ben?",
+     "text": "t-ausflug",
+     "optionen": [
+      "sieben",
+      "zwölf",
+      "zwei",
+      "zehn"
+     ],
+     "loesung": "sieben",
+     "erklaerung": "Zeile 5."
+    },
+    {
+     "id": "gdte-012",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt der Bauer?",
+     "text": "t-ausflug",
+     "optionen": [
+      "Kemal",
+      "Ben",
+      "Lina",
+      "Paul"
+     ],
+     "loesung": "Kemal",
+     "erklaerung": "Zeile 2."
+    },
+    {
+     "id": "gdte-013",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bekommen alle Kinder zum Schluss?",
+     "text": "t-ausflug",
+     "optionen": [
+      "ein Glas frische Milch",
+      "ein Ei",
+      "ein Eis",
+      "einen Apfel"
+     ],
+     "loesung": "ein Glas frische Milch",
+     "erklaerung": "Zeile 6."
+    },
+    {
+     "id": "gdte-014",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "An welchem Tag ist der Ausflug?",
+     "text": "t-ausflug",
+     "optionen": [
+      "am Mittwoch",
+      "am Montag",
+      "am Freitag",
+      "am Sonntag"
+     ],
+     "loesung": "am Mittwoch",
+     "erklaerung": "Zeile 1."
+    },
+    {
+     "id": "gdte-015",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie findet Lina den Ausflug?",
+     "text": "t-ausflug",
+     "optionen": [
+      "Sie findet ihn sehr schön.",
+      "Sie findet ihn langweilig.",
+      "Sie war nicht dabei.",
+      "Sie hat Angst vor Kühen."
+     ],
+     "loesung": "Sie findet ihn sehr schön.",
+     "erklaerung": "Zeile 7: der schönste Ausflug des Jahres."
+    },
+    {
+     "id": "gdte-016",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Warum legt Ben die Eier vorsichtig in den Korb?",
+     "text": "t-ausflug",
+     "optionen": [
+      "damit sie nicht kaputtgehen",
+      "weil sie heiß sind",
+      "weil sie schwer sind",
+      "weil sie aus Schokolade sind"
+     ],
+     "loesung": "damit sie nicht kaputtgehen",
+     "erklaerung": "Eier zerbrechen leicht."
+    },
+    {
+     "id": "gdte-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was hilft dir, einen Text gut zu verstehen?",
+     "optionen": [
+      "langsam lesen und bei Fragen im Text nachschauen",
+      "ganz schnell lesen",
+      "nur die Überschrift lesen",
+      "die Wörter raten"
+     ],
+     "loesung": "langsam lesen und bei Fragen im Text nachschauen",
+     "erklaerung": "Antworten stehen oft im Text."
+    },
+    {
+     "id": "gdte-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist eine Überschrift?",
+     "optionen": [
+      "der Name des Textes, der oben steht",
+      "der letzte Satz",
+      "ein Bild",
+      "eine Seitenzahl"
+     ],
+     "loesung": "der Name des Textes, der oben steht",
+     "erklaerung": "Sie verrät oft, worum es geht."
+    },
+    {
+     "id": "gdte-019",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Überschrift passt auch zum Text?",
+     "text": "t-igel",
+     "optionen": [
+      "Ein Besuch im Garten",
+      "Der große Sturm",
+      "Paula fährt Fahrrad",
+      "Im Schwimmbad"
+     ],
+     "loesung": "Ein Besuch im Garten",
+     "erklaerung": "Der Igel besucht Paula im Garten."
+    },
+    {
+     "id": "gdte-020",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Tiere kommen im Text vor?",
+     "text": "t-ausflug",
+     "optionen": [
+      "Kühe und Hühner",
+      "Pferde und Schweine",
+      "Hunde und Katzen",
+      "Schafe und Ziegen"
+     ],
+     "loesung": "Kühe und Hühner",
+     "erklaerung": "Zeile 2 und 4."
+    }
+   ],
+   "leitidee": "Lesen",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-gross",
+   "titel": "Groß- und Kleinschreibung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-woerter"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdgk-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der ___ bellt.",
+     "optionen": [
+      "Hund",
+      "hund"
+     ],
+     "loesung": "Hund",
+     "erklaerung": "Namenwörter (Nomen) schreibt man groß."
+    },
+    {
+     "id": "gdgk-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ich ___ gern.",
+     "optionen": [
+      "male",
+      "Male"
+     ],
+     "loesung": "male",
+     "erklaerung": "Tunwörter (Verben) schreibt man klein."
+    },
+    {
+     "id": "gdgk-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Blume ist ___.",
+     "optionen": [
+      "rot",
+      "Rot"
+     ],
+     "loesung": "rot",
+     "erklaerung": "Wiewörter (Adjektive) schreibt man klein."
+    },
+    {
+     "id": "gdgk-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ scheint die Sonne.",
+     "optionen": [
+      "Heute",
+      "heute"
+     ],
+     "loesung": "Heute",
+     "erklaerung": "Am Satzanfang schreibt man groß."
+    },
+    {
+     "id": "gdgk-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wir spielen mit dem ___.",
+     "optionen": [
+      "Ball",
+      "ball"
+     ],
+     "loesung": "Ball",
+     "erklaerung": "Nomen: der Ball."
+    },
+    {
+     "id": "gdgk-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mein Freund heißt ___.",
+     "optionen": [
+      "Tim",
+      "tim"
+     ],
+     "loesung": "Tim",
+     "erklaerung": "Namen schreibt man groß."
+    },
+    {
+     "id": "gdgk-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katze ist ___.",
+     "optionen": [
+      "schnell",
+      "Schnell"
+     ],
+     "loesung": "schnell",
+     "erklaerung": "Adjektiv: klein."
+    },
+    {
+     "id": "gdgk-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wir ___ im Garten.",
+     "optionen": [
+      "spielen",
+      "Spielen"
+     ],
+     "loesung": "spielen",
+     "erklaerung": "Verb: klein."
+    },
+    {
+     "id": "gdgk-009",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ich esse einen ___.",
+     "optionen": [
+      "Apfel",
+      "apfel"
+     ],
+     "loesung": "Apfel",
+     "erklaerung": "Nomen: der Apfel."
+    },
+    {
+     "id": "gdgk-010",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "In der ___ sind viele Kinder.",
+     "optionen": [
+      "Schule",
+      "schule"
+     ],
+     "loesung": "Schule",
+     "erklaerung": "Nomen: die Schule."
+    },
+    {
+     "id": "gdgk-011",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die ___ ist lieb.",
+     "optionen": [
+      "Oma",
+      "oma"
+     ],
+     "loesung": "Oma",
+     "erklaerung": "Nomen: die Oma."
+    },
+    {
+     "id": "gdgk-012",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der Kuchen ist ___.",
+     "optionen": [
+      "lecker",
+      "Lecker"
+     ],
+     "loesung": "lecker",
+     "erklaerung": "Adjektiv: klein."
+    },
+    {
+     "id": "gdgk-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Woran erkennst du ein Nomen?",
+     "optionen": [
+      "Man kann „der“, „die“ oder „das“ davorsetzen.",
+      "Es endet immer auf -en.",
+      "Es ist immer kurz.",
+      "Es ist eine Farbe."
+     ],
+     "loesung": "Man kann „der“, „die“ oder „das“ davorsetzen.",
+     "erklaerung": "der Tisch, die Tasse, das Haus."
+    },
+    {
+     "id": "gdgk-014",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der *hund* spielt im Garten.",
+     "loesung": "Hund",
+     "erklaerung": "Nomen schreibt man groß."
+    },
+    {
+     "id": "gdgk-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Im Sommer *Schwimmen* wir im See.",
+     "loesung": "schwimmen",
+     "erklaerung": "Verben schreibt man klein."
+    },
+    {
+     "id": "gdgk-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "*die* Sonne scheint.",
+     "loesung": "Die",
+     "erklaerung": "Am Satzanfang groß."
+    },
+    {
+     "id": "gdgk-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Mein Bruder hat eine neue *jacke*.",
+     "loesung": "Jacke",
+     "erklaerung": "die Jacke: Nomen, groß."
+    },
+    {
+     "id": "gdgk-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort schreibt man groß?",
+     "optionen": [
+      "Tasche",
+      "laufen",
+      "blau",
+      "schnell"
+     ],
+     "loesung": "Tasche",
+     "erklaerung": "die Tasche: Nomen."
+    },
+    {
+     "id": "gdgk-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort schreibt man klein?",
+     "optionen": [
+      "springen",
+      "Pferd",
+      "Garten",
+      "Mama"
+     ],
+     "loesung": "springen",
+     "erklaerung": "Verb: klein."
+    },
+    {
+     "id": "gdgk-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was schreibt man in „Das Laufen macht Spaß“ groß?",
+     "optionen": [
+      "Das und Laufen",
+      "nur Spaß",
+      "nur macht",
+      "nichts"
+     ],
+     "loesung": "Das und Laufen",
+     "erklaerung": "„Das“ am Satzanfang, „Laufen“ mit Artikel wird zum Nomen."
+    }
+   ],
+   "leitidee": "Schreiben",
+   "klassen": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-wortarten",
+   "titel": "Nomen, Verben, Adjektive",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-gross"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdwa-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „Baum“?",
+     "optionen": [
+      "Nomen",
+      "Verb",
+      "Adjektiv"
+     ],
+     "loesung": "Nomen",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „laufen“?",
+     "optionen": [
+      "Verb",
+      "Nomen",
+      "Adjektiv"
+     ],
+     "loesung": "Verb",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „groß“?",
+     "optionen": [
+      "Adjektiv",
+      "Nomen",
+      "Verb"
+     ],
+     "loesung": "Adjektiv",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „Kind“?",
+     "optionen": [
+      "Nomen",
+      "Verb",
+      "Adjektiv"
+     ],
+     "loesung": "Nomen",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „lachen“?",
+     "optionen": [
+      "Verb",
+      "Nomen",
+      "Adjektiv"
+     ],
+     "loesung": "Verb",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „weich“?",
+     "optionen": [
+      "Adjektiv",
+      "Nomen",
+      "Verb"
+     ],
+     "loesung": "Adjektiv",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „Schule“?",
+     "optionen": [
+      "Nomen",
+      "Verb",
+      "Adjektiv"
+     ],
+     "loesung": "Nomen",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „singen“?",
+     "optionen": [
+      "Verb",
+      "Nomen",
+      "Adjektiv"
+     ],
+     "loesung": "Verb",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „bunt“?",
+     "optionen": [
+      "Adjektiv",
+      "Nomen",
+      "Verb"
+     ],
+     "loesung": "Adjektiv",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „Freund“?",
+     "optionen": [
+      "Nomen",
+      "Verb",
+      "Adjektiv"
+     ],
+     "loesung": "Nomen",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „schreiben“?",
+     "optionen": [
+      "Verb",
+      "Nomen",
+      "Adjektiv"
+     ],
+     "loesung": "Verb",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wortart ist „leise“?",
+     "optionen": [
+      "Adjektiv",
+      "Nomen",
+      "Verb"
+     ],
+     "loesung": "Adjektiv",
+     "erklaerung": "Nomen: der/die/das. Verb: was man tut. Adjektiv: wie etwas ist.",
+     "tags": [
+      "wortart"
+     ]
+    },
+    {
+     "id": "gdwa-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Wörter den Wortarten zu.",
+     "loesung": [
+      [
+       "Tisch",
+       "Nomen (Namenwort)"
+      ],
+      [
+       "rennen",
+       "Verb (Tunwort)"
+      ],
+      [
+       "schnell",
+       "Adjektiv (Wiewort)"
+      ]
+     ],
+     "erklaerung": "Jede Wortart hat ihre Aufgabe."
+    },
+    {
+     "id": "gdwa-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist ein Verb? „Das Kind malt ein Bild.“",
+     "optionen": [
+      "malt",
+      "Kind",
+      "Bild",
+      "das"
+     ],
+     "loesung": "malt",
+     "erklaerung": "Was tut das Kind? Es malt."
+    },
+    {
+     "id": "gdwa-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist ein Adjektiv? „Der kleine Hund bellt.“",
+     "optionen": [
+      "kleine",
+      "Hund",
+      "bellt",
+      "der"
+     ],
+     "loesung": "kleine",
+     "erklaerung": "Wie ist der Hund? klein."
+    },
+    {
+     "id": "gdwa-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist ein Nomen? „Lisa liest ein spannendes Buch.“",
+     "optionen": [
+      "Buch",
+      "liest",
+      "spannendes",
+      "ein"
+     ],
+     "loesung": "Buch",
+     "erklaerung": "das Buch."
+    },
+    {
+     "id": "gdwa-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Steigere: schnell – schneller – …",
+     "optionen": [
+      "am schnellsten",
+      "am schnellen",
+      "schnellerer",
+      "am meisten schnell"
+     ],
+     "loesung": "am schnellsten",
+     "erklaerung": "Adjektive kann man steigern."
+    },
+    {
+     "id": "gdwa-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Form passt? „Ich ___ nach Hause.“ (gehen)",
+     "optionen": [
+      "gehe",
+      "gehen",
+      "geht",
+      "gehst"
+     ],
+     "loesung": "gehe",
+     "erklaerung": "ich gehe, du gehst, er geht."
+    },
+    {
+     "id": "gdwa-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist ein Begleiter (Artikel)?",
+     "optionen": [
+      "die",
+      "Haus",
+      "rot",
+      "laufen"
+     ],
+     "loesung": "die",
+     "erklaerung": "der, die, das, ein, eine sind Begleiter."
+    },
+    {
+     "id": "gdwa-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Adjektiv passt? „Der Elefant ist sehr ___.“",
+     "optionen": [
+      "groß",
+      "klein",
+      "leicht",
+      "schnell wie ein Blitz"
+     ],
+     "loesung": "groß",
+     "erklaerung": "Elefanten sind groß."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-mehrzahl",
+   "titel": "Einzahl und Mehrzahl",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-woerter"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdmz-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „das Haus“?",
+     "optionen": [
+      "die Häuser",
+      "die Hause",
+      "die Hausen"
+     ],
+     "loesung": "die Häuser",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „das Kind“?",
+     "optionen": [
+      "die Kinder",
+      "die Kinde",
+      "die Kinds"
+     ],
+     "loesung": "die Kinder",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „die Maus“?",
+     "optionen": [
+      "die Mäuse",
+      "die Mause",
+      "die Mäusen"
+     ],
+     "loesung": "die Mäuse",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „der Baum“?",
+     "optionen": [
+      "die Bäume",
+      "die Baume",
+      "die Baumen"
+     ],
+     "loesung": "die Bäume",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „der Ball“?",
+     "optionen": [
+      "die Bälle",
+      "die Balle",
+      "die Balls"
+     ],
+     "loesung": "die Bälle",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „das Buch“?",
+     "optionen": [
+      "die Bücher",
+      "die Buche",
+      "die Buchs"
+     ],
+     "loesung": "die Bücher",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „das Auto“?",
+     "optionen": [
+      "die Autos",
+      "die Autoe",
+      "die Autonen"
+     ],
+     "loesung": "die Autos",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „der Apfel“?",
+     "optionen": [
+      "die Äpfel",
+      "die Apfels",
+      "die Apfeln"
+     ],
+     "loesung": "die Äpfel",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „die Blume“?",
+     "optionen": [
+      "die Blumen",
+      "die Blumes",
+      "die Blümer"
+     ],
+     "loesung": "die Blumen",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „der Vogel“?",
+     "optionen": [
+      "die Vögel",
+      "die Vogels",
+      "die Vogeln"
+     ],
+     "loesung": "die Vögel",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „der Tisch“?",
+     "optionen": [
+      "die Tische",
+      "die Tischen",
+      "die Tischs"
+     ],
+     "loesung": "die Tische",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Mehrzahl von „die Hand“?",
+     "optionen": [
+      "die Hände",
+      "die Hands",
+      "die Handen"
+     ],
+     "loesung": "die Hände",
+     "erklaerung": "Mehrzahl = viele. Oft ändert sich auch der Selbstlaut: a → ä, u → ü, au → äu.",
+     "tags": [
+      "mehrzahl"
+     ]
+    },
+    {
+     "id": "gdmz-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Einzahl von „die Hunde“?",
+     "optionen": [
+      "der Hund",
+      "die Hund",
+      "das Hund"
+     ],
+     "loesung": "der Hund",
+     "erklaerung": "Einzahl = eins."
+    },
+    {
+     "id": "gdmz-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Einzahl von „die Füße“?",
+     "optionen": [
+      "der Fuß",
+      "die Fuß",
+      "das Füß"
+     ],
+     "loesung": "der Fuß",
+     "erklaerung": "Einzahl = eins."
+    },
+    {
+     "id": "gdmz-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt die Einzahl von „die Bälle“?",
+     "optionen": [
+      "der Ball",
+      "die Bäll",
+      "das Ball"
+     ],
+     "loesung": "der Ball",
+     "erklaerung": "Einzahl = eins."
+    },
+    {
+     "id": "gdmz-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie hilft dir die Mehrzahl beim Schreiben von „Hund“?",
+     "optionen": [
+      "Hunde – man hört das d.",
+      "Hunte – man hört das t.",
+      "Hunden – man hört das n.",
+      "Gar nicht."
+     ],
+     "loesung": "Hunde – man hört das d.",
+     "erklaerung": "Verlängern: Hund → Hunde."
+    },
+    {
+     "id": "gdmz-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort steht in der Mehrzahl?",
+     "optionen": [
+      "Stühle",
+      "Stuhl",
+      "Tür",
+      "Bett"
+     ],
+     "loesung": "Stühle",
+     "erklaerung": "die Stühle = viele."
+    },
+    {
+     "id": "gdmz-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele sind „ein Paar Schuhe“? 👟👟",
+     "loesung": 2,
+     "erklaerung": "Ein Paar = zwei."
+    },
+    {
+     "id": "gdmz-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Mehrzahl ist richtig?",
+     "optionen": [
+      "die Busse",
+      "die Buse",
+      "die Bussen",
+      "die Büsse"
+     ],
+     "loesung": "die Busse",
+     "erklaerung": "der Bus – die Busse."
+    },
+    {
+     "id": "gdmz-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort hat keine Mehrzahl?",
+     "optionen": [
+      "die Milch",
+      "der Hund",
+      "das Bild",
+      "die Katze"
+     ],
+     "loesung": "die Milch",
+     "erklaerung": "Milch kann man nicht zählen."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch",
+   "klassen": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-artikel",
+   "titel": "Begleiter: der, die, das",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "gs-woerter"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdar-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Hund",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "der",
+     "erklaerung": "Es heißt: der Hund.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Katze",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "Es heißt: die Katze.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Haus",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "das",
+     "erklaerung": "Es heißt: das Haus.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Sonne",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "Es heißt: die Sonne.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Mond",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "der",
+     "erklaerung": "Es heißt: der Mond.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Auto",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "das",
+     "erklaerung": "Es heißt: das Auto.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Blume",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "Es heißt: die Blume.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Baum",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "der",
+     "erklaerung": "Es heißt: der Baum.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-009",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Buch",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "das",
+     "erklaerung": "Es heißt: das Buch.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-010",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Tür",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "Es heißt: die Tür.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-011",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Stuhl",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "der",
+     "erklaerung": "Es heißt: der Stuhl.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-012",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Bett",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "das",
+     "erklaerung": "Es heißt: das Bett.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-013",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Schule",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "Es heißt: die Schule.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-014",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "___ Apfel",
+     "optionen": [
+      "der",
+      "die",
+      "das"
+     ],
+     "loesung": "der",
+     "erklaerung": "Es heißt: der Apfel.",
+     "tags": [
+      "artikel"
+     ]
+    },
+    {
+     "id": "gdar-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ich sehe ___ Hund.",
+     "optionen": [
+      "einen",
+      "eine",
+      "ein"
+     ],
+     "loesung": "einen",
+     "erklaerung": "der Hund → einen Hund."
+    },
+    {
+     "id": "gdar-016",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ich habe ___ Katze.",
+     "optionen": [
+      "eine",
+      "einen",
+      "ein"
+     ],
+     "loesung": "eine",
+     "erklaerung": "die Katze → eine Katze."
+    },
+    {
+     "id": "gdar-017",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Das ist ___ Haus.",
+     "optionen": [
+      "ein",
+      "eine",
+      "einen"
+     ],
+     "loesung": "ein",
+     "erklaerung": "das Haus → ein Haus."
+    },
+    {
+     "id": "gdar-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Begleiter passt in der Mehrzahl? ___ Kinder",
+     "optionen": [
+      "die",
+      "der",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "In der Mehrzahl heißt es immer „die“."
+    },
+    {
+     "id": "gdar-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt der Begleiter von „Mädchen“?",
+     "optionen": [
+      "das",
+      "die",
+      "der"
+     ],
+     "loesung": "das",
+     "erklaerung": "Wörter auf -chen haben immer „das“: das Mädchen, das Brötchen."
+    },
+    {
+     "id": "gdar-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Begleiter passt zu „Bäckerei“?",
+     "optionen": [
+      "die",
+      "der",
+      "das"
+     ],
+     "loesung": "die",
+     "erklaerung": "Wörter auf -ei haben meist „die“."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch",
+   "klassen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gs-satzzeichen",
+   "titel": "Satzzeichen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-gross"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdsz-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Heute ist Montag___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": ".",
+     "erklaerung": "Ein Erzählsatz endet mit einem Punkt.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt du___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "?",
+     "erklaerung": "Eine Frage endet mit einem Fragezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Komm sofort her___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "!",
+     "erklaerung": "Ein Ausruf oder eine Aufforderung endet mit einem Ausrufezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Hast du Hunger___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "?",
+     "erklaerung": "Frage: Fragezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ich gehe in die Schule___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": ".",
+     "erklaerung": "Erzählsatz: Punkt.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Pass auf___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "!",
+     "erklaerung": "Aufforderung: Ausrufezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-007",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo ist mein Ball___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "?",
+     "erklaerung": "Frage mit Fragewort: Fragezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-008",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Mein Hund heißt Bello___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": ".",
+     "erklaerung": "Erzählsatz: Punkt.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-009",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wann kommst du___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "?",
+     "erklaerung": "Frage: Fragezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-010",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Hurra, wir haben gewonnen___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "!",
+     "erklaerung": "Ausruf: Ausrufezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-011",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Am Morgen regnet es___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": ".",
+     "erklaerung": "Erzählsatz: Punkt.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-012",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Bitte sei leise___",
+     "optionen": [
+      ".",
+      "?",
+      "!"
+     ],
+     "loesung": "!",
+     "erklaerung": "Aufforderung: Ausrufezeichen.",
+     "tags": [
+      "satzzeichen"
+     ]
+    },
+    {
+     "id": "gdsz-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie schreibt man die wörtliche Rede richtig?",
+     "optionen": [
+      "Mia ruft: „Komm her!“",
+      "Mia ruft: Komm her!",
+      "Mia ruft „Komm her!“",
+      "„Mia ruft: Komm her!“"
+     ],
+     "loesung": "Mia ruft: „Komm her!“",
+     "erklaerung": "Doppelpunkt nach dem Begleitsatz, das Gesagte in Anführungszeichen."
+    },
+    {
+     "id": "gdsz-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Satzart ist „Gehst du heute schwimmen?“",
+     "optionen": [
+      "Fragesatz",
+      "Erzählsatz",
+      "Ausrufesatz"
+     ],
+     "loesung": "Fragesatz",
+     "erklaerung": "Das Verb steht vorne, am Ende ein Fragezeichen."
+    },
+    {
+     "id": "gdsz-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Fragewörter kennst du?",
+     "optionen": [
+      "wer, wie, was, wo, wann, warum",
+      "und, oder, aber",
+      "der, die, das",
+      "groß, klein, dick"
+     ],
+     "loesung": "wer, wie, was, wo, wann, warum",
+     "erklaerung": "W-Fragen beginnen mit W."
+    },
+    {
+     "id": "gdsz-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wo steht in „Paul sagt: „Ich habe Hunger.““ der Doppelpunkt?",
+     "optionen": [
+      "nach „sagt“",
+      "nach „Paul“",
+      "nach „Hunger“",
+      "gar nicht"
+     ],
+     "loesung": "nach „sagt“",
+     "erklaerung": "Begleitsatz – Doppelpunkt – Rede."
+    },
+    {
+     "id": "gdsz-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was steht zwischen den Wörtern einer Aufzählung?",
+     "optionen": [
+      "ein Komma",
+      "ein Punkt",
+      "ein Fragezeichen",
+      "nichts"
+     ],
+     "loesung": "ein Komma",
+     "erklaerung": "Ich kaufe Äpfel, Birnen und Bananen."
+    },
+    {
+     "id": "gdsz-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Satz ist richtig?",
+     "optionen": [
+      "Wo wohnst du?",
+      "Wo wohnst du.",
+      "Wo wohnst du!",
+      "wo wohnst du?"
+     ],
+     "loesung": "Wo wohnst du?",
+     "erklaerung": "Eine Frage beginnt groß und endet mit einem Fragezeichen."
+    },
+    {
+     "id": "gdsz-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Womit beginnt jeder Satz?",
+     "optionen": [
+      "mit einem großen Buchstaben",
+      "mit einem Punkt",
+      "mit einer Zahl",
+      "mit einem kleinen Buchstaben"
+     ],
+     "loesung": "mit einem großen Buchstaben",
+     "erklaerung": "Satzanfang: groß."
+    },
+    {
+     "id": "gdsz-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Sätze sind das? „Es regnet. Wir bleiben drinnen. Wir spielen.“",
+     "optionen": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "loesung": "3",
+     "erklaerung": "Jeder Punkt beendet einen Satz."
+    }
+   ],
+   "leitidee": "Schreiben",
+   "klassen": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "gs-strategien",
+   "titel": "Richtig schreiben: Strategien",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-silben",
+    "gs-mehrzahl"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdst-001",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der Hun___ bellt.",
+     "optionen": [
+      "d",
+      "t"
+     ],
+     "loesung": "d",
+     "erklaerung": "Verlängern: der Hund – die Hunde.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-002",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Das Fahrra___ ist neu.",
+     "optionen": [
+      "d",
+      "t"
+     ],
+     "loesung": "d",
+     "erklaerung": "Verlängern: die Fahrräder.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-003",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der Wal___ ist dunkel.",
+     "optionen": [
+      "d",
+      "t"
+     ],
+     "loesung": "d",
+     "erklaerung": "Verlängern: die Wälder.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-004",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Er ist sehr al___.",
+     "optionen": [
+      "t",
+      "d"
+     ],
+     "loesung": "t",
+     "erklaerung": "Verlängern: alt – älter.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-005",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Das Kin___ lacht.",
+     "optionen": [
+      "d",
+      "t"
+     ],
+     "loesung": "d",
+     "erklaerung": "Verlängern: die Kinder.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-006",
+     "typ": "luecke",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Der Kor___ ist voll.",
+     "optionen": [
+      "b",
+      "p"
+     ],
+     "loesung": "b",
+     "erklaerung": "Verlängern: die Körbe.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-007",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Bl___tter sind grün.",
+     "optionen": [
+      "ä",
+      "e"
+     ],
+     "loesung": "ä",
+     "erklaerung": "Ableiten: Blätter kommt von Blatt.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-008",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die B___ume sind hoch.",
+     "optionen": [
+      "äu",
+      "eu"
+     ],
+     "loesung": "äu",
+     "erklaerung": "Ableiten: Bäume kommt von Baum.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-009",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Er f___hrt Rad.",
+     "optionen": [
+      "ä",
+      "e"
+     ],
+     "loesung": "ä",
+     "erklaerung": "Ableiten: fährt kommt von fahren.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-010",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Ba___ rollt.",
+     "optionen": [
+      "ll",
+      "l"
+     ],
+     "loesung": "ll",
+     "erklaerung": "Nach kurzem Selbstlaut oft doppelter Mitlaut: Ball.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-011",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die So___e scheint.",
+     "optionen": [
+      "nn",
+      "n"
+     ],
+     "loesung": "nn",
+     "erklaerung": "Kurzer Selbstlaut: Son-ne.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-012",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Zu___er ist süß.",
+     "optionen": [
+      "ck",
+      "k"
+     ],
+     "loesung": "ck",
+     "erklaerung": "Nach kurzem Selbstlaut: ck statt kk.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-013",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Ka___e miaut.",
+     "optionen": [
+      "tz",
+      "z"
+     ],
+     "loesung": "tz",
+     "erklaerung": "Nach kurzem Selbstlaut: tz statt zz.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-014",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Fu___ tut weh.",
+     "optionen": [
+      "ß",
+      "ss"
+     ],
+     "loesung": "ß",
+     "erklaerung": "Nach langem Selbstlaut: ß (Fuß – Füße).",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-015",
+     "typ": "luecke",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ich habe v___le Freunde.",
+     "optionen": [
+      "ie",
+      "i"
+     ],
+     "loesung": "ie",
+     "erklaerung": "Langes i schreibt man meist ie. „viel“ ist ein Merkwort.",
+     "tags": [
+      "strategie"
+     ]
+    },
+    {
+     "id": "gdst-016",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Rechtschreibstrategien zu.",
+     "loesung": [
+      [
+       "Mitsprechen",
+       "Silben deutlich sprechen und schwingen"
+      ],
+      [
+       "Verlängern",
+       "Hund → Hunde"
+      ],
+      [
+       "Ableiten",
+       "Bäume → Baum"
+      ],
+      [
+       "Merken",
+       "Vogel, viel, Vater"
+      ]
+     ],
+     "erklaerung": "Diese vier Strategien helfen bei fast jedem Wort."
+    },
+    {
+     "id": "gdst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie findest du heraus, ob man „Berg“ mit g oder k schreibt?",
+     "optionen": [
+      "verlängern: die Berge",
+      "ableiten: der Bach",
+      "raten",
+      "schneller sprechen"
+     ],
+     "loesung": "verlängern: die Berge",
+     "erklaerung": "Am Wortende klingt g oft wie k."
+    },
+    {
+     "id": "gdst-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Warum schreibt man „Räder“ mit ä?",
+     "optionen": [
+      "weil es von „Rad“ kommt",
+      "weil es sich reimt",
+      "weil es lang ist",
+      "weil es ein Verb ist"
+     ],
+     "loesung": "weil es von „Rad“ kommt",
+     "erklaerung": "Ableiten: Wörter aus der Familie mit a schreibt man mit ä."
+    },
+    {
+     "id": "gdst-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der *Hunt* schläft.",
+     "loesung": "Hund",
+     "erklaerung": "Verlängern: die Hunde."
+    },
+    {
+     "id": "gdst-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wörter muss man sich merken?",
+     "optionen": [
+      "Vogel, Vater, viel",
+      "Hund, Hunde",
+      "Baum, Bäume",
+      "Ball, Bälle"
+     ],
+     "loesung": "Vogel, Vater, viel",
+     "erklaerung": "Bei Merkwörtern helfen die anderen Strategien nicht."
+    }
+   ],
+   "leitidee": "Schreiben",
+   "klassen": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-wortfamilien",
+   "titel": "Wortfamilien und Wortbausteine",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-strategien"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdwf-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „fahren“?",
+     "optionen": [
+      "Fahrrad",
+      "Farbe",
+      "Fahne",
+      "Fabrik"
+     ],
+     "loesung": "Fahrrad",
+     "erklaerung": "Gemeinsamer Wortstamm: Fahrrad – fahren.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „spielen“?",
+     "optionen": [
+      "Spielplatz",
+      "Spiegel",
+      "Spinne",
+      "Spitze"
+     ],
+     "loesung": "Spielplatz",
+     "erklaerung": "Gemeinsamer Wortstamm: Spielplatz – spielen.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „backen“?",
+     "optionen": [
+      "Bäckerei",
+      "Bach",
+      "Backe",
+      "Becher"
+     ],
+     "loesung": "Bäckerei",
+     "erklaerung": "Gemeinsamer Wortstamm: Bäckerei – backen.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „lesen“?",
+     "optionen": [
+      "Lesebuch",
+      "Lehrer",
+      "Leiter",
+      "Lappen"
+     ],
+     "loesung": "Lesebuch",
+     "erklaerung": "Gemeinsamer Wortstamm: Lesebuch – lesen.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „Schule“?",
+     "optionen": [
+      "Schüler",
+      "Schuh",
+      "Schaufel",
+      "Schal"
+     ],
+     "loesung": "Schüler",
+     "erklaerung": "Gemeinsamer Wortstamm: Schüler – Schule.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „schreiben“?",
+     "optionen": [
+      "Schreibtisch",
+      "Schrank",
+      "Schraube",
+      "Schrei"
+     ],
+     "loesung": "Schreibtisch",
+     "erklaerung": "Gemeinsamer Wortstamm: Schreibtisch – schreiben.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „wohnen“?",
+     "optionen": [
+      "Wohnung",
+      "Wolle",
+      "Woche",
+      "Wolke"
+     ],
+     "loesung": "Wohnung",
+     "erklaerung": "Gemeinsamer Wortstamm: Wohnung – wohnen.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort gehört zur Wortfamilie „Sonne“?",
+     "optionen": [
+      "sonnig",
+      "Sohn",
+      "Sonntag",
+      "Sorge"
+     ],
+     "loesung": "sonnig",
+     "erklaerung": "Gemeinsamer Wortstamm: sonnig – Sonne.",
+     "tags": [
+      "wortfamilie"
+     ]
+    },
+    {
+     "id": "gdwf-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Wortstamm von „Fahrer“?",
+     "optionen": [
+      "fahr",
+      "Fa",
+      "rer"
+     ],
+     "loesung": "fahr",
+     "erklaerung": "Der Wortstamm ist der Teil, der in allen Wörtern der Familie vorkommt."
+    },
+    {
+     "id": "gdwf-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Wortstamm von „Spieler“?",
+     "optionen": [
+      "spiel",
+      "Sp",
+      "ler"
+     ],
+     "loesung": "spiel",
+     "erklaerung": "Der Wortstamm ist der Teil, der in allen Wörtern der Familie vorkommt."
+    },
+    {
+     "id": "gdwf-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Wortstamm von „Leser“?",
+     "optionen": [
+      "les",
+      "Le",
+      "ser"
+     ],
+     "loesung": "les",
+     "erklaerung": "Der Wortstamm ist der Teil, der in allen Wörtern der Familie vorkommt."
+    },
+    {
+     "id": "gdwf-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Wortstamm von „Wohnung“?",
+     "optionen": [
+      "wohn",
+      "Wo",
+      "ung"
+     ],
+     "loesung": "wohn",
+     "erklaerung": "Der Wortstamm ist der Teil, der in allen Wörtern der Familie vorkommt."
+    },
+    {
+     "id": "gdwf-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Vorsilbe macht aus „fahren“ ein neues Verb?",
+     "optionen": [
+      "ab-: abfahren",
+      "-ung: fahrung",
+      "-lich: fahrlich",
+      "-er: fahrer"
+     ],
+     "loesung": "ab-: abfahren",
+     "erklaerung": "Vorsilben: ab-, an-, ver-, zer-, mit- …"
+    },
+    {
+     "id": "gdwf-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Nachsilbe macht aus „Freund“ ein Adjektiv?",
+     "optionen": [
+      "-lich: freundlich",
+      "-ung: Freundung",
+      "-er: Freunder",
+      "ab-: abfreund"
+     ],
+     "loesung": "-lich: freundlich",
+     "erklaerung": "Nachsilben wie -lich, -ig, -bar bilden Adjektive."
+    },
+    {
+     "id": "gdwf-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Nachsilbe macht aus „wohnen“ ein Nomen?",
+     "optionen": [
+      "-ung: Wohnung",
+      "-lich: wohnlich",
+      "-ig: wohnig",
+      "ver-: verwohnen"
+     ],
+     "loesung": "-ung: Wohnung",
+     "erklaerung": "Nomen auf -ung schreibt man groß."
+    },
+    {
+     "id": "gdwf-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches zusammengesetzte Wort entsteht aus „Haus“ und „Tür“?",
+     "optionen": [
+      "Haustür",
+      "Türhaus",
+      "Hausetür",
+      "Haus-Türe"
+     ],
+     "loesung": "Haustür",
+     "erklaerung": "Zusammengesetzte Nomen schreibt man zusammen."
+    },
+    {
+     "id": "gdwf-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Begleiter passt zu „Haustür“?",
+     "optionen": [
+      "die",
+      "das",
+      "der"
+     ],
+     "loesung": "die",
+     "erklaerung": "Das letzte Wort bestimmt den Begleiter: die Tür → die Haustür."
+    },
+    {
+     "id": "gdwf-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet „Wortfamilie“?",
+     "optionen": [
+      "Wörter mit dem gleichen Wortstamm",
+      "Wörter, die sich reimen",
+      "Namen von Familienmitgliedern",
+      "Wörter mit gleich vielen Buchstaben"
+     ],
+     "loesung": "Wörter mit dem gleichen Wortstamm",
+     "erklaerung": "fahren, Fahrer, Fahrrad, Abfahrt …"
+    },
+    {
+     "id": "gdwf-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Warum hilft die Wortfamilie beim Schreiben?",
+     "optionen": [
+      "Der Wortstamm wird in allen Wörtern gleich geschrieben.",
+      "Weil alle Wörter gleich lang sind.",
+      "Weil sich alle Wörter reimen.",
+      "Sie hilft nicht."
+     ],
+     "loesung": "Der Wortstamm wird in allen Wörtern gleich geschrieben.",
+     "erklaerung": "fahren → Fahrrad: immer „fahr“ mit h."
+    },
+    {
+     "id": "gdwf-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort ist aus zwei Nomen zusammengesetzt?",
+     "optionen": [
+      "Schulhof",
+      "laufen",
+      "schnell",
+      "singen"
+     ],
+     "loesung": "Schulhof",
+     "erklaerung": "Schule + Hof."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch",
+   "klassen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gs-zeitformen",
+   "titel": "Gegenwart und Vergangenheit",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "gs-wortarten"
+   ],
+   "aufgaben": [
+    {
+     "id": "gdzf-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „ich spiele“ in der Vergangenheit?",
+     "optionen": [
+      "ich spielte",
+      "ich spielt",
+      "ich gespielt"
+     ],
+     "loesung": "ich spielte",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „er geht“ in der Vergangenheit?",
+     "optionen": [
+      "er ging",
+      "er gehte",
+      "er gang"
+     ],
+     "loesung": "er ging",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „wir lachen“ in der Vergangenheit?",
+     "optionen": [
+      "wir lachten",
+      "wir lacht",
+      "wir lachen"
+     ],
+     "loesung": "wir lachten",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „du rufst“ in der Vergangenheit?",
+     "optionen": [
+      "du riefst",
+      "du rufte",
+      "du rufst"
+     ],
+     "loesung": "du riefst",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „sie singt“ in der Vergangenheit?",
+     "optionen": [
+      "sie sang",
+      "sie singte",
+      "sie sung"
+     ],
+     "loesung": "sie sang",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „ich bin“ in der Vergangenheit?",
+     "optionen": [
+      "ich war",
+      "ich bin gewesen sein",
+      "ich wurde"
+     ],
+     "loesung": "ich war",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „wir haben“ in der Vergangenheit?",
+     "optionen": [
+      "wir hatten",
+      "wir habten",
+      "wir haben"
+     ],
+     "loesung": "wir hatten",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „er schreibt“ in der Vergangenheit?",
+     "optionen": [
+      "er schrieb",
+      "er schreibte",
+      "er schrob"
+     ],
+     "loesung": "er schrieb",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „ich laufe“ in der Vergangenheit?",
+     "optionen": [
+      "ich lief",
+      "ich laufte",
+      "ich lauf"
+     ],
+     "loesung": "ich lief",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „sie fährt“ in der Vergangenheit?",
+     "optionen": [
+      "sie fuhr",
+      "sie fahrte",
+      "sie fährte"
+     ],
+     "loesung": "sie fuhr",
+     "erklaerung": "Viele Verben ändern sich in der Vergangenheit stark: gehen – ging.",
+     "tags": [
+      "praeteritum"
+     ]
+    },
+    {
+     "id": "gdzf-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In welcher Zeit steht der Satz? „Gestern spielte ich Fußball.“",
+     "optionen": [
+      "Vergangenheit",
+      "Gegenwart",
+      "Zukunft"
+     ],
+     "loesung": "Vergangenheit",
+     "erklaerung": "Signalwörter helfen: heute, gestern, morgen."
+    },
+    {
+     "id": "gdzf-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In welcher Zeit steht der Satz? „Heute spiele ich Fußball.“",
+     "optionen": [
+      "Gegenwart",
+      "Vergangenheit",
+      "Zukunft"
+     ],
+     "loesung": "Gegenwart",
+     "erklaerung": "Signalwörter helfen: heute, gestern, morgen."
+    },
+    {
+     "id": "gdzf-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In welcher Zeit steht der Satz? „Morgen werde ich Fußball spielen.“",
+     "optionen": [
+      "Zukunft",
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "loesung": "Zukunft",
+     "erklaerung": "Signalwörter helfen: heute, gestern, morgen."
+    },
+    {
+     "id": "gdzf-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In welcher Zeit steht der Satz? „Ich habe Fußball gespielt.“",
+     "optionen": [
+      "Vergangenheit",
+      "Gegenwart",
+      "Zukunft"
+     ],
+     "loesung": "Vergangenheit",
+     "erklaerung": "Signalwörter helfen: heute, gestern, morgen."
+    },
+    {
+     "id": "gdzf-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Wort zeigt die Vergangenheit an?",
+     "optionen": [
+      "gestern",
+      "heute",
+      "morgen",
+      "jetzt"
+     ],
+     "loesung": "gestern",
+     "erklaerung": "gestern = Vergangenheit."
+    },
+    {
+     "id": "gdzf-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „ich esse“ in der Vergangenheit?",
+     "optionen": [
+      "ich aß",
+      "ich esste",
+      "ich ass gegessen",
+      "ich iss"
+     ],
+     "loesung": "ich aß",
+     "erklaerung": "essen – aß – gegessen."
+    },
+    {
+     "id": "gdzf-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Gestern *gehte* ich zu Oma.",
+     "loesung": "ging",
+     "erklaerung": "gehen – ging."
+    },
+    {
+     "id": "gdzf-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "In welcher Zeit erzählt man meistens Geschichten?",
+     "optionen": [
+      "in der Vergangenheit",
+      "in der Zukunft",
+      "in der Gegenwart",
+      "gar nicht"
+     ],
+     "loesung": "in der Vergangenheit",
+     "erklaerung": "Es war einmal … lebte … ging …"
+    },
+    {
+     "id": "gdzf-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „wir kommen“ in der Vergangenheit?",
+     "optionen": [
+      "wir kamen",
+      "wir kommten",
+      "wir kommen"
+     ],
+     "loesung": "wir kamen",
+     "erklaerung": "kommen – kam – gekommen."
+    },
+    {
+     "id": "gdzf-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie heißt „ich trinke“ in der Vergangenheit?",
+     "optionen": [
+      "ich trank",
+      "ich trinkte",
+      "ich trunk"
+     ],
+     "loesung": "ich trank",
+     "erklaerung": "trinken – trank – getrunken."
+    }
+   ],
+   "leitidee": "Sprache und Sprachgebrauch",
+   "klassen": [
+    3,
+    4
+   ]
+  }
+ ]
+}

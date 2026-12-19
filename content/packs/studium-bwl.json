@@ -1,0 +1,3213 @@
+{
+ "id": "studium-bwl",
+ "titel": "BWL Grundlagen",
+ "stufe": "studium",
+ "fach": "bwl",
+ "klassen": [],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Grundlagen der Betriebswirtschaftslehre für Einführungsveranstaltungen (Rechtsformen, Kosten, Bilanz, Marketing, Investition, Organisation)",
+ "knoten": [
+  {
+   "id": "bwl-grundbegriffe",
+   "titel": "Grundbegriffe der BWL",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "bwgb-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das Maximalprinzip?",
+     "optionen": [
+      "Mit gegebenen Mitteln einen möglichst großen Ertrag erzielen.",
+      "Ein Ziel mit möglichst geringen Mitteln erreichen.",
+      "Möglichst viel Geld ausgeben.",
+      "Möglichst viele Mitarbeiter einstellen."
+     ],
+     "loesung": "Mit gegebenen Mitteln einen möglichst großen Ertrag erzielen.",
+     "erklaerung": "Zusammen mit dem Minimalprinzip bildet es das ökonomische Prinzip."
+    },
+    {
+     "id": "bwgb-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das Minimalprinzip?",
+     "optionen": [
+      "Ein festgelegtes Ziel mit möglichst geringen Mitteln erreichen.",
+      "Mit gegebenen Mitteln einen möglichst großen Ertrag erzielen.",
+      "Möglichst wenig arbeiten.",
+      "Möglichst kleine Produkte herstellen."
+     ],
+     "loesung": "Ein festgelegtes Ziel mit möglichst geringen Mitteln erreichen.",
+     "erklaerung": "Beispiel: eine bestimmte Strecke mit möglichst wenig Benzin fahren."
+    },
+    {
+     "id": "bwgb-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Prinzip steckt hinter: „Mit 500 € Werbebudget möglichst viele Kunden erreichen“?",
+     "optionen": [
+      "Maximalprinzip",
+      "Minimalprinzip",
+      "Optimumprinzip ohne Vorgabe",
+      "Haftungsprinzip"
+     ],
+     "loesung": "Maximalprinzip",
+     "erklaerung": "Die Mittel sind fest, der Erfolg soll maximal sein."
+    },
+    {
+     "id": "bwgb-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Prinzip steckt hinter: „1000 Flyer so günstig wie möglich drucken lassen“?",
+     "optionen": [
+      "Minimalprinzip",
+      "Maximalprinzip",
+      "Leistungsprinzip",
+      "Gleichheitsprinzip"
+     ],
+     "loesung": "Minimalprinzip",
+     "erklaerung": "Das Ziel ist fest, die Mittel sollen minimal sein."
+    },
+    {
+     "id": "bwgb-005",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die betrieblichen Produktionsfaktoren (nach Gutenberg) zu.",
+     "loesung": [
+      [
+       "ausführende Arbeit",
+       "Montage durch Facharbeiter"
+      ],
+      [
+       "Betriebsmittel",
+       "Maschinen und Gebäude"
+      ],
+      [
+       "Werkstoffe",
+       "Rohstoffe und Bauteile"
+      ],
+      [
+       "dispositiver Faktor",
+       "Planung und Leitung"
+      ]
+     ],
+     "erklaerung": "Der dispositive Faktor kombiniert die anderen Faktoren."
+    },
+    {
+     "id": "bwgb-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Team stellt in 40 Arbeitsstunden 1200 Stück her. Wie hoch ist die Arbeitsproduktivität?",
+     "einheit": "Stück pro Stunde",
+     "loesung": 30,
+     "erklaerung": "Produktivität = Output : Input = 1200 : 40 = 30.",
+     "tags": [
+      "produktivitaet"
+     ]
+    },
+    {
+     "id": "bwgb-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Team stellt in 15 Arbeitsstunden 450 Stück her. Wie hoch ist die Arbeitsproduktivität?",
+     "einheit": "Stück pro Stunde",
+     "loesung": 30,
+     "erklaerung": "Produktivität = Output : Input = 450 : 15 = 30.",
+     "tags": [
+      "produktivitaet"
+     ]
+    },
+    {
+     "id": "bwgb-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Team stellt in 60 Arbeitsstunden 900 Stück her. Wie hoch ist die Arbeitsproduktivität?",
+     "einheit": "Stück pro Stunde",
+     "loesung": 15,
+     "erklaerung": "Produktivität = Output : Input = 900 : 60 = 15.",
+     "tags": [
+      "produktivitaet"
+     ]
+    },
+    {
+     "id": "bwgb-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ertrag 120.000 €, Aufwand 100.000 €. Berechne die Wirtschaftlichkeit (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 1.2,
+     "erklaerung": "Wirtschaftlichkeit = Ertrag : Aufwand = 1,2. Über 1 heißt wirtschaftlich.",
+     "tags": [
+      "wirtschaftlichkeit"
+     ]
+    },
+    {
+     "id": "bwgb-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ertrag 90.000 €, Aufwand 100.000 €. Berechne die Wirtschaftlichkeit (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0.9,
+     "erklaerung": "Wirtschaftlichkeit = Ertrag : Aufwand = 0,9. Über 1 heißt wirtschaftlich.",
+     "tags": [
+      "wirtschaftlichkeit"
+     ]
+    },
+    {
+     "id": "bwgb-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ertrag 250.000 €, Aufwand 200.000 €. Berechne die Wirtschaftlichkeit (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 1.25,
+     "erklaerung": "Wirtschaftlichkeit = Ertrag : Aufwand = 1,25. Über 1 heißt wirtschaftlich.",
+     "tags": [
+      "wirtschaftlichkeit"
+     ]
+    },
+    {
+     "id": "bwgb-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Stakeholder?",
+     "optionen": [
+      "alle Gruppen mit Interessen am Unternehmen, z. B. Mitarbeitende, Kunden, Lieferanten, Staat",
+      "nur die Eigentümer",
+      "nur die Banken",
+      "nur die Konkurrenz"
+     ],
+     "loesung": "alle Gruppen mit Interessen am Unternehmen, z. B. Mitarbeitende, Kunden, Lieferanten, Staat",
+     "erklaerung": "Shareholder sind die Anteilseigner."
+    },
+    {
+     "id": "bwgb-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Zu welchem Wirtschaftssektor gehört eine Bank?",
+     "optionen": [
+      "tertiärer Sektor (Dienstleistungen)",
+      "primärer Sektor (Urproduktion)",
+      "sekundärer Sektor (Industrie)",
+      "keinem Sektor"
+     ],
+     "loesung": "tertiärer Sektor (Dienstleistungen)",
+     "erklaerung": "Primär: Land- und Forstwirtschaft, Bergbau. Sekundär: Industrie, Handwerk."
+    },
+    {
+     "id": "bwgb-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Zielkonflikt bei Unternehmenszielen?",
+     "optionen": [
+      "Das Erreichen eines Ziels erschwert ein anderes, z. B. Kostensenkung gegen Umweltschutz.",
+      "Zwei Ziele fördern sich gegenseitig.",
+      "Ein Ziel ist unwichtig.",
+      "Es gibt keine Ziele."
+     ],
+     "loesung": "Das Erreichen eines Ziels erschwert ein anderes, z. B. Kostensenkung gegen Umweltschutz.",
+     "erklaerung": "Fördern sich Ziele, spricht man von Zielharmonie."
+    },
+    {
+     "id": "bwgb-015",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Ziele den Zielarten zu.",
+     "loesung": [
+      [
+       "Gewinnsteigerung",
+       "ökonomisches Ziel"
+      ],
+      [
+       "CO₂-Ausstoß senken",
+       "ökologisches Ziel"
+      ],
+      [
+       "faire Arbeitsbedingungen",
+       "soziales Ziel"
+      ]
+     ],
+     "erklaerung": "Nachhaltiges Wirtschaften verbindet alle drei."
+    },
+    {
+     "id": "bwgb-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Betrieb und Unternehmen (häufige Lehrbuchsicht)?",
+     "optionen": [
+      "Der Betrieb ist die örtliche Produktionsstätte, das Unternehmen die rechtlich-wirtschaftliche Einheit.",
+      "Es gibt nie einen Unterschied.",
+      "Ein Unternehmen ist immer kleiner als ein Betrieb.",
+      "Betriebe gibt es nur im Staat."
+     ],
+     "loesung": "Der Betrieb ist die örtliche Produktionsstätte, das Unternehmen die rechtlich-wirtschaftliche Einheit.",
+     "erklaerung": "Ein Unternehmen kann mehrere Betriebe haben."
+    },
+    {
+     "id": "bwgb-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was misst die Rentabilität?",
+     "optionen": [
+      "das Verhältnis von Gewinn zu eingesetztem Kapital oder Umsatz",
+      "die Menge pro Arbeitsstunde",
+      "die Zahl der Mitarbeitenden",
+      "den Marktanteil"
+     ],
+     "loesung": "das Verhältnis von Gewinn zu eingesetztem Kapital oder Umsatz",
+     "erklaerung": "Produktivität: mengenmäßig. Wirtschaftlichkeit: wertmäßig. Rentabilität: Gewinn im Verhältnis."
+    },
+    {
+     "id": "bwgb-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Ziel eines erwerbswirtschaftlichen Unternehmens meist?",
+     "optionen": [
+      "langfristig Gewinn erzielen",
+      "möglichst viele Verluste",
+      "nur Steuern zahlen",
+      "Kosten erhöhen"
+     ],
+     "loesung": "langfristig Gewinn erzielen",
+     "erklaerung": "Non-Profit-Organisationen verfolgen andere Ziele."
+    },
+    {
+     "id": "bwgb-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine hohe Produktivität bedeutet automatisch einen hohen Gewinn.",
+     "optionen": [
+      "Produktivität ist mengenmäßig; Preise und Kosten entscheiden über den Gewinn.",
+      "Produktivität ist dasselbe wie Gewinn.",
+      "Gewinn hängt nur von der Menge ab."
+     ],
+     "begruendung": "Produktivität ist mengenmäßig; Preise und Kosten entscheiden über den Gewinn.",
+     "loesung": false,
+     "erklaerung": "Viel produzieren nützt nichts, wenn es nicht verkauft wird."
+    },
+    {
+     "id": "bwgb-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Wertschöpfung?",
+     "optionen": [
+      "der Wert der erzeugten Leistungen minus der Vorleistungen anderer Unternehmen",
+      "der gesamte Umsatz",
+      "nur der Gewinn",
+      "die Summe aller Löhne ohne Vorleistungen"
+     ],
+     "loesung": "der Wert der erzeugten Leistungen minus der Vorleistungen anderer Unternehmen",
+     "erklaerung": "Die Summe der Wertschöpfung aller Unternehmen fließt ins BIP ein."
+    }
+   ]
+  },
+  {
+   "id": "bwl-rechtsformen",
+   "titel": "Rechtsformen",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwrf-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie haftet ein Einzelunternehmer?",
+     "optionen": [
+      "unbeschränkt mit seinem gesamten Privatvermögen",
+      "nur mit dem Geschäftsvermögen",
+      "gar nicht",
+      "nur bis 25.000 €"
+     ],
+     "loesung": "unbeschränkt mit seinem gesamten Privatvermögen",
+     "erklaerung": "Dafür entscheidet er allein."
+    },
+    {
+     "id": "bwrf-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie hoch ist das Mindeststammkapital einer GmbH?",
+     "optionen": [
+      "25.000 €",
+      "1 €",
+      "50.000 €",
+      "12.500 €"
+     ],
+     "loesung": "25.000 €",
+     "erklaerung": "Bei Gründung muss mindestens die Hälfte (12.500 €) eingezahlt sein."
+    },
+    {
+     "id": "bwrf-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie hoch ist das Mindestgrundkapital einer AG?",
+     "optionen": [
+      "50.000 €",
+      "25.000 €",
+      "1 €",
+      "100.000 €"
+     ],
+     "loesung": "50.000 €",
+     "erklaerung": "Das Grundkapital ist in Aktien zerlegt."
+    },
+    {
+     "id": "bwrf-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine UG (haftungsbeschränkt)?",
+     "optionen": [
+      "eine „Mini-GmbH“, die schon mit 1 € Stammkapital gegründet werden kann",
+      "eine Aktiengesellschaft",
+      "eine Personengesellschaft ohne Haftungsgrenze",
+      "ein Verein"
+     ],
+     "loesung": "eine „Mini-GmbH“, die schon mit 1 € Stammkapital gegründet werden kann",
+     "erklaerung": "Sie muss 25 % des Jahresüberschusses in eine Rücklage stellen, bis 25.000 € erreicht sind."
+    },
+    {
+     "id": "bwrf-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie haften die Gesellschafter einer OHG?",
+     "optionen": [
+      "unbeschränkt, unmittelbar und gesamtschuldnerisch",
+      "nur mit ihrer Einlage",
+      "gar nicht",
+      "nur der älteste Gesellschafter"
+     ],
+     "loesung": "unbeschränkt, unmittelbar und gesamtschuldnerisch",
+     "erklaerung": "Gläubiger können sich an jeden Gesellschafter wenden."
+    },
+    {
+     "id": "bwrf-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Kommanditist in einer KG?",
+     "optionen": [
+      "ein Teilhafter, der nur bis zur Höhe seiner Einlage haftet",
+      "ein Vollhafter",
+      "der Geschäftsführer",
+      "ein Angestellter"
+     ],
+     "loesung": "ein Teilhafter, der nur bis zur Höhe seiner Einlage haftet",
+     "erklaerung": "Der Komplementär haftet unbeschränkt."
+    },
+    {
+     "id": "bwrf-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wer haftet bei einer KG unbeschränkt?",
+     "optionen": [
+      "der Komplementär",
+      "der Kommanditist",
+      "die Bank",
+      "niemand"
+     ],
+     "loesung": "der Komplementär",
+     "erklaerung": "Bei der GmbH & Co. KG ist der Komplementär eine GmbH."
+    },
+    {
+     "id": "bwrf-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Rechtsformen zu.",
+     "loesung": [
+      [
+       "Einzelunternehmen",
+       "Inhaber haftet allein und unbeschränkt"
+      ],
+      [
+       "GmbH",
+       "Haftung auf das Gesellschaftsvermögen beschränkt"
+      ],
+      [
+       "AG",
+       "Grundkapital in Aktien zerlegt"
+      ],
+      [
+       "KG",
+       "Vollhafter und Teilhafter"
+      ]
+     ],
+     "erklaerung": "Kapitalgesellschaften: GmbH, AG, UG. Personengesellschaften: GbR, OHG, KG."
+    },
+    {
+     "id": "bwrf-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Gruppe gehört die GmbH?",
+     "optionen": [
+      "Kapitalgesellschaft",
+      "Personengesellschaft",
+      "Einzelunternehmen"
+     ],
+     "loesung": "Kapitalgesellschaft",
+     "erklaerung": "Kapitalgesellschaften sind juristische Personen mit Haftungsbeschränkung.",
+     "tags": [
+      "gruppe"
+     ]
+    },
+    {
+     "id": "bwrf-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Gruppe gehört die OHG?",
+     "optionen": [
+      "Personengesellschaft",
+      "Kapitalgesellschaft",
+      "Einzelunternehmen"
+     ],
+     "loesung": "Personengesellschaft",
+     "erklaerung": "Kapitalgesellschaften sind juristische Personen mit Haftungsbeschränkung.",
+     "tags": [
+      "gruppe"
+     ]
+    },
+    {
+     "id": "bwrf-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Gruppe gehört die AG?",
+     "optionen": [
+      "Kapitalgesellschaft",
+      "Personengesellschaft",
+      "Einzelunternehmen"
+     ],
+     "loesung": "Kapitalgesellschaft",
+     "erklaerung": "Kapitalgesellschaften sind juristische Personen mit Haftungsbeschränkung.",
+     "tags": [
+      "gruppe"
+     ]
+    },
+    {
+     "id": "bwrf-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Gruppe gehört die KG?",
+     "optionen": [
+      "Personengesellschaft",
+      "Kapitalgesellschaft",
+      "Einzelunternehmen"
+     ],
+     "loesung": "Personengesellschaft",
+     "erklaerung": "Kapitalgesellschaften sind juristische Personen mit Haftungsbeschränkung.",
+     "tags": [
+      "gruppe"
+     ]
+    },
+    {
+     "id": "bwrf-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Gruppe gehört die GbR?",
+     "optionen": [
+      "Personengesellschaft",
+      "Kapitalgesellschaft",
+      "Einzelunternehmen"
+     ],
+     "loesung": "Personengesellschaft",
+     "erklaerung": "Kapitalgesellschaften sind juristische Personen mit Haftungsbeschränkung.",
+     "tags": [
+      "gruppe"
+     ]
+    },
+    {
+     "id": "bwrf-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Organe der AG ihren Aufgaben zu.",
+     "loesung": [
+      [
+       "Vorstand",
+       "leitet die Gesellschaft"
+      ],
+      [
+       "Aufsichtsrat",
+       "überwacht den Vorstand"
+      ],
+      [
+       "Hauptversammlung",
+       "Versammlung der Aktionäre"
+      ]
+     ],
+     "erklaerung": "Der Aufsichtsrat bestellt den Vorstand."
+    },
+    {
+     "id": "bwrf-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wer leitet eine GmbH?",
+     "optionen": [
+      "der Geschäftsführer bzw. die Geschäftsführerin",
+      "der Aufsichtsrat",
+      "die Hauptversammlung",
+      "der Kommanditist"
+     ],
+     "loesung": "der Geschäftsführer bzw. die Geschäftsführerin",
+     "erklaerung": "Die Gesellschafterversammlung bestellt die Geschäftsführung."
+    },
+    {
+     "id": "bwrf-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum wählen viele Gründer eine GmbH statt eines Einzelunternehmens?",
+     "optionen": [
+      "wegen der Haftungsbeschränkung auf das Gesellschaftsvermögen",
+      "weil sie kein Kapital braucht",
+      "weil sie keine Steuern zahlt",
+      "weil sie keine Buchführung braucht"
+     ],
+     "loesung": "wegen der Haftungsbeschränkung auf das Gesellschaftsvermögen",
+     "erklaerung": "Nachteil: höherer Gründungsaufwand und Mindestkapital."
+    },
+    {
+     "id": "bwrf-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine GbR?",
+     "optionen": [
+      "eine Gesellschaft bürgerlichen Rechts, oft für kleine Zusammenschlüsse",
+      "eine Aktiengesellschaft",
+      "eine Behörde",
+      "eine Bank"
+     ],
+     "loesung": "eine Gesellschaft bürgerlichen Rechts, oft für kleine Zusammenschlüsse",
+     "erklaerung": "Gesellschafter haften persönlich und unbeschränkt."
+    },
+    {
+     "id": "bwrf-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Aktionäre haften für Schulden der AG mit ihrem Privatvermögen.",
+     "optionen": [
+      "Sie riskieren nur den Wert ihrer Aktien.",
+      "Sie haften unbeschränkt.",
+      "Sie haften wie OHG-Gesellschafter."
+     ],
+     "begruendung": "Sie riskieren nur den Wert ihrer Aktien.",
+     "loesung": false,
+     "erklaerung": "Die AG haftet mit ihrem Gesellschaftsvermögen."
+    },
+    {
+     "id": "bwrf-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine GmbH & Co. KG?",
+     "optionen": [
+      "eine KG, deren Komplementär eine GmbH ist",
+      "eine GmbH ohne Gesellschafter",
+      "eine AG mit Kommanditisten",
+      "eine Genossenschaft"
+     ],
+     "loesung": "eine KG, deren Komplementär eine GmbH ist",
+     "erklaerung": "So ist die Haftung faktisch beschränkt."
+    },
+    {
+     "id": "bwrf-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo werden Kaufleute und Gesellschaften wie die GmbH eingetragen?",
+     "optionen": [
+      "im Handelsregister",
+      "im Grundbuch",
+      "im Melderegister",
+      "im Vereinsregister"
+     ],
+     "loesung": "im Handelsregister",
+     "erklaerung": "Das Handelsregister ist öffentlich einsehbar."
+    }
+   ]
+  },
+  {
+   "id": "bwl-kosten",
+   "titel": "Kostenrechnung: Kostenarten und Break-even",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwko-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 20.000 €, Preis 50 € pro Stück, variable Kosten 30 € pro Stück. Wie viele Stück braucht man für den Break-even?",
+     "einheit": "Stück",
+     "loesung": 1000,
+     "erklaerung": "Break-even-Menge = Fixkosten : (Preis − variable Stückkosten) = 20.000 : 20 = 1.000.",
+     "tags": [
+      "breakeven"
+     ]
+    },
+    {
+     "id": "bwko-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 20.000 €, variable Kosten 30 € pro Stück. Wie hoch sind die Gesamtkosten bei 1000 Stück?",
+     "einheit": "€",
+     "loesung": 50000,
+     "erklaerung": "K = Kf + kv · x = 20.000 + 30 · 1000 = 50.000 €.",
+     "tags": [
+      "gesamtkosten"
+     ]
+    },
+    {
+     "id": "bwko-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 20.000 €, variable Kosten 30 € pro Stück. Wie hoch sind die Stückkosten bei 2000 Stück?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 40,
+     "erklaerung": "k = Kf : x + kv = 10 + 30 = 40 €.",
+     "tags": [
+      "stueckkosten"
+     ]
+    },
+    {
+     "id": "bwko-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 12.000 €, Preis 25 € pro Stück, variable Kosten 13 € pro Stück. Wie viele Stück braucht man für den Break-even?",
+     "einheit": "Stück",
+     "loesung": 1000,
+     "erklaerung": "Break-even-Menge = Fixkosten : (Preis − variable Stückkosten) = 12.000 : 12 = 1.000.",
+     "tags": [
+      "breakeven"
+     ]
+    },
+    {
+     "id": "bwko-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 12.000 €, variable Kosten 13 € pro Stück. Wie hoch sind die Gesamtkosten bei 1000 Stück?",
+     "einheit": "€",
+     "loesung": 25000,
+     "erklaerung": "K = Kf + kv · x = 12.000 + 13 · 1000 = 25.000 €.",
+     "tags": [
+      "gesamtkosten"
+     ]
+    },
+    {
+     "id": "bwko-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 12.000 €, variable Kosten 13 € pro Stück. Wie hoch sind die Stückkosten bei 2000 Stück?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 19,
+     "erklaerung": "k = Kf : x + kv = 6 + 13 = 19 €.",
+     "tags": [
+      "stueckkosten"
+     ]
+    },
+    {
+     "id": "bwko-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 45.000 €, Preis 90 € pro Stück, variable Kosten 60 € pro Stück. Wie viele Stück braucht man für den Break-even?",
+     "einheit": "Stück",
+     "loesung": 1500,
+     "erklaerung": "Break-even-Menge = Fixkosten : (Preis − variable Stückkosten) = 45.000 : 30 = 1.500.",
+     "tags": [
+      "breakeven"
+     ]
+    },
+    {
+     "id": "bwko-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 45.000 €, variable Kosten 60 € pro Stück. Wie hoch sind die Gesamtkosten bei 1000 Stück?",
+     "einheit": "€",
+     "loesung": 105000,
+     "erklaerung": "K = Kf + kv · x = 45.000 + 60 · 1000 = 105.000 €.",
+     "tags": [
+      "gesamtkosten"
+     ]
+    },
+    {
+     "id": "bwko-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 45.000 €, variable Kosten 60 € pro Stück. Wie hoch sind die Stückkosten bei 2000 Stück?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 82.5,
+     "erklaerung": "k = Kf : x + kv = 22,5 + 60 = 82,5 €.",
+     "tags": [
+      "stueckkosten"
+     ]
+    },
+    {
+     "id": "bwko-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 8.000 €, Preis 12 € pro Stück, variable Kosten 8 € pro Stück. Wie viele Stück braucht man für den Break-even?",
+     "einheit": "Stück",
+     "loesung": 2000,
+     "erklaerung": "Break-even-Menge = Fixkosten : (Preis − variable Stückkosten) = 8.000 : 4 = 2.000.",
+     "tags": [
+      "breakeven"
+     ]
+    },
+    {
+     "id": "bwko-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 8.000 €, variable Kosten 8 € pro Stück. Wie hoch sind die Gesamtkosten bei 1000 Stück?",
+     "einheit": "€",
+     "loesung": 16000,
+     "erklaerung": "K = Kf + kv · x = 8.000 + 8 · 1000 = 16.000 €.",
+     "tags": [
+      "gesamtkosten"
+     ]
+    },
+    {
+     "id": "bwko-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Fixkosten 8.000 €, variable Kosten 8 € pro Stück. Wie hoch sind die Stückkosten bei 2000 Stück?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 12,
+     "erklaerung": "k = Kf : x + kv = 4 + 8 = 12 €.",
+     "tags": [
+      "stueckkosten"
+     ]
+    },
+    {
+     "id": "bwko-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Fixkosten?",
+     "optionen": [
+      "Kosten, die unabhängig von der produzierten Menge anfallen",
+      "Kosten, die mit der Menge steigen",
+      "Kosten nur für Material",
+      "einmalige Strafen"
+     ],
+     "loesung": "Kosten, die unabhängig von der produzierten Menge anfallen",
+     "erklaerung": "Beispiele: Miete, Versicherungen, Gehälter der Verwaltung."
+    },
+    {
+     "id": "bwko-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kosten sind typischerweise variabel?",
+     "optionen": [
+      "Materialkosten für jedes produzierte Stück",
+      "Miete der Halle",
+      "Gehalt der Geschäftsführung",
+      "Versicherung"
+     ],
+     "loesung": "Materialkosten für jedes produzierte Stück",
+     "erklaerung": "Variable Kosten steigen mit der Produktionsmenge."
+    },
+    {
+     "id": "bwko-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert mit den fixen Stückkosten, wenn die Menge steigt?",
+     "optionen": [
+      "Sie sinken (Fixkostendegression).",
+      "Sie steigen.",
+      "Sie bleiben gleich.",
+      "Sie werden negativ."
+     ],
+     "loesung": "Sie sinken (Fixkostendegression).",
+     "erklaerung": "Die Fixkosten verteilen sich auf mehr Stück."
+    },
+    {
+     "id": "bwko-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Einzel- und Gemeinkosten?",
+     "optionen": [
+      "Einzelkosten lassen sich einem Produkt direkt zurechnen, Gemeinkosten nicht.",
+      "Einzelkosten fallen nur einmal an.",
+      "Gemeinkosten sind immer variabel.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Einzelkosten lassen sich einem Produkt direkt zurechnen, Gemeinkosten nicht.",
+     "erklaerung": "Gemeinkosten werden über Zuschläge verteilt."
+    },
+    {
+     "id": "bwko-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Break-even-Point?",
+     "optionen": [
+      "die Menge, bei der Erlöse und Kosten gleich sind (Gewinn = 0)",
+      "die maximale Produktionsmenge",
+      "der höchste Preis",
+      "der Punkt mit dem größten Verlust"
+     ],
+     "loesung": "die Menge, bei der Erlöse und Kosten gleich sind (Gewinn = 0)",
+     "erklaerung": "Darüber beginnt die Gewinnzone."
+    },
+    {
+     "id": "bwko-018",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Teilbereiche der Kostenrechnung.",
+     "loesung": [
+      "Kostenartenrechnung",
+      "Kostenstellenrechnung",
+      "Kostenträgerrechnung"
+     ],
+     "erklaerung": "Welche Kosten? Wo? Wofür?"
+    },
+    {
+     "id": "bwko-019",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Fragen den Teilbereichen der Kostenrechnung zu.",
+     "loesung": [
+      [
+       "Kostenartenrechnung",
+       "Welche Kosten sind entstanden?"
+      ],
+      [
+       "Kostenstellenrechnung",
+       "Wo sind die Kosten entstanden?"
+      ],
+      [
+       "Kostenträgerrechnung",
+       "Wofür sind die Kosten entstanden?"
+      ]
+     ],
+     "erklaerung": "Kostenträger sind meist die Produkte."
+    },
+    {
+     "id": "bwko-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind sprungfixe Kosten?",
+     "optionen": [
+      "Fixkosten, die ab einer bestimmten Menge sprunghaft steigen, z. B. eine zweite Maschine",
+      "Kosten, die täglich schwanken",
+      "variable Kosten pro Stück",
+      "Kosten ohne Beleg"
+     ],
+     "loesung": "Fixkosten, die ab einer bestimmten Menge sprunghaft steigen, z. B. eine zweite Maschine",
+     "erklaerung": "Innerhalb eines Bereichs bleiben sie konstant."
+    }
+   ]
+  },
+  {
+   "id": "bwl-kalkulation",
+   "titel": "Deckungsbeitrag und Kalkulation",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bwl-kosten"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwka-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Preis 40 €, variable Stückkosten 25 €. Wie hoch ist der Deckungsbeitrag pro Stück?",
+     "einheit": "€",
+     "loesung": 15,
+     "erklaerung": "db = p − kv = 15 €.",
+     "tags": [
+      "db"
+     ]
+    },
+    {
+     "id": "bwka-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Preis 40 €, variable Stückkosten 25 €, Absatz 3.000 Stück, Fixkosten 30.000 €. Wie hoch ist der Gewinn?",
+     "einheit": "€",
+     "loesung": 15000,
+     "erklaerung": "Gewinn = db · x − Kf = 15 · 3.000 − 30.000 = 15.000 €.",
+     "tags": [
+      "gewinn"
+     ]
+    },
+    {
+     "id": "bwka-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Preis 15 €, variable Stückkosten 9 €. Wie hoch ist der Deckungsbeitrag pro Stück?",
+     "einheit": "€",
+     "loesung": 6,
+     "erklaerung": "db = p − kv = 6 €.",
+     "tags": [
+      "db"
+     ]
+    },
+    {
+     "id": "bwka-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Preis 15 €, variable Stückkosten 9 €, Absatz 10.000 Stück, Fixkosten 50.000 €. Wie hoch ist der Gewinn?",
+     "einheit": "€",
+     "loesung": 10000,
+     "erklaerung": "Gewinn = db · x − Kf = 6 · 10.000 − 50.000 = 10.000 €.",
+     "tags": [
+      "gewinn"
+     ]
+    },
+    {
+     "id": "bwka-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Preis 120 €, variable Stückkosten 70 €. Wie hoch ist der Deckungsbeitrag pro Stück?",
+     "einheit": "€",
+     "loesung": 50,
+     "erklaerung": "db = p − kv = 50 €.",
+     "tags": [
+      "db"
+     ]
+    },
+    {
+     "id": "bwka-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Preis 120 €, variable Stückkosten 70 €, Absatz 800 Stück, Fixkosten 45.000 €. Wie hoch ist der Gewinn?",
+     "einheit": "€",
+     "loesung": -5000,
+     "erklaerung": "Gewinn = db · x − Kf = 50 · 800 − 45.000 = −5.000 €.",
+     "tags": [
+      "gewinn"
+     ]
+    },
+    {
+     "id": "bwka-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Preis 8 €, variable Stückkosten 5 €. Wie hoch ist der Deckungsbeitrag pro Stück?",
+     "einheit": "€",
+     "loesung": 3,
+     "erklaerung": "db = p − kv = 3 €.",
+     "tags": [
+      "db"
+     ]
+    },
+    {
+     "id": "bwka-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Preis 8 €, variable Stückkosten 5 €, Absatz 20.000 Stück, Fixkosten 70.000 €. Wie hoch ist der Gewinn?",
+     "einheit": "€",
+     "loesung": -10000,
+     "erklaerung": "Gewinn = db · x − Kf = 3 · 20.000 − 70.000 = −10.000 €.",
+     "tags": [
+      "gewinn"
+     ]
+    },
+    {
+     "id": "bwka-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Selbstkosten 80 €, Gewinnzuschlag 25 %. Wie hoch ist der Barverkaufspreis (ohne weitere Zuschläge)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 100,
+     "erklaerung": "80 · (1 + 25 %) = 100 €.",
+     "tags": [
+      "zuschlag"
+     ]
+    },
+    {
+     "id": "bwka-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Selbstkosten 200 €, Gewinnzuschlag 10 %. Wie hoch ist der Barverkaufspreis (ohne weitere Zuschläge)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 220.00000000000003,
+     "erklaerung": "200 · (1 + 10 %) = 220 €.",
+     "tags": [
+      "zuschlag"
+     ]
+    },
+    {
+     "id": "bwka-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Selbstkosten 45 €, Gewinnzuschlag 20 %. Wie hoch ist der Barverkaufspreis (ohne weitere Zuschläge)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 54,
+     "erklaerung": "45 · (1 + 20 %) = 54 €.",
+     "tags": [
+      "zuschlag"
+     ]
+    },
+    {
+     "id": "bwka-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Materialeinzelkosten 100 €, Materialgemeinkosten 20 %, Fertigungslöhne 50 €, Fertigungsgemeinkosten 80 %. Berechne die Herstellkosten.",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 210,
+     "erklaerung": "Materialkosten 120 € + Fertigungskosten 90 € = 210 €.",
+     "tags": [
+      "herstellkosten"
+     ]
+    },
+    {
+     "id": "bwka-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Materialeinzelkosten 200 €, Materialgemeinkosten 10 %, Fertigungslöhne 120 €, Fertigungsgemeinkosten 150 %. Berechne die Herstellkosten.",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 520,
+     "erklaerung": "Materialkosten 220 € + Fertigungskosten 300 € = 520 €.",
+     "tags": [
+      "herstellkosten"
+     ]
+    },
+    {
+     "id": "bwka-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was deckt der Deckungsbeitrag?",
+     "optionen": [
+      "zuerst die Fixkosten, danach entsteht Gewinn",
+      "nur die variablen Kosten",
+      "nur Steuern",
+      "die Gehälter der Kunden"
+     ],
+     "loesung": "zuerst die Fixkosten, danach entsteht Gewinn",
+     "erklaerung": "Daher der Name."
+    },
+    {
+     "id": "bwka-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Sollte ein Produkt mit positivem Deckungsbeitrag kurzfristig im Sortiment bleiben?",
+     "optionen": [
+      "Ja, kurzfristig, denn es trägt zur Deckung der Fixkosten bei.",
+      "Nein, nur Produkte mit Gewinn bleiben.",
+      "Nein, der Deckungsbeitrag ist egal.",
+      "Nur wenn der Preis über 100 € liegt."
+     ],
+     "loesung": "Ja, kurzfristig, denn es trägt zur Deckung der Fixkosten bei.",
+     "erklaerung": "Langfristig müssen alle Kosten gedeckt sein."
+    },
+    {
+     "id": "bwka-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die kurzfristige Preisuntergrenze?",
+     "optionen": [
+      "die variablen Stückkosten",
+      "die Selbstkosten",
+      "der Marktpreis",
+      "die Fixkosten"
+     ],
+     "loesung": "die variablen Stückkosten",
+     "erklaerung": "Langfristige Preisuntergrenze: die Selbstkosten (Stückkosten)."
+    },
+    {
+     "id": "bwka-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Teilkostenrechnung?",
+     "optionen": [
+      "eine Rechnung, die nur variable Kosten den Produkten zurechnet (z. B. Deckungsbeitragsrechnung)",
+      "eine Rechnung nur für halbe Produkte",
+      "eine Vollkostenrechnung",
+      "eine Steuerrechnung"
+     ],
+     "loesung": "eine Rechnung, die nur variable Kosten den Produkten zurechnet (z. B. Deckungsbeitragsrechnung)",
+     "erklaerung": "Die Fixkosten werden als Block abgezogen."
+    },
+    {
+     "id": "bwka-018",
+     "typ": "reihenfolge",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Schritte der Zuschlagskalkulation.",
+     "loesung": [
+      "Materialkosten",
+      "Herstellkosten",
+      "Selbstkosten",
+      "Barverkaufspreis",
+      "Listenverkaufspreis"
+     ],
+     "erklaerung": "Zuschläge: Verwaltung/Vertrieb, Gewinn, dann Skonto und Rabatt."
+    },
+    {
+     "id": "bwka-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Produkt mit negativem Deckungsbeitrag erhöht mit jedem verkauften Stück den Verlust.",
+     "optionen": [
+      "Der Preis deckt nicht einmal die variablen Kosten.",
+      "Negative Deckungsbeiträge sind gut.",
+      "Der Deckungsbeitrag ist immer positiv."
+     ],
+     "begruendung": "Der Preis deckt nicht einmal die variablen Kosten.",
+     "loesung": true,
+     "erklaerung": "Solche Produkte sollte man meist aus dem Programm nehmen."
+    },
+    {
+     "id": "bwka-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Listenverkaufspreis 200 €, Kundenrabatt 10 %. Wie hoch ist der Zielverkaufspreis?",
+     "einheit": "€",
+     "loesung": 180,
+     "erklaerung": "200 − 10 % = 180 €."
+    }
+   ]
+  },
+  {
+   "id": "bwl-bilanz",
+   "titel": "Bilanz und Kennzahlen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bwl-rechtsformen"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwbi-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt die Aktivseite der Bilanz?",
+     "optionen": [
+      "die Mittelverwendung: Vermögen",
+      "die Mittelherkunft: Kapital",
+      "nur den Gewinn",
+      "die Mitarbeitenden"
+     ],
+     "loesung": "die Mittelverwendung: Vermögen",
+     "erklaerung": "Passivseite: Eigen- und Fremdkapital."
+    },
+    {
+     "id": "bwbi-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt die Passivseite der Bilanz?",
+     "optionen": [
+      "die Mittelherkunft: Eigen- und Fremdkapital",
+      "das Vermögen",
+      "die Umsätze",
+      "die Produkte"
+     ],
+     "loesung": "die Mittelherkunft: Eigen- und Fremdkapital",
+     "erklaerung": "Aktiva = Passiva."
+    },
+    {
+     "id": "bwbi-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Maschinen“ in der Bilanz?",
+     "optionen": [
+      "Anlagevermögen",
+      "Umlaufvermögen",
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "loesung": "Anlagevermögen",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Bankguthaben“ in der Bilanz?",
+     "optionen": [
+      "Umlaufvermögen",
+      "Anlagevermögen",
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "loesung": "Umlaufvermögen",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Darlehen bei der Bank“ in der Bilanz?",
+     "optionen": [
+      "Fremdkapital",
+      "Anlagevermögen",
+      "Umlaufvermögen",
+      "Eigenkapital"
+     ],
+     "loesung": "Fremdkapital",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Gezeichnetes Kapital“ in der Bilanz?",
+     "optionen": [
+      "Eigenkapital",
+      "Anlagevermögen",
+      "Umlaufvermögen",
+      "Fremdkapital"
+     ],
+     "loesung": "Eigenkapital",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Warenvorräte“ in der Bilanz?",
+     "optionen": [
+      "Umlaufvermögen",
+      "Anlagevermögen",
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "loesung": "Umlaufvermögen",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Grundstücke“ in der Bilanz?",
+     "optionen": [
+      "Anlagevermögen",
+      "Umlaufvermögen",
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "loesung": "Anlagevermögen",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht „Verbindlichkeiten aus Lieferungen“ in der Bilanz?",
+     "optionen": [
+      "Fremdkapital",
+      "Anlagevermögen",
+      "Umlaufvermögen",
+      "Eigenkapital"
+     ],
+     "loesung": "Fremdkapital",
+     "erklaerung": "Anlagevermögen dient dauerhaft, Umlaufvermögen kurzfristig.",
+     "tags": [
+      "position"
+     ]
+    },
+    {
+     "id": "bwbi-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eigenkapital 400.000 €, Fremdkapital 600.000 €. Wie hoch ist die Eigenkapitalquote?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 40,
+     "erklaerung": "EK : Gesamtkapital = 400.000 : 1.000.000 = 40 %.",
+     "tags": [
+      "ekquote"
+     ]
+    },
+    {
+     "id": "bwbi-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eigenkapital 250.000 €, Fremdkapital 750.000 €. Wie hoch ist die Eigenkapitalquote?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 25,
+     "erklaerung": "EK : Gesamtkapital = 250.000 : 1.000.000 = 25 %.",
+     "tags": [
+      "ekquote"
+     ]
+    },
+    {
+     "id": "bwbi-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eigenkapital 300.000 €, Fremdkapital 200.000 €. Wie hoch ist die Eigenkapitalquote?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 60,
+     "erklaerung": "EK : Gesamtkapital = 300.000 : 500.000 = 60 %.",
+     "tags": [
+      "ekquote"
+     ]
+    },
+    {
+     "id": "bwbi-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eigenkapital 500.000 €, Anlagevermögen 400.000 €. Berechne den Anlagendeckungsgrad I in Prozent.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 125,
+     "erklaerung": "EK : AV · 100 = 125 %.",
+     "tags": [
+      "anlagendeckung"
+     ]
+    },
+    {
+     "id": "bwbi-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eigenkapital 300.000 €, Anlagevermögen 600.000 €. Berechne den Anlagendeckungsgrad I in Prozent.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 50,
+     "erklaerung": "EK : AV · 100 = 50 %.",
+     "tags": [
+      "anlagendeckung"
+     ]
+    },
+    {
+     "id": "bwbi-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Liquide Mittel 30.000 €, kurzfristige Verbindlichkeiten 60.000 €. Berechne die Liquidität 1. Grades in Prozent.",
+     "einheit": "%",
+     "loesung": 50,
+     "erklaerung": "30.000 : 60.000 = 50 %."
+    },
+    {
+     "id": "bwbi-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gilt immer für eine Bilanz?",
+     "optionen": [
+      "Summe der Aktiva = Summe der Passiva",
+      "Aktiva sind immer größer.",
+      "Passiva sind immer größer.",
+      "Eigenkapital = Fremdkapital"
+     ],
+     "loesung": "Summe der Aktiva = Summe der Passiva",
+     "erklaerung": "Bilanz kommt von italienisch „bilancia“, Waage."
+    },
+    {
+     "id": "bwbi-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt die goldene Bilanzregel?",
+     "optionen": [
+      "Langfristiges Vermögen soll durch langfristiges Kapital finanziert sein.",
+      "Gold muss in der Bilanz stehen.",
+      "Eigenkapital muss 100 % sein.",
+      "Kurzfristige Kredite finanzieren Gebäude."
+     ],
+     "loesung": "Langfristiges Vermögen soll durch langfristiges Kapital finanziert sein.",
+     "erklaerung": "Fristenkongruenz."
+    },
+    {
+     "id": "bwbi-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Gewinn erhöht das Eigenkapital.",
+     "optionen": [
+      "Der Jahresüberschuss fließt ins Eigenkapital, sofern er nicht ausgeschüttet wird.",
+      "Gewinn erhöht nur das Fremdkapital.",
+      "Gewinn hat mit der Bilanz nichts zu tun."
+     ],
+     "begruendung": "Der Jahresüberschuss fließt ins Eigenkapital, sofern er nicht ausgeschüttet wird.",
+     "loesung": true,
+     "erklaerung": "Verluste mindern das Eigenkapital."
+    },
+    {
+     "id": "bwbi-019",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Aktiva nach zunehmender Liquidität (übliche Gliederung).",
+     "loesung": [
+      "Grundstücke und Gebäude",
+      "Maschinen",
+      "Vorräte",
+      "Forderungen",
+      "Bankguthaben"
+     ],
+     "erklaerung": "Aktiva: nach Liquidität. Passiva: nach Fälligkeit."
+    },
+    {
+     "id": "bwbi-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Inventar?",
+     "optionen": [
+      "ein ausführliches Bestandsverzeichnis aller Vermögensteile und Schulden",
+      "die Bilanz in Kurzform",
+      "die GuV",
+      "ein Kassenbuch"
+     ],
+     "loesung": "ein ausführliches Bestandsverzeichnis aller Vermögensteile und Schulden",
+     "erklaerung": "Grundlage ist die Inventur (körperliche Bestandsaufnahme)."
+    }
+   ]
+  },
+  {
+   "id": "bwl-guv",
+   "titel": "Gewinn- und Verlustrechnung, Rentabilität",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bwl-bilanz"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwgv-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Erträge 850.000 €, Aufwendungen 790.000 €. Wie hoch ist das Ergebnis (Verlust mit Minus)?",
+     "einheit": "€",
+     "loesung": 60000,
+     "erklaerung": "850.000 − 790.000 = 60.000 €.",
+     "tags": [
+      "ergebnis"
+     ]
+    },
+    {
+     "id": "bwgv-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Erträge 1.200.000 €, Aufwendungen 1.250.000 €. Wie hoch ist das Ergebnis (Verlust mit Minus)?",
+     "einheit": "€",
+     "loesung": -50000,
+     "erklaerung": "1.200.000 − 1.250.000 = −50.000 €.",
+     "tags": [
+      "ergebnis"
+     ]
+    },
+    {
+     "id": "bwgv-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Erträge 300.000 €, Aufwendungen 270.000 €. Wie hoch ist das Ergebnis (Verlust mit Minus)?",
+     "einheit": "€",
+     "loesung": 30000,
+     "erklaerung": "300.000 − 270.000 = 30.000 €.",
+     "tags": [
+      "ergebnis"
+     ]
+    },
+    {
+     "id": "bwgv-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 60.000 €, Umsatz 1.200.000 €. Berechne die Umsatzrendite.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 5,
+     "erklaerung": "Gewinn : Umsatz · 100 = 5 %.",
+     "tags": [
+      "umsatzrendite"
+     ]
+    },
+    {
+     "id": "bwgv-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 45.000 €, Umsatz 900.000 €. Berechne die Umsatzrendite.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 5,
+     "erklaerung": "Gewinn : Umsatz · 100 = 5 %.",
+     "tags": [
+      "umsatzrendite"
+     ]
+    },
+    {
+     "id": "bwgv-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 12.000 €, Umsatz 400.000 €. Berechne die Umsatzrendite.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 3,
+     "erklaerung": "Gewinn : Umsatz · 100 = 3 %.",
+     "tags": [
+      "umsatzrendite"
+     ]
+    },
+    {
+     "id": "bwgv-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 50.000 €, Eigenkapital 400.000 €. Berechne die Eigenkapitalrentabilität.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 12.5,
+     "erklaerung": "Gewinn : EK · 100 = 12,5 %.",
+     "tags": [
+      "ekr"
+     ]
+    },
+    {
+     "id": "bwgv-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 90.000 €, Eigenkapital 600.000 €. Berechne die Eigenkapitalrentabilität.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 15,
+     "erklaerung": "Gewinn : EK · 100 = 15 %.",
+     "tags": [
+      "ekr"
+     ]
+    },
+    {
+     "id": "bwgv-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 30.000 €, Eigenkapital 250.000 €. Berechne die Eigenkapitalrentabilität.",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 12,
+     "erklaerung": "Gewinn : EK · 100 = 12 %.",
+     "tags": [
+      "ekr"
+     ]
+    },
+    {
+     "id": "bwgv-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Gewinn 40.000 €, Fremdkapitalzinsen 20.000 €, Gesamtkapital 600.000 €. Berechne die Gesamtkapitalrentabilität.",
+     "einheit": "%",
+     "loesung": 10,
+     "erklaerung": "(40.000 + 20.000) : 600.000 = 10 %."
+    },
+    {
+     "id": "bwgv-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Bilanz und GuV?",
+     "optionen": [
+      "Die Bilanz zeigt Bestände an einem Stichtag, die GuV Aufwände und Erträge eines Zeitraums.",
+      "Es gibt keinen Unterschied.",
+      "Die GuV zeigt nur Vermögen.",
+      "Die Bilanz zeigt nur den Umsatz."
+     ],
+     "loesung": "Die Bilanz zeigt Bestände an einem Stichtag, die GuV Aufwände und Erträge eines Zeitraums.",
+     "erklaerung": "Bestandsgröße gegen Stromgröße."
+    },
+    {
+     "id": "bwgv-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Umsatzerlöse“ ein Ertrag oder ein Aufwand?",
+     "optionen": [
+      "Ertrag",
+      "Aufwand",
+      "Bestandskonto"
+     ],
+     "loesung": "Ertrag",
+     "erklaerung": "Erträge erhöhen, Aufwendungen mindern den Gewinn.",
+     "tags": [
+      "guvposten"
+     ]
+    },
+    {
+     "id": "bwgv-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Löhne und Gehälter“ ein Ertrag oder ein Aufwand?",
+     "optionen": [
+      "Aufwand",
+      "Ertrag",
+      "Bestandskonto"
+     ],
+     "loesung": "Aufwand",
+     "erklaerung": "Erträge erhöhen, Aufwendungen mindern den Gewinn.",
+     "tags": [
+      "guvposten"
+     ]
+    },
+    {
+     "id": "bwgv-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Mietaufwand“ ein Ertrag oder ein Aufwand?",
+     "optionen": [
+      "Aufwand",
+      "Ertrag",
+      "Bestandskonto"
+     ],
+     "loesung": "Aufwand",
+     "erklaerung": "Erträge erhöhen, Aufwendungen mindern den Gewinn.",
+     "tags": [
+      "guvposten"
+     ]
+    },
+    {
+     "id": "bwgv-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Zinserträge“ ein Ertrag oder ein Aufwand?",
+     "optionen": [
+      "Ertrag",
+      "Aufwand",
+      "Bestandskonto"
+     ],
+     "loesung": "Ertrag",
+     "erklaerung": "Erträge erhöhen, Aufwendungen mindern den Gewinn.",
+     "tags": [
+      "guvposten"
+     ]
+    },
+    {
+     "id": "bwgv-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Abschreibungen“ ein Ertrag oder ein Aufwand?",
+     "optionen": [
+      "Aufwand",
+      "Ertrag",
+      "Bestandskonto"
+     ],
+     "loesung": "Aufwand",
+     "erklaerung": "Erträge erhöhen, Aufwendungen mindern den Gewinn.",
+     "tags": [
+      "guvposten"
+     ]
+    },
+    {
+     "id": "bwgv-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Leverage-Effekt?",
+     "optionen": [
+      "Steigerung der Eigenkapitalrendite durch zusätzliches Fremdkapital, solange die Gesamtkapitalrendite über dem Fremdkapitalzins liegt",
+      "Senkung der Steuern",
+      "Erhöhung der Mitarbeiterzahl",
+      "Verlust durch Zinsen immer"
+     ],
+     "loesung": "Steigerung der Eigenkapitalrendite durch zusätzliches Fremdkapital, solange die Gesamtkapitalrendite über dem Fremdkapitalzins liegt",
+     "erklaerung": "Kehrt sich um, wenn der Zins höher ist als die Rendite."
+    },
+    {
+     "id": "bwgv-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Cashflow vereinfacht?",
+     "optionen": [
+      "Jahresüberschuss plus Abschreibungen (und andere nicht zahlungswirksame Aufwendungen)",
+      "nur der Umsatz",
+      "das Eigenkapital",
+      "die Bilanzsumme"
+     ],
+     "loesung": "Jahresüberschuss plus Abschreibungen (und andere nicht zahlungswirksame Aufwendungen)",
+     "erklaerung": "Zeigt die Innenfinanzierungskraft."
+    },
+    {
+     "id": "bwgv-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein hoher Umsatz bedeutet immer einen hohen Gewinn.",
+     "optionen": [
+      "Gewinn = Erträge − Aufwendungen; hohe Kosten können ihn aufzehren.",
+      "Umsatz und Gewinn sind dasselbe.",
+      "Kosten spielen keine Rolle."
+     ],
+     "begruendung": "Gewinn = Erträge − Aufwendungen; hohe Kosten können ihn aufzehren.",
+     "loesung": false,
+     "erklaerung": "Umsatzrendite beachten."
+    },
+    {
+     "id": "bwgv-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet EBIT?",
+     "optionen": [
+      "Ergebnis vor Zinsen und Steuern",
+      "Eigenkapital vor Investitionen",
+      "Ertrag pro Mitarbeiter",
+      "Ergebnis nach Steuern"
+     ],
+     "loesung": "Ergebnis vor Zinsen und Steuern",
+     "erklaerung": "Earnings Before Interest and Taxes."
+    }
+   ]
+  },
+  {
+   "id": "bwl-buchfuehrung",
+   "titel": "Buchführung: Konten und Buchungssätze",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "bwl-bilanz"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwbu-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir heben Bargeld vom Bankkonto ab.",
+     "optionen": [
+      "Kasse an Bank",
+      "Bank an Kasse",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Kasse an Bank",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir kaufen eine Maschine und bezahlen per Banküberweisung.",
+     "optionen": [
+      "Maschinen an Bank",
+      "Bank an Maschinen",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Maschinen an Bank",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Ein Kunde bezahlt seine Rechnung per Überweisung.",
+     "optionen": [
+      "Bank an Forderungen",
+      "Forderungen an Bank",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Bank an Forderungen",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir bezahlen eine Lieferantenrechnung per Bank.",
+     "optionen": [
+      "Verbindlichkeiten an Bank",
+      "Bank an Verbindlichkeiten",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Verbindlichkeiten an Bank",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir nehmen ein Darlehen auf, der Betrag wird dem Bankkonto gutgeschrieben.",
+     "optionen": [
+      "Bank an Darlehen",
+      "Darlehen an Bank",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Bank an Darlehen",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir verkaufen Waren auf Ziel (Rechnung).",
+     "optionen": [
+      "Forderungen an Umsatzerlöse",
+      "Umsatzerlöse an Forderungen",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Forderungen an Umsatzerlöse",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir zahlen die Miete per Banküberweisung.",
+     "optionen": [
+      "Mietaufwand an Bank",
+      "Bank an Mietaufwand",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Mietaufwand an Bank",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Buchungssatz (ohne Umsatzsteuer): Wir zahlen Löhne per Bank.",
+     "optionen": [
+      "Löhne an Bank",
+      "Bank an Löhne",
+      "Kasse an Umsatzerlöse",
+      "Eigenkapital an Bank"
+     ],
+     "loesung": "Löhne an Bank",
+     "erklaerung": "Regel: Soll an Haben. Aktivkonten nehmen im Soll zu, Passivkonten im Haben.",
+     "tags": [
+      "buchungssatz"
+     ]
+    },
+    {
+     "id": "bwbu-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Buchungsregeln den Kontenarten zu.",
+     "loesung": [
+      [
+       "Aktivkonto",
+       "Zugang im Soll, Abgang im Haben"
+      ],
+      [
+       "Passivkonto",
+       "Zugang im Haben, Abgang im Soll"
+      ],
+      [
+       "Aufwandskonto",
+       "Aufwand wird im Soll gebucht"
+      ],
+      [
+       "Ertragskonto",
+       "Ertrag wird im Haben gebucht"
+      ]
+     ],
+     "erklaerung": "Aufwand bucht man wie eine Minderung des Eigenkapitals im Soll."
+    },
+    {
+     "id": "bwbu-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Kasse“ ein Aktiv- oder Passivkonto?",
+     "optionen": [
+      "Aktivkonto",
+      "Passivkonto",
+      "Ertragskonto"
+     ],
+     "loesung": "Aktivkonto",
+     "erklaerung": "Aktivkonten kommen von der Aktivseite der Bilanz.",
+     "tags": [
+      "kontoart"
+     ]
+    },
+    {
+     "id": "bwbu-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Verbindlichkeiten“ ein Aktiv- oder Passivkonto?",
+     "optionen": [
+      "Passivkonto",
+      "Aktivkonto",
+      "Ertragskonto"
+     ],
+     "loesung": "Passivkonto",
+     "erklaerung": "Aktivkonten kommen von der Aktivseite der Bilanz.",
+     "tags": [
+      "kontoart"
+     ]
+    },
+    {
+     "id": "bwbu-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Forderungen“ ein Aktiv- oder Passivkonto?",
+     "optionen": [
+      "Aktivkonto",
+      "Passivkonto",
+      "Ertragskonto"
+     ],
+     "loesung": "Aktivkonto",
+     "erklaerung": "Aktivkonten kommen von der Aktivseite der Bilanz.",
+     "tags": [
+      "kontoart"
+     ]
+    },
+    {
+     "id": "bwbu-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ist „Eigenkapital“ ein Aktiv- oder Passivkonto?",
+     "optionen": [
+      "Passivkonto",
+      "Aktivkonto",
+      "Ertragskonto"
+     ],
+     "loesung": "Passivkonto",
+     "erklaerung": "Aktivkonten kommen von der Aktivseite der Bilanz.",
+     "tags": [
+      "kontoart"
+     ]
+    },
+    {
+     "id": "bwbu-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Saldo eines Kontos?",
+     "optionen": [
+      "der Unterschiedsbetrag zwischen Soll- und Habenseite",
+      "die Summe beider Seiten",
+      "der Anfangsbestand",
+      "die Kontonummer"
+     ],
+     "loesung": "der Unterschiedsbetrag zwischen Soll- und Habenseite",
+     "erklaerung": "Er steht auf der wertmäßig kleineren Seite."
+    },
+    {
+     "id": "bwbu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Aktivtausch?",
+     "optionen": [
+      "Ein Aktivposten nimmt zu, ein anderer ab; die Bilanzsumme bleibt gleich.",
+      "Aktiva und Passiva nehmen zu.",
+      "Nur das Eigenkapital ändert sich.",
+      "Die Bilanz wird gelöscht."
+     ],
+     "loesung": "Ein Aktivposten nimmt zu, ein anderer ab; die Bilanzsumme bleibt gleich.",
+     "erklaerung": "Beispiel: Kasse an Bank."
+    },
+    {
+     "id": "bwbu-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Vorgang ist eine Aktiv-Passiv-Mehrung?",
+     "optionen": [
+      "Aufnahme eines Darlehens mit Gutschrift auf dem Bankkonto",
+      "Barabhebung von der Bank",
+      "Umwandlung eines kurzfristigen in einen langfristigen Kredit",
+      "Bezahlung einer Rechnung per Bank"
+     ],
+     "loesung": "Aufnahme eines Darlehens mit Gutschrift auf dem Bankkonto",
+     "erklaerung": "Bank (Aktiv) und Darlehen (Passiv) nehmen zu."
+    },
+    {
+     "id": "bwbu-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Beleg in der Buchführung?",
+     "optionen": [
+      "ein Nachweis für jeden Geschäftsvorfall, z. B. Rechnung oder Kontoauszug",
+      "ein Konto",
+      "die Bilanz",
+      "ein Vertrag mit der Bank"
+     ],
+     "loesung": "ein Nachweis für jeden Geschäftsvorfall, z. B. Rechnung oder Kontoauszug",
+     "erklaerung": "Grundsatz: Keine Buchung ohne Beleg."
+    },
+    {
+     "id": "bwbu-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wohin werden Aufwands- und Ertragskonten am Jahresende abgeschlossen?",
+     "optionen": [
+      "über das GuV-Konto",
+      "direkt in die Kasse",
+      "in das Inventar",
+      "gar nicht"
+     ],
+     "loesung": "über das GuV-Konto",
+     "erklaerung": "Das GuV-Konto wird über das Eigenkapital abgeschlossen."
+    },
+    {
+     "id": "bwbu-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet der Grundsatz der doppelten Buchführung?",
+     "optionen": [
+      "Jeder Geschäftsvorfall wird auf mindestens zwei Konten gebucht, einmal im Soll und einmal im Haben.",
+      "Jede Buchung wird zweimal gemacht.",
+      "Es gibt zwei Buchhalter.",
+      "Alles wird doppelt bezahlt."
+     ],
+     "loesung": "Jeder Geschäftsvorfall wird auf mindestens zwei Konten gebucht, einmal im Soll und einmal im Haben.",
+     "erklaerung": "Daher stimmt die Summe von Soll und Haben immer überein."
+    },
+    {
+     "id": "bwbu-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie lautet die Grundform eines Buchungssatzes?",
+     "optionen": [
+      "Soll an Haben",
+      "Haben an Soll",
+      "Aktiv an Passiv",
+      "Kasse an Gewinn"
+     ],
+     "loesung": "Soll an Haben",
+     "erklaerung": "Zuerst das Konto im Soll, dann das im Haben."
+    }
+   ]
+  },
+  {
+   "id": "bwl-marketing",
+   "titel": "Marketing",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwma-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Instrumente des Marketing-Mix (4 P) zu.",
+     "loesung": [
+      [
+       "Produktpolitik",
+       "Qualität, Design, Sortiment"
+      ],
+      [
+       "Preispolitik",
+       "Preise, Rabatte, Zahlungsbedingungen"
+      ],
+      [
+       "Distributionspolitik",
+       "Vertriebswege, Logistik"
+      ],
+      [
+       "Kommunikationspolitik",
+       "Werbung, PR, Social Media"
+      ]
+     ],
+     "erklaerung": "Product, Price, Place, Promotion."
+    },
+    {
+     "id": "bwma-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welchem Bereich gehört: Qualität?",
+     "optionen": [
+      "Produktpolitik",
+      "Preispolitik",
+      "Distributionspolitik",
+      "Kommunikationspolitik"
+     ],
+     "loesung": "Produktpolitik",
+     "erklaerung": "Die 4 P: Product, Price, Place, Promotion.",
+     "tags": [
+      "4p"
+     ]
+    },
+    {
+     "id": "bwma-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welchem Bereich gehört: Preise?",
+     "optionen": [
+      "Preispolitik",
+      "Produktpolitik",
+      "Distributionspolitik",
+      "Kommunikationspolitik"
+     ],
+     "loesung": "Preispolitik",
+     "erklaerung": "Die 4 P: Product, Price, Place, Promotion.",
+     "tags": [
+      "4p"
+     ]
+    },
+    {
+     "id": "bwma-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welchem Bereich gehört: Vertriebswege?",
+     "optionen": [
+      "Distributionspolitik",
+      "Produktpolitik",
+      "Preispolitik",
+      "Kommunikationspolitik"
+     ],
+     "loesung": "Distributionspolitik",
+     "erklaerung": "Die 4 P: Product, Price, Place, Promotion.",
+     "tags": [
+      "4p"
+     ]
+    },
+    {
+     "id": "bwma-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welchem Bereich gehört: Werbung?",
+     "optionen": [
+      "Kommunikationspolitik",
+      "Produktpolitik",
+      "Preispolitik",
+      "Distributionspolitik"
+     ],
+     "loesung": "Kommunikationspolitik",
+     "erklaerung": "Die 4 P: Product, Price, Place, Promotion.",
+     "tags": [
+      "4p"
+     ]
+    },
+    {
+     "id": "bwma-006",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Phasen des Produktlebenszyklus.",
+     "loesung": [
+      "Einführung",
+      "Wachstum",
+      "Reife",
+      "Sättigung",
+      "Rückgang"
+     ],
+     "erklaerung": "In der Einführung sind Gewinne meist noch negativ."
+    },
+    {
+     "id": "bwma-007",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die SWOT-Bereiche zu.",
+     "loesung": [
+      [
+       "Stärken",
+       "intern, positiv"
+      ],
+      [
+       "Schwächen",
+       "intern, negativ"
+      ],
+      [
+       "Chancen",
+       "extern, positiv"
+      ],
+      [
+       "Risiken",
+       "extern, negativ"
+      ]
+     ],
+     "erklaerung": "SWOT: Strengths, Weaknesses, Opportunities, Threats."
+    },
+    {
+     "id": "bwma-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Skimming-Strategie (Abschöpfung)?",
+     "optionen": [
+      "hoher Einführungspreis, der später gesenkt wird",
+      "niedriger Einführungspreis, um schnell Marktanteile zu gewinnen",
+      "gleicher Preis für immer",
+      "kostenlose Abgabe"
+     ],
+     "loesung": "hoher Einführungspreis, der später gesenkt wird",
+     "erklaerung": "Typisch bei technischen Neuheiten."
+    },
+    {
+     "id": "bwma-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Penetrationsstrategie?",
+     "optionen": [
+      "niedriger Einführungspreis, um schnell Marktanteile zu gewinnen",
+      "hoher Einführungspreis",
+      "Werbung ohne Preis",
+      "nur Verkauf im Ausland"
+     ],
+     "loesung": "niedriger Einführungspreis, um schnell Marktanteile zu gewinnen",
+     "erklaerung": "Später werden die Preise oft erhöht."
+    },
+    {
+     "id": "bwma-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Primärforschung?",
+     "optionen": [
+      "eigene Erhebung neuer Daten, z. B. Befragung oder Beobachtung",
+      "Auswertung vorhandener Statistiken",
+      "Lesen von Zeitungen",
+      "Werbung schalten"
+     ],
+     "loesung": "eigene Erhebung neuer Daten, z. B. Befragung oder Beobachtung",
+     "erklaerung": "Sekundärforschung nutzt vorhandene Daten."
+    },
+    {
+     "id": "bwma-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Felder der BCG-Matrix zu.",
+     "loesung": [
+      [
+       "Star",
+       "hohes Marktwachstum, hoher Marktanteil"
+      ],
+      [
+       "Cash Cow",
+       "geringes Wachstum, hoher Marktanteil"
+      ],
+      [
+       "Question Mark",
+       "hohes Wachstum, geringer Marktanteil"
+      ],
+      [
+       "Poor Dog",
+       "geringes Wachstum, geringer Marktanteil"
+      ]
+     ],
+     "erklaerung": "Cash Cows finanzieren oft neue Produkte."
+    },
+    {
+     "id": "bwma-012",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Stufen des AIDA-Modells.",
+     "loesung": [
+      "Attention (Aufmerksamkeit)",
+      "Interest (Interesse)",
+      "Desire (Wunsch)",
+      "Action (Handlung)"
+     ],
+     "erklaerung": "Ein klassisches Werbewirkungsmodell."
+    },
+    {
+     "id": "bwma-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Unternehmen setzt 30 Mio. € um, der gesamte Markt 120 Mio. €. Wie groß ist der Marktanteil?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 25,
+     "erklaerung": "30 : 120 · 100 = 25 %.",
+     "tags": [
+      "marktanteil"
+     ]
+    },
+    {
+     "id": "bwma-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Unternehmen setzt 4,5 Mio. € um, der gesamte Markt 18 Mio. €. Wie groß ist der Marktanteil?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 25,
+     "erklaerung": "4,5 : 18 · 100 = 25 %.",
+     "tags": [
+      "marktanteil"
+     ]
+    },
+    {
+     "id": "bwma-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Unternehmen setzt 75 Mio. € um, der gesamte Markt 500 Mio. €. Wie groß ist der Marktanteil?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 15,
+     "erklaerung": "75 : 500 · 100 = 15 %.",
+     "tags": [
+      "marktanteil"
+     ]
+    },
+    {
+     "id": "bwma-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Zielgruppe?",
+     "optionen": [
+      "die Gruppe von Personen, die ein Unternehmen mit einem Angebot erreichen will",
+      "alle Menschen weltweit",
+      "die eigenen Mitarbeitenden",
+      "die Konkurrenz"
+     ],
+     "loesung": "die Gruppe von Personen, die ein Unternehmen mit einem Angebot erreichen will",
+     "erklaerung": "Sie wird z. B. nach Alter, Einkommen oder Lebensstil beschrieben."
+    },
+    {
+     "id": "bwma-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Marktsegmentierung?",
+     "optionen": [
+      "die Aufteilung eines Gesamtmarkts in möglichst einheitliche Käufergruppen",
+      "das Zerschneiden von Produkten",
+      "die Senkung aller Preise",
+      "die Auflösung eines Unternehmens"
+     ],
+     "loesung": "die Aufteilung eines Gesamtmarkts in möglichst einheitliche Käufergruppen",
+     "erklaerung": "Grundlage für gezielte Marketingmaßnahmen."
+    },
+    {
+     "id": "bwma-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein USP?",
+     "optionen": [
+      "ein Alleinstellungsmerkmal, das ein Angebot von der Konkurrenz abhebt",
+      "ein Versandunternehmen",
+      "ein Preisnachlass",
+      "eine Steuer"
+     ],
+     "loesung": "ein Alleinstellungsmerkmal, das ein Angebot von der Konkurrenz abhebt",
+     "erklaerung": "Unique Selling Proposition."
+    },
+    {
+     "id": "bwma-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Corporate Identity?",
+     "optionen": [
+      "das einheitliche Selbstbild eines Unternehmens nach innen und außen (Auftreten, Werte, Design)",
+      "die Steuernummer",
+      "das Logo allein",
+      "die Rechtsform"
+     ],
+     "loesung": "das einheitliche Selbstbild eines Unternehmens nach innen und außen (Auftreten, Werte, Design)",
+     "erklaerung": "Corporate Design ist ein Teil davon."
+    },
+    {
+     "id": "bwma-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Preisdifferenzierung?",
+     "optionen": [
+      "das gleiche Produkt zu unterschiedlichen Preisen für verschiedene Gruppen, Zeiten oder Orte",
+      "gleiche Preise überall",
+      "Senkung aller Preise auf null",
+      "Preisabsprache mit der Konkurrenz"
+     ],
+     "loesung": "das gleiche Produkt zu unterschiedlichen Preisen für verschiedene Gruppen, Zeiten oder Orte",
+     "erklaerung": "Beispiel: Studierendenrabatt, Frühbucherpreise."
+    }
+   ]
+  },
+  {
+   "id": "bwl-investition",
+   "titel": "Investition und Finanzierung",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "bwl-guv"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwin-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Eine Maschine kostet 50.000 € und wird 5 Jahre linear abgeschrieben. Wie hoch ist die jährliche Abschreibung?",
+     "einheit": "€",
+     "loesung": 10000,
+     "erklaerung": "50.000 : 5 = 10.000 €.",
+     "tags": [
+      "afa"
+     ]
+    },
+    {
+     "id": "bwin-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Eine Maschine kostet 120.000 € und wird 8 Jahre linear abgeschrieben. Wie hoch ist die jährliche Abschreibung?",
+     "einheit": "€",
+     "loesung": 15000,
+     "erklaerung": "120.000 : 8 = 15.000 €.",
+     "tags": [
+      "afa"
+     ]
+    },
+    {
+     "id": "bwin-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Eine Maschine kostet 36.000 € und wird 4 Jahre linear abgeschrieben. Wie hoch ist die jährliche Abschreibung?",
+     "einheit": "€",
+     "loesung": 9000,
+     "erklaerung": "36.000 : 4 = 9.000 €.",
+     "tags": [
+      "afa"
+     ]
+    },
+    {
+     "id": "bwin-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Investition 60.000 €, jährlicher Rückfluss 15.000 €. Wie lange dauert die Amortisation?",
+     "einheit": "Jahre",
+     "loesung": 4,
+     "erklaerung": "60.000 : 15.000 = 4 Jahre.",
+     "tags": [
+      "amortisation"
+     ]
+    },
+    {
+     "id": "bwin-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Investition 100.000 €, jährlicher Rückfluss 25.000 €. Wie lange dauert die Amortisation?",
+     "einheit": "Jahre",
+     "loesung": 4,
+     "erklaerung": "100.000 : 25.000 = 4 Jahre.",
+     "tags": [
+      "amortisation"
+     ]
+    },
+    {
+     "id": "bwin-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Investition 45.000 €, jährlicher Rückfluss 9.000 €. Wie lange dauert die Amortisation?",
+     "einheit": "Jahre",
+     "loesung": 5,
+     "erklaerung": "45.000 : 9.000 = 5 Jahre.",
+     "tags": [
+      "amortisation"
+     ]
+    },
+    {
+     "id": "bwin-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "10.000 € werden 2 Jahre zu 3 % mit Zinseszins angelegt. Endkapital (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 10609,
+     "erklaerung": "K = 10.000 · 1,03^2 ≈ 10.609 €.",
+     "tags": [
+      "zinseszins"
+     ]
+    },
+    {
+     "id": "bwin-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "5.000 € werden 3 Jahre zu 4 % mit Zinseszins angelegt. Endkapital (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 5624.32,
+     "erklaerung": "K = 5.000 · 1,04^3 ≈ 5624,32 €.",
+     "tags": [
+      "zinseszins"
+     ]
+    },
+    {
+     "id": "bwin-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "20.000 € werden 5 Jahre zu 2 % mit Zinseszins angelegt. Endkapital (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 22081.62,
+     "erklaerung": "K = 20.000 · 1,02^5 ≈ 22081,62 €.",
+     "tags": [
+      "zinseszins"
+     ]
+    },
+    {
+     "id": "bwin-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie hoch ist der Barwert einer Zahlung von 11.000 € in 1 Jahr(en) bei 10 % Zins?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 10000,
+     "erklaerung": "11.000 : 1,1^1 = 10.000 €.",
+     "tags": [
+      "barwert"
+     ]
+    },
+    {
+     "id": "bwin-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie hoch ist der Barwert einer Zahlung von 12.100 € in 2 Jahr(en) bei 10 % Zins?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 10000,
+     "erklaerung": "12.100 : 1,1^2 = 10.000 €.",
+     "tags": [
+      "barwert"
+     ]
+    },
+    {
+     "id": "bwin-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Investition 10.000 €, Rückfluss nach einem Jahr 11.500 €, Zins 10 %. Wie hoch ist der Kapitalwert?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 454.55,
+     "erklaerung": "11.500 : 1,1 − 10.000 ≈ 454,55 €. Positiv heißt: lohnend."
+    },
+    {
+     "id": "bwin-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet ein positiver Kapitalwert?",
+     "optionen": [
+      "Die Investition verzinst sich besser als der Kalkulationszins.",
+      "Die Investition macht Verlust.",
+      "Der Zins ist 0.",
+      "Die Investition ist abgeschrieben."
+     ],
+     "loesung": "Die Investition verzinst sich besser als der Kalkulationszins.",
+     "erklaerung": "Kapitalwertmethode: dynamisches Verfahren."
+    },
+    {
+     "id": "bwin-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Finanzierungsarten zu.",
+     "loesung": [
+      [
+       "Eigenfinanzierung",
+       "Gesellschafter bringen Kapital ein"
+      ],
+      [
+       "Fremdfinanzierung",
+       "Bankkredit"
+      ],
+      [
+       "Selbstfinanzierung",
+       "einbehaltene Gewinne"
+      ],
+      [
+       "Leasing",
+       "Nutzung gegen Rate statt Kauf"
+      ]
+     ],
+     "erklaerung": "Innen- und Außenfinanzierung unterscheiden die Herkunft."
+    },
+    {
+     "id": "bwin-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen statischen und dynamischen Investitionsrechnungen?",
+     "optionen": [
+      "Dynamische Verfahren berücksichtigen den Zeitpunkt der Zahlungen (Zinsen), statische nicht.",
+      "Statische sind immer genauer.",
+      "Dynamische rechnen nur ein Jahr.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Dynamische Verfahren berücksichtigen den Zeitpunkt der Zahlungen (Zinsen), statische nicht.",
+     "erklaerung": "Statisch: Kostenvergleich, Amortisation. Dynamisch: Kapitalwert."
+    },
+    {
+     "id": "bwin-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Abschreibung?",
+     "optionen": [
+      "die Verteilung der Anschaffungskosten eines Anlageguts auf seine Nutzungsdauer",
+      "ein Kredit",
+      "ein Gewinn",
+      "eine Steuererstattung"
+     ],
+     "loesung": "die Verteilung der Anschaffungskosten eines Anlageguts auf seine Nutzungsdauer",
+     "erklaerung": "Bildet den Wertverlust ab."
+    },
+    {
+     "id": "bwin-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Liquidität?",
+     "optionen": [
+      "die Fähigkeit, Zahlungsverpflichtungen fristgerecht zu erfüllen",
+      "der Gewinn",
+      "das Eigenkapital",
+      "der Umsatz"
+     ],
+     "loesung": "die Fähigkeit, Zahlungsverpflichtungen fristgerecht zu erfüllen",
+     "erklaerung": "Zahlungsunfähigkeit ist ein Insolvenzgrund."
+    },
+    {
+     "id": "bwin-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine kürzere Amortisationsdauer bedeutet ein geringeres Risiko.",
+     "optionen": [
+      "Das eingesetzte Kapital fließt schneller zurück.",
+      "Die Dauer sagt nichts aus.",
+      "Längere Dauer ist immer besser."
+     ],
+     "begruendung": "Das eingesetzte Kapital fließt schneller zurück.",
+     "loesung": true,
+     "erklaerung": "Über die Rentabilität sagt sie aber wenig."
+    },
+    {
+     "id": "bwin-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Investition und Finanzierung?",
+     "optionen": [
+      "Investition ist die Verwendung von Kapital, Finanzierung die Beschaffung von Kapital.",
+      "Es gibt keinen Unterschied.",
+      "Finanzierung ist immer ein Kauf.",
+      "Investition ist immer ein Kredit."
+     ],
+     "loesung": "Investition ist die Verwendung von Kapital, Finanzierung die Beschaffung von Kapital.",
+     "erklaerung": "Aktivseite: Investition. Passivseite: Finanzierung."
+    },
+    {
+     "id": "bwin-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Kontokorrentkredit?",
+     "optionen": [
+      "ein Kredit auf dem Geschäftskonto bis zu einem Kreditrahmen, meist kurzfristig und eher teuer",
+      "ein langfristiges Baudarlehen",
+      "eine Aktienausgabe",
+      "ein zinsloser Staatskredit"
+     ],
+     "loesung": "ein Kredit auf dem Geschäftskonto bis zu einem Kreditrahmen, meist kurzfristig und eher teuer",
+     "erklaerung": "Dient der kurzfristigen Liquidität."
+    }
+   ]
+  },
+  {
+   "id": "bwl-organisation",
+   "titel": "Organisation und Personal",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "bwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "bwor-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Organisationsformen zu.",
+     "loesung": [
+      [
+       "Einliniensystem",
+       "jede Stelle hat genau einen Vorgesetzten"
+      ],
+      [
+       "Mehrliniensystem",
+       "eine Stelle hat mehrere fachliche Vorgesetzte"
+      ],
+      [
+       "Stablinienorganisation",
+       "Linie mit beratenden Stabsstellen"
+      ],
+      [
+       "Matrixorganisation",
+       "zwei Leitungsdimensionen, z. B. Funktion und Produkt"
+      ]
+     ],
+     "erklaerung": "Die Aufbauorganisation regelt Zuständigkeiten."
+    },
+    {
+     "id": "bwor-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Organisationsform passt: jede Stelle hat genau einen Vorgesetzten?",
+     "optionen": [
+      "Einliniensystem",
+      "Mehrliniensystem",
+      "Stablinienorganisation",
+      "Matrixorganisation"
+     ],
+     "loesung": "Einliniensystem",
+     "erklaerung": "Aufbauorganisation: Wer ist wem unterstellt?",
+     "tags": [
+      "orgform"
+     ]
+    },
+    {
+     "id": "bwor-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Organisationsform passt: eine Stelle hat mehrere fachliche Vorgesetzte?",
+     "optionen": [
+      "Mehrliniensystem",
+      "Einliniensystem",
+      "Stablinienorganisation",
+      "Matrixorganisation"
+     ],
+     "loesung": "Mehrliniensystem",
+     "erklaerung": "Aufbauorganisation: Wer ist wem unterstellt?",
+     "tags": [
+      "orgform"
+     ]
+    },
+    {
+     "id": "bwor-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Organisationsform passt: Linie mit beratenden Stabsstellen?",
+     "optionen": [
+      "Stablinienorganisation",
+      "Einliniensystem",
+      "Mehrliniensystem",
+      "Matrixorganisation"
+     ],
+     "loesung": "Stablinienorganisation",
+     "erklaerung": "Aufbauorganisation: Wer ist wem unterstellt?",
+     "tags": [
+      "orgform"
+     ]
+    },
+    {
+     "id": "bwor-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Organisationsform passt: zwei Leitungsdimensionen, z. B. Funktion und Produkt?",
+     "optionen": [
+      "Matrixorganisation",
+      "Einliniensystem",
+      "Mehrliniensystem",
+      "Stablinienorganisation"
+     ],
+     "loesung": "Matrixorganisation",
+     "erklaerung": "Aufbauorganisation: Wer ist wem unterstellt?",
+     "tags": [
+      "orgform"
+     ]
+    },
+    {
+     "id": "bwor-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was regelt die Ablauforganisation?",
+     "optionen": [
+      "die zeitliche und räumliche Abfolge von Arbeitsprozessen",
+      "die Rechtsform",
+      "die Bilanz",
+      "den Preis"
+     ],
+     "loesung": "die zeitliche und räumliche Abfolge von Arbeitsprozessen",
+     "erklaerung": "Aufbauorganisation: Struktur. Ablauforganisation: Prozesse."
+    },
+    {
+     "id": "bwor-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Stabsstelle?",
+     "optionen": [
+      "eine beratende Stelle ohne Weisungsbefugnis gegenüber der Linie",
+      "die oberste Leitung",
+      "eine Produktionshalle",
+      "eine Abteilung mit allen Rechten"
+     ],
+     "loesung": "eine beratende Stelle ohne Weisungsbefugnis gegenüber der Linie",
+     "erklaerung": "Beispiel: Rechtsabteilung, die die Geschäftsführung berät."
+    },
+    {
+     "id": "bwor-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Leitungsspanne?",
+     "optionen": [
+      "die Zahl der Mitarbeitenden, die einer Führungskraft direkt unterstellt sind",
+      "die Höhe des Gehalts",
+      "die Länge der Hierarchie",
+      "die Arbeitszeit"
+     ],
+     "loesung": "die Zahl der Mitarbeitenden, die einer Führungskraft direkt unterstellt sind",
+     "erklaerung": "Große Leitungsspanne → flache Hierarchie."
+    },
+    {
+     "id": "bwor-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Führungsstile zu.",
+     "loesung": [
+      [
+       "autoritärer Führungsstil",
+       "Führungskraft entscheidet allein"
+      ],
+      [
+       "kooperativer Führungsstil",
+       "Mitarbeitende werden an Entscheidungen beteiligt"
+      ],
+      [
+       "Laissez-faire",
+       "Mitarbeitende entscheiden weitgehend selbst"
+      ]
+     ],
+     "erklaerung": "Welcher Stil passt, hängt von Situation und Team ab."
+    },
+    {
+     "id": "bwor-010",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Stufen der Bedürfnispyramide nach Maslow von unten nach oben.",
+     "loesung": [
+      "physiologische Bedürfnisse",
+      "Sicherheit",
+      "soziale Bedürfnisse",
+      "Wertschätzung",
+      "Selbstverwirklichung"
+     ],
+     "erklaerung": "Ein bekanntes, aber empirisch umstrittenes Modell."
+    },
+    {
+     "id": "bwor-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Hygienefaktoren nach Herzberg?",
+     "optionen": [
+      "Faktoren, deren Fehlen Unzufriedenheit erzeugt, die aber allein nicht motivieren, z. B. Gehalt, Arbeitsbedingungen",
+      "Faktoren für Sauberkeit im Büro",
+      "Motivatoren wie Anerkennung",
+      "Gesundheitsvorsorge"
+     ],
+     "loesung": "Faktoren, deren Fehlen Unzufriedenheit erzeugt, die aber allein nicht motivieren, z. B. Gehalt, Arbeitsbedingungen",
+     "erklaerung": "Motivatoren: Anerkennung, Verantwortung, Arbeitsinhalt."
+    },
+    {
+     "id": "bwor-012",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Phasen der Personalbeschaffung.",
+     "loesung": [
+      "Personalbedarf ermitteln",
+      "Stellenanzeige veröffentlichen",
+      "Bewerbungen sichten",
+      "Vorstellungsgespräch",
+      "Einstellung"
+     ],
+     "erklaerung": "Danach folgt die Einarbeitung."
+    },
+    {
+     "id": "bwor-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen interner und externer Personalbeschaffung?",
+     "optionen": [
+      "Intern: Stelle mit vorhandenen Mitarbeitenden besetzen. Extern: neue Personen vom Arbeitsmarkt.",
+      "Es gibt keinen Unterschied.",
+      "Intern heißt immer im Ausland.",
+      "Extern heißt Beförderung."
+     ],
+     "loesung": "Intern: Stelle mit vorhandenen Mitarbeitenden besetzen. Extern: neue Personen vom Arbeitsmarkt.",
+     "erklaerung": "Intern: geringere Kosten, bekannte Personen. Extern: neue Ideen."
+    },
+    {
+     "id": "bwor-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Organigramm?",
+     "optionen": [
+      "eine grafische Darstellung der Aufbauorganisation",
+      "ein Kostenplan",
+      "eine Bilanz",
+      "ein Arbeitsvertrag"
+     ],
+     "loesung": "eine grafische Darstellung der Aufbauorganisation",
+     "erklaerung": "Es zeigt Stellen und Weisungswege."
+    },
+    {
+     "id": "bwor-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Spartenorganisation (divisionale Organisation)?",
+     "optionen": [
+      "eine Gliederung nach Produkten, Kunden oder Regionen",
+      "eine Gliederung nur nach Funktionen wie Einkauf und Verkauf",
+      "eine Organisation ohne Leitung",
+      "eine Gliederung nach Alter"
+     ],
+     "loesung": "eine Gliederung nach Produkten, Kunden oder Regionen",
+     "erklaerung": "Jede Sparte arbeitet wie ein eigenes Unternehmen."
+    },
+    {
+     "id": "bwor-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Nachteil ist typisch für die Matrixorganisation?",
+     "optionen": [
+      "Konflikte durch zwei Vorgesetzte und Abstimmungsaufwand",
+      "zu wenige Informationen",
+      "keine Spezialisierung",
+      "zu flache Hierarchie ohne Leitung"
+     ],
+     "loesung": "Konflikte durch zwei Vorgesetzte und Abstimmungsaufwand",
+     "erklaerung": "Vorteil: Fachwissen und Produktsicht werden verbunden."
+    },
+    {
+     "id": "bwor-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Delegation?",
+     "optionen": [
+      "die Übertragung von Aufgaben und Verantwortung auf Mitarbeitende",
+      "die Kündigung",
+      "eine Gehaltserhöhung",
+      "eine Dienstreise"
+     ],
+     "loesung": "die Übertragung von Aufgaben und Verantwortung auf Mitarbeitende",
+     "erklaerung": "Management by Delegation."
+    },
+    {
+     "id": "bwor-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Stellenbeschreibung?",
+     "optionen": [
+      "die schriftliche Festlegung von Aufgaben, Kompetenzen und Verantwortung einer Stelle",
+      "ein Arbeitszeugnis",
+      "eine Stellenanzeige",
+      "ein Organigramm"
+     ],
+     "loesung": "die schriftliche Festlegung von Aufgaben, Kompetenzen und Verantwortung einer Stelle",
+     "erklaerung": "Wichtig für Einarbeitung und Bewertung."
+    },
+    {
+     "id": "bwor-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Personalentwicklung?",
+     "optionen": [
+      "alle Maßnahmen zur Förderung der Qualifikation der Mitarbeitenden",
+      "das Einstellen neuer Personen",
+      "das Kündigen",
+      "das Berechnen der Löhne"
+     ],
+     "loesung": "alle Maßnahmen zur Förderung der Qualifikation der Mitarbeitenden",
+     "erklaerung": "Beispiele: Weiterbildung, Coaching, Jobrotation."
+    },
+    {
+     "id": "bwor-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer flachen Hierarchie gibt es viele Leitungsebenen.",
+     "optionen": [
+      "Flache Hierarchien haben wenige Ebenen und große Leitungsspannen.",
+      "Flach heißt viele Ebenen.",
+      "Hierarchien haben keine Ebenen."
+     ],
+     "begruendung": "Flache Hierarchien haben wenige Ebenen und große Leitungsspannen.",
+     "loesung": false,
+     "erklaerung": "Vorteil: kurze Entscheidungswege."
+    }
+   ]
+  }
+ ]
+}

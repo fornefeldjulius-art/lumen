@@ -1,7 +1,7 @@
 {
  "id": "abi-mathe",
  "name": "Abitur Mathe",
- "long": "Analysis, Stochastik, Analytische Geometrie",
+ "long": "Analysis, Stochastik, Analytische Geometrie · nach den KMK-Bildungsstandards",
  "region": "alle Bundesländer",
  "suggest": {
   "examTypes": [
@@ -15,30 +15,69 @@
  "sections": [
   {
    "title": "Analysis",
-   "note": "Ableiten, Extrem- und Wendestellen, Integrale.",
+   "note": "Funktionsklassen, Ableiten, Extrem- und Wendepunkte, Integrale, Flächen, Rekonstruktion, Wachstum, Änderungsraten. Gebrochen-rationale Funktionen nur auf erhöhtem Niveau.",
    "topics": [
-    "abi-ma-analysis",
-    "ma-quadratisch",
-    "ma-exponentiell"
+    "an-funktionsklassen",
+    "an-trigonometrisch",
+    "an-ableitungsregeln",
+    "an-extrema",
+    "an-wendepunkte",
+    "an-tangenten",
+    "an-kurvendiskussion",
+    "an-integral",
+    "an-flaechen",
+    "an-rekonstruktion",
+    "an-wachstum",
+    "an-aenderungsraten",
+    "an-gebrochen-rational",
+    "abi-ma-analysis"
    ]
   },
   {
    "title": "Stochastik",
-   "note": "Binomialverteilung, Erwartungswert, bedingte Wahrscheinlichkeit, Hypothesentests.",
+   "note": "Baumdiagramme, bedingte Wahrscheinlichkeit, Erwartungswert, Binomialverteilung, Hypothesentests. Normalverteilung nur auf erhöhtem Niveau. Hypothesentests sind nicht in jedem Land Pflicht.",
    "topics": [
-    "abi-ma-stochastik",
-    "ma-wahrsch",
-    "lo-kombi"
+    "st-kombinatorik",
+    "st-baumdiagramm",
+    "st-bedingt",
+    "st-zufallsgroessen",
+    "st-binomial",
+    "st-binomial-kumuliert",
+    "st-normalverteilung",
+    "st-hypothesentest",
+    "abi-ma-stochastik"
    ]
   },
   {
-   "title": "Analytische Geometrie",
-   "note": "Vektoren, Geraden, Ebenen, Abstände und Winkel.",
+   "title": "Analytische Geometrie und Lineare Algebra",
+   "note": "Vektoren, Geraden, Ebenen, Lagebeziehungen, Abstände und Winkel. Matrizen und Übergangsprozesse je nach Land.",
    "topics": [
-    "abi-ma-geometrie",
-    "ma-pythagoras",
-    "ma-trigo"
+    "ag-vektoren",
+    "ag-skalarprodukt",
+    "ag-winkel",
+    "ag-geraden",
+    "ag-ebenen",
+    "ag-kreuzprodukt",
+    "ag-lagebeziehungen",
+    "ag-abstaende",
+    "ag-lgs",
+    "ag-matrizen",
+    "abi-ma-geometrie"
    ]
+  }
+ ],
+ "modi": [
+  {
+   "label": "Teil A üben · ohne Hilfsmittel",
+   "hilfsmittel": "ohne",
+   "n": 8,
+   "note": "Kurze, unabhängige Aufgaben. Ohne Taschenrechner und Formelsammlung."
+  },
+  {
+   "label": "Teil B üben · mit Hilfsmitteln",
+   "hilfsmittel": "mit",
+   "n": 6,
+   "note": "Längere Rechnungen. Taschenrechner und Formelsammlung erlaubt, wie in deinem Land zugelassen."
   }
  ]
 }

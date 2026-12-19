@@ -1,0 +1,2907 @@
+{
+ "id": "studium-statistik",
+ "titel": "Statistik Grundlagen",
+ "stufe": "studium",
+ "fach": "statistik",
+ "klassen": [],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Grundlagen der deskriptiven und schließenden Statistik für Einführungsveranstaltungen",
+ "knoten": [
+  {
+   "id": "sta-lage",
+   "titel": "Lageparameter",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "sxla-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne das arithmetische Mittel von 4, 8, 6, 5, 7.",
+     "toleranz": 0.01,
+     "loesung": 6,
+     "erklaerung": "Summe 30 : 5 = 6.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "sxla-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Median von 4, 8, 6, 5, 7.",
+     "toleranz": 0.001,
+     "loesung": 6,
+     "erklaerung": "Geordnet: 4, 5, 6, 7, 8. Median = 6.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "sxla-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne das arithmetische Mittel von 12, 15, 11, 18, 14, 20.",
+     "toleranz": 0.01,
+     "loesung": 15,
+     "erklaerung": "Summe 90 : 6 = 15.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "sxla-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Median von 12, 15, 11, 18, 14, 20.",
+     "toleranz": 0.001,
+     "loesung": 14.5,
+     "erklaerung": "Geordnet: 11, 12, 14, 15, 18, 20. Median = 14,5.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "sxla-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne das arithmetische Mittel von 2, 3, 3, 5, 7, 10.",
+     "toleranz": 0.01,
+     "loesung": 5,
+     "erklaerung": "Summe 30 : 6 = 5.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "sxla-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Median von 2, 3, 3, 5, 7, 10.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "Geordnet: 2, 3, 3, 5, 7, 10. Median = 4.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "sxla-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne das arithmetische Mittel von 21, 25, 22, 30, 27, 23, 26.",
+     "toleranz": 0.01,
+     "loesung": 24.8571,
+     "erklaerung": "Summe 174 : 7 = 24,8571.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "sxla-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Median von 21, 25, 22, 30, 27, 23, 26.",
+     "toleranz": 0.001,
+     "loesung": 25,
+     "erklaerung": "Geordnet: 21, 22, 23, 25, 26, 27, 30. Median = 25.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "sxla-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne das arithmetische Mittel von 1,5, 2, 2,5, 3.",
+     "toleranz": 0.01,
+     "loesung": 2.25,
+     "erklaerung": "Summe 9 : 4 = 2,25.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "sxla-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Median von 1,5, 2, 2,5, 3.",
+     "toleranz": 0.001,
+     "loesung": 2.25,
+     "erklaerung": "Geordnet: 1,5, 2, 2,5, 3. Median = 2,25.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "sxla-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Modus von 3, 5, 5, 6, 7, 5, 8.",
+     "loesung": 5,
+     "erklaerung": "Der Wert 5 kommt am häufigsten vor."
+    },
+    {
+     "id": "sxla-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gewichtetes Mittel: Klausur (Gewicht 2) Note 2, Hausarbeit (Gewicht 1) Note 4. Gesamtnote?",
+     "toleranz": 0.01,
+     "loesung": 2.67,
+     "erklaerung": "(2 · 2 + 1 · 4) : 3 ≈ 2,67."
+    },
+    {
+     "id": "sxla-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Lageparameter ist für Einkommen meist aussagekräftiger?",
+     "optionen": [
+      "der Median",
+      "das arithmetische Mittel",
+      "der Modus",
+      "die Spannweite"
+     ],
+     "loesung": "der Median",
+     "erklaerung": "Wenige sehr hohe Einkommen verzerren den Mittelwert."
+    },
+    {
+     "id": "sxla-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Lageparameter passt für nominale Daten wie Lieblingsfarben?",
+     "optionen": [
+      "der Modus",
+      "der Median",
+      "das arithmetische Mittel",
+      "die Varianz"
+     ],
+     "loesung": "der Modus",
+     "erklaerung": "Nur Häufigkeiten sind sinnvoll."
+    },
+    {
+     "id": "sxla-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gilt bei einer rechtsschiefen Verteilung meist?",
+     "optionen": [
+      "Mittelwert > Median",
+      "Mittelwert < Median",
+      "Mittelwert = Median immer",
+      "Es gibt keinen Median."
+     ],
+     "loesung": "Mittelwert > Median",
+     "erklaerung": "Der lange rechte Ausläufer zieht den Mittelwert nach oben."
+    },
+    {
+     "id": "sxla-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Fünf Werte haben den Mittelwert 10. Ein sechster Wert 22 kommt hinzu. Neuer Mittelwert?",
+     "loesung": 12,
+     "erklaerung": "(50 + 22) : 6 = 12."
+    },
+    {
+     "id": "sxla-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Median wird von Ausreißern stark beeinflusst.",
+     "optionen": [
+      "Er hängt nur von der Reihenfolge, nicht von extremen Werten ab.",
+      "Er ist immer gleich dem Mittelwert.",
+      "Er ist der häufigste Wert."
+     ],
+     "begruendung": "Er hängt nur von der Reihenfolge, nicht von extremen Werten ab.",
+     "loesung": false,
+     "erklaerung": "Robuste Lagemaße: Median, getrimmtes Mittel."
+    },
+    {
+     "id": "sxla-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Median von 9, 1, 7, 3.",
+     "loesung": 5,
+     "erklaerung": "Geordnet: 1, 3, 7, 9. Median = (3 + 7) : 2 = 5."
+    },
+    {
+     "id": "sxla-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein getrimmtes Mittel?",
+     "optionen": [
+      "der Mittelwert nach Weglassen der extremsten Werte an beiden Enden",
+      "der Median",
+      "der größte Wert",
+      "die Summe aller Werte"
+     ],
+     "loesung": "der Mittelwert nach Weglassen der extremsten Werte an beiden Enden",
+     "erklaerung": "Robuster als das arithmetische Mittel."
+    },
+    {
+     "id": "sxla-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt ein Lageparameter?",
+     "optionen": [
+      "wo das Zentrum einer Verteilung liegt",
+      "wie stark die Werte streuen",
+      "wie viele Werte es gibt",
+      "die Form der Grafik"
+     ],
+     "loesung": "wo das Zentrum einer Verteilung liegt",
+     "erklaerung": "Mittelwert, Median, Modus."
+    }
+   ]
+  },
+  {
+   "id": "sta-streuung",
+   "titel": "Streuungsmaße",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "sta-lage"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxst-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Spannweite von 4, 8, 6, 5, 7.",
+     "loesung": 4,
+     "erklaerung": "8 − 4 = 4.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "sxst-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 4, 8, 6, 5, 7 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 2.5,
+     "erklaerung": "Mittelwert 6, Summe der quadrierten Abweichungen : (n − 1) ≈ 2,5.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "sxst-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenstandardabweichung s von 4, 8, 6, 5, 7 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 1.58,
+     "erklaerung": "s = √s² ≈ 1,58.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "sxst-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Spannweite von 12, 15, 11, 18, 14, 20.",
+     "loesung": 9,
+     "erklaerung": "20 − 11 = 9.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "sxst-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 12, 15, 11, 18, 14, 20 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 12,
+     "erklaerung": "Mittelwert 15, Summe der quadrierten Abweichungen : (n − 1) ≈ 12.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "sxst-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenstandardabweichung s von 12, 15, 11, 18, 14, 20 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 3.46,
+     "erklaerung": "s = √s² ≈ 3,46.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "sxst-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Spannweite von 2, 3, 3, 5, 7, 10.",
+     "loesung": 8,
+     "erklaerung": "10 − 2 = 8.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "sxst-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 2, 3, 3, 5, 7, 10 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 9.2,
+     "erklaerung": "Mittelwert 5, Summe der quadrierten Abweichungen : (n − 1) ≈ 9,2.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "sxst-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenstandardabweichung s von 2, 3, 3, 5, 7, 10 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 3.03,
+     "erklaerung": "s = √s² ≈ 3,03.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "sxst-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Spannweite von 21, 25, 22, 30, 27, 23, 26.",
+     "loesung": 9,
+     "erklaerung": "30 − 21 = 9.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "sxst-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 21, 25, 22, 30, 27, 23, 26 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 9.81,
+     "erklaerung": "Mittelwert 24,857, Summe der quadrierten Abweichungen : (n − 1) ≈ 9,81.",
+     "tags": [
+      "varianz"
+     ]
+    },
+    {
+     "id": "sxst-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne die Stichprobenstandardabweichung s von 21, 25, 22, 30, 27, 23, 26 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 3.13,
+     "erklaerung": "s = √s² ≈ 3,13.",
+     "tags": [
+      "standardabweichung"
+     ]
+    },
+    {
+     "id": "sxst-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Quartile: Q1 = 12, Q3 = 20. Wie groß ist der Interquartilsabstand?",
+     "loesung": 8,
+     "erklaerung": "IQR = Q3 − Q1 = 8."
+    },
+    {
+     "id": "sxst-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Mittelwert 50, Standardabweichung 5. Wie groß ist der Variationskoeffizient in Prozent?",
+     "einheit": "%",
+     "loesung": 10,
+     "erklaerung": "VK = s / x̄ = 5 / 50 = 10 %."
+    },
+    {
+     "id": "sxst-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum teilt man bei der Stichprobenvarianz durch n − 1?",
+     "optionen": [
+      "um die Varianz der Grundgesamtheit unverzerrt zu schätzen",
+      "weil n zu groß ist",
+      "damit das Ergebnis kleiner wird",
+      "aus Gewohnheit"
+     ],
+     "loesung": "um die Varianz der Grundgesamtheit unverzerrt zu schätzen",
+     "erklaerung": "Bessel-Korrektur."
+    },
+    {
+     "id": "sxst-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Einheit hat die Standardabweichung?",
+     "optionen": [
+      "dieselbe Einheit wie die Daten",
+      "die quadrierte Einheit",
+      "keine Einheit",
+      "immer Prozent"
+     ],
+     "loesung": "dieselbe Einheit wie die Daten",
+     "erklaerung": "Die Varianz hat die quadrierte Einheit."
+    },
+    {
+     "id": "sxst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verändert sich die Standardabweichung, wenn man zu allen Werten 10 addiert?",
+     "optionen": [
+      "gar nicht",
+      "sie steigt um 10",
+      "sie verdoppelt sich",
+      "sie wird 0"
+     ],
+     "loesung": "gar nicht",
+     "erklaerung": "Verschiebungen ändern die Streuung nicht."
+    },
+    {
+     "id": "sxst-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verändert sich die Standardabweichung, wenn man alle Werte verdoppelt?",
+     "optionen": [
+      "sie verdoppelt sich",
+      "gar nicht",
+      "sie vervierfacht sich",
+      "sie halbiert sich"
+     ],
+     "loesung": "sie verdoppelt sich",
+     "erklaerung": "Die Varianz vervierfacht sich."
+    },
+    {
+     "id": "sxst-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zwei Datensätze mit gleichem Mittelwert haben immer die gleiche Streuung.",
+     "optionen": [
+      "Gegenbeispiel: 5, 5, 5 und 0, 5, 10.",
+      "Gleicher Mittelwert bedeutet gleiche Daten.",
+      "Streuung hängt nur vom Mittelwert ab."
+     ],
+     "begruendung": "Gegenbeispiel: 5, 5, 5 und 0, 5, 10.",
+     "loesung": false,
+     "erklaerung": "Lage und Streuung beschreiben verschiedene Eigenschaften."
+    },
+    {
+     "id": "sxst-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Streuungsmaß ist robust gegen Ausreißer?",
+     "optionen": [
+      "der Interquartilsabstand",
+      "die Spannweite",
+      "die Varianz",
+      "die Standardabweichung"
+     ],
+     "loesung": "der Interquartilsabstand",
+     "erklaerung": "Er betrachtet nur die mittleren 50 %."
+    }
+   ]
+  },
+  {
+   "id": "sta-skalen",
+   "titel": "Merkmale und Skalenniveaus",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "sxsk-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Geschlecht“?",
+     "optionen": [
+      "nominal",
+      "ordinal",
+      "intervall",
+      "verhältnis"
+     ],
+     "loesung": "nominal",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Schulnote“?",
+     "optionen": [
+      "ordinal",
+      "nominal",
+      "intervall",
+      "verhältnis"
+     ],
+     "loesung": "ordinal",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Temperatur in °C“?",
+     "optionen": [
+      "intervall",
+      "nominal",
+      "ordinal",
+      "verhältnis"
+     ],
+     "loesung": "intervall",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Körpergröße in cm“?",
+     "optionen": [
+      "verhältnis",
+      "nominal",
+      "ordinal",
+      "intervall"
+     ],
+     "loesung": "verhältnis",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Postleitzahl“?",
+     "optionen": [
+      "nominal",
+      "ordinal",
+      "intervall",
+      "verhältnis"
+     ],
+     "loesung": "nominal",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Zufriedenheit (sehr–gar nicht)“?",
+     "optionen": [
+      "ordinal",
+      "nominal",
+      "intervall",
+      "verhältnis"
+     ],
+     "loesung": "ordinal",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Einkommen in €“?",
+     "optionen": [
+      "verhältnis",
+      "nominal",
+      "ordinal",
+      "intervall"
+     ],
+     "loesung": "verhältnis",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Studienfach“?",
+     "optionen": [
+      "nominal",
+      "ordinal",
+      "intervall",
+      "verhältnis"
+     ],
+     "loesung": "nominal",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Jahreszahl“?",
+     "optionen": [
+      "intervall",
+      "nominal",
+      "ordinal",
+      "verhältnis"
+     ],
+     "loesung": "intervall",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat das Merkmal „Anzahl der Geschwister“?",
+     "optionen": [
+      "verhältnis",
+      "nominal",
+      "ordinal",
+      "intervall"
+     ],
+     "loesung": "verhältnis",
+     "erklaerung": "Nominal: nur Kategorien. Ordinal: Rangfolge. Intervall: gleiche Abstände ohne natürlichen Nullpunkt. Verhältnis: mit natürlichem Nullpunkt.",
+     "tags": [
+      "skala"
+     ]
+    },
+    {
+     "id": "sxsk-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne zu: Welche Kennwerte sind mindestens sinnvoll?",
+     "loesung": [
+      [
+       "nominal",
+       "Modus"
+      ],
+      [
+       "ordinal",
+       "Median"
+      ],
+      [
+       "intervall",
+       "Mittelwert und Standardabweichung"
+      ],
+      [
+       "verhältnis",
+       "zusätzlich Quotienten („doppelt so viel“)"
+      ]
+     ],
+     "erklaerung": "Höhere Skalen erlauben alle Kennwerte der niedrigeren."
+    },
+    {
+     "id": "sxsk-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein diskretes Merkmal?",
+     "optionen": [
+      "eines mit abzählbar vielen Ausprägungen, z. B. Anzahl Kinder",
+      "eines mit beliebigen Zwischenwerten",
+      "ein geheimes Merkmal",
+      "ein nominales Merkmal"
+     ],
+     "loesung": "eines mit abzählbar vielen Ausprägungen, z. B. Anzahl Kinder",
+     "erklaerung": "Stetig: Körpergröße, Zeit."
+    },
+    {
+     "id": "sxsk-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist „doppelt so warm“ bei 10 °C → 20 °C nicht sinnvoll?",
+     "optionen": [
+      "Die Celsius-Skala hat keinen natürlichen Nullpunkt (Intervallskala).",
+      "Weil 20 °C zu warm ist.",
+      "Weil Temperatur nominal ist.",
+      "Es ist sinnvoll."
+     ],
+     "loesung": "Die Celsius-Skala hat keinen natürlichen Nullpunkt (Intervallskala).",
+     "erklaerung": "In Kelvin (Verhältnisskala) wäre ein Vergleich möglich."
+    },
+    {
+     "id": "sxsk-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Merkmalsträger?",
+     "optionen": [
+      "die Einheit, an der Merkmale erhoben werden, z. B. eine befragte Person",
+      "ein Diagramm",
+      "eine Variable",
+      "ein Mittelwert"
+     ],
+     "loesung": "die Einheit, an der Merkmale erhoben werden, z. B. eine befragte Person",
+     "erklaerung": "Auch: statistische Einheit."
+    },
+    {
+     "id": "sxsk-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Ausprägung?",
+     "optionen": [
+      "ein möglicher Wert eines Merkmals",
+      "die Anzahl der Personen",
+      "die Stichprobe",
+      "das Diagramm"
+     ],
+     "loesung": "ein möglicher Wert eines Merkmals",
+     "erklaerung": "Merkmal „Farbe“, Ausprägung „rot“."
+    },
+    {
+     "id": "sxsk-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Dummy-Variable?",
+     "optionen": [
+      "eine 0/1-codierte Variable für eine Kategorie",
+      "eine falsche Variable",
+      "eine stetige Variable",
+      "ein Ausreißer"
+     ],
+     "loesung": "eine 0/1-codierte Variable für eine Kategorie",
+     "erklaerung": "Wichtig in der Regression."
+    },
+    {
+     "id": "sxsk-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Darf man für Schulnoten einen Mittelwert berechnen?",
+     "optionen": [
+      "Streng genommen sind Noten ordinal; in der Praxis wird der Mittelwert trotzdem oft verwendet, mit Vorsicht.",
+      "Ja, Noten sind verhältnisskaliert.",
+      "Nein, Noten sind nominal.",
+      "Nur bei Mathe-Noten."
+     ],
+     "loesung": "Streng genommen sind Noten ordinal; in der Praxis wird der Mittelwert trotzdem oft verwendet, mit Vorsicht.",
+     "erklaerung": "Ein häufiges Diskussionsthema."
+    },
+    {
+     "id": "sxsk-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Merkmal ist stetig?",
+     "optionen": [
+      "Wartezeit in Minuten",
+      "Anzahl der Würfe",
+      "Augenzahl eines Würfels",
+      "Anzahl der Studierenden"
+     ],
+     "loesung": "Wartezeit in Minuten",
+     "erklaerung": "Stetige Merkmale können beliebige Zwischenwerte annehmen."
+    },
+    {
+     "id": "sxsk-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Variable in der Statistik?",
+     "optionen": [
+      "ein Merkmal, das bei verschiedenen Einheiten verschiedene Werte annehmen kann",
+      "eine Konstante",
+      "eine Formel",
+      "ein Diagramm"
+     ],
+     "loesung": "ein Merkmal, das bei verschiedenen Einheiten verschiedene Werte annehmen kann",
+     "erklaerung": "z. B. Alter, Note, Wohnort."
+    },
+    {
+     "id": "sxsk-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Skalenniveau hat die Platzierung in einem Rennen (1., 2., 3.)?",
+     "optionen": [
+      "ordinal",
+      "nominal",
+      "intervall",
+      "verhältnis"
+     ],
+     "loesung": "ordinal",
+     "erklaerung": "Reihenfolge ja, Abstände nicht gleich."
+    }
+   ]
+  },
+  {
+   "id": "sta-grafik",
+   "titel": "Grafische Darstellung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "sta-skalen"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxgr-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Darstellung eignet sich für die Verteilung eines stetigen Merkmals?",
+     "optionen": [
+      "Histogramm",
+      "Kreisdiagramm",
+      "Liniendiagramm über die Zeit",
+      "Tabelle mit Namen"
+     ],
+     "loesung": "Histogramm",
+     "erklaerung": "Die Fläche der Balken entspricht der Häufigkeit."
+    },
+    {
+     "id": "sxgr-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt ein Boxplot?",
+     "optionen": [
+      "Median, Quartile, Spannweite (ohne Ausreißer) und Ausreißer",
+      "nur den Mittelwert",
+      "alle Einzelwerte",
+      "den Zeitverlauf"
+     ],
+     "loesung": "Median, Quartile, Spannweite (ohne Ausreißer) und Ausreißer",
+     "erklaerung": "Gut für Gruppenvergleiche."
+    },
+    {
+     "id": "sxgr-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Darstellung zeigt den Zusammenhang zweier metrischer Merkmale?",
+     "optionen": [
+      "Streudiagramm",
+      "Kreisdiagramm",
+      "Säulendiagramm",
+      "Boxplot einer Variable"
+     ],
+     "loesung": "Streudiagramm",
+     "erklaerung": "Jeder Punkt ist eine Beobachtung."
+    },
+    {
+     "id": "sxgr-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann ist ein Kreisdiagramm sinnvoll?",
+     "optionen": [
+      "für Anteile weniger Kategorien an einem Ganzen",
+      "für Zeitverläufe",
+      "für Zusammenhänge zweier Variablen",
+      "für viele kleine Kategorien"
+     ],
+     "loesung": "für Anteile weniger Kategorien an einem Ganzen",
+     "erklaerung": "Bei vielen Kategorien wird es unübersichtlich."
+    },
+    {
+     "id": "sxgr-005",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist am Boxplot ein Ausreißer (häufige Konvention)?",
+     "optionen": [
+      "ein Wert, der mehr als das 1,5-Fache des IQR außerhalb der Box liegt",
+      "jeder Wert über dem Mittelwert",
+      "der Median",
+      "der kleinste Wert"
+     ],
+     "loesung": "ein Wert, der mehr als das 1,5-Fache des IQR außerhalb der Box liegt",
+     "erklaerung": "Whisker enden am letzten Wert innerhalb dieser Grenze."
+    },
+    {
+     "id": "sxgr-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Häufigkeitstabelle?",
+     "optionen": [
+      "eine Tabelle mit Ausprägungen und ihren absoluten und relativen Häufigkeiten",
+      "eine Liste aller Namen",
+      "eine Regressionsgleichung",
+      "ein Fragebogen"
+     ],
+     "loesung": "eine Tabelle mit Ausprägungen und ihren absoluten und relativen Häufigkeiten",
+     "erklaerung": "Grundlage vieler Diagramme."
+    },
+    {
+     "id": "sxgr-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In einer Gruppe von 40 Personen haben 10 grüne Augen. Relative Häufigkeit in Prozent?",
+     "einheit": "%",
+     "loesung": 25,
+     "erklaerung": "10 : 40 = 25 %."
+    },
+    {
+     "id": "sxgr-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Kumulierte Häufigkeiten: 20 % bis 18 Jahre, weitere 35 % bis 25 Jahre. Wie viel Prozent sind höchstens 25 Jahre alt?",
+     "einheit": "%",
+     "loesung": 55,
+     "erklaerung": "20 + 35 = 55 %."
+    },
+    {
+     "id": "sxgr-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Achsen in Diagrammen problematisch?",
+     "optionen": [
+      "eine abgeschnittene y-Achse, die Unterschiede übertreibt",
+      "beschriftete Achsen",
+      "Einheiten",
+      "eine Legende"
+     ],
+     "loesung": "eine abgeschnittene y-Achse, die Unterschiede übertreibt",
+     "erklaerung": "Achsen sollten ehrlich skaliert sein."
+    },
+    {
+     "id": "sxgr-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was erkennst du an einem linksschiefen Histogramm?",
+     "optionen": [
+      "einen langen Ausläufer nach links (zu kleinen Werten)",
+      "einen langen Ausläufer nach rechts",
+      "zwei gleich hohe Gipfel",
+      "eine Gleichverteilung"
+     ],
+     "loesung": "einen langen Ausläufer nach links (zu kleinen Werten)",
+     "erklaerung": "Mittelwert meist < Median."
+    },
+    {
+     "id": "sxgr-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine bimodale Verteilung?",
+     "optionen": [
+      "eine Verteilung mit zwei Gipfeln",
+      "eine Verteilung ohne Streuung",
+      "eine Normalverteilung",
+      "eine Verteilung mit einem Ausreißer"
+     ],
+     "loesung": "eine Verteilung mit zwei Gipfeln",
+     "erklaerung": "Kann auf zwei Gruppen in den Daten hinweisen."
+    },
+    {
+     "id": "sxgr-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zu jeder guten Grafik?",
+     "optionen": [
+      "Titel, Achsenbeschriftung mit Einheit, Quelle",
+      "3D-Effekte",
+      "möglichst viele Farben",
+      "keine Beschriftung"
+     ],
+     "loesung": "Titel, Achsenbeschriftung mit Einheit, Quelle",
+     "erklaerung": "Lesbarkeit vor Dekoration."
+    },
+    {
+     "id": "sxgr-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Grafik zeigt eine Entwicklung über die Zeit?",
+     "optionen": [
+      "Liniendiagramm",
+      "Kreisdiagramm",
+      "Boxplot",
+      "Streudiagramm ohne Zeitachse"
+     ],
+     "loesung": "Liniendiagramm",
+     "erklaerung": "Die Zeit steht auf der x-Achse."
+    },
+    {
+     "id": "sxgr-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei Histogrammen mit ungleichen Klassenbreiten zeigt die Balkenhöhe direkt die Häufigkeit.",
+     "optionen": [
+      "Dann muss die Fläche (Häufigkeitsdichte) die Häufigkeit zeigen.",
+      "Die Höhe ist immer die Häufigkeit.",
+      "Klassenbreiten sind immer gleich."
+     ],
+     "begruendung": "Dann muss die Fläche (Häufigkeitsdichte) die Häufigkeit zeigen.",
+     "loesung": false,
+     "erklaerung": "Dichte = Häufigkeit / Klassenbreite."
+    },
+    {
+     "id": "sxgr-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Klasse von 10 bis 20 enthält 30 Werte. Wie groß ist die Häufigkeitsdichte?",
+     "loesung": 3,
+     "erklaerung": "30 : 10 = 3 pro Einheit."
+    },
+    {
+     "id": "sxgr-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Stamm-Blatt-Diagramm?",
+     "optionen": [
+      "eine Darstellung, bei der Zehnerstellen den Stamm und Einerstellen die Blätter bilden",
+      "ein Baumdiagramm",
+      "ein Kreisdiagramm",
+      "eine Tabelle mit Namen"
+     ],
+     "loesung": "eine Darstellung, bei der Zehnerstellen den Stamm und Einerstellen die Blätter bilden",
+     "erklaerung": "Zeigt Verteilung und Einzelwerte zugleich."
+    },
+    {
+     "id": "sxgr-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum sind 3D-Kreisdiagramme problematisch?",
+     "optionen": [
+      "Die Perspektive verzerrt die Flächen und damit die Anteile.",
+      "Sie sind zu bunt.",
+      "Sie sind schwer zu drucken.",
+      "Sie zeigen keine Anteile."
+     ],
+     "loesung": "Die Perspektive verzerrt die Flächen und damit die Anteile.",
+     "erklaerung": "Lieber 2D oder Balken."
+    },
+    {
+     "id": "sxgr-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt die Box in einem Boxplot?",
+     "optionen": [
+      "die mittleren 50 % der Daten (von Q1 bis Q3)",
+      "alle Daten",
+      "nur den Mittelwert",
+      "die oberen 25 %"
+     ],
+     "loesung": "die mittleren 50 % der Daten (von Q1 bis Q3)",
+     "erklaerung": "Der Strich in der Box ist der Median."
+    },
+    {
+     "id": "sxgr-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine absolute Häufigkeit?",
+     "optionen": [
+      "die Anzahl, wie oft eine Ausprägung vorkommt",
+      "ein Prozentwert",
+      "der Mittelwert",
+      "die Spannweite"
+     ],
+     "loesung": "die Anzahl, wie oft eine Ausprägung vorkommt",
+     "erklaerung": "Relative Häufigkeit = absolute Häufigkeit / n."
+    },
+    {
+     "id": "sxgr-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Grafik passt zu „Anteil der Studierenden pro Fach“ mit 12 Fächern?",
+     "optionen": [
+      "ein sortiertes Balkendiagramm",
+      "ein Kreisdiagramm mit 12 Stücken",
+      "ein Liniendiagramm",
+      "ein Streudiagramm"
+     ],
+     "loesung": "ein sortiertes Balkendiagramm",
+     "erklaerung": "Viele Kategorien sind als Balken besser vergleichbar."
+    }
+   ]
+  },
+  {
+   "id": "sta-korrelation",
+   "titel": "Korrelation",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "sta-streuung",
+    "sta-grafik"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxko-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 1, 2, 3, 4, 5 und y = 2, 4, 5, 4, 5 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0.77,
+     "erklaerung": "r = Kovarianz / (sₓ · s_y) ≈ 0,77.",
+     "tags": [
+      "pearson"
+     ]
+    },
+    {
+     "id": "sxko-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x = 1, 2, 3, 4, 5, y = 2, 4, 5, 4, 5: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 0.6,
+     "erklaerung": "r² = (0,775)² ≈ 0,6.",
+     "tags": [
+      "r2"
+     ]
+    },
+    {
+     "id": "sxko-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 1, 2, 3, 4, 5 und y = 10, 8, 6, 4, 2 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": -1,
+     "erklaerung": "r = Kovarianz / (sₓ · s_y) ≈ −1.",
+     "tags": [
+      "pearson"
+     ]
+    },
+    {
+     "id": "sxko-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x = 1, 2, 3, 4, 5, y = 10, 8, 6, 4, 2: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 1,
+     "erklaerung": "r² = (−1)² ≈ 1.",
+     "tags": [
+      "r2"
+     ]
+    },
+    {
+     "id": "sxko-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 2, 4, 6, 8 und y = 1, 3, 2, 5 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0.83,
+     "erklaerung": "r = Kovarianz / (sₓ · s_y) ≈ 0,83.",
+     "tags": [
+      "pearson"
+     ]
+    },
+    {
+     "id": "sxko-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x = 2, 4, 6, 8, y = 1, 3, 2, 5: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 0.69,
+     "erklaerung": "r² = (0,832)² ≈ 0,69.",
+     "tags": [
+      "r2"
+     ]
+    },
+    {
+     "id": "sxko-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 1, 3, 5, 7, 9 und y = 3, 4, 8, 9, 12 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0.98,
+     "erklaerung": "r = Kovarianz / (sₓ · s_y) ≈ 0,98.",
+     "tags": [
+      "pearson"
+     ]
+    },
+    {
+     "id": "sxko-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x = 1, 3, 5, 7, 9, y = 3, 4, 8, 9, 12: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 0.97,
+     "erklaerung": "r² = (0,983)² ≈ 0,97.",
+     "tags": [
+      "r2"
+     ]
+    },
+    {
+     "id": "sxko-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Werte kann der Korrelationskoeffizient r annehmen?",
+     "optionen": [
+      "zwischen −1 und +1",
+      "zwischen 0 und 100",
+      "zwischen 0 und 1",
+      "beliebige Werte"
+     ],
+     "loesung": "zwischen −1 und +1",
+     "erklaerung": "±1: perfekter linearer Zusammenhang, 0: kein linearer Zusammenhang."
+    },
+    {
+     "id": "sxko-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet r = −0,85?",
+     "optionen": [
+      "ein starker negativer linearer Zusammenhang",
+      "kein Zusammenhang",
+      "ein schwacher positiver Zusammenhang",
+      "ein Messfehler"
+     ],
+     "loesung": "ein starker negativer linearer Zusammenhang",
+     "erklaerung": "Je größer x, desto kleiner y (tendenziell)."
+    },
+    {
+     "id": "sxko-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Scheinkorrelation?",
+     "optionen": [
+      "ein Zusammenhang, der durch eine dritte Variable entsteht",
+      "eine besonders starke Korrelation",
+      "ein Rechenfehler",
+      "eine negative Korrelation"
+     ],
+     "loesung": "ein Zusammenhang, der durch eine dritte Variable entsteht",
+     "erklaerung": "Beispiel: Eisverkauf und Badeunfälle (Hitze)."
+    },
+    {
+     "id": "sxko-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wann verwendet man den Rangkorrelationskoeffizienten nach Spearman?",
+     "optionen": [
+      "bei ordinalen Daten oder monotonen, nicht linearen Zusammenhängen",
+      "nur bei nominalen Daten",
+      "immer statt Pearson",
+      "bei Zeitreihen"
+     ],
+     "loesung": "bei ordinalen Daten oder monotonen, nicht linearen Zusammenhängen",
+     "erklaerung": "Er rechnet mit Rängen statt mit Werten."
+    },
+    {
+     "id": "sxko-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet r² = 0,64?",
+     "optionen": [
+      "64 % der Varianz von y werden durch den linearen Zusammenhang mit x erklärt.",
+      "64 % der Werte sind richtig.",
+      "Die Korrelation ist 0,64.",
+      "Es gibt keinen Zusammenhang."
+     ],
+     "loesung": "64 % der Varianz von y werden durch den linearen Zusammenhang mit x erklärt.",
+     "erklaerung": "r = ±0,8."
+    },
+    {
+     "id": "sxko-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "r = 0 bedeutet, dass es überhaupt keinen Zusammenhang gibt.",
+     "optionen": [
+      "Es kann einen nicht linearen Zusammenhang geben (z. B. U-förmig).",
+      "r misst jeden Zusammenhang.",
+      "r ist nie 0."
+     ],
+     "begruendung": "Es kann einen nicht linearen Zusammenhang geben (z. B. U-förmig).",
+     "loesung": false,
+     "erklaerung": "Immer auch ins Streudiagramm schauen."
+    },
+    {
+     "id": "sxko-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie beeinflusst ein einzelner Ausreißer die Pearson-Korrelation?",
+     "optionen": [
+      "Er kann sie stark verändern.",
+      "gar nicht",
+      "nur bei großen Stichproben",
+      "er erhöht sie immer"
+     ],
+     "loesung": "Er kann sie stark verändern.",
+     "erklaerung": "Pearson ist nicht robust."
+    },
+    {
+     "id": "sxko-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Kovarianz?",
+     "optionen": [
+      "ein Maß für das gemeinsame Variieren zweier Merkmale, abhängig von deren Einheiten",
+      "ein normiertes Maß zwischen −1 und 1",
+      "die Varianz einer Variable",
+      "ein Mittelwert"
+     ],
+     "loesung": "ein Maß für das gemeinsame Variieren zweier Merkmale, abhängig von deren Einheiten",
+     "erklaerung": "r ist die standardisierte Kovarianz."
+    },
+    {
+     "id": "sxko-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt ein positiver Zusammenhang?",
+     "optionen": [
+      "Mit steigendem x steigt tendenziell auch y.",
+      "Mit steigendem x sinkt y.",
+      "x und y sind gleich.",
+      "Es gibt keinen Zusammenhang."
+     ],
+     "loesung": "Mit steigendem x steigt tendenziell auch y.",
+     "erklaerung": "Beispiel: Lernzeit und Punkte."
+    },
+    {
+     "id": "sxko-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ab welchem |r| spricht man nach einer verbreiteten Faustregel (Cohen) von einem starken Zusammenhang?",
+     "optionen": [
+      "ab etwa 0,5",
+      "ab 0,01",
+      "ab 0,99",
+      "ab 0,1"
+     ],
+     "loesung": "ab etwa 0,5",
+     "erklaerung": "Etwa 0,1 klein, 0,3 mittel, 0,5 groß."
+    },
+    {
+     "id": "sxko-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "r = 0,7. Wie viel Prozent der Varianz werden erklärt?",
+     "einheit": "%",
+     "loesung": 49,
+     "erklaerung": "r² = 0,49 = 49 %."
+    },
+    {
+     "id": "sxko-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet r = +1?",
+     "optionen": [
+      "ein perfekter positiver linearer Zusammenhang",
+      "kein Zusammenhang",
+      "ein perfekter negativer Zusammenhang",
+      "ein Messfehler"
+     ],
+     "loesung": "ein perfekter positiver linearer Zusammenhang",
+     "erklaerung": "Alle Punkte liegen auf einer steigenden Geraden."
+    }
+   ]
+  },
+  {
+   "id": "sta-regression",
+   "titel": "Lineare Regression",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "sta-korrelation"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxre-001",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 1, 2, 3, 4, 5, y = 2, 4, 5, 4, 5 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0.6,
+     "erklaerung": "b = Kovarianz(x, y) / Varianz(x) ≈ 0,6.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "sxre-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 1, 2, 3, 4, 5, y = 2, 4, 5, 4, 5 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 2.2,
+     "erklaerung": "a = ȳ − b · x̄ ≈ 2,2.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "sxre-003",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 1, 2, 3, 4, 5, y = 10, 8, 6, 4, 2 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": -2,
+     "erklaerung": "b = Kovarianz(x, y) / Varianz(x) ≈ −2.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "sxre-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 1, 2, 3, 4, 5, y = 10, 8, 6, 4, 2 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 12,
+     "erklaerung": "a = ȳ − b · x̄ ≈ 12.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "sxre-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 2, 4, 6, 8, y = 1, 3, 2, 5 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0.55,
+     "erklaerung": "b = Kovarianz(x, y) / Varianz(x) ≈ 0,55.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "sxre-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 2, 4, 6, 8, y = 1, 3, 2, 5 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 0,
+     "erklaerung": "a = ȳ − b · x̄ ≈ 0.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "sxre-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 1, 3, 5, 7, 9, y = 3, 4, 8, 9, 12 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 1.15,
+     "erklaerung": "b = Kovarianz(x, y) / Varianz(x) ≈ 1,15.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "sxre-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 1, 3, 5, 7, 9, y = 3, 4, 8, 9, 12 (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 1.45,
+     "erklaerung": "a = ȳ − b · x̄ ≈ 1,45.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "sxre-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Die Regressionsgerade lautet ŷ = 2 + 0,5·x. Welcher Wert wird für x = 10 vorhergesagt?",
+     "toleranz": 0.001,
+     "loesung": 7,
+     "erklaerung": "ŷ = 2 + 0,5 · 10 = 7.",
+     "tags": [
+      "vorhersage"
+     ]
+    },
+    {
+     "id": "sxre-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Die Regressionsgerade lautet ŷ = 50 + −3·x. Welcher Wert wird für x = 4 vorhergesagt?",
+     "toleranz": 0.001,
+     "loesung": 38,
+     "erklaerung": "ŷ = 50 + −3 · 4 = 38.",
+     "tags": [
+      "vorhersage"
+     ]
+    },
+    {
+     "id": "sxre-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Die Regressionsgerade lautet ŷ = 1,2 + 2,5·x. Welcher Wert wird für x = 6 vorhergesagt?",
+     "toleranz": 0.001,
+     "loesung": 16.2,
+     "erklaerung": "ŷ = 1,2 + 2,5 · 6 = 16,2.",
+     "tags": [
+      "vorhersage"
+     ]
+    },
+    {
+     "id": "sxre-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Vorhersage ŷ = 7, beobachteter Wert y = 9. Wie groß ist das Residuum?",
+     "loesung": 2,
+     "erklaerung": "Residuum = y − ŷ = 2."
+    },
+    {
+     "id": "sxre-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was minimiert die Methode der kleinsten Quadrate?",
+     "optionen": [
+      "die Summe der quadrierten Residuen",
+      "die Summe der x-Werte",
+      "die Anzahl der Ausreißer",
+      "den Korrelationskoeffizienten"
+     ],
+     "loesung": "die Summe der quadrierten Residuen",
+     "erklaerung": "Daher der Name."
+    },
+    {
+     "id": "sxre-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie interpretiert man b = 2,5 bei ŷ = 1,2 + 2,5x (x: Lernstunden, y: Punkte)?",
+     "optionen": [
+      "Pro zusätzliche Lernstunde steigen die vorhergesagten Punkte um 2,5.",
+      "Man braucht 2,5 Stunden.",
+      "Die Punkte sind 2,5.",
+      "Lernen hat keinen Einfluss."
+     ],
+     "loesung": "Pro zusätzliche Lernstunde steigen die vorhergesagten Punkte um 2,5.",
+     "erklaerung": "Die Steigung ist die mittlere Änderung von y pro Einheit x."
+    },
+    {
+     "id": "sxre-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Vorhersagen weit außerhalb des Datenbereichs (Extrapolation) problematisch?",
+     "optionen": [
+      "Der lineare Zusammenhang muss dort nicht gelten.",
+      "Nichts.",
+      "Die Steigung wird automatisch 0.",
+      "Es gibt dann keine Residuen."
+     ],
+     "loesung": "Der lineare Zusammenhang muss dort nicht gelten.",
+     "erklaerung": "Modelle gelten nur im untersuchten Bereich sicher."
+    },
+    {
+     "id": "sxre-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine multiple Regression?",
+     "optionen": [
+      "eine Regression mit mehreren erklärenden Variablen",
+      "eine Regression mit mehreren y",
+      "eine wiederholte Regression",
+      "eine Korrelation"
+     ],
+     "loesung": "eine Regression mit mehreren erklärenden Variablen",
+     "erklaerung": "Erlaubt, Einflüsse gegenseitig zu kontrollieren."
+    },
+    {
+     "id": "sxre-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Regression beweist, dass x die Ursache von y ist.",
+     "optionen": [
+      "Sie beschreibt einen Zusammenhang; Kausalität braucht ein geeignetes Design.",
+      "Regression ist immer kausal.",
+      "Regression gibt es nur in Experimenten."
+     ],
+     "begruendung": "Sie beschreibt einen Zusammenhang; Kausalität braucht ein geeignetes Design.",
+     "loesung": false,
+     "erklaerung": "Gleiches gilt für Korrelationen."
+    },
+    {
+     "id": "sxre-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt ein Residuenplot ohne Muster?",
+     "optionen": [
+      "dass das lineare Modell die Daten angemessen beschreibt",
+      "dass die Daten falsch sind",
+      "dass r = 0 ist",
+      "dass es keine Residuen gibt"
+     ],
+     "loesung": "dass das lineare Modell die Daten angemessen beschreibt",
+     "erklaerung": "Muster deuten auf Nichtlinearität hin."
+    },
+    {
+     "id": "sxre-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie hängen Steigung b und Korrelation r zusammen?",
+     "optionen": [
+      "b hat dasselbe Vorzeichen wie r: b = r · (s_y / sₓ)",
+      "b ist immer gleich r",
+      "b ist immer positiv",
+      "kein Zusammenhang"
+     ],
+     "loesung": "b hat dasselbe Vorzeichen wie r: b = r · (s_y / sₓ)",
+     "erklaerung": "Bei standardisierten Variablen ist b = r."
+    },
+    {
+     "id": "sxre-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Residuum?",
+     "optionen": [
+      "die Differenz zwischen beobachtetem und vorhergesagtem Wert",
+      "die Steigung",
+      "der Achsenabschnitt",
+      "der Mittelwert von x"
+     ],
+     "loesung": "die Differenz zwischen beobachtetem und vorhergesagtem Wert",
+     "erklaerung": "e = y − ŷ."
+    }
+   ]
+  },
+  {
+   "id": "sta-wahrscheinlichkeit",
+   "titel": "Wahrscheinlichkeitsrechnung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "sxwa-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2. Berechne P(A ∪ B).",
+     "toleranz": 0.001,
+     "loesung": 0.7,
+     "erklaerung": "Additionssatz: P(A) + P(B) − P(A ∩ B).",
+     "tags": [
+      "addition"
+     ]
+    },
+    {
+     "id": "sxwa-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2. Berechne P(A | B) (drei Nachkommastellen).",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "P(A ∩ B) : P(B) = 0,5.",
+     "tags": [
+      "bedingt"
+     ]
+    },
+    {
+     "id": "sxwa-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,3, P(B) = 0,6, P(A ∩ B) = 0,1. Berechne P(A ∪ B).",
+     "toleranz": 0.001,
+     "loesung": 0.8,
+     "erklaerung": "Additionssatz: P(A) + P(B) − P(A ∩ B).",
+     "tags": [
+      "addition"
+     ]
+    },
+    {
+     "id": "sxwa-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,3, P(B) = 0,6, P(A ∩ B) = 0,1. Berechne P(A | B) (drei Nachkommastellen).",
+     "toleranz": 0.001,
+     "loesung": 0.167,
+     "erklaerung": "P(A ∩ B) : P(B) = 0,167.",
+     "tags": [
+      "bedingt"
+     ]
+    },
+    {
+     "id": "sxwa-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,7, P(B) = 0,5, P(A ∩ B) = 0,4. Berechne P(A ∪ B).",
+     "toleranz": 0.001,
+     "loesung": 0.8,
+     "erklaerung": "Additionssatz: P(A) + P(B) − P(A ∩ B).",
+     "tags": [
+      "addition"
+     ]
+    },
+    {
+     "id": "sxwa-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,7, P(B) = 0,5, P(A ∩ B) = 0,4. Berechne P(A | B) (drei Nachkommastellen).",
+     "toleranz": 0.001,
+     "loesung": 0.8,
+     "erklaerung": "P(A ∩ B) : P(B) = 0,8.",
+     "tags": [
+      "bedingt"
+     ]
+    },
+    {
+     "id": "sxwa-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Krankheit hat die Häufigkeit 1 %. Ein Test erkennt Kranke mit 99 % und Gesunde mit 95 % richtig. Wie wahrscheinlich ist eine Person mit positivem Test krank? (in %, eine Nachkommastelle)",
+     "toleranz": 0.1,
+     "einheit": "%",
+     "loesung": 16.7,
+     "erklaerung": "Satz von Bayes: 0,01 · 0,99 / (0,01 · 0,99 + 0,99 · 0,05) ≈ 16,7 %.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "sxwa-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Krankheit hat die Häufigkeit 10 %. Ein Test erkennt Kranke mit 90 % und Gesunde mit 90 % richtig. Wie wahrscheinlich ist eine Person mit positivem Test krank? (in %, eine Nachkommastelle)",
+     "toleranz": 0.1,
+     "einheit": "%",
+     "loesung": 50,
+     "erklaerung": "Satz von Bayes: 0,1 · 0,9 / (0,1 · 0,9 + 0,9 · 0,1) ≈ 50 %.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "sxwa-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Krankheit hat die Häufigkeit 0,1 %. Ein Test erkennt Kranke mit 99 % und Gesunde mit 99 % richtig. Wie wahrscheinlich ist eine Person mit positivem Test krank? (in %, eine Nachkommastelle)",
+     "toleranz": 0.1,
+     "einheit": "%",
+     "loesung": 9,
+     "erklaerung": "Satz von Bayes: 0,001 · 0,99 / (0,001 · 0,99 + 0,999 · 0,01) ≈ 9 %.",
+     "tags": [
+      "bayes"
+     ]
+    },
+    {
+     "id": "sxwa-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gilt für die Wahrscheinlichkeit des Gegenereignisses?",
+     "optionen": [
+      "P(nicht A) = 1 − P(A)",
+      "P(nicht A) = P(A)",
+      "P(nicht A) = 0",
+      "P(nicht A) = P(A)²"
+     ],
+     "loesung": "P(nicht A) = 1 − P(A)",
+     "erklaerung": "Oft der schnellste Rechenweg."
+    },
+    {
+     "id": "sxwa-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann sind A und B stochastisch unabhängig?",
+     "optionen": [
+      "wenn P(A ∩ B) = P(A) · P(B)",
+      "wenn sie sich ausschließen",
+      "wenn P(A) = P(B)",
+      "immer"
+     ],
+     "loesung": "wenn P(A ∩ B) = P(A) · P(B)",
+     "erklaerung": "Unvereinbare Ereignisse mit P > 0 sind gerade abhängig."
+    },
+    {
+     "id": "sxwa-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Möglichkeiten gibt es, aus 10 Personen ein Team aus 3 zu bilden?",
+     "loesung": 120,
+     "erklaerung": "(10 über 3) = 120."
+    },
+    {
+     "id": "sxwa-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "P(mindestens einmal 6) bei vier Würfen? (drei Nachkommastellen)",
+     "toleranz": 0.001,
+     "loesung": 0.518,
+     "erklaerung": "1 − (5/6)⁴ ≈ 0,518."
+    },
+    {
+     "id": "sxwa-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt der Satz von Bayes?",
+     "optionen": [
+      "wie man P(A | B) aus P(B | A), P(A) und P(B) berechnet",
+      "die Summe aller Wahrscheinlichkeiten",
+      "den Mittelwert",
+      "die Normalverteilung"
+     ],
+     "loesung": "wie man P(A | B) aus P(B | A), P(A) und P(B) berechnet",
+     "erklaerung": "P(A | B) = P(B | A) · P(A) / P(B)."
+    },
+    {
+     "id": "sxwa-015",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei einem seltenen Merkmal ist ein positiver Test fast immer richtig, wenn der Test 99 % sensitiv ist.",
+     "optionen": [
+      "Bei geringer Grundrate sind viele positive Ergebnisse falsch positiv.",
+      "Sensitivität allein entscheidet alles.",
+      "Tests sind immer richtig."
+     ],
+     "begruendung": "Bei geringer Grundrate sind viele positive Ergebnisse falsch positiv.",
+     "loesung": false,
+     "erklaerung": "Basisraten-Fehler."
+    },
+    {
+     "id": "sxwa-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Laplace-Experiment?",
+     "optionen": [
+      "ein Zufallsexperiment mit gleich wahrscheinlichen Ergebnissen",
+      "ein Experiment mit zwei Ergebnissen",
+      "ein Laborversuch",
+      "eine Umfrage"
+     ],
+     "loesung": "ein Zufallsexperiment mit gleich wahrscheinlichen Ergebnissen",
+     "erklaerung": "P = günstige / mögliche Ergebnisse."
+    },
+    {
+     "id": "sxwa-017",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "P(A) = 0,35. Wie groß ist P(nicht A)?",
+     "toleranz": 0.001,
+     "loesung": 0.65,
+     "erklaerung": "1 − 0,35."
+    },
+    {
+     "id": "sxwa-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A und B unabhängig, P(A) = 0,6, P(B) = 0,5. Wie groß ist P(A ∩ B)?",
+     "toleranz": 0.001,
+     "loesung": 0.3,
+     "erklaerung": "0,6 · 0,5."
+    },
+    {
+     "id": "sxwa-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Reihenfolgen gibt es für 4 verschiedene Bücher?",
+     "loesung": 24,
+     "erklaerung": "4! = 24."
+    },
+    {
+     "id": "sxwa-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen „unvereinbar“ und „unabhängig“?",
+     "optionen": [
+      "Unvereinbar: können nicht zusammen eintreten. Unabhängig: beeinflussen sich nicht.",
+      "Es gibt keinen Unterschied.",
+      "Unvereinbare Ereignisse sind immer unabhängig.",
+      "Unabhängig heißt, dass sie sich ausschließen."
+     ],
+     "loesung": "Unvereinbar: können nicht zusammen eintreten. Unabhängig: beeinflussen sich nicht.",
+     "erklaerung": "Unvereinbare Ereignisse mit positiver Wahrscheinlichkeit sind abhängig."
+    }
+   ]
+  },
+  {
+   "id": "sta-verteilungen",
+   "titel": "Verteilungen und z-Werte",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "sta-wahrscheinlichkeit",
+    "sta-streuung"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxve-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den z-Wert für x = 130, μ = 100, σ = 15.",
+     "toleranz": 0.01,
+     "loesung": 2,
+     "erklaerung": "z = (x − μ) / σ = 2.",
+     "tags": [
+      "z"
+     ]
+    },
+    {
+     "id": "sxve-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den z-Wert für x = 85, μ = 100, σ = 15.",
+     "toleranz": 0.01,
+     "loesung": -1,
+     "erklaerung": "z = (x − μ) / σ = −1.",
+     "tags": [
+      "z"
+     ]
+    },
+    {
+     "id": "sxve-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den z-Wert für x = 72, μ = 60, σ = 8.",
+     "toleranz": 0.01,
+     "loesung": 1.5,
+     "erklaerung": "z = (x − μ) / σ = 1,5.",
+     "tags": [
+      "z"
+     ]
+    },
+    {
+     "id": "sxve-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Berechne den z-Wert für x = 500, μ = 520, σ = 40.",
+     "toleranz": 0.01,
+     "loesung": -0.5,
+     "erklaerung": "z = (x − μ) / σ = −0,5.",
+     "tags": [
+      "z"
+     ]
+    },
+    {
+     "id": "sxve-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist P(Z ≤ 1) für die Standardnormalverteilung (drei Nachkommastellen)?",
+     "toleranz": 0.002,
+     "loesung": 0.841,
+     "erklaerung": "Φ(1) ≈ 0,841 (Tabelle oder Rechner).",
+     "tags": [
+      "phi"
+     ]
+    },
+    {
+     "id": "sxve-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist P(Z ≤ 1,96) für die Standardnormalverteilung (drei Nachkommastellen)?",
+     "toleranz": 0.002,
+     "loesung": 0.975,
+     "erklaerung": "Φ(1,96) ≈ 0,975 (Tabelle oder Rechner).",
+     "tags": [
+      "phi"
+     ]
+    },
+    {
+     "id": "sxve-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist P(Z ≤ −1,5) für die Standardnormalverteilung (drei Nachkommastellen)?",
+     "toleranz": 0.002,
+     "loesung": 0.067,
+     "erklaerung": "Φ(−1,5) ≈ 0,067 (Tabelle oder Rechner).",
+     "tags": [
+      "phi"
+     ]
+    },
+    {
+     "id": "sxve-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß ist P(Z ≤ 2,33) für die Standardnormalverteilung (drei Nachkommastellen)?",
+     "toleranz": 0.002,
+     "loesung": 0.99,
+     "erklaerung": "Φ(2,33) ≈ 0,99 (Tabelle oder Rechner).",
+     "tags": [
+      "phi"
+     ]
+    },
+    {
+     "id": "sxve-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel Prozent der Werte liegen bei einer Normalverteilung etwa innerhalb von μ ± 2σ?",
+     "optionen": [
+      "etwa 95 %",
+      "etwa 68 %",
+      "etwa 50 %",
+      "etwa 99,7 %"
+     ],
+     "loesung": "etwa 95 %",
+     "erklaerung": "68–95–99,7-Regel."
+    },
+    {
+     "id": "sxve-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Verteilung beschreibt die Anzahl der Treffer bei n unabhängigen Versuchen mit fester Trefferwahrscheinlichkeit?",
+     "optionen": [
+      "Binomialverteilung",
+      "Normalverteilung",
+      "Gleichverteilung",
+      "Exponentialverteilung"
+     ],
+     "loesung": "Binomialverteilung",
+     "erklaerung": "Für großes n annähernd normal."
+    },
+    {
+     "id": "sxve-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "X ~ B(50; 0,2). Erwartungswert?",
+     "loesung": 10,
+     "erklaerung": "n · p = 10."
+    },
+    {
+     "id": "sxve-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "X ~ B(50; 0,2). Standardabweichung (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 2.83,
+     "erklaerung": "√(n·p·(1−p)) = √8 ≈ 2,83."
+    },
+    {
+     "id": "sxve-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt der zentrale Grenzwertsatz?",
+     "optionen": [
+      "Mittelwerte großer Stichproben sind annähernd normalverteilt, auch wenn die Ausgangsverteilung es nicht ist.",
+      "Alle Daten sind normalverteilt.",
+      "Große Stichproben haben keinen Fehler.",
+      "Der Mittelwert ist immer 0."
+     ],
+     "loesung": "Mittelwerte großer Stichproben sind annähernd normalverteilt, auch wenn die Ausgangsverteilung es nicht ist.",
+     "erklaerung": "Grundlage vieler Tests und Konfidenzintervalle."
+    },
+    {
+     "id": "sxve-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wann verwendet man die t-Verteilung statt der Normalverteilung?",
+     "optionen": [
+      "wenn σ unbekannt ist und aus einer kleinen Stichprobe geschätzt wird",
+      "immer bei großen Stichproben",
+      "bei nominalen Daten",
+      "bei Häufigkeiten"
+     ],
+     "loesung": "wenn σ unbekannt ist und aus einer kleinen Stichprobe geschätzt wird",
+     "erklaerung": "Für große n nähert sie sich der Normalverteilung."
+    },
+    {
+     "id": "sxve-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Form hat die Dichte der Normalverteilung?",
+     "optionen": [
+      "eine symmetrische Glockenkurve",
+      "eine Gerade",
+      "eine Treppe",
+      "ein Kreis"
+     ],
+     "loesung": "eine symmetrische Glockenkurve",
+     "erklaerung": "Gaußsche Glockenkurve."
+    },
+    {
+     "id": "sxve-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei der Standardnormalverteilung ist μ = 0 und σ = 1.",
+     "optionen": [
+      "Jede Normalverteilung lässt sich durch z-Transformation darauf zurückführen.",
+      "μ = 1 und σ = 0.",
+      "Sie hat keine Parameter."
+     ],
+     "begruendung": "Jede Normalverteilung lässt sich durch z-Transformation darauf zurückführen.",
+     "loesung": true,
+     "erklaerung": "Daher genügt eine Tabelle."
+    },
+    {
+     "id": "sxve-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Etwa wie viel Prozent liegen innerhalb von μ ± σ?",
+     "optionen": [
+      "etwa 68 %",
+      "etwa 95 %",
+      "etwa 50 %",
+      "etwa 99,7 %"
+     ],
+     "loesung": "etwa 68 %",
+     "erklaerung": "68–95–99,7-Regel."
+    },
+    {
+     "id": "sxve-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "IQ ist normalverteilt mit μ = 100, σ = 15. Welcher IQ entspricht z = 2?",
+     "loesung": 130,
+     "erklaerung": "x = μ + z · σ = 130."
+    },
+    {
+     "id": "sxve-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Poisson-Verteilung?",
+     "optionen": [
+      "eine Verteilung für die Anzahl seltener Ereignisse in einem festen Zeitraum",
+      "eine Verteilung für Körpergrößen",
+      "eine Gleichverteilung",
+      "eine Verteilung für Mittelwerte"
+     ],
+     "loesung": "eine Verteilung für die Anzahl seltener Ereignisse in einem festen Zeitraum",
+     "erklaerung": "Beispiel: Anrufe pro Stunde."
+    },
+    {
+     "id": "sxve-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Verteilung hat ein fairer Würfel?",
+     "optionen": [
+      "eine diskrete Gleichverteilung",
+      "eine Normalverteilung",
+      "eine Binomialverteilung mit n = 6",
+      "eine schiefe Verteilung"
+     ],
+     "loesung": "eine diskrete Gleichverteilung",
+     "erklaerung": "Jede Augenzahl hat P = 1/6."
+    }
+   ]
+  },
+  {
+   "id": "sta-schaetzen",
+   "titel": "Stichproben, Standardfehler, Konfidenzintervalle",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "sta-verteilungen"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxsc-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "σ = 10, n = 25. Wie groß ist der Standardfehler des Mittelwerts?",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "SE = σ / √n = 10 / 5 = 2.",
+     "tags": [
+      "standardfehler"
+     ]
+    },
+    {
+     "id": "sxsc-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "σ = 15, n = 100. Wie groß ist der Standardfehler des Mittelwerts?",
+     "toleranz": 0.001,
+     "loesung": 1.5,
+     "erklaerung": "SE = σ / √n = 15 / 10 = 1,5.",
+     "tags": [
+      "standardfehler"
+     ]
+    },
+    {
+     "id": "sxsc-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "σ = 8, n = 64. Wie groß ist der Standardfehler des Mittelwerts?",
+     "toleranz": 0.001,
+     "loesung": 1,
+     "erklaerung": "SE = σ / √n = 8 / 8 = 1.",
+     "tags": [
+      "standardfehler"
+     ]
+    },
+    {
+     "id": "sxsc-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "σ = 20, n = 400. Wie groß ist der Standardfehler des Mittelwerts?",
+     "toleranz": 0.001,
+     "loesung": 1,
+     "erklaerung": "SE = σ / √n = 20 / 20 = 1.",
+     "tags": [
+      "standardfehler"
+     ]
+    },
+    {
+     "id": "sxsc-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x̄ = 50, σ = 10, n = 25. Untere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 46.08,
+     "erklaerung": "x̄ − 1,96 · σ/√n = 50 − 1,96 · 2 ≈ 46,08.",
+     "tags": [
+      "ki"
+     ]
+    },
+    {
+     "id": "sxsc-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x̄ = 50, σ = 10, n = 25. Obere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 53.92,
+     "erklaerung": "x̄ + 1,96 · σ/√n ≈ 53,92.",
+     "tags": [
+      "ki"
+     ]
+    },
+    {
+     "id": "sxsc-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x̄ = 100, σ = 15, n = 100. Untere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 97.06,
+     "erklaerung": "x̄ − 1,96 · σ/√n = 100 − 1,96 · 1,5 ≈ 97,06.",
+     "tags": [
+      "ki"
+     ]
+    },
+    {
+     "id": "sxsc-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x̄ = 100, σ = 15, n = 100. Obere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 102.94,
+     "erklaerung": "x̄ + 1,96 · σ/√n ≈ 102,94.",
+     "tags": [
+      "ki"
+     ]
+    },
+    {
+     "id": "sxsc-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x̄ = 20, σ = 4, n = 64. Untere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 19.02,
+     "erklaerung": "x̄ − 1,96 · σ/√n = 20 − 1,96 · 0,5 ≈ 19,02.",
+     "tags": [
+      "ki"
+     ]
+    },
+    {
+     "id": "sxsc-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "x̄ = 20, σ = 4, n = 64. Obere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "loesung": 20.98,
+     "erklaerung": "x̄ + 1,96 · σ/√n ≈ 20,98.",
+     "tags": [
+      "ki"
+     ]
+    },
+    {
+     "id": "sxsc-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verändert sich die Breite eines Konfidenzintervalls, wenn n vervierfacht wird?",
+     "optionen": [
+      "Sie halbiert sich.",
+      "Sie viertelt sich.",
+      "Sie verdoppelt sich.",
+      "Sie bleibt gleich."
+     ],
+     "loesung": "Sie halbiert sich.",
+     "erklaerung": "Breite ~ 1/√n."
+    },
+    {
+     "id": "sxsc-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie interpretiert man ein 95-%-Konfidenzintervall korrekt?",
+     "optionen": [
+      "Bei vielen Wiederholungen würden etwa 95 % solcher Intervalle den wahren Parameter enthalten.",
+      "Der wahre Wert liegt mit 95 % in genau diesem Intervall und kann sich ändern.",
+      "95 % der Daten liegen im Intervall.",
+      "Das Ergebnis ist zu 95 % richtig."
+     ],
+     "loesung": "Bei vielen Wiederholungen würden etwa 95 % solcher Intervalle den wahren Parameter enthalten.",
+     "erklaerung": "Feine, aber wichtige Unterscheidung."
+    },
+    {
+     "id": "sxsc-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Stichprobe und Grundgesamtheit?",
+     "optionen": [
+      "Die Grundgesamtheit umfasst alle interessierenden Einheiten, die Stichprobe eine Auswahl davon.",
+      "Es gibt keinen Unterschied.",
+      "Die Stichprobe ist größer.",
+      "Die Grundgesamtheit ist immer klein."
+     ],
+     "loesung": "Die Grundgesamtheit umfasst alle interessierenden Einheiten, die Stichprobe eine Auswahl davon.",
+     "erklaerung": "Von der Stichprobe schließt man auf die Grundgesamtheit."
+    },
+    {
+     "id": "sxsc-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Punktschätzer?",
+     "optionen": [
+      "ein einzelner Wert als Schätzung eines Parameters, z. B. x̄ für μ",
+      "ein Intervall",
+      "ein Diagramm",
+      "ein Test"
+     ],
+     "loesung": "ein einzelner Wert als Schätzung eines Parameters, z. B. x̄ für μ",
+     "erklaerung": "Intervallschätzer geben zusätzlich die Unsicherheit an."
+    },
+    {
+     "id": "sxsc-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verändert sich das Konfidenzintervall, wenn man 99 % statt 95 % Sicherheit wählt?",
+     "optionen": [
+      "Es wird breiter.",
+      "Es wird schmaler.",
+      "Es bleibt gleich.",
+      "Es verschwindet."
+     ],
+     "loesung": "Es wird breiter.",
+     "erklaerung": "z = 2,58 statt 1,96."
+    },
+    {
+     "id": "sxsc-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine größere Stichprobe macht systematische Fehler (Verzerrungen) automatisch kleiner.",
+     "optionen": [
+      "Sie verringert den Zufallsfehler, nicht eine verzerrte Auswahl.",
+      "Große Stichproben sind immer fehlerfrei.",
+      "Verzerrungen gibt es nicht."
+     ],
+     "begruendung": "Sie verringert den Zufallsfehler, nicht eine verzerrte Auswahl.",
+     "loesung": false,
+     "erklaerung": "Repräsentativität ist wichtiger als Größe."
+    },
+    {
+     "id": "sxsc-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher z-Wert gehört zu einem zweiseitigen 95-%-Konfidenzintervall?",
+     "optionen": [
+      "1,96",
+      "1,64",
+      "2,58",
+      "1,00"
+     ],
+     "loesung": "1,96",
+     "erklaerung": "2,5 % in jedem Rand."
+    },
+    {
+     "id": "sxsc-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Stichprobenfehler?",
+     "optionen": [
+      "die zufällige Abweichung eines Stichprobenwerts vom wahren Wert",
+      "ein Tippfehler",
+      "eine falsche Frage",
+      "eine absichtliche Fälschung"
+     ],
+     "loesung": "die zufällige Abweichung eines Stichprobenwerts vom wahren Wert",
+     "erklaerung": "Er wird mit wachsendem n kleiner."
+    },
+    {
+     "id": "sxsc-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein erwartungstreuer Schätzer?",
+     "optionen": [
+      "ein Schätzer, der im Mittel den wahren Parameter trifft",
+      "ein Schätzer ohne Streuung",
+      "ein besonders großer Schätzer",
+      "ein geratener Wert"
+     ],
+     "loesung": "ein Schätzer, der im Mittel den wahren Parameter trifft",
+     "erklaerung": "Beispiel: s² mit n − 1."
+    },
+    {
+     "id": "sxsc-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie groß muss n mindestens sein, damit bei σ = 10 der Standardfehler höchstens 1 ist?",
+     "loesung": 100,
+     "erklaerung": "σ/√n ≤ 1 ⇒ √n ≥ 10 ⇒ n ≥ 100."
+    }
+   ]
+  },
+  {
+   "id": "sta-tests",
+   "titel": "Statistische Tests",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "sta-schaetzen"
+   ],
+   "aufgaben": [
+    {
+     "id": "sxte-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "p = 0,03, Signifikanzniveau α = 0,05. Wie entscheidest du?",
+     "optionen": [
+      "H₀ verwerfen",
+      "H₀ beibehalten",
+      "H₀ beweisen"
+     ],
+     "loesung": "H₀ verwerfen",
+     "erklaerung": "p ≤ α.",
+     "tags": [
+      "entscheidung"
+     ]
+    },
+    {
+     "id": "sxte-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "p = 0,08, Signifikanzniveau α = 0,05. Wie entscheidest du?",
+     "optionen": [
+      "H₀ beibehalten",
+      "H₀ verwerfen",
+      "H₀ beweisen"
+     ],
+     "loesung": "H₀ beibehalten",
+     "erklaerung": "p > α.",
+     "tags": [
+      "entscheidung"
+     ]
+    },
+    {
+     "id": "sxte-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "p = 0,004, Signifikanzniveau α = 0,01. Wie entscheidest du?",
+     "optionen": [
+      "H₀ verwerfen",
+      "H₀ beibehalten",
+      "H₀ beweisen"
+     ],
+     "loesung": "H₀ verwerfen",
+     "erklaerung": "p ≤ α.",
+     "tags": [
+      "entscheidung"
+     ]
+    },
+    {
+     "id": "sxte-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "p = 0,02, Signifikanzniveau α = 0,01. Wie entscheidest du?",
+     "optionen": [
+      "H₀ beibehalten",
+      "H₀ verwerfen",
+      "H₀ beweisen"
+     ],
+     "loesung": "H₀ beibehalten",
+     "erklaerung": "p > α.",
+     "tags": [
+      "entscheidung"
+     ]
+    },
+    {
+     "id": "sxte-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Gauß-Test: x̄ = 105, μ₀ = 100, σ = 15, n = 36. Berechne die Prüfgröße z (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": 2,
+     "erklaerung": "z = (x̄ − μ₀) / (σ/√n) ≈ 2.",
+     "tags": [
+      "z-test"
+     ]
+    },
+    {
+     "id": "sxte-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Gauß-Test: x̄ = 48, μ₀ = 50, σ = 10, n = 100. Berechne die Prüfgröße z (zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": -2,
+     "erklaerung": "z = (x̄ − μ₀) / (σ/√n) ≈ −2.",
+     "tags": [
+      "z-test"
+     ]
+    },
+    {
+     "id": "sxte-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Nullhypothese meist?",
+     "optionen": [
+      "die Annahme, dass es keinen Effekt oder Unterschied gibt",
+      "die Annahme, die man beweisen will",
+      "das Ergebnis der Studie",
+      "eine Grafik"
+     ],
+     "loesung": "die Annahme, dass es keinen Effekt oder Unterschied gibt",
+     "erklaerung": "Man versucht, H₀ mit Daten zu widerlegen."
+    },
+    {
+     "id": "sxte-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der p-Wert?",
+     "optionen": [
+      "die Wahrscheinlichkeit, unter H₀ ein mindestens so extremes Ergebnis zu erhalten",
+      "die Wahrscheinlichkeit, dass H₀ wahr ist",
+      "die Effektstärke",
+      "die Stichprobengröße"
+     ],
+     "loesung": "die Wahrscheinlichkeit, unter H₀ ein mindestens so extremes Ergebnis zu erhalten",
+     "erklaerung": "Häufige Fehlinterpretation: „Wahrscheinlichkeit, dass H₀ stimmt“."
+    },
+    {
+     "id": "sxte-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Fehler 1. Art?",
+     "optionen": [
+      "H₀ wird verworfen, obwohl sie stimmt.",
+      "H₀ wird beibehalten, obwohl sie falsch ist.",
+      "Ein Rechenfehler.",
+      "Eine falsche Stichprobe."
+     ],
+     "loesung": "H₀ wird verworfen, obwohl sie stimmt.",
+     "erklaerung": "Wahrscheinlichkeit ≤ α."
+    },
+    {
+     "id": "sxte-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Fehler 2. Art?",
+     "optionen": [
+      "H₀ wird beibehalten, obwohl sie falsch ist.",
+      "H₀ wird verworfen, obwohl sie stimmt.",
+      "Ein Tippfehler.",
+      "Eine zu große Stichprobe."
+     ],
+     "loesung": "H₀ wird beibehalten, obwohl sie falsch ist.",
+     "erklaerung": "Wahrscheinlichkeit β; Teststärke = 1 − β."
+    },
+    {
+     "id": "sxte-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Test vergleicht die Mittelwerte zweier unabhängiger Gruppen (metrisch, annähernd normal)?",
+     "optionen": [
+      "t-Test für unabhängige Stichproben",
+      "Chi-Quadrat-Test",
+      "Korrelation nach Spearman",
+      "Binomialtest"
+     ],
+     "loesung": "t-Test für unabhängige Stichproben",
+     "erklaerung": "Für abhängige Messungen: t-Test für verbundene Stichproben."
+    },
+    {
+     "id": "sxte-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Test prüft den Zusammenhang zweier nominaler Merkmale?",
+     "optionen": [
+      "Chi-Quadrat-Unabhängigkeitstest",
+      "t-Test",
+      "Varianzanalyse",
+      "Pearson-Korrelation"
+     ],
+     "loesung": "Chi-Quadrat-Unabhängigkeitstest",
+     "erklaerung": "Basis ist eine Kreuztabelle."
+    },
+    {
+     "id": "sxte-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen statistischer und praktischer Bedeutsamkeit?",
+     "optionen": [
+      "Ein signifikanter Effekt kann sehr klein und praktisch unwichtig sein.",
+      "Es gibt keinen Unterschied.",
+      "Signifikant heißt immer wichtig.",
+      "Praktische Bedeutung gibt es nicht."
+     ],
+     "loesung": "Ein signifikanter Effekt kann sehr klein und praktisch unwichtig sein.",
+     "erklaerung": "Darum Effektstärken berichten."
+    },
+    {
+     "id": "sxte-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Effektstärke (z. B. Cohens d)?",
+     "optionen": [
+      "ein standardisiertes Maß für die Größe eines Unterschieds",
+      "der p-Wert",
+      "die Stichprobengröße",
+      "die Anzahl der Tests"
+     ],
+     "loesung": "ein standardisiertes Maß für die Größe eines Unterschieds",
+     "erklaerung": "d ≈ 0,2 klein, 0,5 mittel, 0,8 groß."
+    },
+    {
+     "id": "sxte-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Problem beim multiplen Testen?",
+     "optionen": [
+      "Die Wahrscheinlichkeit für mindestens einen Fehler 1. Art steigt.",
+      "Tests werden ungenauer.",
+      "Die Daten werden falsch.",
+      "Es gibt kein Problem."
+     ],
+     "loesung": "Die Wahrscheinlichkeit für mindestens einen Fehler 1. Art steigt.",
+     "erklaerung": "Korrektur z. B. nach Bonferroni."
+    },
+    {
+     "id": "sxte-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein nicht signifikantes Ergebnis beweist, dass kein Effekt existiert.",
+     "optionen": [
+      "Es zeigt nur, dass die Daten nicht ausreichen, H₀ zu verwerfen.",
+      "Nicht signifikant heißt immer: kein Effekt.",
+      "Signifikanz beweist alles."
+     ],
+     "begruendung": "Es zeigt nur, dass die Daten nicht ausreichen, H₀ zu verwerfen.",
+     "loesung": false,
+     "erklaerung": "Kleine Stichproben haben wenig Teststärke."
+    },
+    {
+     "id": "sxte-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wann testet man einseitig?",
+     "optionen": [
+      "wenn vorab eine gerichtete Hypothese begründet ist (z. B. „größer als“)",
+      "wenn das Ergebnis knapp ist",
+      "immer",
+      "nie"
+     ],
+     "loesung": "wenn vorab eine gerichtete Hypothese begründet ist (z. B. „größer als“)",
+     "erklaerung": "Die Richtung muss vor der Datenanalyse feststehen."
+    },
+    {
+     "id": "sxte-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Teststärke (Power)?",
+     "optionen": [
+      "die Wahrscheinlichkeit, einen tatsächlich vorhandenen Effekt zu entdecken",
+      "der p-Wert",
+      "α",
+      "die Effektstärke"
+     ],
+     "loesung": "die Wahrscheinlichkeit, einen tatsächlich vorhandenen Effekt zu entdecken",
+     "erklaerung": "Steigt mit n und Effektgröße."
+    },
+    {
+     "id": "sxte-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Signifikanzniveau α?",
+     "optionen": [
+      "die vorher festgelegte maximale Wahrscheinlichkeit für einen Fehler 1. Art",
+      "der p-Wert",
+      "die Effektstärke",
+      "die Teststärke"
+     ],
+     "loesung": "die vorher festgelegte maximale Wahrscheinlichkeit für einen Fehler 1. Art",
+     "erklaerung": "Üblich: 5 % oder 1 %."
+    },
+    {
+     "id": "sxte-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welchen Test nutzt man für die Mittelwerte von mehr als zwei Gruppen?",
+     "optionen": [
+      "Varianzanalyse (ANOVA)",
+      "mehrere t-Tests ohne Korrektur",
+      "Chi-Quadrat-Test",
+      "Spearman-Korrelation"
+     ],
+     "loesung": "Varianzanalyse (ANOVA)",
+     "erklaerung": "Vermeidet das Problem des multiplen Testens."
+    }
+   ]
+  }
+ ]
+}

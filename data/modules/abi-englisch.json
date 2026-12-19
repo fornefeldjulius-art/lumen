@@ -1,7 +1,7 @@
 {
  "id": "abi-englisch",
  "name": "Abitur Englisch",
- "long": "Text analysis and comment",
+ "long": "Writing, mediation, listening and topics · nach den KMK-Bildungsstandards",
  "region": "alle Bundesländer",
  "suggest": {
   "examTypes": [
@@ -14,11 +14,21 @@
  },
  "sections": [
   {
-   "title": "Text analysis",
-   "note": "Narrative techniques, stylistic devices, quoting with line numbers.",
+   "title": "Operators and task types",
+   "note": "Was die Aufgabe verlangt: Anforderungsbereiche I–III. Zeiten, Hilfsmittel und Gewichtung der Prüfungsteile legt dein Land fest.",
    "topics": [
-    "abi-en-analysis",
-    "en-lesen"
+    "ae-operators"
+   ]
+  },
+  {
+   "title": "Text analysis: fiction, non-fiction, film",
+   "note": "Narrative techniques, speeches and articles, stylistic devices, camera work. Quote with line numbers or time codes.",
+   "topics": [
+    "ae-fiction",
+    "ae-nonfiction",
+    "ae-devices",
+    "ae-film",
+    "abi-en-analysis"
    ],
    "writing": [
     "w-en-continue",
@@ -26,15 +36,43 @@
    ]
   },
   {
-   "title": "Comment and argumentation",
-   "note": "Structure, linking words, counter-arguments, formal register. No dictionary in the exam.",
+   "title": "Writing: comment and formal texts",
+   "note": "Comment, letter to the editor, speech. Formal register, linking words, counter-arguments.",
    "topics": [
+    "ae-writing",
     "abi-en-comment",
-    "en-schreiben",
     "en-falsefriends"
    ],
    "writing": [
     "w-en-comment"
+   ]
+  },
+  {
+   "title": "Mediation (German → English)",
+   "note": "Relevante Informationen für Adressat und Zweck auswählen, deutsche Begriffe erklären statt übersetzen.",
+   "topics": [
+    "ae-mediation"
+   ]
+  },
+  {
+   "title": "Listening",
+   "note": "Global, selective and detailed listening. Die Hörtexte liest die Sprachausgabe deines Geräts vor, du kannst sie beliebig oft abspielen.",
+   "topics": [
+    "ae-listening",
+    "en-hoeren"
+   ]
+  },
+  {
+   "title": "Topics",
+   "note": "Globalisation, media and digitalisation, the UK, the USA, English around the world, utopia and dystopia, society and identity.",
+   "topics": [
+    "ae-globalisation",
+    "ae-digital",
+    "ae-uk",
+    "ae-usa",
+    "ae-englishworld",
+    "ae-dystopia",
+    "ae-identity"
    ]
   }
  ]

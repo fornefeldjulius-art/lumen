@@ -1,0 +1,3119 @@
+{
+ "id": "studium-vwl",
+ "titel": "VWL Grundlagen",
+ "stufe": "studium",
+ "fach": "vwl",
+ "klassen": [],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Grundlagen der Volkswirtschaftslehre für Einführungsveranstaltungen (Markt, Preisbildung, Geld, Inflation, BIP, Konjunktur, Wirtschaftspolitik, Außenhandel)",
+ "knoten": [
+  {
+   "id": "vwl-grundbegriffe",
+   "titel": "Knappheit, Güter, Wirtschaftskreislauf",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "vwgb-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Grundproblem der Wirtschaft?",
+     "optionen": [
+      "Knappheit: Bedürfnisse sind größer als die verfügbaren Güter.",
+      "Es gibt zu viele Güter.",
+      "Menschen haben keine Bedürfnisse.",
+      "Geld ist unbegrenzt."
+     ],
+     "loesung": "Knappheit: Bedürfnisse sind größer als die verfügbaren Güter.",
+     "erklaerung": "Darum muss man wählen."
+    },
+    {
+     "id": "vwgb-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Opportunitätskosten?",
+     "optionen": [
+      "der entgangene Nutzen der besten nicht gewählten Alternative",
+      "die Kosten für Gelegenheitsjobs",
+      "die Fixkosten",
+      "Steuern"
+     ],
+     "loesung": "der entgangene Nutzen der besten nicht gewählten Alternative",
+     "erklaerung": "Beispiel: Studieren statt Arbeiten kostet den entgangenen Lohn."
+    },
+    {
+     "id": "vwgb-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Lea kann am Samstag 8 Stunden für 12 € pro Stunde arbeiten oder ins Festival gehen. Sie geht ins Festival. Wie hoch sind ihre Opportunitätskosten in Euro (nur entgangener Lohn)?",
+     "einheit": "€",
+     "loesung": 96,
+     "erklaerung": "8 · 12 € = 96 € entgangener Lohn."
+    },
+    {
+     "id": "vwgb-004",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Güterarten zu.",
+     "loesung": [
+      [
+       "Konsumgut",
+       "Brot für den Haushalt"
+      ],
+      [
+       "Investitionsgut",
+       "Maschine in einer Fabrik"
+      ],
+      [
+       "freies Gut",
+       "Luft zum Atmen"
+      ],
+      [
+       "Dienstleistung",
+       "Haarschnitt"
+      ]
+     ],
+     "erklaerung": "Knappe Güter haben einen Preis, freie Güter nicht."
+    },
+    {
+     "id": "vwgb-005",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Gütereigenschaften zu.",
+     "loesung": [
+      [
+       "Komplementärgüter",
+       "Drucker und Druckerpatronen"
+      ],
+      [
+       "Substitutionsgüter",
+       "Butter und Margarine"
+      ],
+      [
+       "inferiores Gut",
+       "wird bei steigendem Einkommen weniger gekauft"
+      ]
+     ],
+     "erklaerung": "Komplemente ergänzen sich, Substitute ersetzen sich."
+    },
+    {
+     "id": "vwgb-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Sektoren hat der einfache Wirtschaftskreislauf?",
+     "optionen": [
+      "private Haushalte und Unternehmen",
+      "Staat und Ausland",
+      "Banken und Börse",
+      "nur Unternehmen"
+     ],
+     "loesung": "private Haushalte und Unternehmen",
+     "erklaerung": "Erweitert: Staat, Banken (Vermögensänderung), Ausland."
+    },
+    {
+     "id": "vwgb-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was fließt im einfachen Wirtschaftskreislauf von Haushalten zu Unternehmen (Güterstrom)?",
+     "optionen": [
+      "Produktionsfaktoren wie Arbeit",
+      "Konsumgüter",
+      "Löhne",
+      "Steuern"
+     ],
+     "loesung": "Produktionsfaktoren wie Arbeit",
+     "erklaerung": "Geldstrom in Gegenrichtung: Einkommen."
+    },
+    {
+     "id": "vwgb-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was fließt von Unternehmen zu Haushalten als Geldstrom?",
+     "optionen": [
+      "Einkommen (z. B. Löhne)",
+      "Konsumausgaben",
+      "Arbeitsleistung",
+      "Waren"
+     ],
+     "loesung": "Einkommen (z. B. Löhne)",
+     "erklaerung": "Haushalte geben es als Konsumausgaben zurück."
+    },
+    {
+     "id": "vwgb-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die volkswirtschaftlichen Produktionsfaktoren zu.",
+     "loesung": [
+      [
+       "Arbeit",
+       "menschliche Tätigkeit"
+      ],
+      [
+       "Boden",
+       "Flächen und Rohstoffe"
+      ],
+      [
+       "Kapital",
+       "Maschinen und Anlagen"
+      ],
+      [
+       "Wissen",
+       "Bildung und Technik"
+      ]
+     ],
+     "erklaerung": "Wissen wird oft als vierter Faktor genannt."
+    },
+    {
+     "id": "vwgb-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Arbeitsteilung?",
+     "optionen": [
+      "die Zerlegung der Produktion in Teilaufgaben, die von Spezialisten erledigt werden",
+      "gleiche Arbeit für alle",
+      "Teilzeitarbeit",
+      "Arbeit ohne Lohn"
+     ],
+     "loesung": "die Zerlegung der Produktion in Teilaufgaben, die von Spezialisten erledigt werden",
+     "erklaerung": "Steigert Produktivität, schafft aber Abhängigkeiten."
+    },
+    {
+     "id": "vwgb-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Mikroökonomie?",
+     "optionen": [
+      "die Lehre vom Verhalten einzelner Haushalte und Unternehmen auf Märkten",
+      "die Lehre von der ganzen Volkswirtschaft",
+      "die Lehre vom Geld allein",
+      "die Lehre von kleinen Ländern"
+     ],
+     "loesung": "die Lehre vom Verhalten einzelner Haushalte und Unternehmen auf Märkten",
+     "erklaerung": "Makroökonomie betrachtet Gesamtgrößen wie BIP und Inflation."
+    },
+    {
+     "id": "vwgb-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Makroökonomie?",
+     "optionen": [
+      "die Betrachtung gesamtwirtschaftlicher Größen wie BIP, Inflation und Arbeitslosigkeit",
+      "das Verhalten einzelner Käufer",
+      "die Kostenrechnung eines Betriebs",
+      "die Buchführung"
+     ],
+     "loesung": "die Betrachtung gesamtwirtschaftlicher Größen wie BIP, Inflation und Arbeitslosigkeit",
+     "erklaerung": "Mikro: einzelne Märkte."
+    },
+    {
+     "id": "vwgb-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Homo oeconomicus?",
+     "optionen": [
+      "ein Modellmensch, der rational und eigennützig seinen Nutzen maximiert",
+      "ein Wirtschaftsminister",
+      "ein Unternehmen",
+      "ein realer Durchschnittsmensch"
+     ],
+     "loesung": "ein Modellmensch, der rational und eigennützig seinen Nutzen maximiert",
+     "erklaerung": "Die Verhaltensökonomie zeigt Abweichungen davon."
+    },
+    {
+     "id": "vwgb-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die soziale Marktwirtschaft?",
+     "optionen": [
+      "eine Marktwirtschaft mit staatlichem Rahmen für Wettbewerb und sozialen Ausgleich",
+      "eine Planwirtschaft",
+      "eine Wirtschaft ohne Staat",
+      "eine Wirtschaft ohne Geld"
+     ],
+     "loesung": "eine Marktwirtschaft mit staatlichem Rahmen für Wettbewerb und sozialen Ausgleich",
+     "erklaerung": "In der Bundesrepublik u. a. mit Ludwig Erhard verbunden."
+    },
+    {
+     "id": "vwgb-015",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Wirtschaftsordnungen zu.",
+     "loesung": [
+      [
+       "freie Marktwirtschaft",
+       "Preise bilden sich frei auf Märkten"
+      ],
+      [
+       "Zentralverwaltungswirtschaft",
+       "der Staat plant Produktion und Preise"
+      ],
+      [
+       "soziale Marktwirtschaft",
+       "Markt plus sozialer und rechtlicher Rahmen"
+      ]
+     ],
+     "erklaerung": "Reale Ordnungen sind Mischformen."
+    },
+    {
+     "id": "vwgb-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt die Produktionsmöglichkeitenkurve?",
+     "optionen": [
+      "alle effizienten Kombinationen zweier Güter, die mit gegebenen Ressourcen hergestellt werden können",
+      "die Nachfrage nach einem Gut",
+      "den Preis eines Gutes",
+      "die Inflation"
+     ],
+     "loesung": "alle effizienten Kombinationen zweier Güter, die mit gegebenen Ressourcen hergestellt werden können",
+     "erklaerung": "Mehr vom einen Gut bedeutet weniger vom anderen."
+    },
+    {
+     "id": "vwgb-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Freie Güter wie Luft haben auf Märkten normalerweise einen Preis.",
+     "optionen": [
+      "Sie sind nicht knapp, daher bildet sich kein Preis.",
+      "Alle Güter haben einen Preis.",
+      "Luft wird an der Börse gehandelt."
+     ],
+     "begruendung": "Sie sind nicht knapp, daher bildet sich kein Preis.",
+     "loesung": false,
+     "erklaerung": "Saubere Luft kann aber knapp werden."
+    },
+    {
+     "id": "vwgb-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Bedürfnisse im Sinne der VWL?",
+     "optionen": [
+      "Mangelempfindungen mit dem Wunsch, sie zu beseitigen",
+      "Geldbeträge",
+      "Produkte",
+      "Gesetze"
+     ],
+     "loesung": "Mangelempfindungen mit dem Wunsch, sie zu beseitigen",
+     "erklaerung": "Mit Kaufkraft werden sie zum Bedarf, am Markt zur Nachfrage."
+    },
+    {
+     "id": "vwgb-019",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne vom Gefühl zur Marktgröße.",
+     "loesung": [
+      "Bedürfnis",
+      "Bedarf (mit Kaufkraft)",
+      "Nachfrage am Markt"
+     ],
+     "erklaerung": "Nicht jedes Bedürfnis wird zur Nachfrage."
+    },
+    {
+     "id": "vwgb-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ökonomische Effizienz (Pareto-Effizienz)?",
+     "optionen": [
+      "Niemand kann besser gestellt werden, ohne dass ein anderer schlechter gestellt wird.",
+      "Alle haben gleich viel.",
+      "Der Staat bestimmt alles.",
+      "Die Preise sind null."
+     ],
+     "loesung": "Niemand kann besser gestellt werden, ohne dass ein anderer schlechter gestellt wird.",
+     "erklaerung": "Effizienz sagt nichts über Gerechtigkeit aus."
+    }
+   ]
+  },
+  {
+   "id": "vwl-angebot-nachfrage",
+   "titel": "Nachfrage und Angebot",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "vwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwan-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie verläuft eine normale Nachfragekurve?",
+     "optionen": [
+      "fallend: je höher der Preis, desto geringer die Nachfrage",
+      "steigend",
+      "waagerecht",
+      "senkrecht"
+     ],
+     "loesung": "fallend: je höher der Preis, desto geringer die Nachfrage",
+     "erklaerung": "Gesetz der Nachfrage."
+    },
+    {
+     "id": "vwan-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie verläuft eine normale Angebotskurve?",
+     "optionen": [
+      "steigend: je höher der Preis, desto größer das Angebot",
+      "fallend",
+      "waagerecht",
+      "kreisförmig"
+     ],
+     "loesung": "steigend: je höher der Preis, desto größer das Angebot",
+     "erklaerung": "Höhere Preise lohnen mehr Produktion."
+    },
+    {
+     "id": "vwan-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Das Einkommen der Haushalte steigt (normales Gut).",
+     "optionen": [
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Nachfragekurve verschiebt sich nach links",
+      "Angebotskurve verschiebt sich nach rechts",
+      "Angebotskurve verschiebt sich nach links"
+     ],
+     "loesung": "Nachfragekurve verschiebt sich nach rechts",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Der Preis eines Substitutionsguts steigt.",
+     "optionen": [
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Nachfragekurve verschiebt sich nach links",
+      "Angebotskurve verschiebt sich nach rechts",
+      "Angebotskurve verschiebt sich nach links"
+     ],
+     "loesung": "Nachfragekurve verschiebt sich nach rechts",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Der Preis eines Komplementärguts steigt.",
+     "optionen": [
+      "Nachfragekurve verschiebt sich nach links",
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Angebotskurve verschiebt sich nach rechts",
+      "Angebotskurve verschiebt sich nach links"
+     ],
+     "loesung": "Nachfragekurve verschiebt sich nach links",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Das Produkt kommt aus der Mode.",
+     "optionen": [
+      "Nachfragekurve verschiebt sich nach links",
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Angebotskurve verschiebt sich nach rechts",
+      "Angebotskurve verschiebt sich nach links"
+     ],
+     "loesung": "Nachfragekurve verschiebt sich nach links",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Die Rohstoffkosten der Hersteller steigen.",
+     "optionen": [
+      "Angebotskurve verschiebt sich nach links",
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Nachfragekurve verschiebt sich nach links",
+      "Angebotskurve verschiebt sich nach rechts"
+     ],
+     "loesung": "Angebotskurve verschiebt sich nach links",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Eine neue Technik senkt die Produktionskosten.",
+     "optionen": [
+      "Angebotskurve verschiebt sich nach rechts",
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Nachfragekurve verschiebt sich nach links",
+      "Angebotskurve verschiebt sich nach links"
+     ],
+     "loesung": "Angebotskurve verschiebt sich nach rechts",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert? Der Preis des Gutes selbst sinkt.",
+     "optionen": [
+      "Bewegung entlang der Nachfragekurve",
+      "Nachfragekurve verschiebt sich nach rechts",
+      "Nachfragekurve verschiebt sich nach links",
+      "Angebotskurve verschiebt sich nach rechts"
+     ],
+     "loesung": "Bewegung entlang der Nachfragekurve",
+     "erklaerung": "Ändert sich der eigene Preis, bewegt man sich auf der Kurve; ändern sich andere Faktoren, verschiebt sich die Kurve.",
+     "tags": [
+      "verschiebung"
+     ]
+    },
+    {
+     "id": "vwan-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Die Nachfrage lautet x = 100 − 2·p. Welche Menge wird bei p = 20 nachgefragt?",
+     "loesung": 60,
+     "erklaerung": "x = 100 − 2 · 20 = 60.",
+     "tags": [
+      "nachfragefkt"
+     ]
+    },
+    {
+     "id": "vwan-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Die Nachfrage lautet x = 500 − 10·p. Welche Menge wird bei p = 30 nachgefragt?",
+     "loesung": 200,
+     "erklaerung": "x = 500 − 10 · 30 = 200.",
+     "tags": [
+      "nachfragefkt"
+     ]
+    },
+    {
+     "id": "vwan-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Die Nachfrage lautet x = 80 − 4·p. Welche Menge wird bei p = 5 nachgefragt?",
+     "loesung": 60,
+     "erklaerung": "x = 80 − 4 · 5 = 60.",
+     "tags": [
+      "nachfragefkt"
+     ]
+    },
+    {
+     "id": "vwan-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Nachfrage lautet x = 120 − 4·p. Ab welchem Preis wird nichts mehr nachgefragt (Prohibitivpreis)?",
+     "loesung": 30,
+     "erklaerung": "0 = 120 − 4p ⇒ p = 30."
+    },
+    {
+     "id": "vwan-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Angebot lautet x = −20 + 5·p. Ab welchem Preis wird überhaupt angeboten?",
+     "loesung": 4,
+     "erklaerung": "0 = −20 + 5p ⇒ p = 4."
+    },
+    {
+     "id": "vwan-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Zahlungsbereitschaft?",
+     "optionen": [
+      "der höchste Preis, den ein Käufer für ein Gut zu zahlen bereit ist",
+      "der Marktpreis",
+      "der niedrigste Preis",
+      "das Einkommen"
+     ],
+     "loesung": "der höchste Preis, den ein Käufer für ein Gut zu zahlen bereit ist",
+     "erklaerung": "Grundlage der Nachfragekurve."
+    },
+    {
+     "id": "vwan-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Giffen-Gut?",
+     "optionen": [
+      "ein seltenes Gut, dessen Nachfrage bei steigendem Preis steigt",
+      "ein Luxusgut",
+      "ein freies Gut",
+      "ein Komplementärgut"
+     ],
+     "loesung": "ein seltenes Gut, dessen Nachfrage bei steigendem Preis steigt",
+     "erklaerung": "Ausnahme vom Gesetz der Nachfrage, empirisch sehr selten."
+    },
+    {
+     "id": "vwan-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Snob-Effekt?",
+     "optionen": [
+      "Ein Gut wird weniger begehrt, wenn es viele andere besitzen.",
+      "Ein Gut wird mehr begehrt, weil andere es haben.",
+      "Der Preis steigt durch Steuern.",
+      "Die Angebotskurve fällt."
+     ],
+     "loesung": "Ein Gut wird weniger begehrt, wenn es viele andere besitzen.",
+     "erklaerung": "Gegenstück: Mitläufereffekt (Bandwagon)."
+    },
+    {
+     "id": "vwan-018",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wenn der Preis eines Gutes steigt, verschiebt sich seine Nachfragekurve nach links.",
+     "optionen": [
+      "Es ist eine Bewegung entlang der Kurve, keine Verschiebung.",
+      "Die Kurve verschiebt sich immer.",
+      "Preise beeinflussen die Nachfrage nicht."
+     ],
+     "begruendung": "Es ist eine Bewegung entlang der Kurve, keine Verschiebung.",
+     "loesung": false,
+     "erklaerung": "Häufiger Klausurfehler."
+    },
+    {
+     "id": "vwan-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Drei Haushalte fragen bei p = 5 jeweils 4, 6 und 10 Stück nach. Wie groß ist die Marktnachfrage bei p = 5?",
+     "loesung": 20,
+     "erklaerung": "Die Marktnachfrage ist die Summe der Einzelnachfragen: 4 + 6 + 10 = 20."
+    },
+    {
+     "id": "vwan-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt sich eine erwartete Preiserhöhung in der Zukunft auf die heutige Nachfrage aus?",
+     "optionen": [
+      "Sie steigt heute tendenziell (Vorzieheffekt).",
+      "Sie sinkt immer.",
+      "Sie bleibt immer gleich.",
+      "Sie verschwindet."
+     ],
+     "loesung": "Sie steigt heute tendenziell (Vorzieheffekt).",
+     "erklaerung": "Erwartungen verschieben die Nachfragekurve."
+    }
+   ]
+  },
+  {
+   "id": "vwl-gleichgewicht",
+   "titel": "Marktgleichgewicht und Staatseingriffe",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "vwl-angebot-nachfrage"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwgg-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Berechne den Gleichgewichtspreis.",
+     "toleranz": 0.01,
+     "loesung": 18,
+     "erklaerung": "100 − 2p = 10 + 3p ⇒ p = 18.",
+     "tags": [
+      "gg-preis"
+     ]
+    },
+    {
+     "id": "vwgg-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Berechne die Gleichgewichtsmenge.",
+     "toleranz": 0.01,
+     "loesung": 64,
+     "erklaerung": "p* = 18 einsetzen: x = 100 − 2 · 18 = 64.",
+     "tags": [
+      "gg-menge"
+     ]
+    },
+    {
+     "id": "vwgg-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 200 − 5·p, Angebot x = 20 + 4·p. Berechne den Gleichgewichtspreis.",
+     "toleranz": 0.01,
+     "loesung": 20,
+     "erklaerung": "200 − 5p = 20 + 4p ⇒ p = 20.",
+     "tags": [
+      "gg-preis"
+     ]
+    },
+    {
+     "id": "vwgg-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 200 − 5·p, Angebot x = 20 + 4·p. Berechne die Gleichgewichtsmenge.",
+     "toleranz": 0.01,
+     "loesung": 100,
+     "erklaerung": "p* = 20 einsetzen: x = 200 − 5 · 20 = 100.",
+     "tags": [
+      "gg-menge"
+     ]
+    },
+    {
+     "id": "vwgg-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 90 − 3·p, Angebot x = -10 + 2·p. Berechne den Gleichgewichtspreis.",
+     "toleranz": 0.01,
+     "loesung": 20,
+     "erklaerung": "90 − 3p = -10 + 2p ⇒ p = 20.",
+     "tags": [
+      "gg-preis"
+     ]
+    },
+    {
+     "id": "vwgg-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 90 − 3·p, Angebot x = -10 + 2·p. Berechne die Gleichgewichtsmenge.",
+     "toleranz": 0.01,
+     "loesung": 30,
+     "erklaerung": "p* = 20 einsetzen: x = 90 − 3 · 20 = 30.",
+     "tags": [
+      "gg-menge"
+     ]
+    },
+    {
+     "id": "vwgg-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 150 − 4·p, Angebot x = 30 + 2·p. Berechne den Gleichgewichtspreis.",
+     "toleranz": 0.01,
+     "loesung": 20,
+     "erklaerung": "150 − 4p = 30 + 2p ⇒ p = 20.",
+     "tags": [
+      "gg-preis"
+     ]
+    },
+    {
+     "id": "vwgg-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 150 − 4·p, Angebot x = 30 + 2·p. Berechne die Gleichgewichtsmenge.",
+     "toleranz": 0.01,
+     "loesung": 70,
+     "erklaerung": "p* = 20 einsetzen: x = 150 − 4 · 20 = 70.",
+     "tags": [
+      "gg-menge"
+     ]
+    },
+    {
+     "id": "vwgg-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Der Staat setzt einen Höchstpreis von 12. Wie groß ist der Nachfrageüberhang?",
+     "loesung": 30,
+     "erklaerung": "Nachfrage 76, Angebot 46 ⇒ Überhang 30."
+    },
+    {
+     "id": "vwgg-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Der Staat setzt einen Mindestpreis von 25. Wie groß ist der Angebotsüberhang?",
+     "loesung": 35,
+     "erklaerung": "Angebot 85, Nachfrage 50 ⇒ Überhang 35."
+    },
+    {
+     "id": "vwgg-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert bei einem Preis über dem Gleichgewichtspreis?",
+     "optionen": [
+      "Es entsteht ein Angebotsüberhang, der Preis sinkt tendenziell.",
+      "Es entsteht ein Nachfrageüberhang.",
+      "Nichts.",
+      "Der Preis steigt weiter."
+     ],
+     "loesung": "Es entsteht ein Angebotsüberhang, der Preis sinkt tendenziell.",
+     "erklaerung": "Der Markt räumt sich durch Preisanpassung."
+    },
+    {
+     "id": "vwgg-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu führt ein wirksamer Höchstpreis (unter dem Gleichgewicht)?",
+     "optionen": [
+      "zu einem Nachfrageüberhang (Knappheit, Schlangen, Schwarzmarkt)",
+      "zu einem Angebotsüberhang",
+      "zu höheren Preisen",
+      "zu keinem Effekt"
+     ],
+     "loesung": "zu einem Nachfrageüberhang (Knappheit, Schlangen, Schwarzmarkt)",
+     "erklaerung": "Beispiel: Mietpreisbremse wird so diskutiert."
+    },
+    {
+     "id": "vwgg-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu führt ein wirksamer Mindestpreis (über dem Gleichgewicht)?",
+     "optionen": [
+      "zu einem Angebotsüberhang",
+      "zu einem Nachfrageüberhang",
+      "zu sinkenden Preisen",
+      "zu keinem Effekt"
+     ],
+     "loesung": "zu einem Angebotsüberhang",
+     "erklaerung": "Beispiel: frühere EU-Agrarüberschüsse."
+    },
+    {
+     "id": "vwgg-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Konsumentenrente?",
+     "optionen": [
+      "die Differenz zwischen Zahlungsbereitschaft und tatsächlichem Preis, summiert über alle Käufer",
+      "der Gewinn der Unternehmen",
+      "die Rente von Konsumenten",
+      "die Mehrwertsteuer"
+     ],
+     "loesung": "die Differenz zwischen Zahlungsbereitschaft und tatsächlichem Preis, summiert über alle Käufer",
+     "erklaerung": "Produzentenrente: Preis minus Mindestpreis der Anbieter."
+    },
+    {
+     "id": "vwgg-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Jana würde bis zu 80 € für Konzertkarten zahlen, sie kostet 55 €. Wie groß ist ihre Konsumentenrente?",
+     "einheit": "€",
+     "loesung": 25,
+     "erklaerung": "80 − 55 = 25 €."
+    },
+    {
+     "id": "vwgg-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt eine Mengensteuer auf den Anbieter im Modell?",
+     "optionen": [
+      "Die Angebotskurve verschiebt sich nach oben (links); der Preis steigt, die Menge sinkt.",
+      "Die Nachfragekurve verschwindet.",
+      "Der Preis sinkt immer.",
+      "Es ändert sich nichts."
+     ],
+     "loesung": "Die Angebotskurve verschiebt sich nach oben (links); der Preis steigt, die Menge sinkt.",
+     "erklaerung": "Die Last teilen sich Käufer und Verkäufer je nach Elastizität."
+    },
+    {
+     "id": "vwgg-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Gleichgewicht stimmen angebotene und nachgefragte Menge überein.",
+     "optionen": [
+      "Der Markt wird geräumt.",
+      "Im Gleichgewicht gibt es immer Überhänge.",
+      "Gleichgewicht heißt Preis 0."
+     ],
+     "begruendung": "Der Markt wird geräumt.",
+     "loesung": true,
+     "erklaerung": "Gleichgewichtspreis und -menge."
+    },
+    {
+     "id": "vwgg-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Wohlfahrtsverlust (Deadweight Loss)?",
+     "optionen": [
+      "der Verlust an Konsumenten- und Produzentenrente, wenn die Menge vom Gleichgewicht abweicht",
+      "der Gewinn des Staates",
+      "die Inflation",
+      "die Arbeitslosigkeit"
+     ],
+     "loesung": "der Verlust an Konsumenten- und Produzentenrente, wenn die Menge vom Gleichgewicht abweicht",
+     "erklaerung": "Entsteht z. B. durch Steuern oder Höchstpreise."
+    },
+    {
+     "id": "vwgg-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert mit Gleichgewichtspreis und -menge, wenn die Nachfrage steigt (Kurve nach rechts)?",
+     "optionen": [
+      "Preis und Menge steigen.",
+      "Preis und Menge sinken.",
+      "Der Preis sinkt, die Menge steigt.",
+      "Nichts ändert sich."
+     ],
+     "loesung": "Preis und Menge steigen.",
+     "erklaerung": "Bei unveränderter Angebotskurve."
+    },
+    {
+     "id": "vwgg-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert mit Gleichgewichtspreis und -menge, wenn das Angebot steigt (Kurve nach rechts)?",
+     "optionen": [
+      "Der Preis sinkt, die Menge steigt.",
+      "Preis und Menge steigen.",
+      "Preis und Menge sinken.",
+      "Der Preis steigt, die Menge sinkt."
+     ],
+     "loesung": "Der Preis sinkt, die Menge steigt.",
+     "erklaerung": "Bei unveränderter Nachfragekurve."
+    }
+   ]
+  },
+  {
+   "id": "vwl-elastizitaet",
+   "titel": "Preiselastizität",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "vwl-angebot-nachfrage"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwel-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Preis ändert sich um 10 %, die nachgefragte Menge um −20 %. Berechne die Preiselastizität der Nachfrage.",
+     "toleranz": 0.01,
+     "loesung": -2,
+     "erklaerung": "ε = %ΔMenge : %ΔPreis = −20 : 10 = −2.",
+     "tags": [
+      "elastizitaet"
+     ]
+    },
+    {
+     "id": "vwel-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Preis ändert sich um 5 %, die nachgefragte Menge um −2 %. Berechne die Preiselastizität der Nachfrage.",
+     "toleranz": 0.01,
+     "loesung": -0.4,
+     "erklaerung": "ε = %ΔMenge : %ΔPreis = −2 : 5 = −0,4.",
+     "tags": [
+      "elastizitaet"
+     ]
+    },
+    {
+     "id": "vwel-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Preis ändert sich um 20 %, die nachgefragte Menge um −20 %. Berechne die Preiselastizität der Nachfrage.",
+     "toleranz": 0.01,
+     "loesung": -1,
+     "erklaerung": "ε = %ΔMenge : %ΔPreis = −20 : 20 = −1.",
+     "tags": [
+      "elastizitaet"
+     ]
+    },
+    {
+     "id": "vwel-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Preis ändert sich um 8 %, die nachgefragte Menge um −12 %. Berechne die Preiselastizität der Nachfrage.",
+     "toleranz": 0.01,
+     "loesung": -1.5,
+     "erklaerung": "ε = %ΔMenge : %ΔPreis = −12 : 8 = −1,5.",
+     "tags": [
+      "elastizitaet"
+     ]
+    },
+    {
+     "id": "vwel-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Preis ändert sich um −10 %, die nachgefragte Menge um 5 %. Berechne die Preiselastizität der Nachfrage.",
+     "toleranz": 0.01,
+     "loesung": -0.5,
+     "erklaerung": "ε = %ΔMenge : %ΔPreis = 5 : −10 = −0,5.",
+     "tags": [
+      "elastizitaet"
+     ]
+    },
+    {
+     "id": "vwel-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Preis steigt von 10 € auf 11 €, Menge ändert sich von 200 auf 180. Berechne die Preiselastizität (einfache Prozentrechnung, zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": -1,
+     "erklaerung": "%ΔMenge = −10 %, %ΔPreis = 10 % ⇒ ε ≈ −1.",
+     "tags": [
+      "elastizitaet2"
+     ]
+    },
+    {
+     "id": "vwel-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Preis steigt von 4 € auf 5 €, Menge ändert sich von 100 auf 90. Berechne die Preiselastizität (einfache Prozentrechnung, zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": -0.4,
+     "erklaerung": "%ΔMenge = −10 %, %ΔPreis = 25 % ⇒ ε ≈ −0,4.",
+     "tags": [
+      "elastizitaet2"
+     ]
+    },
+    {
+     "id": "vwel-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Preis steigt von 20 € auf 18 €, Menge ändert sich von 50 auf 60. Berechne die Preiselastizität (einfache Prozentrechnung, zwei Nachkommastellen).",
+     "toleranz": 0.01,
+     "loesung": -2,
+     "erklaerung": "%ΔMenge = 20 %, %ΔPreis = −10 % ⇒ ε ≈ −2.",
+     "tags": [
+      "elastizitaet2"
+     ]
+    },
+    {
+     "id": "vwel-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet |ε| > 1?",
+     "optionen": [
+      "Die Nachfrage ist elastisch: die Menge reagiert stärker als der Preis.",
+      "Die Nachfrage ist unelastisch.",
+      "Die Nachfrage reagiert gar nicht.",
+      "Der Preis ist negativ."
+     ],
+     "loesung": "Die Nachfrage ist elastisch: die Menge reagiert stärker als der Preis.",
+     "erklaerung": "|ε| < 1: unelastisch."
+    },
+    {
+     "id": "vwel-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Gut hat typischerweise eine unelastische Nachfrage?",
+     "optionen": [
+      "lebenswichtige Medikamente",
+      "eine bestimmte Eissorte",
+      "Kinokarten",
+      "Urlaubsreisen"
+     ],
+     "loesung": "lebenswichtige Medikamente",
+     "erklaerung": "Es gibt kaum Ersatz."
+    },
+    {
+     "id": "vwel-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie verändert sich der Umsatz bei elastischer Nachfrage, wenn der Preis steigt?",
+     "optionen": [
+      "Er sinkt, weil die Menge stärker zurückgeht.",
+      "Er steigt.",
+      "Er bleibt immer gleich.",
+      "Er verdoppelt sich."
+     ],
+     "loesung": "Er sinkt, weil die Menge stärker zurückgeht.",
+     "erklaerung": "Bei unelastischer Nachfrage steigt der Umsatz."
+    },
+    {
+     "id": "vwel-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was misst die Kreuzpreiselastizität?",
+     "optionen": [
+      "wie die Nachfrage nach Gut A auf eine Preisänderung bei Gut B reagiert",
+      "wie das Angebot auf Steuern reagiert",
+      "die Elastizität eines Kreuzes",
+      "die Einkommensänderung"
+     ],
+     "loesung": "wie die Nachfrage nach Gut A auf eine Preisänderung bei Gut B reagiert",
+     "erklaerung": "Positiv: Substitute. Negativ: Komplemente."
+    },
+    {
+     "id": "vwel-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was misst die Einkommenselastizität?",
+     "optionen": [
+      "wie die Nachfrage auf Einkommensänderungen reagiert",
+      "wie Preise auf Löhne reagieren",
+      "die Steuerlast",
+      "die Inflation"
+     ],
+     "loesung": "wie die Nachfrage auf Einkommensänderungen reagiert",
+     "erklaerung": "Negativ bei inferioren Gütern, über 1 bei Luxusgütern."
+    },
+    {
+     "id": "vwel-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Einkommen steigt um 10 %, die Nachfrage nach Restaurantbesuchen um 15 %. Wie hoch ist die Einkommenselastizität?",
+     "toleranz": 0.01,
+     "loesung": 1.5,
+     "erklaerung": "15 : 10 = 1,5 (Luxusgut im ökonomischen Sinn)."
+    },
+    {
+     "id": "vwel-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wovon hängt die Preiselastizität der Nachfrage unter anderem ab?",
+     "optionen": [
+      "von der Verfügbarkeit von Ersatzgütern",
+      "von der Farbe des Produkts",
+      "vom Namen des Herstellers allein",
+      "von der Mehrwertsteuernummer"
+     ],
+     "loesung": "von der Verfügbarkeit von Ersatzgütern",
+     "erklaerung": "Auch: Anteil am Budget, Zeitraum, Dringlichkeit."
+    },
+    {
+     "id": "vwel-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei vollkommen unelastischer Nachfrage verläuft die Nachfragekurve senkrecht.",
+     "optionen": [
+      "Die Menge ändert sich bei keinem Preis.",
+      "Sie verläuft waagerecht.",
+      "Sie verläuft wie eine Angebotskurve."
+     ],
+     "begruendung": "Die Menge ändert sich bei keinem Preis.",
+     "loesung": true,
+     "erklaerung": "Vollkommen elastisch: waagerecht."
+    },
+    {
+     "id": "vwel-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum besteuert der Staat gern Güter mit unelastischer Nachfrage (z. B. Tabak)?",
+     "optionen": [
+      "Die Menge geht kaum zurück, daher bleiben die Steuereinnahmen hoch.",
+      "Weil sie billig sind.",
+      "Weil niemand sie kauft.",
+      "Weil die Elastizität 0 immer gut ist."
+     ],
+     "loesung": "Die Menge geht kaum zurück, daher bleiben die Steuereinnahmen hoch.",
+     "erklaerung": "Lenkungs- und Einnahmeziel können sich widersprechen."
+    },
+    {
+     "id": "vwel-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Vorzeichen hat die Preiselastizität der Nachfrage normalerweise?",
+     "optionen": [
+      "negativ",
+      "positiv",
+      "immer null",
+      "immer eins"
+     ],
+     "loesung": "negativ",
+     "erklaerung": "Preis hoch, Menge runter."
+    },
+    {
+     "id": "vwel-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Preiselastizität beträgt −0,5. Der Preis steigt um 10 %. Um wie viel Prozent ändert sich die Menge?",
+     "einheit": "%",
+     "loesung": -5,
+     "erklaerung": "−0,5 · 10 % = −5 %."
+    },
+    {
+     "id": "vwel-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Preiselastizität beträgt −2. Der Preis sinkt um 5 %. Um wie viel Prozent ändert sich die Menge?",
+     "einheit": "%",
+     "loesung": 10,
+     "erklaerung": "−2 · (−5 %) = +10 %."
+    }
+   ]
+  },
+  {
+   "id": "vwl-marktformen",
+   "titel": "Marktformen und Wettbewerb",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "vwl-gleichgewicht"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwmf-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Marktformen zu.",
+     "loesung": [
+      [
+       "Polypol",
+       "viele Anbieter, viele Nachfrager"
+      ],
+      [
+       "Oligopol",
+       "wenige Anbieter, viele Nachfrager"
+      ],
+      [
+       "Monopol",
+       "ein Anbieter, viele Nachfrager"
+      ],
+      [
+       "Monopson",
+       "viele Anbieter, ein Nachfrager"
+      ]
+     ],
+     "erklaerung": "Marktformenschema nach Zahl der Marktteilnehmer."
+    },
+    {
+     "id": "vwmf-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Marktform passt am ehesten: Mineralölkonzerne an Tankstellen?",
+     "optionen": [
+      "Oligopol",
+      "Polypol",
+      "Monopol",
+      "Monopson"
+     ],
+     "loesung": "Oligopol",
+     "erklaerung": "Entscheidend ist die Zahl der Anbieter und Nachfrager.",
+     "tags": [
+      "marktform"
+     ]
+    },
+    {
+     "id": "vwmf-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Marktform passt am ehesten: Gemüsestände auf einem großen Wochenmarkt?",
+     "optionen": [
+      "Polypol",
+      "Oligopol",
+      "Monopol",
+      "Monopson"
+     ],
+     "loesung": "Polypol",
+     "erklaerung": "Entscheidend ist die Zahl der Anbieter und Nachfrager.",
+     "tags": [
+      "marktform"
+     ]
+    },
+    {
+     "id": "vwmf-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Marktform passt am ehesten: ein einziger Wasserversorger in einer Stadt?",
+     "optionen": [
+      "Monopol",
+      "Polypol",
+      "Oligopol",
+      "Monopson"
+     ],
+     "loesung": "Monopol",
+     "erklaerung": "Entscheidend ist die Zahl der Anbieter und Nachfrager.",
+     "tags": [
+      "marktform"
+     ]
+    },
+    {
+     "id": "vwmf-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Merkmale eines vollkommenen Marktes?",
+     "optionen": [
+      "homogene Güter, vollständige Information, keine Präferenzen, schnelle Reaktion",
+      "ein Anbieter",
+      "unterschiedliche Preise für gleiche Güter",
+      "geheime Preise"
+     ],
+     "loesung": "homogene Güter, vollständige Information, keine Präferenzen, schnelle Reaktion",
+     "erklaerung": "Ein Modell, real kaum erfüllt; Börsen kommen ihm nahe."
+    },
+    {
+     "id": "vwmf-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Kartell?",
+     "optionen": [
+      "eine Absprache zwischen Unternehmen, um den Wettbewerb zu beschränken",
+      "eine Fusion",
+      "ein Staatsbetrieb",
+      "eine Gewerkschaft"
+     ],
+     "loesung": "eine Absprache zwischen Unternehmen, um den Wettbewerb zu beschränken",
+     "erklaerung": "In Deutschland grundsätzlich verboten (GWB)."
+    },
+    {
+     "id": "vwmf-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Behörde überwacht in Deutschland den Wettbewerb?",
+     "optionen": [
+      "das Bundeskartellamt",
+      "die Bundesagentur für Arbeit",
+      "das Statistische Bundesamt",
+      "die Bundesnetzagentur allein"
+     ],
+     "loesung": "das Bundeskartellamt",
+     "erklaerung": "Sitz in Bonn."
+    },
+    {
+     "id": "vwmf-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum setzt ein Monopolist im Modell einen höheren Preis als bei vollkommenem Wettbewerb?",
+     "optionen": [
+      "Er maximiert seinen Gewinn, indem er die Menge verknappt (Grenzerlös = Grenzkosten).",
+      "Weil er muss.",
+      "Weil der Staat es verlangt.",
+      "Weil er keine Kosten hat."
+     ],
+     "loesung": "Er maximiert seinen Gewinn, indem er die Menge verknappt (Grenzerlös = Grenzkosten).",
+     "erklaerung": "Folge: Wohlfahrtsverlust."
+    },
+    {
+     "id": "vwmf-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein natürliches Monopol?",
+     "optionen": [
+      "ein Markt, in dem ein einziger Anbieter am günstigsten produziert, z. B. Stromnetze",
+      "ein Markt für Naturprodukte",
+      "ein verbotenes Kartell",
+      "ein Polypol"
+     ],
+     "loesung": "ein Markt, in dem ein einziger Anbieter am günstigsten produziert, z. B. Stromnetze",
+     "erklaerung": "Hohe Fixkosten, sinkende Durchschnittskosten."
+    },
+    {
+     "id": "vwmf-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Fusion?",
+     "optionen": [
+      "der Zusammenschluss von Unternehmen",
+      "die Aufspaltung eines Unternehmens",
+      "eine Preisabsprache ohne Zusammenschluss",
+      "eine Insolvenz"
+     ],
+     "loesung": "der Zusammenschluss von Unternehmen",
+     "erklaerung": "Große Fusionen prüft das Kartellamt."
+    },
+    {
+     "id": "vwmf-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Preisführer im Oligopol?",
+     "optionen": [
+      "ein Anbieter, dessen Preisänderungen die anderen folgen",
+      "der billigste Anbieter immer",
+      "eine Behörde",
+      "ein Kunde"
+     ],
+     "loesung": "ein Anbieter, dessen Preisänderungen die anderen folgen",
+     "erklaerung": "Stillschweigende Abstimmung ist schwer nachzuweisen."
+    },
+    {
+     "id": "vwmf-012",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Polypol kann ein einzelner Anbieter den Marktpreis stark beeinflussen.",
+     "optionen": [
+      "Jeder Anbieter ist zu klein, er ist Preisnehmer.",
+      "Im Polypol gibt es nur einen Anbieter.",
+      "Preise sind im Polypol staatlich festgelegt."
+     ],
+     "begruendung": "Jeder Anbieter ist zu klein, er ist Preisnehmer.",
+     "loesung": false,
+     "erklaerung": "Im Monopol ist der Anbieter Preissetzer."
+    },
+    {
+     "id": "vwmf-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat Wettbewerb?",
+     "optionen": [
+      "Er sorgt für niedrige Preise, Innovation und effiziente Verteilung von Ressourcen.",
+      "Er erhöht immer die Preise.",
+      "Er verhindert neue Produkte.",
+      "Er schafft Monopole."
+     ],
+     "loesung": "Er sorgt für niedrige Preise, Innovation und effiziente Verteilung von Ressourcen.",
+     "erklaerung": "Darum schützt der Staat den Wettbewerb."
+    },
+    {
+     "id": "vwmf-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Markt?",
+     "optionen": [
+      "der Ort des Zusammentreffens von Angebot und Nachfrage",
+      "nur ein Wochenmarkt",
+      "ein Geschäft",
+      "eine Fabrik"
+     ],
+     "loesung": "der Ort des Zusammentreffens von Angebot und Nachfrage",
+     "erklaerung": "Auch virtuell, z. B. Online-Märkte."
+    },
+    {
+     "id": "vwmf-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Markteintrittsbarrieren?",
+     "optionen": [
+      "Hindernisse für neue Anbieter, z. B. hohe Investitionen, Patente, Lizenzen",
+      "niedrige Preise",
+      "viele Kunden",
+      "offene Grenzen"
+     ],
+     "loesung": "Hindernisse für neue Anbieter, z. B. hohe Investitionen, Patente, Lizenzen",
+     "erklaerung": "Sie schützen bestehende Anbieter."
+    },
+    {
+     "id": "vwmf-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist monopolistische Konkurrenz?",
+     "optionen": [
+      "viele Anbieter mit leicht unterschiedlichen Produkten, die einen kleinen Preisspielraum haben",
+      "ein Anbieter ohne Konkurrenz",
+      "ein staatliches Monopol",
+      "ein Kartell"
+     ],
+     "loesung": "viele Anbieter mit leicht unterschiedlichen Produkten, die einen kleinen Preisspielraum haben",
+     "erklaerung": "Beispiel: Restaurants, Friseure."
+    },
+    {
+     "id": "vwmf-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „homogene Güter“?",
+     "optionen": [
+      "gleichartige Güter, die aus Käufersicht austauschbar sind",
+      "Güter aus dem gleichen Land",
+      "Luxusgüter",
+      "Güter mit Marke"
+     ],
+     "loesung": "gleichartige Güter, die aus Käufersicht austauschbar sind",
+     "erklaerung": "Beispiel: Strom, Weizen einer Sorte."
+    },
+    {
+     "id": "vwmf-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Angebotsmonopol mit staatlicher Grundlage?",
+     "optionen": [
+      "ein durch Gesetz geschütztes Monopol, z. B. früher das Postmonopol",
+      "ein Kartell",
+      "ein Polypol",
+      "eine Börse"
+     ],
+     "loesung": "ein durch Gesetz geschütztes Monopol, z. B. früher das Postmonopol",
+     "erklaerung": "Heute vielfach liberalisiert."
+    },
+    {
+     "id": "vwmf-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Patent im Wettbewerb?",
+     "optionen": [
+      "ein zeitlich begrenztes Schutzrecht für eine Erfindung, das ein vorübergehendes Monopol schafft",
+      "ein Kartellvertrag",
+      "eine Steuer",
+      "eine Werbung"
+     ],
+     "loesung": "ein zeitlich begrenztes Schutzrecht für eine Erfindung, das ein vorübergehendes Monopol schafft",
+     "erklaerung": "Es soll Anreize für Innovation schaffen."
+    },
+    {
+     "id": "vwmf-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Preisabsprachen zwischen Konkurrenten sind in Deutschland grundsätzlich verboten.",
+     "optionen": [
+      "Sie schränken den Wettbewerb ein und werden vom Kartellamt mit Bußgeldern belegt.",
+      "Sie sind immer erlaubt.",
+      "Sie sind nur im Ausland verboten."
+     ],
+     "begruendung": "Sie schränken den Wettbewerb ein und werden vom Kartellamt mit Bußgeldern belegt.",
+     "loesung": true,
+     "erklaerung": "Gesetz gegen Wettbewerbsbeschränkungen (GWB)."
+    }
+   ]
+  },
+  {
+   "id": "vwl-geld",
+   "titel": "Geld, Inflation, Geldpolitik",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "vwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwge-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Geldfunktionen zu.",
+     "loesung": [
+      [
+       "Tauschmittel",
+       "man bezahlt damit Waren"
+      ],
+      [
+       "Wertaufbewahrungsmittel",
+       "man kann damit sparen"
+      ],
+      [
+       "Recheneinheit",
+       "Preise werden in Euro angegeben"
+      ]
+     ],
+     "erklaerung": "Die drei klassischen Geldfunktionen."
+    },
+    {
+     "id": "vwge-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Verbraucherpreisindex steigt von 110 auf 112,2. Wie hoch ist die Inflationsrate?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 2,
+     "erklaerung": "(112,2 − 110) : 110 · 100 = 2 %.",
+     "tags": [
+      "inflation"
+     ]
+    },
+    {
+     "id": "vwge-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Verbraucherpreisindex steigt von 105 auf 108,15. Wie hoch ist die Inflationsrate?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 3,
+     "erklaerung": "(108,15 − 105) : 105 · 100 = 3 %.",
+     "tags": [
+      "inflation"
+     ]
+    },
+    {
+     "id": "vwge-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Verbraucherpreisindex steigt von 120 auf 121,8. Wie hoch ist die Inflationsrate?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 1.5,
+     "erklaerung": "(121,8 − 120) : 120 · 100 = 1,5 %.",
+     "tags": [
+      "inflation"
+     ]
+    },
+    {
+     "id": "vwge-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nominalzins 4 %, Inflationsrate 2,5 %. Wie hoch ist der Realzins (Näherung)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 1.5,
+     "erklaerung": "Realzins ≈ Nominalzins − Inflationsrate = 1,5 %.",
+     "tags": [
+      "realzins"
+     ]
+    },
+    {
+     "id": "vwge-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nominalzins 3 %, Inflationsrate 5 %. Wie hoch ist der Realzins (Näherung)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": -2,
+     "erklaerung": "Realzins ≈ Nominalzins − Inflationsrate = −2 %.",
+     "tags": [
+      "realzins"
+     ]
+    },
+    {
+     "id": "vwge-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nominalzins 1,5 %, Inflationsrate 2 %. Wie hoch ist der Realzins (Näherung)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": -0.5,
+     "erklaerung": "Realzins ≈ Nominalzins − Inflationsrate = −0,5 %.",
+     "tags": [
+      "realzins"
+     ]
+    },
+    {
+     "id": "vwge-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Warenkorb kostet heute 500 €. Bei 2 % Inflation pro Jahr: Was kostet er in 2 Jahren (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 520.2,
+     "erklaerung": "500 · 1,02² = 520,20 €."
+    },
+    {
+     "id": "vwge-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Inflation?",
+     "optionen": [
+      "ein anhaltender Anstieg des allgemeinen Preisniveaus",
+      "ein Preisanstieg bei einem einzelnen Produkt",
+      "ein Sinken aller Preise",
+      "eine Steuererhöhung"
+     ],
+     "loesung": "ein anhaltender Anstieg des allgemeinen Preisniveaus",
+     "erklaerung": "Die Kaufkraft des Geldes sinkt."
+    },
+    {
+     "id": "vwge-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Inflationsziel verfolgt die EZB?",
+     "optionen": [
+      "2 % mittelfristig",
+      "0 %",
+      "5 % jährlich",
+      "10 %"
+     ],
+     "loesung": "2 % mittelfristig",
+     "erklaerung": "Seit 2021 symmetrisches Ziel von 2 %."
+    },
+    {
+     "id": "vwge-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Leitzins?",
+     "optionen": [
+      "der Zinssatz, zu dem sich Geschäftsbanken bei der Zentralbank Geld leihen können",
+      "der Zins für Sparbücher",
+      "der Zins für Kreditkarten",
+      "die Inflationsrate"
+     ],
+     "loesung": "der Zinssatz, zu dem sich Geschäftsbanken bei der Zentralbank Geld leihen können",
+     "erklaerung": "Bei der EZB vor allem der Hauptrefinanzierungssatz."
+    },
+    {
+     "id": "vwge-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was tut die EZB typischerweise bei hoher Inflation?",
+     "optionen": [
+      "Sie erhöht die Leitzinsen.",
+      "Sie senkt die Leitzinsen.",
+      "Sie druckt mehr Geld.",
+      "Sie senkt die Steuern."
+     ],
+     "loesung": "Sie erhöht die Leitzinsen.",
+     "erklaerung": "Kredite werden teurer, die Nachfrage sinkt."
+    },
+    {
+     "id": "vwge-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Deflation und warum gilt sie als gefährlich?",
+     "optionen": [
+      "ein anhaltend sinkendes Preisniveau; Käufe werden aufgeschoben, was die Wirtschaft schwächen kann",
+      "steigende Preise, die immer gut sind",
+      "eine Währungsreform",
+      "eine Steuer"
+     ],
+     "loesung": "ein anhaltend sinkendes Preisniveau; Käufe werden aufgeschoben, was die Wirtschaft schwächen kann",
+     "erklaerung": "Abwärtsspirale aus Preisen, Gewinnen und Löhnen."
+    },
+    {
+     "id": "vwge-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Ursachen der Inflation zu.",
+     "loesung": [
+      [
+       "Nachfragesoginflation",
+       "die Nachfrage übersteigt das Angebot"
+      ],
+      [
+       "Kostendruckinflation",
+       "steigende Energie- oder Lohnkosten"
+      ],
+      [
+       "importierte Inflation",
+       "steigende Preise für Importgüter"
+      ]
+     ],
+     "erklaerung": "Oft wirken mehrere Ursachen zusammen."
+    },
+    {
+     "id": "vwge-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Stagflation?",
+     "optionen": [
+      "Stagnation der Wirtschaft bei gleichzeitig hoher Inflation",
+      "Wachstum ohne Inflation",
+      "sinkende Preise",
+      "Vollbeschäftigung"
+     ],
+     "loesung": "Stagnation der Wirtschaft bei gleichzeitig hoher Inflation",
+     "erklaerung": "Bekannt aus den Ölkrisen der 1970er."
+    },
+    {
+     "id": "vwge-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Inflation trifft Sparer mit festverzinsten Anlagen, wenn der Zins unter der Inflationsrate liegt.",
+     "optionen": [
+      "Der Realzins ist dann negativ.",
+      "Inflation nützt Sparern immer.",
+      "Inflation hat keine Folgen."
+     ],
+     "begruendung": "Der Realzins ist dann negativ.",
+     "loesung": true,
+     "erklaerung": "Schuldner profitieren dagegen tendenziell."
+    },
+    {
+     "id": "vwge-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo hat die Europäische Zentralbank ihren Sitz?",
+     "optionen": [
+      "in Frankfurt am Main",
+      "in Brüssel",
+      "in Berlin",
+      "in Paris"
+     ],
+     "loesung": "in Frankfurt am Main",
+     "erklaerung": "Die Deutsche Bundesbank ist Teil des Eurosystems."
+    },
+    {
+     "id": "vwge-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Verbraucherpreisindex (VPI)?",
+     "optionen": [
+      "ein Maß für die Preisentwicklung eines typischen Warenkorbs privater Haushalte",
+      "die Summe aller Löhne",
+      "der Leitzins",
+      "der Aktienindex"
+     ],
+     "loesung": "ein Maß für die Preisentwicklung eines typischen Warenkorbs privater Haushalte",
+     "erklaerung": "Grundlage zur Messung der Inflation."
+    },
+    {
+     "id": "vwge-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Buchgeld (Giralgeld)?",
+     "optionen": [
+      "Guthaben auf Bankkonten, über das man per Überweisung oder Karte verfügen kann",
+      "Münzen",
+      "Geld in Büchern",
+      "Gold"
+     ],
+     "loesung": "Guthaben auf Bankkonten, über das man per Überweisung oder Karte verfügen kann",
+     "erklaerung": "Der größte Teil der Geldmenge ist Buchgeld."
+    },
+    {
+     "id": "vwge-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei 5 % Inflation: Wie viel ist ein Betrag von 100 € nach einem Jahr real noch wert (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 95.24,
+     "erklaerung": "100 : 1,05 ≈ 95,24 €."
+    }
+   ]
+  },
+  {
+   "id": "vwl-bip",
+   "titel": "Bruttoinlandsprodukt und Wachstum",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "vwl-grundbegriffe"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwbi-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das reale BIP steigt von 4.000 Mrd. € auf 4.100 Mrd. €. Wie hoch ist die Wachstumsrate (Rückgang mit Minus)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 2.5,
+     "erklaerung": "(4.100 − 4.000) : 4.000 · 100 = 2,5 %.",
+     "tags": [
+      "wachstum"
+     ]
+    },
+    {
+     "id": "vwbi-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das reale BIP steigt von 3.800 Mrd. € auf 3.762 Mrd. €. Wie hoch ist die Wachstumsrate (Rückgang mit Minus)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": -1,
+     "erklaerung": "(3.762 − 3.800) : 3.800 · 100 = −1 %.",
+     "tags": [
+      "wachstum"
+     ]
+    },
+    {
+     "id": "vwbi-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das reale BIP steigt von 2.500 Mrd. € auf 2.575 Mrd. €. Wie hoch ist die Wachstumsrate (Rückgang mit Minus)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 3,
+     "erklaerung": "(2.575 − 2.500) : 2.500 · 100 = 3 %.",
+     "tags": [
+      "wachstum"
+     ]
+    },
+    {
+     "id": "vwbi-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Konsum 2000, Investitionen 800, Staatsausgaben 900, Exporte 1500, Importe 1300 (Mrd. €). Wie hoch ist das BIP?",
+     "einheit": "Mrd. €",
+     "loesung": 3900,
+     "erklaerung": "BIP = C + I + G + (X − M) = 3900 Mrd. €.",
+     "tags": [
+      "verwendung"
+     ]
+    },
+    {
+     "id": "vwbi-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Konsum 600, Investitionen 200, Staatsausgaben 250, Exporte 300, Importe 350 (Mrd. €). Wie hoch ist das BIP?",
+     "einheit": "Mrd. €",
+     "loesung": 1000,
+     "erklaerung": "BIP = C + I + G + (X − M) = 1000 Mrd. €.",
+     "tags": [
+      "verwendung"
+     ]
+    },
+    {
+     "id": "vwbi-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Nominales BIP 4.200 Mrd. €, BIP-Deflator 105. Wie hoch ist das reale BIP (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "Mrd. €",
+     "loesung": 4000,
+     "erklaerung": "Real = Nominal : Deflator · 100 = 4.000 Mrd. €.",
+     "tags": [
+      "real"
+     ]
+    },
+    {
+     "id": "vwbi-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Nominales BIP 3.300 Mrd. €, BIP-Deflator 110. Wie hoch ist das reale BIP (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "Mrd. €",
+     "loesung": 3000,
+     "erklaerung": "Real = Nominal : Deflator · 100 = 3.000 Mrd. €.",
+     "tags": [
+      "real"
+     ]
+    },
+    {
+     "id": "vwbi-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Land hat ein BIP von 400 Mrd. € und 10 Mio. Einwohner. Wie hoch ist das BIP pro Kopf in Euro?",
+     "einheit": "€",
+     "loesung": 40000,
+     "erklaerung": "400.000.000.000 : 10.000.000 = 40.000 €."
+    },
+    {
+     "id": "vwbi-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was misst das Bruttoinlandsprodukt?",
+     "optionen": [
+      "den Wert aller im Inland in einem Zeitraum produzierten Endprodukte und Dienstleistungen",
+      "das Vermögen aller Bürger",
+      "nur die Exporte",
+      "die Staatsschulden"
+     ],
+     "loesung": "den Wert aller im Inland in einem Zeitraum produzierten Endprodukte und Dienstleistungen",
+     "erklaerung": "Vorleistungen werden nicht doppelt gezählt."
+    },
+    {
+     "id": "vwbi-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen nominalem und realem BIP?",
+     "optionen": [
+      "Das reale BIP ist um Preisänderungen bereinigt.",
+      "Das nominale BIP ist immer kleiner.",
+      "Es gibt keinen Unterschied.",
+      "Das reale BIP enthält nur Dienstleistungen."
+     ],
+     "loesung": "Das reale BIP ist um Preisänderungen bereinigt.",
+     "erklaerung": "Wachstum vergleicht man real."
+    },
+    {
+     "id": "vwbi-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen BIP und Bruttonationaleinkommen (BNE)?",
+     "optionen": [
+      "Das BNE zählt Einkommen von Inländern, auch aus dem Ausland; das BIP die Produktion im Inland.",
+      "Es gibt keinen Unterschied.",
+      "Das BNE misst nur Exporte.",
+      "Das BIP zählt nur Staatsausgaben."
+     ],
+     "loesung": "Das BNE zählt Einkommen von Inländern, auch aus dem Ausland; das BIP die Produktion im Inland.",
+     "erklaerung": "Inlands- gegen Inländerkonzept."
+    },
+    {
+     "id": "vwbi-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kritik gibt es am BIP als Wohlstandsmaß?",
+     "optionen": [
+      "Es erfasst z. B. keine Hausarbeit, keine Umweltschäden und keine Verteilung.",
+      "Es ist zu genau.",
+      "Es misst nur das Glück.",
+      "Es zählt keine Waren."
+     ],
+     "loesung": "Es erfasst z. B. keine Hausarbeit, keine Umweltschäden und keine Verteilung.",
+     "erklaerung": "Alternativen: Human Development Index, Nationaler Wohlfahrtsindex."
+    },
+    {
+     "id": "vwbi-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Seiten der BIP-Berechnung zu.",
+     "loesung": [
+      [
+       "Entstehungsrechnung",
+       "Wertschöpfung der Wirtschaftsbereiche"
+      ],
+      [
+       "Verwendungsrechnung",
+       "Konsum, Investitionen, Staat, Außenbeitrag"
+      ],
+      [
+       "Verteilungsrechnung",
+       "Arbeitnehmerentgelte und Unternehmensgewinne"
+      ]
+     ],
+     "erklaerung": "Drei Wege, ein Ergebnis."
+    },
+    {
+     "id": "vwbi-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Außenbeitrag?",
+     "optionen": [
+      "Exporte minus Importe",
+      "Importe plus Exporte",
+      "Steuern minus Ausgaben",
+      "Konsum minus Sparen"
+     ],
+     "loesung": "Exporte minus Importe",
+     "erklaerung": "Positiv: Exportüberschuss."
+    },
+    {
+     "id": "vwbi-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wer berechnet das BIP in Deutschland?",
+     "optionen": [
+      "das Statistische Bundesamt",
+      "die EZB",
+      "das Bundeskartellamt",
+      "die Bundesagentur für Arbeit"
+     ],
+     "loesung": "das Statistische Bundesamt",
+     "erklaerung": "Im Rahmen der Volkswirtschaftlichen Gesamtrechnungen."
+    },
+    {
+     "id": "vwbi-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wenn das nominale BIP steigt, wächst die Wirtschaft auf jeden Fall real.",
+     "optionen": [
+      "Der Anstieg kann allein durch Preissteigerungen entstehen.",
+      "Nominal und real sind gleich.",
+      "Das BIP steigt nie."
+     ],
+     "begruendung": "Der Anstieg kann allein durch Preissteigerungen entstehen.",
+     "loesung": false,
+     "erklaerung": "Darum: reales BIP betrachten."
+    },
+    {
+     "id": "vwbi-017",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ein Bäcker kauft Mehl für 200 € und verkauft Brot für 500 €. Wie groß ist seine Wertschöpfung?",
+     "einheit": "€",
+     "loesung": 300,
+     "erklaerung": "500 − 200 = 300 €."
+    },
+    {
+     "id": "vwbi-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum werden Vorleistungen beim BIP nicht mitgezählt?",
+     "optionen": [
+      "um Doppelzählungen zu vermeiden",
+      "weil sie illegal sind",
+      "weil sie zu klein sind",
+      "weil sie im Ausland entstehen"
+     ],
+     "loesung": "um Doppelzählungen zu vermeiden",
+     "erklaerung": "Nur Endprodukte bzw. Wertschöpfung zählen."
+    },
+    {
+     "id": "vwbi-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zählt ehrenamtliche Arbeit zum BIP?",
+     "optionen": [
+      "Nein, unbezahlte Arbeit wird nicht erfasst.",
+      "Ja, immer.",
+      "Nur am Wochenende.",
+      "Nur in Vereinen mit Umsatz über 1 Mio. €."
+     ],
+     "loesung": "Nein, unbezahlte Arbeit wird nicht erfasst.",
+     "erklaerung": "Ein Kritikpunkt am BIP."
+    },
+    {
+     "id": "vwbi-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Produktionspotenzial?",
+     "optionen": [
+      "die Produktion, die bei normaler Auslastung aller Faktoren möglich wäre",
+      "das tatsächliche BIP",
+      "die Summe aller Exporte",
+      "die Staatsschuld"
+     ],
+     "loesung": "die Produktion, die bei normaler Auslastung aller Faktoren möglich wäre",
+     "erklaerung": "Die Abweichung heißt Produktionslücke (Output Gap)."
+    }
+   ]
+  },
+  {
+   "id": "vwl-konjunktur",
+   "titel": "Konjunktur, Arbeitsmarkt, Ziele",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "vwl-bip",
+    "vwl-geld"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwko-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Konjunkturphasen beginnend mit dem Aufschwung.",
+     "loesung": [
+      "Aufschwung (Expansion)",
+      "Hochkonjunktur (Boom)",
+      "Abschwung (Rezession)",
+      "Tiefstand (Depression)"
+     ],
+     "erklaerung": "Danach beginnt ein neuer Zyklus."
+    },
+    {
+     "id": "vwko-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "2,6 Mio. Arbeitslose, 44 Mio. Erwerbstätige. Wie hoch ist die Arbeitslosenquote (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 5.58,
+     "erklaerung": "Arbeitslose : (Erwerbstätige + Arbeitslose) · 100 = 5,58 %.",
+     "tags": [
+      "alq"
+     ]
+    },
+    {
+     "id": "vwko-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "3 Mio. Arbeitslose, 42 Mio. Erwerbstätige. Wie hoch ist die Arbeitslosenquote (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 6.67,
+     "erklaerung": "Arbeitslose : (Erwerbstätige + Arbeitslose) · 100 = 6,67 %.",
+     "tags": [
+      "alq"
+     ]
+    },
+    {
+     "id": "vwko-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "1,5 Mio. Arbeitslose, 28,5 Mio. Erwerbstätige. Wie hoch ist die Arbeitslosenquote (zwei Nachkommastellen)?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 5,
+     "erklaerung": "Arbeitslose : (Erwerbstätige + Arbeitslose) · 100 = 5 %.",
+     "tags": [
+      "alq"
+     ]
+    },
+    {
+     "id": "vwko-005",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Arten der Arbeitslosigkeit zu.",
+     "loesung": [
+      [
+       "friktionelle Arbeitslosigkeit",
+       "kurze Suchzeit beim Jobwechsel"
+      ],
+      [
+       "saisonale Arbeitslosigkeit",
+       "Bauarbeiter im Winter"
+      ],
+      [
+       "konjunkturelle Arbeitslosigkeit",
+       "Entlassungen in der Rezession"
+      ],
+      [
+       "strukturelle Arbeitslosigkeit",
+       "Qualifikationen passen nicht mehr zu den Stellen"
+      ]
+     ],
+     "erklaerung": "Strukturelle Arbeitslosigkeit ist am hartnäckigsten."
+    },
+    {
+     "id": "vwko-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Arbeitslosigkeit: kurze Suchzeit beim Jobwechsel?",
+     "optionen": [
+      "friktionelle Arbeitslosigkeit",
+      "saisonale Arbeitslosigkeit",
+      "konjunkturelle Arbeitslosigkeit",
+      "strukturelle Arbeitslosigkeit"
+     ],
+     "loesung": "friktionelle Arbeitslosigkeit",
+     "erklaerung": "Ursachen bestimmen die passende Gegenmaßnahme.",
+     "tags": [
+      "alart"
+     ]
+    },
+    {
+     "id": "vwko-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Arbeitslosigkeit: Bauarbeiter im Winter?",
+     "optionen": [
+      "saisonale Arbeitslosigkeit",
+      "friktionelle Arbeitslosigkeit",
+      "konjunkturelle Arbeitslosigkeit",
+      "strukturelle Arbeitslosigkeit"
+     ],
+     "loesung": "saisonale Arbeitslosigkeit",
+     "erklaerung": "Ursachen bestimmen die passende Gegenmaßnahme.",
+     "tags": [
+      "alart"
+     ]
+    },
+    {
+     "id": "vwko-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Arbeitslosigkeit: Entlassungen in der Rezession?",
+     "optionen": [
+      "konjunkturelle Arbeitslosigkeit",
+      "friktionelle Arbeitslosigkeit",
+      "saisonale Arbeitslosigkeit",
+      "strukturelle Arbeitslosigkeit"
+     ],
+     "loesung": "konjunkturelle Arbeitslosigkeit",
+     "erklaerung": "Ursachen bestimmen die passende Gegenmaßnahme.",
+     "tags": [
+      "alart"
+     ]
+    },
+    {
+     "id": "vwko-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Arbeitslosigkeit: Qualifikationen passen nicht mehr zu den Stellen?",
+     "optionen": [
+      "strukturelle Arbeitslosigkeit",
+      "friktionelle Arbeitslosigkeit",
+      "saisonale Arbeitslosigkeit",
+      "konjunkturelle Arbeitslosigkeit"
+     ],
+     "loesung": "strukturelle Arbeitslosigkeit",
+     "erklaerung": "Ursachen bestimmen die passende Gegenmaßnahme.",
+     "tags": [
+      "alart"
+     ]
+    },
+    {
+     "id": "vwko-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Ziele des magischen Vierecks (Stabilitätsgesetz 1967) zu.",
+     "loesung": [
+      [
+       "Preisniveaustabilität",
+       "niedrige Inflation"
+      ],
+      [
+       "hoher Beschäftigungsstand",
+       "niedrige Arbeitslosigkeit"
+      ],
+      [
+       "außenwirtschaftliches Gleichgewicht",
+       "ausgeglichene Außenbilanz"
+      ],
+      [
+       "stetiges Wachstum",
+       "angemessenes BIP-Wachstum"
+      ]
+     ],
+     "erklaerung": "„Magisch“, weil nicht alle Ziele gleichzeitig erreichbar sind."
+    },
+    {
+     "id": "vwko-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Frühindikator der Konjunktur?",
+     "optionen": [
+      "der Auftragseingang der Industrie oder Geschäftsklimaindizes",
+      "die Arbeitslosenquote",
+      "die Zahl der Insolvenzen im Vorjahr",
+      "die Einwohnerzahl"
+     ],
+     "loesung": "der Auftragseingang der Industrie oder Geschäftsklimaindizes",
+     "erklaerung": "Die Arbeitslosigkeit reagiert meist verzögert (Spätindikator)."
+    },
+    {
+     "id": "vwko-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt die Phillips-Kurve (ursprüngliche Form)?",
+     "optionen": [
+      "einen Zielkonflikt zwischen niedriger Inflation und niedriger Arbeitslosigkeit",
+      "den Zusammenhang zwischen BIP und Steuern",
+      "die Nachfrage nach Geld",
+      "den Wechselkurs"
+     ],
+     "loesung": "einen Zielkonflikt zwischen niedriger Inflation und niedriger Arbeitslosigkeit",
+     "erklaerung": "Langfristig umstritten."
+    },
+    {
+     "id": "vwko-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Kurzarbeit?",
+     "optionen": [
+      "vorübergehende Verkürzung der Arbeitszeit, ergänzt durch Kurzarbeitergeld",
+      "Teilzeit auf Dauer",
+      "Arbeit ohne Pause",
+      "eine Kündigung"
+     ],
+     "loesung": "vorübergehende Verkürzung der Arbeitszeit, ergänzt durch Kurzarbeitergeld",
+     "erklaerung": "Hilft, Entlassungen in Krisen zu vermeiden."
+    },
+    {
+     "id": "vwko-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Rezession sinkt das reale BIP meist.",
+     "optionen": [
+      "Die gesamtwirtschaftliche Produktion geht zurück.",
+      "In der Rezession wächst die Wirtschaft am stärksten.",
+      "Die Rezession ist der Boom."
+     ],
+     "begruendung": "Die gesamtwirtschaftliche Produktion geht zurück.",
+     "loesung": true,
+     "erklaerung": "Faustregel: zwei Quartale mit Rückgang."
+    },
+    {
+     "id": "vwko-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Erwerbspersonen und Erwerbstätigen?",
+     "optionen": [
+      "Erwerbspersonen sind Erwerbstätige plus Erwerbslose.",
+      "Es gibt keinen Unterschied.",
+      "Erwerbstätige sind immer arbeitslos.",
+      "Erwerbspersonen sind nur Rentner."
+     ],
+     "loesung": "Erwerbspersonen sind Erwerbstätige plus Erwerbslose.",
+     "erklaerung": "Grundlage der Arbeitslosenquote."
+    },
+    {
+     "id": "vwko-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Konjunkturphase passt: hohe Auslastung, steigende Preise und Löhne?",
+     "optionen": [
+      "Hochkonjunktur (Boom)",
+      "Tiefstand (Depression)",
+      "Aufschwung (Expansion)",
+      "Abschwung (Rezession)"
+     ],
+     "loesung": "Hochkonjunktur (Boom)",
+     "erklaerung": "Konjunkturzyklus: Aufschwung, Boom, Abschwung, Tiefstand.",
+     "tags": [
+      "phase"
+     ]
+    },
+    {
+     "id": "vwko-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Konjunkturphase passt: hohe Arbeitslosigkeit, geringe Investitionen?",
+     "optionen": [
+      "Tiefstand (Depression)",
+      "Hochkonjunktur (Boom)",
+      "Aufschwung (Expansion)",
+      "Abschwung (Rezession)"
+     ],
+     "loesung": "Tiefstand (Depression)",
+     "erklaerung": "Konjunkturzyklus: Aufschwung, Boom, Abschwung, Tiefstand.",
+     "tags": [
+      "phase"
+     ]
+    },
+    {
+     "id": "vwko-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Konjunkturphase passt: steigende Aufträge und Produktion?",
+     "optionen": [
+      "Aufschwung (Expansion)",
+      "Hochkonjunktur (Boom)",
+      "Tiefstand (Depression)",
+      "Abschwung (Rezession)"
+     ],
+     "loesung": "Aufschwung (Expansion)",
+     "erklaerung": "Konjunkturzyklus: Aufschwung, Boom, Abschwung, Tiefstand.",
+     "tags": [
+      "phase"
+     ]
+    },
+    {
+     "id": "vwko-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Vollbeschäftigung im ökonomischen Sinn?",
+     "optionen": [
+      "ein Zustand mit nur geringer, vor allem friktioneller Arbeitslosigkeit",
+      "null Arbeitslose",
+      "alle arbeiten 60 Stunden",
+      "nur Staatsangestellte"
+     ],
+     "loesung": "ein Zustand mit nur geringer, vor allem friktioneller Arbeitslosigkeit",
+     "erklaerung": "Eine gewisse Sucharbeitslosigkeit gibt es immer."
+    },
+    {
+     "id": "vwko-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Mindestlohn?",
+     "optionen": [
+      "eine gesetzliche Untergrenze für den Stundenlohn",
+      "der Durchschnittslohn",
+      "ein Lohn für Minderjährige",
+      "eine Steuer"
+     ],
+     "loesung": "eine gesetzliche Untergrenze für den Stundenlohn",
+     "erklaerung": "In Deutschland seit 2015."
+    }
+   ]
+  },
+  {
+   "id": "vwl-staat",
+   "titel": "Staat, Marktversagen, Wirtschaftspolitik",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "vwl-konjunktur",
+    "vwl-marktformen"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwst-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Güterarten nach Ausschließbarkeit und Rivalität zu.",
+     "loesung": [
+      [
+       "öffentliches Gut",
+       "nicht ausschließbar, nicht rivalisierend: Deich"
+      ],
+      [
+       "privates Gut",
+       "ausschließbar, rivalisierend: Pizza"
+      ],
+      [
+       "Allmendegut",
+       "nicht ausschließbar, rivalisierend: Fischbestand im Meer"
+      ],
+      [
+       "Klubgut",
+       "ausschließbar, nicht rivalisierend: Streamingdienst"
+      ]
+     ],
+     "erklaerung": "Öffentliche Güter werden vom Markt zu wenig bereitgestellt."
+    },
+    {
+     "id": "vwst-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein negativer externer Effekt?",
+     "optionen": [
+      "Kosten, die bei Dritten entstehen und nicht im Preis enthalten sind, z. B. Umweltverschmutzung",
+      "ein Gewinn im Ausland",
+      "eine Steuer",
+      "ein Rabatt"
+     ],
+     "loesung": "Kosten, die bei Dritten entstehen und nicht im Preis enthalten sind, z. B. Umweltverschmutzung",
+     "erklaerung": "Lösung z. B. Steuer (Pigou) oder Emissionshandel."
+    },
+    {
+     "id": "vwst-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein positiver externer Effekt?",
+     "optionen": [
+      "Nutzen für Dritte, der nicht bezahlt wird, z. B. Impfungen oder Bildung",
+      "Umweltverschmutzung",
+      "Lärm",
+      "Inflation"
+     ],
+     "loesung": "Nutzen für Dritte, der nicht bezahlt wird, z. B. Impfungen oder Bildung",
+     "erklaerung": "Der Markt stellt davon zu wenig bereit."
+    },
+    {
+     "id": "vwst-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Trittbrettfahrerproblem?",
+     "optionen": [
+      "Menschen nutzen ein öffentliches Gut, ohne dafür zu zahlen.",
+      "Der Staat verschenkt Fahrkarten.",
+      "Unternehmen bilden Kartelle.",
+      "Der Staat spart."
+     ],
+     "loesung": "Menschen nutzen ein öffentliches Gut, ohne dafür zu zahlen.",
+     "erklaerung": "Deshalb finanziert der Staat öffentliche Güter über Steuern."
+    },
+    {
+     "id": "vwst-005",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Ansätze der Konjunkturpolitik zu.",
+     "loesung": [
+      [
+       "nachfrageorientiert (Keynes)",
+       "Staat erhöht in der Krise die Ausgaben"
+      ],
+      [
+       "angebotsorientiert",
+       "bessere Bedingungen für Unternehmen, z. B. Steuersenkungen"
+      ],
+      [
+       "Geldpolitik",
+       "Zentralbank steuert über Zinsen"
+      ]
+     ],
+     "erklaerung": "In der Praxis werden Ansätze kombiniert."
+    },
+    {
+     "id": "vwst-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist antizyklische Fiskalpolitik?",
+     "optionen": [
+      "in der Rezession mehr ausgeben bzw. Steuern senken, im Boom sparen",
+      "im Boom mehr ausgeben",
+      "immer gleich viel ausgeben",
+      "nur die Zinsen ändern"
+     ],
+     "loesung": "in der Rezession mehr ausgeben bzw. Steuern senken, im Boom sparen",
+     "erklaerung": "Idee von John Maynard Keynes."
+    },
+    {
+     "id": "vwst-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Multiplikatoreffekt?",
+     "optionen": [
+      "Eine zusätzliche Ausgabe erhöht das Einkommen um ein Vielfaches, weil Einkommen erneut ausgegeben wird.",
+      "Steuern verdoppeln sich.",
+      "Preise multiplizieren sich.",
+      "Der Staat druckt Geld."
+     ],
+     "loesung": "Eine zusätzliche Ausgabe erhöht das Einkommen um ein Vielfaches, weil Einkommen erneut ausgegeben wird.",
+     "erklaerung": "Je höher die Konsumneigung, desto größer der Multiplikator."
+    },
+    {
+     "id": "vwst-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die marginale Konsumquote beträgt 0,8. Wie groß ist der einfache Multiplikator?",
+     "loesung": 5,
+     "erklaerung": "1 : (1 − 0,8) = 5."
+    },
+    {
+     "id": "vwst-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Produkt kostet netto 100 €. Wie hoch ist der Bruttopreis mit 19 % Umsatzsteuer?",
+     "einheit": "€",
+     "loesung": 119,
+     "erklaerung": "100 · 1,19 = 119 €."
+    },
+    {
+     "id": "vwst-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Buch kostet netto 20 €. Wie hoch ist der Bruttopreis mit dem ermäßigten Satz von 7 %?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 21.4,
+     "erklaerung": "20 · 1,07 = 21,40 €."
+    },
+    {
+     "id": "vwst-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen direkten und indirekten Steuern?",
+     "optionen": [
+      "Direkte Steuern zahlt der Steuerpflichtige selbst (Einkommensteuer), indirekte werden über Preise weitergegeben (Umsatzsteuer).",
+      "Es gibt keinen Unterschied.",
+      "Direkte Steuern zahlen nur Firmen.",
+      "Indirekte Steuern gibt es nicht."
+     ],
+     "loesung": "Direkte Steuern zahlt der Steuerpflichtige selbst (Einkommensteuer), indirekte werden über Preise weitergegeben (Umsatzsteuer).",
+     "erklaerung": "Steuerschuldner und Steuerträger fallen bei indirekten Steuern auseinander."
+    },
+    {
+     "id": "vwst-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Emissionshandel?",
+     "optionen": [
+      "Unternehmen brauchen Zertifikate für ihren Ausstoß, die gehandelt werden können",
+      "Handel mit Autos",
+      "Verbot aller Fabriken",
+      "Steuer auf Lebensmittel"
+     ],
+     "loesung": "Unternehmen brauchen Zertifikate für ihren Ausstoß, die gehandelt werden können",
+     "erklaerung": "Die Gesamtmenge wird begrenzt, der Preis bildet sich am Markt."
+    },
+    {
+     "id": "vwst-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was sind meritorische Güter?",
+     "optionen": [
+      "Güter, deren Konsum der Staat fördert, weil der Markt allein zu wenig bereitstellt, z. B. Bildung",
+      "verbotene Güter",
+      "Luxusgüter",
+      "Güter ohne Nutzen"
+     ],
+     "loesung": "Güter, deren Konsum der Staat fördert, weil der Markt allein zu wenig bereitstellt, z. B. Bildung",
+     "erklaerung": "Gegenstück: demeritorische Güter wie Tabak."
+    },
+    {
+     "id": "vwst-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Marktversagen?",
+     "optionen": [
+      "eine Situation, in der der Markt Ressourcen nicht effizient verteilt",
+      "eine Börsenpanik",
+      "die Schließung eines Supermarkts",
+      "Inflation unter 2 %"
+     ],
+     "loesung": "eine Situation, in der der Markt Ressourcen nicht effizient verteilt",
+     "erklaerung": "Ursachen: externe Effekte, öffentliche Güter, Marktmacht, Informationsprobleme."
+    },
+    {
+     "id": "vwst-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist asymmetrische Information?",
+     "optionen": [
+      "Eine Marktseite weiß mehr als die andere, z. B. beim Gebrauchtwagenkauf.",
+      "Beide wissen alles.",
+      "Preise sind geheim.",
+      "Es gibt keinen Markt."
+     ],
+     "loesung": "Eine Marktseite weiß mehr als die andere, z. B. beim Gebrauchtwagenkauf.",
+     "erklaerung": "Bekanntes Beispiel: Akerlofs „Market for Lemons“."
+    },
+    {
+     "id": "vwst-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Öffentliche Güter werden von privaten Unternehmen meist in ausreichender Menge angeboten.",
+     "optionen": [
+      "Weil niemand ausgeschlossen werden kann, lässt sich kaum Geld verlangen.",
+      "Private Firmen lieben öffentliche Güter.",
+      "Öffentliche Güter sind immer rivalisierend."
+     ],
+     "begruendung": "Weil niemand ausgeschlossen werden kann, lässt sich kaum Geld verlangen.",
+     "loesung": false,
+     "erklaerung": "Darum übernimmt das oft der Staat."
+    },
+    {
+     "id": "vwst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Subventionierung?",
+     "optionen": [
+      "finanzielle Unterstützung von Unternehmen oder Branchen durch den Staat",
+      "eine zusätzliche Steuer",
+      "ein Verbot",
+      "eine Preiserhöhung"
+     ],
+     "loesung": "finanzielle Unterstützung von Unternehmen oder Branchen durch den Staat",
+     "erklaerung": "Kann Märkte verzerren."
+    },
+    {
+     "id": "vwst-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Bundeshaushalt?",
+     "optionen": [
+      "der Plan der Einnahmen und Ausgaben des Bundes für ein Jahr",
+      "das Vermögen aller Bürger",
+      "der Haushalt des Bundeskanzlers",
+      "die Bilanz der EZB"
+     ],
+     "loesung": "der Plan der Einnahmen und Ausgaben des Bundes für ein Jahr",
+     "erklaerung": "Er wird vom Bundestag beschlossen."
+    },
+    {
+     "id": "vwst-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Schuldenbremse?",
+     "optionen": [
+      "eine Regel im Grundgesetz, die die Neuverschuldung von Bund und Ländern begrenzt",
+      "ein Verbot privater Kredite",
+      "eine Steuer auf Schulden",
+      "ein Programm der EZB"
+     ],
+     "loesung": "eine Regel im Grundgesetz, die die Neuverschuldung von Bund und Ländern begrenzt",
+     "erklaerung": "Mit Ausnahmen, z. B. bei Notlagen."
+    },
+    {
+     "id": "vwst-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Pigou-Steuer?",
+     "optionen": [
+      "eine Steuer auf Tätigkeiten mit negativen externen Effekten, die diese in den Preis einrechnet",
+      "eine Steuer auf Einkommen",
+      "eine Steuer auf Bildung",
+      "eine Kopfsteuer"
+     ],
+     "loesung": "eine Steuer auf Tätigkeiten mit negativen externen Effekten, die diese in den Preis einrechnet",
+     "erklaerung": "Beispiel: CO₂-Abgabe."
+    }
+   ]
+  },
+  {
+   "id": "vwl-aussenhandel",
+   "titel": "Außenhandel und Wechselkurse",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "vwl-geld",
+    "vwl-bip"
+   ],
+   "aufgaben": [
+    {
+     "id": "vwah-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wechselkurs 1 € = 1,1 $. Wie viel Euro sind 220 $?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 200,
+     "erklaerung": "220 : 1,1 = 200 €.",
+     "tags": [
+      "wechselkurs"
+     ]
+    },
+    {
+     "id": "vwah-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wechselkurs 1 € = 1,25 $. Wie viel Euro sind 500 $?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 400,
+     "erklaerung": "500 : 1,25 = 400 €.",
+     "tags": [
+      "wechselkurs"
+     ]
+    },
+    {
+     "id": "vwah-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wechselkurs 1 € = 0,85 $. Wie viel Euro sind 170 $?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 200,
+     "erklaerung": "170 : 0,85 = 200 €.",
+     "tags": [
+      "wechselkurs"
+     ]
+    },
+    {
+     "id": "vwah-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wechselkurs 1 € = 1,1 $. Wie viel Dollar bekommt man für 300 €?",
+     "toleranz": 0.01,
+     "einheit": "$",
+     "loesung": 330,
+     "erklaerung": "300 · 1,1 = 330 $.",
+     "tags": [
+      "wechselkurs2"
+     ]
+    },
+    {
+     "id": "vwah-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wechselkurs 1 € = 1,05 $. Wie viel Dollar bekommt man für 80 €?",
+     "toleranz": 0.01,
+     "einheit": "$",
+     "loesung": 84,
+     "erklaerung": "80 · 1,05 = 84 $.",
+     "tags": [
+      "wechselkurs2"
+     ]
+    },
+    {
+     "id": "vwah-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was passiert bei einer Abwertung des Euro mit den Exporten der Eurozone?",
+     "optionen": [
+      "Sie werden im Ausland billiger und steigen tendenziell.",
+      "Sie werden teurer.",
+      "Sie werden verboten.",
+      "Nichts."
+     ],
+     "loesung": "Sie werden im Ausland billiger und steigen tendenziell.",
+     "erklaerung": "Importe werden dagegen teurer."
+    },
+    {
+     "id": "vwah-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt das Prinzip des komparativen Vorteils (Ricardo)?",
+     "optionen": [
+      "Länder sollten sich auf Güter spezialisieren, die sie mit den geringsten Opportunitätskosten herstellen.",
+      "Nur das beste Land sollte alles herstellen.",
+      "Handel schadet immer.",
+      "Jedes Land soll alles selbst herstellen."
+     ],
+     "loesung": "Länder sollten sich auf Güter spezialisieren, die sie mit den geringsten Opportunitätskosten herstellen.",
+     "erklaerung": "Handel lohnt sich auch ohne absoluten Vorteil."
+    },
+    {
+     "id": "vwah-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Land A stellt in einer Stunde 4 Tonnen Weizen oder 2 Stoffballen her. Wie viele Tonnen Weizen kostet ein Stoffballen (Opportunitätskosten)?",
+     "loesung": 2,
+     "erklaerung": "4 : 2 = 2 Tonnen Weizen pro Ballen."
+    },
+    {
+     "id": "vwah-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Land B stellt in einer Stunde 1 Tonne Weizen oder 2 Stoffballen her. Wie viele Tonnen Weizen kostet ein Stoffballen?",
+     "toleranz": 0.01,
+     "loesung": 0.5,
+     "erklaerung": "1 : 2 = 0,5 Tonnen. Land B hat den komparativen Vorteil bei Stoff."
+    },
+    {
+     "id": "vwah-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Handelshemmnisse zu.",
+     "loesung": [
+      [
+       "Zoll",
+       "Abgabe auf eingeführte Waren"
+      ],
+      [
+       "Einfuhrkontingent",
+       "mengenmäßige Begrenzung der Importe"
+      ],
+      [
+       "technische Norm",
+       "Vorschrift, die ausländische Produkte erschwert"
+      ],
+      [
+       "Exportsubvention",
+       "staatliche Unterstützung für Ausfuhren"
+      ]
+     ],
+     "erklaerung": "Die WTO soll Handelshemmnisse abbauen."
+    },
+    {
+     "id": "vwah-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was enthält die Leistungsbilanz?",
+     "optionen": [
+      "vor allem Handel mit Waren und Dienstleistungen sowie Einkommen",
+      "nur Kapitalanlagen",
+      "nur Staatsschulden",
+      "nur Goldreserven"
+     ],
+     "loesung": "vor allem Handel mit Waren und Dienstleistungen sowie Einkommen",
+     "erklaerung": "Teil der Zahlungsbilanz neben der Kapitalbilanz."
+    },
+    {
+     "id": "vwah-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Protektionismus?",
+     "optionen": [
+      "Schutz der heimischen Wirtschaft vor ausländischer Konkurrenz durch Handelshemmnisse",
+      "Freihandel",
+      "Datenschutz",
+      "Umweltschutz"
+     ],
+     "loesung": "Schutz der heimischen Wirtschaft vor ausländischer Konkurrenz durch Handelshemmnisse",
+     "erklaerung": "Kann Preise erhöhen und Gegenmaßnahmen auslösen."
+    },
+    {
+     "id": "vwah-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Organisation regelt den Welthandel?",
+     "optionen": [
+      "die Welthandelsorganisation (WTO)",
+      "die NATO",
+      "die EZB",
+      "die UNESCO"
+     ],
+     "loesung": "die Welthandelsorganisation (WTO)",
+     "erklaerung": "Sitz in Genf."
+    },
+    {
+     "id": "vwah-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Leistungsbilanzüberschuss?",
+     "optionen": [
+      "Ein Land exportiert mehr Waren und Dienstleistungen, als es importiert (vereinfacht).",
+      "Ein Land importiert mehr.",
+      "Ein Land hat keine Schulden.",
+      "Ein Land hat keine Inflation."
+     ],
+     "loesung": "Ein Land exportiert mehr Waren und Dienstleistungen, als es importiert (vereinfacht).",
+     "erklaerung": "Deutschland hatte lange hohe Überschüsse."
+    },
+    {
+     "id": "vwah-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der EU-Binnenmarkt?",
+     "optionen": [
+      "ein gemeinsamer Markt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen",
+      "eine gemeinsame Armee",
+      "eine Steuer für alle EU-Bürger",
+      "nur eine Währung"
+     ],
+     "loesung": "ein gemeinsamer Markt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen",
+     "erklaerung": "Die vier Grundfreiheiten."
+    },
+    {
+     "id": "vwah-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Wechselkurs?",
+     "optionen": [
+      "der Preis einer Währung in einer anderen Währung",
+      "der Zins einer Bank",
+      "die Inflation",
+      "eine Steuer"
+     ],
+     "loesung": "der Preis einer Währung in einer anderen Währung",
+     "erklaerung": "Er bildet sich bei flexiblen Kursen am Devisenmarkt."
+    },
+    {
+     "id": "vwah-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Freihandel bringt in der Theorie insgesamt Wohlfahrtsgewinne, kann aber einzelne Branchen belasten.",
+     "optionen": [
+      "Gewinner und Verlierer können sich unterscheiden.",
+      "Freihandel nützt immer allen gleich.",
+      "Freihandel schadet immer allen."
+     ],
+     "begruendung": "Gewinner und Verlierer können sich unterscheiden.",
+     "loesung": true,
+     "erklaerung": "Deshalb wird über Ausgleichsmaßnahmen diskutiert."
+    },
+    {
+     "id": "vwah-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Aufwertung des Euro?",
+     "optionen": [
+      "Der Euro wird im Verhältnis zu anderen Währungen mehr wert.",
+      "Der Euro verliert an Wert.",
+      "Die Zinsen sinken.",
+      "Die Preise sinken immer."
+     ],
+     "loesung": "Der Euro wird im Verhältnis zu anderen Währungen mehr wert.",
+     "erklaerung": "Importe werden billiger, Exporte teurer."
+    },
+    {
+     "id": "vwah-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind Terms of Trade?",
+     "optionen": [
+      "das Verhältnis von Export- zu Importpreisen eines Landes",
+      "die Handelsverträge der EU",
+      "die Zollsätze",
+      "die Wechselkurse allein"
+     ],
+     "loesung": "das Verhältnis von Export- zu Importpreisen eines Landes",
+     "erklaerung": "Steigen sie, kann ein Land für seine Exporte mehr Importe kaufen."
+    },
+    {
+     "id": "vwah-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Globalisierung?",
+     "optionen": [
+      "die zunehmende weltweite Verflechtung von Wirtschaft, Politik und Kultur",
+      "die Abschottung von Ländern",
+      "eine Weltwährung",
+      "ein Zoll"
+     ],
+     "loesung": "die zunehmende weltweite Verflechtung von Wirtschaft, Politik und Kultur",
+     "erklaerung": "Treiber: sinkende Transport- und Kommunikationskosten."
+    }
+   ]
+  }
+ ]
+}

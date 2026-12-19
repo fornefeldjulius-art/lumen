@@ -1,0 +1,2348 @@
+{
+ "id": "abi-englisch-topics",
+ "titel": "Abitur Englisch: Topics and Background Knowledge",
+ "stufe": "abitur",
+ "fach": "englisch",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Englisch (soziokulturelles Orientierungswissen)",
+ "knoten": [
+  {
+   "id": "ae-globalisation",
+   "titel": "Globalisation",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aegl-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “outsourcing” mean?",
+     "optionen": [
+      "moving work or production to another company or country, often to cut costs",
+      "a system that guarantees producers in poorer countries fair prices and working conditions",
+      "the idea that modern communication makes the world feel like one small community",
+      "a language used for communication between people with different first languages"
+     ],
+     "loesung": "moving work or production to another company or country, often to cut costs",
+     "erklaerung": "Example: Many firms outsourced their call centres to India.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “fair trade” mean?",
+     "optionen": [
+      "a system that guarantees producers in poorer countries fair prices and working conditions",
+      "a factory where workers are paid very little and work in poor conditions",
+      "the state of countries depending on each other",
+      "moving work or production to another company or country, often to cut costs"
+     ],
+     "loesung": "a system that guarantees producers in poorer countries fair prices and working conditions",
+     "erklaerung": "Example: Fair trade coffee costs a bit more but supports farmers.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “sweatshop” mean?",
+     "optionen": [
+      "a factory where workers are paid very little and work in poor conditions",
+      "a company that operates in many countries",
+      "all the steps needed to produce and deliver a product",
+      "a system that guarantees producers in poorer countries fair prices and working conditions"
+     ],
+     "loesung": "a factory where workers are paid very little and work in poor conditions",
+     "erklaerung": "Example: Activists protested against sweatshops in the clothing industry.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “multinational corporation” mean?",
+     "optionen": [
+      "a company that operates in many countries",
+      "the idea that modern communication makes the world feel like one small community",
+      "a language used for communication between people with different first languages",
+      "a factory where workers are paid very little and work in poor conditions"
+     ],
+     "loesung": "a company that operates in many countries",
+     "erklaerung": "Example: Multinational corporations can move production quickly.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “global village” mean?",
+     "optionen": [
+      "the idea that modern communication makes the world feel like one small community",
+      "the state of countries depending on each other",
+      "moving work or production to another company or country, often to cut costs",
+      "a company that operates in many countries"
+     ],
+     "loesung": "the idea that modern communication makes the world feel like one small community",
+     "erklaerung": "Example: Social media turned the world into a global village.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “interdependence” mean?",
+     "optionen": [
+      "the state of countries depending on each other",
+      "all the steps needed to produce and deliver a product",
+      "a system that guarantees producers in poorer countries fair prices and working conditions",
+      "the idea that modern communication makes the world feel like one small community"
+     ],
+     "loesung": "the state of countries depending on each other",
+     "erklaerung": "Example: The pandemic showed the interdependence of supply chains.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “supply chain” mean?",
+     "optionen": [
+      "all the steps needed to produce and deliver a product",
+      "a language used for communication between people with different first languages",
+      "a factory where workers are paid very little and work in poor conditions",
+      "the state of countries depending on each other"
+     ],
+     "loesung": "all the steps needed to produce and deliver a product",
+     "erklaerung": "Example: A blocked canal disrupted global supply chains.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “lingua franca” mean?",
+     "optionen": [
+      "a language used for communication between people with different first languages",
+      "moving work or production to another company or country, often to cut costs",
+      "a company that operates in many countries",
+      "all the steps needed to produce and deliver a product"
+     ],
+     "loesung": "a language used for communication between people with different first languages",
+     "erklaerung": "Example: English is the lingua franca of international business.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aegl-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms with their meanings.",
+     "loesung": [
+      [
+       "outsourcing",
+       "moving work or production to another company or country, often to cut costs"
+      ],
+      [
+       "fair trade",
+       "a system that guarantees producers in poorer countries fair prices and working conditions"
+      ],
+      [
+       "sweatshop",
+       "a factory where workers are paid very little and work in poor conditions"
+      ],
+      [
+       "multinational corporation",
+       "a company that operates in many countries"
+      ]
+     ],
+     "erklaerung": "Use these words actively in your comments and analyses."
+    },
+    {
+     "id": "aegl-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms with their meanings.",
+     "loesung": [
+      [
+       "global village",
+       "the idea that modern communication makes the world feel like one small community"
+      ],
+      [
+       "interdependence",
+       "the state of countries depending on each other"
+      ],
+      [
+       "supply chain",
+       "all the steps needed to produce and deliver a product"
+      ],
+      [
+       "lingua franca",
+       "a language used for communication between people with different first languages"
+      ]
+     ],
+     "erklaerung": "Use these words actively in your comments and analyses."
+    },
+    {
+     "id": "aegl-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which is a commonly named advantage of globalisation?",
+     "optionen": [
+      "cheaper products and access to global markets",
+      "the end of all poverty",
+      "less international trade",
+      "fewer languages worldwide"
+     ],
+     "loesung": "cheaper products and access to global markets",
+     "erklaerung": "Critics point to job losses, exploitation and environmental costs."
+    },
+    {
+     "id": "aegl-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which is a commonly named disadvantage of globalisation?",
+     "optionen": [
+      "exploitation of workers and environmental damage in production countries",
+      "more choice for consumers",
+      "faster communication",
+      "cultural exchange"
+     ],
+     "loesung": "exploitation of workers and environmental damage in production countries",
+     "erklaerung": "In a comment, weigh both sides."
+    },
+    {
+     "id": "aegl-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What do critics mean by “cultural homogenisation”?",
+     "optionen": [
+      "local cultures become more similar as global brands and media spread",
+      "cultures become more diverse",
+      "cultures are protected by law",
+      "nobody travels anymore"
+     ],
+     "loesung": "local cultures become more similar as global brands and media spread",
+     "erklaerung": "The term is sometimes illustrated by the same fast-food chains everywhere."
+    },
+    {
+     "id": "aegl-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Globalisation only concerns the economy.",
+     "optionen": [
+      "It also affects culture, politics, migration and the environment.",
+      "Only trade is global.",
+      "Globalisation ended in 1900."
+     ],
+     "begruendung": "It also affects culture, politics, migration and the environment.",
+     "loesung": false,
+     "erklaerung": "Think of music, films, climate change and migration."
+    },
+    {
+     "id": "aegl-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Why is English often called a “global language”?",
+     "optionen": [
+      "it is widely used as a second language and in international communication",
+      "it has the most native speakers in the world",
+      "it is the official language of every country",
+      "it is the oldest language"
+     ],
+     "loesung": "it is widely used as a second language and in international communication",
+     "erklaerung": "Mandarin Chinese has more native speakers."
+    },
+    {
+     "id": "aegl-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a “carbon footprint”?",
+     "optionen": [
+      "the total greenhouse gases caused by a person, product or organisation",
+      "a shoe made of carbon",
+      "a type of tax",
+      "a footprint in snow"
+     ],
+     "loesung": "the total greenhouse gases caused by a person, product or organisation",
+     "erklaerung": "Global transport increases the carbon footprint of products."
+    },
+    {
+     "id": "aegl-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "English has the most *native* speakers in the world.",
+     "loesung": "second-language",
+     "erklaerung": "Counting first-language speakers, Mandarin Chinese is ahead; English leads as a second and global language."
+    },
+    {
+     "id": "aegl-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces a balanced conclusion on globalisation?",
+     "optionen": [
+      "Globalisation is neither a blessing nor a curse in itself; what matters is how it is regulated.",
+      "Globalisation is just bad.",
+      "I do not know anything about it.",
+      "Globalisation is a type of food."
+     ],
+     "loesung": "Globalisation is neither a blessing nor a curse in itself; what matters is how it is regulated.",
+     "erklaerung": "Balanced conclusions often avoid black-and-white judgements."
+    },
+    {
+     "id": "aegl-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “brain drain” mean?",
+     "optionen": [
+      "highly skilled people leaving their country to work abroad",
+      "a medical condition",
+      "forgetting things quickly",
+      "a type of water pipe"
+     ],
+     "loesung": "highly skilled people leaving their country to work abroad",
+     "erklaerung": "It can weaken the economies of poorer countries."
+    },
+    {
+     "id": "aegl-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which argument do supporters of fair trade use?",
+     "optionen": [
+      "consumers can help producers earn a living wage",
+      "fair trade makes all products cheaper",
+      "fair trade ends global trade",
+      "fair trade is only for luxury goods"
+     ],
+     "loesung": "consumers can help producers earn a living wage",
+     "erklaerung": "Critics question how much of the extra price reaches producers."
+    }
+   ]
+  },
+  {
+   "id": "ae-digital",
+   "titel": "Media and digitalisation",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aedi-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “filter bubble” mean?",
+     "optionen": [
+      "a situation in which algorithms show users mostly content that matches their views",
+      "an environment where people only meet opinions that confirm their own",
+      "close observation of people, often by governments or companies",
+      "bullying through digital channels such as social media or messaging apps"
+     ],
+     "loesung": "a situation in which algorithms show users mostly content that matches their views",
+     "erklaerung": "Example: Her feed had become a filter bubble of one opinion.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “echo chamber” mean?",
+     "optionen": [
+      "an environment where people only meet opinions that confirm their own",
+      "false information spread without the intention to deceive",
+      "the right to control how personal information is collected and used",
+      "a situation in which algorithms show users mostly content that matches their views"
+     ],
+     "loesung": "an environment where people only meet opinions that confirm their own",
+     "erklaerung": "Example: Online forums can become echo chambers.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “misinformation” mean?",
+     "optionen": [
+      "false information spread without the intention to deceive",
+      "false information spread deliberately to deceive",
+      "the gap between people with and without access to digital technology",
+      "an environment where people only meet opinions that confirm their own"
+     ],
+     "loesung": "false information spread without the intention to deceive",
+     "erklaerung": "Example: He shared misinformation without checking the source.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “disinformation” mean?",
+     "optionen": [
+      "false information spread deliberately to deceive",
+      "close observation of people, often by governments or companies",
+      "bullying through digital channels such as social media or messaging apps",
+      "false information spread without the intention to deceive"
+     ],
+     "loesung": "false information spread deliberately to deceive",
+     "erklaerung": "Example: The campaign used disinformation to influence voters.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “surveillance” mean?",
+     "optionen": [
+      "close observation of people, often by governments or companies",
+      "the right to control how personal information is collected and used",
+      "a situation in which algorithms show users mostly content that matches their views",
+      "false information spread deliberately to deceive"
+     ],
+     "loesung": "close observation of people, often by governments or companies",
+     "erklaerung": "Example: Critics warn about mass surveillance.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “data privacy” mean?",
+     "optionen": [
+      "the right to control how personal information is collected and used",
+      "the gap between people with and without access to digital technology",
+      "an environment where people only meet opinions that confirm their own",
+      "close observation of people, often by governments or companies"
+     ],
+     "loesung": "the right to control how personal information is collected and used",
+     "erklaerung": "Example: The app was criticised for ignoring data privacy.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “digital divide” mean?",
+     "optionen": [
+      "the gap between people with and without access to digital technology",
+      "bullying through digital channels such as social media or messaging apps",
+      "false information spread without the intention to deceive",
+      "the right to control how personal information is collected and used"
+     ],
+     "loesung": "the gap between people with and without access to digital technology",
+     "erklaerung": "Example: The pandemic widened the digital divide in schools.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “cyberbullying” mean?",
+     "optionen": [
+      "bullying through digital channels such as social media or messaging apps",
+      "a situation in which algorithms show users mostly content that matches their views",
+      "false information spread deliberately to deceive",
+      "the gap between people with and without access to digital technology"
+     ],
+     "loesung": "bullying through digital channels such as social media or messaging apps",
+     "erklaerung": "Example: Schools need clear rules against cyberbullying.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aedi-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms with their meanings.",
+     "loesung": [
+      [
+       "filter bubble",
+       "a situation in which algorithms show users mostly content that matches their views"
+      ],
+      [
+       "echo chamber",
+       "an environment where people only meet opinions that confirm their own"
+      ],
+      [
+       "misinformation",
+       "false information spread without the intention to deceive"
+      ],
+      [
+       "disinformation",
+       "false information spread deliberately to deceive"
+      ]
+     ],
+     "erklaerung": "Use these words actively in your comments and analyses."
+    },
+    {
+     "id": "aedi-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms with their meanings.",
+     "loesung": [
+      [
+       "surveillance",
+       "close observation of people, often by governments or companies"
+      ],
+      [
+       "data privacy",
+       "the right to control how personal information is collected and used"
+      ],
+      [
+       "digital divide",
+       "the gap between people with and without access to digital technology"
+      ],
+      [
+       "cyberbullying",
+       "bullying through digital channels such as social media or messaging apps"
+      ]
+     ],
+     "erklaerung": "Use these words actively in your comments and analyses."
+    },
+    {
+     "id": "aedi-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the difference between misinformation and disinformation?",
+     "optionen": [
+      "Disinformation is spread on purpose to deceive, misinformation is not.",
+      "There is no difference.",
+      "Misinformation is always true.",
+      "Disinformation only exists in newspapers."
+     ],
+     "loesung": "Disinformation is spread on purpose to deceive, misinformation is not.",
+     "erklaerung": "The intention makes the difference."
+    },
+    {
+     "id": "aedi-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which step helps to check whether a news story is reliable?",
+     "optionen": [
+      "compare it with other trustworthy sources",
+      "check how many likes it has",
+      "trust it if the headline is shocking",
+      "share it first, check later"
+     ],
+     "loesung": "compare it with other trustworthy sources",
+     "erklaerung": "Lateral reading: open other tabs and look up the source."
+    },
+    {
+     "id": "aedi-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What does the term “attention economy” describe?",
+     "optionen": [
+      "platforms compete for users’ limited attention, often with emotional or extreme content",
+      "a shop for concentration tablets",
+      "a school subject",
+      "a law against advertising"
+     ],
+     "loesung": "platforms compete for users’ limited attention, often with emotional or extreme content",
+     "erklaerung": "Attention is the product that is sold to advertisers."
+    },
+    {
+     "id": "aedi-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Algorithms in social media are neutral and show everyone the same content.",
+     "optionen": [
+      "They personalise content based on user behaviour.",
+      "Everyone sees the same feed.",
+      "Algorithms do not exist on social media."
+     ],
+     "begruendung": "They personalise content based on user behaviour.",
+     "loesung": false,
+     "erklaerung": "Personalisation can create filter bubbles."
+    },
+    {
+     "id": "aedi-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a deepfake?",
+     "optionen": [
+      "a realistic fake video or audio created with artificial intelligence",
+      "a very deep swimming pool",
+      "a type of password",
+      "a documentary film"
+     ],
+     "loesung": "a realistic fake video or audio created with artificial intelligence",
+     "erklaerung": "Deepfakes make it harder to trust what we see."
+    },
+    {
+     "id": "aedi-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which argument supports limiting screen time for teenagers?",
+     "optionen": [
+      "heavy use can affect sleep and concentration",
+      "screens are always educational",
+      "teenagers never use screens",
+      "screens improve eyesight"
+     ],
+     "loesung": "heavy use can affect sleep and concentration",
+     "erklaerung": "Use evidence and avoid generalisations."
+    },
+    {
+     "id": "aedi-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "*Misinformation* is always spread on purpose.",
+     "loesung": "Disinformation",
+     "erklaerung": "Misinformation can be shared by mistake."
+    },
+    {
+     "id": "aedi-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence uses digital vocabulary correctly?",
+     "optionen": [
+      "Users rarely read the terms and conditions before they consent to data collection.",
+      "Users download the internet every day.",
+      "The algorithm was printed in the newspaper.",
+      "Cyberbullying is a type of computer virus."
+     ],
+     "loesung": "Users rarely read the terms and conditions before they consent to data collection.",
+     "erklaerung": "Precise vocabulary earns language points."
+    },
+    {
+     "id": "aedi-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “screen time”?",
+     "optionen": [
+      "the amount of time spent using devices with screens",
+      "the time a film starts",
+      "a TV programme",
+      "a computer error"
+     ],
+     "loesung": "the amount of time spent using devices with screens",
+     "erklaerung": "Many phones show weekly screen-time reports."
+    },
+    {
+     "id": "aedi-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which is a common argument for regulating social media platforms?",
+     "optionen": [
+      "they spread harmful content and collect huge amounts of personal data",
+      "they have too few users",
+      "they are run by governments",
+      "they are free of advertising"
+     ],
+     "loesung": "they spread harmful content and collect huge amounts of personal data",
+     "erklaerung": "Opponents warn about censorship and limits on free speech."
+    }
+   ]
+  },
+  {
+   "id": "ae-uk",
+   "titel": "The United Kingdom",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeuk-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What kind of state is the United Kingdom?",
+     "optionen": [
+      "a constitutional monarchy with a parliamentary democracy",
+      "a presidential republic",
+      "an absolute monarchy",
+      "a federation like Germany"
+     ],
+     "loesung": "a constitutional monarchy with a parliamentary democracy",
+     "erklaerung": "The monarch is head of state, the Prime Minister leads the government."
+    },
+    {
+     "id": "aeuk-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which two houses make up the UK Parliament?",
+     "optionen": [
+      "the House of Commons and the House of Lords",
+      "the Senate and the House of Representatives",
+      "the Bundestag and the Bundesrat",
+      "the Commons and the Supreme Court"
+     ],
+     "loesung": "the House of Commons and the House of Lords",
+     "erklaerung": "Members of the House of Commons are elected, the Lords are not."
+    },
+    {
+     "id": "aeuk-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is special about the British constitution?",
+     "optionen": [
+      "it is not written down in a single document",
+      "it is the oldest written constitution",
+      "it was written in 1949",
+      "it can never be changed"
+     ],
+     "loesung": "it is not written down in a single document",
+     "erklaerung": "It consists of laws, conventions and court decisions."
+    },
+    {
+     "id": "aeuk-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In which year did the UK vote to leave the EU?",
+     "optionen": [
+      "2016",
+      "2008",
+      "2020",
+      "1973"
+     ],
+     "loesung": "2016",
+     "erklaerung": "The referendum was in June 2016, the UK left on 31 January 2020."
+    },
+    {
+     "id": "aeuk-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the NHS?",
+     "optionen": [
+      "the publicly funded National Health Service, founded in 1948",
+      "a private insurance company",
+      "a political party",
+      "a news channel"
+     ],
+     "loesung": "the publicly funded National Health Service, founded in 1948",
+     "erklaerung": "Health care is largely free at the point of use."
+    },
+    {
+     "id": "aeuk-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “devolution” mean in the UK?",
+     "optionen": [
+      "transferring certain powers from Westminster to Scotland, Wales and Northern Ireland",
+      "leaving the EU",
+      "abolishing the monarchy",
+      "privatising railways"
+     ],
+     "loesung": "transferring certain powers from Westminster to Scotland, Wales and Northern Ireland",
+     "erklaerung": "Scotland, Wales and Northern Ireland have their own parliaments or assemblies."
+    },
+    {
+     "id": "aeuk-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the “Windrush generation” refer to?",
+     "optionen": [
+      "people who came from Caribbean countries to Britain after 1948",
+      "soldiers in the Second World War",
+      "a group of pop musicians",
+      "farmers in Scotland"
+     ],
+     "loesung": "people who came from Caribbean countries to Britain after 1948",
+     "erklaerung": "Named after the ship HMT Empire Windrush."
+    },
+    {
+     "id": "aeuk-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Who has been the British monarch since 2022?",
+     "optionen": [
+      "King Charles III",
+      "Queen Elizabeth II",
+      "King George VI",
+      "Prince William"
+     ],
+     "loesung": "King Charles III",
+     "erklaerung": "Queen Elizabeth II died in September 2022 after 70 years on the throne."
+    },
+    {
+     "id": "aeuk-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the Commonwealth of Nations?",
+     "optionen": [
+      "a voluntary association of countries, most of them former parts of the British Empire",
+      "a British political party",
+      "a trading company",
+      "a military alliance"
+     ],
+     "loesung": "a voluntary association of countries, most of them former parts of the British Empire",
+     "erklaerung": "Members include India, Canada, Australia and Nigeria."
+    },
+    {
+     "id": "aeuk-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the parts of the UK with their capitals.",
+     "loesung": [
+      [
+       "England",
+       "London"
+      ],
+      [
+       "Scotland",
+       "Edinburgh"
+      ],
+      [
+       "Wales",
+       "Cardiff"
+      ],
+      [
+       "Northern Ireland",
+       "Belfast"
+      ]
+     ],
+     "erklaerung": "Great Britain = England, Scotland, Wales. The UK also includes Northern Ireland."
+    },
+    {
+     "id": "aeuk-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Great Britain and the United Kingdom mean exactly the same.",
+     "optionen": [
+      "The UK also includes Northern Ireland.",
+      "Great Britain is bigger than the UK.",
+      "Both include the Republic of Ireland."
+     ],
+     "begruendung": "The UK also includes Northern Ireland.",
+     "loesung": false,
+     "erklaerung": "Great Britain is the island with England, Scotland and Wales."
+    },
+    {
+     "id": "aeuk-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which argument did Leave campaigners often use in the Brexit debate?",
+     "optionen": [
+      "“Take back control” over laws, borders and money",
+      "joining the euro",
+      "more influence for Brussels",
+      "free movement without limits"
+     ],
+     "loesung": "“Take back control” over laws, borders and money",
+     "erklaerung": "Remain campaigners stressed economic risks and cooperation."
+    },
+    {
+     "id": "aeuk-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the role of the Prime Minister?",
+     "optionen": [
+      "head of government, usually the leader of the largest party in the House of Commons",
+      "head of state",
+      "leader of the House of Lords by birth",
+      "chief judge"
+     ],
+     "loesung": "head of government, usually the leader of the largest party in the House of Commons",
+     "erklaerung": "The monarch is head of state."
+    },
+    {
+     "id": "aeuk-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a typical feature of the British class debate?",
+     "optionen": [
+      "differences in education, accent and income influence opportunities",
+      "everybody goes to the same school",
+      "class plays no role at all",
+      "only the royal family has a class"
+     ],
+     "loesung": "differences in education, accent and income influence opportunities",
+     "erklaerung": "Private (“public”) schools and elite universities are often discussed."
+    },
+    {
+     "id": "aeuk-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In Britain, a “*public* school” is a free state school.",
+     "loesung": "private",
+     "erklaerung": "Confusingly, British “public schools” are expensive private schools."
+    },
+    {
+     "id": "aeuk-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “multicultural Britain” refer to?",
+     "optionen": [
+      "the diversity of cultures, religions and ethnic backgrounds in British society",
+      "a British TV channel",
+      "a law from 1066",
+      "only London"
+     ],
+     "loesung": "the diversity of cultures, religions and ethnic backgrounds in British society",
+     "erklaerung": "Migration from Commonwealth countries shaped modern Britain."
+    },
+    {
+     "id": "aeuk-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is the Good Friday Agreement (1998)?",
+     "optionen": [
+      "a peace agreement for Northern Ireland that ended most of the violence of the Troubles",
+      "a trade deal with the EU",
+      "a football treaty",
+      "the founding of the NHS"
+     ],
+     "loesung": "a peace agreement for Northern Ireland that ended most of the violence of the Troubles",
+     "erklaerung": "Brexit raised new questions about the Irish border."
+    },
+    {
+     "id": "aeuk-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase describes the UK electoral system for the House of Commons?",
+     "optionen": [
+      "first past the post: the candidate with the most votes in a constituency wins",
+      "proportional representation only",
+      "the Electoral College",
+      "the monarch chooses MPs"
+     ],
+     "loesung": "first past the post: the candidate with the most votes in a constituency wins",
+     "erklaerung": "Smaller parties often criticise this system."
+    },
+    {
+     "id": "aeuk-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is Westminster often used as a shorthand for?",
+     "optionen": [
+      "the UK Parliament and government",
+      "the royal family",
+      "the BBC",
+      "Scotland"
+     ],
+     "loesung": "the UK Parliament and government",
+     "erklaerung": "Metonymy: the place stands for the institution."
+    },
+    {
+     "id": "aeuk-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When was the NHS founded?",
+     "optionen": [
+      "1948",
+      "1918",
+      "1979",
+      "2001"
+     ],
+     "loesung": "1948",
+     "erklaerung": "It was part of the post-war welfare state."
+    }
+   ]
+  },
+  {
+   "id": "ae-usa",
+   "titel": "The United States",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeus-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What are the three branches of the US government?",
+     "optionen": [
+      "legislative (Congress), executive (President), judicial (Supreme Court)",
+      "House, Senate and Army",
+      "states, cities and counties",
+      "Democrats, Republicans and independents"
+     ],
+     "loesung": "legislative (Congress), executive (President), judicial (Supreme Court)",
+     "erklaerung": "Checks and balances keep each branch from becoming too powerful."
+    },
+    {
+     "id": "aeus-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What are “checks and balances”?",
+     "optionen": [
+      "each branch of government can limit the powers of the others",
+      "a banking system",
+      "tax rules",
+      "a type of election"
+     ],
+     "loesung": "each branch of government can limit the powers of the others",
+     "erklaerung": "Example: The President can veto laws; Congress can override a veto."
+    },
+    {
+     "id": "aeus-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which two chambers form Congress?",
+     "optionen": [
+      "the Senate and the House of Representatives",
+      "the House of Commons and the House of Lords",
+      "the Supreme Court and the Senate",
+      "the White House and the Pentagon"
+     ],
+     "loesung": "the Senate and the House of Representatives",
+     "erklaerung": "Each state has two senators; seats in the House depend on population."
+    },
+    {
+     "id": "aeus-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the American Dream?",
+     "optionen": [
+      "the belief that anyone can achieve success and a better life through hard work",
+      "a Hollywood film",
+      "a law about immigration",
+      "a holiday in July"
+     ],
+     "loesung": "the belief that anyone can achieve success and a better life through hard work",
+     "erklaerung": "Critics ask whether it is still realistic for everyone."
+    },
+    {
+     "id": "aeus-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the Second Amendment deal with?",
+     "optionen": [
+      "the right to keep and bear arms",
+      "freedom of speech",
+      "the abolition of slavery",
+      "women’s right to vote"
+     ],
+     "loesung": "the right to keep and bear arms",
+     "erklaerung": "It is central to the US gun debate."
+    },
+    {
+     "id": "aeus-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which event is Martin Luther King Jr.’s “I Have a Dream” speech (1963) connected with?",
+     "optionen": [
+      "the March on Washington during the civil rights movement",
+      "the end of the Second World War",
+      "the moon landing",
+      "the founding of the UN"
+     ],
+     "loesung": "the March on Washington during the civil rights movement",
+     "erklaerung": "The Civil Rights Act followed in 1964."
+    },
+    {
+     "id": "aeus-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who refused to give up her bus seat in Montgomery in 1955?",
+     "optionen": [
+      "Rosa Parks",
+      "Harriet Tubman",
+      "Michelle Obama",
+      "Maya Angelou"
+     ],
+     "loesung": "Rosa Parks",
+     "erklaerung": "Her arrest led to the Montgomery Bus Boycott."
+    },
+    {
+     "id": "aeus-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the metaphors for American society.",
+     "loesung": [
+      [
+       "melting pot",
+       "immigrants blend into one common culture"
+      ],
+      [
+       "salad bowl",
+       "cultures stay distinct but form a whole"
+      ],
+      [
+       "land of opportunity",
+       "success is possible for everyone"
+      ]
+     ],
+     "erklaerung": "The salad bowl image stresses diversity."
+    },
+    {
+     "id": "aeus-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is the Electoral College?",
+     "optionen": [
+      "the body of electors that formally chooses the President, based on state results",
+      "a university for politicians",
+      "a court",
+      "the US Senate"
+     ],
+     "loesung": "the body of electors that formally chooses the President, based on state results",
+     "erklaerung": "A candidate can win the presidency without winning the national popular vote."
+    },
+    {
+     "id": "aeus-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What was “Manifest Destiny”?",
+     "optionen": [
+      "the 19th-century belief that the USA was destined to expand across North America",
+      "a peace treaty",
+      "a type of ship",
+      "a modern TV show"
+     ],
+     "loesung": "the 19th-century belief that the USA was destined to expand across North America",
+     "erklaerung": "The expansion had devastating consequences for Native Americans."
+    },
+    {
+     "id": "aeus-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In which year was the Declaration of Independence adopted?",
+     "optionen": [
+      "1776",
+      "1492",
+      "1865",
+      "1918"
+     ],
+     "loesung": "1776",
+     "erklaerung": "4 July 1776, celebrated as Independence Day."
+    },
+    {
+     "id": "aeus-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which amendment abolished slavery?",
+     "optionen": [
+      "the 13th Amendment (1865)",
+      "the 1st Amendment",
+      "the 2nd Amendment",
+      "the 19th Amendment"
+     ],
+     "loesung": "the 13th Amendment (1865)",
+     "erklaerung": "It was ratified at the end of the Civil War."
+    },
+    {
+     "id": "aeus-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The President of the USA is elected directly by a simple national majority.",
+     "optionen": [
+      "The Electoral College formally elects the President.",
+      "Congress elects the President.",
+      "The Supreme Court elects the President."
+     ],
+     "begruendung": "The Electoral College formally elects the President.",
+     "loesung": false,
+     "erklaerung": "That is why the national popular vote and the result can differ."
+    },
+    {
+     "id": "aeus-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which two parties dominate US politics?",
+     "optionen": [
+      "Democrats and Republicans",
+      "Labour and Conservatives",
+      "Liberals and Greens",
+      "Federalists and Whigs"
+     ],
+     "loesung": "Democrats and Republicans",
+     "erklaerung": "This is called a two-party system."
+    },
+    {
+     "id": "aeus-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which argument do gun control supporters typically use?",
+     "optionen": [
+      "stricter laws could reduce gun deaths",
+      "the Constitution forbids all guns",
+      "guns are only used for hunting",
+      "there are no shootings in the USA"
+     ],
+     "loesung": "stricter laws could reduce gun deaths",
+     "erklaerung": "Opponents point to the Second Amendment and self-defence."
+    },
+    {
+     "id": "aeus-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “Black Lives Matter” stand for?",
+     "optionen": [
+      "a movement against racism and police violence against Black people",
+      "a fashion brand",
+      "a political party",
+      "a sports league"
+     ],
+     "loesung": "a movement against racism and police violence against Black people",
+     "erklaerung": "It became widely known after 2013 and especially in 2020."
+    },
+    {
+     "id": "aeus-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The US Congress consists of the Senate and the House of *Lords*.",
+     "loesung": "Representatives",
+     "erklaerung": "The House of Lords is part of the British Parliament."
+    },
+    {
+     "id": "aeus-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who are Native Americans?",
+     "optionen": [
+      "the Indigenous peoples of the territory of today’s USA",
+      "immigrants from Europe",
+      "people born in New York",
+      "British soldiers"
+     ],
+     "loesung": "the Indigenous peoples of the territory of today’s USA",
+     "erklaerung": "Many tribes were displaced, e.g. on the Trail of Tears (1830s)."
+    },
+    {
+     "id": "aeus-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the capital of the United States?",
+     "optionen": [
+      "Washington, D.C.",
+      "New York City",
+      "Los Angeles",
+      "Chicago"
+     ],
+     "loesung": "Washington, D.C.",
+     "erklaerung": "D.C. = District of Columbia."
+    },
+    {
+     "id": "aeus-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why is the American Dream often criticised today?",
+     "optionen": [
+      "inequality in income, education and health makes success harder for many",
+      "nobody works in the USA",
+      "the USA has no economy",
+      "it was never mentioned in American culture"
+     ],
+     "loesung": "inequality in income, education and health makes success harder for many",
+     "erklaerung": "Use concrete examples in a comment."
+    }
+   ]
+  },
+  {
+   "id": "ae-englishworld",
+   "titel": "English around the world",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-uk"
+   ],
+   "aufgaben": [
+    {
+     "id": "aewo-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who are the Indigenous peoples of Australia?",
+     "optionen": [
+      "Aboriginal and Torres Strait Islander peoples",
+      "Māori",
+      "Inuit",
+      "Zulu"
+     ],
+     "loesung": "Aboriginal and Torres Strait Islander peoples",
+     "erklaerung": "They have lived on the continent for tens of thousands of years."
+    },
+    {
+     "id": "aewo-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does the term “Stolen Generations” refer to?",
+     "optionen": [
+      "Aboriginal and Torres Strait Islander children forcibly removed from their families by Australian authorities",
+      "young people moving to cities",
+      "stolen paintings",
+      "a rock band"
+     ],
+     "loesung": "Aboriginal and Torres Strait Islander children forcibly removed from their families by Australian authorities",
+     "erklaerung": "Prime Minister Kevin Rudd apologised formally in 2008."
+    },
+    {
+     "id": "aewo-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the capital of Australia?",
+     "optionen": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+     ],
+     "loesung": "Canberra",
+     "erklaerung": "Canberra was built as a compromise between Sydney and Melbourne."
+    },
+    {
+     "id": "aewo-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "When did India become independent?",
+     "optionen": [
+      "1947",
+      "1857",
+      "1919",
+      "1962"
+     ],
+     "loesung": "1947",
+     "erklaerung": "Independence came together with the Partition into India and Pakistan."
+    },
+    {
+     "id": "aewo-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What role does English play in India?",
+     "optionen": [
+      "an official language of the central government alongside Hindi, important in business and education",
+      "it is forbidden",
+      "it is the only language",
+      "nobody speaks it"
+     ],
+     "loesung": "an official language of the central government alongside Hindi, important in business and education",
+     "erklaerung": "India has many languages; English connects regions."
+    },
+    {
+     "id": "aewo-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What was apartheid in South Africa?",
+     "optionen": [
+      "a system of racial segregation and discrimination (1948–1994)",
+      "a trade union",
+      "a type of music",
+      "a national park"
+     ],
+     "loesung": "a system of racial segregation and discrimination (1948–1994)",
+     "erklaerung": "It ended with the first democratic elections in 1994."
+    },
+    {
+     "id": "aewo-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who became South Africa’s first democratically elected president in 1994?",
+     "optionen": [
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "F. W. de Klerk",
+      "Thabo Mbeki"
+     ],
+     "loesung": "Nelson Mandela",
+     "erklaerung": "He had spent 27 years in prison."
+    },
+    {
+     "id": "aewo-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which two languages are official at federal level in Canada?",
+     "optionen": [
+      "English and French",
+      "English and Spanish",
+      "French and German",
+      "English and Inuktitut only"
+     ],
+     "loesung": "English and French",
+     "erklaerung": "Most French speakers live in Quebec."
+    },
+    {
+     "id": "aewo-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who are the Māori?",
+     "optionen": [
+      "the Indigenous Polynesian people of New Zealand",
+      "the Indigenous people of Australia",
+      "settlers from Britain",
+      "people from Canada"
+     ],
+     "loesung": "the Indigenous Polynesian people of New Zealand",
+     "erklaerung": "The Treaty of Waitangi (1840) is a founding document of New Zealand."
+    },
+    {
+     "id": "aewo-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the political status of Ireland?",
+     "optionen": [
+      "The Republic of Ireland is independent; Northern Ireland is part of the UK.",
+      "All of Ireland is part of the UK.",
+      "Ireland is part of Scotland.",
+      "Ireland is a US state."
+     ],
+     "loesung": "The Republic of Ireland is independent; Northern Ireland is part of the UK.",
+     "erklaerung": "The border question became important again after Brexit."
+    },
+    {
+     "id": "aewo-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Match the countries with their capitals.",
+     "loesung": [
+      [
+       "Canada",
+       "Ottawa"
+      ],
+      [
+       "New Zealand",
+       "Wellington"
+      ],
+      [
+       "Ireland",
+       "Dublin"
+      ],
+      [
+       "India",
+       "New Delhi"
+      ]
+     ],
+     "erklaerung": "Capitals are often not the largest cities."
+    },
+    {
+     "id": "aewo-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which African country has the largest population and English as an official language?",
+     "optionen": [
+      "Nigeria",
+      "Kenya",
+      "Ghana",
+      "South Africa"
+     ],
+     "loesung": "Nigeria",
+     "erklaerung": "Nigeria has more than 200 million inhabitants."
+    },
+    {
+     "id": "aewo-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "All English-speaking countries speak exactly the same English.",
+     "optionen": [
+      "There are many varieties with their own vocabulary and pronunciation.",
+      "English is the same everywhere.",
+      "Only British English is real English."
+     ],
+     "begruendung": "There are many varieties with their own vocabulary and pronunciation.",
+     "loesung": false,
+     "erklaerung": "Examples: Australian, Indian, Nigerian, Canadian English."
+    },
+    {
+     "id": "aewo-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the varieties of English with a typical word.",
+     "loesung": [
+      [
+       "American English",
+       "sidewalk"
+      ],
+      [
+       "British English",
+       "pavement"
+      ],
+      [
+       "Australian English",
+       "arvo (afternoon)"
+      ],
+      [
+       "Indian English",
+       "prepone (bring forward)"
+      ]
+     ],
+     "erklaerung": "Varieties reflect local histories and cultures."
+    },
+    {
+     "id": "aewo-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is meant by “post-colonial literature”?",
+     "optionen": [
+      "literature from former colonies dealing with colonialism, identity and independence",
+      "books about outer space",
+      "only British crime novels",
+      "literature written before 1500"
+     ],
+     "loesung": "literature from former colonies dealing with colonialism, identity and independence",
+     "erklaerung": "Writers like Chinua Achebe (Nigeria) or Salman Rushdie are often named."
+    },
+    {
+     "id": "aewo-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “reconciliation” mean in the Australian context?",
+     "optionen": [
+      "efforts to improve relations between Indigenous and non-Indigenous Australians",
+      "a sports competition",
+      "a trade agreement",
+      "the end of the monarchy"
+     ],
+     "loesung": "efforts to improve relations between Indigenous and non-Indigenous Australians",
+     "erklaerung": "It includes recognising past injustices."
+    },
+    {
+     "id": "aewo-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "The capital of Australia is *Sydney*.",
+     "loesung": "Canberra",
+     "erklaerung": "Sydney is the largest city, but Canberra is the capital."
+    },
+    {
+     "id": "aewo-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What was the “Partition” of 1947?",
+     "optionen": [
+      "the division of British India into India and Pakistan",
+      "the division of Germany",
+      "the split of the Beatles",
+      "the division of Ireland"
+     ],
+     "loesung": "the division of British India into India and Pakistan",
+     "erklaerung": "It caused mass migration and great violence."
+    },
+    {
+     "id": "aewo-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why is the Treaty of Waitangi important in New Zealand?",
+     "optionen": [
+      "it is a founding agreement between the British Crown and Māori chiefs, still central to debates on rights",
+      "it ended the Second World War",
+      "it created the rugby league",
+      "it made New Zealand part of Australia"
+     ],
+     "loesung": "it is a founding agreement between the British Crown and Māori chiefs, still central to debates on rights",
+     "erklaerung": "Its English and Māori versions differ in important points."
+    },
+    {
+     "id": "aewo-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “Rainbow Nation” refer to?",
+     "optionen": [
+      "post-apartheid South Africa as a diverse, multi-ethnic society",
+      "a gay rights parade",
+      "a weather phenomenon",
+      "a children’s TV show"
+     ],
+     "loesung": "post-apartheid South Africa as a diverse, multi-ethnic society",
+     "erklaerung": "The term was popularised by Archbishop Desmond Tutu."
+    }
+   ]
+  },
+  {
+   "id": "ae-dystopia",
+   "titel": "Utopia and dystopia",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ae-fiction"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeut-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is a dystopia?",
+     "optionen": [
+      "an imagined society that is frightening or oppressive",
+      "an ideal society",
+      "a historical report",
+      "a love story"
+     ],
+     "loesung": "an imagined society that is frightening or oppressive",
+     "erklaerung": "Dystopias often warn about trends in the present."
+    },
+    {
+     "id": "aeut-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Who coined the word “utopia” in 1516?",
+     "optionen": [
+      "Thomas More",
+      "George Orwell",
+      "William Shakespeare",
+      "Aldous Huxley"
+     ],
+     "loesung": "Thomas More",
+     "erklaerung": "From Greek: “ou-topos” (no place) and “eu-topos” (good place)."
+    },
+    {
+     "id": "aeut-003",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the dystopian novels with their authors.",
+     "loesung": [
+      [
+       "Nineteen Eighty-Four (1949)",
+       "George Orwell"
+      ],
+      [
+       "Brave New World (1932)",
+       "Aldous Huxley"
+      ],
+      [
+       "The Handmaid’s Tale (1985)",
+       "Margaret Atwood"
+      ],
+      [
+       "Fahrenheit 451 (1953)",
+       "Ray Bradbury"
+      ]
+     ],
+     "erklaerung": "These classics are often compared with modern societies."
+    },
+    {
+     "id": "aeut-004",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Match the concepts with the novels.",
+     "loesung": [
+      [
+       "Big Brother and Newspeak",
+       "Nineteen Eighty-Four"
+      ],
+      [
+       "soma and conditioning",
+       "Brave New World"
+      ],
+      [
+       "the Republic of Gilead",
+       "The Handmaid’s Tale"
+      ],
+      [
+       "firemen who burn books",
+       "Fahrenheit 451"
+      ]
+     ],
+     "erklaerung": "Key concepts help you compare texts in an exam."
+    },
+    {
+     "id": "aeut-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “doublethink” in Orwell’s Nineteen Eighty-Four?",
+     "optionen": [
+      "holding two contradictory beliefs at the same time and accepting both",
+      "thinking twice before acting",
+      "a chess strategy",
+      "a form of meditation"
+     ],
+     "loesung": "holding two contradictory beliefs at the same time and accepting both",
+     "erklaerung": "Party slogan: “War is peace. Freedom is slavery. Ignorance is strength.”"
+    },
+    {
+     "id": "aeut-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the main function of most dystopian fiction?",
+     "optionen": [
+      "to warn readers about dangerous developments in their own society",
+      "to describe the perfect future",
+      "to teach science",
+      "to entertain without any message"
+     ],
+     "loesung": "to warn readers about dangerous developments in their own society",
+     "erklaerung": "Dystopias exaggerate present tendencies."
+    },
+    {
+     "id": "aeut-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which is a typical feature of a dystopian society?",
+     "optionen": [
+      "surveillance and control of citizens",
+      "free and open elections",
+      "respect for individual freedom",
+      "free press"
+     ],
+     "loesung": "surveillance and control of citizens",
+     "erklaerung": "Others: propaganda, loss of individuality, conformity."
+    },
+    {
+     "id": "aeut-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "How is control achieved in Huxley’s Brave New World compared to Orwell’s Nineteen Eighty-Four?",
+     "optionen": [
+      "through pleasure, consumption and conditioning rather than open terror",
+      "through open terror only",
+      "there is no control",
+      "through democratic votes"
+     ],
+     "loesung": "through pleasure, consumption and conditioning rather than open terror",
+     "erklaerung": "Orwell’s state uses fear; Huxley’s uses happiness."
+    },
+    {
+     "id": "aeut-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which modern series of novels is a popular dystopia for young adults?",
+     "optionen": [
+      "The Hunger Games",
+      "Harry Potter",
+      "The Lord of the Rings",
+      "Pride and Prejudice"
+     ],
+     "loesung": "The Hunger Games",
+     "erklaerung": "By Suzanne Collins (2008–2010)."
+    },
+    {
+     "id": "aeut-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What is Kazuo Ishiguro’s Never Let Me Go (2005) about?",
+     "optionen": [
+      "young people raised as clones for organ donation",
+      "a ship lost at sea",
+      "a detective in London",
+      "a school for wizards"
+     ],
+     "loesung": "young people raised as clones for organ donation",
+     "erklaerung": "It raises questions about humanity and ethics."
+    },
+    {
+     "id": "aeut-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Dystopias are pure fantasy and have nothing to do with the real world.",
+     "optionen": [
+      "They usually exaggerate real tendencies such as surveillance or inequality.",
+      "They only describe other planets.",
+      "They are always set in the past."
+     ],
+     "begruendung": "They usually exaggerate real tendencies such as surveillance or inequality.",
+     "loesung": false,
+     "erklaerung": "Linking a dystopia to the present is a classic exam task."
+    },
+    {
+     "id": "aeut-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is propaganda?",
+     "optionen": [
+      "information used to influence people’s opinions, often one-sided or misleading",
+      "neutral news reporting",
+      "a type of poem",
+      "a scientific method"
+     ],
+     "loesung": "information used to influence people’s opinions, often one-sided or misleading",
+     "erklaerung": "Dystopian regimes control what people know."
+    },
+    {
+     "id": "aeut-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which present-day development is often compared with Orwell’s telescreens?",
+     "optionen": [
+      "constant data collection by smart devices",
+      "handwritten letters",
+      "public libraries",
+      "paper maps"
+     ],
+     "loesung": "constant data collection by smart devices",
+     "erklaerung": "Unlike telescreens, many people install such devices voluntarily."
+    },
+    {
+     "id": "aeut-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is an anti-hero?",
+     "optionen": [
+      "a protagonist who lacks typical heroic qualities",
+      "the villain of the story",
+      "a minor character",
+      "the narrator in every novel"
+     ],
+     "loesung": "a protagonist who lacks typical heroic qualities",
+     "erklaerung": "Winston Smith in Nineteen Eighty-Four is often described as an anti-hero."
+    },
+    {
+     "id": "aeut-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Brave New World was written by George *Orwell*.",
+     "loesung": "Huxley",
+     "erklaerung": "Aldous Huxley wrote Brave New World (1932), Orwell wrote Nineteen Eighty-Four (1949)."
+    },
+    {
+     "id": "aeut-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “conformity”?",
+     "optionen": [
+      "behaving in the same way as everyone else, following rules without question",
+      "rebellion against rules",
+      "a type of government",
+      "creativity"
+     ],
+     "loesung": "behaving in the same way as everyone else, following rules without question",
+     "erklaerung": "Dystopian heroes often start to resist conformity."
+    },
+    {
+     "id": "aeut-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which question fits a comment task on dystopian fiction?",
+     "optionen": [
+      "Is our society moving towards the world described in the novel?",
+      "How many pages does the novel have?",
+      "What colour is the cover?",
+      "When was the author born?"
+     ],
+     "loesung": "Is our society moving towards the world described in the novel?",
+     "erklaerung": "Comment tasks ask you to transfer and judge."
+    },
+    {
+     "id": "aeut-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is the Thought Police in Nineteen Eighty-Four?",
+     "optionen": [
+      "a secret police that punishes forbidden thoughts",
+      "a group of teachers",
+      "a TV show",
+      "a book club"
+     ],
+     "loesung": "a secret police that punishes forbidden thoughts",
+     "erklaerung": "It symbolises total control over the individual."
+    },
+    {
+     "id": "aeut-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What is the opposite of a dystopia?",
+     "optionen": [
+      "a utopia",
+      "a tragedy",
+      "a satire",
+      "a sonnet"
+     ],
+     "loesung": "a utopia",
+     "erklaerung": "Utopias describe ideal societies, which often turn out to have dark sides."
+    },
+    {
+     "id": "aeut-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why do many utopias turn into dystopias in literature?",
+     "optionen": [
+      "because enforcing one idea of perfection usually means restricting freedom",
+      "because authors run out of ideas",
+      "because utopias are always set on islands",
+      "because readers prefer sad endings"
+     ],
+     "loesung": "because enforcing one idea of perfection usually means restricting freedom",
+     "erklaerung": "Perfection for everyone requires control over everyone."
+    }
+   ]
+  },
+  {
+   "id": "ae-identity",
+   "titel": "Society and identity",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ae-operators"
+   ],
+   "aufgaben": [
+    {
+     "id": "aeid-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “identity” mean?",
+     "optionen": [
+      "the characteristics, beliefs and experiences that make a person who they are",
+      "the feeling of being accepted as part of a group or place",
+      "people who live outside the country their community originally came from",
+      "influence from people of the same age to behave in a certain way"
+     ],
+     "loesung": "the characteristics, beliefs and experiences that make a person who they are",
+     "erklaerung": "Example: Language is an important part of cultural identity.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “belonging” mean?",
+     "optionen": [
+      "the feeling of being accepted as part of a group or place",
+      "a fixed, oversimplified idea about a group of people",
+      "the process of growing up and becoming an adult",
+      "the characteristics, beliefs and experiences that make a person who they are"
+     ],
+     "loesung": "the feeling of being accepted as part of a group or place",
+     "erklaerung": "Example: She never had a sense of belonging in her new town.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “stereotype” mean?",
+     "optionen": [
+      "a fixed, oversimplified idea about a group of people",
+      "unfair treatment of people because of a characteristic such as ethnicity, gender or religion",
+      "an identity combining two cultures, e.g. Mexican-American",
+      "the feeling of being accepted as part of a group or place"
+     ],
+     "loesung": "a fixed, oversimplified idea about a group of people",
+     "erklaerung": "Example: The film plays with stereotypes about teenagers.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “discrimination” mean?",
+     "optionen": [
+      "unfair treatment of people because of a characteristic such as ethnicity, gender or religion",
+      "people who live outside the country their community originally came from",
+      "influence from people of the same age to behave in a certain way",
+      "a fixed, oversimplified idea about a group of people"
+     ],
+     "loesung": "unfair treatment of people because of a characteristic such as ethnicity, gender or religion",
+     "erklaerung": "Example: The law protects workers against discrimination.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “diaspora” mean?",
+     "optionen": [
+      "people who live outside the country their community originally came from",
+      "the process of growing up and becoming an adult",
+      "the characteristics, beliefs and experiences that make a person who they are",
+      "unfair treatment of people because of a characteristic such as ethnicity, gender or religion"
+     ],
+     "loesung": "people who live outside the country their community originally came from",
+     "erklaerung": "Example: The Indian diaspora in Britain is large.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "What does “coming of age” mean?",
+     "optionen": [
+      "the process of growing up and becoming an adult",
+      "an identity combining two cultures, e.g. Mexican-American",
+      "the feeling of being accepted as part of a group or place",
+      "people who live outside the country their community originally came from"
+     ],
+     "loesung": "the process of growing up and becoming an adult",
+     "erklaerung": "Example: Coming-of-age novels describe young people finding their way.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “hyphenated identity” mean?",
+     "optionen": [
+      "an identity combining two cultures, e.g. Mexican-American",
+      "influence from people of the same age to behave in a certain way",
+      "a fixed, oversimplified idea about a group of people",
+      "the process of growing up and becoming an adult"
+     ],
+     "loesung": "an identity combining two cultures, e.g. Mexican-American",
+     "erklaerung": "Example: Many writers explore their hyphenated identities.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What does “peer pressure” mean?",
+     "optionen": [
+      "influence from people of the same age to behave in a certain way",
+      "the characteristics, beliefs and experiences that make a person who they are",
+      "unfair treatment of people because of a characteristic such as ethnicity, gender or religion",
+      "an identity combining two cultures, e.g. Mexican-American"
+     ],
+     "loesung": "influence from people of the same age to behave in a certain way",
+     "erklaerung": "Example: He started smoking because of peer pressure.",
+     "tags": [
+      "vocabulary"
+     ]
+    },
+    {
+     "id": "aeid-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms with their meanings.",
+     "loesung": [
+      [
+       "identity",
+       "the characteristics, beliefs and experiences that make a person who they are"
+      ],
+      [
+       "belonging",
+       "the feeling of being accepted as part of a group or place"
+      ],
+      [
+       "stereotype",
+       "a fixed, oversimplified idea about a group of people"
+      ],
+      [
+       "discrimination",
+       "unfair treatment of people because of a characteristic such as ethnicity, gender or religion"
+      ]
+     ],
+     "erklaerung": "Use these words actively in your comments and analyses."
+    },
+    {
+     "id": "aeid-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Match the terms with their meanings.",
+     "loesung": [
+      [
+       "diaspora",
+       "people who live outside the country their community originally came from"
+      ],
+      [
+       "coming of age",
+       "the process of growing up and becoming an adult"
+      ],
+      [
+       "hyphenated identity",
+       "an identity combining two cultures, e.g. Mexican-American"
+      ],
+      [
+       "peer pressure",
+       "influence from people of the same age to behave in a certain way"
+      ]
+     ],
+     "erklaerung": "Use these words actively in your comments and analyses."
+    },
+    {
+     "id": "aeid-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is a “coming-of-age story”?",
+     "optionen": [
+      "a story about a young person growing up and finding their identity",
+      "a story about old age",
+      "a science-fiction story",
+      "a historical report"
+     ],
+     "loesung": "a story about a young person growing up and finding their identity",
+     "erklaerung": "Also called a “Bildungsroman” when it covers a longer development."
+    },
+    {
+     "id": "aeid-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “multiculturalism”?",
+     "optionen": [
+      "the coexistence of different cultures in one society, often supported by policy",
+      "the rule of one culture",
+      "a type of farming",
+      "a language course"
+     ],
+     "loesung": "the coexistence of different cultures in one society, often supported by policy",
+     "erklaerung": "Debates focus on integration and shared values."
+    },
+    {
+     "id": "aeid-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "What does “intersectionality” describe?",
+     "optionen": [
+      "how different forms of discrimination, e.g. by gender and ethnicity, can overlap",
+      "a road crossing",
+      "a type of school",
+      "a sports tactic"
+     ],
+     "loesung": "how different forms of discrimination, e.g. by gender and ethnicity, can overlap",
+     "erklaerung": "The term was coined by Kimberlé Crenshaw in 1989."
+    },
+    {
+     "id": "aeid-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Stereotypes are always negative.",
+     "optionen": [
+      "They can also seem positive but still oversimplify people.",
+      "Stereotypes are always true.",
+      "Stereotypes only exist in films."
+     ],
+     "begruendung": "They can also seem positive but still oversimplify people.",
+     "loesung": false,
+     "erklaerung": "Even “positive” stereotypes put pressure on people."
+    },
+    {
+     "id": "aeid-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Which phrase introduces a personal example in a comment on identity?",
+     "optionen": [
+      "Speaking from my own experience, …",
+      "According to the Prime Minister, …",
+      "Statistics clearly prove that …",
+      "Once upon a time, …"
+     ],
+     "loesung": "Speaking from my own experience, …",
+     "erklaerung": "Personal examples add authenticity but should be combined with general arguments."
+    },
+    {
+     "id": "aeid-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “gender equality”?",
+     "optionen": [
+      "equal rights, opportunities and treatment regardless of gender",
+      "the same clothes for everyone",
+      "a law about sports",
+      "a type of school uniform"
+     ],
+     "loesung": "equal rights, opportunities and treatment regardless of gender",
+     "erklaerung": "Debates include pay gaps and representation."
+    },
+    {
+     "id": "aeid-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "A *stereotype* is a detailed, accurate description of a single person.",
+     "loesung": "portrait",
+     "erklaerung": "A stereotype oversimplifies a whole group."
+    },
+    {
+     "id": "aeid-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Why is language often linked to identity?",
+     "optionen": [
+      "it carries culture, memories and a sense of community",
+      "because it is taught at school",
+      "because it is written down",
+      "because it is the same everywhere"
+     ],
+     "loesung": "it carries culture, memories and a sense of community",
+     "erklaerung": "Losing a language can feel like losing part of oneself."
+    },
+    {
+     "id": "aeid-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "What is “integration” in the context of migration?",
+     "optionen": [
+      "the process by which migrants become part of society while often keeping parts of their culture",
+      "forcing migrants to forget their culture",
+      "building walls",
+      "a school subject"
+     ],
+     "loesung": "the process by which migrants become part of society while often keeping parts of their culture",
+     "erklaerung": "Distinguish integration from assimilation, which means giving up one’s original culture."
+    },
+    {
+     "id": "aeid-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Which sentence uses “belonging” correctly?",
+     "optionen": [
+      "Moving schools three times left him without a sense of belonging.",
+      "He belonging to the club.",
+      "The belonging is on the table.",
+      "She belongings in London."
+     ],
+     "loesung": "Moving schools three times left him without a sense of belonging.",
+     "erklaerung": "Belonging is a noun; “to belong (to)” is the verb."
+    }
+   ]
+  }
+ ]
+}

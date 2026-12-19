@@ -5,6 +5,8 @@ import { recordAnswer, refreshUnlocks } from './learn.js';
 import { store } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
+import { kidMode } from './learn.js';
+import { readAloudButton } from './kids.js';
 
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -135,6 +137,7 @@ export function runSession({ items, round = null, riddle = null, onEnd }) {
     const fn = renderers[task.type];
     if (!fn) { area.append(h('p', 'muted', 'Unbekannter Aufgabentyp: ' + task.type)); api.done(true, {}); return; }
     fn(task, area, api);
+    if (kidMode() && store.state.profile && store.state.profile.readAloud) area.prepend(readAloudButton(area));
   }
 
   next();

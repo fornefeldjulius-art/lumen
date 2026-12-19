@@ -1,0 +1,33 @@
+{
+ "land": "BE",
+ "name": "Berlin",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Mittlerer Schulabschluss (MSA)",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abschluss10-2",
+   "name": "Erweiterte Berufsbildungsreife (eBBR)",
+   "abschluss": "ESA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

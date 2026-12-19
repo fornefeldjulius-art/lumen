@@ -1,0 +1,2807 @@
+{
+ "id": "abi-deutsch-literatur",
+ "titel": "Abitur Deutsch: Literatur",
+ "stufe": "abitur",
+ "fach": "deutsch",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Deutsch (Lesen, Schreiben: literarische Texte)",
+ "texte": {
+  "t-nachtzug": {
+   "titel": "Nachtzug (Übungsgedicht)",
+   "art": "Gedicht",
+   "zeilen": [
+    "Die Stadt zieht still an mir vorbei,",
+    "im Fenster brennt ein fremdes Licht,",
+    "die Gleise singen: Einerlei,",
+    "und was ich suche, find ich nicht.",
+    "",
+    "Die Häuser schlafen Wand an Wand,",
+    "ein Hund bellt einsam in die Nacht,",
+    "ich halte meine kalte Hand",
+    "ans Glas, das keinen Ausweg macht.",
+    "",
+    "Doch hinter Feldern, grau und weit,",
+    "beginnt ein Himmel, rot wie Glut –",
+    "vielleicht ist morgen schon die Zeit,",
+    "und mit dem Morgen wächst der Mut."
+   ]
+  },
+  "t-anruf": {
+   "titel": "Der Anruf (Übungstext, Auszug)",
+   "art": "Erzähltext",
+   "zeilen": [
+    "Das Handy vibrierte zum dritten Mal. Lena ließ es liegen.",
+    "Draußen fuhr der Bus vorbei, den sie eigentlich hatte nehmen",
+    "wollen. Warum rief er gerade jetzt an? Nach zwei Wochen",
+    "Schweigen? Sie stand auf, ging zum Fenster und wieder zurück.",
+    "Damals, im Sommer am See, hatte er gesagt, er werde sich immer",
+    "melden. Immer. Sie hatte ihm geglaubt.",
+    "Ich nehme nicht ab, dachte sie, ich nehme einfach nicht ab,",
+    "soll er doch merken, wie das ist.",
+    "Das Display leuchtete auf. Ihre Hand lag schon darauf, bevor",
+    "sie es wusste. Eine Sekunde. Zwei. Das Vibrieren hörte auf.",
+    "Im Zimmer war es plötzlich sehr still."
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "ad-operatoren",
+   "titel": "Operatoren und Anforderungsbereiche",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "de-operatoren"
+   ],
+   "aufgaben": [
+    {
+     "id": "adop-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „zusammenfassen“?",
+     "optionen": [
+      "wesentliche Aussagen knapp und strukturiert wiedergeben",
+      "Sachverhalte genau und sachlich darstellen",
+      "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen",
+      "etwas mit Beispielen und Zusatzinformationen verständlich machen"
+     ],
+     "loesung": "wesentliche Aussagen knapp und strukturiert wiedergeben",
+     "erklaerung": "„zusammenfassen“ gehört meist zum Anforderungsbereich I.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „beschreiben“?",
+     "optionen": [
+      "Sachverhalte genau und sachlich darstellen",
+      "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen",
+      "etwas mit Beispielen und Zusatzinformationen verständlich machen",
+      "Gemeinsamkeiten und Unterschiede nach Gesichtspunkten herausarbeiten"
+     ],
+     "loesung": "Sachverhalte genau und sachlich darstellen",
+     "erklaerung": "„beschreiben“ gehört meist zum Anforderungsbereich I.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „analysieren“?",
+     "optionen": [
+      "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen",
+      "etwas mit Beispielen und Zusatzinformationen verständlich machen",
+      "Gemeinsamkeiten und Unterschiede nach Gesichtspunkten herausarbeiten",
+      "auf Grundlage einer Analyse eine begründete Gesamtdeutung entwickeln"
+     ],
+     "loesung": "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen",
+     "erklaerung": "„analysieren“ gehört meist zum Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „erläutern“?",
+     "optionen": [
+      "etwas mit Beispielen und Zusatzinformationen verständlich machen",
+      "Gemeinsamkeiten und Unterschiede nach Gesichtspunkten herausarbeiten",
+      "auf Grundlage einer Analyse eine begründete Gesamtdeutung entwickeln",
+      "eine Frage abwägend mit Argumenten prüfen und begründet Stellung nehmen"
+     ],
+     "loesung": "etwas mit Beispielen und Zusatzinformationen verständlich machen",
+     "erklaerung": "„erläutern“ gehört meist zum Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „vergleichen“?",
+     "optionen": [
+      "Gemeinsamkeiten und Unterschiede nach Gesichtspunkten herausarbeiten",
+      "auf Grundlage einer Analyse eine begründete Gesamtdeutung entwickeln",
+      "eine Frage abwägend mit Argumenten prüfen und begründet Stellung nehmen",
+      "zu einem Sachverhalt ein begründetes Sachurteil fällen"
+     ],
+     "loesung": "Gemeinsamkeiten und Unterschiede nach Gesichtspunkten herausarbeiten",
+     "erklaerung": "„vergleichen“ gehört meist zum Anforderungsbereich II.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „interpretieren“?",
+     "optionen": [
+      "auf Grundlage einer Analyse eine begründete Gesamtdeutung entwickeln",
+      "eine Frage abwägend mit Argumenten prüfen und begründet Stellung nehmen",
+      "zu einem Sachverhalt ein begründetes Sachurteil fällen",
+      "ein begründetes Urteil auch nach eigenen Wertmaßstäben fällen"
+     ],
+     "loesung": "auf Grundlage einer Analyse eine begründete Gesamtdeutung entwickeln",
+     "erklaerung": "„interpretieren“ gehört meist zum Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „erörtern“?",
+     "optionen": [
+      "eine Frage abwägend mit Argumenten prüfen und begründet Stellung nehmen",
+      "zu einem Sachverhalt ein begründetes Sachurteil fällen",
+      "ein begründetes Urteil auch nach eigenen Wertmaßstäben fällen",
+      "einen eigenen Text produktiv nach Vorgaben verfassen"
+     ],
+     "loesung": "eine Frage abwägend mit Argumenten prüfen und begründet Stellung nehmen",
+     "erklaerung": "„erörtern“ gehört meist zum Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „beurteilen“?",
+     "optionen": [
+      "zu einem Sachverhalt ein begründetes Sachurteil fällen",
+      "wesentliche Aussagen knapp und strukturiert wiedergeben",
+      "Sachverhalte genau und sachlich darstellen",
+      "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen"
+     ],
+     "loesung": "zu einem Sachverhalt ein begründetes Sachurteil fällen",
+     "erklaerung": "„beurteilen“ gehört meist zum Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „bewerten“?",
+     "optionen": [
+      "ein begründetes Urteil auch nach eigenen Wertmaßstäben fällen",
+      "Sachverhalte genau und sachlich darstellen",
+      "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen",
+      "etwas mit Beispielen und Zusatzinformationen verständlich machen"
+     ],
+     "loesung": "ein begründetes Urteil auch nach eigenen Wertmaßstäben fällen",
+     "erklaerung": "„bewerten“ gehört meist zum Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „gestalten“?",
+     "optionen": [
+      "einen eigenen Text produktiv nach Vorgaben verfassen",
+      "Inhalt, Aufbau und sprachliche Mittel untersuchen und ihre Wirkung zeigen",
+      "etwas mit Beispielen und Zusatzinformationen verständlich machen",
+      "Gemeinsamkeiten und Unterschiede nach Gesichtspunkten herausarbeiten"
+     ],
+     "loesung": "einen eigenen Text produktiv nach Vorgaben verfassen",
+     "erklaerung": "„gestalten“ gehört meist zum Anforderungsbereich III.",
+     "tags": [
+      "operator"
+     ]
+    },
+    {
+     "id": "adop-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Operatoren den Anforderungsbereichen zu.",
+     "loesung": [
+      [
+       "zusammenfassen",
+       "I: Reproduktion"
+      ],
+      [
+       "analysieren",
+       "II: Reorganisation und Transfer"
+      ],
+      [
+       "erörtern",
+       "III: Reflexion und Problemlösung"
+      ]
+     ],
+     "erklaerung": "Je höher der Bereich, desto selbstständiger musst du denken und urteilen."
+    },
+    {
+     "id": "adop-012",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne zu: Was gehört in die Antwort?",
+     "loesung": [
+      [
+       "zusammenfassen",
+       "Präsens, eigene Worte, ohne Wertung"
+      ],
+      [
+       "analysieren",
+       "Belege mit Zeilenangabe und Wirkung"
+      ],
+      [
+       "beurteilen",
+       "begründetes Sachurteil"
+      ],
+      [
+       "gestalten",
+       "eigener Text in passender Textsorte"
+      ]
+     ],
+     "erklaerung": "Der Operator bestimmt, was eine vollständige Lösung ist."
+    },
+    {
+     "id": "adop-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen „beurteilen“ und „bewerten“?",
+     "optionen": [
+      "Beim Bewerten fließen ausdrücklich eigene Wertmaßstäbe ein.",
+      "Es gibt keinen Unterschied.",
+      "Beurteilen ist kürzer.",
+      "Bewerten verlangt keine Begründung."
+     ],
+     "loesung": "Beim Bewerten fließen ausdrücklich eigene Wertmaßstäbe ein.",
+     "erklaerung": "Beurteilen: Sachurteil nach fachlichen Kriterien. Bewerten: Werturteil, offen begründet."
+    },
+    {
+     "id": "adop-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Beim Operator „interpretieren“ reicht es, die sprachlichen Mittel aufzuzählen.",
+     "optionen": [
+      "Die Mittel müssen in eine begründete Gesamtdeutung eingeordnet werden.",
+      "Aufzählen ist genau gefordert.",
+      "Interpretieren heißt nur Inhalt wiedergeben."
+     ],
+     "begruendung": "Die Mittel müssen in eine begründete Gesamtdeutung eingeordnet werden.",
+     "loesung": false,
+     "erklaerung": "Eine Aufzählung ohne Funktion und Deutung bleibt im Anforderungsbereich I."
+    },
+    {
+     "id": "adop-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Aufgabe lautet: „Analysieren Sie den Text und erörtern Sie anschließend die These des Autors.“ Was bedeutet das für den Aufbau?",
+     "optionen": [
+      "zwei Teile: erst Analyse, dann eine eigene abwägende Auseinandersetzung",
+      "nur eine Inhaltsangabe",
+      "nur die eigene Meinung",
+      "eine Gedichtinterpretation"
+     ],
+     "loesung": "zwei Teile: erst Analyse, dann eine eigene abwägende Auseinandersetzung",
+     "erklaerung": "Verknüpfte Aufgaben haben mehrere Teile mit verschiedenen Operatoren."
+    },
+    {
+     "id": "adop-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Operator gehört zum Anforderungsbereich I?",
+     "optionen": [
+      "wiedergeben",
+      "interpretieren",
+      "erörtern",
+      "bewerten"
+     ],
+     "loesung": "wiedergeben",
+     "erklaerung": "Anforderungsbereich I: wiedergeben, zusammenfassen, beschreiben."
+    },
+    {
+     "id": "adop-017",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Operatoren vom einfachsten zum anspruchsvollsten Anforderungsbereich.",
+     "loesung": [
+      "zusammenfassen",
+      "erläutern",
+      "interpretieren"
+     ],
+     "erklaerung": "I: Wiedergabe, II: Bearbeitung, III: eigenständige Deutung."
+    },
+    {
+     "id": "adop-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „in Beziehung setzen“?",
+     "optionen": [
+      "Zusammenhänge zwischen zwei Texten oder Sachverhalten begründet herstellen",
+      "einen Text abschreiben",
+      "nur einen Text zusammenfassen",
+      "eine Grafik zeichnen"
+     ],
+     "loesung": "Zusammenhänge zwischen zwei Texten oder Sachverhalten begründet herstellen",
+     "erklaerung": "Typisch für Vergleiche oder für das Einbeziehen von Kontextwissen."
+    },
+    {
+     "id": "adop-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was verlangt der Operator „Stellung nehmen“?",
+     "optionen": [
+      "eine eigene, begründete Position zu einer Frage formulieren",
+      "den Text abschreiben",
+      "nur Fakten aufzählen",
+      "eine Grafik beschreiben"
+     ],
+     "loesung": "eine eigene, begründete Position zu einer Frage formulieren",
+     "erklaerung": "Die Begründung ist wichtiger als die Position selbst."
+    },
+    {
+     "id": "adop-020",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Beim Operator „zusammenfassen“ gehört *eine* Bewertung des Textes dazu.",
+     "loesung": "keine",
+     "erklaerung": "Eine Zusammenfassung bleibt sachlich und ohne Wertung."
+    }
+   ]
+  },
+  {
+   "id": "ad-handwerk",
+   "titel": "Einleitung, Inhaltsangabe und Zitieren",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ad-operatoren"
+   ],
+   "aufgaben": [
+    {
+     "id": "adhw-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in den Einleitungssatz einer Interpretation?",
+     "optionen": [
+      "Autor, Titel, Textsorte, Erscheinungsjahr und Thema",
+      "die eigene Meinung zum Text",
+      "eine ausführliche Inhaltsangabe",
+      "ein Zitat aus der Mitte des Textes"
+     ],
+     "loesung": "Autor, Titel, Textsorte, Erscheinungsjahr und Thema",
+     "erklaerung": "Danach folgt meist eine Deutungshypothese."
+    },
+    {
+     "id": "adhw-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "In welcher Zeitform schreibt man eine Inhaltsangabe?",
+     "optionen": [
+      "im Präsens",
+      "im Präteritum",
+      "im Futur",
+      "im Plusquamperfekt"
+     ],
+     "loesung": "im Präsens",
+     "erklaerung": "Vorzeitiges steht im Perfekt."
+    },
+    {
+     "id": "adhw-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gibt man in der Inhaltsangabe wörtliche Rede wieder?",
+     "optionen": [
+      "als indirekte Rede im Konjunktiv oder umschrieben",
+      "wörtlich mit Anführungszeichen",
+      "gar nicht, auch nicht sinngemäß",
+      "im Präteritum"
+     ],
+     "loesung": "als indirekte Rede im Konjunktiv oder umschrieben",
+     "erklaerung": "Beispiel: Er behauptet, er habe keine Zeit."
+    },
+    {
+     "id": "adhw-004",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In der Kurzgeschichte *verliebte* sich Jonas in seine Mitschülerin.",
+     "loesung": "verliebt",
+     "erklaerung": "Inhaltsangabe und Analyse stehen im Präsens."
+    },
+    {
+     "id": "adhw-005",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Vater sagt, er *hat* keine Zeit für seinen Sohn.",
+     "loesung": "habe",
+     "erklaerung": "Indirekte Rede steht im Konjunktiv I."
+    },
+    {
+     "id": "adhw-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie kennzeichnet man eine Auslassung in einem Zitat?",
+     "optionen": [
+      "mit eckigen Klammern und drei Punkten […]",
+      "mit runden Klammern (…)",
+      "gar nicht",
+      "mit einem Gedankenstrich"
+     ],
+     "loesung": "mit eckigen Klammern und drei Punkten […]",
+     "erklaerung": "Der Sinn des Zitats darf durch die Auslassung nicht verändert werden."
+    },
+    {
+     "id": "adhw-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie zitiert man korrekt?",
+     "optionen": [
+      "Die Erzählerin spricht von einem „fremden Licht“ (Z. 2).",
+      "Die Erzählerin spricht von einem fremden Licht.",
+      "„Die Erzählerin spricht von einem fremden Licht“ (Zeile ?).",
+      "Die Erzählerin spricht von einem (fremden Licht) Z2."
+     ],
+     "loesung": "Die Erzählerin spricht von einem „fremden Licht“ (Z. 2).",
+     "erklaerung": "Wörtliches in Anführungszeichen, dahinter die Fundstelle in Klammern."
+    },
+    {
+     "id": "adhw-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie kennzeichnest du ein Zitat innerhalb eines Zitats?",
+     "optionen": [
+      "mit halben Anführungszeichen ‚…‘",
+      "mit doppelten Klammern",
+      "mit Kursivschrift",
+      "gar nicht"
+     ],
+     "loesung": "mit halben Anführungszeichen ‚…‘",
+     "erklaerung": "Beispiel: „Sie rief: ‚Warte!‘ und lief los“ (Z. 4)."
+    },
+    {
+     "id": "adhw-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei einem Zitat, das sich über einen Zeilenwechsel zieht, die richtige Angabe?",
+     "optionen": [
+      "(Z. 3 f.)",
+      "(Z. 3)",
+      "(Z. 3–100)",
+      "(Zeile drei und so weiter)"
+     ],
+     "loesung": "(Z. 3 f.)",
+     "erklaerung": "„f.“ heißt „und folgende Zeile“, bei mehreren Zeilen „Z. 3–6“."
+    },
+    {
+     "id": "adhw-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wann passt man ein Zitat grammatisch an?",
+     "optionen": [
+      "wenn es in den eigenen Satz eingebaut wird; Änderungen stehen in eckigen Klammern",
+      "nie, Zitate darf man nie verändern",
+      "immer, ohne Kennzeichnung",
+      "nur bei Gedichten"
+     ],
+     "loesung": "wenn es in den eigenen Satz eingebaut wird; Änderungen stehen in eckigen Klammern",
+     "erklaerung": "Beispiel: Lena will zeigen, dass „er […] merken [soll], wie das ist“ (Z. 8)."
+    },
+    {
+     "id": "adhw-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Inhaltsangabe enthält Spannungselemente und Vorgriffe auf das Ende, damit sie interessant bleibt.",
+     "optionen": [
+      "Sie ist sachlich und gibt das Wesentliche in sinnvoller Reihenfolge wieder.",
+      "Sie soll möglichst spannend sein.",
+      "Sie besteht nur aus Zitaten."
+     ],
+     "begruendung": "Sie ist sachlich und gibt das Wesentliche in sinnvoller Reihenfolge wieder.",
+     "loesung": false,
+     "erklaerung": "Keine Spannung, keine Wertung, keine wörtliche Rede."
+    },
+    {
+     "id": "adhw-012",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Bringe die Teile einer Textinterpretation in die richtige Reihenfolge.",
+     "loesung": [
+      "Einleitung mit Deutungshypothese",
+      "kurze Inhaltsangabe",
+      "Analyse und Deutung mit Belegen",
+      "Schluss: Ergebnis und Bezug zur Hypothese"
+     ],
+     "erklaerung": "Der Schluss greift die Deutungshypothese wieder auf."
+    },
+    {
+     "id": "adhw-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Deutungshypothese?",
+     "optionen": [
+      "eine vorläufige Gesamtdeutung, die im Hauptteil überprüft wird",
+      "eine Zusammenfassung des Inhalts",
+      "die Biografie des Autors",
+      "eine Liste aller Stilmittel"
+     ],
+     "loesung": "eine vorläufige Gesamtdeutung, die im Hauptteil überprüft wird",
+     "erklaerung": "Am Ende wird sie bestätigt, erweitert oder verworfen."
+    },
+    {
+     "id": "adhw-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Angaben braucht ein Beleg im Text?",
+     "optionen": [
+      "Zeilen- oder Versangabe",
+      "Seitenzahl des Schulbuchs",
+      "Uhrzeit",
+      "Name des Lehrers"
+     ],
+     "loesung": "Zeilen- oder Versangabe",
+     "erklaerung": "Bei Gedichten: V. 3, bei Prosa: Z. 3, bei Dramen oft: V. 120 oder S. 12."
+    },
+    {
+     "id": "adhw-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Lena nimmt sich vor, sie *will* das Telefon nicht abnehmen (Z. 7).",
+     "loesung": "wolle",
+     "erklaerung": "Wiedergabe fremder Gedanken: Konjunktiv I."
+    },
+    {
+     "id": "adhw-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dienen Überleitungen zwischen Analyseabschnitten?",
+     "optionen": [
+      "Sie zeigen den gedanklichen Zusammenhang und machen den Text lesbar.",
+      "Sie verlängern den Text.",
+      "Sie ersetzen Belege.",
+      "Sie sind verboten."
+     ],
+     "loesung": "Sie zeigen den gedanklichen Zusammenhang und machen den Text lesbar.",
+     "erklaerung": "Beispiel: „Diese Einsamkeit spiegelt sich auch in der Form wider …“"
+    },
+    {
+     "id": "adhw-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formulierung passt in eine sachliche Analyse?",
+     "optionen": [
+      "Die Personifikation „die Gleise singen“ (V. 3) belebt die Umgebung.",
+      "Das Gedicht ist voll schön und traurig.",
+      "Ich finde, der Dichter übertreibt total.",
+      "Die Gleise singen, was echt komisch ist."
+     ],
+     "loesung": "Die Personifikation „die Gleise singen“ (V. 3) belebt die Umgebung.",
+     "erklaerung": "Fachbegriff, Beleg und Funktion gehören zusammen."
+    },
+    {
+     "id": "adhw-018",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Abkürzungen ihrer Bedeutung zu.",
+     "loesung": [
+      [
+       "Z.",
+       "Zeile"
+      ],
+      [
+       "V.",
+       "Vers"
+      ],
+      [
+       "f.",
+       "und folgende"
+      ],
+      [
+       "vgl.",
+       "vergleiche (sinngemäß)"
+      ]
+     ],
+     "erklaerung": "„vgl.“ steht vor sinngemäßen, nicht wörtlichen Belegen."
+    },
+    {
+     "id": "adhw-019",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Sinngemäße Wiedergaben brauchen keine Fundstelle.",
+     "optionen": [
+      "Auch Paraphrasen werden belegt, mit „vgl.“.",
+      "Nur wörtliche Zitate zählen.",
+      "Fundstellen sind in Deutsch unüblich."
+     ],
+     "begruendung": "Auch Paraphrasen werden belegt, mit „vgl.“.",
+     "loesung": false,
+     "erklaerung": "So kann der Leser jede Aussage am Text prüfen."
+    },
+    {
+     "id": "adhw-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formulierung leitet eine Deutungshypothese passend ein?",
+     "optionen": [
+      "Es lässt sich vermuten, dass …",
+      "Am Ende stirbt …",
+      "Ich habe das Gedicht gerne gelesen.",
+      "Zuerst kommt Strophe eins."
+     ],
+     "loesung": "Es lässt sich vermuten, dass …",
+     "erklaerung": "Vorsichtige Formulierungen zeigen, dass die Hypothese noch geprüft wird."
+    }
+   ]
+  },
+  {
+   "id": "ad-erzaehltechnik",
+   "titel": "Erzähltechnik",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-handwerk"
+   ],
+   "aufgaben": [
+    {
+     "id": "ader-001",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Erzählverhalten liegt im Textauszug vor?",
+     "text": "t-anruf",
+     "optionen": [
+      "personal: erzählt wird nah an Lenas Wahrnehmung",
+      "auktorial: ein kommentierender Erzähler weiß alles",
+      "neutral: nur äußere Vorgänge ohne Innensicht",
+      "Ich-Erzählung"
+     ],
+     "loesung": "personal: erzählt wird nah an Lenas Wahrnehmung",
+     "erklaerung": "Wir erfahren nur Lenas Gedanken und Gefühle, ein kommentierender Erzähler fehlt."
+    },
+    {
+     "id": "ader-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Darbietungsform liegt in Z. 3 f. vor („Warum rief er gerade jetzt an? Nach zwei Wochen Schweigen?“)?",
+     "text": "t-anruf",
+     "optionen": [
+      "erlebte Rede",
+      "wörtliche Rede",
+      "innerer Monolog",
+      "Erzählerbericht"
+     ],
+     "loesung": "erlebte Rede",
+     "erklaerung": "Gedanken in der 3. Person und im Präteritum, ohne Redebegleitsatz."
+    },
+    {
+     "id": "ader-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Darbietungsform liegt in Z. 7 f. vor („Ich nehme nicht ab, dachte sie …“)?",
+     "text": "t-anruf",
+     "optionen": [
+      "direkte Gedankenrede (Ich-Form, Präsens, mit Begleitsatz)",
+      "erlebte Rede",
+      "Erzählerbericht",
+      "indirekte Rede"
+     ],
+     "loesung": "direkte Gedankenrede (Ich-Form, Präsens, mit Begleitsatz)",
+     "erklaerung": "Ohne „dachte sie“ wäre es ein innerer Monolog."
+    },
+    {
+     "id": "ader-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was leistet die Passage in Z. 5 f. („Damals, im Sommer am See …“)?",
+     "text": "t-anruf",
+     "optionen": [
+      "Eine Rückblende liefert die Vorgeschichte der Enttäuschung.",
+      "Eine Vorausdeutung kündigt das Ende an.",
+      "Sie beschreibt den Bus.",
+      "Sie ist eine Regieanweisung."
+     ],
+     "loesung": "Eine Rückblende liefert die Vorgeschichte der Enttäuschung.",
+     "erklaerung": "Das Plusquamperfekt zeigt den Zeitsprung in die Vergangenheit."
+    },
+    {
+     "id": "ader-005",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt die Zeitgestaltung in Z. 9 f. („Eine Sekunde. Zwei.“)?",
+     "text": "t-anruf",
+     "optionen": [
+      "Zeitdehnung: Die Erzählzeit verlangsamt den Moment und erzeugt Spannung.",
+      "Zeitraffung: Wochen werden zusammengefasst.",
+      "Zeitdeckung bei einem Dialog.",
+      "Es gibt keine Zeitgestaltung."
+     ],
+     "loesung": "Zeitdehnung: Die Erzählzeit verlangsamt den Moment und erzeugt Spannung.",
+     "erklaerung": "Die Ellipsen zerlegen den Augenblick in Einzelschritte."
+    },
+    {
+     "id": "ader-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Deutung passt am besten zum Schluss (Z. 11)?",
+     "text": "t-anruf",
+     "optionen": [
+      "Die Stille zeigt die verpasste Chance und Lenas innere Leere.",
+      "Lena ist froh, dass alles vorbei ist.",
+      "Der Bus kommt zurück.",
+      "Der Anrufer steht vor der Tür."
+     ],
+     "loesung": "Die Stille zeigt die verpasste Chance und Lenas innere Leere.",
+     "erklaerung": "Das offene Ende lässt den inneren Konflikt ungelöst."
+    },
+    {
+     "id": "ader-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat die Wiederholung „melden. Immer.“ (Z. 6)?",
+     "text": "t-anruf",
+     "optionen": [
+      "Sie betont das gebrochene Versprechen.",
+      "Sie beschreibt das Wetter.",
+      "Sie zeigt, dass Lena lügt.",
+      "Sie ist ein Druckfehler."
+     ],
+     "loesung": "Sie betont das gebrochene Versprechen.",
+     "erklaerung": "Das isolierte „Immer.“ wirkt wie ein bitterer Nachhall."
+    },
+    {
+     "id": "ader-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Erzählverhalten zu.",
+     "loesung": [
+      [
+       "auktorial",
+       "allwissend, kommentiert, greift vor"
+      ],
+      [
+       "personal",
+       "aus Sicht einer Figur, nah an ihrem Bewusstsein"
+      ],
+      [
+       "neutral",
+       "wie eine Kamera, ohne Innensicht"
+      ]
+     ],
+     "erklaerung": "Erzählverhalten kann innerhalb eines Textes wechseln."
+    },
+    {
+     "id": "ader-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Darbietungsformen zu.",
+     "loesung": [
+      [
+       "erlebte Rede",
+       "Sie dachte: Warum gerade jetzt? → Warum rief er gerade jetzt an?"
+      ],
+      [
+       "innerer Monolog",
+       "Ich nehme nicht ab, soll er doch merken."
+      ],
+      [
+       "indirekte Rede",
+       "Sie sagte, sie nehme nicht ab."
+      ],
+      [
+       "Bewusstseinsstrom",
+       "ungeordnete Gedankenfetzen ohne Satzlogik"
+      ]
+     ],
+     "erklaerung": "Je unmittelbarer die Gedanken, desto näher ist der Leser an der Figur."
+    },
+    {
+     "id": "ader-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was unterscheidet das erzählende vom erlebenden Ich?",
+     "optionen": [
+      "Das erzählende Ich blickt mit Abstand zurück, das erlebende Ich steckt mitten im Geschehen.",
+      "Es gibt keinen Unterschied.",
+      "Das erlebende Ich ist immer der Autor.",
+      "Das erzählende Ich ist eine Nebenfigur."
+     ],
+     "loesung": "Das erzählende Ich blickt mit Abstand zurück, das erlebende Ich steckt mitten im Geschehen.",
+     "erklaerung": "Der Abstand ermöglicht Kommentar und Einsicht."
+    },
+    {
+     "id": "ader-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Zeitraffung?",
+     "optionen": [
+      "Die erzählte Zeit ist länger als die Erzählzeit.",
+      "Die Erzählzeit ist länger als die erzählte Zeit.",
+      "Beide sind gleich lang.",
+      "Die Geschichte wird rückwärts erzählt."
+     ],
+     "loesung": "Die erzählte Zeit ist länger als die Erzählzeit.",
+     "erklaerung": "Beispiel: „Drei Jahre vergingen.“"
+    },
+    {
+     "id": "ader-012",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Autor und Erzähler sind immer dieselbe Person.",
+     "optionen": [
+      "Der Erzähler ist eine vom Autor geschaffene Instanz im Text.",
+      "Weil der Autor den Text schreibt.",
+      "Das gilt nur für Romane."
+     ],
+     "begruendung": "Der Erzähler ist eine vom Autor geschaffene Instanz im Text.",
+     "loesung": false,
+     "erklaerung": "Darum schreibt man „der Erzähler schildert“, nicht „der Autor erzählt“."
+    },
+    {
+     "id": "ader-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein unzuverlässiger Erzähler?",
+     "optionen": [
+      "ein Erzähler, dessen Darstellung der Leser nicht ganz trauen kann",
+      "ein Erzähler, der oft schweigt",
+      "ein allwissender Erzähler",
+      "ein Erzähler, der nur Dialoge bringt"
+     ],
+     "loesung": "ein Erzähler, dessen Darstellung der Leser nicht ganz trauen kann",
+     "erklaerung": "Hinweise: Widersprüche, Erinnerungslücken, offensichtliche Selbsttäuschung."
+    },
+    {
+     "id": "ader-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Rahmenerzählung?",
+     "optionen": [
+      "Eine äußere Erzählung umschließt eine oder mehrere Binnenerzählungen.",
+      "eine Erzählung ohne Anfang",
+      "ein Gedicht im Roman",
+      "eine Erzählung in Briefen"
+     ],
+     "loesung": "Eine äußere Erzählung umschließt eine oder mehrere Binnenerzählungen.",
+     "erklaerung": "Beispiel: Theodor Storms „Der Schimmelreiter“."
+    },
+    {
+     "id": "ader-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Briefroman?",
+     "optionen": [
+      "ein Roman, der ganz oder überwiegend aus Briefen besteht",
+      "ein Roman über die Post",
+      "eine Sammlung von Gedichten",
+      "ein Drama mit Briefen"
+     ],
+     "loesung": "ein Roman, der ganz oder überwiegend aus Briefen besteht",
+     "erklaerung": "Bekanntes Beispiel: Goethes „Die Leiden des jungen Werthers“ (1774)."
+    },
+    {
+     "id": "ader-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung hat eine Vorausdeutung?",
+     "optionen": [
+      "Sie erzeugt Spannung auf das „Wie“, weil das „Was“ schon angedeutet ist.",
+      "Sie verlangsamt die Handlung.",
+      "Sie wiederholt den Anfang.",
+      "Sie verwirrt nur."
+     ],
+     "loesung": "Sie erzeugt Spannung auf das „Wie“, weil das „Was“ schon angedeutet ist.",
+     "erklaerung": "Beispiel: „Er ahnte nicht, dass er sie nie wiedersehen würde.“"
+    },
+    {
+     "id": "ader-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In Z. 3 f. liegt *wörtliche* Rede vor: Lena fragt sich, warum er gerade jetzt anruft.",
+     "loesung": "erlebte",
+     "erklaerung": "Ohne Anführungszeichen, in der 3. Person und im Präteritum: erlebte Rede."
+    },
+    {
+     "id": "ader-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was meint „Innensicht“?",
+     "optionen": [
+      "Der Erzähler gibt Gedanken und Gefühle einer Figur wieder.",
+      "Die Handlung spielt in einem Raum.",
+      "Der Erzähler beschreibt nur Äußeres.",
+      "Eine Figur erzählt aus dem Gefängnis."
+     ],
+     "loesung": "Der Erzähler gibt Gedanken und Gefühle einer Figur wieder.",
+     "erklaerung": "Außensicht: nur Sichtbares und Hörbares."
+    },
+    {
+     "id": "ader-019",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Analysiere in 5–7 Sätzen, wie der Auszug „Der Anruf“ Lenas inneren Konflikt darstellt. Nutze mindestens zwei Fachbegriffe und zwei Belege.",
+     "checkliste": [
+      "Konflikt benannt (Kränkung gegen Sehnsucht)",
+      "mindestens zwei Fachbegriffe richtig verwendet",
+      "mindestens zwei Belege mit Zeilenangabe",
+      "Wirkung der Mittel erklärt",
+      "Präsens und sachlicher Stil"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "Der Auszug zeigt Lenas Zerrissenheit zwischen Kränkung und Sehnsucht. Das personale Erzählverhalten bindet den Leser eng an ihre Wahrnehmung. In der erlebten Rede „Warum rief er gerade jetzt an?“ (Z. 3) wird ihre Unruhe unmittelbar spürbar, die rastlose Bewegung „zum Fenster und wieder zurück“ (Z. 4) unterstreicht sie. Die Rückblende in Z. 5 f. erklärt die Enttäuschung über das gebrochene Versprechen. Ihr Trotz äußert sich in der direkten Gedankenrede (Z. 7 f.), doch die Hand liegt „schon darauf, bevor sie es wusste“ (Z. 9 f.). Die Zeitdehnung am Ende macht deutlich, dass der Konflikt ungelöst bleibt.",
+     "erklaerung": "Vergleiche ehrlich mit der Musterlösung. Wichtiger als die Anzahl der Fachbegriffe ist, dass du ihre Funktion erklärst."
+    },
+    {
+     "id": "ader-020",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt der Satz „Ihre Hand lag schon darauf, bevor sie es wusste.“ (Z. 9 f.)?",
+     "text": "t-anruf",
+     "optionen": [
+      "Lenas Körper verrät eine Sehnsucht, die sie sich nicht eingesteht.",
+      "Lena hat das Handy verloren.",
+      "Lena ruft selbst jemanden an.",
+      "Lena schläft ein."
+     ],
+     "loesung": "Lenas Körper verrät eine Sehnsucht, die sie sich nicht eingesteht.",
+     "erklaerung": "Der Widerspruch zwischen Vorsatz und Handlung zeigt den inneren Konflikt."
+    }
+   ]
+  },
+  {
+   "id": "ad-drama",
+   "titel": "Dramenanalyse",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-handwerk"
+   ],
+   "aufgaben": [
+    {
+     "id": "addr-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Phasen des Dramas nach Gustav Freytag.",
+     "loesung": [
+      "Exposition",
+      "steigende Handlung",
+      "Höhepunkt (Peripetie)",
+      "fallende Handlung",
+      "Katastrophe (Lösung)"
+     ],
+     "erklaerung": "Freytags Pyramide beschreibt das klassische Fünf-Akt-Drama."
+    },
+    {
+     "id": "addr-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was leistet die Exposition?",
+     "optionen": [
+      "Sie führt in Figuren, Ort, Zeit und Grundkonflikt ein.",
+      "Sie bringt die Lösung.",
+      "Sie ist der Höhepunkt.",
+      "Sie ist das Nachwort."
+     ],
+     "loesung": "Sie führt in Figuren, Ort, Zeit und Grundkonflikt ein.",
+     "erklaerung": "Meist im ersten Akt."
+    },
+    {
+     "id": "addr-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein retardierendes Moment?",
+     "optionen": [
+      "eine scheinbare Rettung kurz vor der Katastrophe, die die Spannung verzögert",
+      "der erste Auftritt des Helden",
+      "das Ende des Stücks",
+      "eine Regieanweisung"
+     ],
+     "loesung": "eine scheinbare Rettung kurz vor der Katastrophe, die die Spannung verzögert",
+     "erklaerung": "Typisch im vierten Akt."
+    },
+    {
+     "id": "addr-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Teichoskopie (Mauerschau)?",
+     "optionen": [
+      "Eine Figur berichtet von gleichzeitigem Geschehen, das nicht auf der Bühne gezeigt wird.",
+      "ein Bericht über Vergangenes",
+      "ein Selbstgespräch",
+      "ein Lied im Drama"
+     ],
+     "loesung": "Eine Figur berichtet von gleichzeitigem Geschehen, das nicht auf der Bühne gezeigt wird.",
+     "erklaerung": "Der Botenbericht erzählt dagegen Vergangenes."
+    },
+    {
+     "id": "addr-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Stichomythie?",
+     "optionen": [
+      "ein schneller Wechsel von Rede und Gegenrede, oft Vers für Vers",
+      "ein langer Monolog",
+      "eine Pause im Stück",
+      "ein Bühnenbild"
+     ],
+     "loesung": "ein schneller Wechsel von Rede und Gegenrede, oft Vers für Vers",
+     "erklaerung": "Sie zeigt oft einen zugespitzten Konflikt."
+    },
+    {
+     "id": "addr-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Monolog?",
+     "optionen": [
+      "das Selbstgespräch einer Figur, die allein auf der Bühne ist",
+      "ein Gespräch zweier Figuren",
+      "ein Chor",
+      "eine Regieanweisung"
+     ],
+     "loesung": "das Selbstgespräch einer Figur, die allein auf der Bühne ist",
+     "erklaerung": "Er gibt Einblick in Gedanken und Entscheidungen."
+    },
+    {
+     "id": "addr-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Nebentext eines Dramas?",
+     "optionen": [
+      "Regieanweisungen und Angaben zu Ort, Figuren und Handlung",
+      "die Reden der Figuren",
+      "das Vorwort des Verlags",
+      "die Kritik in der Zeitung"
+     ],
+     "loesung": "Regieanweisungen und Angaben zu Ort, Figuren und Handlung",
+     "erklaerung": "Der Haupttext sind die Figurenreden."
+    },
+    {
+     "id": "addr-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Merkmale der geschlossenen und der offenen Dramenform zu.",
+     "loesung": [
+      [
+       "geschlossene Form",
+       "Einheit von Ort, Zeit und Handlung"
+      ],
+      [
+       "offene Form",
+       "viele Schauplätze, lose Szenenfolge"
+      ],
+      [
+       "Sprache der geschlossenen Form",
+       "gehoben, einheitlich, oft im Vers"
+      ],
+      [
+       "Sprache der offenen Form",
+       "auch Alltagssprache und Dialekt"
+      ]
+     ],
+     "erklaerung": "Beispiel offene Form: Büchners „Woyzeck“, geschlossene Form: Goethes „Iphigenie auf Tauris“."
+    },
+    {
+     "id": "addr-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Ständeklausel?",
+     "optionen": [
+      "die alte Regel, dass Tragödien nur von hohen Ständen handeln",
+      "ein Gesetz über Theaterkarten",
+      "die Einteilung in fünf Akte",
+      "die Regel, dass Komödien in Versen stehen"
+     ],
+     "loesung": "die alte Regel, dass Tragödien nur von hohen Ständen handeln",
+     "erklaerung": "Das bürgerliche Trauerspiel (z. B. Lessings „Emilia Galotti“, 1772) bricht damit."
+    },
+    {
+     "id": "addr-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welches Ziel verfolgt Brechts episches Theater?",
+     "optionen": [
+      "Der Zuschauer soll kritisch urteilen, statt sich mit den Figuren zu identifizieren.",
+      "Der Zuschauer soll vor allem mitleiden.",
+      "Das Stück soll nur unterhalten.",
+      "Die Handlung soll möglichst realistisch täuschen."
+     ],
+     "loesung": "Der Zuschauer soll kritisch urteilen, statt sich mit den Figuren zu identifizieren.",
+     "erklaerung": "Mittel: Verfremdungseffekt, Songs, Spruchbänder, Ansprache des Publikums."
+    },
+    {
+     "id": "addr-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Verfremdungseffekt?",
+     "optionen": [
+      "Bekanntes wird fremd gezeigt, damit man es kritisch betrachtet.",
+      "ein besonders spannender Moment",
+      "ein Kostümwechsel",
+      "eine Liebesszene"
+     ],
+     "loesung": "Bekanntes wird fremd gezeigt, damit man es kritisch betrachtet.",
+     "erklaerung": "Er durchbricht die Illusion, zum Beispiel durch Ansprache des Publikums."
+    },
+    {
+     "id": "addr-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Katharsis im aristotelischen Drama?",
+     "optionen": [
+      "die Reinigung des Zuschauers durch Furcht und Mitleid",
+      "das glückliche Ende",
+      "der Bruch mit allen Regeln",
+      "die Verwandlung des Helden"
+     ],
+     "loesung": "die Reinigung des Zuschauers durch Furcht und Mitleid",
+     "erklaerung": "Brecht lehnt diese Wirkung für sein Theater ab."
+    },
+    {
+     "id": "addr-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Beiseitesprechen?",
+     "optionen": [
+      "Eine Figur spricht so, dass nur das Publikum es hört, nicht die anderen Figuren.",
+      "ein Gespräch hinter der Bühne",
+      "ein Lied des Chors",
+      "ein Monolog am Ende"
+     ],
+     "loesung": "Eine Figur spricht so, dass nur das Publikum es hört, nicht die anderen Figuren.",
+     "erklaerung": "Es verrät dem Publikum heimliche Absichten."
+    },
+    {
+     "id": "addr-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Dialoganalyse untersucht man auch, wer das Gespräch lenkt und wie sich das Verhältnis der Figuren verändert.",
+     "optionen": [
+      "Gesprächsanteile, Strategien und Beziehung gehören zur Analyse.",
+      "Nur der Inhalt zählt.",
+      "Dialoge analysiert man nicht."
+     ],
+     "begruendung": "Gesprächsanteile, Strategien und Beziehung gehören zur Analyse.",
+     "loesung": true,
+     "erklaerung": "Typische Fragen: Wer spricht wie viel? Wer unterbricht? Wer setzt sich durch?"
+    },
+    {
+     "id": "addr-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Dramenform ist Dürrenmatts „Der Besuch der alten Dame“ (1956) nach eigener Bezeichnung?",
+     "optionen": [
+      "eine tragische Komödie",
+      "ein bürgerliches Trauerspiel",
+      "ein Volksstück ohne Konflikt",
+      "eine Oper"
+     ],
+     "loesung": "eine tragische Komödie",
+     "erklaerung": "Groteske und Tragik verbinden sich."
+    },
+    {
+     "id": "addr-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stück ist ein bürgerliches Trauerspiel des Sturm und Drang?",
+     "optionen": [
+      "Schillers „Kabale und Liebe“ (1784)",
+      "Goethes „Iphigenie auf Tauris“",
+      "Brechts „Mutter Courage“",
+      "Dürrenmatts „Die Physiker“"
+     ],
+     "loesung": "Schillers „Kabale und Liebe“ (1784)",
+     "erklaerung": "Konflikt zwischen bürgerlicher Tochter und adligem Sohn."
+    },
+    {
+     "id": "addr-017",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Begriffe der Szenenanalyse zu.",
+     "loesung": [
+      [
+       "Szene",
+       "kleinste Einheit, oft durch Auf- oder Abtritt begrenzt"
+      ],
+      [
+       "Akt",
+       "größerer Handlungsabschnitt"
+      ],
+      [
+       "Replik",
+       "Antwort einer Figur auf eine andere"
+      ],
+      [
+       "Regieanweisung",
+       "Hinweis zu Spielweise oder Ort"
+      ]
+     ],
+     "erklaerung": "Fachbegriffe machen deine Szenenanalyse präzise."
+    },
+    {
+     "id": "addr-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Teichoskopie berichtet von *vergangenem* Geschehen.",
+     "loesung": "gleichzeitigem",
+     "erklaerung": "Der Bericht über Vergangenes heißt Botenbericht."
+    },
+    {
+     "id": "addr-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zur Einordnung einer Szene in den Kontext?",
+     "optionen": [
+      "ihre Stellung im Handlungsverlauf und ihre Funktion für den Konflikt",
+      "die Länge des Stücks in Seiten",
+      "der Preis des Buches",
+      "die Lieblingsfigur des Lesers"
+     ],
+     "loesung": "ihre Stellung im Handlungsverlauf und ihre Funktion für den Konflikt",
+     "erklaerung": "Was war vorher, was folgt daraus?"
+    },
+    {
+     "id": "addr-020",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe eine Einleitung (3–4 Sätze) zur Analyse einer Dialogszene aus einem Drama deiner Wahl: Einordnung der Szene und Deutungshypothese.",
+     "checkliste": [
+      "Autor, Titel, Gattung, Jahr",
+      "Einordnung in den Handlungsverlauf",
+      "Deutungshypothese formuliert",
+      "Präsens und sachlicher Stil"
+     ],
+     "umfang": "3–4 Sätze",
+     "loesung": "In der vorliegenden Szene aus Friedrich Schillers bürgerlichem Trauerspiel „Kabale und Liebe“ (1784) treffen Luise und Ferdinand nach der Intrige des Präsidenten und seines Sekretärs Wurm aufeinander. Die Szene steht kurz vor dem Höhepunkt des Konflikts zwischen Liebe und Standesordnung. Es lässt sich vermuten, dass das Gespräch scheitert, weil beide nicht offen sprechen können, und dass gerade dieses Schweigen die Katastrophe vorbereitet.",
+     "erklaerung": "Die Musterlösung ist ein Beispiel. Bei einem anderen Drama zählt, ob alle Punkte der Checkliste erfüllt sind."
+    }
+   ]
+  },
+  {
+   "id": "ad-lyrik",
+   "titel": "Gedichtanalyse",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-handwerk"
+   ],
+   "aufgaben": [
+    {
+     "id": "adly-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Reimschema hat die erste Strophe (V. 1–4)?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "Kreuzreim (abab)",
+      "Paarreim (aabb)",
+      "umarmender Reim (abba)",
+      "kein Reim"
+     ],
+     "loesung": "Kreuzreim (abab)",
+     "erklaerung": "vorbei / Einerlei und Licht / nicht."
+    },
+    {
+     "id": "adly-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Metrum liegt vor?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "vierhebiger Jambus",
+      "dreihebiger Trochäus",
+      "Daktylus",
+      "freie Rhythmen"
+     ],
+     "loesung": "vierhebiger Jambus",
+     "erklaerung": "Die STADT zieht STILL an MIR vor-BEI: unbetont, betont, viermal."
+    },
+    {
+     "id": "adly-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Kadenzen haben die Versenden?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "durchgehend männlich (stumpf)",
+      "durchgehend weiblich (klingend)",
+      "abwechselnd männlich und weiblich",
+      "keine erkennbaren Kadenzen"
+     ],
+     "loesung": "durchgehend männlich (stumpf)",
+     "erklaerung": "Jeder Vers endet auf einer betonten Silbe: vorbei, Licht, Einerlei …"
+    },
+    {
+     "id": "adly-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt in „Die Häuser schlafen“ (V. 5) vor?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "Personifikation",
+      "Vergleich",
+      "Alliteration",
+      "Oxymoron"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Unbelebtes erhält menschliche Eigenschaften und wirkt abweisend still."
+    },
+    {
+     "id": "adly-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt in „rot wie Glut“ (V. 10) vor?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "Vergleich",
+      "Metapher",
+      "Anapher",
+      "Ellipse"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Der Vergleich mit „wie“ lässt den Himmel warm und lebendig wirken."
+    },
+    {
+     "id": "adly-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wo liegt ein Enjambement vor?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "von V. 7 zu V. 8 („ich halte meine kalte Hand / ans Glas …“)",
+      "von V. 1 zu V. 2",
+      "von V. 4 zu V. 5",
+      "von V. 11 zu V. 12"
+     ],
+     "loesung": "von V. 7 zu V. 8 („ich halte meine kalte Hand / ans Glas …“)",
+     "erklaerung": "Der Satz läuft über das Versende, die Bewegung der Hand zum Glas wird nachgebildet."
+    },
+    {
+     "id": "adly-007",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat das „Doch“ am Beginn der dritten Strophe (V. 9)?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "Es markiert eine Wende von Einsamkeit zu Hoffnung.",
+      "Es fasst die erste Strophe zusammen.",
+      "Es leitet eine Rückblende ein.",
+      "Es hat keine Funktion."
+     ],
+     "loesung": "Es markiert eine Wende von Einsamkeit zu Hoffnung.",
+     "erklaerung": "Auch die Farben wechseln: von „grau“ zu „rot wie Glut“."
+    },
+    {
+     "id": "adly-008",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Deutungshypothese passt am besten?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "Das Gedicht zeigt eine nächtliche Reise als Bild für innere Suche, die in vorsichtige Hoffnung mündet.",
+      "Das Gedicht beschreibt sachlich einen Fahrplan.",
+      "Das Gedicht kritisiert die Bahn.",
+      "Das Gedicht erzählt eine Liebesgeschichte mit Happy End."
+     ],
+     "loesung": "Das Gedicht zeigt eine nächtliche Reise als Bild für innere Suche, die in vorsichtige Hoffnung mündet.",
+     "erklaerung": "Reise, Suche (V. 4) und Morgen (V. 12) tragen die Deutung."
+    },
+    {
+     "id": "adly-009",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Strophen und Verse hat das Gedicht, wenn jede Strophe vier Verse hat?",
+     "text": "t-nachtzug",
+     "optionen": [
+      "3 Strophen mit je 4 Versen",
+      "4 Strophen mit je 3 Versen",
+      "2 Strophen mit je 6 Versen",
+      "1 Strophe mit 12 Versen"
+     ],
+     "loesung": "3 Strophen mit je 4 Versen",
+     "erklaerung": "Formangaben gehören an den Anfang der formalen Analyse."
+    },
+    {
+     "id": "adly-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Versmaße ihrem Betonungsmuster zu.",
+     "loesung": [
+      [
+       "Jambus",
+       "xX"
+      ],
+      [
+       "Trochäus",
+       "Xx"
+      ],
+      [
+       "Daktylus",
+       "Xxx"
+      ],
+      [
+       "Anapäst",
+       "xxX"
+      ]
+     ],
+     "erklaerung": "X = betonte Silbe, x = unbetonte Silbe."
+    },
+    {
+     "id": "adly-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Reimschemata zu.",
+     "loesung": [
+      [
+       "Paarreim",
+       "aabb"
+      ],
+      [
+       "Kreuzreim",
+       "abab"
+      ],
+      [
+       "umarmender Reim",
+       "abba"
+      ],
+      [
+       "Schweifreim",
+       "aabccb"
+      ]
+     ],
+     "erklaerung": "Das Reimschema ist ein Teil der formalen Analyse, aber erst mit Funktion wird es zur Deutung."
+    },
+    {
+     "id": "adly-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie ist ein Sonett aufgebaut?",
+     "optionen": [
+      "zwei Quartette und zwei Terzette (14 Verse)",
+      "drei Strophen mit je vier Versen",
+      "beliebig viele Verse ohne Reim",
+      "eine Strophe mit acht Versen"
+     ],
+     "loesung": "zwei Quartette und zwei Terzette (14 Verse)",
+     "erklaerung": "Häufig: Gegensatz oder Wendung zwischen Quartetten und Terzetten."
+    },
+    {
+     "id": "adly-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Alexandriner?",
+     "optionen": [
+      "ein sechshebiger Jambus mit Einschnitt (Zäsur) in der Mitte",
+      "ein vierhebiger Trochäus",
+      "ein Vers ohne Metrum",
+      "ein Reim aus drei Wörtern"
+     ],
+     "loesung": "ein sechshebiger Jambus mit Einschnitt (Zäsur) in der Mitte",
+     "erklaerung": "Typisch für das Barock, die Zäsur unterstützt Gegensätze."
+    },
+    {
+     "id": "adly-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das lyrische Ich?",
+     "optionen": [
+      "die Sprechinstanz im Gedicht, nicht gleichzusetzen mit dem Autor",
+      "der Autor selbst",
+      "der Leser",
+      "der Verlag"
+     ],
+     "loesung": "die Sprechinstanz im Gedicht, nicht gleichzusetzen mit dem Autor",
+     "erklaerung": "Wie beim Erzähler trennt man zwischen Autor und Sprecher."
+    },
+    {
+     "id": "adly-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Dinggedicht?",
+     "optionen": [
+      "ein Gedicht, das einen Gegenstand oder ein Tier genau betrachtet und darin Tieferes zeigt",
+      "ein Gedicht ohne Reim",
+      "ein Gedicht über Gefühle des Autors",
+      "ein Werbetext"
+     ],
+     "loesung": "ein Gedicht, das einen Gegenstand oder ein Tier genau betrachtet und darin Tieferes zeigt",
+     "erklaerung": "Beispiel: Rilkes „Der Panther“ (1902/03)."
+    },
+    {
+     "id": "adly-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung haben freie Rhythmen?",
+     "optionen": [
+      "Sie wirken offen und bewegt, oft wie spontane Rede.",
+      "Sie wirken streng geordnet.",
+      "Sie erzeugen immer Humor.",
+      "Sie haben keine Wirkung."
+     ],
+     "loesung": "Sie wirken offen und bewegt, oft wie spontane Rede.",
+     "erklaerung": "Freie Rhythmen haben kein festes Metrum und meist keinen Reim."
+    },
+    {
+     "id": "adly-017",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Schritte eines Gedichtvergleichs.",
+     "loesung": [
+      "Einleitung zu beiden Gedichten mit Vergleichsaspekt",
+      "Analyse des ersten Gedichts",
+      "Analyse des zweiten Gedichts mit Bezug zum ersten",
+      "Vergleich der Ergebnisse und Fazit"
+     ],
+     "erklaerung": "Alternativ kann man aspektgeleitet vergleichen (Aspekt für Aspekt)."
+    },
+    {
+     "id": "adly-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Das Gedicht hat einen *Paarreim*: vorbei – Licht – Einerlei – nicht.",
+     "loesung": "Kreuzreim",
+     "erklaerung": "a b a b: Die Reime kreuzen sich."
+    },
+    {
+     "id": "adly-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Volksliedstrophe?",
+     "optionen": [
+      "eine Strophe aus vier Versen mit Kreuzreim und meist drei oder vier Hebungen",
+      "eine Strophe mit 14 Versen",
+      "eine Strophe ohne Reim",
+      "ein Refrain im Popsong"
+     ],
+     "loesung": "eine Strophe aus vier Versen mit Kreuzreim und meist drei oder vier Hebungen",
+     "erklaerung": "Typisch für die Romantik, z. B. bei Eichendorff."
+    },
+    {
+     "id": "adly-020",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe eine Einleitung mit Deutungshypothese (3–4 Sätze) zum Gedicht „Nachtzug“.",
+     "checkliste": [
+      "Titel und Textsorte genannt",
+      "Thema in einem Satz",
+      "kurze Formangabe",
+      "Deutungshypothese mit „lässt sich vermuten“ o. Ä.",
+      "Präsens"
+     ],
+     "umfang": "3–4 Sätze",
+     "loesung": "Das Übungsgedicht „Nachtzug“ thematisiert eine nächtliche Zugfahrt, auf der das lyrische Ich Einsamkeit und Orientierungslosigkeit erlebt. Das Gedicht besteht aus drei Strophen mit je vier Versen im Kreuzreim und vierhebigen Jamben. Es lässt sich vermuten, dass die Reise als Bild für eine innere Suche steht, die am Ende in vorsichtige Hoffnung umschlägt.",
+     "erklaerung": "Prüfe besonders, ob deine Hypothese über den Inhalt hinausgeht."
+    }
+   ]
+  },
+  {
+   "id": "ad-stilmittel",
+   "titel": "Rhetorische und sprachliche Mittel",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-handwerk"
+   ],
+   "aufgaben": [
+    {
+     "id": "adst-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Wir wollen lernen. Wir wollen wachsen. Wir wollen gewinnen.“",
+     "optionen": [
+      "Anapher",
+      "Klimax",
+      "Litotes",
+      "Ellipse"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Wiederholung am Satzanfang: eindringlich, rhythmisch.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Er kam, er sah, er blieb, er schwieg.“",
+     "optionen": [
+      "Klimax",
+      "Vergleich",
+      "rhetorische Frage",
+      "Ironie"
+     ],
+     "loesung": "Klimax",
+     "erklaerung": "Steigerung in mehreren Schritten.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Die Zeit ist ein Dieb.“",
+     "optionen": [
+      "Metapher",
+      "Oxymoron",
+      "Euphemismus",
+      "Parallelismus"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Bildhafter Ausdruck ohne „wie“: Zeit nimmt uns etwas weg.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Der Wind flüstert in den Bäumen.“",
+     "optionen": [
+      "Personifikation",
+      "Alliteration",
+      "Chiasmus",
+      "Metapher"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Natur erhält menschliche Züge.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Sie war schnell wie der Blitz.“",
+     "optionen": [
+      "Vergleich",
+      "Metonymie",
+      "Anapher",
+      "Litotes"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Bild mit „wie“.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Ich habe es dir tausendmal gesagt.“",
+     "optionen": [
+      "Hyperbel",
+      "Synästhesie",
+      "Personifikation",
+      "rhetorische Frage"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Übertreibung zur Verstärkung.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Das war nicht gerade klug.“",
+     "optionen": [
+      "Litotes",
+      "Klimax",
+      "Oxymoron",
+      "Euphemismus"
+     ],
+     "loesung": "Litotes",
+     "erklaerung": "Untertreibung durch Verneinung des Gegenteils: Es war dumm.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „bittersüße Erinnerung“",
+     "optionen": [
+      "Oxymoron",
+      "Vergleich",
+      "Alliteration",
+      "Chiasmus"
+     ],
+     "loesung": "Oxymoron",
+     "erklaerung": "Verbindung zweier Gegensätze in einem Ausdruck.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Himmel und Hölle, Krieg und Frieden“",
+     "optionen": [
+      "Antithese",
+      "Oxymoron",
+      "Metonymie",
+      "Anapher"
+     ],
+     "loesung": "Antithese",
+     "erklaerung": "Gegenüberstellung von Gegensätzen.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Wer soll das bezahlen?“",
+     "optionen": [
+      "rhetorische Frage",
+      "Ellipse",
+      "Synästhesie",
+      "Personifikation"
+     ],
+     "loesung": "rhetorische Frage",
+     "erklaerung": "Frage ohne erwartete Antwort, die eine Meinung nahelegt.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Milch macht müde Männer munter.“",
+     "optionen": [
+      "Alliteration",
+      "Ironie",
+      "Klimax",
+      "Litotes"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Gleicher Anlaut, einprägsam.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Ende gut, alles gut.“",
+     "optionen": [
+      "Ellipse",
+      "Parallelismus",
+      "Vergleich",
+      "rhetorische Frage"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Unvollständiger Satz, knapp und eindringlich.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Er ist von uns gegangen.“",
+     "optionen": [
+      "Euphemismus",
+      "Metapher",
+      "Oxymoron",
+      "Metonymie"
+     ],
+     "loesung": "Euphemismus",
+     "erklaerung": "Beschönigung für „er ist gestorben“.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Die Krone dankt dem Volk.“",
+     "optionen": [
+      "Metonymie",
+      "Hyperbel",
+      "Alliteration",
+      "Synästhesie"
+     ],
+     "loesung": "Metonymie",
+     "erklaerung": "Ersatz durch einen sachlich verbundenen Begriff (Krone = König).",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Ein schöner Freund bist du!“",
+     "optionen": [
+      "Ironie",
+      "Antithese",
+      "Metonymie",
+      "Klimax"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Gemeint ist das Gegenteil.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Ich liebe dich, dich liebe ich.“",
+     "optionen": [
+      "Chiasmus",
+      "Ellipse",
+      "Parallelismus",
+      "Vergleich"
+     ],
+     "loesung": "Chiasmus",
+     "erklaerung": "Überkreuzstellung von Satzgliedern.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Er sah ein schreiendes Rot.“",
+     "optionen": [
+      "Synästhesie",
+      "Ironie",
+      "Metapher",
+      "Oxymoron"
+     ],
+     "loesung": "Synästhesie",
+     "erklaerung": "Vermischung von Sinneseindrücken (Sehen und Hören).",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Stilmittel liegt vor? „Wer wagt, gewinnt; wer zögert, verliert.“",
+     "optionen": [
+      "Parallelismus",
+      "Anapher",
+      "Hyperbel",
+      "Alliteration"
+     ],
+     "loesung": "Parallelismus",
+     "erklaerung": "Gleicher Satzbau in aufeinanderfolgenden Sätzen.",
+     "tags": [
+      "stilmittel"
+     ]
+    },
+    {
+     "id": "adst-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum reicht es in der Analyse nicht, ein Stilmittel zu benennen?",
+     "optionen": [
+      "Erst die Funktion im Textzusammenhang zeigt, was das Mittel leistet.",
+      "Benennen ist das Wichtigste.",
+      "Stilmittel haben keine Wirkung.",
+      "Weil Stilmittel verboten sind."
+     ],
+     "loesung": "Erst die Funktion im Textzusammenhang zeigt, was das Mittel leistet.",
+     "erklaerung": "Schema: Mittel + Beleg + Funktion/Wirkung."
+    },
+    {
+     "id": "adst-020",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Wortebene zu.",
+     "loesung": [
+      [
+       "Neologismus",
+       "neu gebildetes Wort"
+      ],
+      [
+       "Archaismus",
+       "veraltetes Wort"
+      ],
+      [
+       "Anglizismus",
+       "aus dem Englischen übernommenes Wort"
+      ],
+      [
+       "Diminutiv",
+       "Verkleinerungsform"
+      ]
+     ],
+     "erklaerung": "Auch die Wortwahl ist ein sprachliches Mittel."
+    },
+    {
+     "id": "adst-021",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Allegorie?",
+     "optionen": [
+      "die bildhafte Darstellung eines abstrakten Begriffs, oft als Person",
+      "ein Reim am Versende",
+      "eine Wiederholung",
+      "ein Gegensatz"
+     ],
+     "loesung": "die bildhafte Darstellung eines abstrakten Begriffs, oft als Person",
+     "erklaerung": "Beispiel: Der Tod als Sensenmann."
+    },
+    {
+     "id": "adst-022",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Symbol?",
+     "optionen": [
+      "ein konkreter Gegenstand, der auf etwas Allgemeines verweist",
+      "ein Satzzeichen",
+      "eine Übertreibung",
+      "ein Fremdwort"
+     ],
+     "loesung": "ein konkreter Gegenstand, der auf etwas Allgemeines verweist",
+     "erklaerung": "Beispiel: Die Taube als Symbol des Friedens."
+    }
+   ]
+  },
+  {
+   "id": "ad-epochen",
+   "titel": "Literarische Epochen: Aufklärung bis Gegenwart",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ad-erzaehltechnik",
+    "ad-lyrik"
+   ],
+   "aufgaben": [
+    {
+     "id": "adep-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Epochen zeitlich.",
+     "loesung": [
+      "Aufklärung",
+      "Sturm und Drang",
+      "Weimarer Klassik",
+      "Romantik",
+      "Realismus"
+     ],
+     "erklaerung": "Ungefähr: ab 1720, ab 1765, ab 1786, ab 1795, ab 1848."
+    },
+    {
+     "id": "adep-002",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Epochen zeitlich.",
+     "loesung": [
+      "Naturalismus",
+      "Expressionismus",
+      "Neue Sachlichkeit",
+      "Exilliteratur",
+      "Nachkriegsliteratur"
+     ],
+     "erklaerung": "Ungefähr: ab 1880, ab 1910, ab 1920, 1933–1945, ab 1945."
+    },
+    {
+     "id": "adep-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Vernunft, Toleranz, Erziehung des Menschen?",
+     "optionen": [
+      "Aufklärung",
+      "Sturm und Drang",
+      "Realismus",
+      "Exilliteratur"
+     ],
+     "loesung": "Aufklärung",
+     "erklaerung": "Typisches Werk: Lessing, „Nathan der Weise“ (1779).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Gefühl, Genie, Auflehnung gegen Regeln?",
+     "optionen": [
+      "Sturm und Drang",
+      "Weimarer Klassik",
+      "Naturalismus",
+      "Nachkriegsliteratur"
+     ],
+     "loesung": "Sturm und Drang",
+     "erklaerung": "Typisches Werk: Goethe, „Die Leiden des jungen Werthers“ (1774).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Humanität, Harmonie, Maß, Vorbild Antike?",
+     "optionen": [
+      "Weimarer Klassik",
+      "Romantik",
+      "Expressionismus",
+      "Aufklärung"
+     ],
+     "loesung": "Weimarer Klassik",
+     "erklaerung": "Typisches Werk: Goethe, „Iphigenie auf Tauris“ (1787).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Sehnsucht, Natur, Traum, das Unendliche?",
+     "optionen": [
+      "Romantik",
+      "Vormärz",
+      "Neue Sachlichkeit",
+      "Sturm und Drang"
+     ],
+     "loesung": "Romantik",
+     "erklaerung": "Typisches Werk: Eichendorff, „Aus dem Leben eines Taugenichts“ (1826).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: politisches Engagement, Kritik an Zensur und Obrigkeit?",
+     "optionen": [
+      "Vormärz",
+      "Realismus",
+      "Exilliteratur",
+      "Weimarer Klassik"
+     ],
+     "loesung": "Vormärz",
+     "erklaerung": "Typisches Werk: Heine, „Deutschland. Ein Wintermärchen“ (1844).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: genaue, aber verklärte Darstellung bürgerlicher Wirklichkeit?",
+     "optionen": [
+      "Realismus",
+      "Naturalismus",
+      "Nachkriegsliteratur",
+      "Romantik"
+     ],
+     "loesung": "Realismus",
+     "erklaerung": "Typisches Werk: Fontane, „Effi Briest“ (1895).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: genaue Abbildung sozialen Elends, Milieu und Vererbung?",
+     "optionen": [
+      "Naturalismus",
+      "Expressionismus",
+      "Aufklärung",
+      "Vormärz"
+     ],
+     "loesung": "Naturalismus",
+     "erklaerung": "Typisches Werk: Hauptmann, „Die Weber“ (1892).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Großstadt, Ich-Zerfall, Weltende, starke Bilder?",
+     "optionen": [
+      "Expressionismus",
+      "Neue Sachlichkeit",
+      "Sturm und Drang",
+      "Realismus"
+     ],
+     "loesung": "Expressionismus",
+     "erklaerung": "Typisches Werk: van Hoddis, „Weltende“ (1911).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: nüchterner Blick auf Großstadt und Arbeitswelt?",
+     "optionen": [
+      "Neue Sachlichkeit",
+      "Exilliteratur",
+      "Weimarer Klassik",
+      "Naturalismus"
+     ],
+     "loesung": "Neue Sachlichkeit",
+     "erklaerung": "Typisches Werk: Kästner, „Fabian“ (1931).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Literatur von Vertriebenen gegen den Nationalsozialismus?",
+     "optionen": [
+      "Exilliteratur",
+      "Nachkriegsliteratur",
+      "Romantik",
+      "Expressionismus"
+     ],
+     "loesung": "Exilliteratur",
+     "erklaerung": "Typisches Werk: Seghers, „Das siebte Kreuz“ (1942).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Zu welcher Epoche passen diese Merkmale: Trümmer, Schuld, Neuanfang in karger Sprache?",
+     "optionen": [
+      "Nachkriegsliteratur",
+      "Aufklärung",
+      "Vormärz",
+      "Neue Sachlichkeit"
+     ],
+     "loesung": "Nachkriegsliteratur",
+     "erklaerung": "Typisches Werk: Borchert, „Draußen vor der Tür“ (1947).",
+     "tags": [
+      "epoche"
+     ]
+    },
+    {
+     "id": "adep-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Werke ihrer Epoche zu.",
+     "loesung": [
+      [
+       "„Nathan der Weise“",
+       "Aufklärung"
+      ],
+      [
+       "„Die Räuber“",
+       "Sturm und Drang"
+      ],
+      [
+       "„Effi Briest“",
+       "Realismus"
+      ],
+      [
+       "„Die Weber“",
+       "Naturalismus"
+      ]
+     ],
+     "erklaerung": "Lessing 1779, Schiller 1781, Fontane 1895, Hauptmann 1892."
+    },
+    {
+     "id": "adep-015",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Werke ihrer Epoche zu.",
+     "loesung": [
+      [
+       "„Der Gott der Stadt“ (Heym)",
+       "Expressionismus"
+      ],
+      [
+       "„Mondnacht“ (Eichendorff)",
+       "Romantik"
+      ],
+      [
+       "„Inventur“ (Eich)",
+       "Nachkriegsliteratur"
+      ],
+      [
+       "„Der geteilte Himmel“ (Wolf)",
+       "Literatur der DDR"
+      ]
+     ],
+     "erklaerung": "Kontextwissen hilft, Motive richtig einzuordnen."
+    },
+    {
+     "id": "adep-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wofür steht die Ringparabel in Lessings „Nathan der Weise“?",
+     "optionen": [
+      "für religiöse Toleranz",
+      "für die Liebe zur Natur",
+      "für die Industrialisierung",
+      "für den Krieg"
+     ],
+     "loesung": "für religiöse Toleranz",
+     "erklaerung": "Keine der drei Religionen kann beweisen, die einzig wahre zu sein."
+    },
+    {
+     "id": "adep-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die „blaue Blume“?",
+     "optionen": [
+      "ein Symbol der Romantik für Sehnsucht und das Unendliche",
+      "ein Symbol des Naturalismus für Armut",
+      "ein Werk der Aufklärung",
+      "ein Motiv des Expressionismus für Krieg"
+     ],
+     "loesung": "ein Symbol der Romantik für Sehnsucht und das Unendliche",
+     "erklaerung": "Sie stammt aus Novalis’ „Heinrich von Ofterdingen“."
+    },
+    {
+     "id": "adep-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was meint „Trümmerliteratur“?",
+     "optionen": [
+      "Literatur nach 1945 über Zerstörung, Heimkehr und Schuld in schlichter Sprache",
+      "Literatur über antike Ruinen",
+      "Abenteuerromane des Realismus",
+      "Gedichte der Romantik über Burgen"
+     ],
+     "loesung": "Literatur nach 1945 über Zerstörung, Heimkehr und Schuld in schlichter Sprache",
+     "erklaerung": "Vertreter: Borchert, Böll, Eich."
+    },
+    {
+     "id": "adep-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Form ist typisch für Gegenwartsliteratur seit 1990?",
+     "optionen": [
+      "große Vielfalt: Wenderomane, Popliteratur, Dystopien, Autofiktion",
+      "nur strenge Sonette",
+      "ausschließlich Dramen in Versen",
+      "nur politische Lieder"
+     ],
+     "loesung": "große Vielfalt: Wenderomane, Popliteratur, Dystopien, Autofiktion",
+     "erklaerung": "Beispiele: Brussig, „Am kürzeren Ende der Sonnenallee“ (1999); Zeh, „Corpus Delicti“ (2009)."
+    },
+    {
+     "id": "adep-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Epochen haben scharfe Grenzen: An einem bestimmten Tag endet die eine und beginnt die nächste.",
+     "optionen": [
+      "Epochen überlappen sich, Jahreszahlen sind nur Orientierung.",
+      "Jede Epoche endet mit dem Tod eines Autors.",
+      "Epochen gibt es nur in der Malerei."
+     ],
+     "begruendung": "Epochen überlappen sich, Jahreszahlen sind nur Orientierung.",
+     "loesung": false,
+     "erklaerung": "Viele Autoren gehören mehreren Strömungen an, etwa Goethe."
+    },
+    {
+     "id": "adep-021",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Goethes „Werther“ gehört zur *Romantik*.",
+     "loesung": "Epoche des Sturm und Drang",
+     "erklaerung": "Der Briefroman von 1774 steht für Gefühl und Genie des Sturm und Drang."
+    },
+    {
+     "id": "adep-022",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aufgabe hat Epochenwissen in einer Interpretation?",
+     "optionen": [
+      "Es hilft, Motive und Aussagen im Kontext zu deuten, ersetzt aber nicht die Textarbeit.",
+      "Es ersetzt die Analyse.",
+      "Es gehört nur in die Einleitung.",
+      "Es ist im Abitur verboten."
+     ],
+     "loesung": "Es hilft, Motive und Aussagen im Kontext zu deuten, ersetzt aber nicht die Textarbeit.",
+     "erklaerung": "Kontext immer mit Textbelegen verbinden."
+    }
+   ]
+  },
+  {
+   "id": "ad-literatur-schreiben",
+   "titel": "Literarische Texte interpretieren und erörtern",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ad-erzaehltechnik",
+    "ad-drama",
+    "ad-lyrik"
+   ],
+   "aufgaben": [
+    {
+     "id": "adls-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Bausteine eines Analyse-Absatzes.",
+     "loesung": [
+      "Aussage (Deutungsschritt)",
+      "Beleg mit Zeilenangabe",
+      "Fachbegriff für das Mittel",
+      "Funktion und Bezug zur Deutungshypothese"
+     ],
+     "erklaerung": "So entsteht ein schlüssiger Absatz statt einer Aufzählung."
+    },
+    {
+     "id": "adls-002",
+     "typ": "reihenfolge",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Teile einer literarischen Erörterung.",
+     "loesung": [
+      "Einleitung mit Bezug auf Werk und Fragestellung",
+      "Erläuterung der These am Text",
+      "Argumente und Gegenargumente mit Textbezug",
+      "begründetes Urteil"
+     ],
+     "erklaerung": "Eine literarische Erörterung prüft eine Deutung oder These zu einem Werk."
+    },
+    {
+     "id": "adls-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was unterscheidet die Erörterung literarischer Texte von einer freien Erörterung?",
+     "optionen": [
+      "Die Argumente stützen sich vor allem auf das literarische Werk.",
+      "Man braucht keine Belege.",
+      "Man erzählt die Handlung nach.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Die Argumente stützen sich vor allem auf das literarische Werk.",
+     "erklaerung": "Typische Frage: „Ist Effi Briest Opfer oder Mitschuldige?“"
+    },
+    {
+     "id": "adls-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei einer Interpretation ein typischer Fehler?",
+     "optionen": [
+      "Nacherzählen statt deuten",
+      "Belege mit Zeilenangabe",
+      "Fachbegriffe verwenden",
+      "eine Deutungshypothese aufstellen"
+     ],
+     "loesung": "Nacherzählen statt deuten",
+     "erklaerung": "Jeder Absatz sollte einen Deutungsschritt enthalten."
+    },
+    {
+     "id": "adls-005",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Prüfling schreibt: „Das Gedicht ist traurig, weil es traurig klingt.“ Was fehlt?",
+     "optionen": [
+      "eine Begründung mit Textbelegen und Mitteln",
+      "eine Rechtschreibprüfung",
+      "ein Zitat aus einem anderen Gedicht",
+      "nichts"
+     ],
+     "loesung": "eine Begründung mit Textbelegen und Mitteln",
+     "erklaerung": "Zirkelschluss: Die Begründung wiederholt nur die Behauptung."
+    },
+    {
+     "id": "adls-006",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Schluss der Interpretation stellt man *neue* Deutungsaspekte ausführlich dar.",
+     "loesung": "keine",
+     "erklaerung": "Im Schluss fasst man Ergebnisse zusammen und prüft die Deutungshypothese."
+    },
+    {
+     "id": "adls-007",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Lena ist die *Erzählerin* des Auszugs „Der Anruf“.",
+     "loesung": "Hauptfigur",
+     "erklaerung": "Erzählt wird in der 3. Person: Lena ist Figur, nicht Erzählerin. Autor, Erzähler und Figur sind verschiedene Ebenen."
+    },
+    {
+     "id": "adls-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verbindest du textimmanente und textübergreifende Deutung?",
+     "optionen": [
+      "Erst am Text deuten, dann Kontext (Epoche, Biografie) ergänzend heranziehen",
+      "nur die Biografie des Autors erzählen",
+      "nur die Epoche beschreiben",
+      "gar nicht"
+     ],
+     "loesung": "Erst am Text deuten, dann Kontext (Epoche, Biografie) ergänzend heranziehen",
+     "erklaerung": "Kontext darf die Textarbeit nicht ersetzen."
+    },
+    {
+     "id": "adls-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du bei einem Gedichtvergleich mit einem zweiten Gedicht aus einer anderen Epoche vor?",
+     "optionen": [
+      "Gemeinsames Motiv benennen und Unterschiede in Form, Sprache und Haltung epochentypisch erklären",
+      "nur das erste Gedicht analysieren",
+      "beide Gedichte nacherzählen",
+      "die Gedichte nach Länge vergleichen"
+     ],
+     "loesung": "Gemeinsames Motiv benennen und Unterschiede in Form, Sprache und Haltung epochentypisch erklären",
+     "erklaerung": "Der Vergleichsaspekt steuert die ganze Arbeit."
+    },
+    {
+     "id": "adls-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zu einer gestaltenden Interpretation (z. B. innerer Monolog einer Figur)?",
+     "optionen": [
+      "Die Gestaltung bleibt nah am Text, an Figur, Situation und Sprache.",
+      "Man erfindet eine völlig neue Handlung.",
+      "Man schreibt eine Inhaltsangabe.",
+      "Man kritisiert den Autor."
+     ],
+     "loesung": "Die Gestaltung bleibt nah am Text, an Figur, Situation und Sprache.",
+     "erklaerung": "Oft folgt eine Reflexion über die eigenen Gestaltungsentscheidungen."
+    },
+    {
+     "id": "adls-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Deutungshypothese darf am Ende der Interpretation verändert werden.",
+     "optionen": [
+      "Sie ist vorläufig und wird am Text geprüft.",
+      "Sie darf nie verändert werden.",
+      "Man braucht keine Deutungshypothese."
+     ],
+     "begruendung": "Sie ist vorläufig und wird am Text geprüft.",
+     "loesung": true,
+     "erklaerung": "Ein ehrliches Ergebnis ist besser als eine starre Behauptung."
+    },
+    {
+     "id": "adls-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Überleitung passt zwischen Form- und Sprachanalyse?",
+     "optionen": [
+      "Neben der Form unterstreicht auch die Wortwahl die Einsamkeit des lyrischen Ichs.",
+      "Jetzt kommt die nächste Aufgabe.",
+      "Das war die Form, fertig.",
+      "Weiter geht’s mit Zeug."
+     ],
+     "loesung": "Neben der Form unterstreicht auch die Wortwahl die Einsamkeit des lyrischen Ichs.",
+     "erklaerung": "Überleitungen zeigen den roten Faden."
+    },
+    {
+     "id": "adls-013",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne den Aufgabenarten des Abiturs ein Beispiel zu.",
+     "loesung": [
+      [
+       "Interpretation literarischer Texte",
+       "Interpretieren Sie das Gedicht."
+      ],
+      [
+       "Erörterung literarischer Texte",
+       "Erörtern Sie, ob die Figur scheitern muss."
+      ],
+      [
+       "Analyse pragmatischer Texte",
+       "Analysieren Sie die Rede."
+      ],
+      [
+       "materialgestütztes Schreiben",
+       "Verfassen Sie auf Grundlage der Materialien einen Artikel."
+      ]
+     ],
+     "erklaerung": "Die Aufgabenarten können kombiniert werden."
+    },
+    {
+     "id": "adls-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie lang sollte die Inhaltsangabe innerhalb einer Interpretation sein?",
+     "optionen": [
+      "kurz: nur so viel, wie für das Verständnis der Analyse nötig ist",
+      "länger als die Analyse",
+      "eine Seite pro Strophe",
+      "sie entfällt immer"
+     ],
+     "loesung": "kurz: nur so viel, wie für das Verständnis der Analyse nötig ist",
+     "erklaerung": "Der Schwerpunkt liegt auf Analyse und Deutung."
+    },
+    {
+     "id": "adls-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was heißt „textimmanent“ interpretieren?",
+     "optionen": [
+      "nur aus dem Text selbst heraus deuten",
+      "nur mit Biografie deuten",
+      "den Text ins Englische übersetzen",
+      "den Text auswendig lernen"
+     ],
+     "loesung": "nur aus dem Text selbst heraus deuten",
+     "erklaerung": "Textübergreifend: mit Kontextwissen."
+    },
+    {
+     "id": "adls-016",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe einen Analyse-Absatz (4–6 Sätze) zur zweiten Strophe von „Nachtzug“ (V. 5–8).",
+     "checkliste": [
+      "Deutungsschritt am Absatzanfang",
+      "mindestens zwei Mittel mit Fachbegriff",
+      "Belege mit Versangabe",
+      "Funktion erklärt",
+      "Bezug zur Gesamtdeutung"
+     ],
+     "umfang": "4–6 Sätze",
+     "loesung": "In der zweiten Strophe verstärkt sich die Einsamkeit des lyrischen Ichs. Die Personifikation „Die Häuser schlafen Wand an Wand“ (V. 5) zeigt eine Umgebung, die zwar dicht gedrängt, aber abweisend und unerreichbar ist. Der einsam bellende Hund (V. 6) spiegelt die Lage des Sprechers. Das Enjambement in V. 7 f. bildet die Bewegung der „kalte[n] Hand“ zum Fenster nach, das „keinen Ausweg macht“ (V. 8). So wird die Scheibe zum Bild einer Grenze, die das Ich von der Welt trennt.",
+     "erklaerung": "Vergleiche Aufbau und Belege. Andere Deutungen sind erlaubt, wenn sie am Text begründet sind."
+    },
+    {
+     "id": "adls-017",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Erörtere in 6–8 Sätzen: Ist das Ende von „Der Anruf“ (Z. 9–11) eher ein Zeichen von Stärke oder von Schwäche Lenas?",
+     "checkliste": [
+      "These und Gegenthese",
+      "Argumente mit Textbelegen",
+      "Abwägung mit Konnektoren (jedoch, dagegen …)",
+      "begründetes Fazit"
+     ],
+     "umfang": "6–8 Sätze",
+     "loesung": "Auf den ersten Blick wirkt Lenas Verhalten stark: Sie setzt ihren Vorsatz um und lässt den Anruf verstreichen (Z. 10). Damit gibt sie dem Anrufer zurück, was er ihr angetan hat, wie die direkte Gedankenrede (Z. 7 f.) zeigt. Dagegen spricht jedoch, dass ihre Hand „schon darauf“ liegt, „bevor sie es wusste“ (Z. 9 f.). Ihr Körper verrät die Sehnsucht, die ihr Kopf verbietet. Auch die „plötzlich sehr still[e]“ Stimmung (Z. 11) wirkt nicht wie Erleichterung, sondern wie Verlust. Insgesamt überwiegt daher der Eindruck innerer Schwäche: Lena handelt aus Kränkung, nicht aus Freiheit.",
+     "erklaerung": "Beide Positionen sind möglich. Entscheidend ist die Begründung am Text."
+    },
+    {
+     "id": "adls-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit einem Text um, den du schwer verstehst?",
+     "optionen": [
+      "mehrmals lesen, Schlüsselstellen markieren und eine vorläufige Hypothese bilden, die du am Text prüfst",
+      "sofort mit dem Schreiben beginnen",
+      "nur die Einleitung schreiben",
+      "den Text überspringen"
+     ],
+     "loesung": "mehrmals lesen, Schlüsselstellen markieren und eine vorläufige Hypothese bilden, die du am Text prüfst",
+     "erklaerung": "Planung spart in der Prüfung Zeit beim Schreiben."
+    },
+    {
+     "id": "adls-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat ein Schreibplan in der Prüfung?",
+     "optionen": [
+      "Er ordnet Deutungsschritte und Belege, bevor der Fließtext entsteht.",
+      "Er ersetzt den Text.",
+      "Er wird mit bewertet und muss sehr lang sein.",
+      "Er ist nur für Mathe gedacht."
+     ],
+     "loesung": "Er ordnet Deutungsschritte und Belege, bevor der Fließtext entsteht.",
+     "erklaerung": "Zehn Minuten Planung verhindern Wiederholungen und Lücken."
+    },
+    {
+     "id": "adls-020",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In der Analyse zitiert man *ohne* Zeilenangaben.",
+     "loesung": "mit",
+     "erklaerung": "Belege brauchen immer die Fundstelle."
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,6 @@
-// Lädt die Themen (data/topics.json) und alle Aufgaben-Dateien (data/tasks/*.json).
+// Lädt die Themen (data/topics.json), alle Aufgaben-Dateien (data/tasks/*.json),
+// die Lernpakete (content/packs/*.json) und die Länder-Profile (content/laender/*.json).
+import { convertPack } from './packs.js';
 export const content = {
   subjects: [],
   topics: [],
@@ -11,6 +13,9 @@ export const content = {
   writing: [],   // Schreibaufgaben (data/writing.json)
   modules: [],   // Prüfungstrainer-Module (data/modules/*.json)
   mini: [],      // kleine Schreibaufgaben für die Tagesrunde
+  packs: [],     // geladene Lernpakete: { id, titel, stufe, fach, grundlage }
+  laender: {},   // Kürzel -> Name (content/laender/index.json)
+  laenderHinweis: '',
 };
 
 export async function loadContent() {
@@ -33,6 +38,16 @@ export async function loadContent() {
       content.taskList[t.id].push(task);
     }
   });
+  // Lernpakete: fehlerhafte Aufgaben werden übersprungen (das Prüf-Skript meldet sie vorher)
+  try {
+    const idx = await getJSON('content/packs/index.json');
+    const packs = await Promise.all((idx.pakete || []).map(f => getJSON('content/packs/' + f).catch(() => null)));
+    for (const p of packs) if (p) addPack(p);
+  } catch { /* noch keine Pakete */ }
+  try {
+    const l = await getJSON('content/laender/index.json');
+    content.laender = l.laender || {}; content.laenderHinweis = l.hinweis || '';
+  } catch { content.laender = {}; }
   // Prüfungsmodule: jede Datei aus data/modules/index.json, fehlerhafte werden übersprungen
   try {
     const idx = await getJSON('data/modules/index.json');
@@ -42,6 +57,33 @@ export async function loadContent() {
   try { const w = await getJSON('data/writing.json'); content.writing = w.prompts || []; Object.assign(content.texts, w.texts || {}); }
   catch { content.writing = []; }
   return content;
+}
+
+// Ein Lernpaket einhängen: Knoten werden Themen auf der Karte, Aufgaben laufen wie alle anderen
+export function addPack(pack) {
+  const r = convertPack(pack);
+  if (r.errors.length) console.warn('Lumen: Paket', pack.id, r.errors);
+  for (const t of r.topics) {
+    if (content.byTopic[t.id]) continue;
+    content.topics.push(t); content.byTopic[t.id] = t; content.taskList[t.id] = [];
+  }
+  Object.assign(content.texts, r.texts);
+  Object.assign(content.audios, r.audios);
+  for (const task of r.tasks) {
+    if (content.tasks[task.id] || !content.taskList[task.topic]) continue;
+    content.tasks[task.id] = task; content.taskList[task.topic].push(task);
+  }
+  content.packs.push({ id: pack.id, titel: pack.titel, stufe: pack.stufe, fach: pack.fach, grundlage: pack.grundlage });
+  return r;
+}
+
+// Länder-Profil laden (Kürzel wie „NW“), null wenn es fehlt
+const landCache = {};
+export async function loadLand(name) {
+  const k = Object.keys(content.laender).find(x => content.laender[x] === name);
+  if (!k) return null;
+  if (!(k in landCache)) landCache[k] = await getJSON('content/laender/' + k + '.json').catch(() => null);
+  return landCache[k];
 }
 
 async function getJSON(url) {
@@ -95,6 +137,13 @@ export function syncOwn(own) {
         if (wrong.length === 3) add({ id: c.id + '-mc', lv: 1, type: 'mc', q: `Was heißt „${c.a}“?`, options: [c.b, ...wrong], answer: 0, explain: `${c.a} = ${c.b}` });
         const i = c.ex ? c.ex.toLowerCase().indexOf(c.a.toLowerCase()) : -1;
         if (i >= 0) add({ id: c.id + '-gap', lv: 2, type: 'gap', q: c.ex.slice(0, i) + '___' + c.ex.slice(i + c.a.length), hint: `(${c.b})`, accept: [c.ex.slice(i, i + c.a.length)], explain: c.ex });
+      } else if (t.kind === 'term') {
+        // Begriff und Definition: Definition auswählen, Begriff zur Definition finden, Definition frei erklären
+        const wrongDef = others(k, 'b'), wrongTerm = others(k, 'a');
+        if (wrongDef.length === 3) add({ id: c.id + '-def', lv: 1, type: 'mc', q: `Was bedeutet „${c.a}“?`, options: [c.b, ...wrongDef], answer: 0, explain: `${c.a}: ${c.b}${more}` });
+        if (wrongTerm.length === 3) add({ id: c.id + '-term', lv: 2, type: 'mc', q: `Welcher Begriff passt? ${c.b}`, options: [c.a, ...wrongTerm], answer: 0, explain: `${c.a}: ${c.b}${more}` });
+        add({ id: c.id + '-name', lv: 2, type: 'gap', q: `${c.b} → Begriff: ___`, accept: alts(c.a), explain: `${c.a}: ${c.b}${more}` });
+        add({ id: c.id + '-q', lv: 3, type: 'short', q: `Erkläre den Begriff „${c.a}“.`, sample: c.b, keywords: keywordsFrom(c.b), explain: c.ex || 'Vergleiche mit deiner Erklärung.' });
       } else {
         add({ id: c.id + '-q', lv: 1, type: 'short', q: c.a, sample: c.b, keywords: keywordsFrom(c.b), explain: c.ex || 'Vergleiche mit deiner Antwort.' });
         const wrong = others(k, 'b');

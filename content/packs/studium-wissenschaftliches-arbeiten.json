@@ -1,0 +1,3187 @@
+{
+ "id": "studium-wissenschaftliches-arbeiten",
+ "titel": "Wissenschaftliches Arbeiten",
+ "stufe": "studium",
+ "fach": "wissenschaftliches-arbeiten",
+ "klassen": [],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Fachübergreifende Grundlagen wissenschaftlichen Arbeitens (Recherche, Quellenkritik, Zitieren, Aufbau, Methoden, gute wissenschaftliche Praxis)",
+ "knoten": [
+  {
+   "id": "wa-thema",
+   "titel": "Thema finden und Forschungsfrage formulieren",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "wath-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was macht eine gute Forschungsfrage aus?",
+     "optionen": [
+      "Sie ist klar, eingegrenzt und mit den verfügbaren Mitteln beantwortbar.",
+      "Sie ist möglichst allgemein.",
+      "Sie lässt sich mit Ja oder Nein beantworten.",
+      "Sie enthält schon die Antwort."
+     ],
+     "loesung": "Sie ist klar, eingegrenzt und mit den verfügbaren Mitteln beantwortbar.",
+     "erklaerung": "Zu breite Fragen führen zu oberflächlichen Arbeiten."
+    },
+    {
+     "id": "wath-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Frage ist am besten eingegrenzt?",
+     "optionen": [
+      "Wie wirkt sich ein Handyverbot auf die Konzentration von Siebtklässlern an zwei Kölner Schulen aus?",
+      "Wie wirken Handys?",
+      "Sind Handys gut oder schlecht?",
+      "Was ist Technik?"
+     ],
+     "loesung": "Wie wirkt sich ein Handyverbot auf die Konzentration von Siebtklässlern an zwei Kölner Schulen aus?",
+     "erklaerung": "Gegenstand, Zielgruppe und Rahmen sind benannt."
+    },
+    {
+     "id": "wath-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Exposé?",
+     "optionen": [
+      "eine kurze Planung der Arbeit mit Thema, Frage, Methode, Gliederung und Zeitplan",
+      "die fertige Arbeit",
+      "das Literaturverzeichnis",
+      "eine Zusammenfassung am Ende"
+     ],
+     "loesung": "eine kurze Planung der Arbeit mit Thema, Frage, Methode, Gliederung und Zeitplan",
+     "erklaerung": "Es dient zur Abstimmung mit der Betreuung."
+    },
+    {
+     "id": "wath-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Forschungsstand?",
+     "optionen": [
+      "der Überblick darüber, was zu einem Thema bereits untersucht wurde",
+      "die eigene Meinung zum Thema",
+      "die Anzahl der Seiten",
+      "der Abgabetermin"
+     ],
+     "loesung": "der Überblick darüber, was zu einem Thema bereits untersucht wurde",
+     "erklaerung": "Er zeigt die Lücke, die die eigene Arbeit füllen will."
+    },
+    {
+     "id": "wath-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Hypothese?",
+     "optionen": [
+      "eine überprüfbare Vermutung über einen Zusammenhang",
+      "eine bewiesene Tatsache",
+      "eine Frage ohne Antwortmöglichkeit",
+      "ein Zitat"
+     ],
+     "loesung": "eine überprüfbare Vermutung über einen Zusammenhang",
+     "erklaerung": "Beispiel: Mehr Schlaf führt zu besseren Testergebnissen."
+    },
+    {
+     "id": "wath-006",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Schritte zur Themenfindung.",
+     "loesung": [
+      "Interessengebiet wählen",
+      "erste Recherche zum Forschungsstand",
+      "Thema eingrenzen",
+      "Forschungsfrage formulieren"
+     ],
+     "erklaerung": "Danach folgen Methode und Gliederung."
+    },
+    {
+     "id": "wath-007",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum sind Ja/Nein-Fragen als Forschungsfragen oft ungünstig?",
+     "optionen": [
+      "Sie verkürzen komplexe Zusammenhänge und laden zu einseitigen Antworten ein.",
+      "Sie sind immer zu lang.",
+      "Sie sind verboten.",
+      "Sie lassen sich nicht schreiben."
+     ],
+     "loesung": "Sie verkürzen komplexe Zusammenhänge und laden zu einseitigen Antworten ein.",
+     "erklaerung": "Besser: Wie …? Inwiefern …? Welche …?"
+    },
+    {
+     "id": "wath-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Erkenntnisinteresse“?",
+     "optionen": [
+      "das Ziel, das die Arbeit mit ihrer Frage verfolgt",
+      "die Note, die man erreichen will",
+      "das Lieblingsbuch",
+      "der Umfang"
+     ],
+     "loesung": "das Ziel, das die Arbeit mit ihrer Frage verfolgt",
+     "erklaerung": "Warum ist die Frage relevant?"
+    },
+    {
+     "id": "wath-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Rolle spielt die Betreuung bei der Themenfindung?",
+     "optionen": [
+      "Sie hilft, Thema und Frage realistisch einzugrenzen, und sollte früh einbezogen werden.",
+      "Sie schreibt die Arbeit.",
+      "Sie wird erst bei der Abgabe informiert.",
+      "Sie hat damit nichts zu tun."
+     ],
+     "loesung": "Sie hilft, Thema und Frage realistisch einzugrenzen, und sollte früh einbezogen werden.",
+     "erklaerung": "Sprechstunden früh nutzen."
+    },
+    {
+     "id": "wath-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Thema und Fragestellung?",
+     "optionen": [
+      "Das Thema benennt den Gegenstand, die Fragestellung das konkrete Problem, das untersucht wird.",
+      "Es gibt keinen Unterschied.",
+      "Die Fragestellung ist immer der Titel.",
+      "Das Thema ist immer eine Frage."
+     ],
+     "loesung": "Das Thema benennt den Gegenstand, die Fragestellung das konkrete Problem, das untersucht wird.",
+     "erklaerung": "Thema: Social Media und Jugendliche. Frage: Wie beeinflusst … ?"
+    },
+    {
+     "id": "wath-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Je breiter ein Thema, desto leichter lässt sich eine gute Hausarbeit schreiben.",
+     "optionen": [
+      "Breite Themen führen zu Oberflächlichkeit; Eingrenzung macht Tiefe möglich.",
+      "Breite Themen sind immer einfacher.",
+      "Das Thema spielt keine Rolle."
+     ],
+     "begruendung": "Breite Themen führen zu Oberflächlichkeit; Eingrenzung macht Tiefe möglich.",
+     "loesung": false,
+     "erklaerung": "Lieber ein kleiner Ausschnitt gründlich."
+    },
+    {
+     "id": "wath-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Methode hilft beim Eingrenzen eines Themas?",
+     "optionen": [
+      "W-Fragen stellen: wer, was, wann, wo, warum",
+      "möglichst viele Bücher kaufen",
+      "sofort mit dem Schreiben beginnen",
+      "das Thema wechseln"
+     ],
+     "loesung": "W-Fragen stellen: wer, was, wann, wo, warum",
+     "erklaerung": "Auch Mindmaps und Clustering helfen."
+    },
+    {
+     "id": "wath-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dient ein Zeitplan?",
+     "optionen": [
+      "Arbeitsschritte bis zur Abgabe realistisch zu verteilen, mit Puffer",
+      "um die Note festzulegen",
+      "um Quellen zu zitieren",
+      "um Folien zu gestalten"
+     ],
+     "loesung": "Arbeitsschritte bis zur Abgabe realistisch zu verteilen, mit Puffer",
+     "erklaerung": "Recherche, Lesen, Schreiben, Überarbeiten, Korrektur."
+    },
+    {
+     "id": "wath-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Operationalisierung?",
+     "optionen": [
+      "die Festlegung, wie ein Begriff messbar gemacht wird",
+      "das Zitieren einer Quelle",
+      "die Gliederung der Arbeit",
+      "das Abstract"
+     ],
+     "loesung": "die Festlegung, wie ein Begriff messbar gemacht wird",
+     "erklaerung": "Beispiel: „Konzentration“ = Fehler in einem Aufmerksamkeitstest."
+    },
+    {
+     "id": "wath-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in die Einleitung einer Arbeit?",
+     "optionen": [
+      "Hinführung, Problem, Forschungsfrage, Ziel und Vorgehen",
+      "alle Ergebnisse im Detail",
+      "das Literaturverzeichnis",
+      "der Lebenslauf"
+     ],
+     "loesung": "Hinführung, Problem, Forschungsfrage, Ziel und Vorgehen",
+     "erklaerung": "Die Einleitung ist die Landkarte der Arbeit."
+    },
+    {
+     "id": "wath-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Arbeitsthese?",
+     "optionen": [
+      "eine vorläufige Annahme, die im Verlauf der Arbeit geprüft wird",
+      "das Ergebnis der Arbeit",
+      "eine Zitierregel",
+      "ein Literaturtipp"
+     ],
+     "loesung": "eine vorläufige Annahme, die im Verlauf der Arbeit geprüft wird",
+     "erklaerung": "Sie darf am Ende auch verworfen werden."
+    },
+    {
+     "id": "wath-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Frage hilft, die Relevanz eines Themas zu prüfen?",
+     "optionen": [
+      "Für wen und warum ist die Antwort wichtig?",
+      "Wie viele Seiten habe ich?",
+      "Welche Schriftart passt?",
+      "Wie heißt mein Betreuer?"
+     ],
+     "loesung": "Für wen und warum ist die Antwort wichtig?",
+     "erklaerung": "Relevanz kann wissenschaftlich oder gesellschaftlich sein."
+    },
+    {
+     "id": "wath-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Forschungsfrage ist empirisch beantwortbar?",
+     "optionen": [
+      "Wie viele Stunden pro Woche nutzen Studierende im ersten Semester eine Lernplattform?",
+      "Ist Lernen schön?",
+      "Was ist der Sinn des Lebens?",
+      "Sollte jeder Mathe mögen?"
+     ],
+     "loesung": "Wie viele Stunden pro Woche nutzen Studierende im ersten Semester eine Lernplattform?",
+     "erklaerung": "Empirisch: durch Beobachtung oder Messung prüfbar."
+    },
+    {
+     "id": "wath-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein „roter Faden“?",
+     "optionen": [
+      "der erkennbare Zusammenhang aller Teile mit der Forschungsfrage",
+      "eine Markierung im Buch",
+      "die Seitenzahl",
+      "ein Zitat"
+     ],
+     "loesung": "der erkennbare Zusammenhang aller Teile mit der Forschungsfrage",
+     "erklaerung": "Jedes Kapitel sollte zur Beantwortung beitragen."
+    },
+    {
+     "id": "wath-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Abstract?",
+     "optionen": [
+      "eine kurze Zusammenfassung von Frage, Methode und Ergebnissen",
+      "eine abstrakte Zeichnung",
+      "das Inhaltsverzeichnis",
+      "der Anhang"
+     ],
+     "loesung": "eine kurze Zusammenfassung von Frage, Methode und Ergebnissen",
+     "erklaerung": "Meist 150 bis 250 Wörter."
+    }
+   ]
+  },
+  {
+   "id": "wa-recherche",
+   "titel": "Literaturrecherche",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "wa-thema"
+   ],
+   "aufgaben": [
+    {
+     "id": "ware-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo findest du Bücher, die deine Hochschulbibliothek besitzt?",
+     "optionen": [
+      "im Bibliothekskatalog (OPAC)",
+      "nur bei Online-Händlern",
+      "in sozialen Medien",
+      "in der Mensa"
+     ],
+     "loesung": "im Bibliothekskatalog (OPAC)",
+     "erklaerung": "Dort siehst du auch Standort und Verfügbarkeit."
+    },
+    {
+     "id": "ware-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bewirkt der Suchoperator AND?",
+     "optionen": [
+      "Es werden nur Treffer angezeigt, die beide Begriffe enthalten.",
+      "Es werden Treffer mit einem der Begriffe angezeigt.",
+      "Der zweite Begriff wird ausgeschlossen.",
+      "Er sucht nach Synonymen."
+     ],
+     "loesung": "Es werden nur Treffer angezeigt, die beide Begriffe enthalten.",
+     "erklaerung": "AND schränkt ein, OR erweitert, NOT schließt aus."
+    },
+    {
+     "id": "ware-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bewirkt der Suchoperator OR?",
+     "optionen": [
+      "Es werden Treffer mit mindestens einem der Begriffe angezeigt.",
+      "Nur Treffer mit beiden Begriffen.",
+      "Treffer ohne die Begriffe.",
+      "Nur Bücher."
+     ],
+     "loesung": "Es werden Treffer mit mindestens einem der Begriffe angezeigt.",
+     "erklaerung": "Nützlich für Synonyme: Jugendliche OR Teenager."
+    },
+    {
+     "id": "ware-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bewirkt die Trunkierung „Lern*“?",
+     "optionen": [
+      "Sie findet alle Wörter, die mit „Lern“ beginnen (Lernen, Lernende …).",
+      "Sie sucht nur das Wort „Lern“.",
+      "Sie schließt Lernen aus.",
+      "Sie sortiert alphabetisch."
+     ],
+     "loesung": "Sie findet alle Wörter, die mit „Lern“ beginnen (Lernen, Lernende …).",
+     "erklaerung": "Das Sternchen ersetzt beliebig viele Zeichen."
+    },
+    {
+     "id": "ware-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Schneeballmethode?",
+     "optionen": [
+      "Man nutzt die Literaturverzeichnisse guter Quellen, um weitere Quellen zu finden.",
+      "Man sucht im Winter.",
+      "Man fragt viele Freunde.",
+      "Man nutzt nur Google."
+     ],
+     "loesung": "Man nutzt die Literaturverzeichnisse guter Quellen, um weitere Quellen zu finden.",
+     "erklaerung": "Ergänzend zur systematischen Suche in Datenbanken."
+    },
+    {
+     "id": "ware-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Fachdatenbank?",
+     "optionen": [
+      "eine Sammlung von Literaturnachweisen zu einem Fachgebiet",
+      "ein Ordner auf dem eigenen Rechner",
+      "ein Lexikon für alle Themen",
+      "eine Tabellenkalkulation"
+     ],
+     "loesung": "eine Sammlung von Literaturnachweisen zu einem Fachgebiet",
+     "erklaerung": "Beispiele: PubMed (Medizin), PsycINFO (Psychologie), ERIC (Bildung)."
+    },
+    {
+     "id": "ware-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Fernleihe?",
+     "optionen": [
+      "die Bestellung von Medien aus einer anderen Bibliothek",
+      "das Ausleihen für sehr lange Zeit",
+      "das Lesen am Bildschirm",
+      "der Kauf eines Buches"
+     ],
+     "loesung": "die Bestellung von Medien aus einer anderen Bibliothek",
+     "erklaerung": "Oft gegen eine kleine Gebühr."
+    },
+    {
+     "id": "ware-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum reicht eine allgemeine Suchmaschine für die Literaturrecherche meist nicht?",
+     "optionen": [
+      "Sie zeigt viele nicht wissenschaftliche Treffer und findet nicht alle Fachveröffentlichungen.",
+      "Sie ist verboten.",
+      "Sie findet nur Bücher.",
+      "Sie ist immer zu langsam."
+     ],
+     "loesung": "Sie zeigt viele nicht wissenschaftliche Treffer und findet nicht alle Fachveröffentlichungen.",
+     "erklaerung": "Wissenschaftliche Suchmaschinen und Datenbanken ergänzen sie."
+    },
+    {
+     "id": "ware-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Schlagwort in einem Katalog?",
+     "optionen": [
+      "ein normierter Begriff, der den Inhalt eines Werks beschreibt",
+      "ein Zitat",
+      "der Titel",
+      "die ISBN"
+     ],
+     "loesung": "ein normierter Begriff, der den Inhalt eines Werks beschreibt",
+     "erklaerung": "Schlagwortsuche findet auch Werke mit anderen Titelwörtern."
+    },
+    {
+     "id": "ware-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine DOI?",
+     "optionen": [
+      "ein dauerhafter Kennzeichner für digitale Veröffentlichungen",
+      "eine Abkürzung für Doktorarbeit",
+      "eine Zeitschrift",
+      "ein Bibliothekskatalog"
+     ],
+     "loesung": "ein dauerhafter Kennzeichner für digitale Veröffentlichungen",
+     "erklaerung": "Digital Object Identifier, z. B. 10.1000/xyz123."
+    },
+    {
+     "id": "ware-011",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne eine systematische Recherche.",
+     "loesung": [
+      "Suchbegriffe und Synonyme sammeln",
+      "geeignete Kataloge und Datenbanken wählen",
+      "mit Operatoren suchen und Treffer filtern",
+      "Treffer prüfen und dokumentieren"
+     ],
+     "erklaerung": "Dokumentation erleichtert das spätere Zitieren."
+    },
+    {
+     "id": "ware-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Monografie?",
+     "optionen": [
+      "ein Buch zu einem Thema von einem oder wenigen Autoren",
+      "ein Zeitschriftenartikel",
+      "ein Sammelband vieler Autoren",
+      "eine Webseite"
+     ],
+     "loesung": "ein Buch zu einem Thema von einem oder wenigen Autoren",
+     "erklaerung": "Sammelband: Beiträge verschiedener Autoren mit Herausgeber."
+    },
+    {
+     "id": "ware-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Sammelband?",
+     "optionen": [
+      "ein Buch mit Beiträgen mehrerer Autorinnen und Autoren, herausgegeben von einer Person oder Gruppe",
+      "ein Buch eines einzelnen Autors",
+      "ein Lexikon",
+      "eine Zeitung"
+     ],
+     "loesung": "ein Buch mit Beiträgen mehrerer Autorinnen und Autoren, herausgegeben von einer Person oder Gruppe",
+     "erklaerung": "Zitiert wird der einzelne Beitrag."
+    },
+    {
+     "id": "ware-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du vor, wenn du zu viele Treffer bekommst?",
+     "optionen": [
+      "Suche mit weiteren Begriffen (AND), Filtern nach Jahr, Sprache oder Publikationsart eingrenzen",
+      "alle Treffer lesen",
+      "mit OR weitere Begriffe hinzufügen",
+      "die Recherche abbrechen"
+     ],
+     "loesung": "Suche mit weiteren Begriffen (AND), Filtern nach Jahr, Sprache oder Publikationsart eingrenzen",
+     "erklaerung": "Bei zu wenigen Treffern: Synonyme mit OR, Trunkierung."
+    },
+    {
+     "id": "ware-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo findest du aktuelle Forschungsergebnisse meist zuerst?",
+     "optionen": [
+      "in Fachzeitschriften",
+      "in Schulbüchern",
+      "in Lexika",
+      "in Romanen"
+     ],
+     "loesung": "in Fachzeitschriften",
+     "erklaerung": "Bücher erscheinen meist später."
+    },
+    {
+     "id": "ware-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Literaturverwaltungsprogramm?",
+     "optionen": [
+      "eine Software zum Sammeln, Ordnen und Zitieren von Quellen",
+      "ein Textprogramm",
+      "ein Bibliothekskatalog",
+      "eine Plagiatssoftware"
+     ],
+     "loesung": "eine Software zum Sammeln, Ordnen und Zitieren von Quellen",
+     "erklaerung": "Beispiele: Zotero, Citavi."
+    },
+    {
+     "id": "ware-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Open Access?",
+     "optionen": [
+      "freier, kostenloser Zugang zu wissenschaftlichen Veröffentlichungen im Internet",
+      "nur für Professoren zugänglich",
+      "gegen Gebühr lesbar",
+      "offene Bibliothekstüren"
+     ],
+     "loesung": "freier, kostenloser Zugang zu wissenschaftlichen Veröffentlichungen im Internet",
+     "erklaerung": "Viele Hochschulen fördern Open Access."
+    },
+    {
+     "id": "ware-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum solltest du Recherchewege notieren?",
+     "optionen": [
+      "um die Suche nachvollziehbar zu machen und Quellen später wiederzufinden",
+      "weil es Pflicht im Literaturverzeichnis ist",
+      "um Zeit zu verschwenden",
+      "weil Datenbanken sonst löschen"
+     ],
+     "loesung": "um die Suche nachvollziehbar zu machen und Quellen später wiederzufinden",
+     "erklaerung": "Besonders bei systematischen Reviews wichtig."
+    },
+    {
+     "id": "ware-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Quelle ist am ehesten wissenschaftlich?",
+     "optionen": [
+      "ein Artikel in einer begutachteten Fachzeitschrift",
+      "ein Blogbeitrag ohne Autor",
+      "ein Werbeprospekt",
+      "ein Forenbeitrag"
+     ],
+     "loesung": "ein Artikel in einer begutachteten Fachzeitschrift",
+     "erklaerung": "Peer Review prüft die Qualität."
+    },
+    {
+     "id": "ware-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine ISBN?",
+     "optionen": [
+      "eine Nummer, die ein Buch eindeutig kennzeichnet",
+      "die Seitenzahl",
+      "ein Zitierstil",
+      "eine Datenbank"
+     ],
+     "loesung": "eine Nummer, die ein Buch eindeutig kennzeichnet",
+     "erklaerung": "Bei Zeitschriften: ISSN."
+    }
+   ]
+  },
+  {
+   "id": "wa-quellen",
+   "titel": "Quellen bewerten",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "wa-recherche"
+   ],
+   "aufgaben": [
+    {
+     "id": "waqu-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Primärquelle?",
+     "optionen": [
+      "ein Originalzeugnis oder die Originalstudie",
+      "eine Zusammenfassung anderer Studien",
+      "ein Lexikonartikel",
+      "ein Schulbuch"
+     ],
+     "loesung": "ein Originalzeugnis oder die Originalstudie",
+     "erklaerung": "Sekundärquellen werten Primärquellen aus."
+    },
+    {
+     "id": "waqu-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Peer Review“?",
+     "optionen": [
+      "Begutachtung eines Textes durch Fachleute vor der Veröffentlichung",
+      "Bewertung durch Leserinnen und Leser",
+      "Zitieren von Freunden",
+      "Überprüfung der Rechtschreibung"
+     ],
+     "loesung": "Begutachtung eines Textes durch Fachleute vor der Veröffentlichung",
+     "erklaerung": "Ein Qualitätsmerkmal, aber keine Garantie für Fehlerfreiheit."
+    },
+    {
+     "id": "waqu-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ist Wikipedia als Quelle in Hausarbeiten in der Regel zitierfähig?",
+     "optionen": [
+      "meist nicht, aber nützlich für einen ersten Überblick und Hinweise auf Literatur",
+      "immer, sie ist die beste Quelle",
+      "nur auf Englisch",
+      "nur mit Bildern"
+     ],
+     "loesung": "meist nicht, aber nützlich für einen ersten Überblick und Hinweise auf Literatur",
+     "erklaerung": "Autoren und Stand ändern sich; zitiere besser die angegebenen Originalquellen."
+    },
+    {
+     "id": "waqu-004",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Kriterien der Quellenbewertung zu.",
+     "loesung": [
+      [
+       "Aktualität",
+       "Wie aktuell ist die Information?"
+      ],
+      [
+       "Relevanz",
+       "Passt die Quelle zu meiner Frage?"
+      ],
+      [
+       "Autorität",
+       "Wer ist der Autor und wie qualifiziert?"
+      ],
+      [
+       "Genauigkeit",
+       "Sind Aussagen belegt und überprüfbar?"
+      ]
+     ],
+     "erklaerung": "Dazu kommt der Zweck: Will die Quelle informieren oder verkaufen?"
+    },
+    {
+     "id": "waqu-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Woran erkennst du eine fragwürdige Internetquelle?",
+     "optionen": [
+      "kein Autor, kein Datum, keine Belege, starkes Verkaufsinteresse",
+      "ein Impressum und Literaturangaben",
+      "eine Hochschuladresse",
+      "eine DOI"
+     ],
+     "loesung": "kein Autor, kein Datum, keine Belege, starkes Verkaufsinteresse",
+     "erklaerung": "Immer prüfen: Wer steht dahinter?"
+    },
+    {
+     "id": "waqu-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist „graue Literatur“?",
+     "optionen": [
+      "Veröffentlichungen außerhalb des Verlagswesens, z. B. Berichte von Behörden oder Instituten",
+      "alte Bücher",
+      "Romane",
+      "Schwarz-Weiß-Drucke"
+     ],
+     "loesung": "Veröffentlichungen außerhalb des Verlagswesens, z. B. Berichte von Behörden oder Instituten",
+     "erklaerung": "Kann wertvoll sein, ist aber oft nicht begutachtet."
+    },
+    {
+     "id": "waqu-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist das Erscheinungsjahr bei Quellen wichtig?",
+     "optionen": [
+      "In vielen Fächern ändert sich der Forschungsstand; veraltete Daten können falsch sein.",
+      "Ältere Quellen sind immer falsch.",
+      "Nur neue Quellen sind erlaubt.",
+      "Es ist egal."
+     ],
+     "loesung": "In vielen Fächern ändert sich der Forschungsstand; veraltete Daten können falsch sein.",
+     "erklaerung": "Klassiker bleiben trotzdem zitierfähig."
+    },
+    {
+     "id": "waqu-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Interessenkonflikt bei einer Studie?",
+     "optionen": [
+      "Die Autoren haben ein Eigeninteresse am Ergebnis, etwa durch Finanzierung.",
+      "Die Autoren streiten sich.",
+      "Die Studie ist zu kurz.",
+      "Die Studie hat keine Fragen."
+     ],
+     "loesung": "Die Autoren haben ein Eigeninteresse am Ergebnis, etwa durch Finanzierung.",
+     "erklaerung": "Seriöse Zeitschriften verlangen eine Offenlegung."
+    },
+    {
+     "id": "waqu-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Metaanalyse?",
+     "optionen": [
+      "eine statistische Zusammenfassung vieler Einzelstudien zu einer Frage",
+      "eine einzelne Umfrage",
+      "eine Meinungsäußerung",
+      "ein Literaturverzeichnis"
+     ],
+     "loesung": "eine statistische Zusammenfassung vieler Einzelstudien zu einer Frage",
+     "erklaerung": "Liefert oft belastbarere Aussagen als Einzelstudien."
+    },
+    {
+     "id": "waqu-010",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Quelle ist automatisch richtig, wenn sie in einem Buch steht.",
+     "optionen": [
+      "Auch Bücher können veraltet, einseitig oder fehlerhaft sein.",
+      "Gedruckte Texte sind immer korrekt.",
+      "Bücher dürfen nicht kritisiert werden."
+     ],
+     "begruendung": "Auch Bücher können veraltet, einseitig oder fehlerhaft sein.",
+     "loesung": false,
+     "erklaerung": "Quellenkritik gilt für alle Medien."
+    },
+    {
+     "id": "waqu-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Sekundärquelle?",
+     "optionen": [
+      "eine Quelle, die über Primärquellen berichtet oder sie auswertet",
+      "die Originalstudie",
+      "ein Tagebuch des Autors",
+      "ein Gesetzestext"
+     ],
+     "loesung": "eine Quelle, die über Primärquellen berichtet oder sie auswertet",
+     "erklaerung": "Beispiel: Übersichtsartikel."
+    },
+    {
+     "id": "waqu-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum solltest du möglichst Primärquellen lesen?",
+     "optionen": [
+      "Sekundärquellen können verkürzen oder falsch wiedergeben.",
+      "Sie sind immer kürzer.",
+      "Sekundärquellen sind verboten.",
+      "Primärquellen sind immer kostenlos."
+     ],
+     "loesung": "Sekundärquellen können verkürzen oder falsch wiedergeben.",
+     "erklaerung": "Sonst: „zit. nach“ angeben."
+    },
+    {
+     "id": "waqu-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sagt ein Impact Factor einer Zeitschrift aus?",
+     "optionen": [
+      "wie häufig Artikel der Zeitschrift im Durchschnitt zitiert werden",
+      "wie gut ein einzelner Artikel ist",
+      "wie viele Seiten die Zeitschrift hat",
+      "den Preis"
+     ],
+     "loesung": "wie häufig Artikel der Zeitschrift im Durchschnitt zitiert werden",
+     "erklaerung": "Er sagt nichts Sicheres über die Qualität eines Einzelartikels."
+    },
+    {
+     "id": "waqu-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Preprint?",
+     "optionen": [
+      "eine Fassung eines Artikels vor der Begutachtung",
+      "ein Druckfehler",
+      "ein Inhaltsverzeichnis",
+      "eine Rezension"
+     ],
+     "loesung": "eine Fassung eines Artikels vor der Begutachtung",
+     "erklaerung": "Schnell verfügbar, aber noch nicht geprüft."
+    },
+    {
+     "id": "waqu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie prüfst du die Autorität eines Autors?",
+     "optionen": [
+      "Qualifikation, Institution und weitere Veröffentlichungen ansehen",
+      "nach Followern in sozialen Medien",
+      "nach dem Aussehen",
+      "gar nicht"
+     ],
+     "loesung": "Qualifikation, Institution und weitere Veröffentlichungen ansehen",
+     "erklaerung": "Fachliche Expertise im Thema zählt."
+    },
+    {
+     "id": "waqu-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Review-Artikel?",
+     "optionen": [
+      "ein Übersichtsartikel, der den Forschungsstand zusammenfasst",
+      "eine Buchbesprechung im Feuilleton",
+      "eine Originalstudie mit neuen Daten",
+      "ein Leserbrief"
+     ],
+     "loesung": "ein Übersichtsartikel, der den Forschungsstand zusammenfasst",
+     "erklaerung": "Guter Einstieg in ein Thema."
+    },
+    {
+     "id": "waqu-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Quelle ist für eine Hausarbeit am wenigsten geeignet?",
+     "optionen": [
+      "ein anonymer Kommentar in einem Forum",
+      "ein Fachbuch eines Universitätsverlags",
+      "ein begutachteter Artikel",
+      "ein amtlicher Statistikbericht"
+     ],
+     "loesung": "ein anonymer Kommentar in einem Forum",
+     "erklaerung": "Anonyme Beiträge sind nicht überprüfbar."
+    },
+    {
+     "id": "waqu-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist eine einzelne Studie oft nicht ausreichend für eine starke Aussage?",
+     "optionen": [
+      "Ergebnisse können zufällig, stichprobenabhängig oder nicht reproduzierbar sein.",
+      "Weil Studien immer falsch sind.",
+      "Weil man nur Bücher zitieren darf.",
+      "Weil Studien zu lang sind."
+     ],
+     "loesung": "Ergebnisse können zufällig, stichprobenabhängig oder nicht reproduzierbar sein.",
+     "erklaerung": "Replikation und Metaanalysen erhöhen die Sicherheit."
+    },
+    {
+     "id": "waqu-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „zitierfähig“?",
+     "optionen": [
+      "Die Quelle ist veröffentlicht, dauerhaft auffindbar und überprüfbar.",
+      "Die Quelle hat viele Zitate.",
+      "Die Quelle ist kurz.",
+      "Die Quelle ist kostenlos."
+     ],
+     "loesung": "Die Quelle ist veröffentlicht, dauerhaft auffindbar und überprüfbar.",
+     "erklaerung": "Private Mitschriften sind meist nicht zitierfähig."
+    },
+    {
+     "id": "waqu-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Angabe hilft dir, die Seriosität einer Webseite zu prüfen?",
+     "optionen": [
+      "ein Impressum mit verantwortlicher Organisation",
+      "viele bunte Bilder",
+      "eine kurze URL",
+      "Werbung"
+     ],
+     "loesung": "ein Impressum mit verantwortlicher Organisation",
+     "erklaerung": "Plus: Datum, Autor, Quellenangaben."
+    }
+   ]
+  },
+  {
+   "id": "wa-zitieren",
+   "titel": "Zitieren",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "wa-quellen"
+   ],
+   "aufgaben": [
+    {
+     "id": "wazi-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein direktes Zitat?",
+     "optionen": [
+      "die wörtliche Übernahme in Anführungszeichen mit Quellenangabe",
+      "eine sinngemäße Wiedergabe",
+      "eine eigene Idee",
+      "eine Zusammenfassung ohne Quelle"
+     ],
+     "loesung": "die wörtliche Übernahme in Anführungszeichen mit Quellenangabe",
+     "erklaerung": "Direkte Zitate sparsam einsetzen."
+    },
+    {
+     "id": "wazi-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein indirektes Zitat (Paraphrase)?",
+     "optionen": [
+      "die sinngemäße Wiedergabe in eigenen Worten mit Quellenangabe",
+      "eine wörtliche Übernahme",
+      "ein Text ohne Quelle",
+      "ein Zitat aus dem Gedächtnis ohne Beleg"
+     ],
+     "loesung": "die sinngemäße Wiedergabe in eigenen Worten mit Quellenangabe",
+     "erklaerung": "Auch Paraphrasen müssen belegt werden."
+    },
+    {
+     "id": "wazi-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie kennzeichnest du eine Auslassung in einem direkten Zitat?",
+     "optionen": [
+      "mit […]",
+      "mit (…)",
+      "gar nicht",
+      "mit ***"
+     ],
+     "loesung": "mit […]",
+     "erklaerung": "Der Sinn darf nicht verändert werden."
+    },
+    {
+     "id": "wazi-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie kennzeichnest du eine eigene Ergänzung in einem Zitat?",
+     "optionen": [
+      "in eckigen Klammern, ggf. mit Initialen: [Anm. d. Verf.]",
+      "in runden Klammern ohne Hinweis",
+      "kursiv ohne Hinweis",
+      "gar nicht"
+     ],
+     "loesung": "in eckigen Klammern, ggf. mit Initialen: [Anm. d. Verf.]",
+     "erklaerung": "Beispiel: „Sie [die Studierenden] …“"
+    },
+    {
+     "id": "wazi-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „zit. nach“?",
+     "optionen": [
+      "Die Quelle wurde nicht im Original gelesen, sondern aus einer anderen Quelle übernommen (Sekundärzitat).",
+      "Das Zitat ist erfunden.",
+      "Es ist ein wörtliches Zitat.",
+      "Das Zitat ist sehr lang."
+     ],
+     "loesung": "Die Quelle wurde nicht im Original gelesen, sondern aus einer anderen Quelle übernommen (Sekundärzitat).",
+     "erklaerung": "Möglichst vermeiden und das Original suchen."
+    },
+    {
+     "id": "wazi-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie sieht ein Kurzbeleg im Autor-Jahr-System (z. B. APA) aus?",
+     "optionen": [
+      "(Müller, 2021, S. 45)",
+      "[45 Müller]",
+      "Müller schreibt auf Seite 45",
+      "Fußnote ohne Namen"
+     ],
+     "loesung": "(Müller, 2021, S. 45)",
+     "erklaerung": "Die vollständige Angabe steht im Literaturverzeichnis."
+    },
+    {
+     "id": "wazi-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie zitiert man bei der „deutschen Zitierweise“?",
+     "optionen": [
+      "mit Fußnoten am Seitenende",
+      "nur im Fließtext in Klammern",
+      "gar nicht",
+      "nur im Anhang"
+     ],
+     "loesung": "mit Fußnoten am Seitenende",
+     "erklaerung": "Häufig in Geschichte, Jura und Geisteswissenschaften."
+    },
+    {
+     "id": "wazi-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie zitierst du eine Quelle mit drei oder mehr Autoren im APA-Stil (7. Auflage) im Text?",
+     "optionen": [
+      "(Schmidt et al., 2020)",
+      "(Schmidt, Meier, Yilmaz, 2020) immer ausgeschrieben",
+      "(Schmidt u. v. a., 2020)",
+      "(2020)"
+     ],
+     "loesung": "(Schmidt et al., 2020)",
+     "erklaerung": "et al. = und andere."
+    },
+    {
+     "id": "wazi-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei langen direkten Zitaten (mehr als etwa 40 Wörter bzw. drei Zeilen) üblich?",
+     "optionen": [
+      "eingerückt als Blockzitat, oft ohne Anführungszeichen",
+      "fett drucken",
+      "in Großbuchstaben",
+      "weglassen"
+     ],
+     "loesung": "eingerückt als Blockzitat, oft ohne Anführungszeichen",
+     "erklaerung": "Die genaue Regel hängt vom Zitierstil ab."
+    },
+    {
+     "id": "wazi-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Muss man Allgemeinwissen zitieren?",
+     "optionen": [
+      "nein, allgemein bekannte Fakten nicht, wohl aber spezifische Daten und Gedanken anderer",
+      "ja, jeden Satz",
+      "nur in der Einleitung",
+      "nur Zahlen unter 100"
+     ],
+     "loesung": "nein, allgemein bekannte Fakten nicht, wohl aber spezifische Daten und Gedanken anderer",
+     "erklaerung": "Im Zweifel lieber belegen."
+    },
+    {
+     "id": "wazi-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei einem Zitat mit Fehler im Original zu tun?",
+     "optionen": [
+      "Den Fehler übernehmen und mit [sic] kennzeichnen.",
+      "Den Fehler stillschweigend korrigieren.",
+      "Das Zitat weglassen.",
+      "Den Fehler fett markieren."
+     ],
+     "loesung": "Den Fehler übernehmen und mit [sic] kennzeichnen.",
+     "erklaerung": "[sic] = so steht es im Original."
+    },
+    {
+     "id": "wazi-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „ebd.“ in Fußnoten?",
+     "optionen": [
+      "ebenda: dieselbe Quelle wie in der vorherigen Fußnote",
+      "eine neue Quelle",
+      "Ende des Buches",
+      "eigene Bearbeitung"
+     ],
+     "loesung": "ebenda: dieselbe Quelle wie in der vorherigen Fußnote",
+     "erklaerung": "Mit neuer Seitenzahl, wenn sie sich ändert."
+    },
+    {
+     "id": "wazi-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist eine Seitenangabe bei direkten Zitaten wichtig?",
+     "optionen": [
+      "Damit Leser die Stelle im Original prüfen können.",
+      "Weil es schöner aussieht.",
+      "Damit die Arbeit länger wird.",
+      "Sie ist nicht wichtig."
+     ],
+     "loesung": "Damit Leser die Stelle im Original prüfen können.",
+     "erklaerung": "Bei Paraphrasen ist sie je nach Stil empfohlen."
+    },
+    {
+     "id": "wazi-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Regel gilt für die Wahl des Zitierstils?",
+     "optionen": [
+      "Einen Stil wählen (oft vom Fach oder Institut vorgegeben) und durchgehend einheitlich verwenden.",
+      "Mehrere Stile mischen.",
+      "Jedes Kapitel anders.",
+      "Ohne Stil zitieren."
+     ],
+     "loesung": "Einen Stil wählen (oft vom Fach oder Institut vorgegeben) und durchgehend einheitlich verwenden.",
+     "erklaerung": "Einheitlichkeit ist wichtiger als der konkrete Stil."
+    },
+    {
+     "id": "wazi-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Bei einer Paraphrase ist *keine* Quellenangabe nötig.",
+     "loesung": "eine",
+     "erklaerung": "Auch fremde Gedanken in eigenen Worten müssen belegt werden."
+    },
+    {
+     "id": "wazi-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie zitierst du eine Aussage, die du auf einer Konferenz gehört hast und die nicht veröffentlicht ist?",
+     "optionen": [
+      "als persönliche Mitteilung, falls der Stil es erlaubt, oder besser eine veröffentlichte Quelle suchen",
+      "als Buch mit ISBN",
+      "gar nicht kennzeichnen",
+      "als Wikipedia-Artikel"
+     ],
+     "loesung": "als persönliche Mitteilung, falls der Stil es erlaubt, oder besser eine veröffentlichte Quelle suchen",
+     "erklaerung": "Nicht veröffentlichte Aussagen sind schwer überprüfbar."
+    },
+    {
+     "id": "wazi-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen „vgl.“ und einer Angabe ohne „vgl.“ (deutsche Zitierweise)?",
+     "optionen": [
+      "„vgl.“ steht bei sinngemäßen Übernahmen, ohne „vgl.“ bei wörtlichen Zitaten.",
+      "Es gibt keinen Unterschied.",
+      "„vgl.“ steht nur bei Büchern.",
+      "„vgl.“ bedeutet „verboten“."
+     ],
+     "loesung": "„vgl.“ steht bei sinngemäßen Übernahmen, ohne „vgl.“ bei wörtlichen Zitaten.",
+     "erklaerung": "vgl. = vergleiche."
+    },
+    {
+     "id": "wazi-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele direkte Zitate sind in einer Hausarbeit sinnvoll?",
+     "optionen": [
+      "wenige, gezielt eingesetzte; der Großteil sollte eigene Darstellung mit Belegen sein",
+      "möglichst viele",
+      "keine",
+      "eins pro Satz"
+     ],
+     "loesung": "wenige, gezielt eingesetzte; der Großteil sollte eigene Darstellung mit Belegen sein",
+     "erklaerung": "Zitate stützen, ersetzen aber nicht die eigene Argumentation."
+    },
+    {
+     "id": "wazi-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gibst du eine Quelle an, die du sinngemäß über mehrere Seiten wiedergibst?",
+     "optionen": [
+      "mit Seitenbereich, z. B. (Müller, 2021, S. 45–52)",
+      "ohne Seitenzahl",
+      "nur mit dem Titel",
+      "mit der ISBN"
+     ],
+     "loesung": "mit Seitenbereich, z. B. (Müller, 2021, S. 45–52)",
+     "erklaerung": "f. = folgende Seite, ff. = folgende Seiten (deutsche Zitierweise)."
+    },
+    {
+     "id": "wazi-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört bei Zitaten in Anführungszeichen?",
+     "optionen": [
+      "nur der wörtlich übernommene Text",
+      "die ganze Seite",
+      "die Quellenangabe",
+      "eigene Meinung"
+     ],
+     "loesung": "nur der wörtlich übernommene Text",
+     "erklaerung": "Die Quellenangabe folgt danach."
+    }
+   ]
+  },
+  {
+   "id": "wa-literatur",
+   "titel": "Literaturverzeichnis",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "wa-zitieren"
+   ],
+   "aufgaben": [
+    {
+     "id": "wali-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört mindestens zu einer Buchangabe?",
+     "optionen": [
+      "Autor, Jahr, Titel, Verlag (und je nach Stil Ort)",
+      "nur der Titel",
+      "nur der Autor",
+      "die Seitenzahl des Zitats"
+     ],
+     "loesung": "Autor, Jahr, Titel, Verlag (und je nach Stil Ort)",
+     "erklaerung": "Bei mehreren Auflagen auch die Auflage."
+    },
+    {
+     "id": "wali-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zusätzlich zu einem Zeitschriftenartikel?",
+     "optionen": [
+      "Name der Zeitschrift, Jahrgang/Band, Heft und Seitenbereich (ggf. DOI)",
+      "Verlagsort und ISBN",
+      "nur der Zeitschriftenname",
+      "die Anzahl der Leser"
+     ],
+     "loesung": "Name der Zeitschrift, Jahrgang/Band, Heft und Seitenbereich (ggf. DOI)",
+     "erklaerung": "Beispiel: Zeitschrift für Pädagogik, 68(2), 145–162."
+    },
+    {
+     "id": "wali-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zu einer Internetquelle?",
+     "optionen": [
+      "Autor oder Organisation, Titel, Datum, URL und Abrufdatum (je nach Stil)",
+      "nur die URL",
+      "nur ein Screenshot",
+      "nur der Suchbegriff"
+     ],
+     "loesung": "Autor oder Organisation, Titel, Datum, URL und Abrufdatum (je nach Stil)",
+     "erklaerung": "Webseiten können sich ändern."
+    },
+    {
+     "id": "wali-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie wird das Literaturverzeichnis meist sortiert?",
+     "optionen": [
+      "alphabetisch nach Nachnamen der Autoren",
+      "nach Erscheinungsjahr absteigend",
+      "nach Seitenzahl",
+      "nach Reihenfolge im Text"
+     ],
+     "loesung": "alphabetisch nach Nachnamen der Autoren",
+     "erklaerung": "Bei nummerischen Stilen (z. B. IEEE) nach Reihenfolge."
+    },
+    {
+     "id": "wali-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie ordnest du zwei Werke desselben Autors aus demselben Jahr?",
+     "optionen": [
+      "mit Buchstaben: 2021a, 2021b",
+      "gar nicht",
+      "nach Länge",
+      "nur eines aufnehmen"
+     ],
+     "loesung": "mit Buchstaben: 2021a, 2021b",
+     "erklaerung": "So bleiben die Kurzbelege eindeutig."
+    },
+    {
+     "id": "wali-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei einem Beitrag in einem Sammelband anzugeben?",
+     "optionen": [
+      "Autor und Titel des Beitrags, Herausgeber und Titel des Sammelbands, Seitenbereich",
+      "nur der Herausgeber",
+      "nur der Sammelbandtitel",
+      "nur das Jahr"
+     ],
+     "loesung": "Autor und Titel des Beitrags, Herausgeber und Titel des Sammelbands, Seitenbereich",
+     "erklaerung": "Mit „In:“ wird der Sammelband eingeleitet."
+    },
+    {
+     "id": "wali-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gehören nur gelesene, aber nicht zitierte Werke ins Literaturverzeichnis?",
+     "optionen": [
+      "Nein, meist nur Werke, die im Text zitiert wurden.",
+      "Ja, alle jemals gelesenen Werke.",
+      "Ja, je mehr desto besser.",
+      "Nur Bücher."
+     ],
+     "loesung": "Nein, meist nur Werke, die im Text zitiert wurden.",
+     "erklaerung": "Manche Fächer kennen ein Verzeichnis „weiterführende Literatur“."
+    },
+    {
+     "id": "wali-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Angaben mit DOI im APA-Stil üblich?",
+     "optionen": [
+      "die DOI als Link angeben, z. B. https://doi.org/10.…",
+      "DOI weglassen",
+      "nur die Zeitschrift angeben",
+      "die DOI in Fußnoten"
+     ],
+     "loesung": "die DOI als Link angeben, z. B. https://doi.org/10.…",
+     "erklaerung": "DOIs sind dauerhaft."
+    },
+    {
+     "id": "wali-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Vorteil eines Literaturverwaltungsprogramms?",
+     "optionen": [
+      "Es erzeugt Zitate und Verzeichnis automatisch einheitlich.",
+      "Es schreibt die Arbeit.",
+      "Es ersetzt das Lesen.",
+      "Es prüft auf Plagiat."
+     ],
+     "loesung": "Es erzeugt Zitate und Verzeichnis automatisch einheitlich.",
+     "erklaerung": "Trotzdem Einträge kontrollieren."
+    },
+    {
+     "id": "wali-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Herausgeber (Hrsg.)?",
+     "optionen": [
+      "die Person, die einen Sammelband oder eine Reihe zusammenstellt",
+      "der Drucker",
+      "der Leser",
+      "die Bibliothek"
+     ],
+     "loesung": "die Person, die einen Sammelband oder eine Reihe zusammenstellt",
+     "erklaerung": "Beim Sammelband steht „(Hrsg.)“ hinter dem Namen."
+    },
+    {
+     "id": "wali-011",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Kurzbeleg im Text und Eintrag im Literaturverzeichnis müssen zusammenpassen.",
+     "optionen": [
+      "Jeder Kurzbeleg muss eindeutig zu einem Eintrag führen.",
+      "Sie sind unabhängig voneinander.",
+      "Nur das Verzeichnis zählt."
+     ],
+     "begruendung": "Jeder Kurzbeleg muss eindeutig zu einem Eintrag führen.",
+     "loesung": true,
+     "erklaerung": "Häufige Fehlerquelle bei Korrekturen."
+    },
+    {
+     "id": "wali-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gibst du eine Quelle ohne Autor an?",
+     "optionen": [
+      "mit der verantwortlichen Organisation oder dem Titel an erster Stelle",
+      "mit „Unbekannt“ als Vorname",
+      "gar nicht",
+      "mit dem eigenen Namen"
+     ],
+     "loesung": "mit der verantwortlichen Organisation oder dem Titel an erster Stelle",
+     "erklaerung": "Beispiel: Statistisches Bundesamt (2023)."
+    },
+    {
+     "id": "wali-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „o. J.“?",
+     "optionen": [
+      "ohne Jahr (kein Erscheinungsjahr angegeben)",
+      "ohne Journal",
+      "oberes Jahr",
+      "offizielles Journal"
+     ],
+     "loesung": "ohne Jahr (kein Erscheinungsjahr angegeben)",
+     "erklaerung": "Entsprechend: o. O. = ohne Ort."
+    },
+    {
+     "id": "wali-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gibst du eine Gesetzesstelle in juristischen Arbeiten üblicherweise an?",
+     "optionen": [
+      "direkt im Text oder in der Fußnote mit Paragraf und Gesetz, z. B. § 823 Abs. 1 BGB",
+      "im Literaturverzeichnis mit ISBN",
+      "gar nicht",
+      "als Zeitschriftenartikel"
+     ],
+     "loesung": "direkt im Text oder in der Fußnote mit Paragraf und Gesetz, z. B. § 823 Abs. 1 BGB",
+     "erklaerung": "Gesetze erscheinen meist nicht im Literaturverzeichnis."
+    },
+    {
+     "id": "wali-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Auflage?",
+     "optionen": [
+      "eine (überarbeitete) Neuausgabe eines Buches",
+      "eine Zeitschrift",
+      "eine Fußnote",
+      "ein Kapitel"
+     ],
+     "loesung": "eine (überarbeitete) Neuausgabe eines Buches",
+     "erklaerung": "Ab der 2. Auflage angeben: 3. Aufl."
+    },
+    {
+     "id": "wali-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht das Literaturverzeichnis?",
+     "optionen": [
+      "am Ende der Arbeit, vor dem Anhang",
+      "am Anfang",
+      "mitten im Hauptteil",
+      "nur in der Einleitung"
+     ],
+     "loesung": "am Ende der Arbeit, vor dem Anhang",
+     "erklaerung": "Typische Reihenfolge: Fazit – Literaturverzeichnis – Anhang – Erklärung."
+    },
+    {
+     "id": "wali-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie wird ein Vorname im Literaturverzeichnis meist angegeben?",
+     "optionen": [
+      "abgekürzt oder ausgeschrieben, je nach Stil, aber einheitlich",
+      "gar nicht",
+      "immer in Großbuchstaben",
+      "nur der Spitzname"
+     ],
+     "loesung": "abgekürzt oder ausgeschrieben, je nach Stil, aber einheitlich",
+     "erklaerung": "APA: Müller, A."
+    },
+    {
+     "id": "wali-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Übersetzungen anzugeben?",
+     "optionen": [
+      "auch die übersetzende Person und ggf. das Originaljahr",
+      "nur der Übersetzer",
+      "gar nichts",
+      "nur die Originalsprache"
+     ],
+     "loesung": "auch die übersetzende Person und ggf. das Originaljahr",
+     "erklaerung": "Beispiel: (Orig. 1949)."
+    },
+    {
+     "id": "wali-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wann gehört eine Quelle in den Anhang statt ins Literaturverzeichnis?",
+     "optionen": [
+      "Eigene Materialien wie Fragebögen oder Transkripte gehören in den Anhang.",
+      "Alle Bücher gehören in den Anhang.",
+      "Zitierte Artikel gehören in den Anhang.",
+      "Nie."
+     ],
+     "loesung": "Eigene Materialien wie Fragebögen oder Transkripte gehören in den Anhang.",
+     "erklaerung": "Das Literaturverzeichnis enthält fremde Veröffentlichungen."
+    },
+    {
+     "id": "wali-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „S.“ in Quellenangaben?",
+     "optionen": [
+      "Seite",
+      "Serie",
+      "Sammelband",
+      "Stil"
+     ],
+     "loesung": "Seite",
+     "erklaerung": "S. 12–15 = Seiten 12 bis 15."
+    }
+   ]
+  },
+  {
+   "id": "wa-aufbau",
+   "titel": "Aufbau und Gliederung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "wa-thema"
+   ],
+   "aufgaben": [
+    {
+     "id": "waau-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Teile einer Hausarbeit.",
+     "loesung": [
+      "Titelblatt",
+      "Inhaltsverzeichnis",
+      "Einleitung",
+      "Hauptteil",
+      "Fazit",
+      "Literaturverzeichnis"
+     ],
+     "erklaerung": "Danach ggf. Anhang und Eigenständigkeitserklärung."
+    },
+    {
+     "id": "waau-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Regel gilt bei Dezimalgliederungen?",
+     "optionen": [
+      "Ein Unterpunkt 1.1 braucht mindestens einen Punkt 1.2.",
+      "Jeder Punkt braucht fünf Unterpunkte.",
+      "Es gibt nur Hauptpunkte.",
+      "Unterpunkte beginnen mit 0."
+     ],
+     "loesung": "Ein Unterpunkt 1.1 braucht mindestens einen Punkt 1.2.",
+     "erklaerung": "Wer A sagt, muss auch B sagen."
+    },
+    {
+     "id": "waau-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört ins Fazit?",
+     "optionen": [
+      "Beantwortung der Forschungsfrage, Zusammenfassung der Ergebnisse, Grenzen und Ausblick",
+      "neue Kapitel mit neuen Daten",
+      "das Inhaltsverzeichnis",
+      "Danksagungen an Freunde"
+     ],
+     "loesung": "Beantwortung der Forschungsfrage, Zusammenfassung der Ergebnisse, Grenzen und Ausblick",
+     "erklaerung": "Keine neuen Argumente im Fazit."
+    },
+    {
+     "id": "waau-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Eigenständigkeitserklärung?",
+     "optionen": [
+      "die schriftliche Versicherung, die Arbeit selbst verfasst und alle Quellen angegeben zu haben",
+      "eine Danksagung",
+      "ein Lebenslauf",
+      "ein Gutachten"
+     ],
+     "loesung": "die schriftliche Versicherung, die Arbeit selbst verfasst und alle Quellen angegeben zu haben",
+     "erklaerung": "Falschangaben haben Konsequenzen."
+    },
+    {
+     "id": "waau-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was steht auf dem Titelblatt?",
+     "optionen": [
+      "Titel, Name, Matrikelnummer, Hochschule, Seminar, Dozent, Datum",
+      "das Fazit",
+      "das Literaturverzeichnis",
+      "ein Zitat"
+     ],
+     "loesung": "Titel, Name, Matrikelnummer, Hochschule, Seminar, Dozent, Datum",
+     "erklaerung": "Vorgaben des Instituts beachten."
+    },
+    {
+     "id": "waau-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in den Anhang?",
+     "optionen": [
+      "umfangreiche Materialien wie Fragebögen, Transkripte, große Tabellen",
+      "die Einleitung",
+      "das Fazit",
+      "die Forschungsfrage"
+     ],
+     "loesung": "umfangreiche Materialien wie Fragebögen, Transkripte, große Tabellen",
+     "erklaerung": "Im Text wird darauf verwiesen."
+    },
+    {
+     "id": "waau-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was macht gute Kapitelüberschriften aus?",
+     "optionen": [
+      "kurz, aussagekräftig und inhaltlich passend",
+      "möglichst lang und kreativ ohne Bezug",
+      "nur Nummern",
+      "nur Fragen"
+     ],
+     "loesung": "kurz, aussagekräftig und inhaltlich passend",
+     "erklaerung": "Sie zeigen den roten Faden."
+    },
+    {
+     "id": "waau-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Gliederung ist logischer für eine Arbeit über Ursachen und Folgen?",
+     "optionen": [
+      "1 Einleitung – 2 Begriffe – 3 Ursachen – 4 Folgen – 5 Fazit",
+      "1 Fazit – 2 Folgen – 3 Einleitung",
+      "1 Folgen – 2 Einleitung – 3 Begriffe",
+      "1 Literatur – 2 Ursachen"
+     ],
+     "loesung": "1 Einleitung – 2 Begriffe – 3 Ursachen – 4 Folgen – 5 Fazit",
+     "erklaerung": "Vom Grundlegenden zum Speziellen."
+    },
+    {
+     "id": "waau-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie lang sollten Einleitung und Fazit etwa sein?",
+     "optionen": [
+      "jeweils rund 10 % des Textes",
+      "jeweils die Hälfte",
+      "jeweils ein Satz",
+      "zusammen 90 %"
+     ],
+     "loesung": "jeweils rund 10 % des Textes",
+     "erklaerung": "Faustregel, Vorgaben können abweichen."
+    },
+    {
+     "id": "waau-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dient das Inhaltsverzeichnis?",
+     "optionen": [
+      "Überblick über Gliederung und Seitenzahlen",
+      "zum Zitieren",
+      "zum Danken",
+      "zum Unterschreiben"
+     ],
+     "loesung": "Überblick über Gliederung und Seitenzahlen",
+     "erklaerung": "Automatisch mit Formatvorlagen erstellen."
+    },
+    {
+     "id": "waau-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Theorieteil?",
+     "optionen": [
+      "der Abschnitt, in dem zentrale Begriffe und Modelle erklärt werden",
+      "die Danksagung",
+      "der Anhang",
+      "die Zusammenfassung"
+     ],
+     "loesung": "der Abschnitt, in dem zentrale Begriffe und Modelle erklärt werden",
+     "erklaerung": "Grundlage für Analyse oder Empirie."
+    },
+    {
+     "id": "waau-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie sollten Absätze aufgebaut sein?",
+     "optionen": [
+      "ein Gedanke pro Absatz, mit einleitendem Kernsatz",
+      "so lang wie möglich",
+      "ein Satz pro Absatz",
+      "ohne Zusammenhang"
+     ],
+     "loesung": "ein Gedanke pro Absatz, mit einleitendem Kernsatz",
+     "erklaerung": "Erleichtert das Lesen."
+    },
+    {
+     "id": "waau-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in den Methodenteil einer empirischen Arbeit?",
+     "optionen": [
+      "Untersuchungsdesign, Stichprobe, Instrumente und Auswertung",
+      "die eigene Meinung",
+      "die Ergebnisse im Detail",
+      "das Fazit"
+     ],
+     "loesung": "Untersuchungsdesign, Stichprobe, Instrumente und Auswertung",
+     "erklaerung": "So wird die Arbeit nachvollziehbar."
+    },
+    {
+     "id": "waau-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Fazit dürfen neue Quellen und Argumente eingeführt werden.",
+     "optionen": [
+      "Das Fazit bündelt, was im Hauptteil erarbeitet wurde.",
+      "Das Fazit ist der Hauptteil.",
+      "Neue Daten gehören immer ins Fazit."
+     ],
+     "begruendung": "Das Fazit bündelt, was im Hauptteil erarbeitet wurde.",
+     "loesung": false,
+     "erklaerung": "Ausnahme: ein kurzer Ausblick."
+    },
+    {
+     "id": "waau-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie verweist du im Text auf eine Abbildung?",
+     "optionen": [
+      "mit Nummer und Beschriftung, z. B. „(siehe Abb. 2)“",
+      "gar nicht",
+      "mit dem Dateinamen",
+      "nur im Anhang"
+     ],
+     "loesung": "mit Nummer und Beschriftung, z. B. „(siehe Abb. 2)“",
+     "erklaerung": "Abbildungen brauchen eine Quelle."
+    },
+    {
+     "id": "waau-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Abbildungsverzeichnis?",
+     "optionen": [
+      "eine Liste aller Abbildungen mit Nummer, Titel und Seite",
+      "eine Liste der Autoren",
+      "eine Gliederung",
+      "ein Glossar"
+     ],
+     "loesung": "eine Liste aller Abbildungen mit Nummer, Titel und Seite",
+     "erklaerung": "Oft nach dem Inhaltsverzeichnis."
+    },
+    {
+     "id": "waau-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Glossar?",
+     "optionen": [
+      "ein Verzeichnis von Fachbegriffen mit Erklärungen",
+      "eine Liste der Abbildungen",
+      "eine Danksagung",
+      "die Literaturliste"
+     ],
+     "loesung": "ein Verzeichnis von Fachbegriffen mit Erklärungen",
+     "erklaerung": "Hilfreich bei vielen Fachbegriffen."
+    },
+    {
+     "id": "waau-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum sollte die Forschungsfrage in Einleitung und Fazit wörtlich auftauchen?",
+     "optionen": [
+      "damit Leser sehen, dass die Arbeit genau diese Frage beantwortet",
+      "weil es Vorschrift im Gesetz ist",
+      "um Wörter zu zählen",
+      "damit die Arbeit länger wird"
+     ],
+     "loesung": "damit Leser sehen, dass die Arbeit genau diese Frage beantwortet",
+     "erklaerung": "Rahmung durch Frage und Antwort."
+    },
+    {
+     "id": "waau-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formatierung ist für Hausarbeiten typisch?",
+     "optionen": [
+      "einheitliche Schrift, Zeilenabstand 1,5, Seitenzahlen, Rand für Korrektur",
+      "viele verschiedene Schriften",
+      "Kursivschrift im ganzen Text",
+      "keine Seitenzahlen"
+     ],
+     "loesung": "einheitliche Schrift, Zeilenabstand 1,5, Seitenzahlen, Rand für Korrektur",
+     "erklaerung": "Vorgaben des Instituts haben Vorrang."
+    },
+    {
+     "id": "waau-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dient ein Fazit?",
+     "optionen": [
+      "die Ergebnisse zu bündeln und die Forschungsfrage zu beantworten",
+      "neue Kapitel zu beginnen",
+      "Quellen zu sammeln",
+      "das Thema zu wechseln"
+     ],
+     "loesung": "die Ergebnisse zu bündeln und die Forschungsfrage zu beantworten",
+     "erklaerung": "Plus Einordnung und Ausblick."
+    }
+   ]
+  },
+  {
+   "id": "wa-schreiben",
+   "titel": "Wissenschaftlich schreiben",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "wa-aufbau"
+   ],
+   "aufgaben": [
+    {
+     "id": "wasc-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formulierung ist wissenschaftlich angemessen?",
+     "optionen": [
+      "Die Ergebnisse deuten darauf hin, dass …",
+      "Es ist total klar, dass …",
+      "Jeder weiß doch, dass …",
+      "Ich finde einfach, dass …"
+     ],
+     "loesung": "Die Ergebnisse deuten darauf hin, dass …",
+     "erklaerung": "Sachlich, vorsichtig, belegt."
+    },
+    {
+     "id": "wasc-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „Hedging“ im wissenschaftlichen Schreiben?",
+     "optionen": [
+      "vorsichtige Formulierungen wie „vermutlich“, „deutet darauf hin“",
+      "übertriebene Aussagen",
+      "Zitieren ohne Quelle",
+      "Abkürzungen"
+     ],
+     "loesung": "vorsichtige Formulierungen wie „vermutlich“, „deutet darauf hin“",
+     "erklaerung": "Zeigt angemessene Unsicherheit."
+    },
+    {
+     "id": "wasc-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Darf man in wissenschaftlichen Arbeiten „ich“ schreiben?",
+     "optionen": [
+      "Das hängt vom Fach ab; in vielen Fächern ist es heute für die eigene Vorgehensweise akzeptiert.",
+      "nie, in keinem Fach",
+      "immer und überall",
+      "nur in der Einleitung"
+     ],
+     "loesung": "Das hängt vom Fach ab; in vielen Fächern ist es heute für die eigene Vorgehensweise akzeptiert.",
+     "erklaerung": "Im Zweifel bei der Betreuung nachfragen."
+    },
+    {
+     "id": "wasc-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Warum solltest du Fachbegriffe definieren?",
+     "optionen": [
+      "Damit klar ist, in welcher Bedeutung du sie verwendest.",
+      "Damit die Arbeit länger wird.",
+      "Weil Leser nichts wissen.",
+      "Das ist unnötig."
+     ],
+     "loesung": "Damit klar ist, in welcher Bedeutung du sie verwendest.",
+     "erklaerung": "Viele Begriffe werden unterschiedlich verwendet."
+    },
+    {
+     "id": "wasc-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was macht einen guten wissenschaftlichen Absatz aus?",
+     "optionen": [
+      "Kernaussage, Begründung mit Belegen, Bezug zur Fragestellung",
+      "viele Ausrufezeichen",
+      "nur Zitate",
+      "Wechsel zwischen Themen"
+     ],
+     "loesung": "Kernaussage, Begründung mit Belegen, Bezug zur Fragestellung",
+     "erklaerung": "Ein Gedanke pro Absatz."
+    },
+    {
+     "id": "wasc-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wörter sollte man in wissenschaftlichen Texten vermeiden?",
+     "optionen": [
+      "umgangssprachliche und wertende Wörter wie „super“, „krass“, „schlimm“",
+      "Fachbegriffe",
+      "Konnektoren",
+      "Zahlen"
+     ],
+     "loesung": "umgangssprachliche und wertende Wörter wie „super“, „krass“, „schlimm“",
+     "erklaerung": "Neutrale, präzise Sprache."
+    },
+    {
+     "id": "wasc-007",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Konnektoren ihrer Funktion zu.",
+     "loesung": [
+      [
+       "folglich",
+       "Schlussfolgerung"
+      ],
+      [
+       "demgegenüber",
+       "Gegensatz"
+      ],
+      [
+       "darüber hinaus",
+       "Ergänzung"
+      ],
+      [
+       "beispielsweise",
+       "Beispiel"
+      ]
+     ],
+     "erklaerung": "Konnektoren machen Argumentation sichtbar."
+    },
+    {
+     "id": "wasc-008",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Darstellung und Interpretation von Ergebnissen?",
+     "optionen": [
+      "Darstellung beschreibt die Befunde, Interpretation deutet sie im Bezug auf Theorie und Frage.",
+      "Es gibt keinen Unterschied.",
+      "Interpretation kommt immer zuerst.",
+      "Darstellung enthält Meinungen."
+     ],
+     "loesung": "Darstellung beschreibt die Befunde, Interpretation deutet sie im Bezug auf Theorie und Frage.",
+     "erklaerung": "In empirischen Arbeiten oft getrennte Kapitel."
+    },
+    {
+     "id": "wasc-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit Gegenpositionen in der Literatur um?",
+     "optionen": [
+      "Sie darstellen und begründet abwägen",
+      "Sie weglassen",
+      "Sie lächerlich machen",
+      "Sie ohne Quelle erwähnen"
+     ],
+     "loesung": "Sie darstellen und begründet abwägen",
+     "erklaerung": "Zeigt wissenschaftliche Redlichkeit."
+    },
+    {
+     "id": "wasc-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Satz ist präziser?",
+     "optionen": [
+      "42 % der Befragten (n = 300) gaben an, täglich zu lernen.",
+      "Viele lernen täglich.",
+      "Fast alle lernen manchmal.",
+      "Lernen ist verbreitet."
+     ],
+     "loesung": "42 % der Befragten (n = 300) gaben an, täglich zu lernen.",
+     "erklaerung": "Zahlen mit Bezugsgröße angeben."
+    },
+    {
+     "id": "wasc-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie überarbeitest du einen Rohtext sinnvoll?",
+     "optionen": [
+      "in mehreren Durchgängen: Inhalt und Struktur, dann Sprache, zuletzt Form und Rechtschreibung",
+      "nur Rechtschreibung prüfen",
+      "gar nicht",
+      "alles auf einmal"
+     ],
+     "loesung": "in mehreren Durchgängen: Inhalt und Struktur, dann Sprache, zuletzt Form und Rechtschreibung",
+     "erklaerung": "Lautes Lesen und Pausen helfen."
+    },
+    {
+     "id": "wasc-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Nominalstil und warum ist er problematisch?",
+     "optionen": [
+      "Häufung von Substantivierungen, die Texte schwer lesbar macht",
+      "ein besonders klarer Stil",
+      "ein Zitierstil",
+      "eine Gliederungsform"
+     ],
+     "loesung": "Häufung von Substantivierungen, die Texte schwer lesbar macht",
+     "erklaerung": "Besser: „Wir analysierten …“ statt „Die Durchführung der Analyse erfolgte …“"
+    },
+    {
+     "id": "wasc-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Zeitform wird oft für die Beschreibung der eigenen Methode verwendet?",
+     "optionen": [
+      "Präteritum oder Perfekt (was getan wurde)",
+      "Futur",
+      "Plusquamperfekt durchgehend",
+      "Imperativ"
+     ],
+     "loesung": "Präteritum oder Perfekt (was getan wurde)",
+     "erklaerung": "Allgemeine Aussagen meist im Präsens."
+    },
+    {
+     "id": "wasc-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dienen Fußnoten außer für Belege?",
+     "optionen": [
+      "für kurze Zusatzinformationen, die den Lesefluss stören würden",
+      "für die Hauptargumente",
+      "für das Fazit",
+      "für Bilder"
+     ],
+     "loesung": "für kurze Zusatzinformationen, die den Lesefluss stören würden",
+     "erklaerung": "Sparsam einsetzen."
+    },
+    {
+     "id": "wasc-015",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Lange, verschachtelte Sätze machen einen Text automatisch wissenschaftlicher.",
+     "optionen": [
+      "Verständlichkeit ist ein Qualitätsmerkmal; klare Sätze sind besser.",
+      "Je länger, desto besser.",
+      "Kurze Sätze sind verboten."
+     ],
+     "begruendung": "Verständlichkeit ist ein Qualitätsmerkmal; klare Sätze sind besser.",
+     "loesung": false,
+     "erklaerung": "Komplexe Inhalte – klare Sprache."
+    },
+    {
+     "id": "wasc-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Schreibblockade-Strategie?",
+     "optionen": [
+      "Freewriting: ohne Korrektur einfach drauflosschreiben",
+      "nichts schreiben bis zum Abgabetag",
+      "nur Zitate abschreiben",
+      "die Arbeit abbrechen"
+     ],
+     "loesung": "Freewriting: ohne Korrektur einfach drauflosschreiben",
+     "erklaerung": "Überarbeitet wird später."
+    },
+    {
+     "id": "wasc-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie formulierst du eine Einschränkung deiner Ergebnisse?",
+     "optionen": [
+      "Da die Stichprobe klein war, lassen sich die Ergebnisse nur eingeschränkt verallgemeinern.",
+      "Die Ergebnisse gelten für alle Menschen.",
+      "Es gibt keine Einschränkungen.",
+      "Das ist bestimmt richtig."
+     ],
+     "loesung": "Da die Stichprobe klein war, lassen sich die Ergebnisse nur eingeschränkt verallgemeinern.",
+     "erklaerung": "Limitationen zu nennen ist ein Qualitätsmerkmal."
+    },
+    {
+     "id": "wasc-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Rolle spielt die Zielgruppe einer Arbeit?",
+     "optionen": [
+      "Sie bestimmt, welche Begriffe erklärt werden müssen.",
+      "keine",
+      "Sie bestimmt die Note.",
+      "Sie bestimmt das Thema."
+     ],
+     "loesung": "Sie bestimmt, welche Begriffe erklärt werden müssen.",
+     "erklaerung": "Meist: fachkundige Leser, die das spezielle Thema nicht kennen."
+    },
+    {
+     "id": "wasc-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie sollten Zahlen und Einheiten geschrieben werden?",
+     "optionen": [
+      "einheitlich und mit Leerzeichen zwischen Zahl und Einheit, z. B. 5 kg",
+      "einmal so, einmal so",
+      "5kg ohne Regel",
+      "nur in Worten"
+     ],
+     "loesung": "einheitlich und mit Leerzeichen zwischen Zahl und Einheit, z. B. 5 kg",
+     "erklaerung": "Einheitlichkeit ist entscheidend."
+    },
+    {
+     "id": "wasc-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Korrekturlesen?",
+     "optionen": [
+      "das Prüfen eines fertigen Textes auf Fehler",
+      "das Schreiben der Einleitung",
+      "das Suchen von Literatur",
+      "das Zitieren"
+     ],
+     "loesung": "das Prüfen eines fertigen Textes auf Fehler",
+     "erklaerung": "Am besten mit Abstand oder durch andere."
+    }
+   ]
+  },
+  {
+   "id": "wa-plagiat",
+   "titel": "Plagiate vermeiden, gute wissenschaftliche Praxis",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "wa-zitieren"
+   ],
+   "aufgaben": [
+    {
+     "id": "wapl-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Plagiatsformen zu.",
+     "loesung": [
+      [
+       "Vollplagiat",
+       "ein fremdes Werk komplett als eigenes ausgeben"
+      ],
+      [
+       "Übersetzungsplagiat",
+       "einen fremdsprachigen Text übersetzen, ohne die Quelle zu nennen"
+      ],
+      [
+       "Ideenplagiat",
+       "fremde Gedanken in eigenen Worten ohne Quelle übernehmen"
+      ],
+      [
+       "Selbstplagiat",
+       "eigene, schon bewertete Texte ohne Kennzeichnung erneut einreichen"
+      ]
+     ],
+     "erklaerung": "Alle Formen sind Verstöße gegen gute wissenschaftliche Praxis."
+    },
+    {
+     "id": "wapl-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Vollplagiat?",
+     "optionen": [
+      "ein fremdes Werk komplett als eigenes ausgeben",
+      "einen fremdsprachigen Text übersetzen, ohne die Quelle zu nennen",
+      "fremde Gedanken in eigenen Worten ohne Quelle übernehmen",
+      "eigene, schon bewertete Texte ohne Kennzeichnung erneut einreichen"
+     ],
+     "loesung": "ein fremdes Werk komplett als eigenes ausgeben",
+     "erklaerung": "Plagiate werden heute oft mit Software erkannt.",
+     "tags": [
+      "plagiat"
+     ]
+    },
+    {
+     "id": "wapl-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Übersetzungsplagiat?",
+     "optionen": [
+      "einen fremdsprachigen Text übersetzen, ohne die Quelle zu nennen",
+      "ein fremdes Werk komplett als eigenes ausgeben",
+      "fremde Gedanken in eigenen Worten ohne Quelle übernehmen",
+      "eigene, schon bewertete Texte ohne Kennzeichnung erneut einreichen"
+     ],
+     "loesung": "einen fremdsprachigen Text übersetzen, ohne die Quelle zu nennen",
+     "erklaerung": "Plagiate werden heute oft mit Software erkannt.",
+     "tags": [
+      "plagiat"
+     ]
+    },
+    {
+     "id": "wapl-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Ideenplagiat?",
+     "optionen": [
+      "fremde Gedanken in eigenen Worten ohne Quelle übernehmen",
+      "ein fremdes Werk komplett als eigenes ausgeben",
+      "einen fremdsprachigen Text übersetzen, ohne die Quelle zu nennen",
+      "eigene, schon bewertete Texte ohne Kennzeichnung erneut einreichen"
+     ],
+     "loesung": "fremde Gedanken in eigenen Worten ohne Quelle übernehmen",
+     "erklaerung": "Plagiate werden heute oft mit Software erkannt.",
+     "tags": [
+      "plagiat"
+     ]
+    },
+    {
+     "id": "wapl-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Selbstplagiat?",
+     "optionen": [
+      "eigene, schon bewertete Texte ohne Kennzeichnung erneut einreichen",
+      "ein fremdes Werk komplett als eigenes ausgeben",
+      "einen fremdsprachigen Text übersetzen, ohne die Quelle zu nennen",
+      "fremde Gedanken in eigenen Worten ohne Quelle übernehmen"
+     ],
+     "loesung": "eigene, schon bewertete Texte ohne Kennzeichnung erneut einreichen",
+     "erklaerung": "Plagiate werden heute oft mit Software erkannt.",
+     "tags": [
+      "plagiat"
+     ]
+    },
+    {
+     "id": "wapl-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Plagiat?",
+     "optionen": [
+      "die Übernahme fremder Texte oder Ideen ohne ausreichende Kennzeichnung",
+      "ein besonders gutes Zitat",
+      "ein Literaturverzeichnis",
+      "eine Fußnote"
+     ],
+     "loesung": "die Übernahme fremder Texte oder Ideen ohne ausreichende Kennzeichnung",
+     "erklaerung": "Unabhängig davon, ob absichtlich oder nicht."
+    },
+    {
+     "id": "wapl-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Folgen kann ein Plagiat haben?",
+     "optionen": [
+      "Nichtbestehen, Exmatrikulation, Aberkennung von Titeln",
+      "gar keine",
+      "eine bessere Note",
+      "nur eine Ermahnung in jedem Fall"
+     ],
+     "loesung": "Nichtbestehen, Exmatrikulation, Aberkennung von Titeln",
+     "erklaerung": "Prüfungsordnungen regeln die Folgen."
+    },
+    {
+     "id": "wapl-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie vermeidest du unbeabsichtigte Plagiate beim Exzerpieren?",
+     "optionen": [
+      "beim Notieren direkt kennzeichnen, was wörtlich übernommen ist, mit Quelle und Seite",
+      "erst beim Schreiben überlegen, woher etwas kam",
+      "Notizen ohne Quellen machen",
+      "nur Kopien sammeln"
+     ],
+     "loesung": "beim Notieren direkt kennzeichnen, was wörtlich übernommen ist, mit Quelle und Seite",
+     "erklaerung": "Saubere Notizen sind die beste Vorbeugung."
+    },
+    {
+     "id": "wapl-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Reicht es, in einem kopierten Satz ein paar Wörter auszutauschen?",
+     "optionen": [
+      "Nein, das ist trotzdem ein Plagiat, wenn die Quelle fehlt.",
+      "Ja, dann ist es eigener Text.",
+      "Ja, ab drei Wörtern.",
+      "Ja, wenn es Synonyme sind."
+     ],
+     "loesung": "Nein, das ist trotzdem ein Plagiat, wenn die Quelle fehlt.",
+     "erklaerung": "Sogenanntes „Shake & Paste“ oder Verschleierung."
+    },
+    {
+     "id": "wapl-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit KI-Werkzeugen (z. B. Textgeneratoren) in Hausarbeiten um?",
+     "optionen": [
+      "die Regeln der Prüfungsordnung bzw. der Lehrenden beachten und die Nutzung transparent kennzeichnen",
+      "sie ohne Hinweis nutzen",
+      "die Ausgabe als eigene Quelle zitieren und nichts prüfen",
+      "sie immer verbieten lassen"
+     ],
+     "loesung": "die Regeln der Prüfungsordnung bzw. der Lehrenden beachten und die Nutzung transparent kennzeichnen",
+     "erklaerung": "Die Regeln unterscheiden sich je nach Hochschule."
+    },
+    {
+     "id": "wapl-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zur guten wissenschaftlichen Praxis?",
+     "optionen": [
+      "Ehrlichkeit, nachvollziehbare Methoden, korrektes Zitieren, Dokumentation der Daten",
+      "Daten passend machen",
+      "nur positive Ergebnisse veröffentlichen",
+      "Quellen verschweigen"
+     ],
+     "loesung": "Ehrlichkeit, nachvollziehbare Methoden, korrektes Zitieren, Dokumentation der Daten",
+     "erklaerung": "Die DFG hat dazu Leitlinien veröffentlicht."
+    },
+    {
+     "id": "wapl-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Datenfälschung?",
+     "optionen": [
+      "das Verändern oder Erfinden von Daten oder Ergebnissen",
+      "das Runden auf zwei Nachkommastellen mit Hinweis",
+      "das Weglassen von Ausreißern mit Begründung",
+      "das Speichern von Daten"
+     ],
+     "loesung": "das Verändern oder Erfinden von Daten oder Ergebnissen",
+     "erklaerung": "Schweres wissenschaftliches Fehlverhalten."
+    },
+    {
+     "id": "wapl-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wer unabsichtlich plagiiert, kann nicht bestraft werden.",
+     "optionen": [
+      "Auch fahrlässige Plagiate können Konsequenzen haben.",
+      "Absicht ist immer nötig.",
+      "Plagiate werden nie bestraft."
+     ],
+     "begruendung": "Auch fahrlässige Plagiate können Konsequenzen haben.",
+     "loesung": false,
+     "erklaerung": "Sorgfalt schützt."
+    },
+    {
+     "id": "wapl-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Plagiatssoftware?",
+     "optionen": [
+      "ein Programm, das Texte mit Datenbanken vergleicht und Übereinstimmungen markiert",
+      "ein Literaturverwaltungsprogramm",
+      "eine Rechtschreibprüfung",
+      "ein Zitiergenerator"
+     ],
+     "loesung": "ein Programm, das Texte mit Datenbanken vergleicht und Übereinstimmungen markiert",
+     "erklaerung": "Ergebnisse müssen von Menschen bewertet werden."
+    },
+    {
+     "id": "wapl-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Muss man auch Abbildungen und Tabellen aus fremden Quellen belegen?",
+     "optionen": [
+      "ja, immer mit Quelle; bei Veränderungen mit Hinweis „verändert nach“",
+      "nein, Bilder sind frei",
+      "nur Fotos",
+      "nur Tabellen"
+     ],
+     "loesung": "ja, immer mit Quelle; bei Veränderungen mit Hinweis „verändert nach“",
+     "erklaerung": "Auch Daten aus Statistiken."
+    },
+    {
+     "id": "wapl-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Ghostwriting-Auftrag für Prüfungsarbeiten?",
+     "optionen": [
+      "eine fremd geschriebene Arbeit als eigene einreichen: Täuschung",
+      "eine erlaubte Schreibberatung",
+      "Korrekturlesen durch Freunde",
+      "eine Gruppenarbeit"
+     ],
+     "loesung": "eine fremd geschriebene Arbeit als eigene einreichen: Täuschung",
+     "erklaerung": "Schreibberatung an Hochschulen ist dagegen erlaubt."
+    },
+    {
+     "id": "wapl-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Darf man Formulierungen von Kommilitonen übernehmen?",
+     "optionen": [
+      "Nein, auch unveröffentlichte Texte anderer müssen gekennzeichnet bzw. dürfen nicht als eigene eingereicht werden.",
+      "Ja, unter Freunden ist das erlaubt.",
+      "Ja, wenn sie nicht veröffentlicht sind.",
+      "Ja, ab dem dritten Semester."
+     ],
+     "loesung": "Nein, auch unveröffentlichte Texte anderer müssen gekennzeichnet bzw. dürfen nicht als eigene eingereicht werden.",
+     "erklaerung": "Bei Gruppenarbeiten Anteile kennzeichnen."
+    },
+    {
+     "id": "wapl-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie lange sollten Forschungsdaten nach guter wissenschaftlicher Praxis aufbewahrt werden?",
+     "optionen": [
+      "in der Regel zehn Jahre (Empfehlung der DFG-Leitlinien)",
+      "einen Tag",
+      "bis zur Note",
+      "gar nicht"
+     ],
+     "loesung": "in der Regel zehn Jahre (Empfehlung der DFG-Leitlinien)",
+     "erklaerung": "Damit Ergebnisse überprüfbar bleiben."
+    },
+    {
+     "id": "wapl-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Interviews mit Personen ethisch wichtig?",
+     "optionen": [
+      "informierte Einwilligung und Schutz personenbezogener Daten",
+      "heimliche Aufnahmen",
+      "Namen veröffentlichen",
+      "Antworten verändern"
+     ],
+     "loesung": "informierte Einwilligung und Schutz personenbezogener Daten",
+     "erklaerung": "Datenschutz (DSGVO) beachten."
+    },
+    {
+     "id": "wapl-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was tust du, wenn ein Gedanke in mehreren Quellen vorkommt?",
+     "optionen": [
+      "die Quelle angeben, aus der du ihn übernommen hast (am besten die ursprüngliche)",
+      "gar keine Quelle angeben",
+      "eine beliebige Quelle erfinden",
+      "nur Wikipedia nennen"
+     ],
+     "loesung": "die Quelle angeben, aus der du ihn übernommen hast (am besten die ursprüngliche)",
+     "erklaerung": "Allgemeinwissen braucht keinen Beleg."
+    },
+    {
+     "id": "wapl-021",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der einfachste Schutz vor Plagiaten?",
+     "optionen": [
+      "jede fremde Information sofort mit Quelle notieren",
+      "nur aus dem Gedächtnis schreiben",
+      "keine Literatur lesen",
+      "nur eigene Meinungen schreiben"
+     ],
+     "loesung": "jede fremde Information sofort mit Quelle notieren",
+     "erklaerung": "Und beim Schreiben konsequent belegen."
+    },
+    {
+     "id": "wapl-022",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum sind auch eigene alte Hausarbeiten nicht beliebig wiederverwendbar?",
+     "optionen": [
+      "Bereits bewertete Leistungen erneut einzureichen gilt als Selbstplagiat bzw. Täuschung.",
+      "Weil sie veraltet sind.",
+      "Weil die Schrift anders ist.",
+      "Sie sind beliebig verwendbar."
+     ],
+     "loesung": "Bereits bewertete Leistungen erneut einzureichen gilt als Selbstplagiat bzw. Täuschung.",
+     "erklaerung": "Wiederverwendung nur mit Kennzeichnung und Erlaubnis."
+    }
+   ]
+  },
+  {
+   "id": "wa-methoden",
+   "titel": "Forschungsmethoden",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "wa-thema"
+   ],
+   "aufgaben": [
+    {
+     "id": "wame-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was kennzeichnet quantitative Forschung?",
+     "optionen": [
+      "standardisierte Erhebung und statistische Auswertung von Zahlen",
+      "offene Interviews ohne Zahlen",
+      "nur Literaturarbeit",
+      "persönliche Meinungen"
+     ],
+     "loesung": "standardisierte Erhebung und statistische Auswertung von Zahlen",
+     "erklaerung": "Beispiel: Fragebogen mit Skalen."
+    },
+    {
+     "id": "wame-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was kennzeichnet qualitative Forschung?",
+     "optionen": [
+      "offene, verstehende Verfahren wie Interviews, die Bedeutungen und Sichtweisen erfassen",
+      "große Stichproben und Signifikanztests",
+      "nur Experimente",
+      "nur Zahlen"
+     ],
+     "loesung": "offene, verstehende Verfahren wie Interviews, die Bedeutungen und Sichtweisen erfassen",
+     "erklaerung": "Beispiel: leitfadengestütztes Interview."
+    },
+    {
+     "id": "wame-003",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Gütekriterien zu.",
+     "loesung": [
+      [
+       "Objektivität",
+       "unabhängig von der durchführenden Person"
+      ],
+      [
+       "Reliabilität",
+       "Zuverlässigkeit: bei Wiederholung gleiche Ergebnisse"
+      ],
+      [
+       "Validität",
+       "Gültigkeit: misst, was gemessen werden soll"
+      ]
+     ],
+     "erklaerung": "Die drei klassischen Gütekriterien quantitativer Forschung."
+    },
+    {
+     "id": "wame-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die unabhängige Variable in einem Experiment?",
+     "optionen": [
+      "die Variable, die gezielt verändert wird",
+      "die gemessene Wirkung",
+      "eine Störvariable",
+      "die Stichprobengröße"
+     ],
+     "loesung": "die Variable, die gezielt verändert wird",
+     "erklaerung": "Die abhängige Variable wird gemessen."
+    },
+    {
+     "id": "wame-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Kontrollgruppe?",
+     "optionen": [
+      "eine Gruppe, die die Behandlung nicht erhält, zum Vergleich",
+      "die Gruppe der Forscher",
+      "die größte Gruppe",
+      "eine Gruppe ohne Daten"
+     ],
+     "loesung": "eine Gruppe, die die Behandlung nicht erhält, zum Vergleich",
+     "erklaerung": "So lassen sich Effekte zuordnen."
+    },
+    {
+     "id": "wame-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „repräsentativ“?",
+     "optionen": [
+      "Die Stichprobe bildet die Grundgesamtheit in wichtigen Merkmalen ab.",
+      "Die Stichprobe ist besonders groß.",
+      "Alle Personen wurden befragt.",
+      "Die Ergebnisse sind schön."
+     ],
+     "loesung": "Die Stichprobe bildet die Grundgesamtheit in wichtigen Merkmalen ab.",
+     "erklaerung": "Größe allein garantiert keine Repräsentativität."
+    },
+    {
+     "id": "wame-007",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist eine Zufallsauswahl (Randomisierung) in Experimenten wichtig?",
+     "optionen": [
+      "Sie verteilt Störfaktoren gleichmäßig auf die Gruppen.",
+      "Sie macht das Experiment billiger.",
+      "Sie erhöht die Stichprobe.",
+      "Sie ersetzt die Messung."
+     ],
+     "loesung": "Sie verteilt Störfaktoren gleichmäßig auf die Gruppen.",
+     "erklaerung": "Grundlage kausaler Schlüsse."
+    },
+    {
+     "id": "wame-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Pretest?",
+     "optionen": [
+      "ein Probelauf eines Fragebogens oder Instruments vor der eigentlichen Erhebung",
+      "die erste Seite der Arbeit",
+      "ein Vorstellungsgespräch",
+      "ein Statistiktest"
+     ],
+     "loesung": "ein Probelauf eines Fragebogens oder Instruments vor der eigentlichen Erhebung",
+     "erklaerung": "Deckt unklare Fragen auf."
+    },
+    {
+     "id": "wame-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Likert-Skala?",
+     "optionen": [
+      "eine Antwortskala mit abgestufter Zustimmung, z. B. 1 = stimme gar nicht zu bis 5 = stimme voll zu",
+      "eine Waage",
+      "ein Interviewleitfaden",
+      "eine Zeitleiste"
+     ],
+     "loesung": "eine Antwortskala mit abgestufter Zustimmung, z. B. 1 = stimme gar nicht zu bis 5 = stimme voll zu",
+     "erklaerung": "Häufig in Fragebögen."
+    },
+    {
+     "id": "wame-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Mixed-Methods-Design?",
+     "optionen": [
+      "die Kombination quantitativer und qualitativer Methoden in einer Studie",
+      "eine Studie ohne Methode",
+      "ein Experiment mit zwei Gruppen",
+      "eine Literaturarbeit"
+     ],
+     "loesung": "die Kombination quantitativer und qualitativer Methoden in einer Studie",
+     "erklaerung": "Nutzt die Stärken beider Ansätze."
+    },
+    {
+     "id": "wame-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Störvariable?",
+     "optionen": [
+      "ein Einflussfaktor, der das Ergebnis verfälschen kann",
+      "die untersuchte Ursache",
+      "die Antwortskala",
+      "eine Fußnote"
+     ],
+     "loesung": "ein Einflussfaktor, der das Ergebnis verfälschen kann",
+     "erklaerung": "Wird kontrolliert oder konstant gehalten."
+    },
+    {
+     "id": "wame-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Inhaltsanalyse?",
+     "optionen": [
+      "eine systematische Auswertung von Texten oder Medien nach Kategorien",
+      "ein Laborversuch",
+      "eine Umfrage",
+      "eine Rechnung"
+     ],
+     "loesung": "eine systematische Auswertung von Texten oder Medien nach Kategorien",
+     "erklaerung": "Qualitativ oder quantitativ möglich."
+    },
+    {
+     "id": "wame-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Korrelation in einer Umfrage beweist eine Ursache.",
+     "optionen": [
+      "Nur kontrollierte Experimente erlauben starke Kausalschlüsse.",
+      "Jede Korrelation ist kausal.",
+      "Umfragen sind immer kausal."
+     ],
+     "begruendung": "Nur kontrollierte Experimente erlauben starke Kausalschlüsse.",
+     "loesung": false,
+     "erklaerung": "Dritte Variablen können beide Größen beeinflussen."
+    },
+    {
+     "id": "wame-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Stichprobe?",
+     "optionen": [
+      "eine Auswahl aus der Grundgesamtheit",
+      "alle Personen eines Landes",
+      "eine Frage im Fragebogen",
+      "das Ergebnis einer Studie"
+     ],
+     "loesung": "eine Auswahl aus der Grundgesamtheit",
+     "erklaerung": "Von ihr wird auf die Grundgesamtheit geschlossen."
+    },
+    {
+     "id": "wame-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Leitfadeninterview?",
+     "optionen": [
+      "ein Interview mit vorbereiteten Themen und Fragen, das flexibel geführt wird",
+      "ein standardisierter Fragebogen",
+      "ein Experiment",
+      "eine Beobachtung ohne Fragen"
+     ],
+     "loesung": "ein Interview mit vorbereiteten Themen und Fragen, das flexibel geführt wird",
+     "erklaerung": "Typisch qualitativ."
+    },
+    {
+     "id": "wame-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Längsschnitt im Gegensatz zum Querschnitt?",
+     "optionen": [
+      "Dieselben Personen werden zu mehreren Zeitpunkten untersucht.",
+      "Viele Personen zu einem Zeitpunkt.",
+      "Nur eine Person einmal.",
+      "Eine Literaturanalyse."
+     ],
+     "loesung": "Dieselben Personen werden zu mehreren Zeitpunkten untersucht.",
+     "erklaerung": "Zeigt Entwicklungen."
+    },
+    {
+     "id": "wame-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Hypothese im Unterschied zu einer Forschungsfrage?",
+     "optionen": [
+      "eine konkrete, überprüfbare Vorhersage, die bestätigt oder verworfen werden kann",
+      "dasselbe",
+      "eine offene Frage ohne Erwartung",
+      "eine Zusammenfassung"
+     ],
+     "loesung": "eine konkrete, überprüfbare Vorhersage, die bestätigt oder verworfen werden kann",
+     "erklaerung": "Oft in Wenn-dann- oder Je-desto-Form."
+    },
+    {
+     "id": "wame-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine teilnehmende Beobachtung?",
+     "optionen": [
+      "Die Forschenden nehmen selbst am beobachteten Geschehen teil.",
+      "Ein Fragebogen per Post.",
+      "Ein Laborexperiment.",
+      "Eine Statistik."
+     ],
+     "loesung": "Die Forschenden nehmen selbst am beobachteten Geschehen teil.",
+     "erklaerung": "Häufig in der Ethnografie."
+    },
+    {
+     "id": "wame-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist Transparenz bei Methoden wichtig?",
+     "optionen": [
+      "Damit andere die Studie nachvollziehen und wiederholen (replizieren) können.",
+      "Damit sie länger wird.",
+      "Weil es schöner aussieht.",
+      "Sie ist unwichtig."
+     ],
+     "loesung": "Damit andere die Studie nachvollziehen und wiederholen (replizieren) können.",
+     "erklaerung": "Replizierbarkeit ist ein Kern guter Wissenschaft."
+    },
+    {
+     "id": "wame-020",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Fragebogen?",
+     "optionen": [
+      "ein Instrument mit Fragen zur standardisierten Datenerhebung",
+      "ein Interviewleitfaden für Gespräche",
+      "eine Beobachtungsliste",
+      "ein Literaturverzeichnis"
+     ],
+     "loesung": "ein Instrument mit Fragen zur standardisierten Datenerhebung",
+     "erklaerung": "Offene und geschlossene Fragen möglich."
+    }
+   ]
+  },
+  {
+   "id": "wa-praesentation",
+   "titel": "Präsentieren und Ergebnisse vermitteln",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "wa-aufbau"
+   ],
+   "aufgaben": [
+    {
+     "id": "wapr-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört auf eine gute Präsentationsfolie?",
+     "optionen": [
+      "wenig Text, klare Kernaussage, gut lesbare Grafik",
+      "der ganze Vortragstext",
+      "möglichst viele Animationen",
+      "kleine Schrift, damit alles passt"
+     ],
+     "loesung": "wenig Text, klare Kernaussage, gut lesbare Grafik",
+     "erklaerung": "Die Folie unterstützt, der Vortrag erklärt."
+    },
+    {
+     "id": "wapr-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Handout?",
+     "optionen": [
+      "eine knappe schriftliche Zusammenfassung des Vortrags für das Publikum",
+      "die vollständige Hausarbeit",
+      "die Folien mit allen Notizen",
+      "ein Werbeflyer"
+     ],
+     "loesung": "eine knappe schriftliche Zusammenfassung des Vortrags für das Publikum",
+     "erklaerung": "Meist eine bis zwei Seiten mit Literaturangaben."
+    },
+    {
+     "id": "wapr-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie beginnt man einen Vortrag wirkungsvoll?",
+     "optionen": [
+      "mit einem Einstieg, der Interesse weckt, und einem Überblick über den Ablauf",
+      "mit einer Entschuldigung",
+      "direkt mit Details",
+      "mit dem Literaturverzeichnis"
+     ],
+     "loesung": "mit einem Einstieg, der Interesse weckt, und einem Überblick über den Ablauf",
+     "erklaerung": "Zum Beispiel mit einer Frage oder einer überraschenden Zahl."
+    },
+    {
+     "id": "wapr-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit Fragen aus dem Publikum um?",
+     "optionen": [
+      "zuhören, ggf. wiederholen, ehrlich antworten oder Nachrecherche anbieten",
+      "ignorieren",
+      "ausweichen und Thema wechseln",
+      "den Fragenden kritisieren"
+     ],
+     "loesung": "zuhören, ggf. wiederholen, ehrlich antworten oder Nachrecherche anbieten",
+     "erklaerung": "Nicht-Wissen offen zu sagen ist professionell."
+    },
+    {
+     "id": "wapr-005",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Warum sollte man einen Vortrag laut üben?",
+     "optionen": [
+      "um Zeit, Formulierungen und Übergänge zu prüfen",
+      "damit die Nachbarn es hören",
+      "das bringt nichts",
+      "um den Text auswendig zu lernen"
+     ],
+     "loesung": "um Zeit, Formulierungen und Übergänge zu prüfen",
+     "erklaerung": "Möglichst frei sprechen, nicht ablesen."
+    },
+    {
+     "id": "wapr-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie stellt man Zahlen in einer Präsentation am besten dar?",
+     "optionen": [
+      "als einfache Grafik mit hervorgehobener Kernaussage",
+      "als große Tabelle mit allen Werten",
+      "nur mündlich ohne Grafik",
+      "als 3D-Torte mit Effekten"
+     ],
+     "loesung": "als einfache Grafik mit hervorgehobener Kernaussage",
+     "erklaerung": "Eine Botschaft pro Grafik."
+    },
+    {
+     "id": "wapr-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein wissenschaftliches Poster?",
+     "optionen": [
+      "eine großformatige, visuelle Zusammenfassung eines Projekts für Konferenzen",
+      "ein Werbeplakat",
+      "eine Folie",
+      "ein Handout"
+     ],
+     "loesung": "eine großformatige, visuelle Zusammenfassung eines Projekts für Konferenzen",
+     "erklaerung": "Frage, Methode, Ergebnisse auf einen Blick."
+    },
+    {
+     "id": "wapr-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört auf die letzte Folie?",
+     "optionen": [
+      "Zusammenfassung oder Kernaussagen und ggf. Quellen",
+      "„Danke für eure Aufmerksamkeit“ allein",
+      "ein lustiges Bild ohne Bezug",
+      "eine neue These"
+     ],
+     "loesung": "Zusammenfassung oder Kernaussagen und ggf. Quellen",
+     "erklaerung": "Die Kernaussage bleibt länger im Gedächtnis."
+    },
+    {
+     "id": "wapr-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit Nervosität beim Vortrag um?",
+     "optionen": [
+      "gut vorbereiten, Einstieg üben, ruhig atmen, Blickkontakt suchen",
+      "möglichst schnell sprechen",
+      "nur auf die Folien schauen",
+      "den Vortrag absagen"
+     ],
+     "loesung": "gut vorbereiten, Einstieg üben, ruhig atmen, Blickkontakt suchen",
+     "erklaerung": "Ein gewisses Lampenfieber ist normal."
+    },
+    {
+     "id": "wapr-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Müssen Abbildungen auf Folien belegt werden?",
+     "optionen": [
+      "ja, mit Quellenangabe",
+      "nein, nie",
+      "nur Fotos",
+      "nur bei Tabellen"
+     ],
+     "loesung": "ja, mit Quellenangabe",
+     "erklaerung": "Auch im Vortrag gilt gute wissenschaftliche Praxis."
+    },
+    {
+     "id": "wapr-011",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Elevator Pitch?",
+     "optionen": [
+      "eine sehr kurze Darstellung des eigenen Projekts in etwa 30 bis 60 Sekunden",
+      "ein ausführlicher Vortrag",
+      "eine Präsentation im Fahrstuhl mit Folien",
+      "ein Abstract mit 1000 Wörtern"
+     ],
+     "loesung": "eine sehr kurze Darstellung des eigenen Projekts in etwa 30 bis 60 Sekunden",
+     "erklaerung": "Hilft, die Kernaussage zu schärfen."
+    },
+    {
+     "id": "wapr-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Schriftgröße ist auf Folien meist sinnvoll?",
+     "optionen": [
+      "groß genug, dass sie aus der letzten Reihe lesbar ist (etwa ab 18 bis 24 Punkt)",
+      "8 Punkt",
+      "10 Punkt",
+      "egal"
+     ],
+     "loesung": "groß genug, dass sie aus der letzten Reihe lesbar ist (etwa ab 18 bis 24 Punkt)",
+     "erklaerung": "Lieber weniger Text."
+    },
+    {
+     "id": "wapr-013",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Gute Präsentationen lesen den Text von den Folien ab.",
+     "optionen": [
+      "Folien unterstützen; frei sprechen wirkt überzeugender.",
+      "Ablesen ist am besten.",
+      "Folien sind unwichtig."
+     ],
+     "begruendung": "Folien unterstützen; frei sprechen wirkt überzeugender.",
+     "loesung": false,
+     "erklaerung": "Stichwortkarten helfen."
+    },
+    {
+     "id": "wapr-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Feedback nach einem Vortrag?",
+     "optionen": [
+      "eine Rückmeldung zu Inhalt und Präsentation, die hilft, sich zu verbessern",
+      "eine Note",
+      "eine Frage zum Thema",
+      "Applaus"
+     ],
+     "loesung": "eine Rückmeldung zu Inhalt und Präsentation, die hilft, sich zu verbessern",
+     "erklaerung": "Konkret, wertschätzend, mit Verbesserungsvorschlag."
+    },
+    {
+     "id": "wapr-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was sollte man vor einem Vortrag prüfen?",
+     "optionen": [
+      "Technik, Zeit, Raum und Dateiformat",
+      "nur die Kleidung",
+      "nichts",
+      "nur die Teilnehmerliste"
+     ],
+     "loesung": "Technik, Zeit, Raum und Dateiformat",
+     "erklaerung": "Eine Sicherungskopie hilft."
+    },
+    {
+     "id": "wapr-016",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Folien sind für einen 15-Minuten-Vortrag ungefähr angemessen?",
+     "optionen": [
+      "etwa 8 bis 12, je nach Inhalt",
+      "50",
+      "2",
+      "100"
+     ],
+     "loesung": "etwa 8 bis 12, je nach Inhalt",
+     "erklaerung": "Faustregel: etwa eine bis zwei Minuten pro Folie."
+    },
+    {
+     "id": "wapr-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Gliederung passt zu einem Forschungsvortrag?",
+     "optionen": [
+      "Frage – Methode – Ergebnisse – Diskussion – Fazit",
+      "Fazit – Frage – Witz",
+      "Ergebnisse ohne Frage",
+      "nur Literatur"
+     ],
+     "loesung": "Frage – Methode – Ergebnisse – Diskussion – Fazit",
+     "erklaerung": "Wie eine kurze Arbeit."
+    },
+    {
+     "id": "wapr-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei Grafiken mit Achsen wichtig?",
+     "optionen": [
+      "Achsen beschriften, Einheiten nennen, Skala nicht verzerren",
+      "Achsen weglassen",
+      "bunte Effekte",
+      "möglichst viele Linien"
+     ],
+     "loesung": "Achsen beschriften, Einheiten nennen, Skala nicht verzerren",
+     "erklaerung": "Sonst täuscht die Grafik."
+    },
+    {
+     "id": "wapr-019",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Blickkontakt im Vortrag?",
+     "optionen": [
+      "das Publikum anschauen, statt nur auf Folien oder Notizen",
+      "die Folien anstarren",
+      "die Augen schließen",
+      "auf den Boden schauen"
+     ],
+     "loesung": "das Publikum anschauen, statt nur auf Folien oder Notizen",
+     "erklaerung": "Schafft Verbindung zum Publikum."
+    },
+    {
+     "id": "wapr-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit Kritik an deinen Ergebnissen in einer Diskussion um?",
+     "optionen": [
+      "sachlich prüfen, berechtigte Punkte anerkennen und begründet antworten",
+      "beleidigt reagieren",
+      "Kritik ignorieren",
+      "die Ergebnisse sofort ändern"
+     ],
+     "loesung": "sachlich prüfen, berechtigte Punkte anerkennen und begründet antworten",
+     "erklaerung": "Kritik gehört zum wissenschaftlichen Diskurs."
+    }
+   ]
+  }
+ ]
+}

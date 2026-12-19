@@ -1,0 +1,86 @@
+{
+ "id": "msa-mathe",
+ "name": "Mathe Mittlerer Schulabschluss",
+ "long": "Bundesweit nach den KMK-Bildungsstandards (2022), alle fünf Leitideen",
+ "region": "alle Bundesländer",
+ "suggest": {
+  "examTypes": [
+   "ZP10",
+   "Abschluss Klasse 9/10"
+  ],
+  "grades": [
+   9,
+   10
+  ]
+ },
+ "modi": [
+  {
+   "label": "Prüfung üben · gewichtet nach Leitideen",
+   "n": 10,
+   "gewichte": {
+    "Funktionaler Zusammenhang": 31,
+    "Zahl": 23,
+    "Messen": 21,
+    "Raum und Form": 13,
+    "Daten und Zufall": 12
+   },
+   "note": "Mischung ungefähr wie in Abschlussprüfungen vieler Länder: 31 % Funktionaler Zusammenhang, 23 % Zahl, 21 % Messen, 13 % Raum und Form, 12 % Daten und Zufall."
+  },
+  {
+   "label": "Teil ohne Hilfsmittel üben",
+   "hilfsmittel": "ohne",
+   "n": 10,
+   "note": "Kopfrechnen und kurze Aufgaben ohne Taschenrechner und Formelsammlung."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Zahl",
+   "note": "Brüche, Prozent und Zinsen, Terme, Potenzen und Wurzeln, Kopfrechnen.",
+   "topics": [
+    "msa-brueche",
+    "msa-prozent",
+    "msa-terme",
+    "msa-potenzen",
+    "msa-kopfrechnen"
+   ]
+  },
+  {
+   "title": "Messen",
+   "note": "Flächen, Körper, Einheiten, Trigonometrie.",
+   "topics": [
+    "msa-flaechen",
+    "msa-koerper",
+    "msa-trigonometrie"
+   ]
+  },
+  {
+   "title": "Raum und Form",
+   "note": "Satz des Pythagoras, Ähnlichkeit, Strahlensätze, Maßstab.",
+   "topics": [
+    "msa-pythagoras",
+    "msa-aehnlichkeit"
+   ]
+  },
+  {
+   "title": "Funktionaler Zusammenhang",
+   "note": "Gleichungen, Gleichungssysteme, lineare, quadratische und exponentielle Funktionen.",
+   "topics": [
+    "msa-gleichungen",
+    "msa-lgs",
+    "msa-linear",
+    "msa-quadratisch",
+    "msa-exponential"
+   ]
+  },
+  {
+   "title": "Daten und Zufall",
+   "note": "Wahrscheinlichkeit, Baumdiagramme, Statistik und Diagramme.",
+   "topics": [
+    "msa-wahrscheinlichkeit",
+    "msa-baumdiagramm",
+    "msa-statistik"
+   ]
+  }
+ ]
+}

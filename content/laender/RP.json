@@ -1,0 +1,26 @@
+{
+ "land": "RP",
+ "name": "Rheinland-Pfalz",
+ "pruefungen": [
+  {
+   "id": "abschluss10",
+   "name": "Sekundarabschluss I",
+   "abschluss": "MSA",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": "",
+   "zentral": false,
+   "hinweis": "Keine zentrale Abschlussprüfung: Lumen bietet hier nur den Kern-Stoff ohne Prüfungsmodus an."
+  },
+  {
+   "id": "abitur",
+   "name": "Abitur",
+   "abschluss": "Abitur",
+   "fach": "",
+   "teile": [],
+   "verifiziert": false,
+   "quelle": ""
+  }
+ ]
+}

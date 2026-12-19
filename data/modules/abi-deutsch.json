@@ -1,7 +1,7 @@
 {
  "id": "abi-deutsch",
  "name": "Abitur Deutsch",
- "long": "Grundlagen, die in allen Bundesländern gelten",
+ "long": "Literatur, Sachtexte, Sprache und Medien · nach den KMK-Bildungsstandards",
  "region": "alle Bundesländer",
  "suggest": {
   "examTypes": [
@@ -14,35 +14,59 @@
  },
  "sections": [
   {
-   "title": "Textanalyse und Interpretation",
-   "note": "Erzähltechnik, Dramen- und Lyrikanalyse, rhetorische Mittel, Epochen.",
+   "title": "Grundlagen für jede Aufgabe",
+   "note": "Operatoren, Einleitung, Inhaltsangabe und Zitieren.",
    "topics": [
-    "abi-de-analyse",
-    "de-operatoren",
-    "de-lesen"
+    "ad-operatoren",
+    "ad-handwerk"
+   ]
+  },
+  {
+   "title": "Literarische Texte interpretieren und erörtern",
+   "note": "Aufgabenarten 1 und 2: epische, dramatische und lyrische Texte, auch Gedichtvergleich. Pflichtlektüren deines Landes trägst du im Profil als Schwerpunktthemen ein.",
+   "topics": [
+    "ad-erzaehltechnik",
+    "ad-drama",
+    "ad-lyrik",
+    "ad-stilmittel",
+    "ad-epochen",
+    "ad-literatur-schreiben",
+    "abi-de-analyse"
    ],
    "writing": [
     "w-de-4a"
    ]
   },
   {
-   "title": "Erörterung",
-   "note": "Freie Erörterung und Texterörterung: Argumente aufbauen, abwägen, Stellung nehmen.",
+   "title": "Pragmatische Texte analysieren und erörtern",
+   "note": "Aufgabenarten 3 und 4: Kommentare, Reden, Essays.",
    "topics": [
-    "abi-de-eroerterung",
-    "de-schreiben"
+    "ad-argumentation",
+    "ad-sachtextanalyse",
+    "ad-eroerterung",
+    "abi-de-eroerterung"
    ],
    "writing": [
     "w-de-sn"
    ]
   },
   {
-   "title": "Sprache und Stil",
-   "note": "Zeichensetzung, indirekte Rede und Zitiertechnik sicher beherrschen.",
+   "title": "Materialgestütztes Schreiben",
+   "note": "Aufgabenarten 5 und 6: informierende und argumentierende Texte auf Grundlage von Materialien.",
    "topics": [
-    "de-komma",
-    "de-konjunktiv",
-    "de-dassdas"
+    "ad-material"
+   ],
+   "writing": [
+    "w-de-4b"
+   ]
+  },
+  {
+   "title": "Sprache, Kommunikation und Medien",
+   "note": "Sprachwandel, Varietäten, Spracherwerb, Kommunikationsmodelle, digitale Medien und Film.",
+   "topics": [
+    "ad-sprachwandel",
+    "ad-kommunikation",
+    "ad-medien"
    ]
   }
  ]

@@ -1,0 +1,2406 @@
+{
+ "id": "abi-deutsch-sachtexte",
+ "titel": "Abitur Deutsch: Sachtexte, Sprache und Medien",
+ "stufe": "abitur",
+ "fach": "deutsch",
+ "klassen": [
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "gymnasium",
+  "gesamtschule",
+  "berufskolleg"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards Allgemeine Hochschulreife Deutsch (pragmatische Texte, Sprache und Sprachgebrauch, Medien)",
+ "texte": {
+  "t-handy": {
+   "titel": "Handy weg – Problem gelöst? (Übungskommentar)",
+   "art": "Kommentar",
+   "zeilen": [
+    "Immer mehr Schulen sammeln morgens die Handys ein. Endlich Ruhe,",
+    "sagen die einen. Endlich Kontrolle, sagen die anderen. Doch ist",
+    "das wirklich die Lösung? Wer glaubt, ein Verbot mache Jugendliche",
+    "automatisch konzentrierter, macht es sich zu leicht. Natürlich",
+    "lenken Benachrichtigungen ab, das zeigen zahlreiche Studien.",
+    "Aber was lernen Schülerinnen und Schüler, wenn man ihnen das Gerät",
+    "einfach wegnimmt? Vor allem, dass man Problemen aus dem Weg geht.",
+    "Wie praktisch: Die Schule muss sich nicht mehr damit beschäftigen,",
+    "wie man klug mit digitalen Medien umgeht. Genau das aber wäre ihre",
+    "Aufgabe. Wer nach dem Unterricht stundenlang am Bildschirm hängt,",
+    "dem hilft kein Schließfach am Morgen. Statt Verbote braucht es",
+    "Regeln, die gemeinsam ausgehandelt werden, und Unterricht, der",
+    "Medienkompetenz ernst nimmt. Schulen sollten den Mut haben,",
+    "das Handy nicht als Feind, sondern als Lernaufgabe zu sehen."
+   ]
+  },
+  "t-schlaf": {
+   "titel": "Materialien: Schlaf und Schulbeginn (Zahlen erfunden, nur zur Übung)",
+   "art": "Materialsammlung",
+   "zeilen": [
+    "M1 Umfrage an einer Schule (400 Befragte):",
+    "61 % schlafen an Schultagen weniger als 8 Stunden,",
+    "am Wochenende sind es nur 18 %.",
+    "M2 Aussage einer Schulärztin: „Jugendliche brauchen etwa",
+    "acht bis zehn Stunden Schlaf. Ihre innere Uhr verschiebt",
+    "sich in der Pubertät nach hinten.“",
+    "M3 Zeitungsnotiz: Eine Schule testete ein Jahr lang den",
+    "Unterrichtsbeginn um 8:45 Uhr. Die Zahl der Verspätungen",
+    "sank, die Noten veränderten sich kaum."
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "ad-argumentation",
+   "titel": "Argumentationsstrukturen und Fehlschlüsse",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "de-schreiben"
+   ],
+   "aufgaben": [
+    {
+     "id": "adar-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Bausteine eines vollständigen Arguments.",
+     "loesung": [
+      "These (Behauptung)",
+      "Begründung",
+      "Beleg oder Beispiel",
+      "Rückbezug auf die These"
+     ],
+     "erklaerung": "Fehlt der Beleg, bleibt das Argument eine bloße Meinung."
+    },
+    {
+     "id": "adar-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Argumenttyp liegt vor? „Laut einer Erhebung des Statistischen Bundesamts …“",
+     "optionen": [
+      "Faktenargument",
+      "Autoritätsargument",
+      "normatives Argument",
+      "Analogieargument"
+     ],
+     "loesung": "Faktenargument",
+     "erklaerung": "Unterschiedliche Typen stützen eine These auf verschiedene Weise.",
+     "tags": [
+      "argumenttyp"
+     ]
+    },
+    {
+     "id": "adar-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Argumenttyp liegt vor? „Der Kinderarzt Dr. M. warnt ausdrücklich davor …“",
+     "optionen": [
+      "Autoritätsargument",
+      "Faktenargument",
+      "normatives Argument",
+      "Analogieargument"
+     ],
+     "loesung": "Autoritätsargument",
+     "erklaerung": "Unterschiedliche Typen stützen eine These auf verschiedene Weise.",
+     "tags": [
+      "argumenttyp"
+     ]
+    },
+    {
+     "id": "adar-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Argumenttyp liegt vor? „Jeder Mensch hat ein Recht auf Bildung.“",
+     "optionen": [
+      "normatives Argument",
+      "Faktenargument",
+      "Autoritätsargument",
+      "Analogieargument"
+     ],
+     "loesung": "normatives Argument",
+     "erklaerung": "Unterschiedliche Typen stützen eine These auf verschiedene Weise.",
+     "tags": [
+      "argumenttyp"
+     ]
+    },
+    {
+     "id": "adar-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Argumenttyp liegt vor? „So wie man Autofahren üben muss, muss man auch den Umgang mit Medien üben.“",
+     "optionen": [
+      "Analogieargument",
+      "Faktenargument",
+      "Autoritätsargument",
+      "normatives Argument"
+     ],
+     "loesung": "Analogieargument",
+     "erklaerung": "Unterschiedliche Typen stützen eine These auf verschiedene Weise.",
+     "tags": [
+      "argumenttyp"
+     ]
+    },
+    {
+     "id": "adar-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Argumenttyp liegt vor? „Ich selbst habe erlebt, wie sehr eine Pause hilft.“",
+     "optionen": [
+      "Erfahrungsargument",
+      "Faktenargument",
+      "Autoritätsargument",
+      "normatives Argument"
+     ],
+     "loesung": "Erfahrungsargument",
+     "erklaerung": "Unterschiedliche Typen stützen eine These auf verschiedene Weise.",
+     "tags": [
+      "argumenttyp"
+     ]
+    },
+    {
+     "id": "adar-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Du bist doch selbst ständig am Handy, also ist dein Argument wertlos.“",
+     "optionen": [
+      "Angriff auf die Person (ad hominem)",
+      "Strohmann (verzerrte Gegenposition)",
+      "falsches Dilemma",
+      "Dammbruchargument"
+     ],
+     "loesung": "Angriff auf die Person (ad hominem)",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Wer ein Tempolimit will, will den Leuten das Autofahren verbieten.“",
+     "optionen": [
+      "Strohmann (verzerrte Gegenposition)",
+      "falsches Dilemma",
+      "Dammbruchargument",
+      "Zirkelschluss"
+     ],
+     "loesung": "Strohmann (verzerrte Gegenposition)",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Entweder wir verbieten Handys ganz, oder die Schule versinkt im Chaos.“",
+     "optionen": [
+      "falsches Dilemma",
+      "Dammbruchargument",
+      "Zirkelschluss",
+      "unzulässige Verallgemeinerung"
+     ],
+     "loesung": "falsches Dilemma",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Wenn wir heute Kaugummi erlauben, essen morgen alle im Unterricht Pizza.“",
+     "optionen": [
+      "Dammbruchargument",
+      "Zirkelschluss",
+      "unzulässige Verallgemeinerung",
+      "Berufung auf Tradition"
+     ],
+     "loesung": "Dammbruchargument",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Das ist richtig, weil es stimmt.“",
+     "optionen": [
+      "Zirkelschluss",
+      "Angriff auf die Person (ad hominem)",
+      "Strohmann (verzerrte Gegenposition)",
+      "falsches Dilemma"
+     ],
+     "loesung": "Zirkelschluss",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Mein Cousin raucht und ist gesund, also ist Rauchen harmlos.“",
+     "optionen": [
+      "unzulässige Verallgemeinerung",
+      "Strohmann (verzerrte Gegenposition)",
+      "falsches Dilemma",
+      "Dammbruchargument"
+     ],
+     "loesung": "unzulässige Verallgemeinerung",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welcher Fehlschluss liegt vor? „Das haben wir schon immer so gemacht.“",
+     "optionen": [
+      "Berufung auf Tradition",
+      "falsches Dilemma",
+      "Dammbruchargument",
+      "Zirkelschluss"
+     ],
+     "loesung": "Berufung auf Tradition",
+     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "tags": [
+      "fehlschluss"
+     ]
+    },
+    {
+     "id": "adar-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Konnektoren ihrer Funktion zu.",
+     "loesung": [
+      [
+       "weil, denn",
+       "Begründung (kausal)"
+      ],
+      [
+       "obwohl, zwar … aber",
+       "Einräumung (konzessiv)"
+      ],
+      [
+       "folglich, sodass",
+       "Folge (konsekutiv)"
+      ],
+      [
+       "damit, um zu",
+       "Zweck (final)"
+      ]
+     ],
+     "erklaerung": "Konnektoren machen die Argumentationsstruktur sichtbar."
+    },
+    {
+     "id": "adar-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was leistet im Toulmin-Schema die Schlussregel?",
+     "optionen": [
+      "Sie verbindet die Daten mit der Behauptung und rechtfertigt den Schluss.",
+      "Sie ist die Behauptung selbst.",
+      "Sie ist das Gegenargument.",
+      "Sie ist die Einleitung."
+     ],
+     "loesung": "Sie verbindet die Daten mit der Behauptung und rechtfertigt den Schluss.",
+     "erklaerung": "Schema: Daten → (Schlussregel) → Behauptung."
+    },
+    {
+     "id": "adar-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Konzession in einer Argumentation?",
+     "optionen": [
+      "das Einräumen eines Gegenarguments, bevor man es entkräftet",
+      "das Ende der Argumentation",
+      "eine Statistik",
+      "ein Zitat"
+     ],
+     "loesung": "das Einräumen eines Gegenarguments, bevor man es entkräftet",
+     "erklaerung": "Typisch: „Zwar …, aber …“. Es wirkt fair und stärkt die eigene Position."
+    },
+    {
+     "id": "adar-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Argument ist automatisch stark, wenn eine bekannte Person es vertritt.",
+     "optionen": [
+      "Autorität ersetzt keine Begründung, sie muss fachlich passen.",
+      "Bekannte Personen haben immer recht.",
+      "Nur Fakten sind Argumente."
+     ],
+     "begruendung": "Autorität ersetzt keine Begründung, sie muss fachlich passen.",
+     "loesung": false,
+     "erklaerung": "Prüfe: Ist die Person in genau dieser Frage Expertin oder Experte?"
+    },
+    {
+     "id": "adar-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie entkräftest du ein Gegenargument am wirkungsvollsten?",
+     "optionen": [
+      "indem du seine Voraussetzung oder seine Reichweite mit Gründen infrage stellst",
+      "indem du es ignorierst",
+      "indem du lauter schreibst",
+      "indem du die Person kritisierst"
+     ],
+     "loesung": "indem du seine Voraussetzung oder seine Reichweite mit Gründen infrage stellst",
+     "erklaerung": "Beispiel: „Das gilt nur für …, nicht aber für …“"
+    },
+    {
+     "id": "adar-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein „argumentum ad populum“?",
+     "optionen": [
+      "die Berufung darauf, dass viele etwas glauben oder tun",
+      "ein besonders gut belegtes Argument",
+      "ein Argument mit Statistik",
+      "ein Gegenargument"
+     ],
+     "loesung": "die Berufung darauf, dass viele etwas glauben oder tun",
+     "erklaerung": "Beispiel: „Alle machen das, also ist es richtig.“"
+    },
+    {
+     "id": "adar-020",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "„Obwohl“ leitet einen *kausalen* Nebensatz ein.",
+     "loesung": "konzessiven",
+     "erklaerung": "„Obwohl“ räumt etwas ein: konzessiv. Kausal sind „weil“ und „da“."
+    }
+   ]
+  },
+  {
+   "id": "ad-sachtextanalyse",
+   "titel": "Analyse pragmatischer Texte",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-argumentation"
+   ],
+   "aufgaben": [
+    {
+     "id": "adsa-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Um welche Textsorte handelt es sich?",
+     "text": "t-handy",
+     "optionen": [
+      "Kommentar",
+      "Bericht",
+      "Reportage",
+      "Interview"
+     ],
+     "loesung": "Kommentar",
+     "erklaerung": "Meinungsbetont, mit klarer Position und Appell."
+    },
+    {
+     "id": "adsa-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Hauptthese vertritt der Text?",
+     "text": "t-handy",
+     "optionen": [
+      "Statt Handyverbote braucht es gemeinsame Regeln und Unterricht in Medienkompetenz.",
+      "Handys sollten in Schulen ganz verboten werden.",
+      "Handys lenken nicht ab.",
+      "Schulen sollten mehr Schließfächer kaufen."
+     ],
+     "loesung": "Statt Handyverbote braucht es gemeinsame Regeln und Unterricht in Medienkompetenz.",
+     "erklaerung": "Die These steht in Z. 11–14 und wird im Appell zugespitzt."
+    },
+    {
+     "id": "adsa-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches sprachliche Mittel liegt in „Wie praktisch: Die Schule muss sich nicht mehr damit beschäftigen …“ (Z. 8) vor?",
+     "text": "t-handy",
+     "optionen": [
+      "Ironie",
+      "Metapher",
+      "Alliteration",
+      "Hyperbel"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Gemeint ist das Gegenteil: Die Schule drückt sich vor ihrer Aufgabe."
+    },
+    {
+     "id": "adsa-004",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat „Natürlich lenken Benachrichtigungen ab …“ (Z. 4 f.)?",
+     "text": "t-handy",
+     "optionen": [
+      "eine Konzession: Ein Gegenargument wird eingeräumt und dann mit „Aber“ entkräftet.",
+      "die Hauptthese des Autors",
+      "ein Fazit",
+      "eine Ironie"
+     ],
+     "loesung": "eine Konzession: Ein Gegenargument wird eingeräumt und dann mit „Aber“ entkräftet.",
+     "erklaerung": "Einräumen wirkt fair und macht die Entkräftung glaubwürdiger."
+    },
+    {
+     "id": "adsa-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Wirkung hat der Anfang (Z. 1 f.: „Endlich Ruhe, sagen die einen. Endlich Kontrolle, sagen die anderen.“)?",
+     "text": "t-handy",
+     "optionen": [
+      "Anapher und Parallelismus stellen die Befürworter knapp und leicht distanziert vor.",
+      "Er beschreibt die Meinung des Autors.",
+      "Er enthält eine Statistik.",
+      "Er ist eine Regieanweisung."
+     ],
+     "loesung": "Anapher und Parallelismus stellen die Befürworter knapp und leicht distanziert vor.",
+     "erklaerung": "Der Text beginnt mit der Gegenposition, um sie dann zu hinterfragen."
+    },
+    {
+     "id": "adsa-006",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was lässt sich an dem Beleg „das zeigen zahlreiche Studien“ (Z. 5) kritisieren?",
+     "text": "t-handy",
+     "optionen": [
+      "Die Quelle bleibt unbestimmt, der Beleg ist nicht überprüfbar.",
+      "Er ist zu genau.",
+      "Er widerspricht der These.",
+      "Er enthält einen Rechenfehler."
+     ],
+     "loesung": "Die Quelle bleibt unbestimmt, der Beleg ist nicht überprüfbar.",
+     "erklaerung": "Ein starkes Faktenargument nennt Quelle und Zahlen."
+    },
+    {
+     "id": "adsa-007",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion haben die Fragen in Z. 2 f. und Z. 6 f.?",
+     "text": "t-handy",
+     "optionen": [
+      "Rhetorische Fragen lenken den Leser zur Position des Autors.",
+      "Der Autor will eine Antwort per Brief.",
+      "Sie sind Interviewfragen.",
+      "Sie zeigen, dass der Autor unsicher ist."
+     ],
+     "loesung": "Rhetorische Fragen lenken den Leser zur Position des Autors.",
+     "erklaerung": "Die erwartete Antwort steckt schon in der Frage."
+    },
+    {
+     "id": "adsa-008",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welches Mittel liegt in „nicht als Feind, sondern als Lernaufgabe“ (Z. 14) vor, und wie wirkt es?",
+     "text": "t-handy",
+     "optionen": [
+      "Antithese: Der Schluss stellt zwei Sichtweisen gegenüber und macht die eigene einprägsam.",
+      "Alliteration: Der Satz klingt schön.",
+      "Euphemismus: Etwas wird beschönigt.",
+      "Ellipse: Ein Satz ist unvollständig."
+     ],
+     "loesung": "Antithese: Der Schluss stellt zwei Sichtweisen gegenüber und macht die eigene einprägsam.",
+     "erklaerung": "Starke Schlusssätze arbeiten oft mit Gegensätzen."
+    },
+    {
+     "id": "adsa-009",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "An wen richtet sich der Appell in Z. 13 f.?",
+     "text": "t-handy",
+     "optionen": [
+      "an die Schulen",
+      "an Eltern von Kleinkindern",
+      "an Handyhersteller",
+      "an Lehrkräfte im Ruhestand"
+     ],
+     "loesung": "an die Schulen",
+     "erklaerung": "„Schulen sollten den Mut haben …“"
+    },
+    {
+     "id": "adsa-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Textsorten zu.",
+     "loesung": [
+      [
+       "Kommentar",
+       "meinungsbetonte Stellungnahme zu einem aktuellen Thema"
+      ],
+      [
+       "Glosse",
+       "kurzer, pointierter, oft ironischer Meinungsbeitrag"
+      ],
+      [
+       "Reportage",
+       "anschaulicher, erlebnisnaher Bericht vor Ort"
+      ],
+      [
+       "Bericht",
+       "sachliche Darstellung ohne Wertung"
+      ]
+     ],
+     "erklaerung": "Erst die Textsorte, dann die Erwartungen an Sprache und Absicht."
+    },
+    {
+     "id": "adsa-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Überzeugungsmittel nach Aristoteles zu.",
+     "loesung": [
+      [
+       "Logos",
+       "Überzeugung durch Argumente und Fakten"
+      ],
+      [
+       "Ethos",
+       "Glaubwürdigkeit des Redners"
+      ],
+      [
+       "Pathos",
+       "Ansprache der Gefühle"
+      ]
+     ],
+     "erklaerung": "Gute Reden verbinden alle drei."
+    },
+    {
+     "id": "adsa-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört zur Analyse einer Rede?",
+     "optionen": [
+      "Redesituation, Anlass, Adressaten, Intention, Aufbau und rhetorische Mittel",
+      "nur die Länge der Rede",
+      "nur der Lebenslauf des Redners",
+      "nur die Zahl der Zuhörer"
+     ],
+     "loesung": "Redesituation, Anlass, Adressaten, Intention, Aufbau und rhetorische Mittel",
+     "erklaerung": "Die Redesituation erklärt oft die Wahl der Mittel."
+    },
+    {
+     "id": "adsa-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Textfunktion steht bei einem Werbetext im Vordergrund?",
+     "optionen": [
+      "Appellfunktion",
+      "Informationsfunktion",
+      "Kontaktfunktion",
+      "Deklarationsfunktion"
+     ],
+     "loesung": "Appellfunktion",
+     "erklaerung": "Der Text will zu einer Handlung bewegen."
+    },
+    {
+     "id": "adsa-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist die Intention eines Textes?",
+     "optionen": [
+      "die Absicht, die der Verfasser beim Leser erreichen will",
+      "die Zahl der Absätze",
+      "das Thema in einem Wort",
+      "die Zeitform des Textes"
+     ],
+     "loesung": "die Absicht, die der Verfasser beim Leser erreichen will",
+     "erklaerung": "Beispiele: informieren, überzeugen, unterhalten, kritisieren."
+    },
+    {
+     "id": "adsa-015",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Der Kommentar ist eine *sachliche* Textsorte.",
+     "loesung": "meinungsbetonte",
+     "erklaerung": "Der Bericht ist sachlich, der Kommentar bezieht Stellung."
+    },
+    {
+     "id": "adsa-016",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Fasse die Argumentation des Kommentars „Handy weg – Problem gelöst?“ in 4–5 Sätzen zusammen (Präsens, eigene Worte, mit Zeilenangaben).",
+     "checkliste": [
+      "Thema im ersten Satz",
+      "Gegenposition und Konzession erwähnt",
+      "Hauptargumente in eigenen Worten",
+      "These am Ende",
+      "Präsens, indirekte Rede, Zeilenangaben"
+     ],
+     "umfang": "4–5 Sätze",
+     "loesung": "Der Kommentar setzt sich mit Handyverboten an Schulen auseinander. Zunächst nennt der Verfasser die Erwartungen der Befürworter (Z. 1 f.) und räumt ein, dass Benachrichtigungen ablenken (Z. 4 f.). Er hält dagegen, dass Verbote nur lehren, Problemen auszuweichen, und die Schule von ihrer Aufgabe der Medienbildung entlasten (Z. 6–10). Zudem helfe ein morgendliches Einsammeln nicht gegen übermäßige Nutzung in der Freizeit (Z. 10 f.). Er fordert deshalb gemeinsam ausgehandelte Regeln und Unterricht in Medienkompetenz (Z. 11–14).",
+     "erklaerung": "Achte darauf, die Argumentationsschritte zu zeigen, nicht nur den Inhalt."
+    },
+    {
+     "id": "adsa-017",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen Thema und These?",
+     "optionen": [
+      "Das Thema ist der Gegenstand, die These die Behauptung des Verfassers dazu.",
+      "Es gibt keinen Unterschied.",
+      "Die These ist immer die Überschrift.",
+      "Das Thema ist immer eine Frage."
+     ],
+     "loesung": "Das Thema ist der Gegenstand, die These die Behauptung des Verfassers dazu.",
+     "erklaerung": "Thema: Handyverbote. These: Statt Verboten braucht es Medienbildung."
+    },
+    {
+     "id": "adsa-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Leitartikel?",
+     "optionen": [
+      "ein meinungsbetonter Beitrag zu einem wichtigen Thema an hervorgehobener Stelle, oft mit der Linie der Redaktion",
+      "ein sachlicher Polizeibericht",
+      "eine Anzeige",
+      "ein Interview"
+     ],
+     "loesung": "ein meinungsbetonter Beitrag zu einem wichtigen Thema an hervorgehobener Stelle, oft mit der Linie der Redaktion",
+     "erklaerung": "Er ähnelt dem Kommentar, ist aber meist länger und prominent platziert."
+    },
+    {
+     "id": "adsa-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat eine Einleitung mit einem überraschenden Beispiel in einem Sachtext?",
+     "optionen": [
+      "Sie weckt Interesse und führt anschaulich zum Thema hin.",
+      "Sie ersetzt die These.",
+      "Sie beweist die These.",
+      "Sie fasst den Text zusammen."
+     ],
+     "loesung": "Sie weckt Interesse und führt anschaulich zum Thema hin.",
+     "erklaerung": "Häufig in Reportagen und Essays."
+    },
+    {
+     "id": "adsa-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Essay?",
+     "optionen": [
+      "ein gedanklich offener, oft persönlicher Versuch über ein Thema mit eigenem Stil",
+      "eine streng sachliche Nachricht",
+      "ein Gesetzestext",
+      "eine Gebrauchsanweisung"
+     ],
+     "loesung": "ein gedanklich offener, oft persönlicher Versuch über ein Thema mit eigenem Stil",
+     "erklaerung": "Typisch: Abschweifungen, Fragen, pointierte Formulierungen."
+    }
+   ]
+  },
+  {
+   "id": "ad-eroerterung",
+   "titel": "Erörterung pragmatischer Texte",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ad-sachtextanalyse"
+   ],
+   "aufgaben": [
+    {
+     "id": "ader2-001",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Arbeitsschritte einer Texterörterung.",
+     "loesung": [
+      "Text analysieren: These und Argumente erfassen",
+      "Argumente prüfen und gewichten",
+      "eigene Gegen- und Zusatzargumente sammeln",
+      "begründete eigene Position formulieren"
+     ],
+     "erklaerung": "Zuerst verstehen, dann prüfen, dann selbst urteilen."
+    },
+    {
+     "id": "ader2-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist das Ziel einer dialektischen Erörterung?",
+     "optionen": [
+      "Pro und Contra abwägen und zu einem begründeten Urteil kommen",
+      "nur die eigene Meinung wiederholen",
+      "eine Geschichte erzählen",
+      "den Text nacherzählen"
+     ],
+     "loesung": "Pro und Contra abwägen und zu einem begründeten Urteil kommen",
+     "erklaerung": "Auch eine Synthese oder ein Kompromiss kann das Ergebnis sein."
+    },
+    {
+     "id": "ader2-003",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Aufbauformen zu.",
+     "loesung": [
+      [
+       "Sanduhr-Prinzip",
+       "erst alle Gegenargumente, dann alle eigenen Argumente"
+      ],
+      [
+       "Pingpong-Prinzip",
+       "Argument und Gegenargument wechseln sich ab"
+      ],
+      [
+       "lineare Erörterung",
+       "nur eine Seite, Argumente gesteigert"
+      ]
+     ],
+     "erklaerung": "Beim Sanduhr-Prinzip steht das stärkste eigene Argument am Ende."
+    },
+    {
+     "id": "ader2-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wo steht beim Sanduhr-Prinzip das stärkste eigene Argument?",
+     "optionen": [
+      "am Ende des Hauptteils",
+      "am Anfang",
+      "in der Einleitung",
+      "im Schluss als neues Argument"
+     ],
+     "loesung": "am Ende des Hauptteils",
+     "erklaerung": "Was zuletzt kommt, bleibt am besten im Gedächtnis."
+    },
+    {
+     "id": "ader2-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in den Schluss einer Erörterung?",
+     "optionen": [
+      "ein begründetes Fazit, eventuell ein Ausblick",
+      "ein neues Hauptargument",
+      "eine Inhaltsangabe des Textes",
+      "eine Liste aller Stilmittel"
+     ],
+     "loesung": "ein begründetes Fazit, eventuell ein Ausblick",
+     "erklaerung": "Keine neuen Argumente im Schluss."
+    },
+    {
+     "id": "ader2-006",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie prüfst du ein Argument des Ausgangstextes?",
+     "optionen": [
+      "Ist es richtig, relevant für die These und ausreichend belegt?",
+      "Ist es lang genug?",
+      "Kommt es am Anfang vor?",
+      "Steht es im Präsens?"
+     ],
+     "loesung": "Ist es richtig, relevant für die These und ausreichend belegt?",
+     "erklaerung": "Kriterien: Wahrheit, Relevanz, Belegqualität, Reichweite."
+    },
+    {
+     "id": "ader2-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Einleitung passt zu einer Erörterung über Handyverbote?",
+     "optionen": [
+      "Ein aktueller Anlass führt zur Frage, ob Verbote das richtige Mittel sind.",
+      "Ich finde Handys gut.",
+      "Zuerst die Inhaltsangabe des Romans.",
+      "Es war einmal ein Handy."
+     ],
+     "loesung": "Ein aktueller Anlass führt zur Frage, ob Verbote das richtige Mittel sind.",
+     "erklaerung": "Hinführung + Leitfrage."
+    },
+    {
+     "id": "ader2-008",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "In einer Erörterung darf die eigene Meinung vorkommen.",
+     "optionen": [
+      "Sie muss aber begründet und abgewogen sein.",
+      "Nein, Erörterungen sind immer neutral.",
+      "Nur in der Einleitung."
+     ],
+     "begruendung": "Sie muss aber begründet und abgewogen sein.",
+     "loesung": true,
+     "erklaerung": "Die Begründung entscheidet über die Qualität."
+    },
+    {
+     "id": "ader2-009",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im Schluss bringt man *neue* Argumente.",
+     "loesung": "keine neuen",
+     "erklaerung": "Der Schluss zieht ein Fazit, neue Argumente gehören in den Hauptteil."
+    },
+    {
+     "id": "ader2-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Prüfling stimmt dem Text in allem zu und wiederholt nur dessen Argumente. Was fehlt?",
+     "optionen": [
+      "eine eigenständige Prüfung und eigene Argumente",
+      "eine Inhaltsangabe",
+      "Zitate",
+      "nichts"
+     ],
+     "loesung": "eine eigenständige Prüfung und eigene Argumente",
+     "erklaerung": "Erörtern heißt prüfen und abwägen, nicht nachsprechen."
+    },
+    {
+     "id": "ader2-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Formulierungen ihrer Funktion zu.",
+     "loesung": [
+      [
+       "Dem lässt sich entgegenhalten, dass …",
+       "Gegenargument einleiten"
+      ],
+      [
+       "Zwar … aber …",
+       "einräumen und entkräften"
+      ],
+      [
+       "Schwerer wiegt jedoch, dass …",
+       "gewichten"
+      ],
+      [
+       "Abschließend lässt sich festhalten, dass …",
+       "Fazit ziehen"
+      ]
+     ],
+     "erklaerung": "Solche Wendungen machen die Gedankenführung klar."
+    },
+    {
+     "id": "ader2-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Synthese?",
+     "optionen": [
+      "eine abwägende Lösung, die Teile beider Positionen verbindet",
+      "das erste Argument",
+      "eine Gegenthese",
+      "ein Zitat"
+     ],
+     "loesung": "eine abwägende Lösung, die Teile beider Positionen verbindet",
+     "erklaerung": "These – Antithese – Synthese."
+    },
+    {
+     "id": "ader2-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie viele Argumente braucht eine gute Erörterung?",
+     "optionen": [
+      "so viele, wie zur Abwägung nötig sind; Qualität geht vor Menge",
+      "genau zehn",
+      "eins reicht immer",
+      "keine"
+     ],
+     "loesung": "so viele, wie zur Abwägung nötig sind; Qualität geht vor Menge",
+     "erklaerung": "Zwei bis drei gut ausgeführte Argumente pro Seite sind oft besser als viele dünne."
+    },
+    {
+     "id": "ader2-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit einem Argument um, dem du teilweise zustimmst?",
+     "optionen": [
+      "Die berechtigte Seite anerkennen und die Grenzen benennen",
+      "Es ganz weglassen.",
+      "Ihm voll zustimmen.",
+      "Es lächerlich machen."
+     ],
+     "loesung": "Die berechtigte Seite anerkennen und die Grenzen benennen",
+     "erklaerung": "Differenzierung zeigt Urteilsvermögen."
+    },
+    {
+     "id": "ader2-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Zeitform nutzt man in der Erörterung überwiegend?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Futur II",
+      "Plusquamperfekt"
+     ],
+     "loesung": "Präsens",
+     "erklaerung": "Argumente gelten allgemein, daher Präsens."
+    },
+    {
+     "id": "ader2-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein „Totschlagargument“?",
+     "optionen": [
+      "eine Behauptung, die jede Diskussion beenden soll, ohne etwas zu begründen",
+      "ein besonders gut belegtes Argument",
+      "ein Argument über Krimis",
+      "ein Gegenargument"
+     ],
+     "loesung": "eine Behauptung, die jede Diskussion beenden soll, ohne etwas zu begründen",
+     "erklaerung": "Beispiel: „Das war schon immer so.“"
+    },
+    {
+     "id": "ader2-017",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Nimm in 6–8 Sätzen Stellung zur These des Kommentars „Handy weg – Problem gelöst?“. Gehe auf ein Argument des Textes ein und ergänze ein eigenes.",
+     "checkliste": [
+      "These des Textes kurz wiedergegeben",
+      "ein Textargument geprüft (mit Zeilenangabe)",
+      "Gegenargument eingeräumt",
+      "ein eigenes Argument",
+      "begründetes Fazit"
+     ],
+     "umfang": "6–8 Sätze",
+     "loesung": "Der Verfasser fordert statt Handyverboten gemeinsame Regeln und Medienbildung. Überzeugend ist sein Hinweis, dass ein Verbot das eigentliche Problem nur verlagert (Z. 10 f.): Wer abends stundenlang online ist, lernt durch ein Schließfach am Morgen nichts. Zwar verbessert ein Verbot kurzfristig die Konzentration im Unterricht. Jedoch nimmt es der Schule die Chance, den Umgang mit Geräten zu üben, die später im Beruf selbstverständlich sind. Hinzu kommt ein eigenes Argument: Regeln, die Schüler mit aushandeln, werden eher eingehalten, weil sie sich ernst genommen fühlen. Insgesamt teile ich die Position des Kommentars, halte aber feste handyfreie Zeiten, etwa in Prüfungen, für sinnvoll.",
+     "erklaerung": "Deine Position darf anders sein. Prüfe, ob sie begründet und abgewogen ist."
+    },
+    {
+     "id": "ader2-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was macht ein Beispiel in einer Erörterung überzeugend?",
+     "optionen": [
+      "Es ist konkret, passend und stützt genau das genannte Argument.",
+      "Es ist möglichst lang.",
+      "Es stammt immer aus dem eigenen Leben.",
+      "Es widerspricht dem Argument."
+     ],
+     "loesung": "Es ist konkret, passend und stützt genau das genannte Argument.",
+     "erklaerung": "Ein gutes Beispiel macht ein abstraktes Argument nachvollziehbar."
+    },
+    {
+     "id": "ader2-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie unterscheidet sich eine freie Erörterung von einer Texterörterung?",
+     "optionen": [
+      "Die freie Erörterung geht von einer Frage aus, die Texterörterung von der Argumentation eines vorliegenden Textes.",
+      "Die freie Erörterung hat keine Argumente.",
+      "Die Texterörterung ist immer kürzer.",
+      "Es gibt keinen Unterschied."
+     ],
+     "loesung": "Die freie Erörterung geht von einer Frage aus, die Texterörterung von der Argumentation eines vorliegenden Textes.",
+     "erklaerung": "Bei der Texterörterung musst du den Text erst analysieren."
+    },
+    {
+     "id": "ader2-020",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Fazit enthält *keine* eigene Position.",
+     "loesung": "eine",
+     "erklaerung": "Das Fazit bündelt die Abwägung in einer begründeten Position."
+    }
+   ]
+  },
+  {
+   "id": "ad-sprachwandel",
+   "titel": "Sprachwandel, Varietäten und Sprachkritik",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "de-zeiten"
+   ],
+   "aufgaben": [
+    {
+     "id": "adsw-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Bedeutungswandel liegt vor? „Hochzeit“: früher jedes hohe Fest, heute nur die Heiratsfeier",
+     "optionen": [
+      "Bedeutungsverengung",
+      "Bedeutungserweiterung",
+      "Bedeutungsverschlechterung",
+      "Bedeutungsverbesserung"
+     ],
+     "loesung": "Bedeutungsverengung",
+     "erklaerung": "Wörter verändern ihre Bedeutung mit der Lebenswelt der Sprecher.",
+     "tags": [
+      "bedeutungswandel"
+     ]
+    },
+    {
+     "id": "adsw-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Bedeutungswandel liegt vor? „Ding“: früher eine Gerichtsversammlung, heute jeder beliebige Gegenstand",
+     "optionen": [
+      "Bedeutungserweiterung",
+      "Bedeutungsverengung",
+      "Bedeutungsverschlechterung",
+      "Bedeutungsverbesserung"
+     ],
+     "loesung": "Bedeutungserweiterung",
+     "erklaerung": "Wörter verändern ihre Bedeutung mit der Lebenswelt der Sprecher.",
+     "tags": [
+      "bedeutungswandel"
+     ]
+    },
+    {
+     "id": "adsw-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Bedeutungswandel liegt vor? „Weib“: früher neutral, heute abwertend",
+     "optionen": [
+      "Bedeutungsverschlechterung",
+      "Bedeutungsverengung",
+      "Bedeutungserweiterung",
+      "Bedeutungsverbesserung"
+     ],
+     "loesung": "Bedeutungsverschlechterung",
+     "erklaerung": "Wörter verändern ihre Bedeutung mit der Lebenswelt der Sprecher.",
+     "tags": [
+      "bedeutungswandel"
+     ]
+    },
+    {
+     "id": "adsw-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Bedeutungswandel liegt vor? „Marschall“: früher Pferdeknecht, heute hoher militärischer Rang",
+     "optionen": [
+      "Bedeutungsverbesserung",
+      "Bedeutungsverengung",
+      "Bedeutungserweiterung",
+      "Bedeutungsverschlechterung"
+     ],
+     "loesung": "Bedeutungsverbesserung",
+     "erklaerung": "Wörter verändern ihre Bedeutung mit der Lebenswelt der Sprecher.",
+     "tags": [
+      "bedeutungswandel"
+     ]
+    },
+    {
+     "id": "adsw-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Art von Bedeutungswandel liegt vor? „Maus“: Tier, heute auch Eingabegerät am Computer",
+     "optionen": [
+      "Bedeutungsübertragung",
+      "Bedeutungsverengung",
+      "Bedeutungserweiterung",
+      "Bedeutungsverschlechterung"
+     ],
+     "loesung": "Bedeutungsübertragung",
+     "erklaerung": "Wörter verändern ihre Bedeutung mit der Lebenswelt der Sprecher.",
+     "tags": [
+      "bedeutungswandel"
+     ]
+    },
+    {
+     "id": "adsw-006",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Anglizismus?",
+     "optionen": [
+      "ein Wort oder eine Wendung aus dem Englischen im Deutschen",
+      "ein altes deutsches Wort",
+      "ein Fachbegriff aus dem Lateinischen",
+      "ein Dialektwort"
+     ],
+     "loesung": "ein Wort oder eine Wendung aus dem Englischen im Deutschen",
+     "erklaerung": "Beispiele: Meeting, downloaden, Feedback."
+    },
+    {
+     "id": "adsw-007",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Sprachvarietäten zu.",
+     "loesung": [
+      [
+       "Dialekt",
+       "regionale Sprachform"
+      ],
+      [
+       "Soziolekt",
+       "Sprache einer sozialen Gruppe"
+      ],
+      [
+       "Fachsprache",
+       "Sprache eines Berufs- oder Wissensgebiets"
+      ],
+      [
+       "Standardsprache",
+       "überregional gültige Norm"
+      ]
+     ],
+     "erklaerung": "Jugendsprache ist ein Beispiel für einen Soziolekt."
+    },
+    {
+     "id": "adsw-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Funktion hat Jugendsprache vor allem?",
+     "optionen": [
+      "Abgrenzung von Erwachsenen und Stärkung der Gruppenidentität",
+      "Verständigung mit Behörden",
+      "Ersatz der Schriftsprache",
+      "Werbung für Produkte"
+     ],
+     "loesung": "Abgrenzung von Erwachsenen und Stärkung der Gruppenidentität",
+     "erklaerung": "Viele Ausdrücke verschwinden schnell wieder oder wandern in die Alltagssprache."
+    },
+    {
+     "id": "adsw-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was besagt die Sapir-Whorf-Hypothese?",
+     "optionen": [
+      "Die Sprache beeinflusst, wie Menschen die Welt wahrnehmen und denken.",
+      "Alle Sprachen haben dieselben Wörter.",
+      "Kinder lernen Sprache nur durch Nachahmung.",
+      "Sprache verändert sich nie."
+     ],
+     "loesung": "Die Sprache beeinflusst, wie Menschen die Welt wahrnehmen und denken.",
+     "erklaerung": "In der starken Form gilt sie als widerlegt, die schwache Form wird diskutiert."
+    },
+    {
+     "id": "adsw-010",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Theorien zum Spracherwerb zu.",
+     "loesung": [
+      [
+       "Nativismus (Chomsky)",
+       "angeborene Sprachfähigkeit, Spracherwerbsmechanismus"
+      ],
+      [
+       "Behaviorismus (Skinner)",
+       "Lernen durch Nachahmung und Verstärkung"
+      ],
+      [
+       "Interaktionismus (Bruner)",
+       "Lernen im Austausch mit Bezugspersonen"
+      ]
+     ],
+     "erklaerung": "Heute verbindet man meist Elemente aller Ansätze."
+    },
+    {
+     "id": "adsw-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Ursache für Sprachwandel?",
+     "optionen": [
+      "neue Technik und Lebenswelten brauchen neue Wörter",
+      "Sprachen ändern sich nur durch Gesetze",
+      "Wörterbücher erzwingen Wandel",
+      "Sprachwandel hat keine Ursachen"
+     ],
+     "loesung": "neue Technik und Lebenswelten brauchen neue Wörter",
+     "erklaerung": "Weitere Ursachen: Sprachkontakt, Sprachökonomie, Mode."
+    },
+    {
+     "id": "adsw-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was meint Sprachökonomie?",
+     "optionen": [
+      "die Tendenz, mit möglichst wenig Aufwand zu kommunizieren",
+      "Sprache als Wirtschaftsfach",
+      "teure Sprachkurse",
+      "Fremdwörter aus der Wirtschaft"
+     ],
+     "loesung": "die Tendenz, mit möglichst wenig Aufwand zu kommunizieren",
+     "erklaerung": "Beispiele: Kurzwörter wie „Uni“, „Kita“, Abkürzungen im Chat."
+    },
+    {
+     "id": "adsw-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Ethnolekt wie „Kiezdeutsch“?",
+     "optionen": [
+      "eine Sprechweise, die in mehrsprachigen Wohnvierteln entsteht",
+      "ein Fehler im Deutschen",
+      "eine Fachsprache",
+      "ein alter Dialekt"
+     ],
+     "loesung": "eine Sprechweise, die in mehrsprachigen Wohnvierteln entsteht",
+     "erklaerung": "Sprachwissenschaftlich gilt sie als eigene Varietät mit Regeln."
+    },
+    {
+     "id": "adsw-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welche Position vertritt Sprachpurismus?",
+     "optionen": [
+      "Fremdwörter sollen möglichst durch deutsche Wörter ersetzt werden.",
+      "Alle Sprachen sollen gemischt werden.",
+      "Dialekte sollen Standard werden.",
+      "Rechtschreibung ist unwichtig."
+     ],
+     "loesung": "Fremdwörter sollen möglichst durch deutsche Wörter ersetzt werden.",
+     "erklaerung": "Kritiker halten dagegen, dass Entlehnungen Sprachen immer bereichert haben."
+    },
+    {
+     "id": "adsw-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Formen geschlechtergerechter Sprache werden diskutiert?",
+     "optionen": [
+      "Doppelnennung, neutrale Formen wie „Studierende“, Sonderzeichen wie der Genderstern",
+      "nur das generische Maskulinum",
+      "nur englische Wörter",
+      "Kleinschreibung aller Nomen"
+     ],
+     "loesung": "Doppelnennung, neutrale Formen wie „Studierende“, Sonderzeichen wie der Genderstern",
+     "erklaerung": "Die Debatte ist kontrovers. In der Erörterung zählt eine sachliche Abwägung."
+    },
+    {
+     "id": "adsw-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Leichte Sprache?",
+     "optionen": [
+      "eine stark vereinfachte Sprachform mit festen Regeln, z. B. für Menschen mit Lernschwierigkeiten",
+      "Umgangssprache",
+      "Jugendsprache",
+      "eine Fremdsprache"
+     ],
+     "loesung": "eine stark vereinfachte Sprachform mit festen Regeln, z. B. für Menschen mit Lernschwierigkeiten",
+     "erklaerung": "Kurze Sätze, bekannte Wörter, eine Aussage pro Satz."
+    },
+    {
+     "id": "adsw-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Sprachwandel ist ein Zeichen von Sprachverfall.",
+     "optionen": [
+      "Wandel ist normal, jede lebende Sprache verändert sich.",
+      "Ja, Sprache sollte nie verändert werden.",
+      "Nur Englisch wandelt sich."
+     ],
+     "begruendung": "Wandel ist normal, jede lebende Sprache verändert sich.",
+     "loesung": false,
+     "erklaerung": "Ob Wandel als Verlust oder Bereicherung gilt, ist eine Wertung, keine Tatsache."
+    },
+    {
+     "id": "adsw-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "„Hochzeit“ ist ein Beispiel für *Bedeutungserweiterung*.",
+     "loesung": "Bedeutungsverengung",
+     "erklaerung": "Früher jedes hohe Fest, heute nur noch die Heiratsfeier."
+    },
+    {
+     "id": "adsw-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Code-Switching?",
+     "optionen": [
+      "der Wechsel zwischen Sprachen oder Varietäten innerhalb eines Gesprächs",
+      "ein Computerfehler",
+      "eine Rechtschreibregel",
+      "das Verschlüsseln von Nachrichten"
+     ],
+     "loesung": "der Wechsel zwischen Sprachen oder Varietäten innerhalb eines Gesprächs",
+     "erklaerung": "Typisch für mehrsprachige Sprecher, oft bewusst eingesetzt."
+    },
+    {
+     "id": "adsw-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Lehnübersetzung?",
+     "optionen": [
+      "ein fremdes Wort wird Teil für Teil übersetzt",
+      "ein Wort wird unverändert übernommen",
+      "ein Wort stirbt aus",
+      "ein Dialektwort wird Standard"
+     ],
+     "loesung": "ein fremdes Wort wird Teil für Teil übersetzt",
+     "erklaerung": "Beispiel: „Wolkenkratzer“ nach englisch „skyscraper“."
+    }
+   ]
+  },
+  {
+   "id": "ad-kommunikation",
+   "titel": "Kommunikationsmodelle und Gesprächsanalyse",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-argumentation"
+   ],
+   "aufgaben": [
+    {
+     "id": "adko-001",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die vier Seiten einer Nachricht nach Schulz von Thun zu (Beispiel: „Der Mülleimer ist voll.“).",
+     "loesung": [
+      [
+       "Sachinhalt",
+       "Der Eimer ist voll."
+      ],
+      [
+       "Selbstkundgabe",
+       "Mich stört das."
+      ],
+      [
+       "Beziehung",
+       "Du bist dafür zuständig."
+      ],
+      [
+       "Appell",
+       "Bring ihn raus!"
+      ]
+     ],
+     "erklaerung": "Der Empfänger hört mit „vier Ohren“ und wählt, welche Seite er betont."
+    },
+    {
+     "id": "adko-002",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Lehrer sagt: „Es ist schon 8:10 Uhr.“ Die Schülerin hört: „Du kommst immer zu spät.“ Auf welchem Ohr hört sie?",
+     "optionen": [
+      "Beziehungsohr",
+      "Sachohr",
+      "Selbstkundgabeohr",
+      "Appellohr"
+     ],
+     "loesung": "Beziehungsohr",
+     "erklaerung": "Sie bezieht die Aussage auf das Verhältnis zwischen ihnen."
+    },
+    {
+     "id": "adko-003",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Watzlawicks Axiom: „Man kann nicht nicht kommunizieren.“?",
+     "optionen": [
+      "Auch Schweigen und Wegschauen sind Botschaften.",
+      "Der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird.",
+      "Jeder sieht sein Verhalten als Reaktion auf den anderen.",
+      "Worte und Körpersprache, Tonfall, Mimik."
+     ],
+     "loesung": "Auch Schweigen und Wegschauen sind Botschaften.",
+     "erklaerung": "Watzlawick beschreibt fünf Grundregeln (Axiome) der Kommunikation.",
+     "tags": [
+      "watzlawick"
+     ]
+    },
+    {
+     "id": "adko-004",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Watzlawicks Axiom: „Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt.“?",
+     "optionen": [
+      "Der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird.",
+      "Jeder sieht sein Verhalten als Reaktion auf den anderen.",
+      "Worte und Körpersprache, Tonfall, Mimik.",
+      "Gleichrangig oder ergänzend (z. B. Lehrer und Schüler)."
+     ],
+     "loesung": "Der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird.",
+     "erklaerung": "Watzlawick beschreibt fünf Grundregeln (Axiome) der Kommunikation.",
+     "tags": [
+      "watzlawick"
+     ]
+    },
+    {
+     "id": "adko-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Watzlawicks Axiom: „Die Natur einer Beziehung hängt von der Interpunktion der Kommunikationsabläufe ab.“?",
+     "optionen": [
+      "Jeder sieht sein Verhalten als Reaktion auf den anderen.",
+      "Auch Schweigen und Wegschauen sind Botschaften.",
+      "Der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird.",
+      "Worte und Körpersprache, Tonfall, Mimik."
+     ],
+     "loesung": "Jeder sieht sein Verhalten als Reaktion auf den anderen.",
+     "erklaerung": "Watzlawick beschreibt fünf Grundregeln (Axiome) der Kommunikation.",
+     "tags": [
+      "watzlawick"
+     ]
+    },
+    {
+     "id": "adko-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Watzlawicks Axiom: „Menschliche Kommunikation bedient sich digitaler und analoger Modalitäten.“?",
+     "optionen": [
+      "Worte und Körpersprache, Tonfall, Mimik.",
+      "Der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird.",
+      "Jeder sieht sein Verhalten als Reaktion auf den anderen.",
+      "Gleichrangig oder ergänzend (z. B. Lehrer und Schüler)."
+     ],
+     "loesung": "Worte und Körpersprache, Tonfall, Mimik.",
+     "erklaerung": "Watzlawick beschreibt fünf Grundregeln (Axiome) der Kommunikation.",
+     "tags": [
+      "watzlawick"
+     ]
+    },
+    {
+     "id": "adko-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Watzlawicks Axiom: „Kommunikation ist symmetrisch oder komplementär.“?",
+     "optionen": [
+      "Gleichrangig oder ergänzend (z. B. Lehrer und Schüler).",
+      "Auch Schweigen und Wegschauen sind Botschaften.",
+      "Der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird.",
+      "Jeder sieht sein Verhalten als Reaktion auf den anderen."
+     ],
+     "loesung": "Gleichrangig oder ergänzend (z. B. Lehrer und Schüler).",
+     "erklaerung": "Watzlawick beschreibt fünf Grundregeln (Axiome) der Kommunikation.",
+     "tags": [
+      "watzlawick"
+     ]
+    },
+    {
+     "id": "adko-008",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Funktionen im Organon-Modell von Karl Bühler zu.",
+     "loesung": [
+      [
+       "Darstellung",
+       "Bezug auf Gegenstände und Sachverhalte"
+      ],
+      [
+       "Ausdruck",
+       "Bezug auf den Sender"
+      ],
+      [
+       "Appell",
+       "Bezug auf den Empfänger"
+      ]
+     ],
+     "erklaerung": "Das Zeichen ist Symbol, Symptom und Signal zugleich."
+    },
+    {
+     "id": "adko-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Sprechakte nach Searle zu.",
+     "loesung": [
+      [
+       "Ich verspreche, pünktlich zu sein.",
+       "kommissiv"
+      ],
+      [
+       "Mach das Fenster zu!",
+       "direktiv"
+      ],
+      [
+       "Es regnet.",
+       "assertiv"
+      ],
+      [
+       "Herzlichen Glückwunsch!",
+       "expressiv"
+      ]
+     ],
+     "erklaerung": "Der fünfte Typ ist deklarativ: „Hiermit eröffne ich die Sitzung.“"
+    },
+    {
+     "id": "adko-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist Metakommunikation?",
+     "optionen": [
+      "Kommunikation über die Kommunikation selbst",
+      "Kommunikation per Videochat",
+      "eine sehr lange Rede",
+      "Kommunikation ohne Worte"
+     ],
+     "loesung": "Kommunikation über die Kommunikation selbst",
+     "erklaerung": "Beispiel: „Ich habe das Gefühl, wir reden aneinander vorbei.“"
+    },
+    {
+     "id": "adko-011",
+     "typ": "zuordnen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Konversationsmaximen von Grice zu.",
+     "loesung": [
+      [
+       "Quantität",
+       "so informativ wie nötig, nicht mehr"
+      ],
+      [
+       "Qualität",
+       "nur sagen, was man für wahr hält"
+      ],
+      [
+       "Relation",
+       "relevant bleiben"
+      ],
+      [
+       "Modalität",
+       "klar und geordnet sprechen"
+      ]
+     ],
+     "erklaerung": "Wer eine Maxime offensichtlich verletzt, will oft etwas indirekt mitteilen."
+    },
+    {
+     "id": "adko-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt ein Gespräch, in dem eine Person ständig unterbricht und das Thema bestimmt?",
+     "optionen": [
+      "eine asymmetrische, dominante Gesprächsführung",
+      "ein symmetrisches Gespräch",
+      "eine Metakommunikation",
+      "einen Monolog"
+     ],
+     "loesung": "eine asymmetrische, dominante Gesprächsführung",
+     "erklaerung": "Gesprächsanteile und Rederechte zeigen Machtverhältnisse."
+    },
+    {
+     "id": "adko-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Woraus besteht das einfache Sender-Empfänger-Modell?",
+     "optionen": [
+      "Sender, Nachricht (codiert), Kanal, Empfänger (decodiert)",
+      "Autor, Verlag, Leser",
+      "Frage, Antwort, Pause",
+      "These, Argument, Beleg"
+     ],
+     "loesung": "Sender, Nachricht (codiert), Kanal, Empfänger (decodiert)",
+     "erklaerung": "Störungen können an jeder Stelle auftreten."
+    },
+    {
+     "id": "adko-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Nach Watzlawick kann man in einer Begegnung durch Schweigen jede Kommunikation vermeiden.",
+     "optionen": [
+      "Auch Schweigen sendet eine Botschaft.",
+      "Schweigen ist keine Kommunikation.",
+      "Nur Worte zählen."
+     ],
+     "begruendung": "Auch Schweigen sendet eine Botschaft.",
+     "loesung": false,
+     "erklaerung": "Erstes Axiom: Man kann nicht nicht kommunizieren."
+    },
+    {
+     "id": "adko-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie analysierst du eine Kommunikationsstörung in einem literarischen Dialog?",
+     "optionen": [
+      "Modell wählen, Äußerungen am Text zuordnen und erklären, warum Botschaft und Verständnis auseinanderfallen",
+      "nur das Modell beschreiben",
+      "nur den Dialog nacherzählen",
+      "die Figuren bewerten"
+     ],
+     "loesung": "Modell wählen, Äußerungen am Text zuordnen und erklären, warum Botschaft und Verständnis auseinanderfallen",
+     "erklaerung": "Das Modell ist Werkzeug, die Textbelege tragen die Analyse."
+    },
+    {
+     "id": "adko-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "„Mach das Fenster zu!“ ist ein *assertiver* Sprechakt.",
+     "loesung": "direktiver",
+     "erklaerung": "Aufforderungen sind direktiv, Behauptungen assertiv."
+    },
+    {
+     "id": "adko-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet „komplementäre“ Kommunikation?",
+     "optionen": [
+      "Die Partner stehen in einem ungleichen, sich ergänzenden Verhältnis.",
+      "Beide sind völlig gleichberechtigt.",
+      "Es wird nur gelobt.",
+      "Es wird nicht gesprochen."
+     ],
+     "loesung": "Die Partner stehen in einem ungleichen, sich ergänzenden Verhältnis.",
+     "erklaerung": "Beispiel: Ärztin und Patient. Symmetrisch: zwei Freunde."
+    },
+    {
+     "id": "adko-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Ich-Botschaft?",
+     "optionen": [
+      "eine Äußerung, die eigene Gefühle beschreibt, statt den anderen anzuklagen",
+      "ein Vorwurf in der Du-Form",
+      "eine Nachricht per SMS",
+      "eine Frage"
+     ],
+     "loesung": "eine Äußerung, die eigene Gefühle beschreibt, statt den anderen anzuklagen",
+     "erklaerung": "Beispiel: „Ich ärgere mich, wenn …“ statt „Du bist immer …“"
+    },
+    {
+     "id": "adko-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was meint Watzlawick mit „Interpunktion“ in einem Streit?",
+     "optionen": [
+      "Jeder setzt den Anfang des Konflikts anders und sieht sich nur als Reagierenden.",
+      "die richtige Zeichensetzung im Chat",
+      "das Ende eines Gesprächs",
+      "eine höfliche Anrede"
+     ],
+     "loesung": "Jeder setzt den Anfang des Konflikts anders und sieht sich nur als Reagierenden.",
+     "erklaerung": "Beispiel: „Ich schweige, weil du nörgelst.“ – „Ich nörgle, weil du schweigst.“"
+    },
+    {
+     "id": "adko-020",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Signale den Kommunikationsformen zu.",
+     "loesung": [
+      [
+       "Worte, Begriffe",
+       "digital (verbal)"
+      ],
+      [
+       "Tonfall, Lautstärke",
+       "paraverbal"
+      ],
+      [
+       "Mimik, Gestik",
+       "nonverbal"
+      ]
+     ],
+     "erklaerung": "Widersprechen sich die Ebenen, glaubt man meist der Körpersprache."
+    }
+   ]
+  },
+  {
+   "id": "ad-medien",
+   "titel": "Medien, digitale Kommunikation und Film",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ad-kommunikation"
+   ],
+   "aufgaben": [
+    {
+     "id": "adme-001",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie beschreiben Koch und Oesterreicher die Sprache in einem Chat?",
+     "optionen": [
+      "medial schriftlich, aber konzeptionell mündlich (Sprache der Nähe)",
+      "medial mündlich und konzeptionell schriftlich",
+      "rein schriftlich wie ein Gesetzestext",
+      "weder schriftlich noch mündlich"
+     ],
+     "loesung": "medial schriftlich, aber konzeptionell mündlich (Sprache der Nähe)",
+     "erklaerung": "Getippt, aber spontan, umgangssprachlich und dialogisch."
+    },
+    {
+     "id": "adme-002",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Begriffe zu.",
+     "loesung": [
+      [
+       "Filterblase",
+       "Algorithmen zeigen vor allem Inhalte, die zu den eigenen Vorlieben passen"
+      ],
+      [
+       "Echokammer",
+       "Gleichgesinnte bestärken sich gegenseitig"
+      ],
+      [
+       "Clickbait",
+       "reißerische Überschrift, die zum Klicken verleiten soll"
+      ],
+      [
+       "Fake News",
+       "bewusst verbreitete Falschmeldungen"
+      ]
+     ],
+     "erklaerung": "Alle vier Begriffe gehören zur Debatte über digitale Öffentlichkeit."
+    },
+    {
+     "id": "adme-003",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne eine sinnvolle Prüfung einer Nachricht aus dem Netz.",
+     "loesung": [
+      "Absender und Impressum prüfen",
+      "Datum und Zusammenhang prüfen",
+      "mit anderen seriösen Quellen vergleichen",
+      "Bilder auf Herkunft prüfen"
+     ],
+     "erklaerung": "Je ungewöhnlicher die Meldung, desto gründlicher die Prüfung."
+    },
+    {
+     "id": "adme-004",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Einstellungsgrößen ihrer Wirkung zu.",
+     "loesung": [
+      [
+       "Totale",
+       "zeigt den ganzen Schauplatz und verschafft Überblick"
+      ],
+      [
+       "Halbnah",
+       "zeigt Personen etwa ab der Hüfte, gut für Gespräche"
+      ],
+      [
+       "Großaufnahme",
+       "zeigt das Gesicht und betont Gefühle"
+      ],
+      [
+       "Detail",
+       "zeigt einen kleinen Ausschnitt, etwa Augen oder einen Gegenstand"
+      ]
+     ],
+     "erklaerung": "Einstellungsgrößen lenken, was der Zuschauer wahrnimmt."
+    },
+    {
+     "id": "adme-005",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie wirkt eine Figur, die aus der Froschperspektive gefilmt wird?",
+     "optionen": [
+      "groß, mächtig oder bedrohlich",
+      "klein und unterlegen",
+      "neutral",
+      "unscharf"
+     ],
+     "loesung": "groß, mächtig oder bedrohlich",
+     "erklaerung": "Vogelperspektive: Die Figur wirkt klein und verloren."
+    },
+    {
+     "id": "adme-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Montage im Film?",
+     "optionen": [
+      "das Zusammenfügen einzelner Einstellungen zu einer Abfolge mit eigener Wirkung",
+      "das Aufstellen der Kamera",
+      "die Filmmusik",
+      "der Abspann"
+     ],
+     "loesung": "das Zusammenfügen einzelner Einstellungen zu einer Abfolge mit eigener Wirkung",
+     "erklaerung": "Schnittfrequenz und Abfolge erzeugen Tempo und Bedeutung."
+    },
+    {
+     "id": "adme-007",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Leitmedium?",
+     "optionen": [
+      "ein Medium, das in einer Zeit die öffentliche Meinungsbildung besonders prägt",
+      "ein Kabel für den Fernseher",
+      "ein Schulbuch",
+      "eine Fernbedienung"
+     ],
+     "loesung": "ein Medium, das in einer Zeit die öffentliche Meinungsbildung besonders prägt",
+     "erklaerung": "Früher Zeitung, dann Fernsehen, heute zunehmend digitale Plattformen."
+    },
+    {
+     "id": "adme-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Erfindung um 1450 veränderte die Verbreitung von Texten grundlegend?",
+     "optionen": [
+      "der Buchdruck mit beweglichen Lettern (Gutenberg)",
+      "das Radio",
+      "die Schreibmaschine",
+      "das Telefon"
+     ],
+     "loesung": "der Buchdruck mit beweglichen Lettern (Gutenberg)",
+     "erklaerung": "Medienwandel verändert Sprache und Öffentlichkeit."
+    },
+    {
+     "id": "adme-009",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Welches Argument nennen Kritiker gegen personalisierte Nachrichtenfeeds?",
+     "optionen": [
+      "Sie können einseitige Sichtweisen verstärken und Gegenpositionen ausblenden.",
+      "Sie sind zu teuer.",
+      "Sie zeigen zu viele Meinungen.",
+      "Sie haben keine Algorithmen."
+     ],
+     "loesung": "Sie können einseitige Sichtweisen verstärken und Gegenpositionen ausblenden.",
+     "erklaerung": "Befürworter betonen dagegen die Relevanz und Zeitersparnis."
+    },
+    {
+     "id": "adme-010",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Nachricht und ein Kommentar sollten in seriösen Medien klar voneinander getrennt sein.",
+     "optionen": [
+      "Leser sollen Information und Meinung unterscheiden können.",
+      "Kommentare sind dasselbe wie Nachrichten.",
+      "Trennung ist verboten."
+     ],
+     "begruendung": "Leser sollen Information und Meinung unterscheiden können.",
+     "loesung": true,
+     "erklaerung": "Kennzeichnungen wie „Kommentar“ oder „Meinung“ helfen dabei."
+    },
+    {
+     "id": "adme-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was sind typische Merkmale schriftlicher Chatkommunikation?",
+     "optionen": [
+      "Abkürzungen, Emojis, Kleinschreibung, Ellipsen",
+      "lange Schachtelsätze und Fußnoten",
+      "Reime und Strophen",
+      "Regieanweisungen"
+     ],
+     "loesung": "Abkürzungen, Emojis, Kleinschreibung, Ellipsen",
+     "erklaerung": "Sie ersetzen Mimik und Tonfall der mündlichen Rede."
+    },
+    {
+     "id": "adme-012",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie analysierst du einen Filmausschnitt?",
+     "optionen": [
+      "Handlung, Figuren und filmische Mittel (Kamera, Schnitt, Ton, Licht) mit Zeitangaben belegen und ihre Wirkung deuten",
+      "nur die Handlung nacherzählen",
+      "nur die Schauspieler aufzählen",
+      "nur die Musik bewerten"
+     ],
+     "loesung": "Handlung, Figuren und filmische Mittel (Kamera, Schnitt, Ton, Licht) mit Zeitangaben belegen und ihre Wirkung deuten",
+     "erklaerung": "Zeitangaben (Min. 12:30) ersetzen beim Film die Zeilenangaben."
+    },
+    {
+     "id": "adme-013",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die *Vogelperspektive* lässt eine Figur besonders mächtig wirken.",
+     "loesung": "Froschperspektive",
+     "erklaerung": "Von unten gefilmt wirkt eine Figur groß, von oben klein."
+    },
+    {
+     "id": "adme-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Emoji aus sprachwissenschaftlicher Sicht?",
+     "optionen": [
+      "ein Bildzeichen, das Gefühle oder Bedeutungen ergänzt oder ersetzt",
+      "ein Satzzeichen ohne Funktion",
+      "ein Rechtschreibfehler",
+      "ein Fremdwort"
+     ],
+     "loesung": "ein Bildzeichen, das Gefühle oder Bedeutungen ergänzt oder ersetzt",
+     "erklaerung": "Es übernimmt Aufgaben von Mimik und Gestik."
+    },
+    {
+     "id": "adme-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Frage passt zur Medienkritik?",
+     "optionen": [
+      "Wer verbreitet die Information, mit welchem Interesse und auf welcher Grundlage?",
+      "Wie viele Likes hat der Beitrag?",
+      "Welche Farbe hat das Logo?",
+      "Wie lang ist das Video?"
+     ],
+     "loesung": "Wer verbreitet die Information, mit welchem Interesse und auf welcher Grundlage?",
+     "erklaerung": "Reichweite sagt nichts über Richtigkeit."
+    },
+    {
+     "id": "adme-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein Influencer?",
+     "optionen": [
+      "eine Person, die über soziale Medien Meinungen und Kaufentscheidungen beeinflusst",
+      "ein Computervirus",
+      "ein Nachrichtensprecher im Radio",
+      "ein Programm zur Textverarbeitung"
+     ],
+     "loesung": "eine Person, die über soziale Medien Meinungen und Kaufentscheidungen beeinflusst",
+     "erklaerung": "Werbung muss dabei gekennzeichnet werden."
+    },
+    {
+     "id": "adme-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wozu dient Musik im Film oft?",
+     "optionen": [
+      "Sie lenkt Stimmung und Gefühle der Zuschauer.",
+      "Sie ersetzt die Handlung.",
+      "Sie zeigt den Drehort.",
+      "Sie hat keine Funktion."
+     ],
+     "loesung": "Sie lenkt Stimmung und Gefühle der Zuschauer.",
+     "erklaerung": "Diegetische Musik hören auch die Figuren, nicht-diegetische nur das Publikum."
+    },
+    {
+     "id": "adme-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen diegetischem und nicht-diegetischem Ton?",
+     "optionen": [
+      "Diegetischen Ton hören auch die Figuren, nicht-diegetischen nur das Publikum.",
+      "Diegetischer Ton ist immer Musik.",
+      "Es gibt keinen Unterschied.",
+      "Nicht-diegetisch heißt ohne Ton."
+     ],
+     "loesung": "Diegetischen Ton hören auch die Figuren, nicht-diegetischen nur das Publikum.",
+     "erklaerung": "Beispiel: Radio im Auto (diegetisch) gegenüber Filmmusik (nicht-diegetisch)."
+    },
+    {
+     "id": "adme-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist eine Plansequenz im Film?",
+     "optionen": [
+      "eine lange Einstellung ohne Schnitt",
+      "eine sehr kurze Einstellung",
+      "eine Rückblende",
+      "der Vorspann"
+     ],
+     "loesung": "eine lange Einstellung ohne Schnitt",
+     "erklaerung": "Sie wirkt oft echt und spannungsvoll, weil nichts unterbrochen wird."
+    },
+    {
+     "id": "adme-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was beschreibt der Begriff „Aufmerksamkeitsökonomie“?",
+     "optionen": [
+      "Aufmerksamkeit ist knapp, Medien konkurrieren mit allen Mitteln darum.",
+      "Medien sparen Strom.",
+      "Zeitungen werden billiger.",
+      "Nur Werbung ist wichtig."
+     ],
+     "loesung": "Aufmerksamkeit ist knapp, Medien konkurrieren mit allen Mitteln darum.",
+     "erklaerung": "Folgen: Zuspitzung, Emotionalisierung, Clickbait."
+    }
+   ]
+  },
+  {
+   "id": "ad-material",
+   "titel": "Materialgestütztes Schreiben",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "ad-sachtextanalyse"
+   ],
+   "aufgaben": [
+    {
+     "id": "admt-001",
+     "typ": "lesetext",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Welche Aussage lässt sich aus M1 ablesen?",
+     "text": "t-schlaf",
+     "optionen": [
+      "An Schultagen schläft die Mehrheit der Befragten weniger als 8 Stunden.",
+      "Am Wochenende schlafen die meisten zu wenig.",
+      "Alle Schüler schlafen genug.",
+      "Die Umfrage betrifft ganz Deutschland."
+     ],
+     "loesung": "An Schultagen schläft die Mehrheit der Befragten weniger als 8 Stunden.",
+     "erklaerung": "61 % gegenüber 18 % am Wochenende."
+    },
+    {
+     "id": "admt-002",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welches Material erklärt die Ursache für den Schlafmangel?",
+     "text": "t-schlaf",
+     "optionen": [
+      "M2",
+      "M1",
+      "M3",
+      "keines"
+     ],
+     "loesung": "M2",
+     "erklaerung": "Die Verschiebung der inneren Uhr in der Pubertät."
+    },
+    {
+     "id": "admt-003",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was zeigt M3 für eine Argumentation für einen späteren Schulbeginn?",
+     "text": "t-schlaf",
+     "optionen": [
+      "Es stützt sie teilweise: weniger Verspätungen, aber kein klarer Effekt auf Noten.",
+      "Es beweist, dass die Noten stark steigen.",
+      "Es widerlegt jeden Nutzen.",
+      "Es hat mit dem Thema nichts zu tun."
+     ],
+     "loesung": "Es stützt sie teilweise: weniger Verspätungen, aber kein klarer Effekt auf Noten.",
+     "erklaerung": "Materialien genau lesen und nicht überdehnen."
+    },
+    {
+     "id": "admt-004",
+     "typ": "lesetext",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Warum ist M1 als Beleg nur begrenzt aussagekräftig?",
+     "text": "t-schlaf",
+     "optionen": [
+      "Es ist eine Umfrage an nur einer Schule und lässt sich nicht verallgemeinern.",
+      "Weil Prozentzahlen nie stimmen.",
+      "Weil 400 Befragte zu viele sind.",
+      "Weil es eine Ärztin sagt."
+     ],
+     "loesung": "Es ist eine Umfrage an nur einer Schule und lässt sich nicht verallgemeinern.",
+     "erklaerung": "Reichweite eines Materials immer kritisch prüfen."
+    },
+    {
+     "id": "admt-005",
+     "typ": "lesetext",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie zitierst du M2 korrekt in deinem Text?",
+     "text": "t-schlaf",
+     "optionen": [
+      "Laut einer Schulärztin brauchen Jugendliche „etwa acht bis zehn Stunden Schlaf“ (M2).",
+      "Jugendliche brauchen zehn Stunden Schlaf.",
+      "M2 sagt Schlaf ist gut.",
+      "„Jugendliche brauchen Schlaf“ (Zeitung)."
+     ],
+     "loesung": "Laut einer Schulärztin brauchen Jugendliche „etwa acht bis zehn Stunden Schlaf“ (M2).",
+     "erklaerung": "Quelle mit Materialangabe nennen."
+    },
+    {
+     "id": "admt-006",
+     "typ": "reihenfolge",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Arbeitsschritte beim materialgestützten Schreiben.",
+     "loesung": [
+      "Aufgabe, Textsorte und Adressaten klären",
+      "Materialien auswerten und Kernaussagen notieren",
+      "Schreibplan erstellen und Materialien zuordnen",
+      "Text schreiben und überarbeiten"
+     ],
+     "erklaerung": "Die Schreibaufgabe bestimmt, welche Informationen wichtig sind."
+    },
+    {
+     "id": "admt-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was ist der Unterschied zwischen informierendem und argumentierendem materialgestütztem Schreiben?",
+     "optionen": [
+      "Informierend: sachlich darstellen. Argumentierend: eine Position begründen.",
+      "Es gibt keinen Unterschied.",
+      "Informierend heißt erzählen.",
+      "Argumentierend heißt zusammenfassen."
+     ],
+     "loesung": "Informierend: sachlich darstellen. Argumentierend: eine Position begründen.",
+     "erklaerung": "Beide Formen sind Aufgabenarten im Abitur."
+    },
+    {
+     "id": "admt-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was bedeutet Adressatenbezug?",
+     "optionen": [
+      "Sprache, Inhalt und Form an die Leserinnen und Leser anpassen",
+      "den Adressaten im Briefkopf nennen",
+      "nur in der Du-Form schreiben",
+      "einen Absender angeben"
+     ],
+     "loesung": "Sprache, Inhalt und Form an die Leserinnen und Leser anpassen",
+     "erklaerung": "Ein Artikel für die Schülerzeitung klingt anders als ein Brief an die Schulleitung."
+    },
+    {
+     "id": "admt-009",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Beim materialgestützten Schreiben müssen alle Materialien vollständig wiedergegeben werden.",
+     "optionen": [
+      "Man wählt aus, was zur Schreibaufgabe passt.",
+      "Jedes Material muss abgeschrieben werden.",
+      "Materialien darf man nicht verwenden."
+     ],
+     "begruendung": "Man wählt aus, was zur Schreibaufgabe passt.",
+     "loesung": false,
+     "erklaerung": "Auswahl und Verknüpfung sind Teil der Leistung."
+    },
+    {
+     "id": "admt-010",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist bei der Verwendung von Zahlen aus Materialien wichtig?",
+     "optionen": [
+      "Zahlen korrekt übernehmen, Quelle nennen und richtig deuten",
+      "Zahlen runden, bis sie passen",
+      "Zahlen ohne Quelle nennen",
+      "nur die größte Zahl verwenden"
+     ],
+     "loesung": "Zahlen korrekt übernehmen, Quelle nennen und richtig deuten",
+     "erklaerung": "Prozent ist nicht gleich Prozentpunkte, eine Schule ist nicht ganz Deutschland."
+    },
+    {
+     "id": "admt-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Welche Überschrift passt zu einem informierenden Artikel für die Schülerzeitung?",
+     "optionen": [
+      "Warum Jugendliche morgens so müde sind",
+      "Ich hasse frühes Aufstehen!!!",
+      "M1, M2 und M3",
+      "Schlaf"
+     ],
+     "loesung": "Warum Jugendliche morgens so müde sind",
+     "erklaerung": "Informativ, aber neugierig machend."
+    },
+    {
+     "id": "admt-012",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Materialien werden im eigenen Text *vollständig* übernommen.",
+     "loesung": "auszugsweise",
+     "erklaerung": "Man wählt aus, fasst zusammen und belegt mit Materialangabe."
+    },
+    {
+     "id": "admt-013",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Darf eigenes Wissen im materialgestützten Text vorkommen?",
+     "optionen": [
+      "Ja, wenn es zur Aufgabe passt und sachlich richtig ist.",
+      "Nein, nur Materialien zählen.",
+      "Nur in der Einleitung.",
+      "Nur ohne Begründung."
+     ],
+     "loesung": "Ja, wenn es zur Aufgabe passt und sachlich richtig ist.",
+     "erklaerung": "Eigenes Wissen ergänzt die Materialien, ersetzt sie aber nicht."
+    },
+    {
+     "id": "admt-014",
+     "typ": "zuordnen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ordne die Textsorten des materialgestützten Schreibens zu.",
+     "loesung": [
+      [
+       "Lexikonartikel",
+       "sachlich und knapp informieren"
+      ],
+      [
+       "Leserbrief",
+       "auf einen Artikel antworten und Meinung begründen"
+      ],
+      [
+       "Kommentar",
+       "zu einem aktuellen Thema Stellung beziehen"
+      ],
+      [
+       "Broschüre",
+       "Wissen anschaulich für Laien aufbereiten"
+      ]
+     ],
+     "erklaerung": "Lexikonartikel und Broschüre informieren, Leserbrief und Kommentar argumentieren. Die Textsorte steht in der Aufgabenstellung."
+    },
+    {
+     "id": "admt-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie gehst du mit widersprüchlichen Materialien um?",
+     "optionen": [
+      "Den Widerspruch benennen und abwägen, welches Material verlässlicher ist",
+      "Das störende Material weglassen.",
+      "Beide wörtlich abschreiben.",
+      "Einen Mittelwert erfinden."
+     ],
+     "loesung": "Den Widerspruch benennen und abwägen, welches Material verlässlicher ist",
+     "erklaerung": "Gerade Widersprüche zeigen Urteilsvermögen."
+    },
+    {
+     "id": "admt-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört in einen Schreibplan?",
+     "optionen": [
+      "Gliederung, Kernaussagen und die Zuordnung der Materialien",
+      "der fertige Text",
+      "nur die Überschrift",
+      "die Note"
+     ],
+     "loesung": "Gliederung, Kernaussagen und die Zuordnung der Materialien",
+     "erklaerung": "Ein Plan verhindert, dass Materialien nur aneinandergereiht werden."
+    },
+    {
+     "id": "admt-017",
+     "typ": "schreiben_selbstcheck",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Schreibe auf Grundlage von M1–M3 einen kurzen informierenden Absatz (5–7 Sätze) für die Schülerzeitung: Warum sind Jugendliche morgens müde?",
+     "checkliste": [
+      "adressatengerechter Einstieg",
+      "Materialien zielgerichtet ausgewählt und verknüpft",
+      "Materialangaben (M1, M2, M3)",
+      "Zahlen korrekt wiedergegeben",
+      "sachlicher Ton mit kurzem Fazit"
+     ],
+     "umfang": "5–7 Sätze",
+     "loesung": "Viele Schülerinnen und Schüler kennen das: Der Wecker klingelt, doch der Kopf ist noch im Bett. Laut einer Umfrage an einer Schule schlafen 61 Prozent der Befragten an Schultagen weniger als acht Stunden, am Wochenende nur 18 Prozent (M1). Eine Schulärztin erklärt, dass Jugendliche etwa acht bis zehn Stunden Schlaf brauchen und sich ihre innere Uhr in der Pubertät nach hinten verschiebt (M2). Wer abends später müde wird, aber früh aufstehen muss, sammelt also unter der Woche Schlafmangel an. Eine Schule, die den Unterricht ein Jahr lang erst um 8:45 Uhr beginnen ließ, verzeichnete weniger Verspätungen, die Noten blieben jedoch fast gleich (M3). Ein späterer Schulbeginn ist also kein Wundermittel, könnte den Alltag aber entlasten.",
+     "erklaerung": "Vergleiche besonders, ob du die Materialien verknüpft und nicht nur nacheinander zusammengefasst hast."
+    },
+    {
+     "id": "admt-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Wie leitest du ein Material elegant in deinen Text ein?",
+     "optionen": [
+      "Eine Umfrage an einer Schule zeigt, dass … (M1).",
+      "M1: …",
+      "Jetzt kommt Material 1.",
+      "Siehe Anhang."
+     ],
+     "loesung": "Eine Umfrage an einer Schule zeigt, dass … (M1).",
+     "erklaerung": "Materialien in Sätze einbauen statt aufzählen."
+    },
+    {
+     "id": "admt-019",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Was ist ein typischer Fehler beim argumentierenden materialgestützten Schreiben?",
+     "optionen": [
+      "Materialien nur nacheinander zusammenzufassen, ohne sie für eine Position zu nutzen",
+      "Materialangaben zu nennen",
+      "eine Position zu vertreten",
+      "Gegenargumente zu nennen"
+     ],
+     "loesung": "Materialien nur nacheinander zusammenzufassen, ohne sie für eine Position zu nutzen",
+     "erklaerung": "Jedes Material muss eine Funktion für die eigene Argumentation haben."
+    },
+    {
+     "id": "admt-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Was gehört an den Schluss eines informierenden Textes?",
+     "optionen": [
+      "eine kurze Bündelung oder ein Ausblick, ohne neue Informationen",
+      "eine lange Liste neuer Fakten",
+      "die Note",
+      "die Aufgabenstellung"
+     ],
+     "loesung": "eine kurze Bündelung oder ein Ausblick, ohne neue Informationen",
+     "erklaerung": "Der Schluss rundet ab und bleibt sachlich."
+    }
+   ]
+  }
+ ]
+}

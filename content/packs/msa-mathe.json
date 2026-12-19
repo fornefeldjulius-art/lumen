@@ -1,0 +1,4683 @@
+{
+ "id": "msa-mathe",
+ "titel": "Mathe: Mittlerer Schulabschluss",
+ "stufe": "abschluss10",
+ "fach": "mathe",
+ "klassen": [
+  9,
+  10
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "KMK-Bildungsstandards für den Ersten und den Mittleren Schulabschluss Mathematik (2022)",
+ "knoten": [
+  {
+   "id": "msa-brueche",
+   "titel": "Brüche und Dezimalzahlen",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-terme"
+   ],
+   "aufgaben": [
+    {
+     "id": "mbr-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 1/2 + 1/3. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.8333333333333334,
+     "erklaerung": "Hauptnenner: 1/2 + 1/3 = 5/6.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 3/4 + 1/6. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.9166666666666666,
+     "erklaerung": "Hauptnenner: 3/4 + 1/6 = 11/12.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 5/6 − 1/4. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.5833333333333334,
+     "erklaerung": "Hauptnenner: 5/6 − 1/4 = 7/12.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 2/3 · 3/5. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.4,
+     "erklaerung": "Zähler mal Zähler, Nenner mal Nenner: 2/5.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 3/4 : 1/2. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 1.5,
+     "erklaerung": "Mit dem Kehrwert malnehmen: 3/4 · 2 = 3/2.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 7/8 − 1/4. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.625,
+     "erklaerung": "Hauptnenner: 7/8 − 1/4 = 5/8.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 4/5 · 5/8. (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Zähler mal Zähler, Nenner mal Nenner: 1/2.",
+     "tags": [
+      "bruchrechnung"
+     ]
+    },
+    {
+     "id": "mbr-008",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Kürze 12/18 vollständig.",
+     "optionen": [
+      "2/3",
+      "6/9",
+      "3/2",
+      "11/17"
+     ],
+     "loesung": "2/3",
+     "erklaerung": "Größter gemeinsamer Teiler 6: 12 : 6 = 2, 18 : 6 = 3."
+    },
+    {
+     "id": "mbr-009",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Kürze 15/25 vollständig.",
+     "optionen": [
+      "3/5",
+      "15/25",
+      "5/3",
+      "14/24"
+     ],
+     "loesung": "3/5",
+     "erklaerung": "Größter gemeinsamer Teiler 5: 15 : 5 = 3, 25 : 5 = 5."
+    },
+    {
+     "id": "mbr-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Kürze 21/28 vollständig.",
+     "optionen": [
+      "3/4",
+      "21/14",
+      "4/3",
+      "20/27"
+     ],
+     "loesung": "3/4",
+     "erklaerung": "Größter gemeinsamer Teiler 7: 21 : 7 = 3, 28 : 7 = 4."
+    },
+    {
+     "id": "mbr-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Kürze 36/48 vollständig.",
+     "optionen": [
+      "3/4",
+      "18/24",
+      "4/3",
+      "35/47"
+     ],
+     "loesung": "3/4",
+     "erklaerung": "Größter gemeinsamer Teiler 12: 36 : 12 = 3, 48 : 12 = 4."
+    },
+    {
+     "id": "mbr-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe 3/4 als Dezimalzahl.",
+     "toleranz": 0.0001,
+     "loesung": 0.75,
+     "erklaerung": "3/4 = 0,75."
+    },
+    {
+     "id": "mbr-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe 2/5 als Dezimalzahl.",
+     "toleranz": 0.0001,
+     "loesung": 0.4,
+     "erklaerung": "2/5 = 0,4."
+    },
+    {
+     "id": "mbr-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe 1/8 als Dezimalzahl.",
+     "toleranz": 0.0001,
+     "loesung": 0.125,
+     "erklaerung": "1/8 = 0,125."
+    },
+    {
+     "id": "mbr-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Schreibe 7/20 als Dezimalzahl.",
+     "toleranz": 0.0001,
+     "loesung": 0.35,
+     "erklaerung": "7/20 = 0,35."
+    },
+    {
+     "id": "mbr-016",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Bruch ist gleich 0,25?",
+     "optionen": [
+      "1/4",
+      "7/20",
+      "1/5",
+      "1/8"
+     ],
+     "loesung": "1/4",
+     "erklaerung": "0,25 = 1/4."
+    },
+    {
+     "id": "mbr-017",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Bruch ist gleich 0,6?",
+     "optionen": [
+      "3/5",
+      "7/10",
+      "5/3",
+      "3/10"
+     ],
+     "loesung": "3/5",
+     "erklaerung": "0,6 = 3/5."
+    },
+    {
+     "id": "mbr-018",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Bruch ist gleich 0,125?",
+     "optionen": [
+      "1/8",
+      "9/40",
+      "1/9",
+      "1/16"
+     ],
+     "loesung": "1/8",
+     "erklaerung": "0,125 = 1/8."
+    },
+    {
+     "id": "mbr-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist am größten?",
+     "optionen": [
+      "0,7",
+      "2/3",
+      "0,65",
+      "5/8"
+     ],
+     "loesung": "0,7",
+     "erklaerung": "2/3 ≈ 0,667 und 5/8 = 0,625."
+    },
+    {
+     "id": "mbr-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Drittel der Klasse fährt Bus, ein Viertel kommt zu Fuß, der Rest mit dem Rad. Welcher Anteil fährt Rad? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.4166666666666667,
+     "erklaerung": "1 − 1/3 − 1/4 = 12/12 − 4/12 − 3/12 = 5/12."
+    }
+   ],
+   "leitidee": "Zahl"
+  },
+  {
+   "id": "msa-prozent",
+   "titel": "Prozent- und Zinsrechnung",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "msa-brueche",
+    "ma-prozent"
+   ],
+   "aufgaben": [
+    {
+     "id": "mpr-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 15 % von 80 €?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 12,
+     "erklaerung": "W = G · p/100 = 80 · 0,15 = 12 €.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "mpr-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viel sind 30 % von 250 €?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 75,
+     "erklaerung": "W = G · p/100 = 250 · 0,3 = 75 €.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "mpr-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel sind 12 % von 450 €?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 54,
+     "erklaerung": "W = G · p/100 = 450 · 0,12 = 54 €.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "mpr-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel sind 7 % von 1.200 €?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 84,
+     "erklaerung": "W = G · p/100 = 1.200 · 0,07 = 84 €.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "mpr-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "Wie viel sind 2,5 % von 400 €?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 10,
+     "erklaerung": "W = G · p/100 = 400 · 0,025 = 10 €.",
+     "tags": [
+      "prozentwert"
+     ]
+    },
+    {
+     "id": "mpr-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "18 € von 120 € sind wie viel Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 15,
+     "erklaerung": "p = W : G · 100 = 18 : 120 · 100 = 15 %.",
+     "tags": [
+      "prozentsatz"
+     ]
+    },
+    {
+     "id": "mpr-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "45 € von 300 € sind wie viel Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 15,
+     "erklaerung": "p = W : G · 100 = 45 : 300 · 100 = 15 %.",
+     "tags": [
+      "prozentsatz"
+     ]
+    },
+    {
+     "id": "mpr-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "9 € von 36 € sind wie viel Prozent?",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 25,
+     "erklaerung": "p = W : G · 100 = 9 : 36 · 100 = 25 %.",
+     "tags": [
+      "prozentsatz"
+     ]
+    },
+    {
+     "id": "mpr-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "20 % entsprechen 24 €. Wie groß ist der Grundwert?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 120,
+     "erklaerung": "G = W : p · 100 = 24 : 20 · 100 = 120 €.",
+     "tags": [
+      "grundwert"
+     ]
+    },
+    {
+     "id": "mpr-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "35 % entsprechen 63 €. Wie groß ist der Grundwert?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 180,
+     "erklaerung": "G = W : p · 100 = 63 : 35 · 100 = 180 €.",
+     "tags": [
+      "grundwert"
+     ]
+    },
+    {
+     "id": "mpr-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "12,5 % entsprechen 150 €. Wie groß ist der Grundwert?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 1200,
+     "erklaerung": "G = W : p · 100 = 150 : 12,5 · 100 = 1.200 €.",
+     "tags": [
+      "grundwert"
+     ]
+    },
+    {
+     "id": "mpr-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Jacke kostet 80 €. Sie wird um 25 % reduziert. Wie viel kostet sie jetzt?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 60,
+     "erklaerung": "80 € · 0,75 = 60 €.",
+     "tags": [
+      "rabatt"
+     ]
+    },
+    {
+     "id": "mpr-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Jacke kostet 149 €. Sie wird um 20 % reduziert. Wie viel kostet sie jetzt?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 119.2,
+     "erklaerung": "149 € · 0,8 = 119,2 €.",
+     "tags": [
+      "rabatt"
+     ]
+    },
+    {
+     "id": "mpr-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Jacke kostet 60 €. Sie wird um 15 % reduziert. Wie viel kostet sie jetzt?",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 51,
+     "erklaerung": "60 € · 0,85 = 51 €.",
+     "tags": [
+      "rabatt"
+     ]
+    },
+    {
+     "id": "mpr-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Fahrrad kostet ohne Mehrwertsteuer 500 €. Wie viel kostet es mit 19 % Mehrwertsteuer?",
+     "einheit": "€",
+     "loesung": 595,
+     "erklaerung": "500 € · 1,19 = 595 €."
+    },
+    {
+     "id": "mpr-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "2.000 € werden 1 Jahr lang mit 3 % verzinst (Zinseszins). Wie hoch ist das Kapital danach? (auf Cent)",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 2060,
+     "erklaerung": "Kₙ = 2.000 · 1,03^1 = 2.060 €.",
+     "tags": [
+      "zinseszins"
+     ]
+    },
+    {
+     "id": "mpr-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "5.000 € werden 3 Jahre lang mit 2 % verzinst (Zinseszins). Wie hoch ist das Kapital danach? (auf Cent)",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 5306.04,
+     "erklaerung": "Kₙ = 5.000 · 1,02^3 = 5306,04 €.",
+     "tags": [
+      "zinseszins"
+     ]
+    },
+    {
+     "id": "mpr-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "1.500 € werden 2 Jahre lang mit 4 % verzinst (Zinseszins). Wie hoch ist das Kapital danach? (auf Cent)",
+     "toleranz": 0.01,
+     "einheit": "€",
+     "loesung": 1622.4,
+     "erklaerung": "Kₙ = 1.500 · 1,04^2 = 1622,4 €.",
+     "tags": [
+      "zinseszins"
+     ]
+    },
+    {
+     "id": "mpr-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Preis steigt um 10 % und sinkt danach um 10 %. Was gilt?",
+     "optionen": [
+      "Er ist danach niedriger als vorher.",
+      "Er ist wieder genau gleich.",
+      "Er ist höher als vorher.",
+      "Das hängt vom Preis ab."
+     ],
+     "loesung": "Er ist danach niedriger als vorher.",
+     "erklaerung": "1,1 · 0,9 = 0,99: Es bleibt 1 % weniger."
+    },
+    {
+     "id": "mpr-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Handy kostet 360 €. Der Preis steigt auf 396 €. Um wie viel Prozent ist er gestiegen?",
+     "einheit": "%",
+     "loesung": 10,
+     "erklaerung": "(396 − 360) : 360 = 36 : 360 = 0,1 = 10 %."
+    }
+   ],
+   "leitidee": "Zahl"
+  },
+  {
+   "id": "msa-terme",
+   "titel": "Terme und binomische Formeln",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-terme"
+   ],
+   "aufgaben": [
+    {
+     "id": "mte-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms 3x − 5 für x = 4.",
+     "loesung": 7,
+     "erklaerung": "Einsetzen: 7.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms 2x² + x − 3 für x = −2.",
+     "loesung": 3,
+     "erklaerung": "Einsetzen: 3.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms −x² + 4x für x = 3.",
+     "loesung": 3,
+     "erklaerung": "Einsetzen: 3.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms x² − 9 für x = 5.",
+     "loesung": 16,
+     "erklaerung": "Einsetzen: 16.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms 5x − 2 für x = −3.",
+     "loesung": -17,
+     "erklaerung": "Einsetzen: −17.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-006",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x + 3)²",
+     "optionen": [
+      "x² + 6x + 9",
+      "x + 9",
+      "x² + 3x + 9",
+      "x² + 6x + 18"
+     ],
+     "loesung": "x² + 6x + 9",
+     "erklaerung": "1. binomische Formel: (a + b)² = a² + 2ab + b², also x² + 6x + 9.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-007",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x − 2) · (x + 2)",
+     "optionen": [
+      "x² − 4",
+      "x² − 4x − 4",
+      "x² + 4",
+      "2x² − 4"
+     ],
+     "loesung": "x² − 4",
+     "erklaerung": "3. binomische Formel: (a − b)(a + b) = a² − b² = x² − 4.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-008",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x + 5)²",
+     "optionen": [
+      "x² + 10x + 25",
+      "x + 25",
+      "x² + 5x + 25",
+      "x² + 10x + 50"
+     ],
+     "loesung": "x² + 10x + 25",
+     "erklaerung": "1. binomische Formel: (a + b)² = a² + 2ab + b², also x² + 10x + 25.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-009",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x − 1) · (x + 1)",
+     "optionen": [
+      "x² − 1",
+      "x² − 2x − 1",
+      "x² + 1",
+      "2x² − 1"
+     ],
+     "loesung": "x² − 1",
+     "erklaerung": "3. binomische Formel: (a − b)(a + b) = a² − b² = x² − 1.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-010",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x + 2)²",
+     "optionen": [
+      "x² + 4x + 4",
+      "x + 4",
+      "x² + 2x + 4",
+      "x² + 4x + 8"
+     ],
+     "loesung": "x² + 4x + 4",
+     "erklaerung": "1. binomische Formel: (a + b)² = a² + 2ab + b², also x² + 4x + 4.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x − 7) · (x + 7)",
+     "optionen": [
+      "x² − 49",
+      "x² − 14x − 49",
+      "x² + 49",
+      "2x² − 49"
+     ],
+     "loesung": "x² − 49",
+     "erklaerung": "3. binomische Formel: (a − b)(a + b) = a² − b² = x² − 49.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x + 4)²",
+     "optionen": [
+      "x² + 8x + 16",
+      "x + 16",
+      "x² + 4x + 16",
+      "x² + 8x + 32"
+     ],
+     "loesung": "x² + 8x + 16",
+     "erklaerung": "1. binomische Formel: (a + b)² = a² + 2ab + b², also x² + 8x + 16.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Multipliziere aus: (x − 3) · (x + 3)",
+     "optionen": [
+      "x² − 9",
+      "x² − 6x − 9",
+      "x² + 9",
+      "2x² − 9"
+     ],
+     "loesung": "x² − 9",
+     "erklaerung": "3. binomische Formel: (a − b)(a + b) = a² − b² = x² − 9.",
+     "tags": [
+      "binomisch"
+     ]
+    },
+    {
+     "id": "mte-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Fasse zusammen: 3x + 5y − x + 2y",
+     "optionen": [
+      "2x + 7y",
+      "9xy",
+      "4x + 7y",
+      "2x + 3y"
+     ],
+     "loesung": "2x + 7y",
+     "erklaerung": "Nur gleichartige Glieder zusammenfassen: 3x − x = 2x, 5y + 2y = 7y."
+    },
+    {
+     "id": "mte-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Klammere aus: 6x² + 9x",
+     "optionen": [
+      "3x(2x + 3)",
+      "3(2x² + 9x)",
+      "x(6x + 3)",
+      "6x(x + 9)"
+     ],
+     "loesung": "3x(2x + 3)",
+     "erklaerung": "Gemeinsamer Faktor 3x."
+    },
+    {
+     "id": "mte-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "(x + 3)² = x² + *9*",
+     "loesung": "x² + 6x + 9",
+     "erklaerung": "Das gemischte Glied 2 · 3 · x = 6x fehlt."
+    },
+    {
+     "id": "mte-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Term beschreibt den Umfang eines Rechtecks mit den Seiten a und 2a + 1?",
+     "optionen": [
+      "6a + 2",
+      "2a² + a",
+      "3a + 1",
+      "4a + 2"
+     ],
+     "loesung": "6a + 2",
+     "erklaerung": "u = 2 · (a + 2a + 1) = 6a + 2."
+    },
+    {
+     "id": "mte-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms 2x² − 3x + 1 für x = 3.",
+     "loesung": 10,
+     "erklaerung": "Einsetzen: 10.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms −2x² + 8 für x = −1.",
+     "loesung": 6,
+     "erklaerung": "Einsetzen: 6.",
+     "tags": [
+      "einsetzen"
+     ]
+    },
+    {
+     "id": "mte-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne den Wert des Terms 4x + 1 für x = 0,5.",
+     "loesung": 3,
+     "erklaerung": "Einsetzen: 3.",
+     "tags": [
+      "einsetzen"
+     ]
+    }
+   ],
+   "leitidee": "Zahl"
+  },
+  {
+   "id": "msa-potenzen",
+   "titel": "Potenzen, Wurzeln, wissenschaftliche Schreibweise",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ma-potenzen"
+   ],
+   "aufgaben": [
+    {
+     "id": "mpo-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 2^5.",
+     "loesung": 32,
+     "erklaerung": "2 mal sich selbst, 5-mal: 32."
+    },
+    {
+     "id": "mpo-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 3^4.",
+     "loesung": 81,
+     "erklaerung": "3 mal sich selbst, 4-mal: 81."
+    },
+    {
+     "id": "mpo-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 10^6.",
+     "loesung": 1000000,
+     "erklaerung": "10 mal sich selbst, 6-mal: 1.000.000."
+    },
+    {
+     "id": "mpo-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 5^3.",
+     "loesung": 125,
+     "erklaerung": "5 mal sich selbst, 3-mal: 125."
+    },
+    {
+     "id": "mpo-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne (−2)^3.",
+     "loesung": -8,
+     "erklaerung": "−2 mal sich selbst, 3-mal: −8."
+    },
+    {
+     "id": "mpo-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne √49.",
+     "toleranz": 0.0001,
+     "loesung": 7,
+     "erklaerung": "√49 = 7, weil 7² = 49."
+    },
+    {
+     "id": "mpo-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne √144.",
+     "toleranz": 0.0001,
+     "loesung": 12,
+     "erklaerung": "√144 = 12, weil 12² = 144."
+    },
+    {
+     "id": "mpo-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne √225.",
+     "toleranz": 0.0001,
+     "loesung": 15,
+     "erklaerung": "√225 = 15, weil 15² = 225."
+    },
+    {
+     "id": "mpo-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne √0,25.",
+     "toleranz": 0.0001,
+     "loesung": 0.5,
+     "erklaerung": "√0,25 = 0,5, weil 0,5² = 0,25."
+    },
+    {
+     "id": "mpo-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne √1,69.",
+     "toleranz": 0.0001,
+     "loesung": 1.3,
+     "erklaerung": "√1,69 = 1,3, weil 1,3² = 1,69."
+    },
+    {
+     "id": "mpo-011",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist 3,2 · 10^5?",
+     "optionen": [
+      "320.000",
+      "3.200.000",
+      "32.000",
+      "0,000032"
+     ],
+     "loesung": "320.000",
+     "erklaerung": "Komma um 5 Stellen nach rechts verschieben.",
+     "tags": [
+      "zehnerpotenz"
+     ]
+    },
+    {
+     "id": "mpo-012",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist 4,5 · 10^−3?",
+     "optionen": [
+      "0,0045",
+      "0,045",
+      "0,00045",
+      "4.500"
+     ],
+     "loesung": "0,0045",
+     "erklaerung": "Komma um 3 Stellen nach links verschieben.",
+     "tags": [
+      "zehnerpotenz"
+     ]
+    },
+    {
+     "id": "mpo-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist 7 · 10^8?",
+     "optionen": [
+      "700.000.000",
+      "7.000.000.000",
+      "70.000.000",
+      "0"
+     ],
+     "loesung": "700.000.000",
+     "erklaerung": "Komma um 8 Stellen nach rechts verschieben.",
+     "tags": [
+      "zehnerpotenz"
+     ]
+    },
+    {
+     "id": "mpo-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist 1,25 · 10^−4?",
+     "optionen": [
+      "0,000125",
+      "0,00125",
+      "0,000013",
+      "12.500"
+     ],
+     "loesung": "0,000125",
+     "erklaerung": "Komma um 4 Stellen nach links verschieben.",
+     "tags": [
+      "zehnerpotenz"
+     ]
+    },
+    {
+     "id": "mpo-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache a³ · a⁴.",
+     "optionen": [
+      "a⁷",
+      "a¹²",
+      "2a⁷",
+      "a¹"
+     ],
+     "loesung": "a⁷",
+     "erklaerung": "Gleiche Basis: Exponenten addieren."
+    },
+    {
+     "id": "mpo-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Vereinfache (a²)³.",
+     "optionen": [
+      "a⁶",
+      "a⁵",
+      "a⁸",
+      "3a²"
+     ],
+     "loesung": "a⁶",
+     "erklaerung": "Potenz einer Potenz: Exponenten multiplizieren."
+    },
+    {
+     "id": "mpo-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welchen Wert hat 2⁻³?",
+     "optionen": [
+      "1/8",
+      "−8",
+      "−6",
+      "8"
+     ],
+     "loesung": "1/8",
+     "erklaerung": "a⁻ⁿ = 1/aⁿ, also 1/2³ = 1/8."
+    },
+    {
+     "id": "mpo-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Die Sonne ist etwa 1,5 · 10⁸ km von der Erde entfernt. Licht legt etwa 300.000 km pro Sekunde zurück. Wie viele Sekunden braucht das Licht bis zur Erde?",
+     "einheit": "s",
+     "loesung": 500,
+     "erklaerung": "1,5 · 10⁸ : 3 · 10⁵ = 0,5 · 10³ = 500 s (gut 8 Minuten)."
+    },
+    {
+     "id": "mpo-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne 10⁻² als Dezimalzahl.",
+     "toleranz": 0.0001,
+     "loesung": 0.01,
+     "erklaerung": "10⁻² = 1/100 = 0,01."
+    },
+    {
+     "id": "mpo-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Zahl ist größer: 3 · 10⁻⁴ oder 2 · 10⁻³?",
+     "optionen": [
+      "2 · 10⁻³",
+      "3 · 10⁻⁴",
+      "beide sind gleich",
+      "das kann man nicht sagen"
+     ],
+     "loesung": "2 · 10⁻³",
+     "erklaerung": "0,002 > 0,0003."
+    }
+   ],
+   "leitidee": "Zahl"
+  },
+  {
+   "id": "msa-kopfrechnen",
+   "titel": "Kopfrechnen ohne Hilfsmittel",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-kopf"
+   ],
+   "aufgaben": [
+    {
+     "id": "mko-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 17 · 6",
+     "loesung": 102,
+     "erklaerung": "17 · 6 = 102.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 24 · 25",
+     "loesung": 600,
+     "erklaerung": "24 · 25 = 600.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 13 · 13",
+     "loesung": 169,
+     "erklaerung": "13 · 13 = 169.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 48 · 5",
+     "loesung": 240,
+     "erklaerung": "48 · 5 = 240.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 125 · 8",
+     "loesung": 1000,
+     "erklaerung": "125 · 8 = 1000.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 19 · 21",
+     "loesung": 399,
+     "erklaerung": "19 · 21 = 399.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 144 : 12",
+     "toleranz": 0.0001,
+     "loesung": 12,
+     "erklaerung": "144 : 12 = 12.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 360 : 8",
+     "toleranz": 0.0001,
+     "loesung": 45,
+     "erklaerung": "360 : 8 = 45.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 1.000 : 40",
+     "toleranz": 0.0001,
+     "loesung": 25,
+     "erklaerung": "1.000 : 40 = 25.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 2,4 : 0,3",
+     "toleranz": 0.0001,
+     "loesung": 8,
+     "erklaerung": "2,4 : 0,3 = 8.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 25 % von 64",
+     "toleranz": 0.001,
+     "loesung": 16,
+     "erklaerung": "25 % = 1/4, also 16.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 10 % von 37",
+     "toleranz": 0.001,
+     "loesung": 3.7,
+     "erklaerung": "10 % = 1/10, also 3,7.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-013",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 50 % von 3,8",
+     "toleranz": 0.001,
+     "loesung": 1.9,
+     "erklaerung": "50 % = 1/2, also 1,9.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 75 % von 120",
+     "toleranz": 0.001,
+     "loesung": 90,
+     "erklaerung": "75 % = 3/4, also 90.",
+     "tags": [
+      "kopf"
+     ]
+    },
+    {
+     "id": "mko-015",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: (−7)²",
+     "toleranz": 0.0001,
+     "loesung": 49,
+     "erklaerung": "−7 · −7 = 49."
+    },
+    {
+     "id": "mko-016",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: (3,5)²",
+     "toleranz": 0.0001,
+     "loesung": 12.25,
+     "erklaerung": "3,5 · 3,5 = 12,25."
+    },
+    {
+     "id": "mko-017",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: (0,2)²",
+     "toleranz": 0.0001,
+     "loesung": 0.04000000000000001,
+     "erklaerung": "0,2 · 0,2 = 0,04."
+    },
+    {
+     "id": "mko-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 1,5 h sind wie viele Minuten?",
+     "einheit": "min",
+     "loesung": 90,
+     "erklaerung": "1 h = 60 min, 0,5 h = 30 min."
+    },
+    {
+     "id": "mko-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: 3,5 km sind wie viele Meter?",
+     "einheit": "m",
+     "loesung": 3500,
+     "erklaerung": "1 km = 1000 m."
+    },
+    {
+     "id": "mko-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Rechne im Kopf: −8 + 3 · (−4)",
+     "loesung": -20,
+     "erklaerung": "Punkt vor Strich: 3 · (−4) = −12, dann −8 − 12 = −20."
+    }
+   ],
+   "leitidee": "Zahl"
+  },
+  {
+   "id": "msa-flaechen",
+   "titel": "Flächen und Umfang",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-flaechen"
+   ],
+   "aufgaben": [
+    {
+     "id": "mfl-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 7 cm lang und 4 cm breit. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 28,
+     "erklaerung": "A = a · b = 28 cm²."
+    },
+    {
+     "id": "mfl-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 7 cm lang und 4 cm breit. Berechne den Umfang.",
+     "einheit": "cm",
+     "loesung": 22,
+     "erklaerung": "u = 2 · (a + b) = 22 cm."
+    },
+    {
+     "id": "mfl-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 12,5 cm lang und 8 cm breit. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 100,
+     "erklaerung": "A = a · b = 100 cm²."
+    },
+    {
+     "id": "mfl-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 12,5 cm lang und 8 cm breit. Berechne den Umfang.",
+     "einheit": "cm",
+     "loesung": 41,
+     "erklaerung": "u = 2 · (a + b) = 41 cm."
+    },
+    {
+     "id": "mfl-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 9 cm lang und 9 cm breit. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 81,
+     "erklaerung": "A = a · b = 81 cm²."
+    },
+    {
+     "id": "mfl-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck ist 9 cm lang und 9 cm breit. Berechne den Umfang.",
+     "einheit": "cm",
+     "loesung": 36,
+     "erklaerung": "u = 2 · (a + b) = 36 cm."
+    },
+    {
+     "id": "mfl-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Dreieck hat die Grundseite 10 cm und die Höhe 6 cm. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 30,
+     "erklaerung": "A = ½ · g · h = 30 cm²."
+    },
+    {
+     "id": "mfl-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Dreieck hat die Grundseite 7 cm und die Höhe 4 cm. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 14,
+     "erklaerung": "A = ½ · g · h = 14 cm²."
+    },
+    {
+     "id": "mfl-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Dreieck hat die Grundseite 13 cm und die Höhe 5 cm. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 32.5,
+     "erklaerung": "A = ½ · g · h = 32,5 cm²."
+    },
+    {
+     "id": "mfl-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Trapez hat die parallelen Seiten a = 8 cm und c = 4 cm und die Höhe h = 5 cm. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 30,
+     "erklaerung": "A = ½ · (a + c) · h = 30 cm²."
+    },
+    {
+     "id": "mfl-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Trapez hat die parallelen Seiten a = 10 cm und c = 6 cm und die Höhe h = 3 cm. Berechne den Flächeninhalt.",
+     "einheit": "cm²",
+     "loesung": 24,
+     "erklaerung": "A = ½ · (a + c) · h = 24 cm²."
+    },
+    {
+     "id": "mfl-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kreis hat den Radius 3 cm. Berechne den Flächeninhalt (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm²",
+     "loesung": 28.3,
+     "erklaerung": "A = π · r² = π · 9 ≈ 28,3 cm²."
+    },
+    {
+     "id": "mfl-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kreis hat den Radius 3 cm. Berechne den Umfang (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 18.8,
+     "erklaerung": "u = 2 · π · r ≈ 18,8 cm."
+    },
+    {
+     "id": "mfl-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kreis hat den Radius 5 cm. Berechne den Flächeninhalt (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm²",
+     "loesung": 78.5,
+     "erklaerung": "A = π · r² = π · 25 ≈ 78,5 cm²."
+    },
+    {
+     "id": "mfl-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kreis hat den Radius 5 cm. Berechne den Umfang (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 31.4,
+     "erklaerung": "u = 2 · π · r ≈ 31,4 cm."
+    },
+    {
+     "id": "mfl-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kreis hat den Radius 2,5 cm. Berechne den Flächeninhalt (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm²",
+     "loesung": 19.6,
+     "erklaerung": "A = π · r² = π · 6,25 ≈ 19,6 cm²."
+    },
+    {
+     "id": "mfl-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kreis hat den Radius 2,5 cm. Berechne den Umfang (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 15.7,
+     "erklaerung": "u = 2 · π · r ≈ 15,7 cm."
+    },
+    {
+     "id": "mfl-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele cm² sind 1 m²?",
+     "einheit": "cm²",
+     "loesung": 10000,
+     "erklaerung": "1 m² = 100 cm · 100 cm = 10.000 cm²."
+    },
+    {
+     "id": "mfl-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele m² sind 3,5 a (Ar)?",
+     "einheit": "m²",
+     "loesung": 350,
+     "erklaerung": "1 a = 100 m²."
+    },
+    {
+     "id": "mfl-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Rasen ist 12 m lang und 8 m breit. In der Mitte liegt ein kreisrundes Beet mit 2 m Radius. Wie groß ist die Rasenfläche ohne Beet (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "m²",
+     "loesung": 83.4,
+     "erklaerung": "96 m² − π · 2² ≈ 96 − 12,6 = 83,4 m²."
+    }
+   ],
+   "leitidee": "Messen"
+  },
+  {
+   "id": "msa-koerper",
+   "titel": "Körper: Oberfläche und Volumen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "msa-flaechen"
+   ],
+   "aufgaben": [
+    {
+     "id": "mkp-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quader ist 5 cm lang, 4 cm breit und 3 cm hoch. Berechne das Volumen.",
+     "einheit": "cm³",
+     "loesung": 60,
+     "erklaerung": "V = a · b · c = 60 cm³."
+    },
+    {
+     "id": "mkp-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quader ist 5 cm lang, 4 cm breit und 3 cm hoch. Berechne die Oberfläche.",
+     "einheit": "cm²",
+     "loesung": 94,
+     "erklaerung": "O = 2 · (ab + ac + bc) = 94 cm²."
+    },
+    {
+     "id": "mkp-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quader ist 10 cm lang, 2 cm breit und 6 cm hoch. Berechne das Volumen.",
+     "einheit": "cm³",
+     "loesung": 120,
+     "erklaerung": "V = a · b · c = 120 cm³."
+    },
+    {
+     "id": "mkp-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quader ist 10 cm lang, 2 cm breit und 6 cm hoch. Berechne die Oberfläche.",
+     "einheit": "cm²",
+     "loesung": 184,
+     "erklaerung": "O = 2 · (ab + ac + bc) = 184 cm²."
+    },
+    {
+     "id": "mkp-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quader ist 8 cm lang, 8 cm breit und 8 cm hoch. Berechne das Volumen.",
+     "einheit": "cm³",
+     "loesung": 512,
+     "erklaerung": "V = a · b · c = 512 cm³."
+    },
+    {
+     "id": "mkp-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Quader ist 8 cm lang, 8 cm breit und 8 cm hoch. Berechne die Oberfläche.",
+     "einheit": "cm²",
+     "loesung": 384,
+     "erklaerung": "O = 2 · (ab + ac + bc) = 384 cm²."
+    },
+    {
+     "id": "mkp-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Zylinder hat den Radius 3 cm und die Höhe 10 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 282.7,
+     "erklaerung": "V = π · r² · h = π · 9 · 10 ≈ 282,7 cm³."
+    },
+    {
+     "id": "mkp-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Zylinder hat den Radius 5 cm und die Höhe 4 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 314.2,
+     "erklaerung": "V = π · r² · h = π · 25 · 4 ≈ 314,2 cm³."
+    },
+    {
+     "id": "mkp-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Ein Zylinder hat den Radius 2 cm und die Höhe 15 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 188.5,
+     "erklaerung": "V = π · r² · h = π · 4 · 15 ≈ 188,5 cm³."
+    },
+    {
+     "id": "mkp-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Pyramide hat eine Grundfläche von 36 cm² und die Höhe 10 cm. Berechne das Volumen.",
+     "einheit": "cm³",
+     "loesung": 120,
+     "erklaerung": "V = ⅓ · G · h = 120 cm³."
+    },
+    {
+     "id": "mkp-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Pyramide hat eine Grundfläche von 25 cm² und die Höhe 6 cm. Berechne das Volumen.",
+     "einheit": "cm³",
+     "loesung": 50,
+     "erklaerung": "V = ⅓ · G · h = 50 cm³."
+    },
+    {
+     "id": "mkp-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kegel hat den Radius 3 cm und die Höhe 4 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 37.7,
+     "erklaerung": "V = ⅓ · π · r² · h ≈ 37,7 cm³."
+    },
+    {
+     "id": "mkp-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kegel hat den Radius 6 cm und die Höhe 10 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 377,
+     "erklaerung": "V = ⅓ · π · r² · h ≈ 377 cm³."
+    },
+    {
+     "id": "mkp-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Kugel hat den Radius 3 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 113.1,
+     "erklaerung": "V = 4/3 · π · r³ ≈ 113,1 cm³."
+    },
+    {
+     "id": "mkp-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Kugel hat den Radius 6 cm. Berechne das Volumen (auf eine Nachkommastelle).",
+     "toleranz": 0.1,
+     "einheit": "cm³",
+     "loesung": 904.8,
+     "erklaerung": "V = 4/3 · π · r³ ≈ 904,8 cm³."
+    },
+    {
+     "id": "mkp-016",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Liter passen in 1 m³?",
+     "einheit": "l",
+     "loesung": 1000,
+     "erklaerung": "1 m³ = 1000 dm³ = 1000 l."
+    },
+    {
+     "id": "mkp-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Aquarium ist 50 cm lang, 30 cm breit und 40 cm hoch. Wie viele Liter fasst es?",
+     "einheit": "l",
+     "loesung": 60,
+     "erklaerung": "50 · 30 · 40 = 60.000 cm³ = 60 dm³ = 60 l."
+    },
+    {
+     "id": "mkp-018",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie ändert sich das Volumen eines Würfels, wenn die Kantenlänge verdoppelt wird?",
+     "optionen": [
+      "Es wird achtmal so groß.",
+      "Es verdoppelt sich.",
+      "Es vervierfacht sich.",
+      "Es bleibt gleich."
+     ],
+     "loesung": "Es wird achtmal so groß.",
+     "erklaerung": "2³ = 8."
+    },
+    {
+     "id": "mkp-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel hat die Kantenlänge 4 cm. Berechne das Volumen.",
+     "einheit": "cm³",
+     "loesung": 64,
+     "erklaerung": "V = a³ = 64 cm³."
+    },
+    {
+     "id": "mkp-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel hat die Kantenlänge 4 cm. Berechne die Oberfläche.",
+     "einheit": "cm²",
+     "loesung": 96,
+     "erklaerung": "O = 6 · a² = 6 · 16 = 96 cm²."
+    }
+   ],
+   "leitidee": "Messen"
+  },
+  {
+   "id": "msa-trigonometrie",
+   "titel": "Trigonometrie im rechtwinkligen Dreieck",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "msa-pythagoras",
+    "ma-trigo"
+   ],
+   "aufgaben": [
+    {
+     "id": "mtr-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Hypotenuse 10 cm lang, der Winkel α = 30°. Wie lang ist die Gegenkathete von α (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 5,
+     "erklaerung": "sin(α) = Gegenkathete : Hypotenuse, also GK = 10 · sin(30°) ≈ 5 cm.",
+     "tags": [
+      "sinus"
+     ]
+    },
+    {
+     "id": "mtr-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Hypotenuse 8 cm lang, der Winkel α = 50°. Wie lang ist die Gegenkathete von α (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 6.1,
+     "erklaerung": "sin(α) = Gegenkathete : Hypotenuse, also GK = 8 · sin(50°) ≈ 6,1 cm.",
+     "tags": [
+      "sinus"
+     ]
+    },
+    {
+     "id": "mtr-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Hypotenuse 12 cm lang, der Winkel α = 35°. Wie lang ist die Gegenkathete von α (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 6.9,
+     "erklaerung": "sin(α) = Gegenkathete : Hypotenuse, also GK = 12 · sin(35°) ≈ 6,9 cm.",
+     "tags": [
+      "sinus"
+     ]
+    },
+    {
+     "id": "mtr-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Ankathete von α = 40° genau 6 cm lang. Wie lang ist die Hypotenuse (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 7.8,
+     "erklaerung": "cos(α) = AK : H, also H = 6 : cos(40°) ≈ 7,8 cm.",
+     "tags": [
+      "kosinus"
+     ]
+    },
+    {
+     "id": "mtr-005",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Ankathete von α = 60° genau 5 cm lang. Wie lang ist die Hypotenuse (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 10,
+     "erklaerung": "cos(α) = AK : H, also H = 5 : cos(60°) ≈ 10 cm.",
+     "tags": [
+      "kosinus"
+     ]
+    },
+    {
+     "id": "mtr-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einem rechtwinkligen Dreieck sind die Gegenkathete von α 3 cm und die Ankathete 4 cm lang. Wie groß ist α (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "°",
+     "loesung": 36.9,
+     "erklaerung": "tan(α) = 3 : 4, α ≈ 36,9°.",
+     "tags": [
+      "tangens"
+     ]
+    },
+    {
+     "id": "mtr-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einem rechtwinkligen Dreieck sind die Gegenkathete von α 5 cm und die Ankathete 5 cm lang. Wie groß ist α (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "°",
+     "loesung": 45,
+     "erklaerung": "tan(α) = 5 : 5, α ≈ 45°.",
+     "tags": [
+      "tangens"
+     ]
+    },
+    {
+     "id": "mtr-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "In einem rechtwinkligen Dreieck sind die Gegenkathete von α 7 cm und die Ankathete 2 cm lang. Wie groß ist α (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "°",
+     "loesung": 74.1,
+     "erklaerung": "tan(α) = 7 : 2, α ≈ 74,1°.",
+     "tags": [
+      "tangens"
+     ]
+    },
+    {
+     "id": "mtr-009",
+     "typ": "zuordnen",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Seitenverhältnisse zu (rechtwinkliges Dreieck, Winkel α).",
+     "loesung": [
+      [
+       "sin(α)",
+       "Gegenkathete : Hypotenuse"
+      ],
+      [
+       "cos(α)",
+       "Ankathete : Hypotenuse"
+      ],
+      [
+       "tan(α)",
+       "Gegenkathete : Ankathete"
+      ]
+     ],
+     "erklaerung": "Merksatz: „GAGA-HühnerHof-AG“ (G/H, A/H, G/A)."
+    },
+    {
+     "id": "mtr-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Seite ist im rechtwinkligen Dreieck die Hypotenuse?",
+     "optionen": [
+      "die Seite gegenüber dem rechten Winkel",
+      "die kürzeste Seite",
+      "die Seite neben α",
+      "jede Seite"
+     ],
+     "loesung": "die Seite gegenüber dem rechten Winkel",
+     "erklaerung": "Sie ist immer die längste Seite."
+    },
+    {
+     "id": "mtr-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine 5 m lange Leiter lehnt an einer Wand und bildet mit dem Boden einen Winkel von 70°. In welcher Höhe berührt sie die Wand (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "m",
+     "loesung": 4.7,
+     "erklaerung": "h = 5 · sin(70°) ≈ 4,7 m."
+    },
+    {
+     "id": "mtr-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine Straße steigt auf 200 m waagerechter Strecke um 14 m an. Wie groß ist der Steigungswinkel (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "°",
+     "loesung": 4,
+     "erklaerung": "tan(α) = 14 : 200 = 0,07, α ≈ 4,0°."
+    },
+    {
+     "id": "mtr-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist sin(30°)?",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Wichtiger Wert: sin(30°) = 0,5."
+    },
+    {
+     "id": "mtr-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist tan(45°)?",
+     "loesung": 1,
+     "erklaerung": "Bei 45° sind Gegen- und Ankathete gleich lang."
+    },
+    {
+     "id": "mtr-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist cos(60°)?",
+     "optionen": [
+      "0,5",
+      "1",
+      "0",
+      "√3/2"
+     ],
+     "loesung": "0,5",
+     "erklaerung": "cos(60°) = sin(30°) = 0,5."
+    },
+    {
+     "id": "mtr-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Von einem 30 m hohen Turm sieht man ein Boot unter einem Tiefenwinkel von 20°. Wie weit ist das Boot vom Fuß des Turms entfernt (auf ganze Meter)?",
+     "toleranz": 1,
+     "einheit": "m",
+     "loesung": 82,
+     "erklaerung": "tan(20°) = 30 : d, also d = 30 : tan(20°) ≈ 82 m."
+    },
+    {
+     "id": "mtr-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Im rechtwinkligen Dreieck gilt: sin(α) = Ankathete : *Hypotenuse*.",
+     "loesung": "Gegenkathete : Hypotenuse",
+     "erklaerung": "Das Verhältnis Ankathete : Hypotenuse ist der Kosinus."
+    },
+    {
+     "id": "mtr-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Gegenkathete von α = 25° genau 4 cm lang. Wie lang ist die Ankathete (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 8.6,
+     "erklaerung": "tan(α) = GK : AK, also AK = 4 : tan(25°) ≈ 8,6 cm.",
+     "tags": [
+      "tangens"
+     ]
+    },
+    {
+     "id": "mtr-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Gegenkathete von α = 55° genau 9 cm lang. Wie lang ist die Ankathete (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 6.3,
+     "erklaerung": "tan(α) = GK : AK, also AK = 9 : tan(55°) ≈ 6,3 cm.",
+     "tags": [
+      "tangens"
+     ]
+    },
+    {
+     "id": "mtr-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Im rechtwinkligen Dreieck ist die Gegenkathete von α = 70° genau 3 cm lang. Wie lang ist die Ankathete (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 1.1,
+     "erklaerung": "tan(α) = GK : AK, also AK = 3 : tan(70°) ≈ 1,1 cm.",
+     "tags": [
+      "tangens"
+     ]
+    }
+   ],
+   "leitidee": "Messen"
+  },
+  {
+   "id": "msa-pythagoras",
+   "titel": "Satz des Pythagoras",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "ma-pythagoras"
+   ],
+   "aufgaben": [
+    {
+     "id": "mpy-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 3 cm und 4 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 5,
+     "erklaerung": "c² = 3² + 4² = 25, c = 5 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 5 cm und 12 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 13,
+     "erklaerung": "c² = 5² + 12² = 169, c = 13 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 8 cm und 15 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 17,
+     "erklaerung": "c² = 8² + 15² = 289, c = 17 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 6 cm und 8 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 10,
+     "erklaerung": "c² = 6² + 8² = 100, c = 10 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 9 cm und 12 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 15,
+     "erklaerung": "c² = 9² + 12² = 225, c = 15 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 7 cm und 24 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 25,
+     "erklaerung": "c² = 7² + 24² = 625, c = 25 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Hypotenuse ist 10 cm, eine Kathete 6 cm lang. Wie lang ist die andere Kathete?",
+     "einheit": "cm",
+     "loesung": 8,
+     "erklaerung": "b² = 10² − 6² = 64, b = 8 cm.",
+     "tags": [
+      "kathete"
+     ]
+    },
+    {
+     "id": "mpy-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Hypotenuse ist 13 cm, eine Kathete 5 cm lang. Wie lang ist die andere Kathete?",
+     "einheit": "cm",
+     "loesung": 12,
+     "erklaerung": "b² = 13² − 5² = 144, b = 12 cm.",
+     "tags": [
+      "kathete"
+     ]
+    },
+    {
+     "id": "mpy-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Hypotenuse ist 17 cm, eine Kathete 8 cm lang. Wie lang ist die andere Kathete?",
+     "einheit": "cm",
+     "loesung": 15,
+     "erklaerung": "b² = 17² − 8² = 225, b = 15 cm.",
+     "tags": [
+      "kathete"
+     ]
+    },
+    {
+     "id": "mpy-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Katheten sind 4 cm und 7 cm lang. Wie lang ist die Hypotenuse (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 8.1,
+     "erklaerung": "c = √(4² + 7²) = √65 ≈ 8,1 cm."
+    },
+    {
+     "id": "mpy-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Die Katheten sind 2 cm und 9 cm lang. Wie lang ist die Hypotenuse (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 9.2,
+     "erklaerung": "c = √(2² + 9²) = √85 ≈ 9,2 cm."
+    },
+    {
+     "id": "mpy-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Fernseher hat ein 16:9-Bild mit 80 cm Breite und 45 cm Höhe. Wie lang ist die Bilddiagonale (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "cm",
+     "loesung": 91.8,
+     "erklaerung": "√(80² + 45²) = √8425 ≈ 91,8 cm."
+    },
+    {
+     "id": "mpy-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Wie lang ist die Raumdiagonale eines Quaders mit 3 cm, 4 cm und 12 cm Kantenlänge?",
+     "einheit": "cm",
+     "loesung": 13,
+     "erklaerung": "d = √(3² + 4² + 12²) = √169 = 13 cm."
+    },
+    {
+     "id": "mpy-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Für welche Dreiecke gilt der Satz des Pythagoras?",
+     "optionen": [
+      "nur für rechtwinklige Dreiecke",
+      "für alle Dreiecke",
+      "nur für gleichseitige Dreiecke",
+      "nur für spitzwinklige Dreiecke"
+     ],
+     "loesung": "nur für rechtwinklige Dreiecke",
+     "erklaerung": "a² + b² = c², wobei c die Hypotenuse ist."
+    },
+    {
+     "id": "mpy-015",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Dreieck mit den Seiten 6 cm, 8 cm und 10 cm ist rechtwinklig.",
+     "optionen": [
+      "6² + 8² = 36 + 64 = 100 = 10²",
+      "Weil alle Seiten gerade sind.",
+      "Weil 6 + 8 > 10 ist."
+     ],
+     "begruendung": "6² + 8² = 36 + 64 = 100 = 10²",
+     "loesung": true,
+     "erklaerung": "Die Umkehrung des Satzes: Gilt a² + b² = c², ist das Dreieck rechtwinklig."
+    },
+    {
+     "id": "mpy-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie weit ist der Punkt P(6 | 8) vom Ursprung entfernt?",
+     "loesung": 10,
+     "erklaerung": "√(6² + 8²) = √100 = 10."
+    },
+    {
+     "id": "mpy-017",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Eine 4 m lange Leiter steht 1 m von der Wand entfernt. Wie hoch reicht sie (auf eine Nachkommastelle)?",
+     "toleranz": 0.1,
+     "einheit": "m",
+     "loesung": 3.9,
+     "erklaerung": "h = √(4² − 1²) = √15 ≈ 3,9 m."
+    },
+    {
+     "id": "mpy-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei Katheten von 3 cm und 4 cm ist die Hypotenuse *7* cm lang.",
+     "loesung": "5",
+     "erklaerung": "Nicht addieren: c = √(9 + 16) = 5."
+    },
+    {
+     "id": "mpy-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 20 cm und 21 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 29,
+     "erklaerung": "c² = 20² + 21² = 841, c = 29 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    },
+    {
+     "id": "mpy-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Katheten eines rechtwinkligen Dreiecks sind 12 cm und 16 cm lang. Wie lang ist die Hypotenuse?",
+     "einheit": "cm",
+     "loesung": 20,
+     "erklaerung": "c² = 12² + 16² = 400, c = 20 cm.",
+     "tags": [
+      "hypotenuse"
+     ]
+    }
+   ],
+   "leitidee": "Raum und Form"
+  },
+  {
+   "id": "msa-aehnlichkeit",
+   "titel": "Ähnlichkeit, Strahlensätze, Maßstab",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "msa-pythagoras"
+   ],
+   "aufgaben": [
+    {
+     "id": "mae-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Parallelen schneiden zwei Strahlen mit gemeinsamem Scheitel S. Es gilt SA = 3 cm, SB = 5 cm und SC = 6 cm. Wie lang ist SD? (A und B liegen auf dem einen Strahl, C und D auf dem anderen, AC ist parallel zu BD)",
+     "toleranz": 0.01,
+     "einheit": "cm",
+     "loesung": 10,
+     "erklaerung": "1. Strahlensatz: SA : SB = SC : SD, also SD = 6 · 5 : 3 = 10 cm.",
+     "tags": [
+      "strahlensatz"
+     ]
+    },
+    {
+     "id": "mae-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Parallelen schneiden zwei Strahlen mit gemeinsamem Scheitel S. Es gilt SA = 4 cm, SB = 10 cm und SC = 7 cm. Wie lang ist SD? (A und B liegen auf dem einen Strahl, C und D auf dem anderen, AC ist parallel zu BD)",
+     "toleranz": 0.01,
+     "einheit": "cm",
+     "loesung": 17.5,
+     "erklaerung": "1. Strahlensatz: SA : SB = SC : SD, also SD = 7 · 10 : 4 = 17,5 cm.",
+     "tags": [
+      "strahlensatz"
+     ]
+    },
+    {
+     "id": "mae-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Parallelen schneiden zwei Strahlen mit gemeinsamem Scheitel S. Es gilt SA = 2 cm, SB = 6 cm und SC = 5 cm. Wie lang ist SD? (A und B liegen auf dem einen Strahl, C und D auf dem anderen, AC ist parallel zu BD)",
+     "toleranz": 0.01,
+     "einheit": "cm",
+     "loesung": 15,
+     "erklaerung": "1. Strahlensatz: SA : SB = SC : SD, also SD = 5 · 6 : 2 = 15 cm.",
+     "tags": [
+      "strahlensatz"
+     ]
+    },
+    {
+     "id": "mae-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Auf einer Karte im Maßstab 1 : 25.000 sind zwei Orte 4 cm voneinander entfernt. Wie weit ist das in Wirklichkeit (in km)?",
+     "toleranz": 0.001,
+     "einheit": "km",
+     "loesung": 1,
+     "erklaerung": "4 cm · 25.000 = 100.000 cm = 1 km.",
+     "tags": [
+      "massstab"
+     ]
+    },
+    {
+     "id": "mae-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Auf einer Karte im Maßstab 1 : 50.000 sind zwei Orte 3,5 cm voneinander entfernt. Wie weit ist das in Wirklichkeit (in km)?",
+     "toleranz": 0.001,
+     "einheit": "km",
+     "loesung": 1.75,
+     "erklaerung": "3,5 cm · 50.000 = 175.000 cm = 1,75 km.",
+     "tags": [
+      "massstab"
+     ]
+    },
+    {
+     "id": "mae-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Auf einer Karte im Maßstab 1 : 100.000 sind zwei Orte 7 cm voneinander entfernt. Wie weit ist das in Wirklichkeit (in km)?",
+     "toleranz": 0.001,
+     "einheit": "km",
+     "loesung": 7,
+     "erklaerung": "7 cm · 100.000 = 700.000 cm = 7 km.",
+     "tags": [
+      "massstab"
+     ]
+    },
+    {
+     "id": "mae-007",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Figur wird mit dem Faktor k = 2 vergrößert bzw. verkleinert. Mit welchem Faktor ändert sich der Flächeninhalt?",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "Flächen ändern sich mit k² = 4."
+    },
+    {
+     "id": "mae-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Figur wird mit dem Faktor k = 3 vergrößert bzw. verkleinert. Mit welchem Faktor ändert sich der Flächeninhalt?",
+     "toleranz": 0.001,
+     "loesung": 9,
+     "erklaerung": "Flächen ändern sich mit k² = 9."
+    },
+    {
+     "id": "mae-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Figur wird mit dem Faktor k = 0,5 vergrößert bzw. verkleinert. Mit welchem Faktor ändert sich der Flächeninhalt?",
+     "toleranz": 0.001,
+     "loesung": 0.25,
+     "erklaerung": "Flächen ändern sich mit k² = 0,25."
+    },
+    {
+     "id": "mae-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Modellauto ist im Maßstab 1 : 18 gebaut und 25 cm lang. Wie lang ist das echte Auto in Metern?",
+     "toleranz": 0.001,
+     "einheit": "m",
+     "loesung": 4.5,
+     "erklaerung": "25 cm · 18 = 450 cm = 4,5 m."
+    },
+    {
+     "id": "mae-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein 1,8 m großer Mensch wirft einen 2,4 m langen Schatten. Ein Baum wirft zur gleichen Zeit einen 16 m langen Schatten. Wie hoch ist der Baum?",
+     "einheit": "m",
+     "loesung": 12,
+     "erklaerung": "Strahlensatz: h : 16 = 1,8 : 2,4, also h = 16 · 0,75 = 12 m."
+    },
+    {
+     "id": "mae-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wann sind zwei Figuren ähnlich?",
+     "optionen": [
+      "wenn sie gleiche Winkel und Seitenlängen im gleichen Verhältnis haben",
+      "wenn sie gleich groß sind",
+      "wenn sie dieselbe Farbe haben",
+      "wenn sie denselben Umfang haben"
+     ],
+     "loesung": "wenn sie gleiche Winkel und Seitenlängen im gleichen Verhältnis haben",
+     "erklaerung": "Ähnliche Figuren entstehen durch Vergrößern oder Verkleinern."
+    },
+    {
+     "id": "mae-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie ändert sich das Volumen eines Körpers bei Streckung mit k = 2?",
+     "optionen": [
+      "Es wird 8-mal so groß.",
+      "Es wird doppelt so groß.",
+      "Es wird 4-mal so groß.",
+      "Es bleibt gleich."
+     ],
+     "loesung": "Es wird 8-mal so groß.",
+     "erklaerung": "Volumen ändert sich mit k³."
+    },
+    {
+     "id": "mae-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Alle Quadrate sind zueinander ähnlich.",
+     "optionen": [
+      "Alle Winkel sind 90°, alle Seiten stehen im Verhältnis 1 : 1.",
+      "Weil sie gleich groß sind.",
+      "Quadrate sind nie ähnlich."
+     ],
+     "begruendung": "Alle Winkel sind 90°, alle Seiten stehen im Verhältnis 1 : 1.",
+     "loesung": true,
+     "erklaerung": "Dasselbe gilt für alle Kreise und alle gleichseitigen Dreiecke."
+    },
+    {
+     "id": "mae-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Rechteck mit 4 cm × 6 cm wird so vergrößert, dass die kurze Seite 10 cm lang ist. Wie lang ist die lange Seite?",
+     "einheit": "cm",
+     "loesung": 15,
+     "erklaerung": "Faktor k = 10 : 4 = 2,5, also 6 · 2,5 = 15 cm."
+    },
+    {
+     "id": "mae-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet ein Maßstab von 1 : 100?",
+     "optionen": [
+      "1 cm auf dem Plan entspricht 100 cm (1 m) in Wirklichkeit.",
+      "1 m entspricht 100 km.",
+      "100 cm entsprechen 1 mm.",
+      "Der Plan ist 100-mal größer."
+     ],
+     "loesung": "1 cm auf dem Plan entspricht 100 cm (1 m) in Wirklichkeit.",
+     "erklaerung": "Bei 5 : 1 dagegen ist die Abbildung vergrößert."
+    },
+    {
+     "id": "mae-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Wird eine Figur mit k = 3 vergrößert, verdreifacht sich ihr *Flächeninhalt*.",
+     "loesung": "Umfang",
+     "erklaerung": "Strecken und Umfang verdreifachen sich, der Flächeninhalt wird 9-mal so groß."
+    },
+    {
+     "id": "mae-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Auf einer Karte im Maßstab 1 : 10.000 sind zwei Orte 12 cm voneinander entfernt. Wie weit ist das in Wirklichkeit (in km)?",
+     "toleranz": 0.001,
+     "einheit": "km",
+     "loesung": 1.2,
+     "erklaerung": "12 cm · 10.000 = 120.000 cm = 1,2 km.",
+     "tags": [
+      "massstab"
+     ]
+    },
+    {
+     "id": "mae-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Auf einer Karte im Maßstab 1 : 200.000 sind zwei Orte 2,5 cm voneinander entfernt. Wie weit ist das in Wirklichkeit (in km)?",
+     "toleranz": 0.001,
+     "einheit": "km",
+     "loesung": 5,
+     "erklaerung": "2,5 cm · 200.000 = 500.000 cm = 5 km.",
+     "tags": [
+      "massstab"
+     ]
+    },
+    {
+     "id": "mae-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel wird mit k = 3 vergrößert. Mit welchem Faktor ändert sich das Volumen?",
+     "loesung": 27,
+     "erklaerung": "Volumen ändert sich mit k³ = 27."
+    }
+   ],
+   "leitidee": "Raum und Form"
+  },
+  {
+   "id": "msa-gleichungen",
+   "titel": "Lineare Gleichungen",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "msa-terme"
+   ],
+   "aufgaben": [
+    {
+     "id": "mgl-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 3x + 5 = x + 11.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "2x = 6, also x = 3.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 5x − 2 = 2x + 7.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "3x = 9, also x = 3.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 4x + 7 = −x − 8.",
+     "toleranz": 0.001,
+     "loesung": -3,
+     "erklaerung": "5x = −15, also x = −3.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 2x + 9 = 5x.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "−3x = −9, also x = 3.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 7x − 3 = 3x + 13.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "4x = 16, also x = 4.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 6x + 1 = 2x − 11.",
+     "toleranz": 0.001,
+     "loesung": -3,
+     "erklaerung": "4x = −12, also x = −3.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse: 3(x + 4) = 18",
+     "loesung": 2,
+     "erklaerung": "Klammer auflösen oder durch 3 teilen: x + 4 = 6, also x = 2."
+    },
+    {
+     "id": "mgl-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse: 2(x − 5) = −6",
+     "loesung": 2,
+     "erklaerung": "Klammer auflösen oder durch 2 teilen: x − 5 = -3, also x = 2."
+    },
+    {
+     "id": "mgl-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse: 5(x + 3) = 25",
+     "loesung": 2,
+     "erklaerung": "Klammer auflösen oder durch 5 teilen: x + 3 = 5, also x = 2."
+    },
+    {
+     "id": "mgl-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Das Dreifache einer Zahl vermindert um 7 ergibt 20. Wie heißt die Zahl?",
+     "loesung": 9,
+     "erklaerung": "3x − 7 = 20, 3x = 27, x = 9."
+    },
+    {
+     "id": "mgl-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Handytarif kostet 5 € Grundgebühr plus 0,10 € pro Minute. Die Rechnung beträgt 17 €. Wie viele Minuten wurde telefoniert?",
+     "einheit": "min",
+     "loesung": 120,
+     "erklaerung": "5 + 0,1x = 17, 0,1x = 12, x = 120."
+    },
+    {
+     "id": "mgl-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Anna ist 4 Jahre älter als Ben. Zusammen sind sie 30. Wie alt ist Ben?",
+     "loesung": 13,
+     "erklaerung": "x + (x + 4) = 30, 2x = 26, x = 13."
+    },
+    {
+     "id": "mgl-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Umformung ist bei 4x = 20 richtig?",
+     "optionen": [
+      "beide Seiten durch 4 teilen",
+      "auf beiden Seiten 4 abziehen",
+      "nur die linke Seite durch 4 teilen",
+      "beide Seiten mit 4 multiplizieren"
+     ],
+     "loesung": "beide Seiten durch 4 teilen",
+     "erklaerung": "Äquivalenzumformung: auf beiden Seiten dasselbe tun."
+    },
+    {
+     "id": "mgl-014",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Lösung hat 2x + 3 = 2x + 5?",
+     "optionen": [
+      "keine Lösung",
+      "x = 1",
+      "x = 0",
+      "unendlich viele"
+     ],
+     "loesung": "keine Lösung",
+     "erklaerung": "Nach Subtraktion von 2x bleibt 3 = 5: ein Widerspruch."
+    },
+    {
+     "id": "mgl-015",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Lösung hat 3(x + 2) = 3x + 6?",
+     "optionen": [
+      "unendlich viele (jede Zahl)",
+      "keine Lösung",
+      "x = 2",
+      "x = 0"
+     ],
+     "loesung": "unendlich viele (jede Zahl)",
+     "erklaerung": "Beide Seiten sind gleich: 3x + 6 = 3x + 6."
+    },
+    {
+     "id": "mgl-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "5x − 3 = 12, also 5x = *9*, x = 3.",
+     "loesung": "15",
+     "erklaerung": "Auf beiden Seiten +3 rechnen: 5x = 15, also x = 3."
+    },
+    {
+     "id": "mgl-017",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 9x − 4 = 4x + 16.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "5x = 20, also x = 4.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 3x + 12 = 7x.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "−4x = −12, also x = 3.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-019",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung 8x + 5 = 2x − 7.",
+     "toleranz": 0.001,
+     "loesung": -2,
+     "erklaerung": "6x = −12, also x = −2.",
+     "tags": [
+      "gleichung"
+     ]
+    },
+    {
+     "id": "mgl-020",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Löse die Gleichung −2x + 6 = 3x − 14.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "−5x = −20, also x = 4.",
+     "tags": [
+      "gleichung"
+     ]
+    }
+   ],
+   "leitidee": "Funktionaler Zusammenhang"
+  },
+  {
+   "id": "msa-lgs",
+   "titel": "Lineare Gleichungssysteme",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "msa-gleichungen"
+   ],
+   "aufgaben": [
+    {
+     "id": "mlg-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: x + y = 10 und x − y = 4. Wie groß ist x?",
+     "loesung": 7,
+     "erklaerung": "Einsetzungs− oder Additionsverfahren: x = 7, y = 3. Probe in beiden Gleichungen.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: x + y = 10 und x − y = 4. Wie groß ist y?",
+     "loesung": 3,
+     "erklaerung": "x = 7, y = 3.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: 2x + y = 7 und x + 3y = 1. Wie groß ist x?",
+     "loesung": 4,
+     "erklaerung": "Einsetzungs− oder Additionsverfahren: x = 4, y = −1. Probe in beiden Gleichungen.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: 2x + y = 7 und x + 3y = 1. Wie groß ist y?",
+     "loesung": -1,
+     "erklaerung": "x = 4, y = −1.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: 3x + 2y = 16 und x − y = −3. Wie groß ist x?",
+     "loesung": 2,
+     "erklaerung": "Einsetzungs− oder Additionsverfahren: x = 2, y = 5. Probe in beiden Gleichungen.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: 3x + 2y = 16 und x − y = −3. Wie groß ist y?",
+     "loesung": 5,
+     "erklaerung": "x = 2, y = 5.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: x + 2y = 10 und 3x + y = 0. Wie groß ist x?",
+     "loesung": -2,
+     "erklaerung": "Einsetzungs− oder Additionsverfahren: x = −2, y = 6. Probe in beiden Gleichungen.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: x + 2y = 10 und 3x + y = 0. Wie groß ist y?",
+     "loesung": 6,
+     "erklaerung": "x = −2, y = 6.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: 4x − y = 2 und 2x + 3y = 8. Wie groß ist x?",
+     "loesung": 1,
+     "erklaerung": "Einsetzungs− oder Additionsverfahren: x = 1, y = 2. Probe in beiden Gleichungen.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse das Gleichungssystem: 4x − y = 2 und 2x + 3y = 8. Wie groß ist y?",
+     "loesung": 2,
+     "erklaerung": "x = 1, y = 2.",
+     "tags": [
+      "lgs"
+     ]
+    },
+    {
+     "id": "mlg-011",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Im Kino kosten 2 Erwachsene und 3 Kinder 38 €, 1 Erwachsener und 2 Kinder 22 €. Was kostet eine Kinderkarte?",
+     "einheit": "€",
+     "loesung": 6,
+     "erklaerung": "2E + 3K = 38 und E + 2K = 22. Zweite Gleichung mal 2 abziehen: −K = −6, also K = 6 € (E = 10 €)."
+    },
+    {
+     "id": "mlg-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "In einem Stall sind Hühner und Kaninchen, zusammen 20 Köpfe und 56 Beine. Wie viele Kaninchen sind es?",
+     "loesung": 8,
+     "erklaerung": "h + k = 20, 2h + 4k = 56. Daraus 2k = 16, k = 8."
+    },
+    {
+     "id": "mlg-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet es grafisch, wenn ein lineares Gleichungssystem keine Lösung hat?",
+     "optionen": [
+      "Die beiden Geraden sind parallel.",
+      "Die Geraden schneiden sich.",
+      "Die Geraden sind identisch.",
+      "Die Geraden stehen senkrecht."
+     ],
+     "loesung": "Die beiden Geraden sind parallel.",
+     "erklaerung": "Parallele Geraden haben keinen Schnittpunkt."
+    },
+    {
+     "id": "mlg-014",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Verfahren ist bei y = 2x + 1 und 3x + y = 11 am bequemsten?",
+     "optionen": [
+      "Einsetzungsverfahren",
+      "Additionsverfahren mit Brüchen",
+      "Raten",
+      "Zeichnen auf 1 mm genau"
+     ],
+     "loesung": "Einsetzungsverfahren",
+     "erklaerung": "y ist schon aufgelöst: einsetzen ergibt 3x + 2x + 1 = 11, x = 2."
+    },
+    {
+     "id": "mlg-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse: y = 2x + 1 und 3x + y = 11. Wie groß ist x?",
+     "loesung": 2,
+     "erklaerung": "3x + 2x + 1 = 11, 5x = 10, x = 2 (y = 5)."
+    },
+    {
+     "id": "mlg-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Lösung eines linearen Gleichungssystems mit zwei Variablen grafisch?",
+     "optionen": [
+      "der Schnittpunkt der beiden Geraden",
+      "der y-Achsenabschnitt",
+      "die Steigung",
+      "der Ursprung"
+     ],
+     "loesung": "der Schnittpunkt der beiden Geraden",
+     "erklaerung": "Ein Zahlenpaar (x | y), das beide Gleichungen erfüllt."
+    },
+    {
+     "id": "mlg-017",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein lineares Gleichungssystem mit zwei Variablen hat immer genau eine Lösung.",
+     "optionen": [
+      "Es kann auch keine oder unendlich viele Lösungen haben.",
+      "Es hat immer zwei Lösungen.",
+      "Es hat nie eine Lösung."
+     ],
+     "begruendung": "Es kann auch keine oder unendlich viele Lösungen haben.",
+     "loesung": false,
+     "erklaerung": "Parallele oder identische Geraden sind die Sonderfälle."
+    },
+    {
+     "id": "mlg-018",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse: x + y = 12 und y = 2x. Wie groß ist x?",
+     "loesung": 4,
+     "erklaerung": "Einsetzen: x + 2x = 12, 3x = 12, x = 4 (y = 8)."
+    },
+    {
+     "id": "mlg-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Zahlen haben die Summe 50 und die Differenz 14. Wie heißt die größere Zahl?",
+     "loesung": 32,
+     "erklaerung": "x + y = 50, x − y = 14. Addieren: 2x = 64, x = 32 (y = 18)."
+    },
+    {
+     "id": "mlg-020",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Was bedeutet es, wenn beim Lösen eines LGS die Gleichung 0 = 0 entsteht?",
+     "optionen": [
+      "Es gibt unendlich viele Lösungen (die Geraden sind identisch).",
+      "Es gibt keine Lösung.",
+      "x = 0 und y = 0.",
+      "Man hat sich verrechnet."
+     ],
+     "loesung": "Es gibt unendlich viele Lösungen (die Geraden sind identisch).",
+     "erklaerung": "Beide Gleichungen beschreiben dieselbe Gerade."
+    }
+   ],
+   "leitidee": "Funktionaler Zusammenhang"
+  },
+  {
+   "id": "msa-linear",
+   "titel": "Lineare Funktionen",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "msa-gleichungen",
+    "ma-linear"
+   ],
+   "aufgaben": [
+    {
+     "id": "mli-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(1 | 3) und Q(3 | 7). Wie groß ist die Steigung m?",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "m = (y₂ − y₁) : (x₂ − x₁) = (7 − 3) : (3 − 1) = 2.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "mli-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(1 | 3) und Q(3 | 7). Wie groß ist der y-Achsenabschnitt b?",
+     "toleranz": 0.001,
+     "loesung": 1,
+     "erklaerung": "m = 2, b = y₁ − m · x₁ = 1.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "mli-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(0 | 5) und Q(4 | −3). Wie groß ist die Steigung m?",
+     "toleranz": 0.001,
+     "loesung": -2,
+     "erklaerung": "m = (y₂ − y₁) : (x₂ − x₁) = (−3 − 5) : (4 − 0) = −2.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "mli-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(0 | 5) und Q(4 | −3). Wie groß ist der y-Achsenabschnitt b?",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "m = −2, b = y₁ − m · x₁ = 5.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "mli-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(−2 | 1) und Q(2 | 9). Wie groß ist die Steigung m?",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "m = (y₂ − y₁) : (x₂ − x₁) = (9 − 1) : (2 − −2) = 2.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "mli-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(−2 | 1) und Q(2 | 9). Wie groß ist der y-Achsenabschnitt b?",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "m = 2, b = y₁ − m · x₁ = 5.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "mli-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(2 | 2) und Q(6 | 4). Wie groß ist die Steigung m?",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "m = (y₂ − y₁) : (x₂ − x₁) = (4 − 2) : (6 − 2) = 1/2.",
+     "tags": [
+      "steigung"
+     ]
+    },
+    {
+     "id": "mli-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Gerade geht durch P(2 | 2) und Q(6 | 4). Wie groß ist der y-Achsenabschnitt b?",
+     "toleranz": 0.001,
+     "loesung": 1,
+     "erklaerung": "m = 1/2, b = y₁ − m · x₁ = 1.",
+     "tags": [
+      "achsenabschnitt"
+     ]
+    },
+    {
+     "id": "mli-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wo schneidet f(x) = 2x − 6 die x-Achse?",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "2x − 6 = 0, also x = 3.",
+     "tags": [
+      "nullstelle"
+     ]
+    },
+    {
+     "id": "mli-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne f(4) für f(x) = 2x − 6.",
+     "toleranz": 0.001,
+     "loesung": 2,
+     "erklaerung": "f(4) = 2 · 4 − 6 = 2."
+    },
+    {
+     "id": "mli-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wo schneidet f(x) = −3x + 9 die x-Achse?",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "−3x + 9 = 0, also x = 3.",
+     "tags": [
+      "nullstelle"
+     ]
+    },
+    {
+     "id": "mli-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne f(4) für f(x) = −3x + 9.",
+     "toleranz": 0.001,
+     "loesung": -3,
+     "erklaerung": "f(4) = −3 · 4 + 9 = −3."
+    },
+    {
+     "id": "mli-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wo schneidet f(x) = (1/2)x − 2 die x-Achse?",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "(1/2)x − 2 = 0, also x = 4.",
+     "tags": [
+      "nullstelle"
+     ]
+    },
+    {
+     "id": "mli-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne f(4) für f(x) = (1/2)x − 2.",
+     "toleranz": 0.001,
+     "loesung": 0,
+     "erklaerung": "f(4) = 0,5 · 4 − 2 = 0."
+    },
+    {
+     "id": "mli-015",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was gibt die Zahl m in f(x) = mx + b an?",
+     "optionen": [
+      "die Steigung der Geraden",
+      "den Schnittpunkt mit der y-Achse",
+      "die Nullstelle",
+      "den größten Funktionswert"
+     ],
+     "loesung": "die Steigung der Geraden",
+     "erklaerung": "m > 0: steigend, m < 0: fallend."
+    },
+    {
+     "id": "mli-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Taxi kostet 3,50 € Grundpreis und 2 € pro km. Welche Funktion beschreibt den Preis p für x km?",
+     "optionen": [
+      "p(x) = 2x + 3,5",
+      "p(x) = 3,5x + 2",
+      "p(x) = 5,5x",
+      "p(x) = 2x − 3,5"
+     ],
+     "loesung": "p(x) = 2x + 3,5",
+     "erklaerung": "Grundpreis = y-Achsenabschnitt, Preis pro km = Steigung."
+    },
+    {
+     "id": "mli-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Gerade ist parallel zu y = 3x + 1?",
+     "optionen": [
+      "y = 3x − 4",
+      "y = −3x + 1",
+      "y = x/3 + 1",
+      "y = 1"
+     ],
+     "loesung": "y = 3x − 4",
+     "erklaerung": "Parallele Geraden haben dieselbe Steigung."
+    },
+    {
+     "id": "mli-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Kerze ist 20 cm hoch und brennt pro Stunde 2,5 cm ab. Nach wie vielen Stunden ist sie abgebrannt?",
+     "einheit": "h",
+     "loesung": 8,
+     "erklaerung": "h(t) = 20 − 2,5t = 0, also t = 8."
+    },
+    {
+     "id": "mli-019",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Gerade y = −2x + 5 *steigt*.",
+     "loesung": "fällt",
+     "erklaerung": "Bei negativer Steigung fällt die Gerade."
+    },
+    {
+     "id": "mli-020",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei proportionalen Zuordnungen geht der Graph durch den Ursprung.",
+     "optionen": [
+      "Sie haben die Form y = m · x ohne Achsenabschnitt.",
+      "Alle Geraden gehen durch den Ursprung.",
+      "Proportional heißt: Graph ist eine Parabel."
+     ],
+     "begruendung": "Sie haben die Form y = m · x ohne Achsenabschnitt.",
+     "loesung": true,
+     "erklaerung": "0 Stück kosten 0 €."
+    }
+   ],
+   "leitidee": "Funktionaler Zusammenhang"
+  },
+  {
+   "id": "msa-quadratisch",
+   "titel": "Quadratische Funktionen und Gleichungen",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "msa-linear",
+    "ma-quadratisch"
+   ],
+   "aufgaben": [
+    {
+     "id": "mqu-001",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt der Scheitelpunkt von f(x) = (x − 2)² − 3?",
+     "optionen": [
+      "S(2 | −3)",
+      "S(−2 | −3)",
+      "S(2 | 3)",
+      "S(−3 | 2)"
+     ],
+     "loesung": "S(2 | −3)",
+     "erklaerung": "Scheitelpunktform a(x − d)² + e: S(d | e) = (2 | −3).",
+     "tags": [
+      "scheitel"
+     ]
+    },
+    {
+     "id": "mqu-002",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt der Scheitelpunkt von f(x) = −(x + 1)² + 4?",
+     "optionen": [
+      "S(−1 | 4)",
+      "S(1 | 4)",
+      "S(−1 | −4)",
+      "S(4 | −1)"
+     ],
+     "loesung": "S(−1 | 4)",
+     "erklaerung": "Scheitelpunktform a(x − d)² + e: S(d | e) = (−1 | 4).",
+     "tags": [
+      "scheitel"
+     ]
+    },
+    {
+     "id": "mqu-003",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt der Scheitelpunkt von f(x) = 2(x − 3)² + 1?",
+     "optionen": [
+      "S(3 | 1)",
+      "S(−3 | 1)",
+      "S(3 | −1)",
+      "S(1 | 3)"
+     ],
+     "loesung": "S(3 | 1)",
+     "erklaerung": "Scheitelpunktform a(x − d)² + e: S(d | e) = (3 | 1).",
+     "tags": [
+      "scheitel"
+     ]
+    },
+    {
+     "id": "mqu-004",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wo liegt der Scheitelpunkt von f(x) = 0,5(x + 4)² − 2?",
+     "optionen": [
+      "S(−4 | −2)",
+      "S(4 | −2)",
+      "S(−4 | 2)",
+      "S(−2 | −4)"
+     ],
+     "loesung": "S(−4 | −2)",
+     "erklaerung": "Scheitelpunktform a(x − d)² + e: S(d | e) = (−4 | −2).",
+     "tags": [
+      "scheitel"
+     ]
+    },
+    {
+     "id": "mqu-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − 2x − 8 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "pq-Formel: x = 1 ± √(1 + 8) = 1 ± 3. Lösungen −2 und 4.",
+     "tags": [
+      "pq-formel"
+     ]
+    },
+    {
+     "id": "mqu-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − 6x + 5 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "pq-Formel: x = 3 ± √(9 − 5) = 3 ± 2. Lösungen 1 und 5.",
+     "tags": [
+      "pq-formel"
+     ]
+    },
+    {
+     "id": "mqu-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² + 2x − 15 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 3,
+     "erklaerung": "pq-Formel: x = −1 ± √(1 + 15) = −1 ± 4. Lösungen −5 und 3.",
+     "tags": [
+      "pq-formel"
+     ]
+    },
+    {
+     "id": "mqu-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − 1x − 12 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": 4,
+     "erklaerung": "pq-Formel: x = 0,5 ± √(0,25 + 12) = 0,5 ± 3,5. Lösungen −3 und 4.",
+     "tags": [
+      "pq-formel"
+     ]
+    },
+    {
+     "id": "mqu-009",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² + 4x + 3 = 0. Gib die größere Lösung an.",
+     "toleranz": 0.001,
+     "loesung": -1,
+     "erklaerung": "pq-Formel: x = −2 ± √(4 − 3) = −2 ± 1. Lösungen −3 und −1.",
+     "tags": [
+      "pq-formel"
+     ]
+    },
+    {
+     "id": "mqu-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Nullstellen hat f(x) = x² − 16?",
+     "loesung": 2,
+     "erklaerung": "Diskriminante b² − 4ac = 64: zwei Nullstellen."
+    },
+    {
+     "id": "mqu-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Nullstellen hat f(x) = x² − 4x + 4?",
+     "loesung": 1,
+     "erklaerung": "Diskriminante b² − 4ac = 0: eine (doppelte) Nullstelle."
+    },
+    {
+     "id": "mqu-012",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Nullstellen hat f(x) = x² + 2x + 5?",
+     "loesung": 0,
+     "erklaerung": "Diskriminante b² − 4ac = -16: keine Nullstelle."
+    },
+    {
+     "id": "mqu-013",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie ist die Parabel f(x) = −2x² + 3 geöffnet?",
+     "optionen": [
+      "nach unten und gestreckt",
+      "nach oben und gestaucht",
+      "nach unten und gestaucht",
+      "nach oben und gestreckt"
+     ],
+     "loesung": "nach unten und gestreckt",
+     "erklaerung": "a = −2: negativ → nach unten, |a| > 1 → gestreckt."
+    },
+    {
+     "id": "mqu-014",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Ball fliegt auf der Bahn h(x) = −0,1x² + 2x + 1,5 (x und h in m). Wie hoch fliegt er höchstens?",
+     "einheit": "m",
+     "loesung": 11.5,
+     "erklaerung": "Scheitel bei x = −2 : (2 · (−0,1)) = 10, h(10) = −10 + 20 + 1,5 = 11,5 m."
+    },
+    {
+     "id": "mqu-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Gleichung hat die Lösungen x = 2 und x = −5?",
+     "optionen": [
+      "(x − 2)(x + 5) = 0",
+      "(x + 2)(x − 5) = 0",
+      "(x − 2)(x − 5) = 0",
+      "x² + 10 = 0"
+     ],
+     "loesung": "(x − 2)(x + 5) = 0",
+     "erklaerung": "Ein Produkt ist 0, wenn ein Faktor 0 ist."
+    },
+    {
+     "id": "mqu-016",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² = 49. Gib die positive Lösung an.",
+     "loesung": 7,
+     "erklaerung": "x = ±7."
+    },
+    {
+     "id": "mqu-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Löse x² − 5x = 0. Gib die von 0 verschiedene Lösung an.",
+     "loesung": 5,
+     "erklaerung": "Ausklammern: x(x − 5) = 0, also x = 0 oder x = 5."
+    },
+    {
+     "id": "mqu-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Die Parabel f(x) = (x + 3)² − 1 hat den Scheitelpunkt S(*3* | −1).",
+     "loesung": "−3",
+     "erklaerung": "In der Form (x − d)² ist d = −3, weil x + 3 = x − (−3)."
+    },
+    {
+     "id": "mqu-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne f(3) für f(x) = x² − 4x + 1.",
+     "loesung": -2,
+     "erklaerung": "9 − 12 + 1 = −2."
+    },
+    {
+     "id": "mqu-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie entsteht der Graph von f(x) = x² + 3 aus der Normalparabel?",
+     "optionen": [
+      "Verschiebung um 3 nach oben",
+      "Verschiebung um 3 nach rechts",
+      "Streckung mit Faktor 3",
+      "Spiegelung an der x-Achse"
+     ],
+     "loesung": "Verschiebung um 3 nach oben",
+     "erklaerung": "Ein Summand außerhalb der Klammer verschiebt nach oben oder unten."
+    }
+   ],
+   "leitidee": "Funktionaler Zusammenhang"
+  },
+  {
+   "id": "msa-exponential",
+   "titel": "Exponentielles Wachstum",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "msa-prozent",
+    "ma-exponentiell"
+   ],
+   "aufgaben": [
+    {
+     "id": "mex-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f(t) = 200 · 2ᵗ. Berechne f(4).",
+     "toleranz": 0.01,
+     "loesung": 3200,
+     "erklaerung": "200 · 2^4 = 3.200."
+    },
+    {
+     "id": "mex-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "f(t) = 1.000 · 1,05ᵗ. Berechne f(3).",
+     "toleranz": 0.01,
+     "loesung": 1157.63,
+     "erklaerung": "1.000 · 1,05^3 = 1157,63."
+    },
+    {
+     "id": "mex-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "f(t) = 5.000 · 0,8ᵗ. Berechne f(2).",
+     "toleranz": 0.01,
+     "loesung": 3200,
+     "erklaerung": "5.000 · 0,8^2 = 3.200."
+    },
+    {
+     "id": "mex-004",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f(t) = 64 · 0,5ᵗ. Berechne f(3).",
+     "toleranz": 0.01,
+     "loesung": 8,
+     "erklaerung": "64 · 0,5^3 = 8."
+    },
+    {
+     "id": "mex-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bestand wächst pro Jahr um 4 %. Wie groß ist der Wachstumsfaktor?",
+     "toleranz": 0.0001,
+     "loesung": 1.04,
+     "erklaerung": "1 + 4/100 = 1,04."
+    },
+    {
+     "id": "mex-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bestand wächst pro Jahr um 7 %. Wie groß ist der Wachstumsfaktor?",
+     "toleranz": 0.0001,
+     "loesung": 1.07,
+     "erklaerung": "1 + 7/100 = 1,07."
+    },
+    {
+     "id": "mex-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bestand wächst pro Jahr um 20 %. Wie groß ist der Wachstumsfaktor?",
+     "toleranz": 0.0001,
+     "loesung": 1.2,
+     "erklaerung": "1 + 20/100 = 1,2."
+    },
+    {
+     "id": "mex-008",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bestand nimmt pro Jahr um 10 % ab. Wie groß ist der Abnahmefaktor?",
+     "toleranz": 0.0001,
+     "loesung": 0.9,
+     "erklaerung": "1 − 10/100 = 0,9."
+    },
+    {
+     "id": "mex-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bestand nimmt pro Jahr um 25 % ab. Wie groß ist der Abnahmefaktor?",
+     "toleranz": 0.0001,
+     "loesung": 0.75,
+     "erklaerung": "1 − 25/100 = 0,75."
+    },
+    {
+     "id": "mex-010",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Bestand nimmt pro Jahr um 3 % ab. Wie groß ist der Abnahmefaktor?",
+     "toleranz": 0.0001,
+     "loesung": 0.97,
+     "erklaerung": "1 − 3/100 = 0,97."
+    },
+    {
+     "id": "mex-011",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Bakterienkultur verdoppelt sich jede Stunde. Am Anfang sind es 50. Wie viele sind es nach 6 Stunden?",
+     "loesung": 3200,
+     "erklaerung": "50 · 2⁶ = 50 · 64 = 3200."
+    },
+    {
+     "id": "mex-012",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Auto für 30.000 € verliert jedes Jahr 15 % an Wert. Wie viel ist es nach 4 Jahren wert (auf ganze Euro)?",
+     "toleranz": 1,
+     "einheit": "€",
+     "loesung": 15660,
+     "erklaerung": "30.000 · 0,85⁴ ≈ 15.660 €."
+    },
+    {
+     "id": "mex-013",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "Ein Kapital wächst mit 6 % pro Jahr. Nach wie vielen ganzen Jahren hat es sich mindestens verdoppelt?",
+     "einheit": "Jahre",
+     "loesung": 12,
+     "erklaerung": "1,06ⁿ ≥ 2: Probieren oder Logarithmus ergibt n ≈ 11,9, also nach 12 Jahren."
+    },
+    {
+     "id": "mex-014",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Woran erkennst du exponentielles Wachstum in einer Tabelle?",
+     "optionen": [
+      "In gleichen Schritten wird immer mit demselben Faktor multipliziert.",
+      "In gleichen Schritten kommt immer derselbe Wert dazu.",
+      "Die Werte sind immer gerade.",
+      "Die Werte werden kleiner."
+     ],
+     "loesung": "In gleichen Schritten wird immer mit demselben Faktor multipliziert.",
+     "erklaerung": "Gleicher Summand → linear, gleicher Faktor → exponentiell."
+    },
+    {
+     "id": "mex-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Tabelle zeigt exponentielles Wachstum?",
+     "optionen": [
+      "3, 6, 12, 24",
+      "3, 6, 9, 12",
+      "3, 5, 7, 9",
+      "24, 20, 16, 12"
+     ],
+     "loesung": "3, 6, 12, 24",
+     "erklaerung": "Faktor 2 bei jedem Schritt."
+    },
+    {
+     "id": "mex-016",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f(t) = 100 · 1,5ᵗ beschreibt eine Zunahme um 50 % pro Zeitschritt.",
+     "optionen": [
+      "Faktor 1,5 = 100 % + 50 %.",
+      "Es ist eine Abnahme um 50 %.",
+      "Es kommen immer 1,5 dazu."
+     ],
+     "begruendung": "Faktor 1,5 = 100 % + 50 %.",
+     "loesung": true,
+     "erklaerung": "Faktor > 1: Wachstum, Faktor < 1: Abnahme."
+    },
+    {
+     "id": "mex-017",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Medikament wird im Körper so abgebaut, dass sich die Menge alle 4 Stunden halbiert. Von 80 mg sind nach 12 Stunden noch wie viele mg übrig?",
+     "einheit": "mg",
+     "loesung": 10,
+     "erklaerung": "12 h = 3 Halbwertszeiten: 80 → 40 → 20 → 10 mg."
+    },
+    {
+     "id": "mex-018",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einer Abnahme um 20 % pro Jahr ist der Faktor *1,2*.",
+     "loesung": "0,8",
+     "erklaerung": "100 % − 20 % = 80 % = 0,8."
+    },
+    {
+     "id": "mex-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "Eine Stadt hat 80.000 Einwohner und wächst jährlich um 2 %. Wie viele Einwohner hat sie nach 3 Jahren (auf ganze Zahl)?",
+     "toleranz": 1,
+     "loesung": 84897,
+     "erklaerung": "80.000 · 1,02³ ≈ 84.897."
+    },
+    {
+     "id": "mex-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Term beschreibt 500 € nach n Jahren bei 3 % Zinsen (Zinseszins)?",
+     "optionen": [
+      "500 · 1,03ⁿ",
+      "500 + 3n",
+      "500 · 3ⁿ",
+      "500 · 0,03ⁿ"
+     ],
+     "loesung": "500 · 1,03ⁿ",
+     "erklaerung": "Startwert mal Wachstumsfaktor hoch Anzahl der Jahre."
+    }
+   ],
+   "leitidee": "Funktionaler Zusammenhang"
+  },
+  {
+   "id": "msa-wahrscheinlichkeit",
+   "titel": "Wahrscheinlichkeit",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-wahrsch"
+   ],
+   "aufgaben": [
+    {
+     "id": "mwk-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, eine Sechs würfeln? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.16666666666666666,
+     "erklaerung": "Laplace: günstige : mögliche Ergebnisse = 1/6 = 1/6.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-002",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, eine gerade Zahl würfeln? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Laplace: günstige : mögliche Ergebnisse = 3/6 = 1/2.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, eine Zahl größer als 4 würfeln? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.3333333333333333,
+     "erklaerung": "Laplace: günstige : mögliche Ergebnisse = 2/6 = 1/3.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, aus einem Kartenspiel mit 52 Karten (4 Farben) ein Ass ziehen? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.07692307692307693,
+     "erklaerung": "Laplace: günstige : mögliche Ergebnisse = 4/52 = 1/13.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-005",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, aus einem Kartenspiel mit 52 Karten (4 Farben) eine Herzkarte ziehen? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.25,
+     "erklaerung": "Laplace: günstige : mögliche Ergebnisse = 13/52 = 1/4.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-006",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 3 rote, 5 grüne und 2 blaue Kugeln. Wie groß ist P(nicht grün)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Gegenereignis: 1 − 5/10 = 1/2.",
+     "tags": [
+      "gegenereignis"
+     ]
+    },
+    {
+     "id": "mwk-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 4 rote, 4 grüne und 2 blaue Kugeln. Wie groß ist P(nicht grün)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.6,
+     "erklaerung": "Gegenereignis: 1 − 4/10 = 3/5.",
+     "tags": [
+      "gegenereignis"
+     ]
+    },
+    {
+     "id": "mwk-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 1 rote, 7 grüne und 2 blaue Kugeln. Wie groß ist P(nicht grün)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.3,
+     "erklaerung": "Gegenereignis: 1 − 7/10 = 3/10.",
+     "tags": [
+      "gegenereignis"
+     ]
+    },
+    {
+     "id": "mwk-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Münze landete bei 200 Würfen 92-mal auf Kopf. Wie groß ist die relative Häufigkeit von Kopf?",
+     "toleranz": 0.001,
+     "loesung": 0.46,
+     "erklaerung": "92 : 200 = 0,46."
+    },
+    {
+     "id": "mwk-010",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Ereignis ist unmöglich?",
+     "optionen": [
+      "mit einem normalen Würfel eine 7 würfeln",
+      "eine 1 würfeln",
+      "eine Zahl unter 7 würfeln",
+      "eine gerade Zahl würfeln"
+     ],
+     "loesung": "mit einem normalen Würfel eine 7 würfeln",
+     "erklaerung": "Unmöglich: Wahrscheinlichkeit 0. Sicher: Wahrscheinlichkeit 1."
+    },
+    {
+     "id": "mwk-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wahrscheinlichkeit ist nicht möglich?",
+     "optionen": [
+      "1,2",
+      "0",
+      "0,5",
+      "1"
+     ],
+     "loesung": "1,2",
+     "erklaerung": "Wahrscheinlichkeiten liegen zwischen 0 und 1."
+    },
+    {
+     "id": "mwk-012",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Nach fünfmal Kopf ist beim sechsten Münzwurf Zahl wahrscheinlicher.",
+     "optionen": [
+      "Die Münze hat kein Gedächtnis, P bleibt 0,5.",
+      "Zahl ist dann sicher.",
+      "Kopf ist dann unmöglich."
+     ],
+     "begruendung": "Die Münze hat kein Gedächtnis, P bleibt 0,5.",
+     "loesung": false,
+     "erklaerung": "Das ist der sogenannte Spielerfehlschluss."
+    },
+    {
+     "id": "mwk-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was sagt das Gesetz der großen Zahlen?",
+     "optionen": [
+      "Bei vielen Versuchen nähert sich die relative Häufigkeit der Wahrscheinlichkeit.",
+      "Große Zahlen sind wahrscheinlicher.",
+      "Nach vielen Würfen kommt jede Zahl gleich oft.",
+      "Bei wenigen Versuchen ist alles sicher."
+     ],
+     "loesung": "Bei vielen Versuchen nähert sich die relative Häufigkeit der Wahrscheinlichkeit.",
+     "erklaerung": "Nach 10 Würfen kann viel abweichen, nach 10.000 kaum."
+    },
+    {
+     "id": "mwk-014",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Glücksrad hat 8 gleich große Felder, 3 davon sind rot. Wie oft erwartest du bei 400 Drehungen Rot?",
+     "loesung": 150,
+     "erklaerung": "400 · 3/8 = 150."
+    },
+    {
+     "id": "mwk-015",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "P(Gewinn) = 0,15. Wie groß ist P(kein Gewinn)?",
+     "toleranz": 0.001,
+     "loesung": 0.85,
+     "erklaerung": "1 − 0,15 = 0,85."
+    },
+    {
+     "id": "mwk-016",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Die Wahrscheinlichkeit, mit einem Würfel eine Primzahl zu werfen, ist *2/6*.",
+     "loesung": "3/6",
+     "erklaerung": "Primzahlen auf dem Würfel: 2, 3 und 5."
+    },
+    {
+     "id": "mwk-017",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, eine 1 oder eine 2 würfeln? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.3333333333333333,
+     "erklaerung": "Laplace: 2/6 = 1/3.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-018",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, aus einer Lostrommel mit 20 Losen und 5 Gewinnen einen Gewinn ziehen? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.25,
+     "erklaerung": "Laplace: 5/20 = 1/4.",
+     "tags": [
+      "laplace"
+     ]
+    },
+    {
+     "id": "mwk-019",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist ein Laplace-Experiment?",
+     "optionen": [
+      "ein Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind",
+      "ein Experiment mit nur zwei Ergebnissen",
+      "ein Experiment, das immer gleich ausgeht",
+      "ein Experiment im Labor"
+     ],
+     "loesung": "ein Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind",
+     "erklaerung": "Beispiele: fairer Würfel, faire Münze."
+    },
+    {
+     "id": "mwk-020",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bei einer Umfrage gaben 36 von 120 Befragten „ja“ an. Wie groß ist die relative Häufigkeit in Prozent?",
+     "einheit": "%",
+     "loesung": 30,
+     "erklaerung": "36 : 120 = 0,3 = 30 %."
+    }
+   ],
+   "leitidee": "Daten und Zufall"
+  },
+  {
+   "id": "msa-baumdiagramm",
+   "titel": "Mehrstufige Zufallsexperimente",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "msa-wahrscheinlichkeit"
+   ],
+   "aufgaben": [
+    {
+     "id": "mbd-001",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 3 rote und 2 blaue Kugeln. Es wird zweimal mit Zurücklegen gezogen. Wie groß ist P(rot, rot)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.36,
+     "erklaerung": "(3/5) · (3/5) = 9/25.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "mbd-002",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 3 rote und 2 blaue Kugeln. Es wird zweimal ohne Zurücklegen gezogen. Wie groß ist P(rot, rot)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.3,
+     "erklaerung": "(3/5) · (2/4) = 3/10.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "mbd-003",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 4 rote und 1 blaue Kugeln. Es wird zweimal mit Zurücklegen gezogen. Wie groß ist P(rot, rot)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.64,
+     "erklaerung": "(4/5) · (4/5) = 16/25.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "mbd-004",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 4 rote und 1 blaue Kugeln. Es wird zweimal ohne Zurücklegen gezogen. Wie groß ist P(rot, rot)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.6,
+     "erklaerung": "(4/5) · (3/4) = 3/5.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "mbd-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 2 rote und 3 blaue Kugeln. Es wird zweimal mit Zurücklegen gezogen. Wie groß ist P(rot, rot)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.16,
+     "erklaerung": "(2/5) · (2/5) = 4/25.",
+     "tags": [
+      "mit-zuruecklegen"
+     ]
+    },
+    {
+     "id": "mbd-006",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Urne sind 2 rote und 3 blaue Kugeln. Es wird zweimal ohne Zurücklegen gezogen. Wie groß ist P(rot, rot)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.1,
+     "erklaerung": "(2/5) · (1/4) = 1/10.",
+     "tags": [
+      "ohne-zuruecklegen"
+     ]
+    },
+    {
+     "id": "mbd-007",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Münze wird dreimal geworfen. Wie groß ist P(dreimal Zahl)?",
+     "toleranz": 0.001,
+     "loesung": 0.125,
+     "erklaerung": "(1/2)³ = 1/8 = 0,125."
+    },
+    {
+     "id": "mbd-008",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Eine Münze wird zweimal geworfen. Wie groß ist P(genau einmal Kopf)?",
+     "toleranz": 0.001,
+     "loesung": 0.5,
+     "erklaerung": "Zwei Pfade: KZ und ZK, je 1/4. Zusammen 1/2."
+    },
+    {
+     "id": "mbd-009",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel wird zweimal geworfen. Wie groß ist P(zwei Sechsen)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.027777777777777776,
+     "erklaerung": "(1/6) · (1/6) = 1/36."
+    },
+    {
+     "id": "mbd-010",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Würfel wird zweimal geworfen. Wie groß ist P(mindestens eine Sechs)? (Bruch oder Dezimalzahl)",
+     "toleranz": 0.001,
+     "loesung": 0.3055555555555556,
+     "erklaerung": "Gegenereignis „keine Sechs“: 1 − (5/6)² = 1 − 25/36 = 11/36."
+    },
+    {
+     "id": "mbd-011",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie berechnet man die Wahrscheinlichkeit eines Pfades im Baumdiagramm?",
+     "optionen": [
+      "Man multipliziert die Wahrscheinlichkeiten entlang des Pfades.",
+      "Man addiert die Wahrscheinlichkeiten entlang des Pfades.",
+      "Man nimmt die größte Wahrscheinlichkeit.",
+      "Man teilt durch die Anzahl der Pfade."
+     ],
+     "loesung": "Man multipliziert die Wahrscheinlichkeiten entlang des Pfades.",
+     "erklaerung": "Pfadmultiplikationsregel."
+    },
+    {
+     "id": "mbd-012",
+     "typ": "mc",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie berechnet man die Wahrscheinlichkeit eines Ereignisses aus mehreren Pfaden?",
+     "optionen": [
+      "Man addiert die Pfadwahrscheinlichkeiten.",
+      "Man multipliziert alle Pfade.",
+      "Man nimmt den kürzesten Pfad.",
+      "Man zieht sie voneinander ab."
+     ],
+     "loesung": "Man addiert die Pfadwahrscheinlichkeiten.",
+     "erklaerung": "Pfadadditionsregel."
+    },
+    {
+     "id": "mbd-013",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was ändert sich beim Ziehen ohne Zurücklegen?",
+     "optionen": [
+      "Die Wahrscheinlichkeiten auf der zweiten Stufe ändern sich.",
+      "Nichts.",
+      "Die erste Stufe wird unmöglich.",
+      "Alle Wahrscheinlichkeiten werden 0,5."
+     ],
+     "loesung": "Die Wahrscheinlichkeiten auf der zweiten Stufe ändern sich.",
+     "erklaerung": "Es ist eine Kugel weniger in der Urne."
+    },
+    {
+     "id": "mbd-014",
+     "typ": "rf_begruendung",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einem Baumdiagramm ergeben die Wahrscheinlichkeiten aller Pfadenden zusammen 1.",
+     "optionen": [
+      "Eines der Ergebnisse tritt sicher ein.",
+      "Sie ergeben immer 0,5.",
+      "Das gilt nur bei Münzen."
+     ],
+     "begruendung": "Eines der Ergebnisse tritt sicher ein.",
+     "loesung": true,
+     "erklaerung": "Gute Kontrolle für deine Rechnung."
+    },
+    {
+     "id": "mbd-015",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Glücksräder: Rad A zeigt mit P = 0,4 Gewinn, Rad B mit P = 0,5. Wie groß ist P(beide Gewinn)?",
+     "toleranz": 0.001,
+     "loesung": 0.2,
+     "erklaerung": "0,4 · 0,5 = 0,2."
+    },
+    {
+     "id": "mbd-016",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Zwei Glücksräder: Rad A zeigt mit P = 0,4 Gewinn, Rad B mit P = 0,5. Wie groß ist P(mindestens ein Gewinn)?",
+     "toleranz": 0.001,
+     "loesung": 0.7,
+     "erklaerung": "Gegenereignis „kein Gewinn“: 0,6 · 0,5 = 0,3, also 1 − 0,3 = 0,7."
+    },
+    {
+     "id": "mbd-017",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Bei zwei Würfen mit einer Münze ist P(zweimal Kopf) = *1*.",
+     "loesung": "0,25",
+     "erklaerung": "0,5 · 0,5 = 0,25."
+    },
+    {
+     "id": "mbd-018",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Basketballspieler trifft einen Freiwurf mit P = 0,8. Er wirft zweimal. Wie groß ist P(beide daneben)?",
+     "toleranz": 0.001,
+     "loesung": 0.04,
+     "erklaerung": "0,2 · 0,2 = 0,04."
+    },
+    {
+     "id": "mbd-019",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Basketballspieler trifft einen Freiwurf mit P = 0,8. Er wirft zweimal. Wie groß ist P(genau ein Treffer)?",
+     "toleranz": 0.001,
+     "loesung": 0.32,
+     "erklaerung": "2 · 0,8 · 0,2 = 0,32."
+    },
+    {
+     "id": "mbd-020",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie viele Pfade hat das Baumdiagramm zu dreimal Münzwurf?",
+     "optionen": [
+      "8",
+      "6",
+      "3",
+      "9"
+     ],
+     "loesung": "8",
+     "erklaerung": "2 · 2 · 2 = 8."
+    }
+   ],
+   "leitidee": "Daten und Zufall"
+  },
+  {
+   "id": "msa-statistik",
+   "titel": "Statistik und Diagramme",
+   "ebene": "grundlagen",
+   "voraussetzungen": [
+    "ma-statistik"
+   ],
+   "aufgaben": [
+    {
+     "id": "mst-001",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das arithmetische Mittel von 3, 5, 7, 7, 8.",
+     "toleranz": 0.01,
+     "loesung": 6,
+     "erklaerung": "Summe 30 : 5 = 6.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "mst-002",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme den Median von 3, 5, 7, 7, 8.",
+     "toleranz": 0.001,
+     "loesung": 7,
+     "erklaerung": "Geordnet: 3, 5, 7, 7, 8. Median = 7.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "mst-003",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme die Spannweite von 3, 5, 7, 7, 8.",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "8 − 3 = 5.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "mst-004",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das arithmetische Mittel von 12, 15, 9, 20, 14, 8.",
+     "toleranz": 0.01,
+     "loesung": 13,
+     "erklaerung": "Summe 78 : 6 = 13.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "mst-005",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme den Median von 12, 15, 9, 20, 14, 8.",
+     "toleranz": 0.001,
+     "loesung": 13,
+     "erklaerung": "Geordnet: 8, 9, 12, 14, 15, 20. Median = 13.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "mst-006",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme die Spannweite von 12, 15, 9, 20, 14, 8.",
+     "toleranz": 0.001,
+     "loesung": 12,
+     "erklaerung": "20 − 8 = 12.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "mst-007",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das arithmetische Mittel von 2, 2, 3, 5, 9, 9, 9.",
+     "toleranz": 0.01,
+     "loesung": 5.571,
+     "erklaerung": "Summe 39 : 7 = 5,571.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "mst-008",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme den Median von 2, 2, 3, 5, 9, 9, 9.",
+     "toleranz": 0.001,
+     "loesung": 5,
+     "erklaerung": "Geordnet: 2, 2, 3, 5, 9, 9, 9. Median = 5.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "mst-009",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das arithmetische Mittel von 45, 52, 48, 60, 55.",
+     "toleranz": 0.01,
+     "loesung": 52,
+     "erklaerung": "Summe 260 : 5 = 52.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "mst-010",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme den Median von 45, 52, 48, 60, 55.",
+     "toleranz": 0.001,
+     "loesung": 52,
+     "erklaerung": "Geordnet: 45, 48, 52, 55, 60. Median = 52.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "mst-011",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme die Spannweite von 45, 52, 48, 60, 55.",
+     "toleranz": 0.001,
+     "loesung": 15,
+     "erklaerung": "60 − 45 = 15.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "mst-012",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Berechne das arithmetische Mittel von 1,2, 1,8, 1,5, 2,1.",
+     "toleranz": 0.01,
+     "loesung": 1.65,
+     "erklaerung": "Summe 6,6 : 4 = 1,65.",
+     "tags": [
+      "mittelwert"
+     ]
+    },
+    {
+     "id": "mst-013",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme den Median von 1,2, 1,8, 1,5, 2,1.",
+     "toleranz": 0.001,
+     "loesung": 1.65,
+     "erklaerung": "Geordnet: 1,2, 1,5, 1,8, 2,1. Median = 1,65.",
+     "tags": [
+      "median"
+     ]
+    },
+    {
+     "id": "mst-014",
+     "typ": "zahl",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimme die Spannweite von 1,2, 1,8, 1,5, 2,1.",
+     "toleranz": 0.001,
+     "loesung": 0.9,
+     "erklaerung": "2,1 − 1,2 = 0,9.",
+     "tags": [
+      "spannweite"
+     ]
+    },
+    {
+     "id": "mst-015",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Warum ist der Median bei Einkommen oft aussagekräftiger als der Mittelwert?",
+     "optionen": [
+      "Er wird von wenigen sehr hohen Werten kaum beeinflusst.",
+      "Er ist immer größer.",
+      "Er ist leichter auszusprechen.",
+      "Er berücksichtigt alle Werte gleich stark."
+     ],
+     "loesung": "Er wird von wenigen sehr hohen Werten kaum beeinflusst.",
+     "erklaerung": "Ausreißer verzerren den Mittelwert."
+    },
+    {
+     "id": "mst-016",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was zeigt ein Boxplot?",
+     "optionen": [
+      "Minimum, unteres Quartil, Median, oberes Quartil und Maximum",
+      "nur den Mittelwert",
+      "alle Einzelwerte",
+      "die Wahrscheinlichkeit"
+     ],
+     "loesung": "Minimum, unteres Quartil, Median, oberes Quartil und Maximum",
+     "erklaerung": "Die Box enthält die mittleren 50 % der Daten."
+    },
+    {
+     "id": "mst-017",
+     "typ": "mc",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Diagramm eignet sich, um Anteile an einem Ganzen zu zeigen?",
+     "optionen": [
+      "Kreisdiagramm",
+      "Liniendiagramm",
+      "Streudiagramm",
+      "Boxplot"
+     ],
+     "loesung": "Kreisdiagramm",
+     "erklaerung": "Liniendiagramme zeigen Entwicklungen über die Zeit."
+    },
+    {
+     "id": "mst-018",
+     "typ": "mc",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Ein Säulendiagramm beginnt auf der y-Achse bei 90 statt bei 0. Was ist das Problem?",
+     "optionen": [
+      "Unterschiede wirken viel größer, als sie sind.",
+      "Das Diagramm ist dann genauer.",
+      "Die Werte sind falsch.",
+      "Es gibt kein Problem."
+     ],
+     "loesung": "Unterschiede wirken viel größer, als sie sind.",
+     "erklaerung": "Abgeschnittene Achsen sind ein typischer Trick in Grafiken."
+    },
+    {
+     "id": "mst-019",
+     "typ": "zahl",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "In einer Klasse mit 25 Schülern haben 10 ein Haustier. Wie viel Prozent sind das?",
+     "einheit": "%",
+     "loesung": 40,
+     "erklaerung": "10 : 25 = 0,4 = 40 %."
+    },
+    {
+     "id": "mst-020",
+     "typ": "zahl",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Vier Tests ergaben im Mittel 7 Punkte. Der fünfte Test bringt 12 Punkte. Wie groß ist der neue Mittelwert?",
+     "loesung": 8,
+     "erklaerung": "Summe vorher 28, jetzt 40. 40 : 5 = 8."
+    },
+    {
+     "id": "mst-021",
+     "typ": "fehler_antippen",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Der Median von 1, 3, 4, 10 ist *4*.",
+     "loesung": "3,5",
+     "erklaerung": "Bei gerader Anzahl: Mittelwert der beiden mittleren Werte (3 + 4) : 2."
+    }
+   ],
+   "leitidee": "Daten und Zufall"
+  }
+ ]
+}
