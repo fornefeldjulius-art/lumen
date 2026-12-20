@@ -93,6 +93,8 @@ export function convertTask(a, texts = {}, audios = {}) {
   need(isStr(a.erklaerung), 'erklaerung fehlt');
   const t = { id: a.id, lv: a.schwierigkeit, q: a.frage, explain: a.erklaerung, aid: a.hilfsmittel || 'mit', tags: Array.isArray(a.tags) ? a.tags : [] };
   if (isStr(a.hinweis)) t.hint = a.hinweis;
+  if (a.loesungsweg !== undefined) { need(Array.isArray(a.loesungsweg) && a.loesungsweg.length && a.loesungsweg.every(isStr), 'loesungsweg muss eine Liste von Schritten sein'); t.steps = a.loesungsweg; }
+  if (a.modus !== undefined) { need(['kopf', 'papier'].includes(a.modus), 'modus muss „kopf“ oder „papier“ sein'); t.modus = a.modus; }
   if (a.code !== undefined) {
     need(isStr(a.code) && a.code.length <= 800, 'code muss Text mit höchstens 800 Zeichen sein');
     need(!['fehler_antippen', 'lesetext', 'schreiben_selbstcheck'].includes(a.typ), 'code passt nicht zu diesem Typ');

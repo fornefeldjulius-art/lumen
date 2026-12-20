@@ -5,6 +5,7 @@
    "id": "rr01",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Schläger und ein Ball kosten zusammen 1,10 €. Der Schläger kostet 1 € mehr als der Ball. Wie viel kostet der Ball?",
    "answer": 5,
    "unit": "Cent",
@@ -14,6 +15,7 @@
    "id": "rr02",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "5 Maschinen brauchen 5 Minuten für 5 Teile. Wie viele Minuten brauchen 100 Maschinen für 100 Teile?",
    "answer": 5,
    "unit": "Min.",
@@ -23,6 +25,7 @@
    "id": "rr03",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Eine Seerose verdoppelt jeden Tag ihre Fläche. Nach 48 Tagen ist der ganze See bedeckt. Nach wie vielen Tagen war er halb bedeckt?",
    "answer": 47,
    "explain": "Am letzten Tag verdoppelt sie sich von halb auf ganz. Also einen Tag vorher: Tag 47."
@@ -31,6 +34,7 @@
    "id": "rr04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Marias Mutter hat vier Kinder: Frühling, Sommer, Herbst und …?",
    "options": [
     "Maria",
@@ -45,6 +49,7 @@
    "id": "rr05",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Du überholst bei einem Lauf die Person auf Platz 2. Auf welchem Platz bist du jetzt?",
    "answer": 2,
    "explain": "Du nimmst ihren Platz ein, also Platz 2. Erster wärst du nur, wenn du die Person auf Platz 1 überholst."
@@ -53,6 +58,7 @@
    "id": "rr06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie oft kannst du 10 von 100 abziehen?",
    "options": [
     "Einmal. Danach ziehst du von 90 ab.",
@@ -67,6 +73,7 @@
    "id": "rr07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Ein Zug fährt um 14:40 Uhr los und ist 1 Stunde 35 Minuten unterwegs. Wann kommt er an?",
    "options": [
     "16:15 Uhr",
@@ -81,6 +88,7 @@
    "id": "rr08",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Monate haben 28 Tage?",
    "answer": 12,
    "explain": "Alle! Jeder Monat hat mindestens 28 Tage."
@@ -89,6 +97,7 @@
    "id": "rr09",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Brett wird in 4 Stücke gesägt. Jeder Schnitt dauert 2 Minuten. Wie viele Minuten dauert das?",
    "answer": 6,
    "unit": "Min.",
@@ -98,6 +107,7 @@
    "id": "rr10",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "5 Bäume stehen in einer Reihe, jeweils 10 m voneinander entfernt. Wie weit ist es vom ersten bis zum letzten Baum?",
    "answer": 40,
    "unit": "m",
@@ -107,6 +117,7 @@
    "id": "rr11",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Lisa ist 4 Jahre alt, ihr Bruder ist dreimal so alt. Wie alt ist Lisa, wenn ihr Bruder 20 ist?",
    "answer": 12,
    "explain": "Der Bruder ist jetzt 12, also 8 Jahre älter. Der Abstand bleibt: 20 − 8 = 12."
@@ -115,6 +126,7 @@
    "id": "rr12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was wird nasser, je mehr es trocknet?",
    "options": [
     "ein Handtuch",
@@ -129,6 +141,7 @@
    "id": "rr13",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Eine Schnecke will eine 10 m hohe Mauer hinauf. Tagsüber klettert sie 3 m, nachts rutscht sie 2 m ab. Am wievielten Tag ist sie oben?",
    "answer": 8,
    "explain": "Nach 7 Tagen und Nächten ist sie bei 7 m. Am 8. Tag klettert sie 3 m und erreicht 10 m, bevor sie abrutschen kann."
@@ -137,6 +150,7 @@
    "id": "rr14",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Ecken hat ein Würfel?",
    "answer": 8,
    "explain": "4 Ecken oben, 4 Ecken unten."
@@ -145,6 +159,7 @@
    "id": "rr15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "3 Katzen fangen in 3 Minuten 3 Mäuse. Wie viele Katzen fangen in 100 Minuten 100 Mäuse?",
    "answer": 3,
    "explain": "Jede Katze fängt eine Maus in 3 Minuten. In 100 Minuten schafft eine Katze rund 33. Drei Katzen schaffen 100."
@@ -153,6 +168,7 @@
    "id": "rr16",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Vater ist 30 Jahre älter als sein Sohn. In 5 Jahren ist er dreimal so alt wie der Sohn. Wie alt ist der Sohn heute?",
    "answer": 10,
    "explain": "Sohn s. In 5 Jahren: s + 35 = 3 · (s + 5) = 3s + 15. Also 20 = 2s, s = 10."
@@ -161,6 +177,7 @@
    "id": "rr17",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Tom ist größer als Ben. Ben ist größer als Ali. Wer ist am kleinsten?",
    "options": [
     "Ali",
@@ -175,6 +192,7 @@
    "id": "rr18",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie oft kommt die Ziffer 9 vor, wenn man alle Zahlen von 1 bis 100 aufschreibt?",
    "answer": 20,
    "explain": "Als Einerstelle: 9, 19, …, 99 (10-mal). Als Zehnerstelle: 90 bis 99 (10-mal). Zusammen 20."
@@ -183,6 +201,7 @@
    "id": "rr19",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In einer dunklen Schublade liegen rote und blaue Socken. Wie viele musst du mindestens nehmen, um sicher zwei gleichfarbige zu haben?",
    "answer": 3,
    "explain": "Im schlimmsten Fall ist die erste rot, die zweite blau. Die dritte passt dann sicher zu einer."
@@ -191,6 +210,7 @@
    "id": "rr20",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Eine Uhr schlägt um 6 Uhr sechsmal. Vom ersten bis zum letzten Schlag vergehen 5 Sekunden. Wie viele Sekunden dauert es um 12 Uhr?",
    "answer": 11,
    "unit": "s",
@@ -200,6 +220,7 @@
    "id": "rr21",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Wort schreibt jeder falsch?",
    "options": [
     "das Wort „falsch“",
@@ -214,6 +235,7 @@
    "id": "rr22",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Halbiere 10 und addiere 3. Verdopple das Ergebnis. Was kommt heraus?",
    "answer": 16,
    "explain": "10 : 2 = 5, 5 + 3 = 8, 8 · 2 = 16."
@@ -222,6 +244,7 @@
    "id": "rr23",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Heft hat die Seiten 1 bis 50. Wie viele Ziffern braucht man, um alle Seitenzahlen zu drucken?",
    "answer": 91,
    "explain": "Seiten 1 bis 9: 9 Ziffern. Seiten 10 bis 50: 41 Zahlen mit je 2 Ziffern = 82. Zusammen 91."
@@ -230,6 +253,7 @@
    "id": "rr24",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Anna, Ben und Cem machen je einen Sport: Fußball, Tennis oder Schach. Anna spielt kein Spiel mit Ball. Ben spielt nicht Tennis. Was macht Cem?",
    "options": [
     "Tennis",
@@ -244,6 +268,7 @@
    "id": "rr25",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Quadrate (alle Größen) stecken in einem 2 × 2-Gitter?",
    "answer": 5,
    "explain": "4 kleine Quadrate und 1 großes."
@@ -252,6 +277,7 @@
    "id": "rr26",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "3 Personen essen 3 Pizzen in 3 Minuten. Wie viele Minuten brauchen 6 Personen für 6 Pizzen?",
    "answer": 3,
    "unit": "Min.",
@@ -261,6 +287,7 @@
    "id": "rr27",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Händler kauft ein Rad für 60 €, verkauft es für 70 €, kauft es für 80 € zurück und verkauft es für 90 €. Wie viel Gewinn macht er insgesamt?",
    "answer": 20,
    "unit": "€",
@@ -270,6 +297,7 @@
    "id": "rr28",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gehört dir, wird aber von anderen viel öfter benutzt als von dir?",
    "options": [
     "dein Name",
@@ -284,6 +312,7 @@
    "id": "rr29",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Eine Familie hat 2 Eltern. Jede ihrer 3 Töchter hat einen Bruder. Wie viele Personen hat die Familie?",
    "answer": 6,
    "explain": "Alle Töchter haben denselben Bruder: 2 Eltern + 3 Töchter + 1 Sohn = 6."
@@ -292,6 +321,7 @@
    "id": "rr30",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Rechteck hat 20 cm Umfang und ist 6 cm lang. Wie groß ist sein Flächeninhalt?",
    "answer": 24,
    "unit": "cm²",
@@ -301,6 +331,7 @@
    "id": "rr31",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Ich denke mir eine Zahl. Ich verdopple sie und ziehe 4 ab. Heraus kommt 20. Welche Zahl war es?",
    "answer": 12,
    "explain": "Rückwärts rechnen: 20 + 4 = 24, dann 24 : 2 = 12."
@@ -309,6 +340,7 @@
    "id": "rr32",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Was ist das Doppelte der Hälfte von 18?",
    "answer": 18,
    "explain": "Die Hälfte von 18 ist 9, das Doppelte davon wieder 18. Halbieren und Verdoppeln heben sich auf."
@@ -317,6 +349,7 @@
    "id": "rr33",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein 200 m langer Zug fährt mit 20 m pro Sekunde durch einen 400 m langen Tunnel. Wie viele Sekunden vergehen, bis er ganz durch ist (von der Einfahrt der Spitze bis zur Ausfahrt des letzten Wagens)?",
    "answer": 30,
    "unit": "s",
@@ -326,6 +359,7 @@
    "id": "rr34",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "2 Maler streichen 2 Wände in 2 Stunden. Wie viele Wände schaffen 6 Maler in 6 Stunden?",
    "answer": 18,
    "explain": "Ein Maler schafft eine Wand in 2 Stunden, in 6 Stunden also 3. Sechs Maler: 18 Wände."
@@ -334,6 +368,7 @@
    "id": "rr35",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Du ziehst in einem Dreieck eine Linie von einer Ecke zur gegenüberliegenden Seite. Wie viele Dreiecke siehst du jetzt insgesamt?",
    "answer": 3,
    "explain": "Zwei kleine Dreiecke und das große, das es vorher schon gab."
@@ -342,6 +377,7 @@
    "id": "rr36",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Lisa ist älter als Tom. Tom ist älter als Mia. Mia ist älter als Ben. Wer ist am zweitjüngsten?",
    "options": [
     "Mia",
@@ -356,6 +392,7 @@
    "id": "rr37",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ich bin eine dreistellige Zahl. Alle meine Ziffern sind gleich, ihre Summe ist 15. Wer bin ich?",
    "answer": 555,
    "explain": "Drei gleiche Ziffern mit Summe 15: 15 : 3 = 5. Also 555."
@@ -364,6 +401,7 @@
    "id": "rr38",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "5 Personen begrüßen sich. Jede gibt jeder anderen genau einmal die Hand. Wie viele Handschläge sind das?",
    "answer": 10,
    "explain": "Jede Person gibt 4 anderen die Hand: 5 · 4 = 20. Jeder Handschlag ist dabei doppelt gezählt, also 10."
@@ -372,6 +410,7 @@
    "id": "rr39",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Ein Monat hat 31 Tage und beginnt an einem Montag. Auf welchen Wochentag fällt der letzte Tag?",
    "options": [
     "Mittwoch",
@@ -386,6 +425,7 @@
    "id": "rr40",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Glas ist halb voll. Du trinkst die Hälfte davon. Wie viel Prozent des Glases sind noch gefüllt?",
    "answer": 25,
    "unit": "%",
@@ -395,6 +435,7 @@
    "id": "rr41",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Welche Zahl kommt als Nächstes? 1, 11, 21, 1211, 111221, …",
    "answer": 312211,
    "explain": "Jede Zahl beschreibt die vorige laut: „ein Einser“ = 11, „zwei Einser“ = 21, „ein Zweier, ein Einser“ = 1211 … 111221 = drei Einser, zwei Zweier, ein Einser = 312211."
@@ -403,6 +444,7 @@
    "id": "rr42",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Eine Uhr zeigt 3:15 Uhr. Wie viel Grad liegen zwischen Stunden- und Minutenzeiger?",
    "answer": 7.5,
    "unit": "°",
@@ -413,6 +455,7 @@
    "id": "rr43",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "In einem Korb liegen 6 Äpfel. 6 Kinder bekommen je einen Apfel, trotzdem bleibt einer im Korb. Wie geht das?",
    "options": [
     "Das letzte Kind bekommt den Korb mit dem Apfel.",
@@ -427,6 +470,7 @@
    "id": "rr44",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Du nimmst 3 Äpfel aus einem Korb mit 5 Äpfeln. Wie viele Äpfel hast du?",
    "answer": 3,
    "explain": "Du hast die 3, die du genommen hast. Im Korb liegen 2, aber die gehören nicht dir."
@@ -435,6 +479,7 @@
    "id": "rr45",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was hat Hände, kann aber nicht klatschen?",
    "options": [
     "eine Uhr",
@@ -449,6 +494,7 @@
    "id": "rr46",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Du hast zwei Münzen, zusammen 15 Cent. Eine davon ist kein 5-Cent-Stück. Welche Münzen sind es?",
    "options": [
     "10 Cent und 5 Cent",

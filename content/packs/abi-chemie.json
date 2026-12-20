@@ -27,6 +27,7 @@
     {
      "id": "acat-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Neutronen hat ein Atom Chlor-35?",
@@ -39,6 +40,7 @@
     {
      "id": "acat-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Neutronen hat ein Atom Kohlenstoff-14?",
@@ -51,6 +53,7 @@
     {
      "id": "acat-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Neutronen hat ein Atom Natrium-23?",
@@ -63,6 +66,7 @@
     {
      "id": "acat-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Neutronen hat ein Atom Uran-238?",
@@ -75,6 +79,7 @@
     {
      "id": "acat-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Protonen hat ein Sauerstoff-Atom?",
@@ -84,6 +89,7 @@
     {
      "id": "acat-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Protonen hat ein Magnesium-Atom?",
@@ -93,6 +99,7 @@
     {
      "id": "acat-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Protonen hat ein Eisen-Atom?",
@@ -102,6 +109,7 @@
     {
      "id": "acat-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Valenzelektronen hat Natrium (Hauptgruppe I)?",
@@ -111,6 +119,7 @@
     {
      "id": "acat-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Valenzelektronen hat Kohlenstoff (Hauptgruppe IV)?",
@@ -120,6 +129,7 @@
     {
      "id": "acat-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Valenzelektronen hat Chlor (Hauptgruppe VII)?",
@@ -129,6 +139,7 @@
     {
      "id": "acat-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was sind Isotope?",
@@ -144,6 +155,7 @@
     {
      "id": "acat-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie ändert sich die Elektronegativität im Periodensystem?",
@@ -159,6 +171,7 @@
     {
      "id": "acat-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Ion bildet Magnesium bevorzugt?",
@@ -174,6 +187,7 @@
     {
      "id": "acat-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Ion bildet Sauerstoff bevorzugt?",
@@ -189,6 +203,7 @@
     {
      "id": "acat-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gibt die Periode eines Elements an?",
@@ -204,6 +219,7 @@
     {
      "id": "acat-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist die erste Ionisierungsenergie von Edelgasen besonders hoch?",
@@ -219,6 +235,7 @@
     {
      "id": "acat-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo befindet sich fast die gesamte Masse eines Atoms?",
@@ -234,6 +251,7 @@
     {
      "id": "acat-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Elementgruppe heißt Halogene?",
@@ -249,6 +267,7 @@
     {
      "id": "acat-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie viele Elektronen passen maximal in ein Orbital?",
@@ -264,6 +283,7 @@
     {
      "id": "acat-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Teilchen ist elektrisch neutral?",
@@ -289,6 +309,7 @@
     {
      "id": "acbi-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Bindung liegt in NaCl vor?",
@@ -307,6 +328,7 @@
     {
      "id": "acbi-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Bindung liegt in H₂O vor?",
@@ -325,6 +347,7 @@
     {
      "id": "acbi-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Bindung liegt in Cl₂ vor?",
@@ -343,6 +366,7 @@
     {
      "id": "acbi-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Bindung liegt in Kupfer (Cu) vor?",
@@ -361,6 +385,7 @@
     {
      "id": "acbi-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Bindung liegt in CH₄ vor?",
@@ -379,6 +404,7 @@
     {
      "id": "acbi-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Bindung liegt in MgO vor?",
@@ -397,6 +423,7 @@
     {
      "id": "acbi-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche räumliche Struktur hat CH₄?",
@@ -415,6 +442,7 @@
     {
      "id": "acbi-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche räumliche Struktur hat H₂O?",
@@ -433,6 +461,7 @@
     {
      "id": "acbi-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche räumliche Struktur hat NH₃?",
@@ -451,6 +480,7 @@
     {
      "id": "acbi-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche räumliche Struktur hat CO₂?",
@@ -469,6 +499,7 @@
     {
      "id": "acbi-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum hat Wasser einen ungewöhnlich hohen Siedepunkt?",
@@ -484,6 +515,7 @@
     {
      "id": "acbi-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Dipolmolekül?",
@@ -499,6 +531,7 @@
     {
      "id": "acbi-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist CO₂ kein Dipol, obwohl die C=O-Bindungen polar sind?",
@@ -514,6 +547,7 @@
     {
      "id": "acbi-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Kräfte wirken zwischen unpolaren Molekülen wie Methan?",
@@ -529,6 +563,7 @@
     {
      "id": "acbi-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum leiten Salze in Schmelze oder Lösung Strom?",
@@ -544,6 +579,7 @@
     {
      "id": "acbi-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele Elektronen bilden eine Doppelbindung?",
@@ -559,6 +595,7 @@
     {
      "id": "acbi-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Stoff löst sich gut in Wasser?",
@@ -574,6 +611,7 @@
     {
      "id": "acbi-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was erklärt die Verformbarkeit von Metallen?",
@@ -589,6 +627,7 @@
     {
      "id": "acbi-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Oktettregel?",
@@ -604,6 +643,7 @@
     {
      "id": "acbi-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Je größer der Unterschied der Elektronegativität, desto polarer die Bindung.",
@@ -629,6 +669,7 @@
     {
      "id": "acgg-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "A + B ⇌ C. Im Gleichgewicht: c(A) = 0,2 mol/l, c(B) = 0,3 mol/l, c(C) = 0,6 mol/l. Berechne K (in l/mol).",
@@ -642,6 +683,7 @@
     {
      "id": "acgg-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "A + B ⇌ C. Im Gleichgewicht: c(A) = 0,5 mol/l, c(B) = 0,5 mol/l, c(C) = 1 mol/l. Berechne K (in l/mol).",
@@ -655,6 +697,7 @@
     {
      "id": "acgg-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "A + B ⇌ C. Im Gleichgewicht: c(A) = 0,1 mol/l, c(B) = 0,4 mol/l, c(C) = 0,2 mol/l. Berechne K (in l/mol).",
@@ -668,6 +711,7 @@
     {
      "id": "acgg-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nach der RGT-Regel verdoppelt sich die Reaktionsgeschwindigkeit je 10 K. Um welchen Faktor steigt sie bei 10 K Temperaturerhöhung?",
@@ -677,6 +721,7 @@
     {
      "id": "acgg-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nach der RGT-Regel verdoppelt sich die Reaktionsgeschwindigkeit je 10 K. Um welchen Faktor steigt sie bei 20 K Temperaturerhöhung?",
@@ -686,6 +731,7 @@
     {
      "id": "acgg-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nach der RGT-Regel verdoppelt sich die Reaktionsgeschwindigkeit je 10 K. Um welchen Faktor steigt sie bei 30 K Temperaturerhöhung?",
@@ -695,6 +741,7 @@
     {
      "id": "acgg-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bewirkt ein Katalysator?",
@@ -710,6 +757,7 @@
     {
      "id": "acgg-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was besagt das Prinzip von Le Chatelier?",
@@ -725,6 +773,7 @@
     {
      "id": "acgg-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "N₂ + 3 H₂ ⇌ 2 NH₃ ist exotherm. Wie wirkt eine Druckerhöhung?",
@@ -740,6 +789,7 @@
     {
      "id": "acgg-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "N₂ + 3 H₂ ⇌ 2 NH₃ ist exotherm. Wie wirkt eine Temperaturerhöhung auf die Lage?",
@@ -755,6 +805,7 @@
     {
      "id": "acgg-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gilt im dynamischen Gleichgewicht?",
@@ -770,6 +821,7 @@
     {
      "id": "acgg-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet ein sehr großer Wert der Gleichgewichtskonstante K?",
@@ -785,6 +837,7 @@
     {
      "id": "acgg-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie verschiebt sich das Gleichgewicht, wenn man ein Produkt ständig entfernt?",
@@ -800,6 +853,7 @@
     {
      "id": "acgg-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Faktoren erhöhen die Reaktionsgeschwindigkeit?",
@@ -815,6 +869,7 @@
     {
      "id": "acgg-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie lautet das MWG für 2 SO₂ + O₂ ⇌ 2 SO₃?",
@@ -830,6 +885,7 @@
     {
      "id": "acgg-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Aktivierungsenergie?",
@@ -845,6 +901,7 @@
     {
      "id": "acgg-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Katalysator erhöht die Ausbeute im Gleichgewicht.",
@@ -860,6 +917,7 @@
     {
      "id": "acgg-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt eine Volumenvergrößerung (Druckabnahme) auf H₂ + I₂ ⇌ 2 HI (alles gasförmig)?",
@@ -875,6 +933,7 @@
     {
      "id": "acgg-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt die Zugabe eines Edukts auf ein Gleichgewicht?",
@@ -890,6 +949,7 @@
     {
      "id": "acgg-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wovon hängt der Wert der Gleichgewichtskonstante K ab?",
@@ -916,6 +976,7 @@
     {
      "id": "acsb-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,1 mol/l (vollständige Protolyse)?",
@@ -929,6 +990,7 @@
     {
      "id": "acsb-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,01 mol/l (vollständige Protolyse)?",
@@ -942,6 +1004,7 @@
     {
      "id": "acsb-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,001 mol/l (vollständige Protolyse)?",
@@ -955,6 +1018,7 @@
     {
      "id": "acsb-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Salzsäure mit c(HCl) = 0,0001 mol/l (vollständige Protolyse)?",
@@ -968,6 +1032,7 @@
     {
      "id": "acsb-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Natronlauge mit c(NaOH) = 0,01 mol/l (bei 25 °C)?",
@@ -981,6 +1046,7 @@
     {
      "id": "acsb-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Natronlauge mit c(NaOH) = 0,001 mol/l (bei 25 °C)?",
@@ -994,6 +1060,7 @@
     {
      "id": "acsb-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat Natronlauge mit c(NaOH) = 0,1 mol/l (bei 25 °C)?",
@@ -1007,6 +1074,7 @@
     {
      "id": "acsb-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Lösung hat pH 3. Wie viel mal größer ist c(H₃O⁺) als bei pH 5?",
@@ -1016,6 +1084,7 @@
     {
      "id": "acsb-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "20 ml Natronlauge (0,1 mol/l) werden mit Salzsäure (0,2 mol/l) titriert. Wie viel ml Salzsäure braucht man bis zum Äquivalenzpunkt?",
@@ -1026,6 +1095,7 @@
     {
      "id": "acsb-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Säure nach Brønsted?",
@@ -1041,6 +1111,7 @@
     {
      "id": "acsb-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was entsteht bei der Neutralisation von Salzsäure mit Natronlauge?",
@@ -1056,6 +1127,7 @@
     {
      "id": "acsb-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Säure ist stärker?",
@@ -1071,6 +1143,7 @@
     {
      "id": "acsb-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Puffer?",
@@ -1086,6 +1159,7 @@
     {
      "id": "acsb-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist das konjugierte Basen-Teilchen von HCl?",
@@ -1101,6 +1175,7 @@
     {
      "id": "acsb-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welchen pH-Wert hat reines Wasser bei 25 °C?",
@@ -1116,6 +1191,7 @@
     {
      "id": "acsb-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein Indikator an?",
@@ -1131,6 +1207,7 @@
     {
      "id": "acsb-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Ampholyt?",
@@ -1146,6 +1223,7 @@
     {
      "id": "acsb-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Äquivalenzpunkt einer Titration?",
@@ -1161,6 +1239,7 @@
     {
      "id": "acsb-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Lösung mit pH 2 ist doppelt so sauer wie eine mit pH 4.",
@@ -1176,6 +1255,7 @@
     {
      "id": "acsb-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Teilchen machen eine Lösung sauer?",
@@ -1201,6 +1281,7 @@
     {
      "id": "acre-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat S in H₂SO₄?",
@@ -1213,6 +1294,7 @@
     {
      "id": "acre-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat Mn in KMnO₄?",
@@ -1225,6 +1307,7 @@
     {
      "id": "acre-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat C in CO₂?",
@@ -1237,6 +1320,7 @@
     {
      "id": "acre-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat Fe in Fe₂O₃?",
@@ -1249,6 +1333,7 @@
     {
      "id": "acre-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat O in H₂O₂?",
@@ -1261,6 +1346,7 @@
     {
      "id": "acre-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat N in NH₃?",
@@ -1273,6 +1359,7 @@
     {
      "id": "acre-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Oxidationszahl hat C in CH₄?",
@@ -1285,6 +1372,7 @@
     {
      "id": "acre-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Spannung liefert eine galvanische Zelle aus Zink (E° = −0,76 V) und Kupfer (E° = 0,34 V) unter Standardbedingungen?",
@@ -1299,6 +1387,7 @@
     {
      "id": "acre-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Spannung liefert eine galvanische Zelle aus Magnesium (E° = −2,37 V) und Kupfer (E° = 0,34 V) unter Standardbedingungen?",
@@ -1313,6 +1402,7 @@
     {
      "id": "acre-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Spannung liefert eine galvanische Zelle aus Zink (E° = −0,76 V) und Silber (E° = 0,8 V) unter Standardbedingungen?",
@@ -1327,6 +1417,7 @@
     {
      "id": "acre-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Oxidation?",
@@ -1342,6 +1433,7 @@
     {
      "id": "acre-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo findet in einer galvanischen Zelle die Oxidation statt?",
@@ -1357,6 +1449,7 @@
     {
      "id": "acre-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Aufgabe hat die Salzbrücke?",
@@ -1372,6 +1465,7 @@
     {
      "id": "acre-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was geschieht bei der Elektrolyse?",
@@ -1387,6 +1481,7 @@
     {
      "id": "acre-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Metall ist ein stärkeres Reduktionsmittel?",
@@ -1402,6 +1497,7 @@
     {
      "id": "acre-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum schützt eine Zinkschicht Eisen vor Rost?",
@@ -1417,6 +1513,7 @@
     {
      "id": "acre-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert in einer Wasserstoff-Brennstoffzelle?",
@@ -1432,6 +1529,7 @@
     {
      "id": "acre-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet einen Akkumulator von einer Batterie (Primärzelle)?",
@@ -1447,6 +1545,7 @@
     {
      "id": "acre-019",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne zu.",
@@ -1473,6 +1572,7 @@
     {
      "id": "acre-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei einer Redoxreaktion laufen Oxidation und Reduktion immer gleichzeitig ab.",
@@ -1498,6 +1598,7 @@
     {
      "id": "acor-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Wasserstoffatome hat ein Molekül Propan (C3H?)?",
@@ -1510,6 +1611,7 @@
     {
      "id": "acor-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Wasserstoffatome hat ein Molekül Pentan (C5H?)?",
@@ -1522,6 +1624,7 @@
     {
      "id": "acor-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Wasserstoffatome hat ein Molekül Octan (C8H?)?",
@@ -1534,6 +1637,7 @@
     {
      "id": "acor-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die molare Masse von Ethanol (C₂H₅OH) mit C = 12, H = 1, O = 16 g/mol.",
@@ -1547,6 +1651,7 @@
     {
      "id": "acor-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die molare Masse von Glucose (C₆H₁₂O₆) mit C = 12, H = 1, O = 16 g/mol.",
@@ -1560,6 +1665,7 @@
     {
      "id": "acor-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die molare Masse von Methan (CH₄) mit C = 12, H = 1, O = 16 g/mol.",
@@ -1573,6 +1679,7 @@
     {
      "id": "acor-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die molare Masse von Essigsäure (CH₃COOH) mit C = 12, H = 1, O = 16 g/mol.",
@@ -1586,6 +1693,7 @@
     {
      "id": "acor-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie viel Gramm sind 0,5 mol Glucose (M = 180 g/mol)?",
@@ -1596,6 +1704,7 @@
     {
      "id": "acor-009",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die funktionellen Gruppen zu.",
@@ -1622,6 +1731,7 @@
     {
      "id": "acor-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Reaktion ist typisch für Alkene?",
@@ -1637,6 +1747,7 @@
     {
      "id": "acor-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Reaktion ist typisch für Alkane mit Halogenen im Licht?",
@@ -1652,6 +1763,7 @@
     {
      "id": "acor-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was entsteht bei der Veresterung?",
@@ -1667,6 +1779,7 @@
     {
      "id": "acor-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was sind Isomere?",
@@ -1682,6 +1795,7 @@
     {
      "id": "acor-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie heißt das Produkt der Oxidation von Ethanol (über Ethanal)?",
@@ -1697,6 +1811,7 @@
     {
      "id": "acor-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Polyethen?",
@@ -1712,6 +1827,7 @@
     {
      "id": "acor-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Kunststoffart lässt sich nach dem Aushärten nicht mehr schmelzen?",
@@ -1727,6 +1843,7 @@
     {
      "id": "acor-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die allgemeine Summenformel der Alkene (eine Doppelbindung)?",
@@ -1742,6 +1859,7 @@
     {
      "id": "acor-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie heißt das Alkan mit vier Kohlenstoffatomen?",
@@ -1757,6 +1875,7 @@
     {
      "id": "acor-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die Siedetemperaturen der Alkane steigen mit der Kettenlänge.",
@@ -1772,6 +1891,7 @@
     {
      "id": "acor-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine homologe Reihe?",

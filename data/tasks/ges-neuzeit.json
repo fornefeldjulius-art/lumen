@@ -5,6 +5,7 @@
    "id": "gne01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer erreichte 1492 Amerika, obwohl er nach Indien wollte?",
    "options": [
     "Christoph Kolumbus",
@@ -19,6 +20,7 @@
    "id": "gne02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer veröffentlichte 1517 seine 95 Thesen?",
    "options": [
     "Martin Luther",
@@ -33,6 +35,7 @@
    "id": "gne03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was kritisierte Luther besonders?",
    "options": [
     "den Ablasshandel der Kirche",
@@ -47,6 +50,7 @@
    "id": "gne04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "In welche Sprache übersetzte Luther die Bibel?",
    "options": [
     "ins Deutsche",
@@ -61,6 +65,7 @@
    "id": "gne05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Krieg verwüstete von 1618 bis 1648 weite Teile Deutschlands?",
    "options": [
     "der Dreißigjährige Krieg",
@@ -75,6 +80,7 @@
    "id": "gne06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Absolutismus?",
    "options": [
     "Ein Herrscher regiert mit unbeschränkter Macht.",
@@ -89,6 +95,7 @@
    "id": "gne07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür steht die Aufklärung?",
    "options": [
     "für den Gebrauch der eigenen Vernunft statt blindem Glauben an Autoritäten",
@@ -103,6 +110,7 @@
    "id": "gne08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Mit welchem Ereignis begann 1789 die Französische Revolution?",
    "options": [
     "mit dem Sturm auf die Bastille",
@@ -117,6 +125,7 @@
    "id": "gne09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche drei Ideale stehen für die Französische Revolution?",
    "options": [
     "Freiheit, Gleichheit, Brüderlichkeit",
@@ -131,6 +140,7 @@
    "id": "gne10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Dokument verkündeten die USA 1776?",
    "options": [
     "die Unabhängigkeitserklärung",
@@ -145,6 +155,7 @@
    "id": "gne11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer krönte sich 1804 selbst zum Kaiser der Franzosen?",
    "options": [
     "Napoleon Bonaparte",
@@ -159,6 +170,7 @@
    "id": "gne12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer umsegelte als Erster mit seiner Flotte die Welt (Expedition 1519–1522)?",
    "options": [
     "die Expedition von Ferdinand Magellan",
@@ -173,6 +185,7 @@
    "id": "gne13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was waren die Folgen der Entdeckungen für die Bewohner Amerikas?",
    "options": [
     "Eroberung, Krankheiten und Versklavung, viele Menschen starben",
@@ -187,6 +200,7 @@
    "id": "gne14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was regelte der Augsburger Religionsfrieden 1555?",
    "options": [
     "Der Landesherr bestimmte die Konfession seiner Untertanen.",
@@ -201,6 +215,7 @@
    "id": "gne15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Kolumbus erreicht Amerika?",
    "answer": 1492,
    "explain": "Kolumbus erreicht Amerika: 1492.",
@@ -210,6 +225,7 @@
    "id": "gne16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Luthers 95 Thesen?",
    "answer": 1517,
    "explain": "Luthers 95 Thesen: 1517.",
@@ -219,6 +235,7 @@
    "id": "gne17",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Westfälischer Frieden?",
    "answer": 1648,
    "explain": "Westfälischer Frieden: 1648.",
@@ -228,6 +245,7 @@
    "id": "gne18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Sturm auf die Bastille?",
    "answer": 1789,
    "explain": "Sturm auf die Bastille: 1789.",
@@ -237,6 +255,7 @@
    "id": "gne19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
    "items": [
     "Kolumbus erreicht Amerika",
@@ -251,6 +270,7 @@
    "id": "gne20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war die Renaissance?",
    "options": [
     "die „Wiedergeburt“ antiker Kunst und Wissenschaft ab etwa 1400",

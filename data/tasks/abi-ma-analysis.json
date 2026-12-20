@@ -5,6 +5,7 @@
    "id": "aan01",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = 3x^2. Berechne f'(2).",
    "answer": 12,
    "explain": "Potenzregel: f'(x) = 6x^1. f'(2) = 6 · 2^1 = 12."
@@ -13,6 +14,7 @@
    "id": "aan02",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = 2x^3. Berechne f'(1).",
    "answer": 6,
    "explain": "Potenzregel: f'(x) = 6x^2. f'(1) = 6 · 1^2 = 6."
@@ -21,6 +23,7 @@
    "id": "aan03",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = 5x^4. Berechne f'(-1).",
    "answer": -20,
    "explain": "Potenzregel: f'(x) = 20x^3. f'(-1) = 20 · -1^3 = -20."
@@ -29,6 +32,7 @@
    "id": "aan04",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = 1x^5. Berechne f'(2).",
    "answer": 80,
    "explain": "Potenzregel: f'(x) = 5x^4. f'(2) = 5 · 2^4 = 80."
@@ -37,30 +41,34 @@
    "id": "aan05",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = x² + 6x + 5. An welcher Stelle x hat f ein Extremum?",
-   "answer": -3.0,
+   "answer": -3,
    "explain": "f'(x) = 2x + 6 = 0 → x = -3. f''(x) = 2 > 0, also Tiefpunkt."
   },
   {
    "id": "aan06",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = x² − 4x + 1. An welcher Stelle x hat f ein Extremum?",
-   "answer": 2.0,
+   "answer": 2,
    "explain": "f'(x) = 2x − 4 = 0 → x = 2. f''(x) = 2 > 0, also Tiefpunkt."
   },
   {
    "id": "aan07",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = x² + 8x + 3. An welcher Stelle x hat f ein Extremum?",
-   "answer": -4.0,
+   "answer": -4,
    "explain": "f'(x) = 2x + 8 = 0 → x = -4. f''(x) = 2 > 0, also Tiefpunkt."
   },
   {
    "id": "aan08",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "f(x) = x³ − 3x. An welcher positiven Stelle liegt ein Tiefpunkt?",
    "answer": 1,
    "explain": "f'(x) = 3x² − 3 = 0 → x = ±1. f''(1) = 6 > 0: Tiefpunkt bei x = 1."
@@ -69,6 +77,7 @@
    "id": "aan09",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = x³ − 6x² + 9x. Wo liegt die Wendestelle?",
    "answer": 2,
    "explain": "f''(x) = 6x − 12 = 0 → x = 2. f'''(x) = 6 ≠ 0."
@@ -77,6 +86,7 @@
    "id": "aan10",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "Berechne das Integral von x² von 0 bis 2.",
    "answer": 2.667,
    "explain": "Stammfunktion bilden und einsetzen: F(2) − F(0) = 2,667.",
@@ -86,6 +96,7 @@
    "id": "aan11",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "Berechne das Integral von 2x von 1 bis 3.",
    "answer": 8,
    "explain": "Stammfunktion bilden und einsetzen: F(3) − F(1) = 8.",
@@ -95,6 +106,7 @@
    "id": "aan12",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "Berechne das Integral von 3x² + 1 von 0 bis 2.",
    "answer": 10,
    "explain": "Stammfunktion bilden und einsetzen: F(2) − F(0) = 10.",
@@ -104,6 +116,7 @@
    "id": "aan13",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = 2x² − 3. Wie groß ist die Steigung der Tangente bei x = 3?",
    "answer": 12,
    "explain": "f'(x) = 4x, f'(3) = 12."
@@ -112,6 +125,7 @@
    "id": "aan14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gibt die erste Ableitung f'(x) an?",
    "options": [
     "die Steigung des Graphen an der Stelle x",
@@ -126,6 +140,7 @@
    "id": "aan15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die notwendige Bedingung für ein Extremum?",
    "options": [
     "f'(x) = 0",
@@ -140,6 +155,7 @@
    "id": "aan16",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Ableitung von eˣ?",
    "options": [
     "eˣ",
@@ -154,6 +170,7 @@
    "id": "aan17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Ableitung von sin(x)?",
    "options": [
     "cos(x)",
@@ -168,6 +185,7 @@
    "id": "aan18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sagt der Hauptsatz der Differential- und Integralrechnung?",
    "options": [
     "Integrieren ist die Umkehrung des Ableitens: ∫ₐᵇ f(x) dx = F(b) − F(a).",
@@ -182,6 +200,7 @@
    "id": "aan19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Stammfunktion von 4x³?",
    "options": [
     "x⁴",
@@ -196,6 +215,7 @@
    "id": "aan20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was beschreibt die Kettenregel?",
    "options": [
     "die Ableitung verketteter Funktionen: (f(g(x)))' = f'(g(x)) · g'(x)",

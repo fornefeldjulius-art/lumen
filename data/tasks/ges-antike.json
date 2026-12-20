@@ -5,6 +5,7 @@
    "id": "gan01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie nennt man die Zeit, aus der es keine schriftlichen Quellen gibt?",
    "options": [
     "Vorgeschichte (Ur- und Frühgeschichte)",
@@ -19,6 +20,7 @@
    "id": "gan02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was änderte sich in der Jungsteinzeit grundlegend?",
    "options": [
     "Menschen wurden sesshaft und betrieben Ackerbau und Viehzucht.",
@@ -33,6 +35,7 @@
    "id": "gan03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woraus bestand die Schrift der alten Ägypter?",
    "options": [
     "aus Hieroglyphen",
@@ -47,6 +50,7 @@
    "id": "gan04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wozu dienten die Pyramiden von Gizeh?",
    "options": [
     "als Grabmäler für Pharaonen",
@@ -61,6 +65,7 @@
    "id": "gan05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Fluss machte die ägyptische Hochkultur möglich?",
    "options": [
     "der Nil",
@@ -75,6 +80,7 @@
    "id": "gan06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "In welcher griechischen Stadt entstand die erste Demokratie?",
    "options": [
     "Athen",
@@ -89,6 +95,7 @@
    "id": "gan07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Demokratie“ wörtlich?",
    "options": [
     "Herrschaft des Volkes",
@@ -103,6 +110,7 @@
    "id": "gan08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo fanden in der Antike die Olympischen Spiele statt?",
    "options": [
     "in Olympia",
@@ -117,6 +125,7 @@
    "id": "gan09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer war Julius Caesar?",
    "options": [
     "ein römischer Feldherr und Politiker",
@@ -131,6 +140,7 @@
    "id": "gan10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie hieß die Grenzbefestigung der Römer in Germanien?",
    "options": [
     "Limes",
@@ -145,6 +155,7 @@
    "id": "gan11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war die Varusschlacht?",
    "options": [
     "eine Niederlage römischer Legionen gegen Germanen im Jahr 9 n. Chr.",
@@ -159,6 +170,7 @@
    "id": "gan12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Sprache sprachen die Römer?",
    "options": [
     "Latein",
@@ -173,6 +185,7 @@
    "id": "gan13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Stadt war Rom ein großer Rivale um die Vorherrschaft im Mittelmeer?",
    "options": [
     "Karthago",
@@ -187,6 +200,7 @@
    "id": "gan14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche römische Stadt liegt im heutigen NRW?",
    "options": [
     "Köln (Colonia)",
@@ -201,6 +215,7 @@
    "id": "gan15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: erste überlieferte Olympische Spiele?",
    "answer": -776,
    "explain": "erste überlieferte Olympische Spiele: 776 v. Chr..",
@@ -210,6 +225,7 @@
    "id": "gan16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Ermordung Caesars?",
    "answer": -44,
    "explain": "Ermordung Caesars: 44 v. Chr..",
@@ -219,6 +235,7 @@
    "id": "gan17",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Varusschlacht?",
    "answer": 9,
    "explain": "Varusschlacht: 9.",
@@ -228,6 +245,7 @@
    "id": "gan18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Ende des Weströmischen Reiches?",
    "answer": 476,
    "explain": "Ende des Weströmischen Reiches: 476.",
@@ -237,6 +255,7 @@
    "id": "gan19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
    "items": [
     "Bau der Cheops-Pyramide (ungefähr)",
@@ -251,6 +270,7 @@
    "id": "gan20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Romanisierung“?",
    "options": [
     "die Übernahme römischer Sprache, Kultur und Lebensweise in eroberten Gebieten",

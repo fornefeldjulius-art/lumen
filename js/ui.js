@@ -48,3 +48,17 @@ export async function copyText(text) {
     return ok;
   } catch { return false; }
 }
+
+// Datei über das Teilen-Menü des Handys verschicken (Web Share API mit Datei), sonst herunterladen
+export async function shareFile(blob, name, title) {
+  const fileObj = new File([blob], name, { type: blob.type || 'application/octet-stream' });
+  if (navigator.canShare && navigator.share && /iPhone|iPad|Android|Macintosh.*Mobile/i.test(navigator.userAgent)) {
+    try { if (navigator.canShare({ files: [fileObj] })) { await navigator.share({ files: [fileObj], title }); return 'shared'; } }
+    catch (e) { if (e.name === 'AbortError') return 'aborted'; }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  return 'downloaded';
+}

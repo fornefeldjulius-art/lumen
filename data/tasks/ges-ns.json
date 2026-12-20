@@ -5,6 +5,7 @@
    "id": "gns01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann endete der Erste Weltkrieg?",
    "options": [
     "1918",
@@ -19,6 +20,7 @@
    "id": "gns02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie hieß die erste deutsche Demokratie?",
    "options": [
     "Weimarer Republik",
@@ -33,6 +35,7 @@
    "id": "gns03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war die Hyperinflation 1923?",
    "options": [
     "Das Geld verlor extrem schnell an Wert.",
@@ -47,6 +50,7 @@
    "id": "gns04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann wurde Hitler Reichskanzler?",
    "options": [
     "am 30. Januar 1933",
@@ -61,6 +65,7 @@
    "id": "gns05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Gleichschaltung“?",
    "options": [
     "Alle Organisationen wurden der NSDAP unterworfen, Gegner ausgeschaltet.",
@@ -75,6 +80,7 @@
    "id": "gns06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was geschah in der Pogromnacht vom 9. November 1938?",
    "options": [
     "Synagogen wurden angezündet, jüdische Geschäfte zerstört, Menschen verhaftet und ermordet.",
@@ -89,6 +95,7 @@
    "id": "gns07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Mit welchem Angriff begann der Zweite Weltkrieg?",
    "options": [
     "mit dem Überfall auf Polen am 1. September 1939",
@@ -103,6 +110,7 @@
    "id": "gns08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war der Holocaust (die Shoah)?",
    "options": [
     "der Völkermord an etwa sechs Millionen europäischen Juden",
@@ -117,6 +125,7 @@
    "id": "gns09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann endete der Zweite Weltkrieg in Europa?",
    "options": [
     "am 8. Mai 1945",
@@ -131,6 +140,7 @@
    "id": "gns10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer leistete mit der „Weißen Rose“ Widerstand?",
    "options": [
     "Sophie und Hans Scholl und weitere Studierende",
@@ -145,6 +155,7 @@
    "id": "gns11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was versuchte Claus Schenk Graf von Stauffenberg am 20. Juli 1944?",
    "options": [
     "ein Attentat auf Hitler",
@@ -159,6 +170,7 @@
    "id": "gns12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum scheiterte die Weimarer Republik unter anderem?",
    "options": [
     "Wirtschaftskrise, Feinde der Demokratie, Notverordnungen",
@@ -173,6 +185,7 @@
    "id": "gns13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war die Propaganda der Nationalsozialisten?",
    "options": [
     "gezielte Beeinflussung der Menschen durch Medien und Veranstaltungen",
@@ -187,6 +200,7 @@
    "id": "gns14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo liegt die Gedenkstätte des größten Vernichtungslagers?",
    "options": [
     "Auschwitz-Birkenau in Polen",
@@ -201,6 +215,7 @@
    "id": "gns15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Ende des Ersten Weltkriegs?",
    "answer": 1918,
    "explain": "Ende des Ersten Weltkriegs: 1918.",
@@ -210,6 +225,7 @@
    "id": "gns16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Hyperinflation?",
    "answer": 1923,
    "explain": "Hyperinflation: 1923.",
@@ -219,6 +235,7 @@
    "id": "gns17",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Hitler wird Reichskanzler?",
    "answer": 1933,
    "explain": "Hitler wird Reichskanzler: 1933.",
@@ -228,6 +245,7 @@
    "id": "gns18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Beginn des Zweiten Weltkriegs?",
    "answer": 1939,
    "explain": "Beginn des Zweiten Weltkriegs: 1939.",
@@ -237,6 +255,7 @@
    "id": "gns19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
    "items": [
     "Ende des Ersten Weltkriegs",
@@ -251,6 +270,7 @@
    "id": "gns20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum ist die Erinnerung an den Nationalsozialismus bis heute wichtig?",
    "options": [
     "damit sich Ausgrenzung und Verbrechen nicht wiederholen",

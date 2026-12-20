@@ -5,6 +5,7 @@
    "id": "wma01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was passiert meist mit dem Preis, wenn die Nachfrage stark steigt und das Angebot gleich bleibt?",
    "options": [
     "Er steigt.",
@@ -19,6 +20,7 @@
    "id": "wma02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was passiert meist mit dem Preis, wenn es viel mehr Angebot als Nachfrage gibt?",
    "options": [
     "Er sinkt.",
@@ -33,6 +35,7 @@
    "id": "wma03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Gleichgewichtspreis?",
    "options": [
     "der Preis, bei dem Angebot und Nachfrage gleich groß sind",
@@ -47,6 +50,7 @@
    "id": "wma04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Wettbewerb?",
    "options": [
     "mehrere Anbieter konkurrieren um Kunden",
@@ -61,6 +65,7 @@
    "id": "wma05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Monopol?",
    "options": [
     "Es gibt nur einen Anbieter.",
@@ -75,6 +80,7 @@
    "id": "wma06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die soziale Marktwirtschaft?",
    "options": [
     "freier Markt mit staatlichem sozialem Ausgleich",
@@ -89,6 +95,7 @@
    "id": "wma07",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war typisch für die Planwirtschaft der DDR?",
    "options": [
     "Der Staat legte fest, was und wie viel produziert wird.",
@@ -103,6 +110,7 @@
    "id": "wma08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Wochenmarkt?",
    "options": [
     "ein Ort, an dem Anbieter und Käufer zusammentreffen",
@@ -117,6 +125,7 @@
    "id": "wma09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Kartell?",
    "options": [
     "eine verbotene Absprache von Firmen über Preise",
@@ -131,6 +140,7 @@
    "id": "wma10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum sind Erdbeeren im Juni meist billiger als im Januar?",
    "options": [
     "Im Juni gibt es viel heimisches Angebot.",
@@ -145,6 +155,7 @@
    "id": "wma11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt eine Nachfragekurve normalerweise?",
    "options": [
     "Je höher der Preis, desto weniger wird nachgefragt.",
@@ -159,6 +170,7 @@
    "id": "wma12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Güter?",
    "options": [
     "Mittel, die Bedürfnisse befriedigen",
@@ -173,6 +185,7 @@
    "id": "wma13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Bedürfnis?",
    "options": [
     "der Wunsch, einen Mangel zu beseitigen",
@@ -187,6 +200,7 @@
    "id": "wma14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was beschreibt die Maslowsche Bedürfnispyramide?",
    "options": [
     "eine Rangfolge von Grundbedürfnissen bis zur Selbstverwirklichung",
@@ -201,6 +215,7 @@
    "id": "wma15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Knappheit?",
    "options": [
     "Güter reichen nicht für alle Wünsche.",
@@ -215,6 +230,7 @@
    "id": "wma16",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -240,6 +256,7 @@
    "id": "wma17",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Ein Kartell ist in Deutschland erlaubt, wenn alle Firmen zustimmen.",
    "answer": false,
    "reasons": [
@@ -254,6 +271,7 @@
    "id": "wma18",
    "lv": 1,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Bedürfnispyramide von unten nach oben.",
    "items": [
     "körperliche Grundbedürfnisse",
@@ -268,6 +286,7 @@
    "id": "wma19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum steigen Flugpreise oft in den Ferien?",
    "options": [
     "Die Nachfrage ist dann besonders hoch.",
@@ -282,6 +301,7 @@
    "id": "wma20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Marketing?",
    "options": [
     "alle Maßnahmen, um ein Produkt am Markt erfolgreich zu machen",

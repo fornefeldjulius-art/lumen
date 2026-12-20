@@ -27,6 +27,7 @@
     {
      "id": "agve-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Gegeben sind A(1 | 2 | 3) und B(4 | 0 | 5). Wie lautet die x-Koordinate (erste Koordinate) des Vektors AB?",
@@ -39,6 +40,7 @@
     {
      "id": "agve-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Gegeben sind A(1 | 2 | 3) und B(4 | 0 | 5). Wie lautet die dritte Koordinate des Vektors AB?",
@@ -51,6 +53,7 @@
     {
      "id": "agve-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Gegeben sind A(−2 | 1 | 0) und B(3 | 3 | −1). Wie lautet die x-Koordinate (erste Koordinate) des Vektors AB?",
@@ -63,6 +66,7 @@
     {
      "id": "agve-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Gegeben sind A(−2 | 1 | 0) und B(3 | 3 | −1). Wie lautet die dritte Koordinate des Vektors AB?",
@@ -75,6 +79,7 @@
     {
      "id": "agve-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Gegeben sind A(0 | 0 | 0) und B(2 | −5 | 7). Wie lautet die x-Koordinate (erste Koordinate) des Vektors AB?",
@@ -87,6 +92,7 @@
     {
      "id": "agve-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Gegeben sind A(0 | 0 | 0) und B(2 | −5 | 7). Wie lautet die dritte Koordinate des Vektors AB?",
@@ -99,6 +105,7 @@
     {
      "id": "agve-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist der Vektor (2 | 3 | 6)?",
@@ -112,6 +119,7 @@
     {
      "id": "agve-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist der Vektor (1 | 4 | 8)?",
@@ -125,6 +133,7 @@
     {
      "id": "agve-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist der Vektor (2 | 6 | 9)?",
@@ -138,6 +147,7 @@
     {
      "id": "agve-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist der Vektor (4 | 4 | 7)?",
@@ -151,6 +161,7 @@
     {
      "id": "agve-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist der Vektor (3 | 0 | 4)?",
@@ -164,6 +175,7 @@
     {
      "id": "agve-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche y-Koordinate hat der Mittelpunkt von A(2 | 4 | 6) und B(4 | 0 | 2)?",
@@ -176,6 +188,7 @@
     {
      "id": "agve-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche y-Koordinate hat der Mittelpunkt von A(−1 | 3 | 5) und B(3 | 1 | −1)?",
@@ -188,6 +201,7 @@
     {
      "id": "agve-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche y-Koordinate hat der Mittelpunkt von A(0 | 7 | 2) und B(6 | 1 | 2)?",
@@ -200,6 +214,7 @@
     {
      "id": "agve-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "A(1 | 1 | 0), B(4 | 1 | 0), C(4 | 5 | 0). ABCD ist ein Rechteck. Welche y-Koordinate hat D?",
@@ -209,6 +224,7 @@
     {
      "id": "agve-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wann sind zwei Vektoren kollinear?",
@@ -224,6 +240,7 @@
     {
      "id": "agve-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Vektoren (2 | −4 | 6) und (−1 | 2 | −3) sind kollinear.",
@@ -239,6 +256,7 @@
     {
      "id": "agve-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist ein Ortsvektor?",
@@ -254,6 +272,7 @@
     {
      "id": "agve-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für A(1 | 2 | 3) und B(4 | 6 | 3) ist AB = *(−3|−4|0)*.",
@@ -263,6 +282,7 @@
     {
      "id": "agve-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches a hat der Vektor (a | 4 | 0) die Länge 5 (a > 0)?",
@@ -285,6 +305,7 @@
     {
      "id": "agsk-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Skalarprodukt von a = (1 | 2 | 3) und b = (4 | −1 | 2).",
@@ -297,6 +318,7 @@
     {
      "id": "agsk-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Skalarprodukt von a = (2 | 0 | 5) und b = (1 | 3 | −1).",
@@ -309,6 +331,7 @@
     {
      "id": "agsk-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Skalarprodukt von a = (3 | −2 | 1) und b = (2 | 3 | 0).",
@@ -321,6 +344,7 @@
     {
      "id": "agsk-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Skalarprodukt von a = (1 | 1 | 1) und b = (2 | −3 | 1).",
@@ -333,6 +357,7 @@
     {
      "id": "agsk-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Skalarprodukt von a = (−2 | 4 | 1) und b = (3 | 1 | 2).",
@@ -345,6 +370,7 @@
     {
      "id": "agsk-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches t ist (t | 2 | 1) orthogonal zu (2 | −1 | 4)?",
@@ -358,6 +384,7 @@
     {
      "id": "agsk-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches t ist (t | 1 | 1) orthogonal zu (1 | 3 | −2)?",
@@ -371,6 +398,7 @@
     {
      "id": "agsk-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches t ist (t | −6 | 5) orthogonal zu (4 | 2 | 0)?",
@@ -384,6 +412,7 @@
     {
      "id": "agsk-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches t ist (t | 0 | −9) orthogonal zu (3 | 1 | 1)?",
@@ -397,6 +426,7 @@
     {
      "id": "agsk-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Woran erkennst du, dass zwei Vektoren senkrecht aufeinander stehen?",
@@ -412,6 +442,7 @@
     {
      "id": "agsk-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Das Skalarprodukt zweier Vektoren ist wieder ein Vektor.",
@@ -427,6 +458,7 @@
     {
      "id": "agsk-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a · a für a = (1 | 2 | 2).",
@@ -436,6 +468,7 @@
     {
      "id": "agsk-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Das Skalarprodukt zweier Vektoren ist negativ. Was folgt für den Winkel zwischen ihnen?",
@@ -451,6 +484,7 @@
     {
      "id": "agsk-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Dreieck hat die Ecken A(0 | 0 | 0), B(4 | 0 | 0), C(0 | 3 | 0). Welchen Wert hat AB · AC?",
@@ -460,6 +494,7 @@
     {
      "id": "agsk-015",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "(1 | 2 | 3) · (2 | 0 | 1) = *(2|0|3)*",
@@ -469,6 +504,7 @@
     {
      "id": "agsk-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen Vektor der Länge 1 hat die Richtung von (1 | 2 | 2)? Gib die erste Koordinate an (auf zwei Nachkommastellen).",
@@ -479,6 +515,7 @@
     {
      "id": "agsk-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen Vektor der Länge 1 hat die Richtung von (2 | 3 | 6)? Gib die erste Koordinate an (auf zwei Nachkommastellen).",
@@ -489,6 +526,7 @@
     {
      "id": "agsk-018",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen Vektor der Länge 1 hat die Richtung von (0 | 3 | 4)? Gib die erste Koordinate an (auf zwei Nachkommastellen).",
@@ -499,6 +537,7 @@
     {
      "id": "agsk-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Projektion als Anwendung des Skalarprodukts?",
@@ -514,6 +553,7 @@
     {
      "id": "agsk-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für alle Vektoren a gilt a · a ≥ 0.",
@@ -539,6 +579,7 @@
     {
      "id": "agwi-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne den Winkel zwischen (1 | 0 | 0) und (1 | 1 | 0) in Grad (auf eine Nachkommastelle).",
@@ -553,6 +594,7 @@
     {
      "id": "agwi-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne den Winkel zwischen (1 | 2 | 2) und (2 | 1 | −2) in Grad (auf eine Nachkommastelle).",
@@ -567,6 +609,7 @@
     {
      "id": "agwi-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne den Winkel zwischen (3 | 4 | 0) und (4 | 3 | 0) in Grad (auf eine Nachkommastelle).",
@@ -581,6 +624,7 @@
     {
      "id": "agwi-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne den Winkel zwischen (1 | 1 | 1) und (1 | 0 | 0) in Grad (auf eine Nachkommastelle).",
@@ -595,6 +639,7 @@
     {
      "id": "agwi-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne den Winkel zwischen (2 | 1 | 2) und (1 | 2 | 2) in Grad (auf eine Nachkommastelle).",
@@ -609,6 +654,7 @@
     {
      "id": "agwi-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Zwei Ebenen haben die Normalenvektoren (1 | 0 | 0) und (1 | 0 | 1). Unter welchem Winkel schneiden sie sich (auf eine Nachkommastelle)?",
@@ -620,6 +666,7 @@
     {
      "id": "agwi-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Zwei Ebenen haben die Normalenvektoren (0 | 0 | 1) und (1 | 1 | 1). Unter welchem Winkel schneiden sie sich (auf eine Nachkommastelle)?",
@@ -631,6 +678,7 @@
     {
      "id": "agwi-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Gerade hat den Richtungsvektor (1 | 0 | 0), eine Ebene den Normalenvektor (0 | 0 | 1). Unter welchem Winkel schneidet die Gerade die Ebene (auf eine Nachkommastelle)?",
@@ -642,6 +690,7 @@
     {
      "id": "agwi-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Gerade hat den Richtungsvektor (1 | 1 | 0), eine Ebene den Normalenvektor (1 | 0 | 0). Unter welchem Winkel schneidet die Gerade die Ebene (auf eine Nachkommastelle)?",
@@ -653,6 +702,7 @@
     {
      "id": "agwi-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Gerade hat den Richtungsvektor (0 | 1 | 1), eine Ebene den Normalenvektor (0 | 0 | 1). Unter welchem Winkel schneidet die Gerade die Ebene (auf eine Nachkommastelle)?",
@@ -664,6 +714,7 @@
     {
      "id": "agwi-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Mit welcher Formel berechnest du den Winkel zwischen zwei Vektoren?",
@@ -679,6 +730,7 @@
     {
      "id": "agwi-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Warum steht bei Gerade und Ebene sin statt cos in der Formel?",
@@ -694,6 +746,7 @@
     {
      "id": "agwi-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welchen Winkel schließen zwei Vektoren mit Skalarprodukt 0 ein?",
@@ -704,6 +757,7 @@
     {
      "id": "agwi-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen Winkel schließen (1 | 0 | 0) und (−1 | 0 | 0) ein?",
@@ -714,6 +768,7 @@
     {
      "id": "agwi-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen Winkel schließen (2 | 0 | 0) und (5 | 0 | 0) ein?",
@@ -724,6 +779,7 @@
     {
      "id": "agwi-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Der Schnittwinkel zweier Geraden ist immer höchstens 90°.",
@@ -739,6 +795,7 @@
     {
      "id": "agwi-017",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Bringe die Schritte zur Winkelberechnung zwischen zwei Geraden in die richtige Reihenfolge.",
@@ -753,6 +810,7 @@
     {
      "id": "agwi-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Im Dreieck A(0 | 0 | 0), B(4 | 0 | 0), C(1 | 3 | 0): Wie groß ist der Winkel bei A (auf eine Nachkommastelle)?",
@@ -764,6 +822,7 @@
     {
      "id": "agwi-019",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist der Winkel zwischen der Raumdiagonale (1 | 1 | 1) eines Würfels und einer Kante (0 | 0 | 1)? (auf eine Nachkommastelle)",
@@ -775,6 +834,7 @@
     {
      "id": "agwi-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie berechnest du den Schnittwinkel zweier Ebenen?",
@@ -786,6 +846,82 @@
      ],
      "loesung": "über den Winkel zwischen ihren Normalenvektoren",
      "erklaerung": "cos(α) = |n₁ · n₂| : (|n₁| · |n₂|)."
+    },
+    {
+     "id": "agwi-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Mit welcher Formel berechnest du den Winkel zwischen zwei Vektoren a und b?",
+     "optionen": [
+      "cos α = (a · b) : (|a| · |b|)",
+      "sin α = a · b",
+      "tan α = |a| : |b|",
+      "α = a · b"
+     ],
+     "loesung": "cos α = (a · b) : (|a| · |b|)",
+     "erklaerung": "Skalarprodukt geteilt durch das Produkt der Beträge.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "agwi-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Das Skalarprodukt zweier Vektoren (beide nicht null) ist 0. Welchen Winkel schließen sie ein?",
+     "optionen": [
+      "90°",
+      "0°",
+      "45°",
+      "180°"
+     ],
+     "loesung": "90°",
+     "erklaerung": "Orthogonale Vektoren haben das Skalarprodukt 0.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "agwi-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Winkel zwischen Gerade und Ebene: Welche Winkelfunktion verwendest du mit Richtungsvektor und Normalenvektor?",
+     "optionen": [
+      "den Sinus",
+      "den Kosinus",
+      "den Tangens",
+      "keine Winkelfunktion"
+     ],
+     "loesung": "den Sinus",
+     "erklaerung": "Der Normalenvektor steht senkrecht zur Ebene, daher Sinus statt Kosinus.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "agwi-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Du hast a · b = 6, |a| = 2 und |b| = 6 berechnet. Welcher Schritt kommt als Nächstes?",
+     "optionen": [
+      "cos α = 6 : 12 = 0,5 bilden, also α = 60°",
+      "α = 6° ablesen",
+      "cos α = 6 · 12 bilden",
+      "α = 2 · 6 = 12°"
+     ],
+     "loesung": "cos α = 6 : 12 = 0,5 bilden, also α = 60°",
+     "erklaerung": "Skalarprodukt durch Produkt der Beträge.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -800,6 +936,7 @@
     {
      "id": "agge-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 1 | 1) + t · (1 | 2 | 3). Welche z-Koordinate hat der Punkt für t = 2?",
@@ -812,6 +949,7 @@
     {
      "id": "agge-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 1 | 1) + t · (1 | 2 | 3). Der Punkt P(3 | 5 | 7) liegt auf g. Für welches t?",
@@ -824,6 +962,7 @@
     {
      "id": "agge-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 2 | −1) + t · (2 | −1 | 1). Welche z-Koordinate hat der Punkt für t = 3?",
@@ -836,6 +975,7 @@
     {
      "id": "agge-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 2 | −1) + t · (2 | −1 | 1). Der Punkt P(6 | −1 | 2) liegt auf g. Für welches t?",
@@ -848,6 +988,7 @@
     {
      "id": "agge-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "g: x = (3 | 0 | 2) + t · (−1 | 1 | 4). Welche z-Koordinate hat der Punkt für t = -2?",
@@ -860,6 +1001,7 @@
     {
      "id": "agge-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (3 | 0 | 2) + t · (−1 | 1 | 4). Der Punkt P(5 | −2 | −6) liegt auf g. Für welches t?",
@@ -872,6 +1014,7 @@
     {
      "id": "agge-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "g: x = (2 | 5 | 0) + t · (0 | 1 | −2). Welche z-Koordinate hat der Punkt für t = 4?",
@@ -884,6 +1027,7 @@
     {
      "id": "agge-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (2 | 5 | 0) + t · (0 | 1 | −2). Der Punkt P(2 | 9 | −8) liegt auf g. Für welches t?",
@@ -896,6 +1040,7 @@
     {
      "id": "agge-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Liegt P(3 | 5 | 8) auf g: x = (1 | 1 | 1) + t · (1 | 2 | 3)?",
@@ -911,6 +1056,7 @@
     {
      "id": "agge-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie heißt p in g: x = p + t · u?",
@@ -926,6 +1072,7 @@
     {
      "id": "agge-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Gerade geht durch A(1 | 0 | 2) und B(3 | 1 | 5)?",
@@ -941,6 +1088,7 @@
     {
      "id": "agge-012",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Gerade im Raum hat genau eine Parameterdarstellung.",
@@ -956,6 +1104,7 @@
     {
      "id": "agge-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (2 | 1 | 0) + t · (1 | 0 | 1). Für welches t schneidet g die x-y-Ebene (z = 0)?",
@@ -965,6 +1114,7 @@
     {
      "id": "agge-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 2 | 6) + t · (1 | 1 | −2). In welchem Punkt schneidet g die x-y-Ebene? Gib die x-Koordinate an.",
@@ -974,6 +1124,7 @@
     {
      "id": "agge-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Flugzeug fliegt geradlinig: x = (0 | 0 | 1) + t · (100 | 50 | 2), t in Minuten, Angaben in km. Wie hoch ist es nach 10 Minuten?",
@@ -989,6 +1140,7 @@
     {
      "id": "agge-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Das Flugzeug fliegt nach x = (0 | 0 | 1) + t · (6 | 8 | 0), t in Minuten, Angaben in km. Wie schnell ist es in km pro Minute?",
@@ -999,6 +1151,7 @@
     {
      "id": "agge-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g geht durch A(2 | 0 | 1) und B(5 | 3 | 1). Welche erste Koordinate hat der Richtungsvektor AB?",
@@ -1008,6 +1161,7 @@
     {
      "id": "agge-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Gerade ist parallel zur x-Achse?",
@@ -1023,6 +1177,7 @@
     {
      "id": "agge-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Punkte mit 0 ≤ t ≤ 1 auf x = A + t · AB bilden die Strecke von A nach B.",
@@ -1038,6 +1193,7 @@
     {
      "id": "agge-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (4 | 0 | 2) + t · (−1 | 2 | 0). Für welches t liegt der Punkt in der y-z-Ebene (x = 0)?",
@@ -1058,6 +1214,7 @@
     {
      "id": "ageb-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Liegt P(1 | 1 | 0) in E: 2x + y − z = 3?",
@@ -1074,6 +1231,7 @@
     {
      "id": "ageb-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "E: 2x + y − z = 3. Wo schneidet die Ebene die x-Achse? Gib die x-Koordinate an.",
@@ -1087,6 +1245,7 @@
     {
      "id": "ageb-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Liegt P(0 | 0 | 2) in E: x + 2y + 3z = 6?",
@@ -1103,6 +1262,7 @@
     {
      "id": "ageb-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "E: x + 2y + 3z = 6. Wo schneidet die Ebene die x-Achse? Gib die x-Koordinate an.",
@@ -1116,6 +1276,7 @@
     {
      "id": "ageb-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Liegt P(4 | 5 | 0) in E: 3x + 4z = 12?",
@@ -1132,6 +1293,7 @@
     {
      "id": "ageb-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "E: 3x + 4z = 12. Wo schneidet die Ebene die x-Achse? Gib die x-Koordinate an.",
@@ -1145,6 +1307,7 @@
     {
      "id": "ageb-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Liegt P(2 | 0 | 1) in E: x − y + 2z = 4?",
@@ -1161,6 +1324,7 @@
     {
      "id": "ageb-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "E: x − y + 2z = 4. Wo schneidet die Ebene die x-Achse? Gib die x-Koordinate an.",
@@ -1174,6 +1338,7 @@
     {
      "id": "ageb-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "E: x = (0 | 0 | 0) + r · (1 | 0 | 0) + s · (0 | 1 | 0). Wandle in die Koordinatenform n₁x + n₂y + n₃z = d mit n = (0 | 0 | 1) um. Wie groß ist d?",
@@ -1186,6 +1351,7 @@
     {
      "id": "ageb-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "E: x = (1 | 1 | 1) + r · (1 | 2 | 0) + s · (0 | 1 | 1). Wandle in die Koordinatenform n₁x + n₂y + n₃z = d mit n = (2 | −1 | 1) um. Wie groß ist d?",
@@ -1198,6 +1364,7 @@
     {
      "id": "ageb-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "E: x = (0 | 0 | 2) + r · (2 | 0 | 1) + s · (0 | 3 | 1). Wandle in die Koordinatenform n₁x + n₂y + n₃z = d mit n = (−3 | −2 | 6) um. Wie groß ist d?",
@@ -1210,6 +1377,7 @@
     {
      "id": "ageb-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was kannst du an der Koordinatenform 2x − y + 4z = 7 direkt ablesen?",
@@ -1225,6 +1393,7 @@
     {
      "id": "ageb-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Ebene ist die x-y-Ebene?",
@@ -1240,6 +1409,7 @@
     {
      "id": "ageb-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Ebene 3x + 2y = 6 ist parallel zur z-Achse.",
@@ -1255,6 +1425,7 @@
     {
      "id": "ageb-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Punkte, die nicht auf einer Geraden liegen, legen eine Ebene fest?",
@@ -1270,6 +1441,7 @@
     {
      "id": "ageb-016",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne die Formen zu.",
@@ -1296,6 +1468,7 @@
     {
      "id": "ageb-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Ebene ist parallel zur x-y-Ebene und geht durch (1 | 2 | 5)?",
@@ -1311,6 +1484,7 @@
     {
      "id": "ageb-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "E: 2x + 3y + z = d geht durch P(1 | 1 | 1). Wie groß ist d?",
@@ -1320,6 +1494,7 @@
     {
      "id": "ageb-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "E: x + 2y + 2z = 8. Welchen Wert hat z im Punkt P(2 | 1 | z) der Ebene?",
@@ -1329,6 +1504,7 @@
     {
      "id": "ageb-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Normalenvektor ist n = (1 | 1 | 0). Welcher Vektor liegt in der Ebene (ist senkrecht zu n)?",
@@ -1354,6 +1530,7 @@
     {
      "id": "agkr-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (1 | 0 | 0) und b = (0 | 1 | 0). Gib die erste Koordinate an.",
@@ -1366,6 +1543,7 @@
     {
      "id": "agkr-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (1 | 0 | 0) und b = (0 | 1 | 0). Gib die dritte Koordinate an.",
@@ -1378,6 +1556,7 @@
     {
      "id": "agkr-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (1 | 2 | 3) und b = (4 | 5 | 6). Gib die erste Koordinate an.",
@@ -1390,6 +1569,7 @@
     {
      "id": "agkr-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (1 | 2 | 3) und b = (4 | 5 | 6). Gib die dritte Koordinate an.",
@@ -1402,6 +1582,7 @@
     {
      "id": "agkr-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (2 | 0 | 1) und b = (1 | 3 | 0). Gib die erste Koordinate an.",
@@ -1414,6 +1595,7 @@
     {
      "id": "agkr-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (2 | 0 | 1) und b = (1 | 3 | 0). Gib die dritte Koordinate an.",
@@ -1426,6 +1608,7 @@
     {
      "id": "agkr-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (3 | −1 | 2) und b = (1 | 2 | −1). Gib die erste Koordinate an.",
@@ -1438,6 +1621,7 @@
     {
      "id": "agkr-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne a × b für a = (3 | −1 | 2) und b = (1 | 2 | −1). Gib die dritte Koordinate an.",
@@ -1450,6 +1634,7 @@
     {
      "id": "agkr-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist der Flächeninhalt des Parallelogramms, das von (3 | 0 | 0) und (0 | 4 | 0) aufgespannt wird?",
@@ -1463,6 +1648,7 @@
     {
      "id": "agkr-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist der Flächeninhalt des Parallelogramms, das von (2 | 0 | 0) und (1 | 3 | 0) aufgespannt wird?",
@@ -1476,6 +1662,7 @@
     {
      "id": "agkr-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist der Flächeninhalt des Parallelogramms, das von (1 | 2 | 2) und (2 | 1 | −2) aufgespannt wird?",
@@ -1489,6 +1676,7 @@
     {
      "id": "agkr-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist der Flächeninhalt des Dreiecks A(0 | 0 | 0), B(4 | 0 | 0), C(0 | 3 | 0)?",
@@ -1498,6 +1686,7 @@
     {
      "id": "agkr-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist das Volumen des Spats aus (2 | 0 | 0), (0 | 3 | 0) und (0 | 0 | 4)?",
@@ -1507,6 +1696,7 @@
     {
      "id": "agkr-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was gilt für a × b?",
@@ -1522,6 +1712,7 @@
     {
      "id": "agkr-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Es gilt a × b = b × a.",
@@ -1537,6 +1728,7 @@
     {
      "id": "agkr-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet a × b = (0 | 0 | 0) für a, b ≠ 0?",
@@ -1552,6 +1744,7 @@
     {
      "id": "agkr-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist (1 | 0 | 0) × (0 | 1 | 0)?",
@@ -1561,6 +1754,7 @@
     {
      "id": "agkr-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne (0 | 1 | 0) × (0 | 0 | 1). Gib die erste Koordinate an.",
@@ -1570,6 +1764,7 @@
     {
      "id": "agkr-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wofür nutzt du das Kreuzprodukt in der Ebenengeometrie besonders oft?",
@@ -1585,6 +1780,7 @@
     {
      "id": "agkr-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist das Volumen der Pyramide über dem Spat aus (2 | 0 | 0), (0 | 3 | 0) und (0 | 0 | 4)? (dreiseitige Pyramide = ein Sechstel des Spats)",
@@ -1605,6 +1801,7 @@
     {
      "id": "agla-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 0 | 0) + t · (1 | 1 | 0) und h: x = (0 | 1 | 0) + s · (2 | 2 | 0). Wie liegen g und h zueinander?",
@@ -1623,6 +1820,7 @@
     {
      "id": "agla-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 0 | 0) + t · (1 | 1 | 0) und h: x = (3 | 2 | 0) + s · (−1 | −1 | 0). Wie liegen g und h zueinander?",
@@ -1641,6 +1839,7 @@
     {
      "id": "agla-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 0 | 0) + t · (1 | 0 | 0) und h: x = (0 | 1 | 0) + s · (0 | 0 | 1). Wie liegen g und h zueinander?",
@@ -1659,6 +1858,7 @@
     {
      "id": "agla-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 0 | 0) + t · (1 | 1 | 1) und h: x = (2 | 0 | 0) + s · (0 | 1 | 1). Wie liegen g und h zueinander?",
@@ -1677,6 +1877,7 @@
     {
      "id": "agla-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 2 | 3) + t · (0 | 0 | 1) und h: x = (1 | 2 | 0) + s · (0 | 0 | 5). Wie liegen g und h zueinander?",
@@ -1695,6 +1896,7 @@
     {
      "id": "agla-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 0 | 0) + t · (1 | 1 | 1) schneidet E: x + y + z = 6. Für welches t?",
@@ -1708,6 +1910,7 @@
     {
      "id": "agla-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 1 | 1) + t · (1 | 0 | 1) schneidet E: 2x + z = 5. Für welches t?",
@@ -1721,6 +1924,7 @@
     {
      "id": "agla-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 2 | 0) + t · (1 | 0 | 2) schneidet E: z = 4. Für welches t?",
@@ -1734,6 +1938,7 @@
     {
      "id": "agla-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Schneidet g: x = (0 | 0 | 0) + t · (1 | 1 | 0) die Ebene E: x − y = 2?",
@@ -1752,6 +1957,7 @@
     {
      "id": "agla-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Zwei Ebenen haben die Normalenvektoren (1 | 2 | 3) und (2 | 4 | 6). Was folgt?",
@@ -1767,6 +1973,7 @@
     {
      "id": "agla-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Schnittmenge zweier nicht paralleler Ebenen im Raum?",
@@ -1782,6 +1989,7 @@
     {
      "id": "agla-012",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Bringe die Prüfung der Lage zweier Geraden in die richtige Reihenfolge.",
@@ -1796,6 +2004,7 @@
     {
      "id": "agla-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Zwei Geraden in der x-y-Ebene können windschief sein.",
@@ -1811,6 +2020,7 @@
     {
      "id": "agla-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wann liegt eine Gerade in einer Ebene?",
@@ -1826,6 +2036,7 @@
     {
      "id": "agla-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 0 | 0) + t · (1 | 2 | 3) schneidet E: x = 3. Welche x-Koordinate hat der Schnittpunkt?",
@@ -1839,6 +2050,7 @@
     {
      "id": "agla-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (0 | 0 | 5) + t · (1 | 1 | 0) schneidet E: x + y = 4. Welche x-Koordinate hat der Schnittpunkt?",
@@ -1852,6 +2064,7 @@
     {
      "id": "agla-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "g: x = (1 | 0 | 0) + t · (2 | 1 | 1) schneidet E: y + z = 6. Welche x-Koordinate hat der Schnittpunkt?",
@@ -1865,6 +2078,7 @@
     {
      "id": "agla-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Ebenen E₁: x + y + z = 1 und E₂: x + y + z = 4. Wie liegen sie zueinander?",
@@ -1880,6 +2094,7 @@
     {
      "id": "agla-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Stehen die Ebenen x + 2y − z = 0 und 2x − y = 5 senkrecht aufeinander?",
@@ -1895,6 +2110,7 @@
     {
      "id": "agla-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Haben zwei Geraden im Raum keinen Schnittpunkt, sind sie parallel.",
@@ -1921,6 +2137,7 @@
     {
      "id": "agab-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie weit ist der Punkt Q(4 | 5 | 6) von der Ebene E: 2x + y + 2z = 3 entfernt?",
@@ -1934,6 +2151,7 @@
     {
      "id": "agab-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie weit ist der Punkt Q(3 | 3 | 3) von der Ebene E: x + 2y + 2z = 0 entfernt?",
@@ -1947,6 +2165,7 @@
     {
      "id": "agab-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie weit ist der Punkt Q(1 | 5 | 5) von der Ebene E: 3y + 4z = 5 entfernt?",
@@ -1960,6 +2179,7 @@
     {
      "id": "agab-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie weit ist der Punkt Q(0 | 0 | 10) von der Ebene E: 2x − 2y + z = 1 entfernt?",
@@ -1973,6 +2193,7 @@
     {
      "id": "agab-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie weit ist der Punkt Q(1 | 1 | 1) von der Ebene E: 6x + 2y + 3z = 7 entfernt?",
@@ -1986,6 +2207,7 @@
     {
      "id": "agab-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie weit sind A(1 | 2 | 3) und B(3 | 4 | 4) voneinander entfernt?",
@@ -1999,6 +2221,7 @@
     {
      "id": "agab-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie weit sind A(0 | 0 | 0) und B(2 | 3 | 6) voneinander entfernt?",
@@ -2012,6 +2235,7 @@
     {
      "id": "agab-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie weit sind A(−1 | 2 | 0) und B(3 | 2 | 3) voneinander entfernt?",
@@ -2025,6 +2249,7 @@
     {
      "id": "agab-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie weit ist der Punkt (3 | 4 | 7) von der x-y-Ebene entfernt?",
@@ -2034,6 +2259,7 @@
     {
      "id": "agab-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie weit sind die parallelen Ebenen x + 2y + 2z = 3 und x + 2y + 2z = 12 voneinander entfernt?",
@@ -2043,6 +2269,7 @@
     {
      "id": "agab-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie weit ist P(1 | 1 | 0) von der Geraden g: x = (0 | 0 | 0) + t · (0 | 0 | 1) (der z-Achse) entfernt? (auf zwei Nachkommastellen)",
@@ -2056,6 +2283,7 @@
     {
      "id": "agab-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Hessesche Normalform?",
@@ -2071,6 +2299,7 @@
     {
      "id": "agab-013",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Bringe die Schritte für den Abstand Punkt–Gerade (Lotfußpunktverfahren) in die richtige Reihenfolge.",
@@ -2085,6 +2314,7 @@
     {
      "id": "agab-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Der Abstand eines Punktes von einer Ebene wird senkrecht zur Ebene gemessen.",
@@ -2100,6 +2330,7 @@
     {
      "id": "agab-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie weit ist der Ursprung von der Ebene 2x + y + 2z = 9 entfernt?",
@@ -2109,6 +2340,7 @@
     {
      "id": "agab-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie berechnet man den Abstand zweier windschiefer Geraden?",
@@ -2124,6 +2356,7 @@
     {
      "id": "agab-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Flugzeug fliegt über eine schräge Hangebene 2x + y + 2z = 0 (in km). Wie hoch fliegt es über dem Hang, wenn es bei (1 | 1 | 2) ist?",
@@ -2135,6 +2368,7 @@
     {
      "id": "agab-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie weit ist der Punkt (0 | 0 | 0) von der Ebene z = 4 entfernt?",
@@ -2144,6 +2378,7 @@
     {
      "id": "agab-019",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für welche positive Zahl a hat Q(0 | 0 | a) von der Ebene 2x + y + 2z = 0 den Abstand 4?",
@@ -2153,6 +2388,7 @@
     {
      "id": "agab-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Warum teilt man in der Abstandsformel durch |n|?",
@@ -2178,6 +2414,7 @@
     {
      "id": "aglg-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + y + z = 6; x − y + 2z = 5; 2x + y − z = 1. Wie groß ist x?",
@@ -2190,6 +2427,7 @@
     {
      "id": "aglg-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + y + z = 6; x − y + 2z = 5; 2x + y − z = 1. Wie groß ist y?",
@@ -2202,6 +2440,7 @@
     {
      "id": "aglg-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + y + z = 6; x − y + 2z = 5; 2x + y − z = 1. Wie groß ist z?",
@@ -2214,6 +2453,7 @@
     {
      "id": "aglg-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + y + z = 6; x − y + 2z = 5; 2x + y − z = 1. Wie groß ist x + y + z?",
@@ -2226,6 +2466,7 @@
     {
      "id": "aglg-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem 2x + y = 5; y + z = 1; x + z = 5. Wie groß ist y?",
@@ -2238,6 +2479,7 @@
     {
      "id": "aglg-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem 2x + y = 5; y + z = 1; x + z = 5. Wie groß ist z?",
@@ -2250,6 +2492,7 @@
     {
      "id": "aglg-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem 2x + y = 5; y + z = 1; x + z = 5. Wie groß ist x + y + z?",
@@ -2262,6 +2505,7 @@
     {
      "id": "aglg-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + 2y − z = 1; 2x − y + z = 5; x + y + z = 3. Wie groß ist y?",
@@ -2274,6 +2518,7 @@
     {
      "id": "aglg-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + 2y − z = 1; 2x − y + z = 5; x + y + z = 3. Wie groß ist z?",
@@ -2286,6 +2531,7 @@
     {
      "id": "aglg-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x + 2y − z = 1; 2x − y + z = 5; x + y + z = 3. Wie groß ist x + y + z?",
@@ -2298,6 +2544,7 @@
     {
      "id": "aglg-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem 3x + z = −2; x + y = 3; 2y + z = 9. Wie groß ist y?",
@@ -2310,6 +2557,7 @@
     {
      "id": "aglg-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem 3x + z = −2; x + y = 3; 2y + z = 9. Wie groß ist z?",
@@ -2322,6 +2570,7 @@
     {
      "id": "aglg-013",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem 3x + z = −2; x + y = 3; 2y + z = 9. Wie groß ist x + y + z?",
@@ -2334,6 +2583,7 @@
     {
      "id": "aglg-014",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x − y = 3; y − z = −1; x + z = 8. Wie groß ist y?",
@@ -2346,6 +2596,7 @@
     {
      "id": "aglg-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x − y = 3; y − z = −1; x + z = 8. Wie groß ist z?",
@@ -2358,6 +2609,7 @@
     {
      "id": "aglg-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das Gleichungssystem x − y = 3; y − z = −1; x + z = 8. Wie groß ist x + y + z?",
@@ -2370,6 +2622,7 @@
     {
      "id": "aglg-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Löse: x + y = 5 und 2x − y = 1. Wie groß ist x?",
@@ -2380,6 +2633,7 @@
     {
      "id": "aglg-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Löse: 2x + 3y = 12 und x − y = 1. Wie groß ist x?",
@@ -2390,6 +2644,7 @@
     {
      "id": "aglg-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Löse: 3x − 2y = 4 und x + y = 3. Wie groß ist x?",
@@ -2400,6 +2655,7 @@
     {
      "id": "aglg-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Gleichungssystem führt im Gauß-Verfahren auf die Zeile 0 = 5. Was folgt?",
@@ -2415,6 +2671,7 @@
     {
      "id": "aglg-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Gleichungssystem mit 3 Unbekannten führt auf die Zeile 0 = 0, sonst keine Widersprüche. Was folgt meist?",
@@ -2430,6 +2687,7 @@
     {
      "id": "aglg-022",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Bringe das Gauß-Verfahren in die richtige Reihenfolge.",
@@ -2444,6 +2702,7 @@
     {
      "id": "aglg-023",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Man darf eine Gleichung mit einer Zahl ungleich 0 multiplizieren, ohne die Lösungsmenge zu ändern.",
@@ -2459,6 +2718,7 @@
     {
      "id": "aglg-024",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse: x + y = 10 und x − y = 4. Wie groß ist y?",
@@ -2468,11 +2728,107 @@
     {
      "id": "aglg-025",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Eine Parabel f(x) = ax² + bx + c geht durch (0 | 1), (1 | 2) und (−1 | 4). Wie groß ist a?",
      "loesung": 2,
      "erklaerung": "c = 1, a + b + 1 = 2, a − b + 1 = 4. Addieren: 2a + 2 = 6, also a = 2 (b = −1)."
+    },
+    {
+     "id": "aglg-026",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Gauß-Verfahren für drei Gleichungen: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "eine Variable in zwei Gleichungen eliminieren",
+      "mit den zwei neuen Gleichungen die nächste Variable eliminieren",
+      "die letzte Variable ausrechnen",
+      "rückwärts einsetzen",
+      "Probe machen"
+     ],
+     "erklaerung": "Ziel ist die Stufenform.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "aglg-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Nach dem Gauß-Verfahren steht in der letzten Zeile 0 = 5. Was bedeutet das?",
+     "optionen": [
+      "Das System hat keine Lösung.",
+      "Es gibt unendlich viele Lösungen.",
+      "Es gibt genau eine Lösung.",
+      "z = 5"
+     ],
+     "loesung": "Das System hat keine Lösung.",
+     "erklaerung": "Ein Widerspruch zeigt: Die Gleichungen passen nicht zusammen.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "aglg-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Nach dem Gauß-Verfahren steht in der letzten Zeile 0 = 0, sonst gibt es keinen Widerspruch. Was folgt bei drei Unbekannten?",
+     "optionen": [
+      "Es gibt unendlich viele Lösungen.",
+      "Das System hat keine Lösung.",
+      "Es gibt genau eine Lösung.",
+      "Alle Unbekannten sind 0."
+     ],
+     "loesung": "Es gibt unendlich viele Lösungen.",
+     "erklaerung": "Eine Gleichung fällt weg, eine Variable bleibt frei wählbar.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "aglg-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "x + y = 5 und x − y = 1. Wie groß ist x?",
+     "optionen": [
+      "3",
+      "2",
+      "4",
+      "6"
+     ],
+     "loesung": "3",
+     "erklaerung": "Addieren: 2x = 6, also x = 3.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "aglg-030",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "x + y = 7 und y = 2. Welcher Schritt kommt als Nächstes?",
+     "optionen": [
+      "y = 2 in die erste Gleichung einsetzen",
+      "beide Gleichungen multiplizieren",
+      "x = 2 setzen",
+      "die Gleichungen subtrahieren"
+     ],
+     "loesung": "y = 2 in die erste Gleichung einsetzen",
+     "erklaerung": "Dann x + 2 = 7, also x = 5.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -2487,6 +2843,7 @@
     {
      "id": "agma-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne M · v mit M = [(1 2) ; (3 4)] (zeilenweise) und v = (1 | 1). Gib die erste Koordinate an.",
@@ -2500,6 +2857,7 @@
     {
      "id": "agma-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne M · v mit M = [(2 0) ; (1 3)] (zeilenweise) und v = (4 | −1). Gib die erste Koordinate an.",
@@ -2513,6 +2871,7 @@
     {
      "id": "agma-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne M · v mit M = [(0,5 0,2) ; (0,5 0,8)] (zeilenweise) und v = (100 | 200). Gib die erste Koordinate an.",
@@ -2526,6 +2885,7 @@
     {
      "id": "agma-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne M · v mit M = [(1 0 2) ; (0 1 1) ; (3 1 0)] (zeilenweise) und v = (1 | 2 | 3). Gib die erste Koordinate an.",
@@ -2539,6 +2899,7 @@
     {
      "id": "agma-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Zwei Anbieter A und B. Jedes Jahr bleiben 80 % der Kunden von A bei A, die übrigen wechseln zu B. Von B wechseln 10 % zu A. Jetzt hat A 1000 und B 500 Kunden. Wie viele Kunden hat A nach einem Jahr?",
@@ -2551,6 +2912,7 @@
     {
      "id": "agma-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Zwei Anbieter A und B mit zusammen 1500 Kunden. Jedes Jahr bleiben 80 % von A bei A, von B wechseln 10 % zu A. Wie viele Kunden hat A in der stabilen Verteilung (Grenzverteilung)?",
@@ -2564,6 +2926,7 @@
     {
      "id": "agma-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Zwei Anbieter A und B. Jedes Jahr bleiben 90 % der Kunden von A bei A, die übrigen wechseln zu B. Von B wechseln 20 % zu A. Jetzt hat A 600 und B 400 Kunden. Wie viele Kunden hat A nach einem Jahr?",
@@ -2576,6 +2939,7 @@
     {
      "id": "agma-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Zwei Anbieter A und B mit zusammen 1000 Kunden. Jedes Jahr bleiben 90 % von A bei A, von B wechseln 20 % zu A. Wie viele Kunden hat A in der stabilen Verteilung (Grenzverteilung)?",
@@ -2589,6 +2953,7 @@
     {
      "id": "agma-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Zwei Anbieter A und B. Jedes Jahr bleiben 70 % der Kunden von A bei A, die übrigen wechseln zu B. Von B wechseln 30 % zu A. Jetzt hat A 200 und B 800 Kunden. Wie viele Kunden hat A nach einem Jahr?",
@@ -2601,6 +2966,7 @@
     {
      "id": "agma-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Zwei Anbieter A und B mit zusammen 1000 Kunden. Jedes Jahr bleiben 70 % von A bei A, von B wechseln 30 % zu A. Wie viele Kunden hat A in der stabilen Verteilung (Grenzverteilung)?",
@@ -2614,6 +2980,7 @@
     {
      "id": "agma-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was gilt für jede Spalte einer stochastischen Übergangsmatrix (Spalte = von wo, Zeile = wohin)?",
@@ -2629,6 +2996,7 @@
     {
      "id": "agma-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was beschreibt M² bei einem Übergangsprozess?",
@@ -2644,6 +3012,7 @@
     {
      "id": "agma-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist eine stationäre (stabile) Verteilung v?",
@@ -2659,6 +3028,7 @@
     {
      "id": "agma-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Einträge hat die Einheitsmatrix E (2 × 2) auf der Hauptdiagonalen?",
@@ -2668,6 +3038,7 @@
     {
      "id": "agma-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für Matrizen gilt immer A · B = B · A.",
@@ -2683,6 +3054,7 @@
     {
      "id": "agma-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "A = [(1 2) ; (0 1)]. Welcher Eintrag steht in A² oben rechts?",
@@ -2692,6 +3064,7 @@
     {
      "id": "agma-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Bedingung gilt für das Produkt A · B einer (2 × 3)-Matrix A und einer Matrix B?",
@@ -2707,6 +3080,7 @@
     {
      "id": "agma-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Population: Jungtiere J, Alttiere A. Jedes Alttier bekommt pro Jahr 3 Junge, 40 % der Jungtiere werden Alttiere, alle Alttiere sterben. Jetzt: J = 100, A = 50. Wie viele Alttiere gibt es nach einem Jahr?",
@@ -2716,6 +3090,7 @@
     {
      "id": "agma-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Gleiche Population: Jedes Alttier bekommt 3 Junge, 40 % der Jungtiere werden Alttiere. Jetzt: J = 100, A = 50. Wie viele Jungtiere gibt es nach einem Jahr?",
@@ -2725,6 +3100,7 @@
     {
      "id": "agma-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Einträge hat eine (3 × 4)-Matrix?",

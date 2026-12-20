@@ -31,7 +31,7 @@ export function openWriting(p, onClose) {
   top.append(close, title);
   const body = h('div', 's-body');
   const foot = h('div', 's-foot');
-  const btn = h('button', 'btn primary wide');
+  const btn = h('button', 'btn primary wide s-main');
   foot.append(btn);
   root.append(top, body, foot);
   const ov = overlay(() => { store.save(); root.hidden = true; root.replaceChildren(); document.body.style.overflow = ''; onClose && onClose(); });

@@ -5,6 +5,7 @@
    "id": "ncs01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt der pH-Wert an?",
    "options": [
     "wie sauer oder basisch eine Lösung ist",
@@ -19,6 +20,7 @@
    "id": "ncs02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher pH-Wert ist neutral?",
    "options": [
     "7",
@@ -33,6 +35,7 @@
    "id": "ncs03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Ein pH-Wert von 2 bedeutet …",
    "options": [
     "stark sauer",
@@ -47,6 +50,7 @@
    "id": "ncs04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Stoff ist basisch?",
    "options": [
     "Seifenlauge",
@@ -61,6 +65,7 @@
    "id": "ncs05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Teilchen ist typisch für saure Lösungen?",
    "options": [
     "Oxonium-Ionen (H₃O⁺)",
@@ -75,6 +80,7 @@
    "id": "ncs06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was passiert bei einer Neutralisation?",
    "options": [
     "Säure und Base reagieren zu Wasser und einem Salz.",
@@ -89,6 +95,7 @@
    "id": "ncs07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Säure ist im Magen?",
    "options": [
     "Salzsäure",
@@ -103,6 +110,7 @@
    "id": "ncs08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Säure ist in Essig?",
    "options": [
     "Essigsäure",
@@ -117,6 +125,7 @@
    "id": "ncs09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Womit kann man zu Hause prüfen, ob etwas sauer ist?",
    "options": [
     "mit Rotkohlsaft als Indikator",
@@ -131,6 +140,7 @@
    "id": "ncs10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie verändert sich die Säurekonzentration, wenn der pH-Wert um 1 sinkt?",
    "options": [
     "Sie wird zehnmal so groß.",
@@ -145,6 +155,7 @@
    "id": "ncs11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Schutzmaßnahme ist beim Umgang mit Säuren Pflicht?",
    "options": [
     "Schutzbrille tragen",
@@ -159,6 +170,7 @@
    "id": "ncs12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt die Formel von Natronlauge (gelöst)?",
    "options": [
     "NaOH",
@@ -173,6 +185,7 @@
    "id": "ncs13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist saurer Regen?",
    "options": [
     "Regen, der durch gelöste Abgase wie Schwefeldioxid sauer ist",
@@ -187,6 +200,7 @@
    "id": "ncs14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was schmeckt sauer?",
    "options": [
     "Zitrone",
@@ -201,6 +215,7 @@
    "id": "ncs15",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die pH-Werte zu.",
    "pairs": [
     [
@@ -226,6 +241,7 @@
    "id": "ncs16",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Basen sind harmlos, nur Säuren sind gefährlich.",
    "answer": false,
    "reasons": [
@@ -240,6 +256,7 @@
    "id": "ncs17",
    "lv": 1,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne von sauer nach basisch.",
    "items": [
     "Zitronensaft",
@@ -253,6 +270,7 @@
    "id": "ncs18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Stufen hat die übliche pH-Skala von 0 bis 14, wenn man die 0 mitzählt?",
    "answer": 15,
    "explain": "0, 1, 2, …, 14: das sind 15 Werte."
@@ -261,6 +279,7 @@
    "id": "ncs19",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Bei der Neutralisation wird Wärme frei.",
    "answer": true,
    "reasons": [
@@ -275,6 +294,7 @@
    "id": "ncs20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür nutzt man Backpulver mit Säure im Teig?",
    "options": [
     "Es entsteht CO₂ und der Teig geht auf.",

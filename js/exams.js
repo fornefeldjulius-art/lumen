@@ -5,7 +5,8 @@ import { content } from './content.js';
 import { h, backBar, toast } from './ui.js';
 import { navigate } from './nav.js';
 import { FAECHER, fachName, profile } from './profile.js';
-import { topicFach } from './learn.js';
+import { topicFach, visibleTopic, readiness } from './learn.js';
+export const KINDS = [['klassenarbeit', 'Klassenarbeit'], ['test', 'Test'], ['pruefung', 'Prüfung']];
 
 const exams = () => store.state.exams;
 export const daysLeft = e => (e.date ? keyToNum(e.date) - dayNum() : null);
@@ -63,7 +64,8 @@ export function examList() {
     const d = daysLeft(e);
     const it = h('button', 'list-item plain' + (d != null && d < 0 ? ' past' : ''));
     const left = h('div', 'stack-s'); left.style.gap = '2px';
-    left.append(h('span', null, e.name), h('span', 'pct', [subjectLabel(e.subject), e.date ? formatDate(e.date) : 'ohne Datum', e.topics.length ? e.topics.length + ' Themen' : ''].filter(Boolean).join(' · ')));
+    const ready = e.sprints && d != null && d >= 0 ? `Bereit ${Math.round(readiness(e) * 100)} %` : '';
+    left.append(h('span', null, e.name), h('span', 'pct', [(KINDS.find(k => k[0] === e.kind) || ['', ''])[1], subjectLabel(e.subject), e.date ? formatDate(e.date) : 'ohne Datum', e.topics.length ? e.topics.length + ' Themen' : '', ready].filter(Boolean).join(' · ')));
     it.append(left, h('span', 'pct', d == null ? '' : d < 0 ? 'vorbei' : d === 0 ? 'heute' : `in ${d} T.`));
     it.onclick = () => navigate('/pruefung/' + e.id);
     list.append(it);
@@ -74,11 +76,16 @@ export function examList() {
 
 export function renderExamEdit(view, id) {
   const isNew = id === 'neu';
-  const e = isNew ? { id: 'p' + Math.random().toString(36).slice(2, 9), name: '', subject: '', date: '', topics: [] } : exams().find(x => x.id === id);
+  const e = isNew ? { id: 'p' + Math.random().toString(36).slice(2, 9), name: '', subject: '', date: '', topics: [], kind: 'klassenarbeit', sprints: 2, log: {}, final: '', finalScore: null } : exams().find(x => x.id === id);
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/pruefen', 'Prüfen'));
+  box.append(backBar('/pruefen', 'Prüfungen'));
   if (!e) { box.append(h('p', 'muted', 'Diese Prüfung gibt es nicht mehr.')); view.append(box); return; }
-  box.append(h('h1', null, isNew ? 'Neue Prüfung' : 'Prüfung bearbeiten'));
+  box.append(h('h1', null, isNew ? 'Neu eintragen' : 'Bearbeiten'));
+  // Art: Klassenarbeit, Test oder Prüfung
+  let kind = e.kind || 'pruefung';
+  const kindBox = h('div', 'choices row-choices');
+  for (const [k, l] of KINDS) { const b = h('button', 'choice' + (k === kind ? ' sel' : ''), l); b.onclick = () => { kind = k; kindBox.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); }; kindBox.append(b); }
+  box.append(label('Art', kindBox));
   const name = h('input', 'answer-input'); name.placeholder = 'Name, z. B. Mathearbeit Nr. 3'; name.maxLength = 80; name.value = e.name;
   const subj = h('select', 'date-input');
   subj.append(new Option('Alle Fächer', ''));
@@ -94,7 +101,8 @@ export function renderExamEdit(view, id) {
   const drawTopics = () => {
     topicsBox.replaceChildren(h('p', 'eyebrow', 'Themen (optional)'), h('p', 'muted small', 'Ohne Auswahl zählen alle Themen des Fachs.'));
     const wrap = h('div', 'choices');
-    const ts = content.topics.filter(t => !t.special && (!subj.value || topicFach(t) === subj.value || t.subject === subj.value || (t.own && t.fach === subj.value)));
+    // nur Themen der eigenen Stufe (keine Studien-Themen in der Klassenarbeit)
+    const ts = content.topics.filter(t => !t.special && visibleTopic(t) && (!subj.value || topicFach(t) === subj.value || t.subject === subj.value || (t.own && t.fach === subj.value)));
     for (const t of ts.slice(0, 120)) {
       const b = h('button', 'choice small-choice' + (chosen.has(t.id) ? ' sel' : ''), t.name);
       b.onclick = () => { if (chosen.has(t.id)) chosen.delete(t.id); else chosen.add(t.id); b.classList.toggle('sel'); };
@@ -106,12 +114,24 @@ export function renderExamEdit(view, id) {
   subj.onchange = () => { chosen.clear(); drawTopics(); };
   drawTopics();
   box.append(topicsBox);
+  // Arbeits-Modus: wie oft am Tag ein kurzer Sprint (5 Minuten) bis zum Termin
+  let sprints = e.sprints || 0;
+  const sp = h('div', 'choices row-choices');
+  for (const [v, l] of [[0, 'Aus'], [1, '1'], [2, '2'], [3, '3'], [4, '4'], [5, '5']]) {
+    const b = h('button', 'choice' + (v === sprints ? ' sel' : ''), l);
+    b.onclick = () => { sprints = v; sp.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); };
+    sp.append(b);
+  }
+  const spWrap = h('div', 'stack-s');
+  spWrap.append(h('p', 'eyebrow', 'Wie oft am Tag üben?'), h('p', 'muted small', 'Kurze Sprints von je 5 Minuten aus genau diesen Themen, jeden Tag bis zum Termin. Am Tag davor gibt es einen Abschluss-Test.'), sp);
+  box.append(spWrap);
 
   const save = h('button', 'btn primary wide', 'Speichern');
   save.onclick = () => {
     e.name = name.value.trim().slice(0, 80) || 'Prüfung';
     e.subject = subj.value; e.date = /^\d{4}-\d{2}-\d{2}$/.test(date.value) ? date.value : '';
     e.topics = [...chosen].filter(t => content.byTopic[t]);
+    e.kind = kind; e.sprints = sprints; e.log = e.log || {}; e.final = e.final || ''; e.finalScore = e.finalScore ?? null;
     if (!e.date) { toast('Bitte ein Datum wählen.'); return; }
     if (isNew) exams().push(e);
     store.save();

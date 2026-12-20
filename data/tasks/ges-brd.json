@@ -5,6 +5,7 @@
    "id": "gbr01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann wurden die Bundesrepublik und die DDR gegründet?",
    "options": [
     "1949",
@@ -19,6 +20,7 @@
    "id": "gbr02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann wurde die Berliner Mauer gebaut?",
    "options": [
     "1961",
@@ -33,6 +35,7 @@
    "id": "gbr03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann fiel die Berliner Mauer?",
    "options": [
     "am 9. November 1989",
@@ -47,6 +50,7 @@
    "id": "gbr04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was feiern wir am 3. Oktober?",
    "options": [
     "den Tag der Deutschen Einheit",
@@ -61,6 +65,7 @@
    "id": "gbr05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer war der erste Bundeskanzler der Bundesrepublik?",
    "options": [
     "Konrad Adenauer",
@@ -75,6 +80,7 @@
    "id": "gbr06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war der „Kalte Krieg“?",
    "options": [
     "der Konflikt zwischen den USA und der Sowjetunion ohne direkten Krieg gegeneinander",
@@ -89,6 +95,7 @@
    "id": "gbr07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war die Stasi?",
    "options": [
     "die Geheimpolizei der DDR",
@@ -103,6 +110,7 @@
    "id": "gbr08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür steht „Wirtschaftswunder“?",
    "options": [
     "den schnellen Aufschwung Westdeutschlands in den 1950er-Jahren",
@@ -117,6 +125,7 @@
    "id": "gbr09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war der Marshallplan?",
    "options": [
     "ein US-Hilfsprogramm zum Wiederaufbau Europas",
@@ -131,6 +140,7 @@
    "id": "gbr10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür kniete Bundeskanzler Willy Brandt 1970 in Warschau nieder?",
    "options": [
     "als Bitte um Vergebung für deutsche Verbrechen",
@@ -145,6 +155,7 @@
    "id": "gbr11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Bundeskanzler gilt als „Kanzler der Einheit“?",
    "options": [
     "Helmut Kohl",
@@ -159,6 +170,7 @@
    "id": "gbr12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was geschah am 17. Juni 1953 in der DDR?",
    "options": [
     "ein Volksaufstand, den sowjetische Panzer niederschlugen",
@@ -173,6 +185,7 @@
    "id": "gbr13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Rufe prägten die Montagsdemonstrationen 1989?",
    "options": [
     "„Wir sind das Volk!“",
@@ -187,6 +200,7 @@
    "id": "gbr14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Stadt war Hauptstadt der Bundesrepublik vor 1990?",
    "options": [
     "Bonn",
@@ -201,6 +215,7 @@
    "id": "gbr15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Gründung von Bundesrepublik und DDR?",
    "answer": 1949,
    "explain": "Gründung von Bundesrepublik und DDR: 1949.",
@@ -210,6 +225,7 @@
    "id": "gbr16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Bau der Berliner Mauer?",
    "answer": 1961,
    "explain": "Bau der Berliner Mauer: 1961.",
@@ -219,6 +235,7 @@
    "id": "gbr17",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Fall der Berliner Mauer?",
    "answer": 1989,
    "explain": "Fall der Berliner Mauer: 1989.",
@@ -228,6 +245,7 @@
    "id": "gbr18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Deutsche Einheit?",
    "answer": 1990,
    "explain": "Deutsche Einheit: 1990.",
@@ -237,6 +255,7 @@
    "id": "gbr19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
    "items": [
     "Gründung von Bundesrepublik und DDR",
@@ -251,6 +270,7 @@
    "id": "gbr20",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was symbolisierte das Brandenburger Tor im geteilten Berlin?",
    "options": [
     "die Teilung Deutschlands, nach 1989 die Einheit",

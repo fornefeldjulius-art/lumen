@@ -5,8 +5,9 @@
    "id": "wba01",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "1.000 € liegen ein Jahr lang zu 2 % Zinsen auf dem Sparkonto. Wie viel Zinsen gibt es?",
-   "answer": 20.0,
+   "answer": 20,
    "explain": "1.000 € · 2 % = 20 €.",
    "unit": "€",
    "tol": 0.01
@@ -15,6 +16,7 @@
    "id": "wba02",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "2.500 € liegen ein Jahr lang zu 3,5 % Zinsen auf dem Sparkonto. Wie viel Zinsen gibt es?",
    "answer": 87.5,
    "explain": "2.500 € · 3,5 % = 87,5 €.",
@@ -25,6 +27,7 @@
    "id": "wba03",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "1.000 € werden 2 Jahre mit 3 % Zinseszins angelegt. Wie hoch ist das Guthaben?",
    "answer": 1060.9,
    "explain": "1.000 · 1,03^2 ≈ 1060,9 €.",
@@ -35,6 +38,7 @@
    "id": "wba04",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "5.000 € werden 3 Jahre mit 4 % Zinseszins angelegt. Wie hoch ist das Guthaben?",
    "answer": 5624.32,
    "explain": "5.000 · 1,04^3 ≈ 5624,32 €.",
@@ -45,6 +49,7 @@
    "id": "wba05",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Kredit über 2.000 € wird mit 6 % pro Jahr verzinst. Wie viel Zinsen fallen im ersten Jahr an?",
    "answer": 120,
    "explain": "2.000 € · 0,06 = 120 €.",
@@ -54,6 +59,7 @@
    "id": "wba06",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Handy kostet 600 € und wird in 24 gleichen Raten bezahlt. Wie hoch ist eine Rate ohne Zinsen?",
    "answer": 25,
    "explain": "600 € : 24 = 25 €.",
@@ -63,6 +69,7 @@
    "id": "wba07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Zinsen beim Sparen?",
    "options": [
     "eine Vergütung der Bank für das geliehene Geld",
@@ -77,6 +84,7 @@
    "id": "wba08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Zinseszins?",
    "options": [
     "Zinsen werden im nächsten Jahr mitverzinst.",
@@ -91,6 +99,7 @@
    "id": "wba09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Kredit?",
    "options": [
     "geliehenes Geld, das mit Zinsen zurückgezahlt wird",
@@ -105,6 +114,7 @@
    "id": "wba10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Rendite“?",
    "options": [
     "der Ertrag einer Geldanlage in Prozent",
@@ -119,6 +129,7 @@
    "id": "wba11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Aktie?",
    "options": [
     "ein Anteil an einem Unternehmen",
@@ -133,6 +144,7 @@
    "id": "wba12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Diversifikation bei Geldanlagen?",
    "options": [
     "das Risiko auf viele verschiedene Anlagen verteilen",
@@ -147,6 +159,7 @@
    "id": "wba13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die SCHUFA?",
    "options": [
     "eine Auskunftei, die Informationen über Zahlungsverhalten sammelt",
@@ -161,6 +174,7 @@
    "id": "wba14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine PIN?",
    "options": [
     "eine geheime Zahl zum Bezahlen und Geldabheben",
@@ -175,6 +189,7 @@
    "id": "wba15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woran erkennt man eine Phishing-Mail meist?",
    "options": [
     "Sie fordert dringend zur Eingabe von Zugangsdaten über einen Link auf.",
@@ -189,6 +204,7 @@
    "id": "wba16",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die IBAN?",
    "options": [
     "die internationale Kontonummer",
@@ -203,6 +219,7 @@
    "id": "wba17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Effektivzins?",
    "options": [
     "der Zins inklusive aller Kosten eines Kredits pro Jahr",
@@ -217,6 +234,7 @@
    "id": "wba18",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Vorteil einer Kartenzahlung?",
    "options": [
     "Man braucht kein Bargeld dabei.",
@@ -231,6 +249,7 @@
    "id": "wba19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Je länger man spart, desto stärker wirkt der Zinseszins.",
    "answer": true,
    "reasons": [
@@ -245,6 +264,7 @@
    "id": "wba20",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [

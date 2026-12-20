@@ -5,6 +5,7 @@
    "id": "ame01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woran erkennst du eine seriöse Nachrichtenquelle eher?",
    "options": [
     "an Impressum, Quellenangaben und mehreren Berichten anderer Medien",
@@ -19,6 +20,7 @@
    "id": "ame02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Deepfake?",
    "options": [
     "ein mit KI gefälschtes Video, Bild oder Audio",
@@ -33,6 +35,7 @@
    "id": "ame03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Clickbait?",
    "options": [
     "Überschriften, die zum Klicken verleiten, aber wenig halten",
@@ -47,6 +50,7 @@
    "id": "ame04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein sicheres Passwort?",
    "options": [
     "lang, mit verschiedenen Zeichen und für jeden Dienst anders",
@@ -61,6 +65,7 @@
    "id": "ame05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Zwei-Faktor-Authentifizierung?",
    "options": [
     "Anmeldung mit Passwort plus zweitem Nachweis, z. B. Code aufs Handy",
@@ -75,6 +80,7 @@
    "id": "ame06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Algorithmus in sozialen Netzwerken?",
    "options": [
     "ein Programm, das entscheidet, welche Inhalte du siehst",
@@ -89,6 +95,7 @@
    "id": "ame07",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Filterblase?",
    "options": [
     "Man sieht vor allem Inhalte, die die eigene Meinung bestätigen.",
@@ -103,6 +110,7 @@
    "id": "ame08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was solltest du vor dem Posten eines Fotos von Freunden tun?",
    "options": [
     "sie um Erlaubnis fragen",
@@ -117,6 +125,7 @@
    "id": "ame09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Cybergrooming?",
    "options": [
     "Erwachsene erschleichen sich online das Vertrauen von Kindern mit bösen Absichten",
@@ -131,6 +140,7 @@
    "id": "ame10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Faktencheck?",
    "options": [
     "die Überprüfung einer Behauptung anhand verlässlicher Quellen",
@@ -145,6 +155,7 @@
    "id": "ame11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Cookies akzeptieren“ auf Webseiten?",
    "options": [
     "Die Seite darf Daten über dein Surfen speichern.",
@@ -159,6 +170,7 @@
    "id": "ame12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Cybermobbing?",
    "options": [
     "Beleidigen, Bloßstellen oder Bedrohen über digitale Medien",
@@ -173,6 +185,7 @@
    "id": "ame13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt eine Rückwärts-Bildersuche?",
    "options": [
     "wo ein Bild schon früher im Netz auftauchte",
@@ -187,6 +200,7 @@
    "id": "ame14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Phishing?",
    "options": [
     "Betrüger versuchen, mit gefälschten Nachrichten an Passwörter oder Daten zu kommen",
@@ -201,6 +215,7 @@
    "id": "ame15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange bleibt etwas, das man im Internet veröffentlicht, im Zweifel auffindbar?",
    "options": [
     "unter Umständen für immer",
@@ -215,6 +230,7 @@
    "id": "ame16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Medienkompetenz“?",
    "options": [
     "Medien verstehen, kritisch prüfen und verantwortungsvoll nutzen",
@@ -229,6 +245,7 @@
    "id": "ame17",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -254,6 +271,7 @@
    "id": "ame18",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Was viele Menschen teilen, ist automatisch wahr.",
    "answer": false,
    "reasons": [
@@ -268,6 +286,7 @@
    "id": "ame19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Schritte beim Prüfen einer Nachricht.",
    "items": [
     "Quelle ansehen",
@@ -281,6 +300,7 @@
    "id": "ame20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was tust du, wenn dich jemand online bedrängt?",
    "options": [
     "nicht antworten, Screenshots machen, blockieren und einer Vertrauensperson Bescheid sagen",

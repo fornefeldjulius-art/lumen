@@ -26,7 +26,7 @@ export function practiceTopic(topicId, n) {
 // ---------- Seite „Prüfen“ ----------
 export function renderTrainer(view) {
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/heute', 'Start'), h('h1', null, 'Prüfen'));
+  box.append(h('h1', null, 'Prüfungen'));
   box.append(examList());
   box.append(landCard());
   box.append(h('p', 'eyebrow', 'Prüfungstrainer'));
@@ -57,7 +57,7 @@ function landCard() {
     for (const x of list.length ? list : l.pruefungen) body.append(examInfo(x));
     if (p.focus && p.focus.length) body.append(h('p', 'small', 'Meine Schwerpunkte: ' + p.focus.join(', ')));
     const more = h('button', 'btn wide', p.focus && p.focus.length ? 'Schwerpunkte bearbeiten' : 'Schwerpunktthemen eintragen');
-    more.onclick = () => navigate('/profil');
+    more.onclick = () => navigate('/angaben');
     body.append(h('p', 'muted small', content.laenderHinweis), more);
   });
   return c;

@@ -5,6 +5,7 @@
    "id": "aku01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer malte die „Mona Lisa“?",
    "options": [
     "Leonardo da Vinci",
@@ -19,6 +20,7 @@
    "id": "aku02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer malte „Die Sternennacht“?",
    "options": [
     "Vincent van Gogh",
@@ -33,6 +35,7 @@
    "id": "aku03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Komponist wurde in Bonn geboren?",
    "options": [
     "Ludwig van Beethoven",
@@ -47,6 +50,7 @@
    "id": "aku04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer schrieb „Faust“?",
    "options": [
     "Johann Wolfgang von Goethe",
@@ -61,6 +65,7 @@
    "id": "aku05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer schrieb „Die Räuber“ und „Wilhelm Tell“?",
    "options": [
     "Friedrich Schiller",
@@ -75,6 +80,7 @@
    "id": "aku06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer schrieb „Romeo und Julia“?",
    "options": [
     "William Shakespeare",
@@ -89,6 +95,7 @@
    "id": "aku07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt das berühmte Opernhaus in Australien?",
    "options": [
     "Sydney Opera House",
@@ -103,6 +110,7 @@
    "id": "aku08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "In welcher Stadt steht die Elbphilharmonie?",
    "options": [
     "Hamburg",
@@ -117,6 +125,7 @@
    "id": "aku09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Sonett?",
    "options": [
     "ein Gedicht mit 14 Versen in fester Form",
@@ -131,6 +140,7 @@
    "id": "aku10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Kunststil arbeitet mit geometrischen Formen und Perspektiven aus mehreren Blickwinkeln?",
    "options": [
     "Kubismus",
@@ -145,6 +155,7 @@
    "id": "aku11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Saiten hat eine normale Gitarre?",
    "options": [
     "6",
@@ -159,6 +170,7 @@
    "id": "aku12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer schrieb „Die Verwandlung“, in der ein Mann als Käfer erwacht?",
    "options": [
     "Franz Kafka",
@@ -173,6 +185,7 @@
    "id": "aku13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Instrument hat 88 Tasten?",
    "options": [
     "das Klavier",
@@ -187,6 +200,7 @@
    "id": "aku14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Baustil hat spitze Bögen und hohe Fenster, wie der Kölner Dom?",
    "options": [
     "Gotik",
@@ -201,6 +215,7 @@
    "id": "aku15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt ein Stillleben?",
    "options": [
     "unbewegte Gegenstände wie Obst, Blumen oder Gefäße",
@@ -215,6 +230,7 @@
    "id": "aku16",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Märchen sammelten die Brüder Grimm?",
    "options": [
     "deutsche Volksmärchen wie Rotkäppchen und Hänsel und Gretel",
@@ -229,6 +245,7 @@
    "id": "aku17",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Werke zu.",
    "pairs": [
     [
@@ -254,6 +271,7 @@
    "id": "aku18",
    "lv": 3,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Epochen der Kunst.",
    "items": [
     "Romanik",
@@ -267,6 +285,7 @@
    "id": "aku19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Beethoven komponierte Werke, obwohl er taub wurde.",
    "answer": true,
    "reasons": [
@@ -281,6 +300,7 @@
    "id": "aku20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt ein Musikstück für ein großes Orchester in mehreren Sätzen?",
    "options": [
     "Sinfonie",

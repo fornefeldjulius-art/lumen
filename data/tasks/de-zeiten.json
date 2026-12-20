@@ -1,27 +1,299 @@
 {
  "topic": "de-zeiten",
  "tasks": [
-  {"id": "dt01", "lv": 1, "type": "mc", "q": "Welche Zeitform ist das?\n„Ich habe gegessen.“", "options": ["Perfekt", "Präteritum", "Plusquamperfekt", "Futur I"], "answer": 0, "explain": "Perfekt = haben/sein im Präsens + Partizip II (gegessen)."},
-  {"id": "dt02", "lv": 1, "type": "mc", "q": "Welche Zeitform ist das?\n„Sie lief nach Hause.“", "options": ["Präteritum", "Perfekt", "Präsens", "Plusquamperfekt"], "answer": 0, "explain": "Präteritum: eine einzige, veränderte Verbform (laufen → lief)."},
-  {"id": "dt03", "lv": 1, "type": "mc", "q": "Welche Zeitform ist das?\n„Wir werden gewinnen.“", "options": ["Futur I", "Futur II", "Präsens", "Perfekt"], "answer": 0, "explain": "Futur I = werden + Infinitiv."},
-  {"id": "dt04", "lv": 2, "type": "mc", "q": "Welche Zeitform ist das?\n„Er hatte schon gegessen.“", "options": ["Plusquamperfekt", "Perfekt", "Präteritum", "Futur II"], "answer": 0, "explain": "Plusquamperfekt = hatte/war + Partizip II. Die Vorvergangenheit."},
-  {"id": "dt05", "lv": 3, "type": "mc", "q": "Welche Zeitform ist das?\n„Bis Freitag werde ich das geschafft haben.“", "options": ["Futur II", "Futur I", "Plusquamperfekt", "Perfekt"], "answer": 0, "explain": "Futur II = werden + Partizip II + haben/sein. Etwas ist in der Zukunft abgeschlossen."},
-  {"id": "dt06", "lv": 1, "type": "match", "q": "Ordne zu.", "pairs": [["Präsens", "ich gehe"], ["Präteritum", "ich ging"], ["Perfekt", "ich bin gegangen"], ["Plusquamperfekt", "ich war gegangen"]], "explain": "Bei Bewegungsverben wie „gehen“ bildet man Perfekt und Plusquamperfekt mit „sein“."},
-  {"id": "dt07", "lv": 1, "type": "gap", "q": "Gestern ___ ich lange geschlafen.", "options": ["habe", "bin"], "answer": 0, "explain": "„schlafen“ bildet das Perfekt mit „haben“. Mit „sein“ stehen vor allem Verben der Bewegung oder Veränderung."},
-  {"id": "dt08", "lv": 1, "type": "gap", "q": "Wir ___ gestern nach Köln gefahren.", "options": ["sind", "haben"], "answer": 0, "explain": "Ortswechsel (fahren, gehen, fliegen) → Perfekt mit „sein“."},
-  {"id": "dt09", "lv": 1, "type": "gap", "q": "Präteritum von „sein“: ich ___", "accept": ["war"], "explain": "sein → ich war, du warst, er war."},
-  {"id": "dt10", "lv": 2, "type": "gap", "q": "Präteritum von „denken“: er ___", "accept": ["dachte"], "explain": "Unregelmäßig: denken → dachte → gedacht."},
-  {"id": "dt11", "lv": 2, "type": "gap", "q": "Er hat mir das Buch ___. (bringen)", "accept": ["gebracht"], "explain": "bringen → brachte → gebracht."},
-  {"id": "dt12", "lv": 2, "type": "gap", "q": "Präteritum von „schwimmen“: wir ___", "accept": ["schwammen"], "explain": "schwimmen → schwamm → geschwommen. Wir schwammen."},
-  {"id": "dt13", "lv": 2, "type": "gap", "q": "Präteritum von „helfen“: sie (Einzahl) ___", "accept": ["half"], "explain": "helfen → half → geholfen."},
-  {"id": "dt14", "lv": 2, "type": "order", "q": "Ordne von der fernsten Vergangenheit bis zur Zukunft.", "items": ["Plusquamperfekt", "Präteritum / Perfekt", "Präsens", "Futur I"], "explain": "Das Plusquamperfekt liegt vor einer anderen vergangenen Handlung."},
-  {"id": "dt15", "lv": 2, "type": "tf", "q": "In Erzählungen und Berichten wird meist das Präteritum verwendet.", "answer": true, "reasons": ["Das Präteritum ist die typische Zeitform für geschriebene Vergangenheit.", "Das Präteritum gibt es nur in der gesprochenen Sprache.", "Erzählungen stehen immer im Futur."], "reason": 0, "explain": "Mündlich nutzt man öfter das Perfekt. Für eine Inhaltsangabe nimmst du aber das Präsens."},
-  {"id": "dt16", "lv": 2, "type": "mc", "q": "Welche Zeitform brauchst du für etwas, das vor einer anderen vergangenen Handlung passiert ist?", "options": ["Plusquamperfekt", "Futur II", "Präsens", "Perfekt"], "answer": 0, "explain": "Beispiel: „Nachdem er gegessen hatte (Plusquamperfekt), ging er los (Präteritum).“"},
-  {"id": "dt17", "lv": 1, "type": "error", "q": "Gestern *gehte* ich ins Kino.", "fix": "ging", "explain": "„gehen“ ist unregelmäßig: gehen → ging → gegangen."},
-  {"id": "dt18", "lv": 1, "type": "error", "q": "Er hat den Ball weit *geworft*.", "fix": "geworfen", "explain": "werfen → warf → geworfen."},
-  {"id": "dt19", "lv": 2, "type": "error", "q": "Wir *haben* nach Hause gelaufen.", "fix": "sind", "explain": "„laufen“ ist ein Ortswechsel. Perfekt mit „sein“: Wir sind gelaufen."},
-  {"id": "dt20", "lv": 3, "type": "gap", "q": "Nachdem er gegessen ___, ging er los.", "options": ["hatte", "hat", "habe", "wird"], "answer": 0, "explain": "Hauptsatz im Präteritum („ging“), die frühere Handlung steht im Plusquamperfekt: hatte gegessen."},
-  {"id": "dt21", "lv": 3, "type": "gap", "q": "Präteritum von „ziehen“: ich ___", "accept": ["zog"], "explain": "ziehen → zog → gezogen."},
-  {"id": "dt22", "lv": 3, "type": "mc", "q": "In welcher Zeitform schreibt man eine Inhaltsangabe?", "options": ["Präsens", "Präteritum", "Perfekt", "Futur I"], "answer": 0, "explain": "Inhaltsangaben und Textanalysen stehen im Präsens. Vorzeitiges im Perfekt."}
+  {
+   "id": "dt01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform ist das?\n„Ich habe gegessen.“",
+   "options": [
+    "Perfekt",
+    "Präteritum",
+    "Plusquamperfekt",
+    "Futur I"
+   ],
+   "answer": 0,
+   "explain": "Perfekt = haben/sein im Präsens + Partizip II (gegessen)."
+  },
+  {
+   "id": "dt02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform ist das?\n„Sie lief nach Hause.“",
+   "options": [
+    "Präteritum",
+    "Perfekt",
+    "Präsens",
+    "Plusquamperfekt"
+   ],
+   "answer": 0,
+   "explain": "Präteritum: eine einzige, veränderte Verbform (laufen → lief)."
+  },
+  {
+   "id": "dt03",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform ist das?\n„Wir werden gewinnen.“",
+   "options": [
+    "Futur I",
+    "Futur II",
+    "Präsens",
+    "Perfekt"
+   ],
+   "answer": 0,
+   "explain": "Futur I = werden + Infinitiv."
+  },
+  {
+   "id": "dt04",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform ist das?\n„Er hatte schon gegessen.“",
+   "options": [
+    "Plusquamperfekt",
+    "Perfekt",
+    "Präteritum",
+    "Futur II"
+   ],
+   "answer": 0,
+   "explain": "Plusquamperfekt = hatte/war + Partizip II. Die Vorvergangenheit."
+  },
+  {
+   "id": "dt05",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform ist das?\n„Bis Freitag werde ich das geschafft haben.“",
+   "options": [
+    "Futur II",
+    "Futur I",
+    "Plusquamperfekt",
+    "Perfekt"
+   ],
+   "answer": 0,
+   "explain": "Futur II = werden + Partizip II + haben/sein. Etwas ist in der Zukunft abgeschlossen."
+  },
+  {
+   "id": "dt06",
+   "lv": 1,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Präsens",
+     "ich gehe"
+    ],
+    [
+     "Präteritum",
+     "ich ging"
+    ],
+    [
+     "Perfekt",
+     "ich bin gegangen"
+    ],
+    [
+     "Plusquamperfekt",
+     "ich war gegangen"
+    ]
+   ],
+   "explain": "Bei Bewegungsverben wie „gehen“ bildet man Perfekt und Plusquamperfekt mit „sein“."
+  },
+  {
+   "id": "dt07",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Gestern ___ ich lange geschlafen.",
+   "options": [
+    "habe",
+    "bin"
+   ],
+   "answer": 0,
+   "explain": "„schlafen“ bildet das Perfekt mit „haben“. Mit „sein“ stehen vor allem Verben der Bewegung oder Veränderung."
+  },
+  {
+   "id": "dt08",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Wir ___ gestern nach Köln gefahren.",
+   "options": [
+    "sind",
+    "haben"
+   ],
+   "answer": 0,
+   "explain": "Ortswechsel (fahren, gehen, fliegen) → Perfekt mit „sein“."
+  },
+  {
+   "id": "dt09",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Präteritum von „sein“: ich ___",
+   "accept": [
+    "war"
+   ],
+   "explain": "sein → ich war, du warst, er war."
+  },
+  {
+   "id": "dt10",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Präteritum von „denken“: er ___",
+   "accept": [
+    "dachte"
+   ],
+   "explain": "Unregelmäßig: denken → dachte → gedacht."
+  },
+  {
+   "id": "dt11",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Er hat mir das Buch ___. (bringen)",
+   "accept": [
+    "gebracht"
+   ],
+   "explain": "bringen → brachte → gebracht."
+  },
+  {
+   "id": "dt12",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Präteritum von „schwimmen“: wir ___",
+   "accept": [
+    "schwammen"
+   ],
+   "explain": "schwimmen → schwamm → geschwommen. Wir schwammen."
+  },
+  {
+   "id": "dt13",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Präteritum von „helfen“: sie (Einzahl) ___",
+   "accept": [
+    "half"
+   ],
+   "explain": "helfen → half → geholfen."
+  },
+  {
+   "id": "dt14",
+   "lv": 2,
+   "type": "order",
+   "modus": "kopf",
+   "q": "Ordne von der fernsten Vergangenheit bis zur Zukunft.",
+   "items": [
+    "Plusquamperfekt",
+    "Präteritum / Perfekt",
+    "Präsens",
+    "Futur I"
+   ],
+   "explain": "Das Plusquamperfekt liegt vor einer anderen vergangenen Handlung."
+  },
+  {
+   "id": "dt15",
+   "lv": 2,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "In Erzählungen und Berichten wird meist das Präteritum verwendet.",
+   "answer": true,
+   "reasons": [
+    "Das Präteritum ist die typische Zeitform für geschriebene Vergangenheit.",
+    "Das Präteritum gibt es nur in der gesprochenen Sprache.",
+    "Erzählungen stehen immer im Futur."
+   ],
+   "reason": 0,
+   "explain": "Mündlich nutzt man öfter das Perfekt. Für eine Inhaltsangabe nimmst du aber das Präsens."
+  },
+  {
+   "id": "dt16",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform brauchst du für etwas, das vor einer anderen vergangenen Handlung passiert ist?",
+   "options": [
+    "Plusquamperfekt",
+    "Futur II",
+    "Präsens",
+    "Perfekt"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: „Nachdem er gegessen hatte (Plusquamperfekt), ging er los (Präteritum).“"
+  },
+  {
+   "id": "dt17",
+   "lv": 1,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Gestern *gehte* ich ins Kino.",
+   "fix": "ging",
+   "explain": "„gehen“ ist unregelmäßig: gehen → ging → gegangen."
+  },
+  {
+   "id": "dt18",
+   "lv": 1,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Er hat den Ball weit *geworft*.",
+   "fix": "geworfen",
+   "explain": "werfen → warf → geworfen."
+  },
+  {
+   "id": "dt19",
+   "lv": 2,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Wir *haben* nach Hause gelaufen.",
+   "fix": "sind",
+   "explain": "„laufen“ ist ein Ortswechsel. Perfekt mit „sein“: Wir sind gelaufen."
+  },
+  {
+   "id": "dt20",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Nachdem er gegessen ___, ging er los.",
+   "options": [
+    "hatte",
+    "hat",
+    "habe",
+    "wird"
+   ],
+   "answer": 0,
+   "explain": "Hauptsatz im Präteritum („ging“), die frühere Handlung steht im Plusquamperfekt: hatte gegessen."
+  },
+  {
+   "id": "dt21",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Präteritum von „ziehen“: ich ___",
+   "accept": [
+    "zog"
+   ],
+   "explain": "ziehen → zog → gezogen."
+  },
+  {
+   "id": "dt22",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "In welcher Zeitform schreibt man eine Inhaltsangabe?",
+   "options": [
+    "Präsens",
+    "Präteritum",
+    "Perfekt",
+    "Futur I"
+   ],
+   "answer": 0,
+   "explain": "Inhaltsangaben und Textanalysen stehen im Präsens. Vorzeitiges im Perfekt."
+  }
  ]
 }

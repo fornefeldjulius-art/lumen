@@ -5,6 +5,7 @@
    "id": "nbz01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die kleinste lebende Einheit?",
    "options": [
     "die Zelle",
@@ -19,6 +20,7 @@
    "id": "nbz02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo liegt die Erbinformation einer Pflanzen- oder Tierzelle?",
    "options": [
     "im Zellkern",
@@ -33,6 +35,7 @@
    "id": "nbz03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was haben Pflanzenzellen, Tierzellen aber nicht?",
    "options": [
     "Zellwand, Chloroplasten und große Vakuole",
@@ -47,6 +50,7 @@
    "id": "nbz04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wozu dienen die Chloroplasten?",
    "options": [
     "zur Fotosynthese",
@@ -61,6 +65,7 @@
    "id": "nbz05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Organellen gelten als „Kraftwerke der Zelle“?",
    "options": [
     "Mitochondrien",
@@ -75,6 +80,7 @@
    "id": "nbz06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was regelt, welche Stoffe in die Zelle hinein- und hinausgelangen?",
    "options": [
     "die Zellmembran",
@@ -89,6 +95,7 @@
    "id": "nbz07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt die Zellteilung, bei der zwei gleiche Tochterzellen entstehen?",
    "options": [
     "Mitose",
@@ -103,6 +110,7 @@
    "id": "nbz08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Womit untersucht man Zellen im Biologieunterricht?",
    "options": [
     "mit dem Lichtmikroskop",
@@ -117,6 +125,7 @@
    "id": "nbz09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Gewebe?",
    "options": [
     "ein Verband gleichartiger Zellen mit gleicher Aufgabe",
@@ -131,6 +140,7 @@
    "id": "nbz10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Lebewesen haben keinen Zellkern?",
    "options": [
     "Bakterien",
@@ -145,6 +155,7 @@
    "id": "nbz11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was passiert mit einer Pflanzenzelle in sehr salzigem Wasser?",
    "options": [
     "Sie verliert Wasser, das Zellplasma zieht sich zusammen.",
@@ -159,6 +170,7 @@
    "id": "nbz12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo werden in der Zelle Proteine hergestellt?",
    "options": [
     "an den Ribosomen",
@@ -173,6 +185,7 @@
    "id": "nbz13",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Zellbestandteile zu.",
    "pairs": [
     [
@@ -198,6 +211,7 @@
    "id": "nbz14",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne von klein nach groß.",
    "items": [
     "Zelle",
@@ -212,6 +226,7 @@
    "id": "nbz15",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Zellen eines Menschen sehen gleich aus.",
    "answer": false,
    "reasons": [
@@ -226,6 +241,7 @@
    "id": "nbz16",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Viren sind Zellen.",
    "answer": false,
    "reasons": [
@@ -240,6 +256,7 @@
    "id": "nbz17",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür braucht die Pflanze die große Vakuole?",
    "options": [
     "Sie speichert Zellsaft und hält die Zelle prall.",
@@ -254,6 +271,7 @@
    "id": "nbz18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Chromosomen hat eine normale menschliche Körperzelle?",
    "options": [
     "46",
@@ -268,6 +286,7 @@
    "id": "nbz19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Gerät erfand im 17. Jahrhundert als einer der Ersten ein Mikroskop, mit dem man Zellen sah?",
    "options": [
     "Robert Hooke beobachtete Korkzellen",
@@ -282,6 +301,7 @@
    "id": "nbz20",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Einzeller-Art, die du mit dem Mikroskop im Teichwasser finden kannst?",
    "options": [
     "das Pantoffeltierchen",

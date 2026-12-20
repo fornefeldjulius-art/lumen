@@ -1,7 +1,7 @@
 // Gehirn-Karte: Punkte und feine Linien auf Dunkelblau, leichte Kräfte-Simulation,
 // Verschieben mit einem Finger, Zoomen mit zwei Fingern (oder Mausrad).
 import { content } from './content.js';
-import { topicStats, subjectStats, isUnlocked, inFocus, visibleTopic } from './learn.js';
+import { topicStats, subjectStats, isUnlocked, inFocus, visibleTopic, topicChosen } from './learn.js';
 import { dayNum, store } from './store.js';
 
 const LAYOUT_KEY = 'lumen.layout.v2';
@@ -43,18 +43,21 @@ export class BrainMap {
     const add = n => { nodes.push(n); byId[n.id] = n; return n; };
 
     const hub = add({ id: 'hub', kind: 'hub', r: 4, fixed: true, x: 0, y: 0, b: 0.5 });
-    const subs = content.subjects.filter(s => s.id === 'own' || content.topics.some(t => t.subject === s.id && visibleTopic(t)));
+    // Nur gewählte Fächer; mit „Alle Fächer zeigen“ die anderen grau
+    const all = !!this.opts.showAll;
+    const chosenSub = id => id === 'own' || content.topics.some(t => t.subject === id && visibleTopic(t) && topicChosen(t));
+    const subs = content.subjects.filter(s => s.id === 'own' || content.topics.some(t => t.subject === s.id && visibleTopic(t) && (all || topicChosen(t))));
     subs.forEach((s, k) => {
       const ang = -Math.PI / 2 + (k / subs.length) * Math.PI * 2;
       const st = subjectStats(s.id, today);
       // Hauptpunkte fest auf einer hohen Ellipse: ruhiges, stabiles Bild im Hochformat
       const many = content.topics.length > 45;
       add({ id: s.id, kind: 'subject', name: s.name, r: many ? 14 : 11, x: Math.cos(ang) * (many ? 250 : 125), y: Math.sin(ang) * (many ? 430 : 235),
-            b: st.brightness, due: st.due, ang, fixed: true });
+            b: st.brightness, due: st.due, ang, fixed: true, off: !chosenSub(s.id) });
       links.push({ a: hub, b: byId[s.id], len: 0, str: 0 });
     });
     for (const t of content.topics) {
-      if (!isUnlocked(t.id) || !visibleTopic(t)) continue;
+      if (!isUnlocked(t.id) || !visibleTopic(t) || (!all && !topicChosen(t))) continue;
       const parent = byId[t.subject];
       const st = topicStats(t.id, today);
       const cached = cache[t.id];
@@ -62,7 +65,7 @@ export class BrainMap {
       const ang = parent.ang + (seed - 0.5) * 1.6;
       const p = cached || { x: parent.x + Math.cos(ang) * 75, y: parent.y + Math.sin(ang) * 75 };
       add({ id: t.id, kind: 'topic', name: t.name, r: 6.5, x: p.x, y: p.y, b: st.brightness, due: st.due,
-            faded: st.faded && !st.fresh, fresh: st.fresh, born: cached ? 0 : now, subj: t.subject, dim: !inFocus(t.id), level: t.level || 1 });
+            faded: st.faded && !st.fresh, fresh: st.fresh, born: cached ? 0 : now, subj: t.subject, dim: !inFocus(t.id), off: !topicChosen(t), level: t.level || 1 });
       links.push({ a: parent, b: byId[t.id], len: 44 + 18 * (t.level || 1), str: 0.16 });
     }
     for (const t of content.topics) {
@@ -205,13 +208,13 @@ export class BrainMap {
     for (const n of this.nodes) {
       const s = bornScale(n, now);
       const b = Math.sqrt(n.b || 0); // fürs Auge: schon kleine Fortschritte sichtbar
-      ctx.globalAlpha = n.kind === 'topic' ? tv * (n.dim ? 0.4 : 1) : 1;
+      ctx.globalAlpha = n.off ? (n.kind === 'topic' ? tv * 0.3 : 0.45) : n.kind === 'topic' ? tv * (n.dim ? 0.4 : 1) : 1;
       if (ctx.globalAlpha < 0.02) continue;
       if (n.kind === 'hub') {
         ctx.fillStyle = 'rgba(233,238,247,.35)'; circle(ctx, n.x, n.y, n.r); continue;
       }
       const r = n.r * (0.85 + 0.35 * b) * s;
-      const grey = n.faded;
+      const grey = n.faded || n.off;
       // Leuchten
       if (b > 0.02) {
         const gr = r * (2.4 + 3.2 * b);
@@ -253,7 +256,7 @@ export class BrainMap {
       for (const n of order) {
         const isSub = n.kind === 'subject';
         if (!isSub && (tv < 0.6 || !this.opts.interactive)) continue;
-        ctx.globalAlpha = isSub ? 1 : tv * (n.dim ? 0.55 : 1);
+        ctx.globalAlpha = n.off ? (isSub ? 0.5 : tv * 0.4) : isSub ? 1 : tv * (n.dim ? 0.55 : 1);
         const P = this.pos(n.x, n.y);
         const sx = P.x * view.k + view.x, sy = P.y * view.k + view.y;
         const r = n.r * (0.85 + 0.35 * Math.sqrt(n.b || 0)) * view.k;

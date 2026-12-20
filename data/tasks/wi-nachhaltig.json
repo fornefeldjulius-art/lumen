@@ -5,6 +5,7 @@
    "id": "wna01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Kreislaufwirtschaft?",
    "options": [
     "Rohstoffe werden möglichst lange genutzt und wiederverwertet.",
@@ -19,6 +20,7 @@
    "id": "wna02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein CO₂-Preis?",
    "options": [
     "ein Preis für den Ausstoß von Treibhausgasen",
@@ -33,6 +35,7 @@
    "id": "wna03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind externe Kosten?",
    "options": [
     "Kosten, die nicht der Verursacher, sondern die Allgemeinheit trägt",
@@ -47,6 +50,7 @@
    "id": "wna04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Fast Fashion“?",
    "options": [
     "sehr billige Mode, die schnell produziert und weggeworfen wird",
@@ -61,6 +65,7 @@
    "id": "wna05",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Lieferkettengesetz?",
    "options": [
     "Unternehmen müssen auf Menschenrechte und Umwelt bei ihren Zulieferern achten.",
@@ -75,6 +80,7 @@
    "id": "wna06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Verhalten ist nachhaltig?",
    "options": [
     "reparieren statt neu kaufen",
@@ -89,6 +95,7 @@
    "id": "wna07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Emissionshandel?",
    "options": [
     "Firmen brauchen Zertifikate für CO₂ und können sie handeln.",
@@ -103,6 +110,7 @@
    "id": "wna08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist das Drei-Säulen-Modell der Nachhaltigkeit?",
    "options": [
     "Ökologie, Ökonomie und Soziales sollen im Gleichgewicht sein.",
@@ -117,6 +125,7 @@
    "id": "wna09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Sharing Economy“?",
    "options": [
     "Dinge werden geteilt statt gekauft, z. B. Carsharing.",
@@ -131,6 +140,7 @@
    "id": "wna10",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Vorteil regionaler Produkte?",
    "options": [
     "kurze Transportwege",
@@ -145,6 +155,7 @@
    "id": "wna11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Rebound-Effekt?",
    "options": [
     "Einsparungen werden durch Mehrverbrauch wieder aufgefressen.",
@@ -159,6 +170,7 @@
    "id": "wna12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Ressourcen“?",
    "options": [
     "natürliche Rohstoffe und Mittel wie Wasser, Holz, Metalle",
@@ -173,6 +185,7 @@
    "id": "wna13",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -198,6 +211,7 @@
    "id": "wna14",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Recycling ist immer besser als Müll zu vermeiden.",
    "answer": false,
    "reasons": [
@@ -212,6 +226,7 @@
    "id": "wna15",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Abfallhierarchie vom Besten zum Schlechtesten.",
    "items": [
     "vermeiden",
@@ -226,6 +241,7 @@
    "id": "wna16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein T-Shirt wird statt 1 Jahr nun 3 Jahre getragen. Um wie viel Prozent sinkt die Zahl gekaufter T-Shirts ungefähr, wenn alle das tun?",
    "answer": 67,
    "explain": "Statt 3 T-Shirts in 3 Jahren nur 1: ein Rückgang um etwa 67 %.",
@@ -236,6 +252,7 @@
    "id": "wna17",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet das Fairtrade-Siegel?",
    "options": [
     "Produzenten erhalten Mindestpreise und bessere Bedingungen.",
@@ -250,6 +267,7 @@
    "id": "wna18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum ist Wachstum allein kein gutes Maß für Wohlstand?",
    "options": [
     "Es zeigt nicht, wie verteilt der Wohlstand ist und welche Umweltschäden entstehen.",
@@ -264,6 +282,7 @@
    "id": "wna19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Upcycling?",
    "options": [
     "aus Abfall oder alten Dingen etwas Neues, Wertvolleres machen",
@@ -278,6 +297,7 @@
    "id": "wna20",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Vorteil von Second-Hand-Kleidung?",
    "options": [
     "Sie spart Ressourcen, weil vorhandene Kleidung länger genutzt wird.",

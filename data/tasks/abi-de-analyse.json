@@ -5,6 +5,7 @@
    "id": "ada01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein auktorialer Erzähler?",
    "options": [
     "ein allwissender Erzähler, der kommentieren und in alle Figuren blicken kann",
@@ -19,6 +20,7 @@
    "id": "ada02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein innerer Monolog?",
    "options": [
     "die direkte Wiedergabe von Gedanken einer Figur in der Ich-Form",
@@ -33,6 +35,7 @@
    "id": "ada03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bezeichnet die erlebte Rede?",
    "options": [
     "Gedanken einer Figur in der 3. Person und im Präteritum, ohne Anführungszeichen",
@@ -47,6 +50,7 @@
    "id": "ada04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Zeitraffung?",
    "options": [
     "Die erzählte Zeit ist länger als die Erzählzeit.",
@@ -61,6 +65,7 @@
    "id": "ada05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Enjambement?",
    "options": [
     "Ein Satz läuft über das Versende in den nächsten Vers hinein.",
@@ -75,6 +80,7 @@
    "id": "ada06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Metrum hat die Betonung unbetont–betont (xX)?",
    "options": [
     "Jambus",
@@ -89,6 +95,7 @@
    "id": "ada07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Kreuzreim?",
    "options": [
     "abab",
@@ -103,6 +110,7 @@
    "id": "ada08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Antithese?",
    "options": [
     "die Gegenüberstellung gegensätzlicher Begriffe oder Gedanken",
@@ -117,6 +125,7 @@
    "id": "ada09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Oxymoron?",
    "options": [
     "die Verbindung zweier sich widersprechender Begriffe",
@@ -131,6 +140,7 @@
    "id": "ada10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Hyperbel?",
    "options": [
     "eine starke Übertreibung",
@@ -145,6 +155,7 @@
    "id": "ada11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Funktion hat eine Exposition im Drama?",
    "options": [
     "Sie führt in Figuren, Ort, Zeit und Konflikt ein.",
@@ -159,6 +170,7 @@
    "id": "ada12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Peripetie?",
    "options": [
     "der Wendepunkt im Drama",
@@ -173,6 +185,7 @@
    "id": "ada13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Appell als Textfunktion?",
    "options": [
     "Der Text will den Leser zu etwas bewegen.",
@@ -187,6 +200,7 @@
    "id": "ada14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was untersucht man bei einer Sachtextanalyse zur Argumentation?",
    "options": [
     "These, Argumente, Belege, sprachliche Mittel und ihre Wirkung",
@@ -201,6 +215,7 @@
    "id": "ada15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Epoche ist mit „Sturm und Drang“ verbunden?",
    "options": [
     "die Zeit um 1770–1785 mit Gefühl und Genie im Mittelpunkt",
@@ -215,6 +230,7 @@
    "id": "ada16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist typisch für den Expressionismus?",
    "options": [
     "Großstadt, Zerfall, Weltuntergangsstimmung, starke Bilder",
@@ -229,6 +245,7 @@
    "id": "ada17",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wozu dient eine Deutungshypothese am Anfang der Interpretation?",
    "options": [
     "Sie formuliert eine vorläufige Gesamtdeutung, die man dann am Text prüft.",
@@ -243,6 +260,7 @@
    "id": "ada18",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gehört in den Einleitungssatz einer Interpretation?",
    "options": [
     "Textsorte, Titel, Autor, Erscheinungsjahr und Thema",
@@ -257,6 +275,7 @@
    "id": "ada19",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Erzählperspektiven zu.",
    "pairs": [
     [
@@ -282,6 +301,7 @@
    "id": "ada20",
    "lv": 3,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Epochen zeitlich.",
    "items": [
     "Barock",

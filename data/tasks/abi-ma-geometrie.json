@@ -5,8 +5,9 @@
    "id": "agv01",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne die Länge des Vektors (2 | 3 | 6).",
-   "answer": 7.0,
+   "answer": 7,
    "explain": "|v| = √(2² + 3² + 6²) = √49 = 7.",
    "tol": 0.01
   },
@@ -14,8 +15,9 @@
    "id": "agv02",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne die Länge des Vektors (1 | 4 | 8).",
-   "answer": 9.0,
+   "answer": 9,
    "explain": "|v| = √(1² + 4² + 8²) = √81 = 9.",
    "tol": 0.01
   },
@@ -23,8 +25,9 @@
    "id": "agv03",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne die Länge des Vektors (2 | 6 | 9).",
-   "answer": 11.0,
+   "answer": 11,
    "explain": "|v| = √(2² + 6² + 9²) = √121 = 11.",
    "tol": 0.01
   },
@@ -32,8 +35,9 @@
    "id": "agv04",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne die Länge des Vektors (4 | 4 | 7).",
-   "answer": 9.0,
+   "answer": 9,
    "explain": "|v| = √(4² + 4² + 7²) = √81 = 9.",
    "tol": 0.01
   },
@@ -41,6 +45,7 @@
    "id": "agv05",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne das Skalarprodukt von a = (1 | 2 | 3) und b = (4 | -1 | 2).",
    "answer": 8,
    "explain": "1·4 + 2·-1 + 3·2 = 8."
@@ -49,6 +54,7 @@
    "id": "agv06",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne das Skalarprodukt von a = (2 | 0 | 5) und b = (1 | 3 | -1).",
    "answer": -3,
    "explain": "2·1 + 0·3 + 5·-1 = -3."
@@ -57,6 +63,7 @@
    "id": "agv07",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Berechne das Skalarprodukt von a = (3 | -2 | 1) und b = (2 | 3 | 0).",
    "answer": 0,
    "explain": "3·2 + -2·3 + 1·0 = 0. Das Skalarprodukt ist 0: Die Vektoren sind orthogonal."
@@ -65,8 +72,9 @@
    "id": "agv08",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie weit sind die Punkte A(1 | 2 | 3) und B(3 | 4 | 4) voneinander entfernt?",
-   "answer": 3.0,
+   "answer": 3,
    "explain": "|AB| = √(2² + 2² + 1²) = 3.",
    "tol": 0.01
   },
@@ -74,8 +82,9 @@
    "id": "agv09",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie weit sind die Punkte A(0 | 0 | 0) und B(2 | 3 | 6) voneinander entfernt?",
-   "answer": 7.0,
+   "answer": 7,
    "explain": "|AB| = √(2² + 3² + 6²) = 7.",
    "tol": 0.01
   },
@@ -83,6 +92,7 @@
    "id": "agv10",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Mittelpunkt von A(2 | 4 | 6) und B(4 | 0 | 2): Wie groß ist die x-Koordinate?",
    "answer": 3,
    "explain": "M = ((2 + 4) : 2 | (4 + 0) : 2 | (6 + 2) : 2) = (3 | 2 | 4)."
@@ -91,6 +101,7 @@
    "id": "agv11",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Für welches t ist (t | 2 | 1) orthogonal zu (2 | −1 | 4)?",
    "answer": -1,
    "explain": "2t − 2 + 4 = 0 → 2t = −2 → t = −1."
@@ -99,6 +110,7 @@
    "id": "agv12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lautet die Parameterform einer Geraden?",
    "options": [
     "g: x = p + t · u",
@@ -113,6 +125,7 @@
    "id": "agv13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woran erkennt man, dass zwei Vektoren orthogonal sind?",
    "options": [
     "Ihr Skalarprodukt ist 0.",
@@ -127,6 +140,7 @@
    "id": "agv14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann sind zwei Vektoren kollinear?",
    "options": [
     "wenn einer ein Vielfaches des anderen ist",
@@ -141,6 +155,7 @@
    "id": "agv15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Lagen können zwei Geraden im Raum zueinander haben?",
    "options": [
     "identisch, parallel, schneidend oder windschief",
@@ -155,6 +170,7 @@
    "id": "agv16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Normalenvektor einer Ebene?",
    "options": [
     "ein Vektor, der senkrecht auf der Ebene steht",
@@ -169,6 +185,7 @@
    "id": "agv17",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Ortsvektor?",
    "options": [
     "der Vektor vom Ursprung zu einem Punkt",
@@ -183,6 +200,7 @@
    "id": "agv18",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Liegt der Punkt P(3 | 5 | 7) auf der Geraden x = (1 | 1 | 1) + t · (1 | 2 | 3)?",
    "options": [
     "Ja, für t = 2.",
@@ -197,6 +215,7 @@
    "id": "agv19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie berechnet man den Vektor AB aus A und B?",
    "options": [
     "B − A (Spitze minus Fuß)",
@@ -211,6 +230,7 @@
    "id": "agv20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie berechnet man den Winkel zwischen zwei Vektoren?",
    "options": [
     "cos α = (a · b) : (|a| · |b|)",

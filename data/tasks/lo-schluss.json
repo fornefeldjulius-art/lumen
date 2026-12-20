@@ -5,6 +5,7 @@
    "id": "lsc01",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Blips sind Zorks. Alle Zorks sind Mempel. Daraus folgt: Alle Blips sind Mempel.",
    "answer": true,
    "reasons": [
@@ -19,6 +20,7 @@
    "id": "lsc02",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Blips sind Zorks. Daraus folgt: Alle Zorks sind Blips.",
    "answer": false,
    "reasons": [
@@ -33,6 +35,7 @@
    "id": "lsc03",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Einige Blips sind Zorks. Kein Zorks ist Mempel. Daraus folgt: Einige Blips sind keine Mempel.",
    "answer": true,
    "reasons": [
@@ -47,6 +50,7 @@
    "id": "lsc04",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Kein Blips ist Zorks. Einige Mempel sind Zorks. Daraus folgt: Kein Mempel ist Blips.",
    "answer": false,
    "reasons": [
@@ -61,6 +65,7 @@
    "id": "lsc05",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Tarbs sind Lunis. Alle Lunis sind Quaxe. Daraus folgt: Alle Tarbs sind Quaxe.",
    "answer": true,
    "reasons": [
@@ -75,6 +80,7 @@
    "id": "lsc06",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Tarbs sind Lunis. Daraus folgt: Alle Lunis sind Tarbs.",
    "answer": false,
    "reasons": [
@@ -89,6 +95,7 @@
    "id": "lsc07",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Einige Tarbs sind Lunis. Kein Lunis ist Quaxe. Daraus folgt: Einige Tarbs sind keine Quaxe.",
    "answer": true,
    "reasons": [
@@ -103,6 +110,7 @@
    "id": "lsc08",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Kein Tarbs ist Lunis. Einige Quaxe sind Lunis. Daraus folgt: Kein Quaxe ist Tarbs.",
    "answer": false,
    "reasons": [
@@ -117,6 +125,7 @@
    "id": "lsc09",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Fimpen sind Grolle. Alle Grolle sind Wuzen. Daraus folgt: Alle Fimpen sind Wuzen.",
    "answer": true,
    "reasons": [
@@ -131,6 +140,7 @@
    "id": "lsc10",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Fimpen sind Grolle. Daraus folgt: Alle Grolle sind Fimpen.",
    "answer": false,
    "reasons": [
@@ -145,6 +155,7 @@
    "id": "lsc11",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Einige Fimpen sind Grolle. Kein Grolle ist Wuzen. Daraus folgt: Einige Fimpen sind keine Wuzen.",
    "answer": true,
    "reasons": [
@@ -159,6 +170,7 @@
    "id": "lsc12",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Kein Fimpen ist Grolle. Einige Wuzen sind Grolle. Daraus folgt: Kein Wuzen ist Fimpen.",
    "answer": false,
    "reasons": [
@@ -173,6 +185,7 @@
    "id": "lsc13",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Pondos sind Kebbel. Alle Kebbel sind Sarne. Daraus folgt: Alle Pondos sind Sarne.",
    "answer": true,
    "reasons": [
@@ -187,6 +200,7 @@
    "id": "lsc14",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Pondos sind Kebbel. Daraus folgt: Alle Kebbel sind Pondos.",
    "answer": false,
    "reasons": [
@@ -201,6 +215,7 @@
    "id": "lsc15",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Einige Pondos sind Kebbel. Kein Kebbel ist Sarne. Daraus folgt: Einige Pondos sind keine Sarne.",
    "answer": true,
    "reasons": [
@@ -215,6 +230,7 @@
    "id": "lsc16",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Kein Pondos ist Kebbel. Einige Sarne sind Kebbel. Daraus folgt: Kein Sarne ist Pondos.",
    "answer": false,
    "reasons": [
@@ -229,6 +245,7 @@
    "id": "lsc17",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Ruffen sind Daxe. Alle Daxe sind Molle. Daraus folgt: Alle Ruffen sind Molle.",
    "answer": true,
    "reasons": [
@@ -243,6 +260,7 @@
    "id": "lsc18",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle Ruffen sind Daxe. Daraus folgt: Alle Daxe sind Ruffen.",
    "answer": false,
    "reasons": [
@@ -257,6 +275,7 @@
    "id": "lsc19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Einige Ruffen sind Daxe. Kein Daxe ist Molle. Daraus folgt: Einige Ruffen sind keine Molle.",
    "answer": true,
    "reasons": [
@@ -271,6 +290,7 @@
    "id": "lsc20",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Kein Ruffen ist Daxe. Einige Molle sind Daxe. Daraus folgt: Kein Molle ist Ruffen.",
    "answer": false,
    "reasons": [

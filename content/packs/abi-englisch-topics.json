@@ -27,6 +27,7 @@
     {
      "id": "aegl-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “outsourcing” mean?",
@@ -45,6 +46,7 @@
     {
      "id": "aegl-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “fair trade” mean?",
@@ -63,6 +65,7 @@
     {
      "id": "aegl-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “sweatshop” mean?",
@@ -81,6 +84,7 @@
     {
      "id": "aegl-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “multinational corporation” mean?",
@@ -99,6 +103,7 @@
     {
      "id": "aegl-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “global village” mean?",
@@ -117,6 +122,7 @@
     {
      "id": "aegl-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “interdependence” mean?",
@@ -135,6 +141,7 @@
     {
      "id": "aegl-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “supply chain” mean?",
@@ -153,6 +160,7 @@
     {
      "id": "aegl-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “lingua franca” mean?",
@@ -171,6 +179,7 @@
     {
      "id": "aegl-009",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the terms with their meanings.",
@@ -197,6 +206,7 @@
     {
      "id": "aegl-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the terms with their meanings.",
@@ -223,6 +233,7 @@
     {
      "id": "aegl-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which is a commonly named advantage of globalisation?",
@@ -238,6 +249,7 @@
     {
      "id": "aegl-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which is a commonly named disadvantage of globalisation?",
@@ -253,6 +265,7 @@
     {
      "id": "aegl-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What do critics mean by “cultural homogenisation”?",
@@ -268,6 +281,7 @@
     {
      "id": "aegl-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Globalisation only concerns the economy.",
@@ -283,6 +297,7 @@
     {
      "id": "aegl-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Why is English often called a “global language”?",
@@ -298,6 +313,7 @@
     {
      "id": "aegl-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a “carbon footprint”?",
@@ -313,6 +329,7 @@
     {
      "id": "aegl-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "English has the most *native* speakers in the world.",
@@ -322,6 +339,7 @@
     {
      "id": "aegl-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which phrase introduces a balanced conclusion on globalisation?",
@@ -337,6 +355,7 @@
     {
      "id": "aegl-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “brain drain” mean?",
@@ -352,6 +371,7 @@
     {
      "id": "aegl-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which argument do supporters of fair trade use?",
@@ -377,6 +397,7 @@
     {
      "id": "aedi-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “filter bubble” mean?",
@@ -395,6 +416,7 @@
     {
      "id": "aedi-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “echo chamber” mean?",
@@ -413,6 +435,7 @@
     {
      "id": "aedi-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “misinformation” mean?",
@@ -431,6 +454,7 @@
     {
      "id": "aedi-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “disinformation” mean?",
@@ -449,6 +473,7 @@
     {
      "id": "aedi-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “surveillance” mean?",
@@ -467,6 +492,7 @@
     {
      "id": "aedi-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “data privacy” mean?",
@@ -485,6 +511,7 @@
     {
      "id": "aedi-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “digital divide” mean?",
@@ -503,6 +530,7 @@
     {
      "id": "aedi-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “cyberbullying” mean?",
@@ -521,6 +549,7 @@
     {
      "id": "aedi-009",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the terms with their meanings.",
@@ -547,6 +576,7 @@
     {
      "id": "aedi-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the terms with their meanings.",
@@ -573,6 +603,7 @@
     {
      "id": "aedi-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the difference between misinformation and disinformation?",
@@ -588,6 +619,7 @@
     {
      "id": "aedi-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which step helps to check whether a news story is reliable?",
@@ -603,6 +635,7 @@
     {
      "id": "aedi-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What does the term “attention economy” describe?",
@@ -618,6 +651,7 @@
     {
      "id": "aedi-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Algorithms in social media are neutral and show everyone the same content.",
@@ -633,6 +667,7 @@
     {
      "id": "aedi-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a deepfake?",
@@ -648,6 +683,7 @@
     {
      "id": "aedi-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which argument supports limiting screen time for teenagers?",
@@ -663,6 +699,7 @@
     {
      "id": "aedi-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "*Misinformation* is always spread on purpose.",
@@ -672,6 +709,7 @@
     {
      "id": "aedi-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which sentence uses digital vocabulary correctly?",
@@ -687,6 +725,7 @@
     {
      "id": "aedi-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “screen time”?",
@@ -702,6 +741,7 @@
     {
      "id": "aedi-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which is a common argument for regulating social media platforms?",
@@ -727,6 +767,7 @@
     {
      "id": "aeuk-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What kind of state is the United Kingdom?",
@@ -742,6 +783,7 @@
     {
      "id": "aeuk-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which two houses make up the UK Parliament?",
@@ -757,6 +799,7 @@
     {
      "id": "aeuk-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is special about the British constitution?",
@@ -772,6 +815,7 @@
     {
      "id": "aeuk-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In which year did the UK vote to leave the EU?",
@@ -787,6 +831,7 @@
     {
      "id": "aeuk-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the NHS?",
@@ -802,6 +847,7 @@
     {
      "id": "aeuk-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “devolution” mean in the UK?",
@@ -817,6 +863,7 @@
     {
      "id": "aeuk-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does the “Windrush generation” refer to?",
@@ -832,6 +879,7 @@
     {
      "id": "aeuk-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Who has been the British monarch since 2022?",
@@ -847,6 +895,7 @@
     {
      "id": "aeuk-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the Commonwealth of Nations?",
@@ -862,6 +911,7 @@
     {
      "id": "aeuk-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Match the parts of the UK with their capitals.",
@@ -888,6 +938,7 @@
     {
      "id": "aeuk-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Great Britain and the United Kingdom mean exactly the same.",
@@ -903,6 +954,7 @@
     {
      "id": "aeuk-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which argument did Leave campaigners often use in the Brexit debate?",
@@ -918,6 +970,7 @@
     {
      "id": "aeuk-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the role of the Prime Minister?",
@@ -933,6 +986,7 @@
     {
      "id": "aeuk-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a typical feature of the British class debate?",
@@ -948,6 +1002,7 @@
     {
      "id": "aeuk-015",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In Britain, a “*public* school” is a free state school.",
@@ -957,6 +1012,7 @@
     {
      "id": "aeuk-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “multicultural Britain” refer to?",
@@ -972,6 +1028,7 @@
     {
      "id": "aeuk-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What is the Good Friday Agreement (1998)?",
@@ -987,6 +1044,7 @@
     {
      "id": "aeuk-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase describes the UK electoral system for the House of Commons?",
@@ -1002,6 +1060,7 @@
     {
      "id": "aeuk-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is Westminster often used as a shorthand for?",
@@ -1017,6 +1076,7 @@
     {
      "id": "aeuk-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "When was the NHS founded?",
@@ -1042,6 +1102,7 @@
     {
      "id": "aeus-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What are the three branches of the US government?",
@@ -1057,6 +1118,7 @@
     {
      "id": "aeus-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What are “checks and balances”?",
@@ -1072,6 +1134,7 @@
     {
      "id": "aeus-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which two chambers form Congress?",
@@ -1087,6 +1150,7 @@
     {
      "id": "aeus-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the American Dream?",
@@ -1102,6 +1166,7 @@
     {
      "id": "aeus-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does the Second Amendment deal with?",
@@ -1117,6 +1182,7 @@
     {
      "id": "aeus-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which event is Martin Luther King Jr.’s “I Have a Dream” speech (1963) connected with?",
@@ -1132,6 +1198,7 @@
     {
      "id": "aeus-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who refused to give up her bus seat in Montgomery in 1955?",
@@ -1147,6 +1214,7 @@
     {
      "id": "aeus-008",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the metaphors for American society.",
@@ -1169,6 +1237,7 @@
     {
      "id": "aeus-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What is the Electoral College?",
@@ -1184,6 +1253,7 @@
     {
      "id": "aeus-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What was “Manifest Destiny”?",
@@ -1199,6 +1269,7 @@
     {
      "id": "aeus-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In which year was the Declaration of Independence adopted?",
@@ -1214,6 +1285,7 @@
     {
      "id": "aeus-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which amendment abolished slavery?",
@@ -1229,6 +1301,7 @@
     {
      "id": "aeus-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "The President of the USA is elected directly by a simple national majority.",
@@ -1244,6 +1317,7 @@
     {
      "id": "aeus-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which two parties dominate US politics?",
@@ -1259,6 +1333,7 @@
     {
      "id": "aeus-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which argument do gun control supporters typically use?",
@@ -1274,6 +1349,7 @@
     {
      "id": "aeus-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “Black Lives Matter” stand for?",
@@ -1289,6 +1365,7 @@
     {
      "id": "aeus-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "The US Congress consists of the Senate and the House of *Lords*.",
@@ -1298,6 +1375,7 @@
     {
      "id": "aeus-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who are Native Americans?",
@@ -1313,6 +1391,7 @@
     {
      "id": "aeus-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the capital of the United States?",
@@ -1328,6 +1407,7 @@
     {
      "id": "aeus-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Why is the American Dream often criticised today?",
@@ -1353,6 +1433,7 @@
     {
      "id": "aewo-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who are the Indigenous peoples of Australia?",
@@ -1368,6 +1449,7 @@
     {
      "id": "aewo-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does the term “Stolen Generations” refer to?",
@@ -1383,6 +1465,7 @@
     {
      "id": "aewo-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the capital of Australia?",
@@ -1398,6 +1481,7 @@
     {
      "id": "aewo-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "When did India become independent?",
@@ -1413,6 +1497,7 @@
     {
      "id": "aewo-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What role does English play in India?",
@@ -1428,6 +1513,7 @@
     {
      "id": "aewo-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What was apartheid in South Africa?",
@@ -1443,6 +1529,7 @@
     {
      "id": "aewo-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who became South Africa’s first democratically elected president in 1994?",
@@ -1458,6 +1545,7 @@
     {
      "id": "aewo-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which two languages are official at federal level in Canada?",
@@ -1473,6 +1561,7 @@
     {
      "id": "aewo-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who are the Māori?",
@@ -1488,6 +1577,7 @@
     {
      "id": "aewo-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the political status of Ireland?",
@@ -1503,6 +1593,7 @@
     {
      "id": "aewo-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Match the countries with their capitals.",
@@ -1529,6 +1620,7 @@
     {
      "id": "aewo-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which African country has the largest population and English as an official language?",
@@ -1544,6 +1636,7 @@
     {
      "id": "aewo-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "All English-speaking countries speak exactly the same English.",
@@ -1559,6 +1652,7 @@
     {
      "id": "aewo-014",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the varieties of English with a typical word.",
@@ -1585,6 +1679,7 @@
     {
      "id": "aewo-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What is meant by “post-colonial literature”?",
@@ -1600,6 +1695,7 @@
     {
      "id": "aewo-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “reconciliation” mean in the Australian context?",
@@ -1615,6 +1711,7 @@
     {
      "id": "aewo-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "The capital of Australia is *Sydney*.",
@@ -1624,6 +1721,7 @@
     {
      "id": "aewo-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What was the “Partition” of 1947?",
@@ -1639,6 +1737,7 @@
     {
      "id": "aewo-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Why is the Treaty of Waitangi important in New Zealand?",
@@ -1654,6 +1753,7 @@
     {
      "id": "aewo-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “Rainbow Nation” refer to?",
@@ -1679,6 +1779,7 @@
     {
      "id": "aeut-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is a dystopia?",
@@ -1694,6 +1795,7 @@
     {
      "id": "aeut-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who coined the word “utopia” in 1516?",
@@ -1709,6 +1811,7 @@
     {
      "id": "aeut-003",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the dystopian novels with their authors.",
@@ -1735,6 +1838,7 @@
     {
      "id": "aeut-004",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Match the concepts with the novels.",
@@ -1761,6 +1865,7 @@
     {
      "id": "aeut-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “doublethink” in Orwell’s Nineteen Eighty-Four?",
@@ -1776,6 +1881,7 @@
     {
      "id": "aeut-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the main function of most dystopian fiction?",
@@ -1791,6 +1897,7 @@
     {
      "id": "aeut-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which is a typical feature of a dystopian society?",
@@ -1806,6 +1913,7 @@
     {
      "id": "aeut-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "How is control achieved in Huxley’s Brave New World compared to Orwell’s Nineteen Eighty-Four?",
@@ -1821,6 +1929,7 @@
     {
      "id": "aeut-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which modern series of novels is a popular dystopia for young adults?",
@@ -1836,6 +1945,7 @@
     {
      "id": "aeut-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What is Kazuo Ishiguro’s Never Let Me Go (2005) about?",
@@ -1851,6 +1961,7 @@
     {
      "id": "aeut-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Dystopias are pure fantasy and have nothing to do with the real world.",
@@ -1866,6 +1977,7 @@
     {
      "id": "aeut-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is propaganda?",
@@ -1881,6 +1993,7 @@
     {
      "id": "aeut-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which present-day development is often compared with Orwell’s telescreens?",
@@ -1896,6 +2009,7 @@
     {
      "id": "aeut-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is an anti-hero?",
@@ -1911,6 +2025,7 @@
     {
      "id": "aeut-015",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Brave New World was written by George *Orwell*.",
@@ -1920,6 +2035,7 @@
     {
      "id": "aeut-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “conformity”?",
@@ -1935,6 +2051,7 @@
     {
      "id": "aeut-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which question fits a comment task on dystopian fiction?",
@@ -1950,6 +2067,7 @@
     {
      "id": "aeut-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the Thought Police in Nineteen Eighty-Four?",
@@ -1965,6 +2083,7 @@
     {
      "id": "aeut-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the opposite of a dystopia?",
@@ -1980,6 +2099,7 @@
     {
      "id": "aeut-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Why do many utopias turn into dystopias in literature?",
@@ -2005,6 +2125,7 @@
     {
      "id": "aeid-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “identity” mean?",
@@ -2023,6 +2144,7 @@
     {
      "id": "aeid-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “belonging” mean?",
@@ -2041,6 +2163,7 @@
     {
      "id": "aeid-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “stereotype” mean?",
@@ -2059,6 +2182,7 @@
     {
      "id": "aeid-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “discrimination” mean?",
@@ -2077,6 +2201,7 @@
     {
      "id": "aeid-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “diaspora” mean?",
@@ -2095,6 +2220,7 @@
     {
      "id": "aeid-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “coming of age” mean?",
@@ -2113,6 +2239,7 @@
     {
      "id": "aeid-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “hyphenated identity” mean?",
@@ -2131,6 +2258,7 @@
     {
      "id": "aeid-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “peer pressure” mean?",
@@ -2149,6 +2277,7 @@
     {
      "id": "aeid-009",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the terms with their meanings.",
@@ -2175,6 +2304,7 @@
     {
      "id": "aeid-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the terms with their meanings.",
@@ -2201,6 +2331,7 @@
     {
      "id": "aeid-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a “coming-of-age story”?",
@@ -2216,6 +2347,7 @@
     {
      "id": "aeid-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “multiculturalism”?",
@@ -2231,6 +2363,7 @@
     {
      "id": "aeid-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What does “intersectionality” describe?",
@@ -2246,6 +2379,7 @@
     {
      "id": "aeid-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Stereotypes are always negative.",
@@ -2261,6 +2395,7 @@
     {
      "id": "aeid-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase introduces a personal example in a comment on identity?",
@@ -2276,6 +2411,7 @@
     {
      "id": "aeid-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “gender equality”?",
@@ -2291,6 +2427,7 @@
     {
      "id": "aeid-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "A *stereotype* is a detailed, accurate description of a single person.",
@@ -2300,6 +2437,7 @@
     {
      "id": "aeid-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Why is language often linked to identity?",
@@ -2315,6 +2453,7 @@
     {
      "id": "aeid-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “integration” in the context of migration?",
@@ -2330,6 +2469,7 @@
     {
      "id": "aeid-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which sentence uses “belonging” correctly?",

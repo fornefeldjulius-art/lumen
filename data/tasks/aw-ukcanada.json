@@ -1,26 +1,325 @@
 {
  "topic": "aw-ukcanada",
  "tasks": [
-  {"id": "au01", "lv": 1, "type": "mc", "q": "Was ist die Hauptstadt von Kanada?", "options": ["Ottawa", "Toronto", "Vancouver", "Montreal"], "answer": 0, "explain": "Toronto ist die größte Stadt, Hauptstadt ist Ottawa in der Provinz Ontario."},
-  {"id": "au02", "lv": 1, "type": "mc", "q": "Aus welchen vier Landesteilen besteht das Vereinigte Königreich?", "options": ["England, Schottland, Wales, Nordirland", "England, Schottland, Wales, Irland", "England, Wales, Cornwall, Schottland", "England, Schottland, Irland, Isle of Man"], "answer": 0, "explain": "Irland (Republic of Ireland) ist ein eigener Staat. Nordirland gehört zum UK."},
-  {"id": "au03", "lv": 1, "type": "mc", "q": "Was ist die Hauptstadt von Schottland?", "options": ["Edinburgh", "Glasgow", "Aberdeen", "Dundee"], "answer": 0, "explain": "Glasgow ist größer, Hauptstadt ist Edinburgh."},
-  {"id": "au04", "lv": 1, "type": "mc", "q": "Was ist auf der Flagge Kanadas zu sehen?", "options": ["ein Ahornblatt", "ein Elch", "ein Stern", "eine Krone"], "answer": 0, "explain": "Das rote Ahornblatt (maple leaf) ist Kanadas Symbol."},
-  {"id": "au05", "lv": 1, "type": "mc", "q": "In welcher Provinz Kanadas spricht die Mehrheit Französisch?", "options": ["Québec", "Ontario", "Alberta", "British Columbia"], "answer": 0, "explain": "In Québec ist Französisch die einzige Amtssprache der Provinz."},
-  {"id": "au06", "lv": 1, "type": "mc", "q": "Was ist die größte Stadt Kanadas?", "options": ["Toronto", "Ottawa", "Montreal", "Vancouver"], "answer": 0, "explain": "Toronto am Ontariosee ist auch eine der vielfältigsten Städte der Welt."},
-  {"id": "au07", "lv": 2, "type": "mc", "q": "Wie heißt das Parlamentsgebäude in London?", "options": ["Palace of Westminster (Houses of Parliament)", "Buckingham Palace", "Tower of London", "10 Downing Street"], "answer": 0, "explain": "Am Palace of Westminster steht der Uhrturm mit der Glocke Big Ben."},
-  {"id": "au08", "lv": 2, "type": "mc", "q": "Wer wohnt in 10 Downing Street?", "options": ["der Premierminister / die Premierministerin", "der König", "der Bürgermeister von London", "der Präsident"], "answer": 0, "explain": "Dort ist der Amtssitz des britischen Regierungschefs."},
-  {"id": "au09", "lv": 2, "type": "mc", "q": "Wer ist seit 2022 König des Vereinigten Königreichs?", "options": ["Charles III", "William V", "George VII", "Harry I"], "answer": 0, "explain": "Charles III folgte auf Königin Elizabeth II."},
-  {"id": "au10", "lv": 2, "type": "tf", "q": "Das Staatsoberhaupt Kanadas ist der britische Monarch.", "answer": true, "reasons": ["Kanada ist eine konstitutionelle Monarchie im Commonwealth.", "Kanada gehört zum Vereinigten Königreich.", "Kanada hat einen gewählten Präsidenten."], "reason": 0, "explain": "Der König wird in Kanada durch den Generalgouverneur vertreten. Regiert wird vom Premierminister."},
-  {"id": "au11", "lv": 1, "type": "mc", "q": "Welche Sportart ist in Kanada besonders beliebt?", "options": ["Eishockey", "Cricket", "Handball", "Sumo"], "answer": 0, "explain": "Eishockey ist Nationalsport im Winter, Lacrosse im Sommer."},
-  {"id": "au12", "lv": 1, "type": "mc", "q": "Was war der „Brexit“?", "options": ["der Austritt des UK aus der EU", "ein britisches Frühstück", "eine Wahl in Schottland", "ein Zug durch den Kanaltunnel"], "answer": 0, "explain": "Brexit = Britain + exit."},
-  {"id": "au13", "lv": 2, "type": "number", "q": "In welchem Jahr ist das Vereinigte Königreich aus der EU ausgetreten?", "answer": 2020, "explain": "Die Abstimmung war 2016, der Austritt am 31. Januar 2020."},
-  {"id": "au14", "lv": 2, "type": "mc", "q": "Welche Sprache wird in Wales neben Englisch gesprochen?", "options": ["Walisisch (Welsh)", "Französisch", "Irisch", "Norwegisch"], "answer": 0, "explain": "Viele Schilder in Wales sind zweisprachig."},
-  {"id": "au15", "lv": 2, "type": "mc", "q": "Welches Gewässer trennt Großbritannien von Frankreich?", "options": ["der Ärmelkanal (English Channel)", "die Irische See", "die Ostsee", "der Pazifik"], "answer": 0, "explain": "Unter dem Kanal fährt der Zug durch den Eurotunnel."},
-  {"id": "au16", "lv": 2, "type": "mc", "q": "Welche kanadische Großstadt liegt am Pazifik?", "options": ["Vancouver", "Halifax", "Toronto", "Québec City"], "answer": 0, "explain": "Vancouver liegt in British Columbia an der Westküste. Halifax liegt am Atlantik."},
-  {"id": "au17", "lv": 3, "type": "mc", "q": "Welches Territorium im Norden Kanadas wurde 1999 vor allem für die Inuit gegründet?", "options": ["Nunavut", "Ontario", "Nova Scotia", "Manitoba"], "answer": 0, "explain": "Nunavut heißt in der Sprache Inuktitut „unser Land“."},
-  {"id": "au18", "lv": 3, "type": "mc", "q": "Welche Landschaft prägt den Norden Schottlands?", "options": ["die Highlands", "die Prärie", "die Wüste", "der Regenwald"], "answer": 0, "explain": "Berge, Seen (lochs) und wenige Menschen."},
-  {"id": "au19", "lv": 1, "type": "mc", "q": "Welche Währung hat das Vereinigte Königreich?", "options": ["Pfund Sterling", "Euro", "Dollar", "Krone"], "answer": 0, "explain": "1 pound = 100 pence."},
-  {"id": "au20", "lv": 3, "type": "mc", "q": "Was ist das „Commonwealth of Nations“?", "options": ["ein Verbund von Staaten, meist frühere britische Kolonien", "die britische Armee", "eine Bank in London", "eine Partei in Kanada"], "answer": 0, "explain": "Dazu gehören zum Beispiel Kanada, Indien und Australien."},
-  {"id": "au21", "lv": 2, "type": "match", "q": "Ordne die Hauptstädte zu.", "pairs": [["Kanada", "Ottawa"], ["England", "London"], ["Wales", "Cardiff"], ["Nordirland", "Belfast"]], "explain": "London ist zugleich Hauptstadt des ganzen Vereinigten Königreichs."}
+  {
+   "id": "au01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist die Hauptstadt von Kanada?",
+   "options": [
+    "Ottawa",
+    "Toronto",
+    "Vancouver",
+    "Montreal"
+   ],
+   "answer": 0,
+   "explain": "Toronto ist die größte Stadt, Hauptstadt ist Ottawa in der Provinz Ontario."
+  },
+  {
+   "id": "au02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Aus welchen vier Landesteilen besteht das Vereinigte Königreich?",
+   "options": [
+    "England, Schottland, Wales, Nordirland",
+    "England, Schottland, Wales, Irland",
+    "England, Wales, Cornwall, Schottland",
+    "England, Schottland, Irland, Isle of Man"
+   ],
+   "answer": 0,
+   "explain": "Irland (Republic of Ireland) ist ein eigener Staat. Nordirland gehört zum UK."
+  },
+  {
+   "id": "au03",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist die Hauptstadt von Schottland?",
+   "options": [
+    "Edinburgh",
+    "Glasgow",
+    "Aberdeen",
+    "Dundee"
+   ],
+   "answer": 0,
+   "explain": "Glasgow ist größer, Hauptstadt ist Edinburgh."
+  },
+  {
+   "id": "au04",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist auf der Flagge Kanadas zu sehen?",
+   "options": [
+    "ein Ahornblatt",
+    "ein Elch",
+    "ein Stern",
+    "eine Krone"
+   ],
+   "answer": 0,
+   "explain": "Das rote Ahornblatt (maple leaf) ist Kanadas Symbol."
+  },
+  {
+   "id": "au05",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "In welcher Provinz Kanadas spricht die Mehrheit Französisch?",
+   "options": [
+    "Québec",
+    "Ontario",
+    "Alberta",
+    "British Columbia"
+   ],
+   "answer": 0,
+   "explain": "In Québec ist Französisch die einzige Amtssprache der Provinz."
+  },
+  {
+   "id": "au06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist die größte Stadt Kanadas?",
+   "options": [
+    "Toronto",
+    "Ottawa",
+    "Montreal",
+    "Vancouver"
+   ],
+   "answer": 0,
+   "explain": "Toronto am Ontariosee ist auch eine der vielfältigsten Städte der Welt."
+  },
+  {
+   "id": "au07",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wie heißt das Parlamentsgebäude in London?",
+   "options": [
+    "Palace of Westminster (Houses of Parliament)",
+    "Buckingham Palace",
+    "Tower of London",
+    "10 Downing Street"
+   ],
+   "answer": 0,
+   "explain": "Am Palace of Westminster steht der Uhrturm mit der Glocke Big Ben."
+  },
+  {
+   "id": "au08",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wer wohnt in 10 Downing Street?",
+   "options": [
+    "der Premierminister / die Premierministerin",
+    "der König",
+    "der Bürgermeister von London",
+    "der Präsident"
+   ],
+   "answer": 0,
+   "explain": "Dort ist der Amtssitz des britischen Regierungschefs."
+  },
+  {
+   "id": "au09",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wer ist seit 2022 König des Vereinigten Königreichs?",
+   "options": [
+    "Charles III",
+    "William V",
+    "George VII",
+    "Harry I"
+   ],
+   "answer": 0,
+   "explain": "Charles III folgte auf Königin Elizabeth II."
+  },
+  {
+   "id": "au10",
+   "lv": 2,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "Das Staatsoberhaupt Kanadas ist der britische Monarch.",
+   "answer": true,
+   "reasons": [
+    "Kanada ist eine konstitutionelle Monarchie im Commonwealth.",
+    "Kanada gehört zum Vereinigten Königreich.",
+    "Kanada hat einen gewählten Präsidenten."
+   ],
+   "reason": 0,
+   "explain": "Der König wird in Kanada durch den Generalgouverneur vertreten. Regiert wird vom Premierminister."
+  },
+  {
+   "id": "au11",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Sportart ist in Kanada besonders beliebt?",
+   "options": [
+    "Eishockey",
+    "Cricket",
+    "Handball",
+    "Sumo"
+   ],
+   "answer": 0,
+   "explain": "Eishockey ist Nationalsport im Winter, Lacrosse im Sommer."
+  },
+  {
+   "id": "au12",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was war der „Brexit“?",
+   "options": [
+    "der Austritt des UK aus der EU",
+    "ein britisches Frühstück",
+    "eine Wahl in Schottland",
+    "ein Zug durch den Kanaltunnel"
+   ],
+   "answer": 0,
+   "explain": "Brexit = Britain + exit."
+  },
+  {
+   "id": "au13",
+   "lv": 2,
+   "type": "number",
+   "modus": "kopf",
+   "q": "In welchem Jahr ist das Vereinigte Königreich aus der EU ausgetreten?",
+   "answer": 2020,
+   "explain": "Die Abstimmung war 2016, der Austritt am 31. Januar 2020."
+  },
+  {
+   "id": "au14",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Sprache wird in Wales neben Englisch gesprochen?",
+   "options": [
+    "Walisisch (Welsh)",
+    "Französisch",
+    "Irisch",
+    "Norwegisch"
+   ],
+   "answer": 0,
+   "explain": "Viele Schilder in Wales sind zweisprachig."
+  },
+  {
+   "id": "au15",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welches Gewässer trennt Großbritannien von Frankreich?",
+   "options": [
+    "der Ärmelkanal (English Channel)",
+    "die Irische See",
+    "die Ostsee",
+    "der Pazifik"
+   ],
+   "answer": 0,
+   "explain": "Unter dem Kanal fährt der Zug durch den Eurotunnel."
+  },
+  {
+   "id": "au16",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche kanadische Großstadt liegt am Pazifik?",
+   "options": [
+    "Vancouver",
+    "Halifax",
+    "Toronto",
+    "Québec City"
+   ],
+   "answer": 0,
+   "explain": "Vancouver liegt in British Columbia an der Westküste. Halifax liegt am Atlantik."
+  },
+  {
+   "id": "au17",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welches Territorium im Norden Kanadas wurde 1999 vor allem für die Inuit gegründet?",
+   "options": [
+    "Nunavut",
+    "Ontario",
+    "Nova Scotia",
+    "Manitoba"
+   ],
+   "answer": 0,
+   "explain": "Nunavut heißt in der Sprache Inuktitut „unser Land“."
+  },
+  {
+   "id": "au18",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Landschaft prägt den Norden Schottlands?",
+   "options": [
+    "die Highlands",
+    "die Prärie",
+    "die Wüste",
+    "der Regenwald"
+   ],
+   "answer": 0,
+   "explain": "Berge, Seen (lochs) und wenige Menschen."
+  },
+  {
+   "id": "au19",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Währung hat das Vereinigte Königreich?",
+   "options": [
+    "Pfund Sterling",
+    "Euro",
+    "Dollar",
+    "Krone"
+   ],
+   "answer": 0,
+   "explain": "1 pound = 100 pence."
+  },
+  {
+   "id": "au20",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist das „Commonwealth of Nations“?",
+   "options": [
+    "ein Verbund von Staaten, meist frühere britische Kolonien",
+    "die britische Armee",
+    "eine Bank in London",
+    "eine Partei in Kanada"
+   ],
+   "answer": 0,
+   "explain": "Dazu gehören zum Beispiel Kanada, Indien und Australien."
+  },
+  {
+   "id": "au21",
+   "lv": 2,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne die Hauptstädte zu.",
+   "pairs": [
+    [
+     "Kanada",
+     "Ottawa"
+    ],
+    [
+     "England",
+     "London"
+    ],
+    [
+     "Wales",
+     "Cardiff"
+    ],
+    [
+     "Nordirland",
+     "Belfast"
+    ]
+   ],
+   "explain": "London ist zugleich Hauptstadt des ganzen Vereinigten Königreichs."
+  }
  ]
 }

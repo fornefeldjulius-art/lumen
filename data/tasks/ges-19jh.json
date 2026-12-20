@@ -5,6 +5,7 @@
    "id": "gin01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Erfindung trieb die Industrialisierung besonders an?",
    "options": [
     "die Dampfmaschine",
@@ -19,6 +20,7 @@
    "id": "gin02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "In welchem Land begann die Industrialisierung?",
    "options": [
     "in Großbritannien",
@@ -33,6 +35,7 @@
    "id": "gin03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was versteht man unter der „sozialen Frage“?",
    "options": [
     "die schlechten Lebens- und Arbeitsbedingungen der Arbeiter",
@@ -47,6 +50,7 @@
    "id": "gin04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Region in NRW wurde durch Kohle und Stahl geprägt?",
    "options": [
     "das Ruhrgebiet",
@@ -61,6 +65,7 @@
    "id": "gin05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann wurde das Deutsche Kaiserreich gegründet?",
    "options": [
     "1871",
@@ -75,6 +80,7 @@
    "id": "gin06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer war der erste Reichskanzler des Kaiserreichs?",
    "options": [
     "Otto von Bismarck",
@@ -89,6 +95,7 @@
    "id": "gin07",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Sozialgesetze führte Bismarck ein?",
    "options": [
     "Kranken-, Unfall- und Rentenversicherung",
@@ -103,6 +110,7 @@
    "id": "gin08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was forderten die Revolutionäre 1848/49 in Deutschland?",
    "options": [
     "Einheit und Freiheit, eine Verfassung",
@@ -117,6 +125,7 @@
    "id": "gin09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war Kinderarbeit im 19. Jahrhundert?",
    "options": [
     "Kinder arbeiteten oft viele Stunden in Fabriken und Bergwerken.",
@@ -131,6 +140,7 @@
    "id": "gin10",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verband ab 1835 Nürnberg und Fürth?",
    "options": [
     "die erste deutsche Eisenbahn",
@@ -145,6 +155,7 @@
    "id": "gin11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was war der Imperialismus?",
    "options": [
     "das Streben europäischer Staaten nach Kolonien und Weltmacht",
@@ -159,6 +170,7 @@
    "id": "gin12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer schrieb zusammen mit Friedrich Engels das „Kommunistische Manifest“ (1848)?",
    "options": [
     "Karl Marx",
@@ -173,6 +185,7 @@
    "id": "gin13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Partei entstand als Vertretung der Arbeiter und heißt heute SPD?",
    "options": [
     "die Sozialdemokratische Partei",
@@ -187,6 +200,7 @@
    "id": "gin14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Womit wurden die ersten Fabriken vor allem betrieben?",
    "options": [
     "mit Kohle",
@@ -201,6 +215,7 @@
    "id": "gin15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Watts verbesserte Dampfmaschine (Patent)?",
    "answer": 1769,
    "explain": "Watts verbesserte Dampfmaschine (Patent): 1769.",
@@ -210,6 +225,7 @@
    "id": "gin16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: erste deutsche Eisenbahn?",
    "answer": 1835,
    "explain": "erste deutsche Eisenbahn: 1835.",
@@ -219,6 +235,7 @@
    "id": "gin17",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Revolution in Deutschland?",
    "answer": 1848,
    "explain": "Revolution in Deutschland: 1848.",
@@ -228,6 +245,7 @@
    "id": "gin18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr: Gründung des Deutschen Kaiserreichs?",
    "answer": 1871,
    "explain": "Gründung des Deutschen Kaiserreichs: 1871.",
@@ -237,6 +255,7 @@
    "id": "gin19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Ereignisse in die richtige zeitliche Reihenfolge.",
    "items": [
     "Watts verbesserte Dampfmaschine (Patent)",
@@ -251,6 +270,7 @@
    "id": "gin20",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum zogen viele Menschen im 19. Jahrhundert vom Land in die Städte?",
    "options": [
     "Sie suchten Arbeit in den Fabriken.",

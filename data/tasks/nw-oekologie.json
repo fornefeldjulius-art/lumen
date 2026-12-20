@@ -5,6 +5,7 @@
    "id": "nbo01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie nennt man Lebewesen, die selbst Nährstoffe aus Licht herstellen?",
    "options": [
     "Produzenten",
@@ -19,6 +20,7 @@
    "id": "nbo02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer zersetzt tote Lebewesen wieder zu Mineralstoffen?",
    "options": [
     "Destruenten wie Bakterien und Pilze",
@@ -33,6 +35,7 @@
    "id": "nbo03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Nahrungskette?",
    "options": [
     "eine Reihe, wer wen frisst",
@@ -47,6 +50,7 @@
    "id": "nbo04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Ausgangsstoffe braucht die Fotosynthese?",
    "options": [
     "Kohlenstoffdioxid und Wasser (mit Licht)",
@@ -61,6 +65,7 @@
    "id": "nbo05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was entsteht bei der Fotosynthese außer Traubenzucker?",
    "options": [
     "Sauerstoff",
@@ -75,6 +80,7 @@
    "id": "nbo06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Ökosystem?",
    "options": [
     "Lebensraum und alle Lebewesen darin mit ihren Beziehungen",
@@ -89,6 +95,7 @@
    "id": "nbo07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind abiotische Faktoren?",
    "options": [
     "unbelebte Einflüsse wie Licht, Temperatur, Wasser",
@@ -103,6 +110,7 @@
    "id": "nbo08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie nennt man ein Zusammenleben zu beiderseitigem Nutzen?",
    "options": [
     "Symbiose",
@@ -117,6 +125,7 @@
    "id": "nbo09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Parasit?",
    "options": [
     "ein Lebewesen, das auf Kosten eines Wirts lebt",
@@ -131,6 +140,7 @@
    "id": "nbo10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was passiert meist, wenn die Zahl der Hasen stark steigt?",
    "options": [
     "Die Zahl der Füchse steigt etwas später auch.",
@@ -145,6 +155,7 @@
    "id": "nbo11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum gibt es in einer Nahrungspyramide oben wenige Tiere?",
    "options": [
     "Auf jeder Stufe geht ein Großteil der Energie verloren.",
@@ -159,6 +170,7 @@
    "id": "nbo12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Artenvielfalt“?",
    "options": [
     "die Vielzahl unterschiedlicher Arten in einem Gebiet",
@@ -173,6 +185,7 @@
    "id": "nbo13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Neophyt?",
    "options": [
     "eine eingeschleppte Pflanzenart",
@@ -187,6 +200,7 @@
    "id": "nbo14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum sind Insekten für die Landwirtschaft wichtig?",
    "options": [
     "Viele Nutzpflanzen müssen bestäubt werden.",
@@ -201,6 +215,7 @@
    "id": "nbo15",
    "lv": 1,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Nahrungskette in die richtige Reihenfolge.",
    "items": [
     "Alge",
@@ -215,6 +230,7 @@
    "id": "nbo16",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -240,6 +256,7 @@
    "id": "nbo17",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Wenn in einem See zu viel Dünger landet, kann den Fischen der Sauerstoff ausgehen.",
    "answer": true,
    "reasons": [
@@ -254,6 +271,7 @@
    "id": "nbo18",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Pflanzen atmen nur nachts.",
    "answer": false,
    "reasons": [
@@ -268,6 +286,7 @@
    "id": "nbo19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Wald ist in Deutschland ursprünglich am häufigsten?",
    "options": [
     "Buchenwald",
@@ -282,6 +301,7 @@
    "id": "nbo20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was beschreibt die ökologische Nische?",
    "options": [
     "die Rolle einer Art und ihre Ansprüche im Ökosystem",

@@ -5,6 +5,7 @@
    "id": "ggl01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Globalisierung?",
    "options": [
     "die weltweite Verflechtung von Wirtschaft, Politik und Kultur",
@@ -19,6 +20,7 @@
    "id": "ggl02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woher kommen viele T-Shirts, die bei uns verkauft werden?",
    "options": [
     "aus asiatischen Ländern wie Bangladesch",
@@ -33,6 +35,7 @@
    "id": "ggl03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Schwellenland?",
    "options": [
     "ein Land auf dem Weg vom Entwicklungs- zum Industrieland",
@@ -47,6 +50,7 @@
    "id": "ggl04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Fairer Handel“?",
    "options": [
     "Produzenten erhalten faire Preise und bessere Arbeitsbedingungen.",
@@ -61,6 +65,7 @@
    "id": "ggl05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Kontinent hat die meisten Einwohner?",
    "options": [
     "Asien",
@@ -75,6 +80,7 @@
    "id": "ggl06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Menschen leben ungefähr auf der Erde (2025)?",
    "options": [
     "etwa 8 Milliarden",
@@ -89,6 +95,7 @@
    "id": "ggl07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Push- und Pull-Faktoren?",
    "options": [
     "Gründe, warum Menschen ein Land verlassen oder in ein anderes ziehen",
@@ -103,6 +110,7 @@
    "id": "ggl08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt eine Bevölkerungspyramide mit breiter Basis?",
    "options": [
     "viele junge Menschen, hohe Geburtenrate",
@@ -117,6 +125,7 @@
    "id": "ggl09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum werden Container für den Welthandel so wichtig?",
    "options": [
     "Sie machen den Transport schnell, sicher und günstig.",
@@ -131,6 +140,7 @@
    "id": "ggl10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Urbanisierung?",
    "options": [
     "das Wachstum der Städte und des städtischen Lebens",
@@ -145,6 +155,7 @@
    "id": "ggl11",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein „Global Player“?",
    "options": [
     "ein Unternehmen, das weltweit tätig ist",
@@ -159,6 +170,7 @@
    "id": "ggl12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Megastadt?",
    "options": [
     "eine Stadt mit über 10 Millionen Einwohnern",
@@ -173,6 +185,7 @@
    "id": "ggl13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Nachhaltigkeit“?",
    "options": [
     "so zu leben und zu wirtschaften, dass auch künftige Generationen gut leben können",
@@ -187,6 +200,7 @@
    "id": "ggl14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind die Nachhaltigkeitsziele der UN (SDGs)?",
    "options": [
     "17 Ziele für eine bessere Zukunft bis 2030",
@@ -201,6 +215,7 @@
    "id": "ggl15",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Land hat die meisten Einwohner?",
    "options": [
     "Indien",
@@ -215,6 +230,7 @@
    "id": "ggl16",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -240,6 +256,7 @@
    "id": "ggl17",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Globalisierung hat nur Vorteile.",
    "answer": false,
    "reasons": [
@@ -254,6 +271,7 @@
    "id": "ggl18",
    "lv": 3,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne den Weg einer Jeans.",
    "items": [
     "Baumwollanbau",
@@ -268,6 +286,7 @@
    "id": "ggl19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Stadt ist eine Megastadt in Afrika?",
    "options": [
     "Lagos",
@@ -282,6 +301,7 @@
    "id": "ggl20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Freihandelsabkommen?",
    "options": [
     "ein Vertrag, der Zölle und Handelshemmnisse abbaut",

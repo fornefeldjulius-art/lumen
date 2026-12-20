@@ -5,6 +5,7 @@
    "id": "nbm01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Organ pumpt das Blut durch den Körper?",
    "options": [
     "das Herz",
@@ -19,6 +20,7 @@
    "id": "nbm02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo findet der Gasaustausch statt?",
    "options": [
     "in den Lungenbläschen",
@@ -33,6 +35,7 @@
    "id": "nbm03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Blutzellen transportieren Sauerstoff?",
    "options": [
     "rote Blutkörperchen",
@@ -47,6 +50,7 @@
    "id": "nbm04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür sind weiße Blutkörperchen zuständig?",
    "options": [
     "für die Abwehr von Krankheitserregern",
@@ -61,6 +65,7 @@
    "id": "nbm05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo wird der größte Teil der Nährstoffe ins Blut aufgenommen?",
    "options": [
     "im Dünndarm",
@@ -75,6 +80,7 @@
    "id": "nbm06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Organ filtert das Blut und bildet Urin?",
    "options": [
     "die Niere",
@@ -89,6 +95,7 @@
    "id": "nbm07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was transportieren Arterien?",
    "options": [
     "Blut vom Herzen weg",
@@ -103,6 +110,7 @@
    "id": "nbm08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
    "options": [
     "etwa 206",
@@ -117,6 +125,7 @@
    "id": "nbm09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verbindet Muskeln mit Knochen?",
    "options": [
     "Sehnen",
@@ -131,6 +140,7 @@
    "id": "nbm10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Nährstoff liefert vor allem schnell Energie?",
    "options": [
     "Kohlenhydrate",
@@ -145,6 +155,7 @@
    "id": "nbm11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Reflex?",
    "options": [
     "eine schnelle, unwillkürliche Reaktion",
@@ -159,6 +170,7 @@
    "id": "nbm12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Hormon senkt den Blutzuckerspiegel?",
    "options": [
     "Insulin",
@@ -173,6 +185,7 @@
    "id": "nbm13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bewirkt eine Impfung?",
    "options": [
     "Das Immunsystem bildet Gedächtniszellen, ohne krank zu werden.",
@@ -187,6 +200,7 @@
    "id": "nbm14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Sinnesorgan nimmt Schall auf?",
    "options": [
     "das Ohr",
@@ -201,6 +215,7 @@
    "id": "nbm15",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne den Weg der Nahrung.",
    "items": [
     "Mund",
@@ -215,6 +230,7 @@
    "id": "nbm16",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Organe ihrer Aufgabe zu.",
    "pairs": [
     [
@@ -240,6 +256,7 @@
    "id": "nbm17",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Antibiotika helfen gegen eine Grippe durch Viren.",
    "answer": false,
    "reasons": [
@@ -254,6 +271,7 @@
    "id": "nbm18",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Liter Blut hat ein Erwachsener ungefähr? (ganze Zahl)",
    "answer": 5,
    "explain": "Etwa 5 bis 6 Liter, also rund 7 bis 8 % des Körpergewichts.",
@@ -264,6 +282,7 @@
    "id": "nbm19",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Herz schlägt 70-mal pro Minute. Wie oft schlägt es in einer Stunde?",
    "answer": 4200,
    "explain": "70 · 60 = 4.200."
@@ -272,6 +291,7 @@
    "id": "nbm20",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Rauchen schadet vor allem der Lunge und dem Kreislauf.",
    "answer": true,
    "reasons": [

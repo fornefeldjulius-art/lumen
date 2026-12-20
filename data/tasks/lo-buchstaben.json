@@ -5,6 +5,7 @@
    "id": "lbu01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? C, E, G, I, K, …",
    "options": [
     "M",
@@ -19,6 +20,7 @@
    "id": "lbu02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? F, H, J, L, N, …",
    "options": [
     "P",
@@ -33,6 +35,7 @@
    "id": "lbu03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? O, P, Q, R, S, …",
    "options": [
     "T",
@@ -47,6 +50,7 @@
    "id": "lbu04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? P, Q, R, S, T, …",
    "options": [
     "U",
@@ -61,6 +65,7 @@
    "id": "lbu05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? A, D, G, J, M, …",
    "options": [
     "P",
@@ -75,6 +80,7 @@
    "id": "lbu06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? F, H, J, L, N, …",
    "options": [
     "P",
@@ -89,6 +95,7 @@
    "id": "lbu07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? D, H, L, P, T, …",
    "options": [
     "X",
@@ -103,6 +110,7 @@
    "id": "lbu08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? F, I, L, O, R, …",
    "options": [
     "U",
@@ -117,6 +125,7 @@
    "id": "lbu09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? I, L, O, R, U, …",
    "options": [
     "X",
@@ -131,6 +140,7 @@
    "id": "lbu10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? F, I, L, O, R, …",
    "options": [
     "U",
@@ -145,6 +155,7 @@
    "id": "lbu11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? A, D, G, J, M, …",
    "options": [
     "P",
@@ -159,6 +170,7 @@
    "id": "lbu12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? N, P, R, T, V, …",
    "options": [
     "X",
@@ -173,6 +185,7 @@
    "id": "lbu13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? E, F, I, J, M, N, …",
    "options": [
     "Q",
@@ -187,6 +200,7 @@
    "id": "lbu14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? J, M, O, R, T, W, …",
    "options": [
     "Y",
@@ -201,6 +215,7 @@
    "id": "lbu15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? A, B, D, E, G, H, …",
    "options": [
     "J",
@@ -215,6 +230,7 @@
    "id": "lbu16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? D, E, H, I, L, M, …",
    "options": [
     "P",
@@ -229,6 +245,7 @@
    "id": "lbu17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? J, K, N, O, R, S, …",
    "options": [
     "V",
@@ -243,6 +260,7 @@
    "id": "lbu18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? E, G, H, J, K, M, …",
    "options": [
     "N",
@@ -257,6 +275,7 @@
    "id": "lbu19",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? E, H, J, M, O, R, …",
    "options": [
     "T",
@@ -271,6 +290,7 @@
    "id": "lbu20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Buchstabe kommt als Nächstes? I, J, M, N, Q, R, …",
    "options": [
     "U",

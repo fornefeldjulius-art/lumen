@@ -5,6 +5,7 @@
    "id": "wbe01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt die Ausbildung, die im Betrieb und in der Berufsschule stattfindet?",
    "options": [
     "duale Ausbildung",
@@ -19,6 +20,7 @@
    "id": "wbe02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange dauert eine duale Ausbildung meist?",
    "options": [
     "2 bis 3,5 Jahre",
@@ -33,6 +35,7 @@
    "id": "wbe03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gehört in eine Bewerbung?",
    "options": [
     "Anschreiben, Lebenslauf und Zeugnisse",
@@ -47,6 +50,7 @@
    "id": "wbe04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Assessment-Center?",
    "options": [
     "ein Auswahlverfahren mit Tests und Übungen",
@@ -61,6 +65,7 @@
    "id": "wbe05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was solltest du im Vorstellungsgespräch tun?",
    "options": [
     "pünktlich sein und dich über den Betrieb informiert haben",
@@ -75,6 +80,7 @@
    "id": "wbe06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Praktikum?",
    "options": [
     "eine zeitlich begrenzte Mitarbeit, um einen Beruf kennenzulernen",
@@ -89,6 +95,7 @@
    "id": "wbe07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo findest du Hilfe bei der Berufswahl?",
    "options": [
     "bei der Berufsberatung der Agentur für Arbeit",
@@ -103,6 +110,7 @@
    "id": "wbe08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Ausbildungsvertrag?",
    "options": [
     "ein schriftlicher Vertrag über Dauer, Vergütung und Inhalte der Ausbildung",
@@ -117,6 +125,7 @@
    "id": "wbe09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein duales Studium?",
    "options": [
     "Studium kombiniert mit Ausbildung oder Praxisphasen im Betrieb",
@@ -131,6 +140,7 @@
    "id": "wbe10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Soft Skills?",
    "options": [
     "persönliche Fähigkeiten wie Teamfähigkeit und Zuverlässigkeit",
@@ -145,6 +155,7 @@
    "id": "wbe11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange ist die Probezeit in einer Ausbildung höchstens?",
    "options": [
     "4 Monate",
@@ -159,6 +170,7 @@
    "id": "wbe12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Lebenslauf?",
    "options": [
     "eine tabellarische Übersicht über Schule, Praktika und Fähigkeiten",
@@ -173,6 +185,7 @@
    "id": "wbe13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was heißt „Fachkräftemangel“?",
    "options": [
     "Es fehlen gut ausgebildete Arbeitskräfte.",
@@ -187,6 +200,7 @@
    "id": "wbe14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Berufskolleg in NRW?",
    "options": [
     "eine berufsbildende Schule mit Berufsschule und Wegen zu höheren Abschlüssen",
@@ -201,6 +215,7 @@
    "id": "wbe15",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Kammer ist für Handwerksberufe zuständig?",
    "options": [
     "die Handwerkskammer",
@@ -215,6 +230,7 @@
    "id": "wbe16",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Schritte zur Ausbildung.",
    "items": [
     "Interessen herausfinden",
@@ -229,6 +245,7 @@
    "id": "wbe17",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -254,6 +271,7 @@
    "id": "wbe18",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Mit einem guten Realschulabschluss (Fachoberschulreife) kann man nur eine Ausbildung machen, kein Abitur.",
    "answer": false,
    "reasons": [
@@ -268,6 +286,7 @@
    "id": "wbe19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was schreibst du in den Betreff eines Anschreibens?",
    "options": [
     "Bewerbung um einen Ausbildungsplatz als … (mit Kennziffer)",
@@ -282,6 +301,7 @@
    "id": "wbe20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Initiativbewerbung?",
    "options": [
     "eine Bewerbung ohne ausgeschriebene Stelle",

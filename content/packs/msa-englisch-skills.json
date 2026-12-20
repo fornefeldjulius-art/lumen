@@ -57,6 +57,7 @@
     {
      "id": "meli-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Who is calling Jonas?",
@@ -73,6 +74,7 @@
     {
      "id": "meli-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Where will the family pick Jonas up?",
@@ -89,6 +91,7 @@
     {
      "id": "meli-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "At what time will they meet?",
@@ -105,6 +108,7 @@
     {
      "id": "meli-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What should Jonas do if his flight is late?",
@@ -121,6 +125,7 @@
     {
      "id": "meli-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How old is Lily?",
@@ -137,6 +142,7 @@
     {
      "id": "meli-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Why should Jonas bring a warm jacket?",
@@ -153,6 +159,7 @@
     {
      "id": "meli-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What kind of text is it?",
@@ -169,6 +176,7 @@
     {
      "id": "meli-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who can go to the camp?",
@@ -185,6 +193,7 @@
     {
      "id": "meli-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "When does the programme start?",
@@ -201,6 +210,7 @@
     {
      "id": "meli-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What did the camper like best?",
@@ -217,6 +227,7 @@
     {
      "id": "meli-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which statement about phones is correct?",
@@ -233,6 +244,7 @@
     {
      "id": "meli-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How much does the camp cost?",
@@ -249,6 +261,7 @@
     {
      "id": "meli-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Where does Chloe volunteer?",
@@ -265,6 +278,7 @@
     {
      "id": "meli-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Why did Chloe join the group?",
@@ -281,6 +295,7 @@
     {
      "id": "meli-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How often does the group meet?",
@@ -297,6 +312,7 @@
     {
      "id": "meli-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What do they find most often?",
@@ -313,6 +329,7 @@
     {
      "id": "meli-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What is Chloe’s advice to other teenagers?",
@@ -329,6 +346,7 @@
     {
      "id": "meli-018",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the listening strategies.",
@@ -351,6 +369,7 @@
     {
      "id": "meli-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Why should you be careful with numbers in listening tasks?",
@@ -366,6 +385,7 @@
     {
      "id": "meli-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “gist” mean?",
@@ -392,6 +412,7 @@
     {
      "id": "merd-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What problem did Priya notice?",
@@ -408,6 +429,7 @@
     {
      "id": "merd-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Who helped Priya build the app?",
@@ -424,6 +446,7 @@
     {
      "id": "merd-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How does the app work?",
@@ -440,6 +463,7 @@
     {
      "id": "merd-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What happened after three months?",
@@ -456,6 +480,7 @@
     {
      "id": "merd-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What did Priya’s idea win?",
@@ -472,6 +497,7 @@
     {
      "id": "merd-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What does Priya mean by “We just needed to ask the right question”?",
@@ -488,6 +514,7 @@
     {
      "id": "merd-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is Priya’s next project about?",
@@ -504,6 +531,7 @@
     {
      "id": "merd-008",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "True or false: Priya is from Leicester.",
@@ -519,6 +547,7 @@
     {
      "id": "merd-009",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which word best describes Priya?",
@@ -535,6 +564,7 @@
     {
      "id": "merd-010",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “dropped” (l. 7) mean here?",
@@ -551,6 +581,7 @@
     {
      "id": "merd-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the reading techniques.",
@@ -573,6 +604,7 @@
     {
      "id": "merd-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “not in the text” mean in a true/false/not given task?",
@@ -588,6 +620,7 @@
     {
      "id": "merd-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How can you guess the meaning of an unknown word?",
@@ -603,6 +636,7 @@
     {
      "id": "merd-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is a headline?",
@@ -618,6 +652,7 @@
     {
      "id": "merd-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which headline fits the article best?",
@@ -633,6 +668,7 @@
     {
      "id": "merd-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Why should you underline key words in the questions?",
@@ -648,6 +684,7 @@
     {
      "id": "merd-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In reading tasks, you always have to answer in complete sentences.",
@@ -663,6 +700,7 @@
     {
      "id": "merd-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a synonym for “cheap”?",
@@ -678,6 +716,7 @@
     {
      "id": "merd-019",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "In the article, what does “bin” (l. 11) mean?",
@@ -694,6 +733,7 @@
     {
      "id": "merd-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the main purpose of the article?",
@@ -720,6 +760,7 @@
     {
      "id": "mewm-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Match the beginnings and endings of emails and letters.",
@@ -742,6 +783,7 @@
     {
      "id": "mewm-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Which phrase is good for starting an informal email?",
@@ -757,6 +799,7 @@
     {
      "id": "mewm-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase starts a formal email?",
@@ -772,6 +815,7 @@
     {
      "id": "mewm-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which sentence is too informal for a letter to a company?",
@@ -787,6 +831,7 @@
     {
      "id": "mewm-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase ends a formal letter politely?",
@@ -802,6 +847,7 @@
     {
      "id": "mewm-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What should you do if a writing task lists several points to include?",
@@ -817,6 +863,7 @@
     {
      "id": "mewm-007",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Dear Sir or Madam, … Yours *sincerely*, Anna Weber",
@@ -826,6 +873,7 @@
     {
      "id": "mewm-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How do you write the date in British English?",
@@ -841,6 +889,7 @@
     {
      "id": "mewm-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which sentence is a polite request?",
@@ -856,6 +905,7 @@
     {
      "id": "mewm-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a subject line in an email?",
@@ -871,6 +921,7 @@
     {
      "id": "mewm-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Which phrase can you use to ask for information?",
@@ -886,6 +937,7 @@
     {
      "id": "mewm-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase introduces a complaint politely?",
@@ -901,6 +953,7 @@
     {
      "id": "mewm-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which linking word adds a further point in a letter?",
@@ -916,6 +969,7 @@
     {
      "id": "mewm-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In formal letters you should use contractions like “I’m” and “don’t”.",
@@ -931,6 +985,7 @@
     {
      "id": "mewm-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What do you write in the first paragraph of a reply to a friend?",
@@ -946,6 +1001,7 @@
     {
      "id": "mewm-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase can you use to give advice in an email to a friend?",
@@ -961,6 +1017,7 @@
     {
      "id": "mewm-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What does “P.S.” mean at the end of an email?",
@@ -976,6 +1033,7 @@
     {
      "id": "mewm-018",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Write an email (6–8 sentences) to your English host family. Thank them for the invitation, introduce yourself and ask two questions.",
@@ -993,6 +1051,7 @@
     {
      "id": "mewm-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Write a formal email (5–7 sentences) to Camp Maple Lake asking for information about the summer programme.",
@@ -1010,6 +1069,7 @@
     {
      "id": "mewm-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase can you use to apologise in an email?",
@@ -1036,6 +1096,7 @@
     {
      "id": "mewt-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Order the parts of an opinion text.",
@@ -1050,6 +1111,7 @@
     {
      "id": "mewt-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Which phrase introduces your opinion?",
@@ -1065,6 +1127,7 @@
     {
      "id": "mewt-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase introduces a counter-argument?",
@@ -1080,6 +1143,7 @@
     {
      "id": "mewt-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is typical of a report?",
@@ -1095,6 +1159,7 @@
     {
      "id": "mewt-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which tense is usually used for a report about a past event?",
@@ -1110,6 +1175,7 @@
     {
      "id": "mewt-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What makes a story exciting?",
@@ -1125,6 +1191,7 @@
     {
      "id": "mewt-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which sentence creates suspense?",
@@ -1140,6 +1207,7 @@
     {
      "id": "mewt-008",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the linking words.",
@@ -1166,6 +1234,7 @@
     {
      "id": "mewt-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which conclusion is strongest?",
@@ -1181,6 +1250,7 @@
     {
      "id": "mewt-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “show, don’t tell” mean in creative writing?",
@@ -1196,6 +1266,7 @@
     {
      "id": "mewt-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which word is more precise than “nice”?",
@@ -1211,6 +1282,7 @@
     {
      "id": "mewt-012",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In an opinion text, you should give reasons for your opinion.",
@@ -1226,6 +1298,7 @@
     {
      "id": "mewt-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What belongs in the first sentence of a report for the school website?",
@@ -1241,6 +1314,7 @@
     {
      "id": "mewt-014",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Yesterday our class *visit* the Science Museum.",
@@ -1250,6 +1324,7 @@
     {
      "id": "mewt-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Which sentence uses direct speech correctly in a story?",
@@ -1265,6 +1340,7 @@
     {
      "id": "mewt-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How do you continue a story given in an exam?",
@@ -1280,6 +1356,7 @@
     {
      "id": "mewt-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Which phrase can start a story?",
@@ -1295,6 +1372,7 @@
     {
      "id": "mewt-018",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Write an opinion text (6–8 sentences): “Should mobile phones be allowed at school?”",
@@ -1312,6 +1390,7 @@
     {
      "id": "mewt-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Write the end of a story (5–7 sentences) that begins: “When Mia opened the old box in her grandmother’s attic, she couldn’t believe her eyes …”",
@@ -1329,6 +1408,7 @@
     {
      "id": "mewt-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which headline fits a report about a school charity run?",
@@ -1355,6 +1435,7 @@
     {
      "id": "memd2-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Your English exchange partner asks: How long will I stay in Germany?",
@@ -1371,6 +1452,7 @@
     {
      "id": "memd2-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What will the guests do in the mornings?",
@@ -1387,6 +1469,7 @@
     {
      "id": "memd2-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which afternoon trip is mentioned?",
@@ -1403,6 +1486,7 @@
     {
      "id": "memd2-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What do the guests have to bring?",
@@ -1419,6 +1503,7 @@
     {
      "id": "memd2-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What is different from many British schools, according to the text?",
@@ -1435,6 +1520,7 @@
     {
      "id": "memd2-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the main aim of a mediation task?",
@@ -1450,6 +1536,7 @@
     {
      "id": "memd2-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How do you explain “Schokoladenmuseum”?",
@@ -1465,6 +1552,7 @@
     {
      "id": "memd2-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How can you explain “Taschengeld” if you don’t know the word “pocket money”?",
@@ -1480,6 +1568,7 @@
     {
      "id": "memd2-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which information from the German text would you leave out for a partner who only asks about food?",
@@ -1495,6 +1584,7 @@
     {
      "id": "memd2-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which sentence starts a mediation email well?",
@@ -1510,6 +1600,7 @@
     {
      "id": "memd2-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In mediation, you should keep the German words if you do not know the English ones.",
@@ -1525,6 +1616,7 @@
     {
      "id": "memd2-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "How do you explain “Gastgeschwister”?",
@@ -1540,6 +1632,7 @@
     {
      "id": "memd2-013",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In mediation, you pass on *all* details of the German text.",
@@ -1549,6 +1642,7 @@
     {
      "id": "memd2-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which style fits an email to your exchange partner?",
@@ -1564,6 +1658,7 @@
     {
      "id": "memd2-015",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Order the steps of a mediation task.",
@@ -1578,6 +1673,7 @@
     {
      "id": "memd2-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How would you explain that German school “often ends at lunchtime”?",
@@ -1593,6 +1689,7 @@
     {
      "id": "memd2-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Why might your English partner find the information about school uniforms interesting?",
@@ -1608,6 +1705,7 @@
     {
      "id": "memd2-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Which word is English for “inbegriffen”?",
@@ -1623,6 +1721,7 @@
     {
      "id": "memd2-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Write an email (5–7 sentences) to your exchange partner Ella from Leeds. Pass on the information from the German text.",
@@ -1640,6 +1739,7 @@
     {
      "id": "memd2-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What does “Ausflug” mean in English?",
@@ -1666,6 +1766,7 @@
     {
      "id": "meuu-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Match the parts of the UK with their capitals.",
@@ -1692,6 +1793,7 @@
     {
      "id": "meuu-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the currency of the UK?",
@@ -1707,6 +1809,7 @@
     {
      "id": "meuu-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "On which side of the road do people drive in the UK?",
@@ -1722,6 +1825,7 @@
     {
      "id": "meuu-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who has been the British monarch since 2022?",
@@ -1737,6 +1841,7 @@
     {
      "id": "meuu-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is “Big Ben”?",
@@ -1752,6 +1857,7 @@
     {
      "id": "meuu-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the NHS?",
@@ -1767,6 +1873,7 @@
     {
      "id": "meuu-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "How many states does the USA have?",
@@ -1782,6 +1889,7 @@
     {
      "id": "meuu-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the capital of the USA?",
@@ -1797,6 +1905,7 @@
     {
      "id": "meuu-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "When is Independence Day in the USA?",
@@ -1812,6 +1921,7 @@
     {
      "id": "meuu-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "When is Thanksgiving celebrated in the USA?",
@@ -1827,6 +1937,7 @@
     {
      "id": "meuu-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match the years of an American high school.",
@@ -1853,6 +1964,7 @@
     {
      "id": "meuu-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who gave the Statue of Liberty to the USA?",
@@ -1868,6 +1980,7 @@
     {
      "id": "meuu-013",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Match British and American English.",
@@ -1894,6 +2007,7 @@
     {
      "id": "meuu-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who is the head of government in the UK?",
@@ -1909,6 +2023,7 @@
     {
      "id": "meuu-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who is the head of state and government in the USA?",
@@ -1924,6 +2039,7 @@
     {
      "id": "meuu-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Great Britain and the UK are exactly the same.",
@@ -1939,6 +2055,7 @@
     {
      "id": "meuu-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is a typical feature of many British schools?",
@@ -1954,6 +2071,7 @@
     {
      "id": "meuu-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What was the Brexit referendum about (2016)?",
@@ -1969,6 +2087,7 @@
     {
      "id": "meuu-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "People in the UK drive on the *right*.",
@@ -1978,6 +2097,7 @@
     {
      "id": "meuu-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which city is famous for Hollywood?",
@@ -2004,6 +2124,7 @@
     {
      "id": "meca-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the capital of Canada?",
@@ -2019,6 +2140,7 @@
     {
      "id": "meca-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Which two languages are official in Canada?",
@@ -2034,6 +2156,7 @@
     {
      "id": "meca-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In which Canadian province do most French speakers live?",
@@ -2049,6 +2172,7 @@
     {
      "id": "meca-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is on the Canadian flag?",
@@ -2064,6 +2188,7 @@
     {
      "id": "meca-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who are the Indigenous peoples of Canada?",
@@ -2079,6 +2204,7 @@
     {
      "id": "meca-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "How big is Canada compared to other countries?",
@@ -2094,6 +2220,7 @@
     {
      "id": "meca-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "What is the capital of Australia?",
@@ -2109,6 +2236,7 @@
     {
      "id": "meca-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is Uluru?",
@@ -2124,6 +2252,7 @@
     {
      "id": "meca-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the Great Barrier Reef?",
@@ -2139,6 +2268,7 @@
     {
      "id": "meca-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Who are the Indigenous peoples of Australia?",
@@ -2154,6 +2284,7 @@
     {
      "id": "meca-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "What is the Outback?",
@@ -2169,6 +2300,7 @@
     {
      "id": "meca-012",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Match the animals with their country.",
@@ -2195,6 +2327,7 @@
     {
      "id": "meca-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Why is Australia Day (26 January) controversial?",
@@ -2210,6 +2343,7 @@
     {
      "id": "meca-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In what season is Christmas in Australia?",
@@ -2225,6 +2359,7 @@
     {
      "id": "meca-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Canada is part of the USA.",
@@ -2240,6 +2375,7 @@
     {
      "id": "meca-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Why do Australia and Canada have the British monarch as head of state?",
@@ -2255,6 +2391,7 @@
     {
      "id": "meca-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "The capital of Australia is *Sydney*.",
@@ -2264,6 +2401,7 @@
     {
      "id": "meca-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which sport is very popular in Canada?",
@@ -2279,6 +2417,7 @@
     {
      "id": "meca-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Which phrase is typical Australian English for “afternoon”?",
@@ -2294,6 +2433,7 @@
     {
      "id": "meca-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "What does the term “multicultural society” describe in Canada and Australia?",

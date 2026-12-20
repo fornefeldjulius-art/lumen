@@ -5,6 +5,7 @@
    "id": "gde01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt die Verfassung der Bundesrepublik?",
    "options": [
     "Grundgesetz",
@@ -19,6 +20,7 @@
    "id": "gde02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lautet Artikel 1 des Grundgesetzes?",
    "options": [
     "Die Würde des Menschen ist unantastbar.",
@@ -33,6 +35,7 @@
    "id": "gde03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer wählt den Bundestag?",
    "options": [
     "die wahlberechtigten Bürgerinnen und Bürger",
@@ -47,6 +50,7 @@
    "id": "gde04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer wählt den Bundeskanzler oder die Bundeskanzlerin?",
    "options": [
     "der Bundestag",
@@ -61,6 +65,7 @@
    "id": "gde05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Gewaltenteilung?",
    "options": [
     "Gesetzgebung, Regierung und Rechtsprechung sind getrennt.",
@@ -75,6 +80,7 @@
    "id": "gde06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Gewalt ist der Bundestag?",
    "options": [
     "die Legislative (Gesetzgebung)",
@@ -89,6 +95,7 @@
    "id": "gde07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Aufgabe hat der Bundesrat?",
    "options": [
     "Über ihn wirken die Länder an der Gesetzgebung mit.",
@@ -103,6 +110,7 @@
    "id": "gde08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer ist das Staatsoberhaupt Deutschlands?",
    "options": [
     "der Bundespräsident oder die Bundespräsidentin",
@@ -117,6 +125,7 @@
    "id": "gde09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was prüft das Bundesverfassungsgericht?",
    "options": [
     "ob Gesetze und staatliches Handeln mit dem Grundgesetz vereinbar sind",
@@ -131,6 +140,7 @@
    "id": "gde10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Ab welchem Alter darf man bei der Bundestagswahl wählen?",
    "options": [
     "ab 18 Jahren",
@@ -145,6 +155,7 @@
    "id": "gde11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür ist die Erststimme bei der Bundestagswahl?",
    "options": [
     "für eine Person im Wahlkreis",
@@ -159,6 +170,7 @@
    "id": "gde12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Koalition?",
    "options": [
     "ein Bündnis mehrerer Parteien, die zusammen regieren",
@@ -173,6 +185,7 @@
    "id": "gde13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet die Fünf-Prozent-Hürde?",
    "options": [
     "Parteien brauchen mindestens 5 % der Zweitstimmen für den Einzug in den Bundestag.",
@@ -187,6 +200,7 @@
    "id": "gde14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was garantiert die Meinungsfreiheit?",
    "options": [
     "dass man seine Meinung frei äußern darf",
@@ -201,6 +215,7 @@
    "id": "gde15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Aufgabe hat die Opposition?",
    "options": [
     "die Regierung kontrollieren und kritisieren",
@@ -215,6 +230,7 @@
    "id": "gde16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein konstruktives Misstrauensvotum?",
    "options": [
     "Der Bundestag wählt einen neuen Kanzler und stürzt damit den alten.",
@@ -229,6 +245,7 @@
    "id": "gde17",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Gewalten zu.",
    "pairs": [
     [
@@ -254,6 +271,7 @@
    "id": "gde18",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Bundesländer hat Deutschland?",
    "answer": 16,
    "explain": "Darunter drei Stadtstaaten."
@@ -262,6 +280,7 @@
    "id": "gde19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "In Deutschland wählt das Volk den Bundeskanzler direkt.",
    "answer": false,
    "reasons": [
@@ -276,6 +295,7 @@
    "id": "gde20",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Die Grundrechte gelten für alle Menschen in Deutschland, manche nur für Deutsche.",
    "answer": true,
    "reasons": [

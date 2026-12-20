@@ -5,6 +5,7 @@
    "id": "nbg01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür steht DNA?",
    "options": [
     "Desoxyribonukleinsäure",
@@ -19,6 +20,7 @@
    "id": "nbg02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Form hat die DNA?",
    "options": [
     "eine Doppelhelix",
@@ -33,6 +35,7 @@
    "id": "nbg03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Basen paaren sich in der DNA?",
    "options": [
     "A mit T, G mit C",
@@ -47,6 +50,7 @@
    "id": "nbg04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Gen?",
    "options": [
     "ein Abschnitt der DNA mit der Information für ein Merkmal oder Protein",
@@ -61,6 +65,7 @@
    "id": "nbg05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „dominant“ in der Vererbung?",
    "options": [
     "Das Merkmal setzt sich gegenüber einem anderen durch.",
@@ -75,6 +80,7 @@
    "id": "nbg06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Zwei braunäugige Eltern (beide Bb) bekommen ein Kind. Wie wahrscheinlich hat es blaue Augen (bb)?",
    "options": [
     "25 %",
@@ -89,6 +95,7 @@
    "id": "nbg07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer gilt als Begründer der Vererbungslehre?",
    "options": [
     "Gregor Mendel",
@@ -103,6 +110,7 @@
    "id": "nbg08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Mutation?",
    "options": [
     "eine Veränderung der Erbinformation",
@@ -117,6 +125,7 @@
    "id": "nbg09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer entwickelte die Evolutionstheorie durch natürliche Selektion?",
    "options": [
     "Charles Darwin",
@@ -131,6 +140,7 @@
    "id": "nbg10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „natürliche Selektion“?",
    "options": [
     "Besser angepasste Lebewesen überleben häufiger und haben mehr Nachkommen.",
@@ -145,6 +155,7 @@
    "id": "nbg11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum werden manche Bakterien gegen Antibiotika resistent?",
    "options": [
     "Zufällig resistente Bakterien überleben und vermehren sich.",
@@ -159,6 +170,7 @@
    "id": "nbg12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Chromosomen hat eine menschliche Eizelle?",
    "options": [
     "23",
@@ -173,6 +185,7 @@
    "id": "nbg13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Trisomie 21?",
    "options": [
     "Das Chromosom 21 ist dreimal statt zweimal vorhanden.",
@@ -187,6 +200,7 @@
    "id": "nbg14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Geschlechtschromosomen-Paar haben Männer meist?",
    "options": [
     "XY",
@@ -201,6 +215,7 @@
    "id": "nbg15",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -226,6 +241,7 @@
    "id": "nbg16",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Giraffen haben lange Hälse, weil ihre Vorfahren sich gestreckt und das vererbt haben.",
    "answer": false,
    "reasons": [
@@ -240,6 +256,7 @@
    "id": "nbg17",
    "lv": 3,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Ebenen von groß nach klein.",
    "items": [
     "Zellkern",
@@ -253,6 +270,7 @@
    "id": "nbg18",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was untersucht ein Vaterschaftstest?",
    "options": [
     "die DNA",
@@ -267,6 +285,7 @@
    "id": "nbg19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Fossilien?",
    "options": [
     "versteinerte Reste oder Spuren früherer Lebewesen",
@@ -281,6 +300,7 @@
    "id": "nbg20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt eine Gentechnik-Methode wie CRISPR?",
    "options": [
     "Man kann Gene gezielt verändern.",

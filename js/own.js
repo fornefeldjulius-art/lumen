@@ -2,7 +2,7 @@
 // mit Tesseract.js direkt auf dem Gerät, automatische Aufgaben, Export und Import als Datei.
 import { store, sanitizeOwn } from './store.js';
 import { content, syncOwn } from './content.js';
-import { h, toast, backBar } from './ui.js';
+import { h, toast, backBar, shareFile } from './ui.js';
 import { navigate } from './nav.js';
 import { runSession } from './session.js';
 import { refreshSet, topicStats } from './learn.js';
@@ -14,7 +14,7 @@ const changed = () => { store.save(); syncOwn(store.state.own); };
 // ---------- Übersicht ----------
 export function renderOwn(view) {
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/mehr', 'Mehr'), h('h1', null, 'Eigener Stoff'));
+  box.append(backBar('/profil', 'Profil'), h('h1', null, 'Eigener Stoff'));
   box.append(h('p', 'muted', 'Eigene Fächer, Themen und Karten. Jedes Thema wird ein Punkt auf deiner Karte und kommt in die Tagesrunde.'));
   const acts = h('div', 'stack-s');
   const add = h('button', 'btn primary wide', 'Neues Thema anlegen');
@@ -48,7 +48,7 @@ export function renderOwn(view) {
 
   const io = h('div', 'card stack');
   io.append(h('h2', null, 'Mit Freunden teilen'), h('p', 'muted small', 'Exportiere deinen Stoff als Datei und schick sie weiter. Wer sie importiert, bekommt deine Themen und Karten, nicht deinen Fortschritt.'));
-  const ex = h('button', 'btn wide', 'Stoff exportieren');
+  const ex = h('button', 'btn primary wide', 'Allen Stoff teilen');
   ex.onclick = () => exportOwn();
   const im = h('button', 'btn wide', 'Stoff importieren');
   const file = h('input'); file.type = 'file'; file.accept = '.json,application/json'; file.hidden = true;
@@ -118,10 +118,14 @@ export function renderOwnTopic(view, id, mode) {
   const play = h('button', 'btn primary', 'Üben');
   play.style.flex = '1';
   play.disabled = t.cards.length < 2;
-  play.onclick = () => { const items = refreshSet(t.id, Math.min(10, t.cards.length * 2)); if (items.length) runSession({ items, onEnd: () => navigate('/stoff/' + t.id, { replace: true }) }); };
+  play.onclick = () => { const items = refreshSet(t.id, Math.min(10, t.cards.length * 2)); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate('/stoff/' + t.id, { replace: true }) }); };
   const scan = h('button', 'btn', 'Foto');
   scan.onclick = () => navigate('/stoff/' + t.id + '/foto');
-  acts.append(play, scan);
+  const share = h('button', 'btn', 'Teilen');
+  share.disabled = !t.cards.length;
+  share.setAttribute('aria-label', 'Thema teilen');
+  share.onclick = () => exportOwn(t);
+  acts.append(play, scan, share);
   box.append(acts);
   if (t.cards.length < 4) box.append(h('p', 'muted small', 'Ab 4 Karten erzeugt Lumen auch Auswahl- und Zuordnungsaufgaben.'));
 
@@ -318,17 +322,16 @@ export function showPairs(table, t, pairs) {
 }
 
 // ---------- Export / Import ----------
-async function exportOwn() {
-  const data = { app: 'lumen', kind: 'stoff', version: 1, exported: new Date().toISOString(), own: own() };
-  const blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
-  const name = `lumen-stoff-${new Date().toISOString().slice(0, 10)}.json`;
-  const fileObj = new File([blob], name, { type: 'application/json' });
-  if (navigator.canShare && navigator.canShare({ files: [fileObj] }) && /iPhone|iPad|Android/i.test(navigator.userAgent)) {
-    try { await navigator.share({ files: [fileObj], title: 'Lumen-Stoff' }); return; } catch (e) { if (e.name === 'AbortError') return; }
-  }
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+// Teilen über das Teilen-Menü des Handys (Datei), sonst herunterladen. Mit `topic` nur dieses eine Thema.
+async function exportOwn(topic = null) {
+  const o = own();
+  const data = topic
+    ? { subjects: o.subjects.filter(x => x.id === topic.subject), topics: [topic] }
+    : o;
+  const file = { app: 'lumen', kind: 'stoff', version: 1, exported: new Date().toISOString(), own: data };
+  const safe = topic ? topic.name.toLowerCase().replace(/[^a-z0-9äöüß]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'thema' : new Date().toISOString().slice(0, 10);
+  const res = await shareFile(new Blob([JSON.stringify(file, null, 1)], { type: 'application/json' }), `lumen-stoff-${safe}.json`, topic ? 'Lumen: ' + topic.name : 'Lumen-Stoff');
+  if (res === 'downloaded') toast('Datei gespeichert. Schick sie weiter, wer sie importiert, bekommt die Karten.');
 }
 
 export function parseOwnFile(text) {

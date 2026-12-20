@@ -66,6 +66,7 @@
     {
      "id": "adop-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „zusammenfassen“?",
@@ -84,6 +85,7 @@
     {
      "id": "adop-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „beschreiben“?",
@@ -102,6 +104,7 @@
     {
      "id": "adop-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „analysieren“?",
@@ -120,6 +123,7 @@
     {
      "id": "adop-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „erläutern“?",
@@ -138,6 +142,7 @@
     {
      "id": "adop-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „vergleichen“?",
@@ -156,6 +161,7 @@
     {
      "id": "adop-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „interpretieren“?",
@@ -174,6 +180,7 @@
     {
      "id": "adop-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „erörtern“?",
@@ -192,6 +199,7 @@
     {
      "id": "adop-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „beurteilen“?",
@@ -210,6 +218,7 @@
     {
      "id": "adop-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „bewerten“?",
@@ -228,6 +237,7 @@
     {
      "id": "adop-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „gestalten“?",
@@ -246,6 +256,7 @@
     {
      "id": "adop-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Operatoren den Anforderungsbereichen zu.",
@@ -268,6 +279,7 @@
     {
      "id": "adop-012",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne zu: Was gehört in die Antwort?",
@@ -294,6 +306,7 @@
     {
      "id": "adop-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „beurteilen“ und „bewerten“?",
@@ -309,6 +322,7 @@
     {
      "id": "adop-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Beim Operator „interpretieren“ reicht es, die sprachlichen Mittel aufzuzählen.",
@@ -324,6 +338,7 @@
     {
      "id": "adop-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Aufgabe lautet: „Analysieren Sie den Text und erörtern Sie anschließend die These des Autors.“ Was bedeutet das für den Aufbau?",
@@ -339,6 +354,7 @@
     {
      "id": "adop-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welcher Operator gehört zum Anforderungsbereich I?",
@@ -354,6 +370,7 @@
     {
      "id": "adop-017",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Operatoren vom einfachsten zum anspruchsvollsten Anforderungsbereich.",
@@ -367,6 +384,7 @@
     {
      "id": "adop-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „in Beziehung setzen“?",
@@ -382,6 +400,7 @@
     {
      "id": "adop-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „Stellung nehmen“?",
@@ -397,6 +416,7 @@
     {
      "id": "adop-020",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Beim Operator „zusammenfassen“ gehört *eine* Bewertung des Textes dazu.",
@@ -416,6 +436,7 @@
     {
      "id": "adhw-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gehört in den Einleitungssatz einer Interpretation?",
@@ -431,6 +452,7 @@
     {
      "id": "adhw-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform schreibt man eine Inhaltsangabe?",
@@ -446,6 +468,7 @@
     {
      "id": "adhw-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gibt man in der Inhaltsangabe wörtliche Rede wieder?",
@@ -461,6 +484,7 @@
     {
      "id": "adhw-004",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In der Kurzgeschichte *verliebte* sich Jonas in seine Mitschülerin.",
@@ -470,6 +494,7 @@
     {
      "id": "adhw-005",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Vater sagt, er *hat* keine Zeit für seinen Sohn.",
@@ -479,6 +504,7 @@
     {
      "id": "adhw-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie kennzeichnet man eine Auslassung in einem Zitat?",
@@ -494,6 +520,7 @@
     {
      "id": "adhw-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie zitiert man korrekt?",
@@ -509,6 +536,7 @@
     {
      "id": "adhw-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie kennzeichnest du ein Zitat innerhalb eines Zitats?",
@@ -524,6 +552,7 @@
     {
      "id": "adhw-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei einem Zitat, das sich über einen Zeilenwechsel zieht, die richtige Angabe?",
@@ -539,6 +568,7 @@
     {
      "id": "adhw-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wann passt man ein Zitat grammatisch an?",
@@ -554,6 +584,7 @@
     {
      "id": "adhw-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Inhaltsangabe enthält Spannungselemente und Vorgriffe auf das Ende, damit sie interessant bleibt.",
@@ -569,6 +600,7 @@
     {
      "id": "adhw-012",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Bringe die Teile einer Textinterpretation in die richtige Reihenfolge.",
@@ -583,6 +615,7 @@
     {
      "id": "adhw-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Deutungshypothese?",
@@ -598,6 +631,7 @@
     {
      "id": "adhw-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Angaben braucht ein Beleg im Text?",
@@ -613,6 +647,7 @@
     {
      "id": "adhw-015",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Lena nimmt sich vor, sie *will* das Telefon nicht abnehmen (Z. 7).",
@@ -622,6 +657,7 @@
     {
      "id": "adhw-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wozu dienen Überleitungen zwischen Analyseabschnitten?",
@@ -637,6 +673,7 @@
     {
      "id": "adhw-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Formulierung passt in eine sachliche Analyse?",
@@ -652,6 +689,7 @@
     {
      "id": "adhw-018",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Abkürzungen ihrer Bedeutung zu.",
@@ -678,6 +716,7 @@
     {
      "id": "adhw-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sinngemäße Wiedergaben brauchen keine Fundstelle.",
@@ -693,6 +732,7 @@
     {
      "id": "adhw-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Formulierung leitet eine Deutungshypothese passend ein?",
@@ -718,6 +758,7 @@
     {
      "id": "ader-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Erzählverhalten liegt im Textauszug vor?",
@@ -734,6 +775,7 @@
     {
      "id": "ader-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Darbietungsform liegt in Z. 3 f. vor („Warum rief er gerade jetzt an? Nach zwei Wochen Schweigen?“)?",
@@ -750,6 +792,7 @@
     {
      "id": "ader-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Darbietungsform liegt in Z. 7 f. vor („Ich nehme nicht ab, dachte sie …“)?",
@@ -766,6 +809,7 @@
     {
      "id": "ader-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was leistet die Passage in Z. 5 f. („Damals, im Sommer am See …“)?",
@@ -782,6 +826,7 @@
     {
      "id": "ader-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt die Zeitgestaltung in Z. 9 f. („Eine Sekunde. Zwei.“)?",
@@ -798,6 +843,7 @@
     {
      "id": "ader-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Deutung passt am besten zum Schluss (Z. 11)?",
@@ -814,6 +860,7 @@
     {
      "id": "ader-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat die Wiederholung „melden. Immer.“ (Z. 6)?",
@@ -830,6 +877,7 @@
     {
      "id": "ader-008",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Erzählverhalten zu.",
@@ -852,6 +900,7 @@
     {
      "id": "ader-009",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ordne die Darbietungsformen zu.",
@@ -878,6 +927,7 @@
     {
      "id": "ader-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet das erzählende vom erlebenden Ich?",
@@ -893,6 +943,7 @@
     {
      "id": "ader-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist Zeitraffung?",
@@ -908,6 +959,7 @@
     {
      "id": "ader-012",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Autor und Erzähler sind immer dieselbe Person.",
@@ -923,6 +975,7 @@
     {
      "id": "ader-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein unzuverlässiger Erzähler?",
@@ -938,6 +991,7 @@
     {
      "id": "ader-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Rahmenerzählung?",
@@ -953,6 +1007,7 @@
     {
      "id": "ader-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Briefroman?",
@@ -968,6 +1023,7 @@
     {
      "id": "ader-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung hat eine Vorausdeutung?",
@@ -983,6 +1039,7 @@
     {
      "id": "ader-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In Z. 3 f. liegt *wörtliche* Rede vor: Lena fragt sich, warum er gerade jetzt anruft.",
@@ -992,6 +1049,7 @@
     {
      "id": "ader-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was meint „Innensicht“?",
@@ -1007,6 +1065,7 @@
     {
      "id": "ader-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Analysiere in 5–7 Sätzen, wie der Auszug „Der Anruf“ Lenas inneren Konflikt darstellt. Nutze mindestens zwei Fachbegriffe und zwei Belege.",
@@ -1024,6 +1083,7 @@
     {
      "id": "ader-020",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was zeigt der Satz „Ihre Hand lag schon darauf, bevor sie es wusste.“ (Z. 9 f.)?",
@@ -1050,6 +1110,7 @@
     {
      "id": "addr-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Phasen des Dramas nach Gustav Freytag.",
@@ -1065,6 +1126,7 @@
     {
      "id": "addr-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was leistet die Exposition?",
@@ -1080,6 +1142,7 @@
     {
      "id": "addr-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein retardierendes Moment?",
@@ -1095,6 +1158,7 @@
     {
      "id": "addr-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Teichoskopie (Mauerschau)?",
@@ -1110,6 +1174,7 @@
     {
      "id": "addr-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Stichomythie?",
@@ -1125,6 +1190,7 @@
     {
      "id": "addr-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Monolog?",
@@ -1140,6 +1206,7 @@
     {
      "id": "addr-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Nebentext eines Dramas?",
@@ -1155,6 +1222,7 @@
     {
      "id": "addr-008",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Merkmale der geschlossenen und der offenen Dramenform zu.",
@@ -1181,6 +1249,7 @@
     {
      "id": "addr-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist die Ständeklausel?",
@@ -1196,6 +1265,7 @@
     {
      "id": "addr-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welches Ziel verfolgt Brechts episches Theater?",
@@ -1211,6 +1281,7 @@
     {
      "id": "addr-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Verfremdungseffekt?",
@@ -1226,6 +1297,7 @@
     {
      "id": "addr-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet Katharsis im aristotelischen Drama?",
@@ -1241,6 +1313,7 @@
     {
      "id": "addr-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Beiseitesprechen?",
@@ -1256,6 +1329,7 @@
     {
      "id": "addr-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In einer Dialoganalyse untersucht man auch, wer das Gespräch lenkt und wie sich das Verhältnis der Figuren verändert.",
@@ -1271,6 +1345,7 @@
     {
      "id": "addr-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Dramenform ist Dürrenmatts „Der Besuch der alten Dame“ (1956) nach eigener Bezeichnung?",
@@ -1286,6 +1361,7 @@
     {
      "id": "addr-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stück ist ein bürgerliches Trauerspiel des Sturm und Drang?",
@@ -1301,6 +1377,7 @@
     {
      "id": "addr-017",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ordne die Begriffe der Szenenanalyse zu.",
@@ -1327,6 +1404,7 @@
     {
      "id": "addr-018",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Teichoskopie berichtet von *vergangenem* Geschehen.",
@@ -1336,6 +1414,7 @@
     {
      "id": "addr-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört zur Einordnung einer Szene in den Kontext?",
@@ -1351,6 +1430,7 @@
     {
      "id": "addr-020",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe eine Einleitung (3–4 Sätze) zur Analyse einer Dialogszene aus einem Drama deiner Wahl: Einordnung der Szene und Deutungshypothese.",
@@ -1377,6 +1457,7 @@
     {
      "id": "adly-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Reimschema hat die erste Strophe (V. 1–4)?",
@@ -1393,6 +1474,7 @@
     {
      "id": "adly-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Metrum liegt vor?",
@@ -1409,6 +1491,7 @@
     {
      "id": "adly-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Kadenzen haben die Versenden?",
@@ -1425,6 +1508,7 @@
     {
      "id": "adly-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt in „Die Häuser schlafen“ (V. 5) vor?",
@@ -1441,6 +1525,7 @@
     {
      "id": "adly-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt in „rot wie Glut“ (V. 10) vor?",
@@ -1457,6 +1542,7 @@
     {
      "id": "adly-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wo liegt ein Enjambement vor?",
@@ -1473,6 +1559,7 @@
     {
      "id": "adly-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat das „Doch“ am Beginn der dritten Strophe (V. 9)?",
@@ -1489,6 +1576,7 @@
     {
      "id": "adly-008",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Deutungshypothese passt am besten?",
@@ -1505,6 +1593,7 @@
     {
      "id": "adly-009",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele Strophen und Verse hat das Gedicht, wenn jede Strophe vier Verse hat?",
@@ -1521,6 +1610,7 @@
     {
      "id": "adly-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Versmaße ihrem Betonungsmuster zu.",
@@ -1547,6 +1637,7 @@
     {
      "id": "adly-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Reimschemata zu.",
@@ -1573,6 +1664,7 @@
     {
      "id": "adly-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie ist ein Sonett aufgebaut?",
@@ -1588,6 +1680,7 @@
     {
      "id": "adly-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Alexandriner?",
@@ -1603,6 +1696,7 @@
     {
      "id": "adly-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist das lyrische Ich?",
@@ -1618,6 +1712,7 @@
     {
      "id": "adly-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Dinggedicht?",
@@ -1633,6 +1728,7 @@
     {
      "id": "adly-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung haben freie Rhythmen?",
@@ -1648,6 +1744,7 @@
     {
      "id": "adly-017",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Schritte eines Gedichtvergleichs.",
@@ -1662,6 +1759,7 @@
     {
      "id": "adly-018",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Gedicht hat einen *Paarreim*: vorbei – Licht – Einerlei – nicht.",
@@ -1671,6 +1769,7 @@
     {
      "id": "adly-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Volksliedstrophe?",
@@ -1686,6 +1785,7 @@
     {
      "id": "adly-020",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe eine Einleitung mit Deutungshypothese (3–4 Sätze) zum Gedicht „Nachtzug“.",
@@ -1713,6 +1813,7 @@
     {
      "id": "adst-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Wir wollen lernen. Wir wollen wachsen. Wir wollen gewinnen.“",
@@ -1731,6 +1832,7 @@
     {
      "id": "adst-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Er kam, er sah, er blieb, er schwieg.“",
@@ -1749,6 +1851,7 @@
     {
      "id": "adst-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Die Zeit ist ein Dieb.“",
@@ -1767,6 +1870,7 @@
     {
      "id": "adst-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Der Wind flüstert in den Bäumen.“",
@@ -1785,6 +1889,7 @@
     {
      "id": "adst-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Sie war schnell wie der Blitz.“",
@@ -1803,6 +1908,7 @@
     {
      "id": "adst-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Ich habe es dir tausendmal gesagt.“",
@@ -1821,6 +1927,7 @@
     {
      "id": "adst-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Das war nicht gerade klug.“",
@@ -1839,6 +1946,7 @@
     {
      "id": "adst-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „bittersüße Erinnerung“",
@@ -1857,6 +1965,7 @@
     {
      "id": "adst-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Himmel und Hölle, Krieg und Frieden“",
@@ -1875,6 +1984,7 @@
     {
      "id": "adst-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Wer soll das bezahlen?“",
@@ -1893,6 +2003,7 @@
     {
      "id": "adst-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Milch macht müde Männer munter.“",
@@ -1911,6 +2022,7 @@
     {
      "id": "adst-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Ende gut, alles gut.“",
@@ -1929,6 +2041,7 @@
     {
      "id": "adst-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Er ist von uns gegangen.“",
@@ -1947,6 +2060,7 @@
     {
      "id": "adst-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Die Krone dankt dem Volk.“",
@@ -1965,6 +2079,7 @@
     {
      "id": "adst-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Ein schöner Freund bist du!“",
@@ -1983,6 +2098,7 @@
     {
      "id": "adst-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Ich liebe dich, dich liebe ich.“",
@@ -2001,6 +2117,7 @@
     {
      "id": "adst-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Er sah ein schreiendes Rot.“",
@@ -2019,6 +2136,7 @@
     {
      "id": "adst-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Stilmittel liegt vor? „Wer wagt, gewinnt; wer zögert, verliert.“",
@@ -2037,6 +2155,7 @@
     {
      "id": "adst-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum reicht es in der Analyse nicht, ein Stilmittel zu benennen?",
@@ -2052,6 +2171,7 @@
     {
      "id": "adst-020",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Wortebene zu.",
@@ -2078,6 +2198,7 @@
     {
      "id": "adst-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Allegorie?",
@@ -2093,6 +2214,7 @@
     {
      "id": "adst-022",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Symbol?",
@@ -2119,6 +2241,7 @@
     {
      "id": "adep-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Epochen zeitlich.",
@@ -2134,6 +2257,7 @@
     {
      "id": "adep-002",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Epochen zeitlich.",
@@ -2149,6 +2273,7 @@
     {
      "id": "adep-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Vernunft, Toleranz, Erziehung des Menschen?",
@@ -2167,6 +2292,7 @@
     {
      "id": "adep-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Gefühl, Genie, Auflehnung gegen Regeln?",
@@ -2185,6 +2311,7 @@
     {
      "id": "adep-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Humanität, Harmonie, Maß, Vorbild Antike?",
@@ -2203,6 +2330,7 @@
     {
      "id": "adep-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Sehnsucht, Natur, Traum, das Unendliche?",
@@ -2221,6 +2349,7 @@
     {
      "id": "adep-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: politisches Engagement, Kritik an Zensur und Obrigkeit?",
@@ -2239,6 +2368,7 @@
     {
      "id": "adep-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: genaue, aber verklärte Darstellung bürgerlicher Wirklichkeit?",
@@ -2257,6 +2387,7 @@
     {
      "id": "adep-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: genaue Abbildung sozialen Elends, Milieu und Vererbung?",
@@ -2275,6 +2406,7 @@
     {
      "id": "adep-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Großstadt, Ich-Zerfall, Weltende, starke Bilder?",
@@ -2293,6 +2425,7 @@
     {
      "id": "adep-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: nüchterner Blick auf Großstadt und Arbeitswelt?",
@@ -2311,6 +2444,7 @@
     {
      "id": "adep-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Literatur von Vertriebenen gegen den Nationalsozialismus?",
@@ -2329,6 +2463,7 @@
     {
      "id": "adep-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zu welcher Epoche passen diese Merkmale: Trümmer, Schuld, Neuanfang in karger Sprache?",
@@ -2347,6 +2482,7 @@
     {
      "id": "adep-014",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ordne die Werke ihrer Epoche zu.",
@@ -2373,6 +2509,7 @@
     {
      "id": "adep-015",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ordne die Werke ihrer Epoche zu.",
@@ -2399,6 +2536,7 @@
     {
      "id": "adep-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wofür steht die Ringparabel in Lessings „Nathan der Weise“?",
@@ -2414,6 +2552,7 @@
     {
      "id": "adep-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die „blaue Blume“?",
@@ -2429,6 +2568,7 @@
     {
      "id": "adep-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was meint „Trümmerliteratur“?",
@@ -2444,6 +2584,7 @@
     {
      "id": "adep-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Form ist typisch für Gegenwartsliteratur seit 1990?",
@@ -2459,6 +2600,7 @@
     {
      "id": "adep-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Epochen haben scharfe Grenzen: An einem bestimmten Tag endet die eine und beginnt die nächste.",
@@ -2474,6 +2616,7 @@
     {
      "id": "adep-021",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Goethes „Werther“ gehört zur *Romantik*.",
@@ -2483,6 +2626,7 @@
     {
      "id": "adep-022",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Aufgabe hat Epochenwissen in einer Interpretation?",
@@ -2510,6 +2654,7 @@
     {
      "id": "adls-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Bausteine eines Analyse-Absatzes.",
@@ -2524,6 +2669,7 @@
     {
      "id": "adls-002",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ordne die Teile einer literarischen Erörterung.",
@@ -2538,6 +2684,7 @@
     {
      "id": "adls-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet die Erörterung literarischer Texte von einer freien Erörterung?",
@@ -2553,6 +2700,7 @@
     {
      "id": "adls-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei einer Interpretation ein typischer Fehler?",
@@ -2568,6 +2716,7 @@
     {
      "id": "adls-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Prüfling schreibt: „Das Gedicht ist traurig, weil es traurig klingt.“ Was fehlt?",
@@ -2583,6 +2732,7 @@
     {
      "id": "adls-006",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im Schluss der Interpretation stellt man *neue* Deutungsaspekte ausführlich dar.",
@@ -2592,6 +2742,7 @@
     {
      "id": "adls-007",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Lena ist die *Erzählerin* des Auszugs „Der Anruf“.",
@@ -2601,6 +2752,7 @@
     {
      "id": "adls-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verbindest du textimmanente und textübergreifende Deutung?",
@@ -2616,6 +2768,7 @@
     {
      "id": "adls-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du bei einem Gedichtvergleich mit einem zweiten Gedicht aus einer anderen Epoche vor?",
@@ -2631,6 +2784,7 @@
     {
      "id": "adls-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört zu einer gestaltenden Interpretation (z. B. innerer Monolog einer Figur)?",
@@ -2646,6 +2800,7 @@
     {
      "id": "adls-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Deutungshypothese darf am Ende der Interpretation verändert werden.",
@@ -2661,6 +2816,7 @@
     {
      "id": "adls-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Überleitung passt zwischen Form- und Sprachanalyse?",
@@ -2676,6 +2832,7 @@
     {
      "id": "adls-013",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne den Aufgabenarten des Abiturs ein Beispiel zu.",
@@ -2702,6 +2859,7 @@
     {
      "id": "adls-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie lang sollte die Inhaltsangabe innerhalb einer Interpretation sein?",
@@ -2717,6 +2875,7 @@
     {
      "id": "adls-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was heißt „textimmanent“ interpretieren?",
@@ -2732,6 +2891,7 @@
     {
      "id": "adls-016",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe einen Analyse-Absatz (4–6 Sätze) zur zweiten Strophe von „Nachtzug“ (V. 5–8).",
@@ -2749,6 +2909,7 @@
     {
      "id": "adls-017",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Erörtere in 6–8 Sätzen: Ist das Ende von „Der Anruf“ (Z. 9–11) eher ein Zeichen von Stärke oder von Schwäche Lenas?",
@@ -2765,6 +2926,7 @@
     {
      "id": "adls-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit einem Text um, den du schwer verstehst?",
@@ -2780,6 +2942,7 @@
     {
      "id": "adls-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat ein Schreibplan in der Prüfung?",
@@ -2795,6 +2958,7 @@
     {
      "id": "adls-020",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In der Analyse zitiert man *ohne* Zeilenangaben.",

@@ -1,26 +1,316 @@
 {
  "topic": "en-media",
  "tasks": [
-  {"id": "em01", "lv": 1, "type": "mc", "q": "„to download“ heißt …", "options": ["herunterladen", "hochladen", "löschen", "teilen"], "answer": 0, "explain": "down = runter. Hochladen: to upload."},
-  {"id": "em02", "lv": 1, "type": "mc", "q": "„to upload“ heißt …", "options": ["hochladen", "herunterladen", "aktualisieren", "abschalten"], "answer": 0, "explain": "aktualisieren = to update."},
-  {"id": "em03", "lv": 1, "type": "gap", "q": "der Bildschirm → ___", "accept": ["screen"], "explain": "screen time = Bildschirmzeit."},
-  {"id": "em04", "lv": 1, "type": "gap", "q": "die Nachricht (aufs Handy) → ___", "accept": ["message", "text message", "text"], "explain": "to text someone = jemandem schreiben."},
-  {"id": "em05", "lv": 1, "type": "match", "q": "Ordne zu.", "pairs": [["das Passwort", "password"], ["die Werbung", "advert / ad"], ["der Nutzer", "user"], ["die Einstellungen", "settings"]], "explain": "BrE: advert, AmE: ad oder advertisement."},
-  {"id": "em06", "lv": 1, "type": "mc", "q": "„fake news“ sind …", "options": ["Falschmeldungen", "schnelle Nachrichten", "alte Nachrichten", "Werbung"], "answer": 0, "explain": "Gegenmittel: check the source, compare different sources."},
-  {"id": "em07", "lv": 2, "type": "mc", "q": "„addicted to“ heißt …", "options": ["süchtig nach", "hinzugefügt zu", "zugeordnet", "begeistert von"], "answer": 0, "explain": "Nomen: addiction (Sucht)."},
-  {"id": "em08", "lv": 1, "type": "gap", "q": "I spend too much time ___ my phone.", "options": ["on", "in", "at", "with"], "answer": 0, "explain": "on the phone, on the internet, on social media."},
-  {"id": "em09", "lv": 2, "type": "gap", "q": "der Datenschutz → ___", "accept": ["data protection", "privacy", "data privacy"], "explain": "privacy = Privatsphäre, data protection = Datenschutz."},
-  {"id": "em10", "lv": 2, "type": "mc", "q": "„cyberbullying“ ist …", "options": ["Mobbing im Internet", "ein Computervirus", "ein Online-Spiel", "ein Hackerangriff"], "answer": 0, "explain": "to bully someone = jemanden mobben, schikanieren."},
-  {"id": "em11", "lv": 2, "type": "mc", "q": "„a reliable source“ ist …", "options": ["eine verlässliche Quelle", "eine schnelle Quelle", "eine geheime Quelle", "eine alte Quelle"], "answer": 0, "explain": "Wichtig für Stellungnahmen: Belege aus reliable sources."},
-  {"id": "em12", "lv": 2, "type": "gap", "q": "You shouldn't ___ personal information online.", "options": ["share", "divide", "part", "split"], "answer": 0, "explain": "to share = teilen (mit anderen). to divide/split = aufteilen."},
-  {"id": "em13", "lv": 2, "type": "mc", "q": "„the headline“ ist …", "options": ["die Schlagzeile", "der Kopfhörer", "die Hauptstraße", "der Anführer"], "answer": 0, "explain": "Kopfhörer = headphones."},
-  {"id": "em14", "lv": 1, "type": "gap", "q": "die Zeitung → ___", "accept": ["newspaper", "paper"], "explain": "a daily newspaper = eine Tageszeitung."},
-  {"id": "em15", "lv": 3, "type": "mc", "q": "„to go viral“ bedeutet …", "options": ["sich rasend schnell im Netz verbreiten", "krank werden", "einen Virus herunterladen", "offline gehen"], "answer": 0, "explain": "The video went viral overnight."},
-  {"id": "em16", "lv": 2, "type": "mc", "q": "„an influencer“ is someone who …", "options": ["earns money by promoting products on social media", "writes newspaper articles", "repairs computers", "directs films"], "answer": 0, "explain": "to influence = beeinflussen."},
-  {"id": "em17", "lv": 3, "type": "gap", "q": "der Einfluss → ___", "accept": ["influence"], "explain": "Social media has a big influence on young people."},
-  {"id": "em18", "lv": 3, "type": "gap", "q": "Social media can ___ young people's self-esteem.", "options": ["affect", "effect", "infect", "perfect"], "answer": 0, "explain": "affect = Verb (beeinflussen). effect = Nomen (die Wirkung)."},
-  {"id": "em19", "lv": 1, "type": "gap", "q": "Can I ___ your charger?", "options": ["borrow", "lend", "rent", "take on"], "answer": 0, "explain": "Ich nehme etwas: borrow. Ich gebe etwas: lend."},
-  {"id": "em20", "lv": 2, "type": "mc", "q": "„to delete“ heißt …", "options": ["löschen", "verzögern", "teilen", "ausdrucken"], "answer": 0, "explain": "verzögern = to delay, ausdrucken = to print."},
-  {"id": "em21", "lv": 3, "type": "mc", "q": "„to be in two minds about something“ bedeutet …", "options": ["unentschlossen sein", "zwei Meinungen gleichzeitig haben und beide sagen", "verrückt sein", "sich doppelt freuen"], "answer": 0, "explain": "Nützlich für ein Fazit in einem comment: I'm in two minds about social media."}
+  {
+   "id": "em01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to download“ heißt …",
+   "options": [
+    "herunterladen",
+    "hochladen",
+    "löschen",
+    "teilen"
+   ],
+   "answer": 0,
+   "explain": "down = runter. Hochladen: to upload."
+  },
+  {
+   "id": "em02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to upload“ heißt …",
+   "options": [
+    "hochladen",
+    "herunterladen",
+    "aktualisieren",
+    "abschalten"
+   ],
+   "answer": 0,
+   "explain": "aktualisieren = to update."
+  },
+  {
+   "id": "em03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Bildschirm → ___",
+   "accept": [
+    "screen"
+   ],
+   "explain": "screen time = Bildschirmzeit."
+  },
+  {
+   "id": "em04",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Nachricht (aufs Handy) → ___",
+   "accept": [
+    "message",
+    "text message",
+    "text"
+   ],
+   "explain": "to text someone = jemandem schreiben."
+  },
+  {
+   "id": "em05",
+   "lv": 1,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "das Passwort",
+     "password"
+    ],
+    [
+     "die Werbung",
+     "advert / ad"
+    ],
+    [
+     "der Nutzer",
+     "user"
+    ],
+    [
+     "die Einstellungen",
+     "settings"
+    ]
+   ],
+   "explain": "BrE: advert, AmE: ad oder advertisement."
+  },
+  {
+   "id": "em06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„fake news“ sind …",
+   "options": [
+    "Falschmeldungen",
+    "schnelle Nachrichten",
+    "alte Nachrichten",
+    "Werbung"
+   ],
+   "answer": 0,
+   "explain": "Gegenmittel: check the source, compare different sources."
+  },
+  {
+   "id": "em07",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„addicted to“ heißt …",
+   "options": [
+    "süchtig nach",
+    "hinzugefügt zu",
+    "zugeordnet",
+    "begeistert von"
+   ],
+   "answer": 0,
+   "explain": "Nomen: addiction (Sucht)."
+  },
+  {
+   "id": "em08",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "I spend too much time ___ my phone.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "with"
+   ],
+   "answer": 0,
+   "explain": "on the phone, on the internet, on social media."
+  },
+  {
+   "id": "em09",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Datenschutz → ___",
+   "accept": [
+    "data protection",
+    "privacy",
+    "data privacy"
+   ],
+   "explain": "privacy = Privatsphäre, data protection = Datenschutz."
+  },
+  {
+   "id": "em10",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„cyberbullying“ ist …",
+   "options": [
+    "Mobbing im Internet",
+    "ein Computervirus",
+    "ein Online-Spiel",
+    "ein Hackerangriff"
+   ],
+   "answer": 0,
+   "explain": "to bully someone = jemanden mobben, schikanieren."
+  },
+  {
+   "id": "em11",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„a reliable source“ ist …",
+   "options": [
+    "eine verlässliche Quelle",
+    "eine schnelle Quelle",
+    "eine geheime Quelle",
+    "eine alte Quelle"
+   ],
+   "answer": 0,
+   "explain": "Wichtig für Stellungnahmen: Belege aus reliable sources."
+  },
+  {
+   "id": "em12",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "You shouldn't ___ personal information online.",
+   "options": [
+    "share",
+    "divide",
+    "part",
+    "split"
+   ],
+   "answer": 0,
+   "explain": "to share = teilen (mit anderen). to divide/split = aufteilen."
+  },
+  {
+   "id": "em13",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the headline“ ist …",
+   "options": [
+    "die Schlagzeile",
+    "der Kopfhörer",
+    "die Hauptstraße",
+    "der Anführer"
+   ],
+   "answer": 0,
+   "explain": "Kopfhörer = headphones."
+  },
+  {
+   "id": "em14",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Zeitung → ___",
+   "accept": [
+    "newspaper",
+    "paper"
+   ],
+   "explain": "a daily newspaper = eine Tageszeitung."
+  },
+  {
+   "id": "em15",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to go viral“ bedeutet …",
+   "options": [
+    "sich rasend schnell im Netz verbreiten",
+    "krank werden",
+    "einen Virus herunterladen",
+    "offline gehen"
+   ],
+   "answer": 0,
+   "explain": "The video went viral overnight."
+  },
+  {
+   "id": "em16",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„an influencer“ is someone who …",
+   "options": [
+    "earns money by promoting products on social media",
+    "writes newspaper articles",
+    "repairs computers",
+    "directs films"
+   ],
+   "answer": 0,
+   "explain": "to influence = beeinflussen."
+  },
+  {
+   "id": "em17",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Einfluss → ___",
+   "accept": [
+    "influence"
+   ],
+   "explain": "Social media has a big influence on young people."
+  },
+  {
+   "id": "em18",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Social media can ___ young people's self-esteem.",
+   "options": [
+    "affect",
+    "effect",
+    "infect",
+    "perfect"
+   ],
+   "answer": 0,
+   "explain": "affect = Verb (beeinflussen). effect = Nomen (die Wirkung)."
+  },
+  {
+   "id": "em19",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Can I ___ your charger?",
+   "options": [
+    "borrow",
+    "lend",
+    "rent",
+    "take on"
+   ],
+   "answer": 0,
+   "explain": "Ich nehme etwas: borrow. Ich gebe etwas: lend."
+  },
+  {
+   "id": "em20",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to delete“ heißt …",
+   "options": [
+    "löschen",
+    "verzögern",
+    "teilen",
+    "ausdrucken"
+   ],
+   "answer": 0,
+   "explain": "verzögern = to delay, ausdrucken = to print."
+  },
+  {
+   "id": "em21",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to be in two minds about something“ bedeutet …",
+   "options": [
+    "unentschlossen sein",
+    "zwei Meinungen gleichzeitig haben und beide sagen",
+    "verrückt sein",
+    "sich doppelt freuen"
+   ],
+   "answer": 0,
+   "explain": "Nützlich für ein Fazit in einem comment: I'm in two minds about social media."
+  }
  ]
 }

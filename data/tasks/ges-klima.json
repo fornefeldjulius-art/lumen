@@ -5,6 +5,7 @@
    "id": "gkl01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Unterschied zwischen Wetter und Klima?",
    "options": [
     "Wetter ist kurzfristig, Klima der Durchschnitt über viele Jahre.",
@@ -19,6 +20,7 @@
    "id": "gkl02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Klimazone hat Deutschland?",
    "options": [
     "die gemäßigte Zone",
@@ -33,6 +35,7 @@
    "id": "gkl03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt ein Klimadiagramm?",
    "options": [
     "Temperatur und Niederschlag im Jahresverlauf",
@@ -47,6 +50,7 @@
    "id": "gkl04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Gas trägt am meisten zum menschengemachten Treibhauseffekt bei?",
    "options": [
     "Kohlenstoffdioxid (CO₂)",
@@ -61,6 +65,7 @@
    "id": "gkl05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der natürliche Treibhauseffekt?",
    "options": [
     "Gase in der Atmosphäre halten Wärme zurück, sonst wäre es sehr kalt.",
@@ -75,6 +80,7 @@
    "id": "gkl06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Folge des Klimawandels?",
    "options": [
     "häufigere Hitzewellen und steigender Meeresspiegel",
@@ -89,6 +95,7 @@
    "id": "gkl07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was wurde im Pariser Klimaabkommen 2015 vereinbart?",
    "options": [
     "die Erderwärmung auf deutlich unter 2 °C zu begrenzen",
@@ -103,6 +110,7 @@
    "id": "gkl08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "In welcher Klimazone liegt der tropische Regenwald?",
    "options": [
     "in den Tropen am Äquator",
@@ -117,6 +125,7 @@
    "id": "gkl09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum ist es in der Sahara tagsüber heiß und nachts kalt?",
    "options": [
     "Ohne Wolken und Feuchtigkeit kann die Wärme nachts ungehindert abstrahlen.",
@@ -131,6 +140,7 @@
    "id": "gkl10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was misst man in Millimetern?",
    "options": [
     "den Niederschlag",
@@ -145,6 +155,7 @@
    "id": "gkl11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Golfstrom?",
    "options": [
     "eine warme Meeresströmung, die Westeuropa mildes Klima bringt",
@@ -159,6 +170,7 @@
    "id": "gkl12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Energiequelle verursacht kaum CO₂ im Betrieb?",
    "options": [
     "Windkraft",
@@ -173,6 +185,7 @@
    "id": "gkl13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Kipppunkte im Klimasystem?",
    "options": [
     "Schwellen, ab denen sich Veränderungen selbst verstärken und kaum umkehrbar sind",
@@ -187,6 +200,7 @@
    "id": "gkl14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der CO₂-Fußabdruck?",
    "options": [
     "die Menge Treibhausgase, die eine Person oder ein Produkt verursacht",
@@ -201,6 +215,7 @@
    "id": "gkl15",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt die kälteste Klimazone?",
    "options": [
     "die Polarzone",
@@ -215,6 +230,7 @@
    "id": "gkl16",
    "lv": 1,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Klimazonen vom Äquator zum Pol.",
    "items": [
     "Tropen",
@@ -229,6 +245,7 @@
    "id": "gkl17",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Klimazonen zu.",
    "pairs": [
     [
@@ -254,6 +271,7 @@
    "id": "gkl18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viel Liter Wasser fallen auf 1 m² bei 25 mm Niederschlag?",
    "answer": 25,
    "explain": "1 mm = 1 Liter pro m².",
@@ -263,6 +281,7 @@
    "id": "gkl19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Ein einzelner kalter Winter beweist, dass es keinen Klimawandel gibt.",
    "answer": false,
    "reasons": [
@@ -277,6 +296,7 @@
    "id": "gkl20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum verstärkt schmelzendes Meereis die Erwärmung?",
    "options": [
     "Dunkles Wasser nimmt mehr Sonnenwärme auf als helles Eis.",

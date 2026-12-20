@@ -5,6 +5,7 @@
    "id": "aea01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is an omniscient narrator?",
    "options": [
     "a narrator who knows the thoughts and feelings of all characters",
@@ -19,6 +20,7 @@
    "id": "aea02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is a metaphor?",
    "options": [
     "an implicit comparison without \"like\" or \"as\"",
@@ -33,6 +35,7 @@
    "id": "aea03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is a simile?",
    "options": [
     "a comparison using \"like\" or \"as\"",
@@ -47,6 +50,7 @@
    "id": "aea04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is alliteration?",
    "options": [
     "the repetition of the same initial sound",
@@ -61,6 +65,7 @@
    "id": "aea05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is the function of a rhetorical question?",
    "options": [
     "to make the audience think or to stress a point",
@@ -75,6 +80,7 @@
    "id": "aea06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is irony?",
    "options": [
     "saying the opposite of what is meant",
@@ -89,6 +95,7 @@
    "id": "aea07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is the \"setting\" of a story?",
    "options": [
     "the time and place where it happens",
@@ -103,6 +110,7 @@
    "id": "aea08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What does \"foreshadowing\" mean?",
    "options": [
     "hints at what will happen later",
@@ -117,6 +125,7 @@
    "id": "aea09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is an anaphora?",
    "options": [
     "the repetition of words at the beginning of successive sentences",
@@ -131,6 +140,7 @@
    "id": "aea10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is a direct characterisation?",
    "options": [
     "the narrator or a character states traits directly",
@@ -145,6 +155,7 @@
    "id": "aea11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Which tense do you normally use in a text analysis?",
    "options": [
     "the simple present",
@@ -159,6 +170,7 @@
    "id": "aea12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is a \"tone\" of a text?",
    "options": [
     "the attitude of the writer towards the subject",
@@ -173,6 +185,7 @@
    "id": "aea13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is a \"climax\" in a story?",
    "options": [
     "the turning point with the highest tension",
@@ -187,6 +200,7 @@
    "id": "aea14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is an \"open ending\"?",
    "options": [
     "an ending that leaves questions unanswered",
@@ -201,6 +215,7 @@
    "id": "aea15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Which phrase introduces a quotation correctly in an analysis?",
    "options": [
     "As the narrator states, \"…\" (l. 12).",
@@ -215,6 +230,7 @@
    "id": "aea16",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is the \"protagonist\"?",
    "options": [
     "the main character",
@@ -229,6 +245,7 @@
    "id": "aea17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is an \"unreliable narrator\"?",
    "options": [
     "a narrator whose account the reader cannot fully trust",
@@ -243,6 +260,7 @@
    "id": "aea18",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Match the stylistic devices.",
    "pairs": [
     [
@@ -268,6 +286,7 @@
    "id": "aea19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Order the parts of a text analysis.",
    "items": [
     "introduction (author, title, topic)",
@@ -281,6 +300,7 @@
    "id": "aea20",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "In an analysis, you should mainly retell the story.",
    "answer": false,
    "reasons": [

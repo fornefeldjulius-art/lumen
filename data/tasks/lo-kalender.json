@@ -5,6 +5,7 @@
    "id": "lka01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Dienstag. Welcher Tag ist in 15 Tagen?",
    "options": [
     "Mittwoch",
@@ -19,6 +20,7 @@
    "id": "lka02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Mittwoch. Welcher Tag ist in 5 Tagen?",
    "options": [
     "Montag",
@@ -33,6 +35,7 @@
    "id": "lka03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Dienstag. Welcher Tag ist in 8 Tagen?",
    "options": [
     "Mittwoch",
@@ -47,6 +50,7 @@
    "id": "lka04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Sonntag. Welcher Tag ist in 15 Tagen?",
    "options": [
     "Montag",
@@ -61,6 +65,7 @@
    "id": "lka05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Sonntag. Welcher Tag ist in 9 Tagen?",
    "options": [
     "Dienstag",
@@ -75,6 +80,7 @@
    "id": "lka06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Donnerstag. Welcher Tag ist in 3 Tagen?",
    "options": [
     "Sonntag",
@@ -89,6 +95,7 @@
    "id": "lka07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Montag. Welcher Tag ist in 5 Tagen?",
    "options": [
     "Samstag",
@@ -103,6 +110,7 @@
    "id": "lka08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Sonntag. Welcher Tag ist in 12 Tagen?",
    "options": [
     "Freitag",
@@ -117,6 +125,7 @@
    "id": "lka09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Samstag. Welcher Tag war vor 10 Tagen?",
    "options": [
     "Mittwoch",
@@ -131,6 +140,7 @@
    "id": "lka10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Freitag. Welcher Tag war vor 4 Tagen?",
    "options": [
     "Montag",
@@ -145,6 +155,7 @@
    "id": "lka11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Sonntag. Welcher Tag war vor 11 Tagen?",
    "options": [
     "Mittwoch",
@@ -159,6 +170,7 @@
    "id": "lka12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Montag. Welcher Tag war vor 20 Tagen?",
    "options": [
     "Dienstag",
@@ -173,6 +185,7 @@
    "id": "lka13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Sonntag. Welcher Tag war vor 17 Tagen?",
    "options": [
     "Donnerstag",
@@ -187,6 +200,7 @@
    "id": "lka14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Heute ist Samstag. Welcher Tag war vor 6 Tagen?",
    "options": [
     "Sonntag",
@@ -201,6 +215,7 @@
    "id": "lka15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wenn gestern Mittwoch war, welcher Tag ist dann übermorgen?",
    "options": [
     "Samstag",
@@ -215,6 +230,7 @@
    "id": "lka16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wenn vorgestern Mittwoch war, welcher Tag ist dann übermorgen?",
    "options": [
     "Sonntag",
@@ -229,6 +245,7 @@
    "id": "lka17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wenn vorgestern Samstag war, welcher Tag ist dann überübermorgen?",
    "options": [
     "Donnerstag",
@@ -243,6 +260,7 @@
    "id": "lka18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wenn vorgestern Samstag war, welcher Tag ist dann übermorgen?",
    "options": [
     "Mittwoch",
@@ -257,6 +275,7 @@
    "id": "lka19",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wenn vorgestern Sonntag war, welcher Tag ist dann übermorgen?",
    "options": [
     "Donnerstag",
@@ -271,6 +290,7 @@
    "id": "lka20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wenn vorgestern Montag war, welcher Tag ist dann übermorgen?",
    "options": [
     "Freitag",

@@ -182,6 +182,7 @@
    "id": "eh01",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Which platform does the train to Edinburgh leave from now?",
    "answer": 9,
    "explain": "Platform nine instead of platform four. Listen for words like “now” and “instead of”.",
@@ -191,6 +192,7 @@
    "id": "eh02",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "How many minutes late is the train?",
    "answer": 20,
    "explain": "“approximately twenty minutes late”",
@@ -201,6 +203,7 @@
    "id": "eh03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Why is the train late?",
    "options": [
     "a signal problem",
@@ -216,6 +219,7 @@
    "id": "eh04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Passengers for which cities should also take this train?",
    "options": [
     "York and Newcastle",
@@ -231,6 +235,7 @@
    "id": "eh05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Where do they meet?",
    "options": [
     "at the bike rental at Stanley Park",
@@ -246,6 +251,7 @@
    "id": "eh06",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "What time do they meet? (hour)",
    "answer": 10,
    "explain": "“at ten o'clock”",
@@ -256,6 +262,7 @@
    "id": "eh07",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "How many dollars does the bike rental cost for three hours?",
    "answer": 10,
    "explain": "“ten dollars for three hours”",
@@ -266,6 +273,7 @@
    "id": "eh08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What should the listener bring?",
    "options": [
     "a jacket and a student card",
@@ -281,6 +289,7 @@
    "id": "eh09",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "What temperature will it be in the Highlands tomorrow morning?",
    "answer": -2,
    "explain": "“around minus two degrees”. You can type −2.",
@@ -291,6 +300,7 @@
    "id": "eh10",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What will the weather be like in Glasgow and Edinburgh in the morning?",
    "options": [
     "cloudy but dry",
@@ -306,6 +316,7 @@
    "id": "eh11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Where will the rain come from?",
    "options": [
     "from the west",
@@ -321,6 +332,7 @@
    "id": "eh12",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Sunday will be worse than Saturday.",
    "answer": false,
    "reasons": [
@@ -336,6 +348,7 @@
    "id": "eh13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is Sam's job?",
    "options": [
     "park ranger",
@@ -351,6 +364,7 @@
    "id": "eh14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is the biggest problem in the park, according to Sam?",
    "options": [
     "visitors feeding animals",
@@ -366,6 +380,7 @@
    "id": "eh15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Why is feeding animals dangerous?",
    "options": [
     "Animals that get used to human food become dangerous.",
@@ -381,6 +396,7 @@
    "id": "eh16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "For how many years did Sam study?",
    "answer": 4,
    "explain": "“I studied environmental science for four years”",
@@ -391,6 +407,7 @@
    "id": "eh17",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What advice does Sam give?",
    "options": [
     "Get outside and volunteer.",
@@ -406,6 +423,7 @@
    "id": "eh18",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "How much does Tom pay altogether?",
    "answer": 66,
    "explain": "Three nights at twenty-two pounds: sixty-six pounds.",
@@ -416,6 +434,7 @@
    "id": "eh19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "When is breakfast served?",
    "options": [
     "from 7:00 to 9:30",
@@ -431,6 +450,7 @@
    "id": "eh20",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "What is Tom's room number?",
    "answer": 14,
    "explain": "“room fourteen on the second floor”. Careful: fourteen (14) vs. forty (40).",
@@ -440,6 +460,7 @@
    "id": "eh21",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Why does Tom ask about leaving his bag?",
    "options": [
     "His bus leaves in the evening.",
@@ -455,6 +476,7 @@
    "id": "eh22",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "How many minutes does it take to walk to the castle?",
    "answer": 10,
    "explain": "“just a ten-minute walk up the hill”",

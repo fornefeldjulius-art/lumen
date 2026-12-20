@@ -1,26 +1,313 @@
 {
  "topic": "en-environment",
  "tasks": [
-  {"id": "ev01", "lv": 1, "type": "mc", "q": "„climate change“ heißt …", "options": ["Klimawandel", "Wetterbericht", "Klimaanlage", "Jahreszeitenwechsel"], "answer": 0, "explain": "Klimaanlage = air conditioning."},
-  {"id": "ev02", "lv": 1, "type": "gap", "q": "die Umwelt → ___", "accept": ["environment", "the environment"], "explain": "Adjektiv: environmental (environmental problems)."},
-  {"id": "ev03", "lv": 1, "type": "gap", "q": "der Müll → ___", "accept": ["rubbish", "waste", "litter", "garbage", "trash"], "explain": "BrE: rubbish. AmE/Kanada: garbage, trash. Herumliegender Müll: litter."},
-  {"id": "ev04", "lv": 1, "type": "mc", "q": "„to recycle“ heißt …", "options": ["wiederverwerten", "wieder fahren", "reparieren", "wegwerfen"], "answer": 0, "explain": "wegwerfen = to throw away."},
-  {"id": "ev05", "lv": 2, "type": "match", "q": "Ordne zu.", "pairs": [["die Luftverschmutzung", "air pollution"], ["erneuerbare Energie", "renewable energy"], ["der Waldbrand", "wildfire"], ["die Dürre", "drought"]], "explain": "Waldbrände sind in Kanada ein großes Thema (z. B. in British Columbia)."},
-  {"id": "ev06", "lv": 1, "type": "mc", "q": "„to waste water“ heißt …", "options": ["Wasser verschwenden", "Wasser waschen", "Wasser sparen", "Wasser trinken"], "answer": 0, "explain": "Wasser sparen = to save water."},
-  {"id": "ev07", "lv": 1, "type": "gap", "q": "We should ___ energy by switching off the lights.", "options": ["save", "safe", "spare up", "keep off"], "answer": 0, "explain": "to save = sparen oder retten. safe ist ein Adjektiv (sicher)."},
-  {"id": "ev08", "lv": 2, "type": "gap", "q": "bedrohte Tierarten → endangered ___", "accept": ["species", "animals"], "explain": "species ist Einzahl und Mehrzahl zugleich: one species, many species."},
-  {"id": "ev09", "lv": 2, "type": "mc", "q": "„carbon footprint“ heißt …", "options": ["CO₂-Fußabdruck", "Kohlezeichnung", "Fußspur im Schnee", "Kohlebergwerk"], "answer": 0, "explain": "Wie viel CO₂ ein Mensch oder Produkt verursacht."},
-  {"id": "ev10", "lv": 2, "type": "mc", "q": "„sustainable“ heißt …", "options": ["nachhaltig", "unterstützend", "plötzlich", "gefährlich"], "answer": 0, "explain": "Nomen: sustainability."},
-  {"id": "ev11", "lv": 2, "type": "gap", "q": "The ice in the Arctic is ___ faster than expected.", "options": ["melting", "melding", "smelling", "milking"], "answer": 0, "explain": "to melt = schmelzen. Present progressive für etwas, das gerade passiert."},
-  {"id": "ev12", "lv": 1, "type": "gap", "q": "das Plastik → ___", "accept": ["plastic"], "explain": "plastic bags, plastic waste."},
-  {"id": "ev13", "lv": 2, "type": "mc", "q": "„public transport“ heißt …", "options": ["öffentliche Verkehrsmittel", "eine Umzugsfirma", "der Straßenverkehr", "eine Fahrgemeinschaft"], "answer": 0, "explain": "AmE: public transportation."},
-  {"id": "ev14", "lv": 2, "type": "mc", "q": "„to reduce“ heißt …", "options": ["verringern", "wiederverwenden", "reparieren", "erhöhen"], "answer": 0, "explain": "wiederverwenden = to reuse, erhöhen = to increase."},
-  {"id": "ev15", "lv": 1, "type": "order", "q": "Die drei Rs: Bring sie in die sinnvolle Reihenfolge (das Beste zuerst).", "items": ["reduce", "reuse", "recycle"], "explain": "Am besten entsteht Müll gar nicht erst. Dann wiederverwenden. Erst danach recyceln."},
-  {"id": "ev16", "lv": 3, "type": "gap", "q": "die Überschwemmung → ___", "accept": ["flood", "flooding"], "explain": "Verb: to flood = überschwemmen."},
-  {"id": "ev17", "lv": 3, "type": "mc", "q": "„greenhouse gases“ heißt …", "options": ["Treibhausgase", "Gartengase", "grüne Gase", "Gewächshauspflanzen"], "answer": 0, "explain": "Zum Beispiel carbon dioxide (CO₂) und methane."},
-  {"id": "ev18", "lv": 3, "type": "gap", "q": "If we ___ act now, it will be too late.", "options": ["don't", "won't", "didn't", "wouldn't"], "answer": 0, "explain": "if-Satz Typ 1: if + simple present, Hauptsatz mit will."},
-  {"id": "ev19", "lv": 1, "type": "mc", "q": "„the rainforest“ heißt …", "options": ["der Regenwald", "der Regenschirm", "der Wetterbericht", "der Regenbogen"], "answer": 0, "explain": "Kanada hat an der Westküste einen gemäßigten Regenwald (Great Bear Rainforest)."},
-  {"id": "ev20", "lv": 3, "type": "gap", "q": "der Klimaschutz → climate ___", "accept": ["protection", "action"], "explain": "climate protection oder climate action."},
-  {"id": "ev21", "lv": 2, "type": "gap", "q": "Canada has many ___ for wildlife, like Banff National Park.", "options": ["protected areas", "protecting areas", "protect areas", "protection area's"], "answer": 0, "explain": "protected = geschützt (Partizip als Adjektiv)."}
+  {
+   "id": "ev01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„climate change“ heißt …",
+   "options": [
+    "Klimawandel",
+    "Wetterbericht",
+    "Klimaanlage",
+    "Jahreszeitenwechsel"
+   ],
+   "answer": 0,
+   "explain": "Klimaanlage = air conditioning."
+  },
+  {
+   "id": "ev02",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Umwelt → ___",
+   "accept": [
+    "environment",
+    "the environment"
+   ],
+   "explain": "Adjektiv: environmental (environmental problems)."
+  },
+  {
+   "id": "ev03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Müll → ___",
+   "accept": [
+    "rubbish",
+    "waste",
+    "litter",
+    "garbage",
+    "trash"
+   ],
+   "explain": "BrE: rubbish. AmE/Kanada: garbage, trash. Herumliegender Müll: litter."
+  },
+  {
+   "id": "ev04",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to recycle“ heißt …",
+   "options": [
+    "wiederverwerten",
+    "wieder fahren",
+    "reparieren",
+    "wegwerfen"
+   ],
+   "answer": 0,
+   "explain": "wegwerfen = to throw away."
+  },
+  {
+   "id": "ev05",
+   "lv": 2,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "die Luftverschmutzung",
+     "air pollution"
+    ],
+    [
+     "erneuerbare Energie",
+     "renewable energy"
+    ],
+    [
+     "der Waldbrand",
+     "wildfire"
+    ],
+    [
+     "die Dürre",
+     "drought"
+    ]
+   ],
+   "explain": "Waldbrände sind in Kanada ein großes Thema (z. B. in British Columbia)."
+  },
+  {
+   "id": "ev06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to waste water“ heißt …",
+   "options": [
+    "Wasser verschwenden",
+    "Wasser waschen",
+    "Wasser sparen",
+    "Wasser trinken"
+   ],
+   "answer": 0,
+   "explain": "Wasser sparen = to save water."
+  },
+  {
+   "id": "ev07",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "We should ___ energy by switching off the lights.",
+   "options": [
+    "save",
+    "safe",
+    "spare up",
+    "keep off"
+   ],
+   "answer": 0,
+   "explain": "to save = sparen oder retten. safe ist ein Adjektiv (sicher)."
+  },
+  {
+   "id": "ev08",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "bedrohte Tierarten → endangered ___",
+   "accept": [
+    "species",
+    "animals"
+   ],
+   "explain": "species ist Einzahl und Mehrzahl zugleich: one species, many species."
+  },
+  {
+   "id": "ev09",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„carbon footprint“ heißt …",
+   "options": [
+    "CO₂-Fußabdruck",
+    "Kohlezeichnung",
+    "Fußspur im Schnee",
+    "Kohlebergwerk"
+   ],
+   "answer": 0,
+   "explain": "Wie viel CO₂ ein Mensch oder Produkt verursacht."
+  },
+  {
+   "id": "ev10",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„sustainable“ heißt …",
+   "options": [
+    "nachhaltig",
+    "unterstützend",
+    "plötzlich",
+    "gefährlich"
+   ],
+   "answer": 0,
+   "explain": "Nomen: sustainability."
+  },
+  {
+   "id": "ev11",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "The ice in the Arctic is ___ faster than expected.",
+   "options": [
+    "melting",
+    "melding",
+    "smelling",
+    "milking"
+   ],
+   "answer": 0,
+   "explain": "to melt = schmelzen. Present progressive für etwas, das gerade passiert."
+  },
+  {
+   "id": "ev12",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "das Plastik → ___",
+   "accept": [
+    "plastic"
+   ],
+   "explain": "plastic bags, plastic waste."
+  },
+  {
+   "id": "ev13",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„public transport“ heißt …",
+   "options": [
+    "öffentliche Verkehrsmittel",
+    "eine Umzugsfirma",
+    "der Straßenverkehr",
+    "eine Fahrgemeinschaft"
+   ],
+   "answer": 0,
+   "explain": "AmE: public transportation."
+  },
+  {
+   "id": "ev14",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to reduce“ heißt …",
+   "options": [
+    "verringern",
+    "wiederverwenden",
+    "reparieren",
+    "erhöhen"
+   ],
+   "answer": 0,
+   "explain": "wiederverwenden = to reuse, erhöhen = to increase."
+  },
+  {
+   "id": "ev15",
+   "lv": 1,
+   "type": "order",
+   "modus": "kopf",
+   "q": "Die drei Rs: Bring sie in die sinnvolle Reihenfolge (das Beste zuerst).",
+   "items": [
+    "reduce",
+    "reuse",
+    "recycle"
+   ],
+   "explain": "Am besten entsteht Müll gar nicht erst. Dann wiederverwenden. Erst danach recyceln."
+  },
+  {
+   "id": "ev16",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Überschwemmung → ___",
+   "accept": [
+    "flood",
+    "flooding"
+   ],
+   "explain": "Verb: to flood = überschwemmen."
+  },
+  {
+   "id": "ev17",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„greenhouse gases“ heißt …",
+   "options": [
+    "Treibhausgase",
+    "Gartengase",
+    "grüne Gase",
+    "Gewächshauspflanzen"
+   ],
+   "answer": 0,
+   "explain": "Zum Beispiel carbon dioxide (CO₂) und methane."
+  },
+  {
+   "id": "ev18",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "If we ___ act now, it will be too late.",
+   "options": [
+    "don't",
+    "won't",
+    "didn't",
+    "wouldn't"
+   ],
+   "answer": 0,
+   "explain": "if-Satz Typ 1: if + simple present, Hauptsatz mit will."
+  },
+  {
+   "id": "ev19",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the rainforest“ heißt …",
+   "options": [
+    "der Regenwald",
+    "der Regenschirm",
+    "der Wetterbericht",
+    "der Regenbogen"
+   ],
+   "answer": 0,
+   "explain": "Kanada hat an der Westküste einen gemäßigten Regenwald (Great Bear Rainforest)."
+  },
+  {
+   "id": "ev20",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Klimaschutz → climate ___",
+   "accept": [
+    "protection",
+    "action"
+   ],
+   "explain": "climate protection oder climate action."
+  },
+  {
+   "id": "ev21",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Canada has many ___ for wildlife, like Banff National Park.",
+   "options": [
+    "protected areas",
+    "protecting areas",
+    "protect areas",
+    "protection area's"
+   ],
+   "answer": 0,
+   "explain": "protected = geschützt (Partizip als Adjektiv)."
+  }
  ]
 }

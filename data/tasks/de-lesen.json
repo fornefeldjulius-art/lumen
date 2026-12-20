@@ -195,6 +195,7 @@
    "id": "dl01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Hauptaussage hat der Text?",
    "options": [
     "Jugendliche werden aus biologischen Gründen später müde, brauchen aber viel Schlaf.",
@@ -210,6 +211,7 @@
    "id": "dl02",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Stunden Schlaf pro Nacht empfehlen Fachleute mindestens?",
    "answer": 8,
    "explain": "Im Text: „acht bis zehn Stunden pro Nacht“ (Z. 14).",
@@ -220,6 +222,7 @@
    "id": "dl03",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Laut Text kann man fehlenden Schlaf am Wochenende gut nachholen.",
    "answer": false,
    "reasons": [
@@ -235,6 +238,7 @@
    "id": "dl04",
    "lv": 2,
    "type": "short",
+   "modus": "kopf",
    "q": "Erkläre mit eigenen Worten, warum Jugendliche abends später müde werden.",
    "sample": "In der Pubertät verschiebt sich die innere Uhr: Das Schlafhormon Melatonin wird abends später ausgeschüttet, darum kommt die Müdigkeit später (Z. 7).",
    "keywords": [
@@ -250,6 +254,7 @@
    "id": "dl05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Schlafdefizit“ (Z. 19)?",
    "options": [
     "ein dauerhafter Mangel an Schlaf",
@@ -265,6 +270,7 @@
    "id": "dl06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Absicht verfolgt der Text vor allem?",
    "options": [
     "Er informiert sachlich und gibt Tipps.",
@@ -280,6 +286,7 @@
    "id": "dl07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Worum geht es in dem Text?",
    "options": [
     "wie Kurzvideo-Apps unsere Aufmerksamkeit beeinflussen",
@@ -295,6 +302,7 @@
    "id": "dl08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Womit vergleicht der Text die Kurzvideo-Plattformen?",
    "options": [
     "mit Spielautomaten",
@@ -310,6 +318,7 @@
    "id": "dl09",
    "lv": 2,
    "type": "short",
+   "modus": "kopf",
    "q": "Erkläre, warum es nach vielen Kurzvideos schwerer fallen kann, ein Buch zu lesen.",
    "sample": "Man gewöhnt sich an ständig neue Reize und schnelle Belohnungen. Ein Buch bietet das nicht, deshalb wird es schneller langweilig (Z. 15–16).",
    "keywords": [
@@ -325,6 +334,7 @@
    "id": "dl10",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Der Text fordert, Kurzvideo-Apps ganz zu verbieten.",
    "answer": false,
    "reasons": [
@@ -340,6 +350,7 @@
    "id": "dl11",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Tipps aus dem Text ihrem Nutzen zu.",
    "pairs": [
     [
@@ -366,6 +377,7 @@
    "id": "dl12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie ist der letzte Satz zu verstehen?",
    "options": [
     "Jede und jeder soll selbst bestimmen, worauf die Aufmerksamkeit gerichtet wird.",
@@ -381,6 +393,7 @@
    "id": "dl13",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viel Pfand kostet eine Einwegflasche?",
    "answer": 25,
    "explain": "Steht in Z. 7.",
@@ -391,6 +404,7 @@
    "id": "dl14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was passiert mit einer Mehrwegflasche nach der Rückgabe?",
    "options": [
     "Sie wird gereinigt und neu befüllt.",
@@ -406,6 +420,7 @@
    "id": "dl15",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie oft kann eine Mehrwegflasche aus Glas laut Text höchstens verwendet werden?",
    "answer": 50,
    "explain": "„bis zu fünfzigmal“ (Z. 15). Zahlen im Text sind oft ausgeschrieben.",
@@ -416,6 +431,7 @@
    "id": "dl16",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Laut Text ist Mehrweg immer und überall besser für die Umwelt.",
    "answer": false,
    "reasons": [
@@ -431,6 +447,7 @@
    "id": "dl17",
    "lv": 2,
    "type": "short",
+   "modus": "kopf",
    "q": "Welchen Rat gibt der Text am Ende? Antworte in einem Satz.",
    "sample": "Man soll auf das Etikett schauen: Steht dort „Mehrweg“, wird die Flasche wiederverwendet (Z. 27).",
    "keywords": [
@@ -444,6 +461,7 @@
    "id": "dl18",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Tafel laut Text?",
    "options": [
     "eine Stelle, die gespendete Lebensmittel an Menschen weitergibt",
@@ -459,6 +477,7 @@
    "id": "dl19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Um welche Textsorte handelt es sich?",
    "options": [
     "Reportage",
@@ -474,6 +493,7 @@
    "id": "dl20",
    "lv": 2,
    "type": "short",
+   "modus": "kopf",
    "q": "Wie hat sich Miras Gefühl bei der Arbeit verändert? Belege mit dem Text.",
    "sample": "Am Anfang war sie unsicher, wie sie mit den Leuten reden soll (Z. 10). Heute kennt sie viele Menschen und findet die Arbeit sinnvoll (Z. 23).",
    "keywords": [
@@ -489,6 +509,7 @@
    "id": "dl21",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Die meisten Ehrenamtlichen der Tafel sind jung.",
    "answer": false,
    "reasons": [
@@ -504,6 +525,7 @@
    "id": "dl22",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum endet die Reportage mit einem Zitat der Leiterin?",
    "options": [
     "um zu zeigen, wie wichtig junge Helfer für die Tafel sind",
@@ -519,6 +541,7 @@
    "id": "dl23",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "In welchem Jahr fuhr Karl Drais mit seiner Laufmaschine?",
    "answer": 1817,
    "explain": "Gleich im ersten Satz (Z. 1).",
@@ -528,6 +551,7 @@
    "id": "dl24",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie bewegte man die Laufmaschine vorwärts?",
    "options": [
     "Man stieß sich mit den Füßen vom Boden ab.",
@@ -543,6 +567,7 @@
    "id": "dl25",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Vermutung nennt der Text für den Zeitpunkt der Erfindung?",
    "options": [
     "Nach dem „Jahr ohne Sommer“ war Hafer teuer, Pferde kosteten viel.",
@@ -558,6 +583,7 @@
    "id": "dl26",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Entwicklung des Fahrrads.",
    "items": [
     "Laufmaschine ohne Pedale",
@@ -572,6 +598,7 @@
    "id": "dl27",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Das Hochrad setzte sich durch, weil es besonders sicher war.",
    "answer": false,
    "reasons": [

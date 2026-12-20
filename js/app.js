@@ -3,19 +3,23 @@ import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { isUnlocked as lockOpen, showLock } from './lock.js';
 import { loadContent, content, syncOwn } from './content.js';
 import { renderOwn, renderOwnTopic } from './own.js';
-import { examCard, renderExamEdit, migrateExamDate } from './exams.js';
+import { renderExamEdit, migrateExamDate, nextExam, daysLeft, examList } from './exams.js';
 import { renderTrainer, renderModule } from './trainer.js';
 import { renderParents } from './kids.js';
-import { kidMode } from './learn.js';
-import { buildRound, finishDay, previousDay, streak, topicStats, subjectStats, isUnlocked, refreshSet, refreshUnlocks, unlockHint, topicRec, weekTaskCount } from './learn.js';
-import { renderAlbum, albumCounts } from './album.js';
+import { kidMode, topicFach, topicChosen, visibleTopic, fachChosen } from './learn.js';
+import { migrateToFsrs, buildRound, adaptRound, onTheGo, finishDay, previousDay, streak, topicStats, subjectStats, isUnlocked, refreshSet, refreshUnlocks, unlockHint, topicRec, weekTaskCount } from './learn.js';
+import { renderAlbum } from './album.js';
 import { openWriting, writingStatus } from './write.js';
-import { parseDuel, receiveDuel, renderDuel, startNewDuel, duelList, duelStatus } from './duel.js';
+import { parseDuel, receiveDuel, renderDuel } from './duel.js';
 import { BrainMap } from './map.js';
-import { runSession } from './session.js';
+import { runSession, deskList, pausedSession, resumePaused, dropPaused } from './session.js';
+import { mistakesCard, renderMistakes, renderSearch, startExam, updateSnap, weekReviewCard, helpOnce } from './review.js';
+import { renderHub, renderHelp, applyLook, backupReminder } from './hub.js';
+import { focusLine, workCards, renderFocus } from './focus.js';
+import { examTopics as examTopicsOf } from './learn.js';
 import { startRouter, navigate, currentPath } from './nav.js';
 import { h, openSheet, closeSheet, backBar } from './ui.js';
-import { renderSetup, renderProfile, needsSetup, profile } from './profile.js';
+import { renderSetup, renderProfile, needsSetup, profile, fachName, laterQuestion, askLater, postponeLater, LATER_TITLES } from './profile.js';
 const view = document.getElementById('view');
 const tabbar = document.getElementById('tabbar');
 let current = 'heute';
@@ -23,8 +27,9 @@ let activeMap = null;
 const ui = { go: (...a) => go(...a), openSheet: (...a) => openSheet(...a), closeSheet: after => closeSheet(after) };
 
 // ---------- Start ----------
-applyTheme();
-setInterval(applyTheme, 60000);
+applyLook();
+setInterval(applyLook, 60000);
+if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applyLook);
 // Auf localhost nur mit ?sw, damit beim Entwickeln immer die neuesten Dateien laden.
 if ('serviceWorker' in navigator && location.protocol !== 'file:' && (!['localhost', '127.0.0.1'].includes(location.hostname) || location.search.includes('sw'))) {
   navigator.serviceWorker.register('sw.js').catch(e => console.warn('Lumen: Service Worker', e));
@@ -33,12 +38,15 @@ lockOpen().then(open => (open ? start() : showLock(start)));
 
 async function start() {
   await store.load();
+  applyLook(); // Schriftgröße und Darstellung aus dem Profil
   if (['localhost', '127.0.0.1'].includes(location.hostname)) window.__lumen = { store, content }; // nur für Tests
   try { await loadContent(); }
   catch (e) { view.textContent = 'Inhalte konnten nicht geladen werden.'; console.error(e); document.getElementById('app').hidden = false; return; }
   syncOwn(store.state.own);
   migrateExamDate();
+  migrateToFsrs(); // alter Fortschritt → FSRS-Karten (einmalig)
   refreshUnlocks();
+  updateSnap();
   document.getElementById('app').hidden = false;
   tabbar.querySelectorAll('.tab').forEach(b => b.onclick = () => go(b.dataset.tab));
   // Duell-Links (#duell=…) zuerst auswerten, dann normale Seiten (#/heute …)
@@ -55,100 +63,183 @@ async function start() {
   startRouter(render);
 }
 
-function applyTheme() {
-  const hr = new Date().getHours();
-  const dark = hr >= 20 || hr < 6;
-  document.documentElement.classList.toggle('dark', dark);
-  document.querySelector('meta[name=theme-color]').setAttribute('content', dark ? '#0B1630' : '#F5F7FA');
-}
-
-const ROUTES = ['heute', 'karte', 'pruefen', 'mehr', 'album', 'duell', 'einrichtung', 'profil', 'stoff', 'pruefung', 'modul', 'eltern'];
+const ROUTES = ['heute', 'karte', 'pruefen', 'mehr', 'album', 'duell', 'einrichtung', 'profil', 'angaben', 'stoff', 'pruefung', 'modul', 'eltern', 'fokus', 'fehler', 'suche', 'hilfe'];
+const TABS = ['heute', 'karte', 'pruefen', 'album', 'profil', 'eltern'];
+const TAB_OF = { mehr: 'profil', angaben: 'profil', stoff: 'profil', hilfe: 'profil', duell: 'profil', pruefung: 'pruefen', modul: 'pruefen', fokus: 'heute', fehler: 'heute', suche: 'heute' };
 function go(tab, arg) { navigate('/' + tab + (arg ? '/' + encodeURIComponent(arg) : '')); }
 
 function render(path) {
   const [, tabRaw, argRaw, sub] = path.split('/');
-  const tab = tabRaw === 'zap' ? 'pruefen' : ROUTES.includes(tabRaw) ? tabRaw : 'heute';
+  let tab = tabRaw === 'zap' ? 'pruefen' : ROUTES.includes(tabRaw) ? tabRaw : 'heute';
+  if (tab === 'mehr') tab = 'profil';
   const arg = argRaw ? decodeURIComponent(argRaw) : undefined;
   current = tab;
   document.body.classList.toggle('kid', kidMode());
   if (activeMap) { activeMap.destroy(); activeMap = null; }
-  tabbar.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === ({ album: 'mehr', duell: 'heute', profil: 'mehr', stoff: 'mehr', pruefung: 'pruefen', modul: 'pruefen' }[tab] || tab)));
+  tabbar.querySelectorAll('.tab').forEach(b => { const on = b.dataset.tab === (TAB_OF[tab] || tab); b.classList.toggle('active', on); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   tabbar.classList.toggle('on-dark', tab === 'karte');
   view.className = 'view' + (tab === 'karte' ? ' full' : '');
   view.innerHTML = '';
   window.scrollTo(0, 0);
   tabbar.hidden = tab === 'einrichtung';
-  ({ heute, karte, pruefen: () => renderTrainer(view), modul: a => renderModule(view, a), mehr, album, pruefung: a => renderExamEdit(view, a), duell: id => renderDuel(view, id, ui), einrichtung: a => renderSetup(view, a), eltern: () => renderParents(view), profil: () => renderProfile(view), stoff: a => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)) })[tab](arg);
-  if (!['heute', 'karte', 'einrichtung'].includes(tab) && !view.querySelector('.back')) view.prepend(backBar('/heute', 'Start'));
+  ({ heute, karte, pruefen, modul: a => renderModule(view, a), album, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, duell: id => renderDuel(view, id, ui), einrichtung: a => renderSetup(view, a), eltern: () => renderParents(view), fokus: () => renderFocus(view), profil: () => renderHub(view, ui), angaben: () => renderProfile(view), stoff: a => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)), fehler: () => renderMistakes(view), suche: a => renderSearch(view, a || ''), hilfe: () => renderHelp(view) })[tab](arg);
+  if (!TABS.includes(tab) && tab !== 'einrichtung' && !view.querySelector('.back')) view.prepend(backBar('/heute', 'Start'));
+}
+
+// Kurze Hilfe beim ersten Öffnen (erscheint nur einmal)
+function addHelp(key, pos = 0) {
+  const tip = helpOnce(key);
+  if (!tip) return;
+  const box = view.firstElementChild || view;
+  box.insertBefore(tip, box.children[pos] || null);
 }
 
 // ---------- Heute ----------
-function heute() {
+// Startseite: großer Knopf „Weiter lernen“, Ring für das Tagesziel, nächste Prüfung mit Countdown.
+function heute(arg) {
   const today = dayNum();
   const key = dayKey(today);
   const st = store.state;
+  if (arg === 'los') {
+    // nach dem schnellen Start: sofort die erste Aufgabe
+    history.replaceState(null, '', '#/heute');
+    setTimeout(startDaily, 0);
+  }
   if (st.days[key] && st.days[key].done) return doneView(key);
 
   const box = h('div', 'stack fade-in');
-  const head = h('div', 'stack-s');
-  head.append(h('p', 'eyebrow', dateLabel(new Date())), h('h1', null, greeting()));
-  box.append(head);
   const kid = kidMode();
-  if (!kid) box.append(examCard(() => go('pruefen')));
-
-  // kleine Karte als Fortschritts-Fenster
-  const hero = h('div', 'card navy hero-map');
-  const cv = h('canvas');
-  hero.append(cv);
-  const label = h('span', 'hero-label');
-  hero.append(label);
-  hero.onclick = () => go('karte');
-  box.append(hero);
+  box.append(headRow());
 
   const round = st.round && st.round.date === key ? st.round : null;
   const doneN = round ? round.results.length : 0;
+  const totalN = round ? round.items.length : 0;
   const isWeek = round ? round.kind === 'week' : weekday(today) === 0 && weekTaskCount(today) >= 8;
-  const card = h('div', 'card stack');
-  const top = h('div', 'spread');
-  top.append(h('h2', null, isWeek ? 'Wochen-Check' : 'Tagesrunde'), h('span', 'pill', `ca. ${round ? round.minutes || profile().minutes : profile().minutes} Minuten`));
-  card.append(top);
-  if (isWeek && !(round && doneN > 0)) {
-    card.append(h('p', 'muted', 'Sonntag: Aufgaben aus allem, was du diese Woche gelernt hast. Was noch wackelt, kommt zuerst.'));
-  } else if (round && doneN > 0) {
-    const bar = h('div', 'bar'); const i = h('i'); i.style.width = (doneN / round.items.length * 100) + '%'; bar.append(i);
-    card.append(bar, h('p', 'muted small', `${doneN} von ${round.items.length} geschafft. Du machst genau dort weiter.`));
-  } else {
-    card.append(h('p', 'muted', kid ? 'Ein paar kurze Aufgaben. Du schaffst das! ⭐' : 'Wiederholen, Schwachstellen stärken, etwas Neues und eine Tiefen-Aufgabe: ein Lesetext oder eine kleine Schreibaufgabe.'));
-  }
-  const btn = h('button', 'btn primary wide', round && doneN > 0 ? 'Weiterlernen' : kid ? 'Los geht’s ▶' : isWeek ? 'Wochen-Check starten' : 'Runde starten');
+  const mins = round ? round.minutes || profile().minutes : profile().minutes;
+
+  const card = h('div', 'card stack go-card');
+  const btn = h('button', 'btn primary wide go-btn');
+  btn.append(h('b', null, kid ? 'Los geht’s ▶' : 'Weiter lernen'), h('span', null, round && doneN > 0 ? `${isWeek ? 'Wochen-Check' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft` : isWeek ? 'Wochen-Check · Sonntag' : `Tagesrunde · ca. ${mins} Minuten`));
   btn.onclick = startDaily;
   card.append(btn);
+  if (!kid) card.append(placeToggle(() => go('heute')), focusLine(() => go('heute')));
   box.append(card);
 
-  if (!kid) {
-    const riddle = h('div', 'card riddle-card stack-s');
-    riddle.append(h('span', 'riddle-badge', 'Tagesrätsel'), h('p', 'muted', 'Wartet am Ende der Runde auf dich.'));
-    box.append(riddle);
-    box.append(duelCard());
-  }
+  // Ring für das Tagesziel und nächste Prüfung mit Countdown
+  const goal = h('div', 'goal-row');
+  goal.append(goalRing(doneN, totalN, mins, false));
+  if (!kid) goal.append(examMini());
+  box.append(goal);
+
+  for (const c of extras(today, kid)) box.append(c);
 
   const s = streak(today);
   const sl = h('p', 'muted small center');
   sl.textContent = s.days ? `Serie: ${s.days} ${s.days === 1 ? 'Tag' : 'Tage'} · ${s.restThisWeek ? 'Ruhetag diese Woche genutzt' : 'Ein Ruhetag pro Woche ist frei'}` : 'Ein Ruhetag pro Woche ist immer drin. Kein Druck.';
   box.append(sl);
   view.append(box);
+}
 
-  requestAnimationFrame(() => {
-    activeMap = new BrainMap(cv, { interactive: false, labels: true, rotate: true });
-    const c = activeMap.litCount();
-    label.textContent = c.lit ? `${c.lit} von ${c.total} Punkten leuchten` : 'Deine Karte wartet auf das erste Licht';
-  });
+function headRow() {
+  const head = h('div', 'head-row');
+  const t = h('div', 'stack-s');
+  t.append(h('p', 'eyebrow', dateLabel(new Date())), h('h1', null, greeting()));
+  const search = h('button', 'icon-round', '⌕');
+  search.setAttribute('aria-label', 'Suche');
+  search.onclick = () => go('suche');
+  head.append(t);
+  if (!kidMode()) head.append(search);
+  return head;
+}
+
+// Ring: Anteil der heutigen Runde (fertig = voller Ring)
+function goalRing(doneN, totalN, mins, complete) {
+  const c = h('div', 'card goal-card');
+  const frac = complete ? 1 : totalN ? doneN / totalN : 0;
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('class', 'ring'); svg.setAttribute('aria-hidden', 'true');
+  const mk = (cls, dash) => { const ci = document.createElementNS(NS, 'circle'); ci.setAttribute('cx', '32'); ci.setAttribute('cy', '32'); ci.setAttribute('r', '27'); ci.setAttribute('class', cls); if (dash != null) { ci.setAttribute('stroke-dasharray', `${dash} 200`); ci.setAttribute('transform', 'rotate(-90 32 32)'); } return ci; };
+  const L = 2 * Math.PI * 27;
+  svg.append(mk('ring-bg'), mk('ring-fg', (frac * L).toFixed(1)));
+  const wrap = h('div', 'ring-wrap'); wrap.append(svg, h('span', 'ring-pct', Math.round(frac * 100) + ' %'));
+  const txt = h('div', 'stack-s'); txt.style.gap = '2px';
+  txt.append(h('span', 'eyebrow', 'Tagesziel'), h('b', null, complete ? 'Geschafft' : `${mins} Minuten`), h('span', 'muted small', complete ? 'Für heute erledigt.' : totalN ? `${doneN} von ${totalN} Aufgaben` : 'Noch nicht angefangen'));
+  c.append(wrap, txt);
+  c.setAttribute('aria-label', `Tagesziel: ${Math.round(frac * 100)} Prozent`);
+  return c;
+}
+
+function examMini() {
+  const e = nextExam();
+  const c = h('button', 'card exam-mini');
+  if (!e) { c.append(h('span', 'eyebrow', 'Prüfung'), h('b', null, '+ Eintragen'), h('span', 'muted small', 'Lumen zählt die Tage')); c.onclick = () => go('pruefung', 'neu'); return c; }
+  const d = daysLeft(e);
+  c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', 'cd-num', d === 0 ? 'Heute' : d === 1 ? 'Morgen' : `${d} Tage`), h('span', 'muted small ellip', e.name));
+  c.onclick = () => go('pruefen');
+  return c;
+}
+
+// Karten unter dem Knopf: Pause, Arbeits-Modus, Schreibtisch, Fehlerheft, Wochenrückblick, Später-Frage, Backup
+function extras(today, kid) {
+  const out = [];
+  const pz = pausedSession();
+  if (pz) {
+    const c = h('div', 'card stack-s paused-card');
+    c.append(h('p', 'eyebrow', 'Pausiert'), h('h3', null, pz.label), h('p', 'muted small', `${pz.idx} von ${pz.items.length} geschafft. Es geht genau dort weiter.`));
+    const row = h('div', 'row');
+    const b = h('button', 'btn primary', 'Fortsetzen'); b.style.flex = '1';
+    b.onclick = () => resumePaused(() => go('heute'));
+    const x = h('button', 'btn', 'Verwerfen'); x.onclick = () => { dropPaused(); go('heute'); };
+    row.append(b, x); c.append(row); out.push(c);
+  }
+  if (kid) return out;
+  const work = workCards(() => go('heute'));
+  out.push(...work);
+  if (work.length) { const tip = helpOnce('arbeit'); if (tip) out.push(tip); }
+  const desk = deskList().filter(id => content.tasks[id]);
+  if (desk.length) {
+    const dc = h('div', 'card stack-s desk-card');
+    const dt = h('div', 'spread'); dt.append(h('h3', null, '✎ Für den Schreibtisch'), h('span', 'pill', String(desk.length)));
+    dc.append(dt, h('p', 'muted small', onTheGo() ? 'Papier-Aufgaben für später. Wenn du Stift und Papier hast, geht es hier weiter.' : 'Papier-Aufgaben, die du auf später gelegt hast. Stift und Papier bereitlegen.'));
+    const db = h('button', 'btn wide', 'Jetzt am Schreibtisch üben');
+    db.onclick = () => runSession({ items: desk.map(id => ({ id, kind: 'desk' })), desk: true, onEnd: () => go('heute') });
+    dc.append(db);
+    out.push(dc);
+  }
+  const mc = mistakesCard(); if (mc) out.push(mc);
+  const wr = weekReviewCard(today); if (wr) out.push(wr);
+  const lq = laterQuestion(today);
+  if (lq) {
+    const c = h('div', 'card stack-s later-card');
+    c.append(h('p', 'eyebrow', 'Kurze Frage'), h('h3', null, LATER_TITLES[lq]), h('p', 'muted small', 'Damit passt Lumen besser zu dir. Dauert ein paar Sekunden.'));
+    const row = h('div', 'row');
+    const b = h('button', 'btn primary', 'Beantworten'); b.style.flex = '1'; b.onclick = () => askLater(lq);
+    const no = h('button', 'btn', 'Später'); no.onclick = () => { postponeLater(today); go('heute'); };
+    row.append(b, no); c.append(row); out.push(c);
+  }
+  const bk = backupReminder(today); if (bk) out.push(bk);
+  return out;
+}
+
+// Umschalter unter „Weiter lernen“: Unterwegs (nur Kopf) oder Am Schreibtisch (Kopf und Papier). Bleibt gespeichert.
+function placeToggle(onChange) {
+  const seg = h('div', 'seg'); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Wo lernst du?');
+  for (const [val, label, sub] of [['unterwegs', 'Unterwegs', 'nur Kopf-Aufgaben'], ['schreibtisch', 'Am Schreibtisch', 'mit Stift und Papier']]) {
+    const on = (onTheGo() ? 'unterwegs' : 'schreibtisch') === val;
+    const b = h('button', 'seg-btn' + (on ? ' on' : ''));
+    b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on));
+    b.append(h('b', null, label), h('span', null, sub));
+    b.onclick = () => { if (on) return; store.state.settings.place = val; store.save(); onChange(); };
+    seg.append(b);
+  }
+  return seg;
 }
 
 function startDaily() {
   const key = dayKey();
   let round = store.state.round;
   if (!round || round.date !== key) round = buildRound();
+  else adaptRound(round);
   runSession({
     items: round.items, round, riddle: round.riddle,
     onEnd: () => {
@@ -164,6 +255,7 @@ function doneView(key) {
   const day = st.days[key];
   const prev = previousDay(key);
   const box = h('div', 'stack fade-in');
+  box.append(headRow());
   const top = h('div', 'stack-s center');
   const mark = h('div', 'done-mark'); mark.append(h('span'));
   top.append(mark, h('h1', null, day.kind === 'week' ? 'Wochen-Check geschafft' : 'Fertig für heute'), h('p', 'muted', `${day.correct} von ${day.total} richtig in etwa ${day.minutes} ${day.minutes === 1 ? 'Minute' : 'Minuten'}.`));
@@ -206,6 +298,11 @@ function doneView(key) {
     box.append(c);
   }
   if (day.riddle != null) box.append(h('p', 'muted center small', day.riddle ? 'Tagesrätsel gelöst.' : 'Das Tagesrätsel war heute knifflig. Die Lösung steckt jetzt in deinem Kopf.'));
+  const goal = h('div', 'goal-row');
+  goal.append(goalRing(day.total, day.total, day.minutes, true));
+  if (!kidMode()) goal.append(examMini());
+  box.append(goal);
+  for (const c of extras(keyToNum(key), kidMode())) box.append(c);
 
   const s = streak();
   box.append(h('p', 'center', `Serie: ${s.days} ${s.days === 1 ? 'Tag' : 'Tage'}`));
@@ -218,40 +315,7 @@ function doneView(key) {
     };
     box.append(bo);
   } else box.append(h('p', 'muted small center', 'Bonusrunde erledigt. Mehr gibt es heute nicht, und das ist gut so.'));
-  const map = h('button', 'btn wide', 'Karte ansehen');
-  map.onclick = () => go('karte');
-  box.append(map);
-  const cnt = albumCounts();
-  const alb = h('button', 'btn wide', `Wissensalbum · ${cnt[1] + cnt[2] + cnt[3] + cnt[4]} Karten`);
-  alb.onclick = () => go('album');
-  box.append(alb);
-  box.append(duelCard());
-  const free = h('button', 'link', 'Frei üben');
-  free.onclick = () => go('karte');
-  const fw = h('div', 'center'); fw.append(free);
-  box.append(fw);
   view.append(box);
-}
-
-function duelCard() {
-  const c = h('div', 'card stack-s');
-  const open = duelList().filter(d => d.role === 'b' && !d.b);
-  const top = h('div', 'spread');
-  top.append(h('h3', null, 'Duell'), h('span', 'pill', '8 Aufgaben'));
-  c.append(top);
-  if (open.length) {
-    for (const d of open.slice(0, 2)) {
-      const b = h('button', 'btn primary wide', `${d.a.n} wartet auf dich`);
-      b.onclick = () => go('duell', d.id);
-      c.append(b);
-    }
-  } else {
-    c.append(h('p', 'muted small', 'Fordere eine Freundin oder einen Freund heraus: dieselben Aufgaben, wer hat mehr richtig?'));
-    const b = h('button', 'btn wide', 'Duell starten');
-    b.onclick = () => startNewDuel(ui);
-    c.append(b);
-  }
-  return c;
 }
 
 function stat(label, value, delta, higherIsBetter) {
@@ -273,20 +337,49 @@ function karte() {
   head.append(h('h2', null, 'Deine Karte'));
   const sub = h('p'); head.append(sub);
   const fit = h('button', 'map-fit', 'Alles zeigen');
+  // andere Fächer sind ausgeblendet; der Schalter zeigt sie grau
+  const showAll = !!store.state.settings.showAll;
+  const allBtn = h('button', 'map-fit map-all', showAll ? 'Nur meine Fächer' : 'Alle Fächer zeigen');
+  allBtn.setAttribute('aria-pressed', String(showAll));
+  allBtn.onclick = () => { store.state.settings.showAll = !showAll; store.save(); redrawMap(wrap); };
   const legend = h('div', 'map-legend');
   for (const [cls, label] of [['lg-glow', 'gut und frisch'], ['lg-grey', 'verblasst'], ['lg-due', 'fällig']]) {
     const sp = h('span'); sp.append(h('i', cls), document.createTextNode(label)); legend.append(sp);
   }
   const back = backBar('/heute', 'Start'); back.classList.add('map-back');
-  wrap.append(cv, back, head, fit, legend);
+  wrap.append(cv, back, head, fit, allBtn, legend);
+  const tip = helpOnce('karte', true); if (tip) wrap.append(tip);
   view.append(wrap);
   requestAnimationFrame(() => {
-    activeMap = new BrainMap(cv, { interactive: true, onTap: n => (n.kind === 'subject' && activeMap.topicVis() < 0.5 ? activeMap.zoomTo(n) : nodeSheet(n.id)) });
+    activeMap = new BrainMap(cv, { interactive: true, showAll, onTap: n => (n.off ? addFachSheet(n, wrap) : n.kind === 'subject' && activeMap.topicVis() < 0.5 ? activeMap.zoomTo(n) : nodeSheet(n.id)) });
     window.__lumenMap = activeMap;
     const c = activeMap.litCount();
     sub.textContent = `${c.lit} von ${c.total} Punkten leuchten · ${activeMap.topicVis() < 0.5 ? 'Tippe auf einen Bereich oder zoome hinein' : 'Tippe auf einen Punkt'}`;
     fit.onclick = () => activeMap.fit(true);
   });
+}
+
+function redrawMap(wrap) {
+  if (activeMap) { activeMap.destroy(); activeMap = null; }
+  wrap.remove();
+  karte();
+}
+
+// Tipp auf ein graues Fach: „Fach hinzufügen?“
+function addFachSheet(n, wrap) {
+  const topics = n.kind === 'subject' ? content.topics.filter(t => t.subject === n.id && visibleTopic(t) && !topicChosen(t)) : [content.byTopic[n.id]];
+  const fs = [...new Set(topics.map(topicFach).filter(Boolean))];
+  if (!fs.length) return;
+  const el = h('div', 'stack');
+  el.append(h('h2', null, 'Fach hinzufügen?'), h('p', 'muted', `${fs.map(fachName).join(', ')} ${fs.length > 1 ? 'sind' : 'ist'} nicht in deinen Fächern. Hinzugefügte Fächer kommen in deine Tagesrunde.`));
+  for (const f of fs) {
+    const b = h('button', 'btn primary wide', `${fachName(f)} hinzufügen`);
+    b.onclick = () => { const p = profile(); if (!p.subjects.includes(f)) p.subjects.push(f); store.save(); closeSheet(); redrawMap(wrap); };
+    el.append(b);
+  }
+  const no = h('button', 'btn wide', 'Abbrechen'); no.onclick = () => closeSheet();
+  el.append(no);
+  openSheet(el);
 }
 
 function nodeSheet(id) {
@@ -305,10 +398,16 @@ function nodeSheet(id) {
   el.append(kv);
   if (s.faded) el.append(h('p', 'muted small', 'Dieser Punkt verblasst. Eine kurze Wiederholung bringt ihn zurück.'));
   if (t.special === 'riddle') el.append(h('p', 'muted small', 'Jeden Tag kommt ein neues Rätsel in der Tagesrunde.'));
-  const b = h('button', 'btn primary wide', 'Auffrischen · 5 Aufgaben');
+  const b = h('button', 'btn primary wide', 'Lernmodus · 5 Aufgaben');
   b.disabled = !(content.taskList[id] || []).length;
   b.onclick = () => practice(id, 5);
   el.append(b);
+  if (!t.special && !kidMode() && (content.taskList[id] || []).length >= 4) {
+    const ex = h('button', 'btn wide', 'Prüfungsmodus · 10 Aufgaben mit Timer');
+    const back = currentPath() || '/karte';
+    ex.onclick = () => closeSheet(() => startExam([t], t.name, back));
+    el.append(ex, h('p', 'muted small', 'Lernmodus mit Tipps und Erklärungen. Prüfungsmodus ohne Hilfen, mit Auswertung am Ende.'));
+  }
   openSheet(el);
 }
 
@@ -347,102 +446,35 @@ function practice(topicId, n, items) {
   const list = items || refreshSet(topicId, n);
   if (!list.length) return;
   const back = currentPath() || '/heute';
-  closeSheet(() => runSession({ items: list, onEnd: () => navigate(back) }));
+  const t = content.byTopic[topicId];
+  closeSheet(() => runSession({ items: list, pause: { label: t ? t.name : 'Üben' }, onEnd: () => navigate(back) }));
 }
 
 // ---------- Album ----------
 function album() {
   renderAlbum(view, { openSheet });
+  addHelp('album', 1);
 }
 
-// ---------- Mehr ----------
-function mehr() {
-  const st = store.state;
-  const box = h('div', 'stack fade-in');
-  box.append(h('h1', null, 'Mehr'));
-  const pr = h('button', 'card list-item plain');
-  const pl = h('div', 'stack-s'); pl.style.gap = '2px';
-  const pp = profile();
-  pl.append(h('h3', null, 'Profil'), h('span', 'muted small', `${pp.school} · Klasse ${pp.grade} · ${pp.minutes} Minuten am Tag`));
-  pr.append(pl, h('span', 'pct', '›')); pr.onclick = () => go('profil');
-  box.append(pr);
-  const os = h('button', 'card list-item plain');
-  const ol = h('div', 'stack-s'); ol.style.gap = '2px';
-  ol.append(h('h3', null, 'Eigener Stoff'), h('span', 'muted small', `${st.own.topics.length} Themen · ${st.own.topics.reduce((a, t) => a + t.cards.length, 0)} Karten · auch per Foto`));
-  os.append(ol, h('span', 'pct', '›')); os.onclick = () => go('stoff');
-  box.append(os);
-  const cnt = albumCounts();
-  const alb = h('div', 'card stack');
-  const ah = h('div', 'spread'); ah.append(h('h2', null, 'Wissensalbum'), h('span', 'pill', `${cnt[1] + cnt[2] + cnt[3] + cnt[4]} Karten`));
-  alb.append(ah, h('p', 'muted small', `Grau ${cnt[1]} · Silber ${cnt[2]} · Dunkelblau ${cnt[3]} · Gold ${cnt[4]}`));
-  const ab = h('button', 'btn wide', 'Album öffnen'); ab.onclick = () => go('album');
-  alb.append(ab);
-  box.append(alb);
-
-  const save = h('div', 'card stack');
-  save.append(h('h2', null, 'Fortschritt sichern'));
-  save.append(h('p', 'muted small', 'Dein Fortschritt liegt nur auf diesem Gerät. Exportiere ihn ab und zu als Datei, dann geht nichts verloren.'));
-  const ex = h('button', 'btn primary wide', 'Fortschritt exportieren');
-  ex.onclick = exportProgress;
-  const im = h('button', 'btn wide', 'Fortschritt importieren');
-  const file = h('input'); file.type = 'file'; file.accept = '.json,application/json'; file.hidden = true;
-  im.onclick = () => file.click();
-  file.onchange = async () => {
-    const f = file.files[0]; if (!f) return;
-    try {
-      const text = await f.text();
-      if (!confirm('Den Fortschritt auf diesem Gerät durch die Datei ersetzen?')) return;
-      store.importText(text);
-      await store.flush();
-      store.saveLayout({});
-      alert('Fortschritt importiert.');
-      location.reload();
-    } catch (e) { alert('Diese Datei konnte nicht gelesen werden.'); }
-    file.value = '';
-  };
-  save.append(ex, im, file);
-  box.append(save);
-
-  const dl = duelList();
-  if (dl.length) {
-    const dc = h('div', 'card stack-s');
-    dc.append(h('h2', null, 'Duelle'));
-    const list = h('div', 'list');
-    for (const d of dl.slice(0, 6)) {
-      const it = h('div', 'list-item'); it.style.cursor = 'pointer';
-      it.append(h('span', 'small', duelStatus(d)), h('span', 'pct', '›'));
-      it.onclick = () => go('duell', d.id);
-      list.append(it);
-    }
-    dc.append(list);
-    box.append(dc);
+// ---------- Prüfungen ----------
+function pruefen() {
+  renderTrainer(view);
+  addHelp('pruefen', 1);
+  // Prüfungsmodus für jede eingetragene Prüfung mit Themen
+  const list = store.state.exams.filter(e => (daysLeft(e) == null || daysLeft(e) >= 0));
+  const box = view.firstElementChild;
+  if (!list.length || !box) return;
+  const c = h('div', 'card stack-s');
+  c.append(h('h2', null, 'Probeprüfung'), h('p', 'muted small', 'Prüfungsmodus: Timer, keine Hilfen, Auswertung am Ende.'));
+  for (const e of list.slice(0, 4)) {
+    const topics = examTopicsOf(e);
+    const b = h('button', 'btn wide', `${e.name} · 12 Aufgaben`);
+    b.disabled = !topics.length;
+    b.onclick = () => startExam(topics, e.name, '/pruefen', 12);
+    c.append(b);
   }
-  const seen = Object.keys(st.tasks).length;
-  const answers = Object.values(st.tasks).reduce((a, r) => a + r.n, 0);
-  const daysDone = Object.values(st.days).filter(d => d.done).length;
-  const info = h('div', 'card stack-s');
-  info.append(h('h2', null, 'Bisher'));
-  info.append(h('p', 'muted', `${daysDone} Tagesrunden · ${answers} Antworten · ${seen} von ${Object.keys(content.tasks).length} Aufgaben gesehen`));
-  box.append(info);
-
-  const about = h('div', 'card stack-s');
-  about.append(h('h2', null, 'So funktioniert Lumen'));
-  about.append(h('p', 'muted small', 'Jeden Tag eine feste Runde mit 15 Aufgaben: fällige Wiederholungen, Schwachstellen und etwas Neues. Jede Aufgabe kommt nach 1, 3, 7, 14 und 30 Tagen wieder. Eine falsche Antwort setzt sie auf 1 Tag zurück. Sonntags gibt es statt der normalen Runde einen Wochen-Check. Ab 20 Uhr wird Lumen dunkel.'));
-  box.append(about);
-  view.append(box);
-}
-
-async function exportProgress() {
-  const blob = store.exportBlob();
-  const name = `lumen-fortschritt-${dayKey()}.json`;
-  const fileObj = new File([blob], name, { type: 'application/json' });
-  if (navigator.canShare && navigator.canShare({ files: [fileObj] }) && /iPhone|iPad|Android/i.test(navigator.userAgent)) {
-    try { await navigator.share({ files: [fileObj], title: 'Lumen-Fortschritt' }); return; } catch (e) { if (e.name === 'AbortError') return; }
-  }
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob); a.download = name;
-  document.body.append(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  const anchor = box.querySelector('.card');
+  if (anchor) anchor.after(c); else box.append(c);
 }
 
 // ---------- Texte ----------

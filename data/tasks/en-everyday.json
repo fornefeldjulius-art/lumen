@@ -1,26 +1,316 @@
 {
  "topic": "en-everyday",
  "tasks": [
-  {"id": "ee01", "lv": 1, "type": "mc", "q": "Was heißt „der Stundenplan“?", "options": ["timetable", "hour plan", "lesson card", "time board"], "answer": 0, "explain": "BrE: timetable. In den USA und Kanada sagt man auch schedule."},
-  {"id": "ee02", "lv": 1, "type": "mc", "q": "„to be late“ bedeutet …", "options": ["zu spät sein", "spät aufstehen", "später kommen wollen", "lange bleiben"], "answer": 0, "explain": "Sorry I'm late! = Entschuldigung, dass ich zu spät bin."},
-  {"id": "ee03", "lv": 1, "type": "gap", "q": "die Hausaufgaben → ___", "accept": ["homework"], "explain": "homework ist unzählbar: kein „homeworks“, sondern „a lot of homework“."},
-  {"id": "ee04", "lv": 1, "type": "gap", "q": "die Pause (in der Schule, britisch) → ___", "accept": ["break", "the break"], "explain": "BrE: break. In den USA: recess. Mittagspause: lunch break."},
-  {"id": "ee05", "lv": 1, "type": "gap", "q": "I ___ my teeth every morning.", "options": ["brush", "wash", "clean up", "make"], "answer": 0, "explain": "to brush your teeth = Zähne putzen."},
-  {"id": "ee06", "lv": 2, "type": "gap", "q": "Could you ___ me a favour?", "options": ["do", "make", "give", "take"], "answer": 0, "explain": "Feste Wendung: to do someone a favour = jemandem einen Gefallen tun."},
-  {"id": "ee07", "lv": 2, "type": "gap", "q": "We ___ a maths test tomorrow.", "options": ["have", "make", "are writing on", "take place"], "answer": 0, "explain": "„Einen Test schreiben“ heißt to have / to take a test. „write a test“ ist ein typischer Germanismus."},
-  {"id": "ee08", "lv": 1, "type": "match", "q": "Ordne zu.", "pairs": [["die Note", "mark / grade"], ["das Schulfach", "subject"], ["die Schulleitung", "head teacher"], ["die Klassenarbeit", "test"]], "explain": "BrE: mark, head teacher. AmE: grade, principal."},
-  {"id": "ee09", "lv": 1, "type": "mc", "q": "„to borrow“ heißt …", "options": ["sich etwas ausleihen", "jemandem etwas leihen", "verkaufen", "verlieren"], "answer": 0, "explain": "borrow = sich etwas leihen (nehmen). lend = jemandem etwas leihen (geben)."},
-  {"id": "ee10", "lv": 2, "type": "mc", "q": "„to lend“ heißt …", "options": ["jemandem etwas leihen", "sich etwas leihen", "zurückgeben", "lernen"], "answer": 0, "explain": "Can you lend me your pen? = Kannst du mir deinen Stift leihen?"},
-  {"id": "ee11", "lv": 1, "type": "gap", "q": "der Nachbar → ___", "accept": ["neighbour", "neighbor"], "explain": "BrE: neighbour. AmE und oft Kanada: neighbor."},
-  {"id": "ee12", "lv": 2, "type": "gap", "q": "I'm looking forward ___ the holidays.", "options": ["to", "for", "on", "at"], "answer": 0, "explain": "to look forward to something = sich auf etwas freuen. Danach ein Nomen oder -ing: looking forward to seeing you."},
-  {"id": "ee13", "lv": 1, "type": "gap", "q": "She is good ___ maths.", "options": ["at", "in", "on", "with"], "answer": 0, "explain": "good at something = gut in etwas."},
-  {"id": "ee14", "lv": 2, "type": "mc", "q": "„die Ausrede“ heißt …", "options": ["excuse", "exit", "exception", "escape"], "answer": 0, "explain": "That's a bad excuse! Achtung: Excuse me = Entschuldigung."},
-  {"id": "ee15", "lv": 3, "type": "gap", "q": "der Hausmeister (in der Schule, britisch) → ___", "accept": ["caretaker"], "explain": "BrE: caretaker. AmE: janitor."},
-  {"id": "ee16", "lv": 2, "type": "gap", "q": "How long ___ you lived here?", "options": ["have", "are", "did", "do"], "answer": 0, "explain": "Frage nach der Dauer bis jetzt: present perfect. How long have you lived here?"},
-  {"id": "ee17", "lv": 2, "type": "mc", "q": "„to take part in“ heißt …", "options": ["teilnehmen an", "Teile nehmen", "abholen", "aufpassen auf"], "answer": 0, "explain": "I took part in a competition."},
-  {"id": "ee18", "lv": 2, "type": "mc", "q": "„a part-time job“ ist …", "options": ["ein Nebenjob / Teilzeitjob", "ein Vollzeitjob", "ein Praktikum", "ein Ehrenamt"], "answer": 0, "explain": "Viele Jugendliche in Großbritannien haben einen part-time job, z. B. eine paper round."},
-  {"id": "ee19", "lv": 3, "type": "gap", "q": "das Schülerpraktikum (britisch) → ___", "accept": ["work experience", "work placement", "placement", "internship"], "explain": "In Großbritannien: work experience. Allgemein auch internship."},
-  {"id": "ee20", "lv": 3, "type": "mc", "q": "„to get on with someone“ bedeutet …", "options": ["sich mit jemandem gut verstehen", "mit jemandem einsteigen", "jemanden anrufen", "jemanden überholen"], "answer": 0, "explain": "I get on well with my sister. = Ich verstehe mich gut mit meiner Schwester."},
-  {"id": "ee21", "lv": 1, "type": "gap", "q": "My sister and I share a ___.", "options": ["bedroom", "bed room", "sleeping room", "sleep house"], "answer": 0, "explain": "bedroom = Schlafzimmer, in einem Wort."}
+  {
+   "id": "ee01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was heißt „der Stundenplan“?",
+   "options": [
+    "timetable",
+    "hour plan",
+    "lesson card",
+    "time board"
+   ],
+   "answer": 0,
+   "explain": "BrE: timetable. In den USA und Kanada sagt man auch schedule."
+  },
+  {
+   "id": "ee02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to be late“ bedeutet …",
+   "options": [
+    "zu spät sein",
+    "spät aufstehen",
+    "später kommen wollen",
+    "lange bleiben"
+   ],
+   "answer": 0,
+   "explain": "Sorry I'm late! = Entschuldigung, dass ich zu spät bin."
+  },
+  {
+   "id": "ee03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Hausaufgaben → ___",
+   "accept": [
+    "homework"
+   ],
+   "explain": "homework ist unzählbar: kein „homeworks“, sondern „a lot of homework“."
+  },
+  {
+   "id": "ee04",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Pause (in der Schule, britisch) → ___",
+   "accept": [
+    "break",
+    "the break"
+   ],
+   "explain": "BrE: break. In den USA: recess. Mittagspause: lunch break."
+  },
+  {
+   "id": "ee05",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "I ___ my teeth every morning.",
+   "options": [
+    "brush",
+    "wash",
+    "clean up",
+    "make"
+   ],
+   "answer": 0,
+   "explain": "to brush your teeth = Zähne putzen."
+  },
+  {
+   "id": "ee06",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Could you ___ me a favour?",
+   "options": [
+    "do",
+    "make",
+    "give",
+    "take"
+   ],
+   "answer": 0,
+   "explain": "Feste Wendung: to do someone a favour = jemandem einen Gefallen tun."
+  },
+  {
+   "id": "ee07",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "We ___ a maths test tomorrow.",
+   "options": [
+    "have",
+    "make",
+    "are writing on",
+    "take place"
+   ],
+   "answer": 0,
+   "explain": "„Einen Test schreiben“ heißt to have / to take a test. „write a test“ ist ein typischer Germanismus."
+  },
+  {
+   "id": "ee08",
+   "lv": 1,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "die Note",
+     "mark / grade"
+    ],
+    [
+     "das Schulfach",
+     "subject"
+    ],
+    [
+     "die Schulleitung",
+     "head teacher"
+    ],
+    [
+     "die Klassenarbeit",
+     "test"
+    ]
+   ],
+   "explain": "BrE: mark, head teacher. AmE: grade, principal."
+  },
+  {
+   "id": "ee09",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to borrow“ heißt …",
+   "options": [
+    "sich etwas ausleihen",
+    "jemandem etwas leihen",
+    "verkaufen",
+    "verlieren"
+   ],
+   "answer": 0,
+   "explain": "borrow = sich etwas leihen (nehmen). lend = jemandem etwas leihen (geben)."
+  },
+  {
+   "id": "ee10",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to lend“ heißt …",
+   "options": [
+    "jemandem etwas leihen",
+    "sich etwas leihen",
+    "zurückgeben",
+    "lernen"
+   ],
+   "answer": 0,
+   "explain": "Can you lend me your pen? = Kannst du mir deinen Stift leihen?"
+  },
+  {
+   "id": "ee11",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Nachbar → ___",
+   "accept": [
+    "neighbour",
+    "neighbor"
+   ],
+   "explain": "BrE: neighbour. AmE und oft Kanada: neighbor."
+  },
+  {
+   "id": "ee12",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "I'm looking forward ___ the holidays.",
+   "options": [
+    "to",
+    "for",
+    "on",
+    "at"
+   ],
+   "answer": 0,
+   "explain": "to look forward to something = sich auf etwas freuen. Danach ein Nomen oder -ing: looking forward to seeing you."
+  },
+  {
+   "id": "ee13",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "She is good ___ maths.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "with"
+   ],
+   "answer": 0,
+   "explain": "good at something = gut in etwas."
+  },
+  {
+   "id": "ee14",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„die Ausrede“ heißt …",
+   "options": [
+    "excuse",
+    "exit",
+    "exception",
+    "escape"
+   ],
+   "answer": 0,
+   "explain": "That's a bad excuse! Achtung: Excuse me = Entschuldigung."
+  },
+  {
+   "id": "ee15",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Hausmeister (in der Schule, britisch) → ___",
+   "accept": [
+    "caretaker"
+   ],
+   "explain": "BrE: caretaker. AmE: janitor."
+  },
+  {
+   "id": "ee16",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "How long ___ you lived here?",
+   "options": [
+    "have",
+    "are",
+    "did",
+    "do"
+   ],
+   "answer": 0,
+   "explain": "Frage nach der Dauer bis jetzt: present perfect. How long have you lived here?"
+  },
+  {
+   "id": "ee17",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to take part in“ heißt …",
+   "options": [
+    "teilnehmen an",
+    "Teile nehmen",
+    "abholen",
+    "aufpassen auf"
+   ],
+   "answer": 0,
+   "explain": "I took part in a competition."
+  },
+  {
+   "id": "ee18",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„a part-time job“ ist …",
+   "options": [
+    "ein Nebenjob / Teilzeitjob",
+    "ein Vollzeitjob",
+    "ein Praktikum",
+    "ein Ehrenamt"
+   ],
+   "answer": 0,
+   "explain": "Viele Jugendliche in Großbritannien haben einen part-time job, z. B. eine paper round."
+  },
+  {
+   "id": "ee19",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "das Schülerpraktikum (britisch) → ___",
+   "accept": [
+    "work experience",
+    "work placement",
+    "placement",
+    "internship"
+   ],
+   "explain": "In Großbritannien: work experience. Allgemein auch internship."
+  },
+  {
+   "id": "ee20",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to get on with someone“ bedeutet …",
+   "options": [
+    "sich mit jemandem gut verstehen",
+    "mit jemandem einsteigen",
+    "jemanden anrufen",
+    "jemanden überholen"
+   ],
+   "answer": 0,
+   "explain": "I get on well with my sister. = Ich verstehe mich gut mit meiner Schwester."
+  },
+  {
+   "id": "ee21",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "My sister and I share a ___.",
+   "options": [
+    "bedroom",
+    "bed room",
+    "sleeping room",
+    "sleep house"
+   ],
+   "answer": 0,
+   "explain": "bedroom = Schlafzimmer, in einem Wort."
+  }
  ]
 }

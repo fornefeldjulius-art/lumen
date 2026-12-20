@@ -5,6 +5,7 @@
    "id": "awe01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von USA?",
    "options": [
     "Washington, D. C.",
@@ -19,6 +20,7 @@
    "id": "awe02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Kanada?",
    "options": [
     "Ottawa",
@@ -33,6 +35,7 @@
    "id": "awe03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Brasilien?",
    "options": [
     "Brasília",
@@ -47,6 +50,7 @@
    "id": "awe04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Argentinien?",
    "options": [
     "Buenos Aires",
@@ -61,6 +65,7 @@
    "id": "awe05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Japan?",
    "options": [
     "Tokio",
@@ -75,6 +80,7 @@
    "id": "awe06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von China?",
    "options": [
     "Peking",
@@ -89,6 +95,7 @@
    "id": "awe07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Indien?",
    "options": [
     "Neu-Delhi",
@@ -103,6 +110,7 @@
    "id": "awe08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Australien?",
    "options": [
     "Canberra",
@@ -117,6 +125,7 @@
    "id": "awe09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Ägypten?",
    "options": [
     "Kairo",
@@ -131,6 +140,7 @@
    "id": "awe10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Kenia?",
    "options": [
     "Nairobi",
@@ -145,6 +155,7 @@
    "id": "awe11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Südafrika?",
    "options": [
     "Pretoria (Regierungssitz)",
@@ -159,6 +170,7 @@
    "id": "awe12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Mexiko?",
    "options": [
     "Mexiko-Stadt",
@@ -173,6 +185,7 @@
    "id": "awe13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt der Türkei?",
    "options": [
     "Ankara",
@@ -187,6 +200,7 @@
    "id": "awe14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Auf welchem Kontinent liegt Kenia?",
    "options": [
     "Afrika",
@@ -201,6 +215,7 @@
    "id": "awe15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Fluss fließt durch Ägypten?",
    "options": [
     "der Nil",
@@ -215,6 +230,7 @@
    "id": "awe16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der höchste Berg der Erde?",
    "options": [
     "Mount Everest",
@@ -229,6 +245,7 @@
    "id": "awe17",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Ozean liegt zwischen Europa und Amerika?",
    "options": [
     "der Atlantik",
@@ -243,6 +260,7 @@
    "id": "awe18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Fluss führt das meiste Wasser der Welt?",
    "options": [
     "der Amazonas",
@@ -257,6 +275,7 @@
    "id": "awe19",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Länder ihrem Kontinent zu.",
    "pairs": [
     [
@@ -282,6 +301,7 @@
    "id": "awe20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches ist das flächenmäßig größte Land der Erde?",
    "options": [
     "Russland",

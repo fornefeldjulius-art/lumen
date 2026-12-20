@@ -5,6 +5,7 @@
    "id": "ast01",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "X ist binomialverteilt mit n = 4 und p = 0,5. Berechne P(X = 2). (auf 3 Nachkommastellen)",
    "answer": 0.375,
    "explain": "P(X = 2) = (4 über 2) · 0,5^2 · 0,5^2 = 6 · … ≈ 0,375.",
@@ -15,6 +16,7 @@
    "id": "ast02",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "X ist binomialverteilt mit n = 5 und p = 0,5. Berechne P(X = 1). (auf 3 Nachkommastellen)",
    "answer": 0.156,
    "explain": "P(X = 1) = (5 über 1) · 0,5^1 · 0,5^4 = 5 · … ≈ 0,156.",
@@ -25,6 +27,7 @@
    "id": "ast03",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "X ist binomialverteilt mit n = 10 und p = 0,2. Berechne P(X = 3). (auf 3 Nachkommastellen)",
    "answer": 0.201,
    "explain": "P(X = 3) = (10 über 3) · 0,2^3 · 0,8^7 = 120 · … ≈ 0,201.",
@@ -35,6 +38,7 @@
    "id": "ast04",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "X ist binomialverteilt mit n = 6 und p = 0,5. Berechne P(X = 6). (auf 3 Nachkommastellen)",
    "answer": 0.016,
    "explain": "P(X = 6) = (6 über 6) · 0,5^6 · 0,5^0 = 1 · … ≈ 0,016.",
@@ -45,6 +49,7 @@
    "id": "ast05",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "X ist binomialverteilt mit n = 8 und p = 0,25. Berechne P(X = 2). (auf 3 Nachkommastellen)",
    "answer": 0.311,
    "explain": "P(X = 2) = (8 über 2) · 0,25^2 · 0,75^6 = 28 · … ≈ 0,311.",
@@ -55,30 +60,34 @@
    "id": "ast06",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "X ist binomialverteilt mit n = 100 und p = 0,3. Wie groß ist der Erwartungswert?",
-   "answer": 30.0,
+   "answer": 30,
    "explain": "E(X) = n · p = 100 · 0,3 = 30."
   },
   {
    "id": "ast07",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "X ist binomialverteilt mit n = 50 und p = 0,5. Wie groß ist der Erwartungswert?",
-   "answer": 25.0,
+   "answer": 25,
    "explain": "E(X) = n · p = 50 · 0,5 = 25."
   },
   {
    "id": "ast08",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "X ist binomialverteilt mit n = 200 und p = 0,1. Wie groß ist der Erwartungswert?",
-   "answer": 20.0,
+   "answer": 20,
    "explain": "E(X) = n · p = 200 · 0,1 = 20."
   },
   {
    "id": "ast09",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "X ist binomialverteilt mit n = 100 und p = 0,5. Wie groß ist die Standardabweichung σ?",
    "answer": 5,
    "explain": "σ = √(n · p · (1 − p)) = √25 = 5."
@@ -87,6 +96,7 @@
    "id": "ast10",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Möglichkeiten gibt es, 3 aus 10 Personen auszuwählen (ohne Reihenfolge)?",
    "answer": 120,
    "explain": "(10 über 3) = 10 · 9 · 8 : 6 = 120."
@@ -95,6 +105,7 @@
    "id": "ast11",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Vierfeldertafel: 40 % der Schüler fahren Rad, davon tragen 75 % einen Helm. Wie viel Prozent aller Schüler fahren Rad mit Helm?",
    "answer": 30,
    "explain": "P(R ∩ H) = 0,4 · 0,75 = 0,3 = 30 %.",
@@ -104,6 +115,7 @@
    "id": "ast12",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2. Berechne P(B | A).",
    "answer": 0.4,
    "explain": "P(B | A) = P(A ∩ B) : P(A) = 0,2 : 0,5 = 0,4.",
@@ -113,6 +125,7 @@
    "id": "ast13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann ist ein Zufallsexperiment ein Bernoulli-Experiment?",
    "options": [
     "wenn es genau zwei Ausgänge hat (Treffer oder Niete)",
@@ -127,6 +140,7 @@
    "id": "ast14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet stochastische Unabhängigkeit von A und B?",
    "options": [
     "P(A ∩ B) = P(A) · P(B)",
@@ -141,6 +155,7 @@
    "id": "ast15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was zeigt ein Hypothesentest?",
    "options": [
     "ob Daten mit einer Annahme (Nullhypothese) vereinbar sind",
@@ -155,6 +170,7 @@
    "id": "ast16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Fehler 1. Art?",
    "options": [
     "Die Nullhypothese wird abgelehnt, obwohl sie stimmt.",
@@ -169,6 +185,7 @@
    "id": "ast17",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie berechnet man P(X ≥ 1) am einfachsten?",
    "options": [
     "1 − P(X = 0)",
@@ -183,6 +200,7 @@
    "id": "ast18",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele mögliche Ergebnisse hat ein Wurf mit zwei Würfeln (geordnet)?",
    "options": [
     "36",
@@ -197,6 +215,7 @@
    "id": "ast19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gibt die kumulierte Wahrscheinlichkeit P(X ≤ k) an?",
    "options": [
     "die Wahrscheinlichkeit für höchstens k Treffer",
@@ -211,6 +230,7 @@
    "id": "ast20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sagt die Sigma-Regel ungefähr?",
    "options": [
     "Etwa 68 % der Werte liegen im Intervall μ ± σ.",

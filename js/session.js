@@ -1,8 +1,9 @@
 // Ablauf einer Übungsrunde (Tagesrunde oder freies Üben).
 import { content } from './content.js';
-import { renderers } from './tasks.js';
-import { recordAnswer, refreshUnlocks } from './learn.js';
-import { store } from './store.js';
+import { renderers, fmtNumber } from './tasks.js';
+import { recordAnswer, refreshUnlocks, isPaperTask, rateLast, GRADE, wantsFree, freeVersion, typoFix, isHard } from './learn.js';
+import { toast } from './ui.js';
+import { store, dayNum } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
 import { kidMode } from './learn.js';
@@ -10,33 +11,178 @@ import { readAloudButton } from './kids.js';
 
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-export function runSession({ items, round = null, riddle = null, onEnd }) {
+// ---------- Aktive Lernzeit ----------
+// Die Uhr läuft nur, solange die App sichtbar ist; pro Aufgabe zählen höchstens 3 Minuten.
+export const MAX_TASK_SECS = 180;
+const clock = { ms: 0, since: null };
+function clockStart() { clock.ms = 0; clock.since = document.hidden ? null : performance.now(); }
+function clockSecs() {
+  const run = clock.since != null ? performance.now() - clock.since : 0;
+  return Math.min(MAX_TASK_SECS, Math.round((clock.ms + run) / 1000));
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { if (clock.since != null) clock.ms += performance.now() - clock.since; clock.since = null; }
+  else if (clock.since == null) clock.since = performance.now();
+});
+
+// ---------- Für den Schreibtisch ----------
+// Papier-Aufgaben, die man unterwegs auf später legt. Sie zählen nicht als falsch.
+export function deskList() { return store.state.desk || (store.state.desk = []); }
+function addDesk(id) { const d = deskList(); if (!d.includes(id)) d.push(id); store.save(); }
+function removeDesk(id) { const d = deskList(); const i = d.indexOf(id); if (i >= 0) { d.splice(i, 1); store.save(); } }
+
+// Lösungsweg: eigene Schritte (Feld „loesungsweg“) oder die Erklärung in Schritte zerlegt.
+// Rechenketten „c² = 9 + 16 = 25“ werden Zeile für Zeile gezeigt.
+const ABBR = /\b(z\. B|d\. h|u\. a|ca|bzw|vgl|Nr|S|ggf|etc|evtl|usw|Abb)\./g;
+export function solutionSteps(task) {
+  if (Array.isArray(task.steps) && task.steps.length) return task.steps;
+  const text = String(task.explain || '').replace(ABBR, m => m.replace(/\./g, '\u0000'));
+  // Satzende: nach einer Zahl nur trennen, wenn klein weitergeht (sonst wäre „die 2. Ableitung“ betroffen)
+  const parts = [];
+  let last = 0;
+  for (const m of text.matchAll(/([.!?])\s+|\s*;\s+/g)) {
+    const before = text[m.index - 1] || '', after = text[m.index + m[0].length] || '';
+    const ok = m[0].includes(';') || !/\d/.test(before) || /[a-zäöüß′]/.test(after);
+    if (ok) { parts.push(text.slice(last, m.index + (m[1] ? 1 : 0))); last = m.index + m[0].length; }
+  }
+  parts.push(text.slice(last));
+  for (let i = 0; i < parts.length; i++) parts[i] = parts[i].replace(/\u0000/g, '.').trim();
+  const out = [];
+  for (const p of parts.filter(Boolean)) {
+    const eq = p.split(/\s=\s/);
+    if (eq.length >= 3 && !/,\s/.test(p)) { out.push(`${eq[0]} = ${eq[1]}`); for (const e of eq.slice(2)) out.push(`= ${e}`); } else out.push(p);
+  }
+  return out;
+}
+
+// ---------- Tipp statt Lösung ----------
+// Hinweis für schwere Aufgaben, ohne die Lösung zu verraten.
+function hintFor(task) {
+  const steps = solutionSteps(task);
+  const sol = String(solutionOf(task) || '').toLowerCase();
+  const safe = x => x && x.length <= 220 && (!sol || sol.length < 2 || !x.toLowerCase().includes(sol));
+  if (steps.length >= 2 && safe(steps[0])) return { text: 'Erster Schritt: ' + steps[0] };
+  if ((task.type === 'mc' || task.type === 'gap') && Array.isArray(task.options) && task.options.length >= 3) return { text: 'Zwei falsche Antworten sind jetzt ausgeblendet.', cut: true };
+  if (task.type === 'gap' && Array.isArray(task.accept) && task.accept[0]) {
+    const a = String(task.accept[0]);
+    return { text: `Die Antwort beginnt mit „${a[0]}“ und hat ${a.length} Zeichen.` };
+  }
+  if (task.type === 'number' && Number.isFinite(task.answer) && task.answer !== 0) {
+    const x = task.answer, m = Math.pow(10, Math.floor(Math.log10(Math.abs(x))));
+    const lo = Math.floor(x / m) * m, hi = lo + m;
+    return { text: `Das Ergebnis liegt zwischen ${fmtNumber(lo)} und ${fmtNumber(hi)}.` };
+  }
+  if (task.type === 'match' && task.pairs && task.pairs.length >= 3) return { text: `Ein Paar: ${task.pairs[0][0]} → ${task.pairs[0][1]}` };
+  if (task.type === 'order' && task.items && task.items.length >= 3) return { text: `Ganz vorne steht: ${task.items[0]}` };
+  return null;
+}
+// Lösung einer Aufgabe als Text (für „Lösung zeigen“ und die Auswertung im Prüfungsmodus)
+export function solutionOf(task) {
+  if (!task) return '';
+  if ((task.type === 'mc' || task.type === 'gap') && Array.isArray(task.options)) return task.options[task.answer];
+  if (task.type === 'gap' && Array.isArray(task.accept)) return task.accept[0];
+  if (task.type === 'number') return fmtNumber(task.answer) + (task.unit ? ' ' + task.unit : '');
+  if (task.type === 'match' && task.pairs) return task.pairs.map(p => p[0] + ' → ' + p[1]).join('\n');
+  if (task.type === 'order' && task.items) return task.items.map((t, k) => (k + 1) + '. ' + t).join('\n');
+  if (task.type === 'tf' && task.reasons) return (task.answer ? 'Richtig' : 'Falsch') + ', weil: ' + task.reasons[task.reason];
+  if (task.type === 'error') return 'Richtig: ' + task.fix;
+  if (task.type === 'short' && task.sample) return task.sample;
+  return '';
+}
+
+// ---------- Fehler melden ----------
+const REPORT_KINDS = ['Antwort ist falsch', 'Frage ist unklar', 'Tippfehler', 'Anderes'];
+function reportPanel(task, onClose) {
+  const box = h('div', 'report-box card stack-s');
+  box.append(h('h3', null, 'Fehler in dieser Aufgabe melden'), h('p', 'muted small', 'Die Meldung bleibt auf deinem Handy. Unter „Profil → Gemeldete Fehler“ kannst du alle Meldungen als Datei exportieren.'));
+  let kind = '';
+  const ch = h('div', 'choices');
+  for (const k of REPORT_KINDS) { const b = h('button', 'choice small-choice', k); b.onclick = () => { kind = k; ch.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); send.disabled = false; }; ch.append(b); }
+  const note = h('textarea', 'answer-input report-note'); note.maxLength = 300; note.rows = 2; note.placeholder = 'Was stimmt nicht? (optional)';
+  const row = h('div', 'row');
+  const send = h('button', 'btn primary', 'Melden'); send.disabled = true; send.style.flex = '1';
+  const no = h('button', 'btn', 'Abbrechen');
+  send.onclick = () => {
+    const st = store.state; if (!Array.isArray(st.reports)) st.reports = [];
+    const topic = content.byTopic[task.topic];
+    st.reports.push({ id: task.id, topic: topic ? topic.name : '', q: String(task.q || task.prompt || '').slice(0, 200), kind, note: note.value.trim().slice(0, 300), day: dayNum() });
+    if (st.reports.length > 200) st.reports.splice(0, st.reports.length - 200);
+    store.save(); toast('Danke! Die Meldung liegt unter „Profil → Gemeldete Fehler“.'); onClose();
+  };
+  no.onclick = onClose;
+  row.append(send, no);
+  box.append(ch, note, row);
+  return box;
+}
+
+const fmtTime = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const NO_RATE = ['digits', 'pattern', 'sequence', 'pairs', 'chain', 'memo'];
+
+// Zeit für den Prüfungsmodus: je nach Stufe und Art der Aufgabe
+export function examSecs(items) {
+  return items.reduce((a, it) => { const t = content.tasks[it.id]; if (!t) return a; return a + ({ 1: 45, 2: 75, 3: 120 }[t.lv] || 60) + (isPaperTask(t) ? 60 : 0); }, 0);
+}
+
+// ---------- Pause ----------
+// Pausierte Übungen (außer der Tagesrunde, die sich selbst merkt) liegen in state.paused.
+export function pausedSession() { return store.state.paused || null; }
+export function dropPaused() { store.state.paused = null; store.save(); }
+export function resumePaused(onEnd) {
+  const pz = pausedSession(); if (!pz) return;
+  runSession({ items: pz.items, startIdx: pz.idx, pause: { label: pz.label }, resumed: true, onEnd });
+}
+
+export function runSession({ items, round = null, riddle = null, onEnd, desk = false, rate = true, exam = null, pause = null, startIdx = 0, resumed = false }) {
   const root = document.getElementById('session');
   root.hidden = false;
   root.innerHTML = '';
+  root.className = 'session' + (exam ? ' exam' : '');
   document.body.style.overflow = 'hidden';
+  const pausable = !!(round || pause) && !exam;
   const top = h('div', 's-top');
-  const close = h('button', 's-close', '×'); close.setAttribute('aria-label', 'Schließen');
+  const close = h('button', 's-close' + (pausable ? ' s-pause' : ''), pausable ? 'Pause' : '×');
+  close.setAttribute('aria-label', pausable ? 'Pause: später genau hier weitermachen' : 'Schließen');
   const bar = h('div', 'bar'); const fill = h('i'); bar.append(fill);
   const count = h('span', 's-count');
   top.append(close, bar, count);
+  const timer = exam ? h('span', 's-timer') : null;
+  if (timer) top.append(timer);
   const body = h('div', 's-body');
   const foot = h('div', 's-foot');
-  const btn = h('button', 'btn primary wide', 'Prüfen');
+  const btn = h('button', 'btn primary wide s-main', 'Prüfen');
   foot.append(btn);
   root.append(top, body, foot);
 
-  let idx = round ? round.idx : 0;
+  let idx = round ? round.idx : startIdx;
   const results = round ? round.results : [];
   const total = items.length + (riddle ? 1 : 0);
+  const examLog = []; // Prüfungsmodus: Antworten für die Auswertung
+  let left = exam ? Math.max(60, exam.secs || examSecs(items)) : 0;
+  let tick = null;
+  if (exam) {
+    timer.textContent = fmtTime(left);
+    tick = setInterval(() => {
+      if (document.hidden) return;
+      left--; timer.textContent = fmtTime(Math.max(0, left));
+      timer.classList.toggle('low', left <= 60);
+      if (left <= 0) { clearInterval(tick); evaluate(true); }
+    }, 1000);
+  }
 
   let cleanup = null;
   let aborted = true; // Zurück-Geste oder × gilt als Abbruch (Fortschritt bleibt gespeichert)
   const ov = overlay(() => {
     if (cleanup) cleanup();
-    root.hidden = true; root.replaceChildren();
+    if (tick) clearInterval(tick);
+    root.hidden = true; root.replaceChildren(); root.className = 'session';
     document.body.style.overflow = '';
-    onEnd && onEnd({ results, aborted });
+    // Pause: Übung mit offenen Aufgaben merken, um genau dort weiterzumachen
+    if (pause) {
+      if (aborted && idx > 0 && idx < items.length) { store.state.paused = { label: pause.label, items: items.map(i => ({ id: i.id, kind: i.kind || '' })), idx, day: dayNum() }; store.save(); toast('Pausiert. Auf der Startseite geht es genau hier weiter.'); }
+      else if (resumed || !aborted) { if (resumed) { store.state.paused = null; store.save(); } }
+    }
+    if (round && aborted && idx < items.length) toast('Pausiert. „Weiter lernen“ bringt dich genau hierher zurück.');
+    onEnd && onEnd({ results, aborted, exam: examLog });
   });
   const finish = (wasAborted) => { aborted = wasAborted; ov.close(); };
   close.onclick = () => finish(true);
@@ -51,7 +197,46 @@ export function runSession({ items, round = null, riddle = null, onEnd }) {
     progress();
     if (idx < items.length) return show(content.tasks[items[idx].id], false);
     if (riddle && !riddle.done) return riddleIntro();
+    if (exam) return evaluate(false);
     finish(false);
+  }
+
+  // Prüfungsmodus: Auswertung am Ende (oder wenn die Zeit abgelaufen ist)
+  function evaluate(timeUp) {
+    if (tick) { clearInterval(tick); tick = null; }
+    if (timer) timer.hidden = true;
+    if (cleanup) { cleanup(); cleanup = null; }
+    clearRate();
+    body.innerHTML = ''; body.scrollTop = 0;
+    const box = h('div', 'stack fade-in exam-eval');
+    const right = examLog.filter(x => x.ok).length;
+    const n = items.length;
+    const pct = n ? Math.round(right / n * 100) : 0;
+    box.append(h('p', 'eyebrow', exam.title || 'Prüfungsmodus'), h('h2', null, 'Auswertung'));
+    const kv = h('div', 'kv');
+    for (const [v, l] of [[`${right} / ${n}`, 'richtig'], [pct + ' %', 'Ergebnis'], [fmtTime(Math.max(0, (exam.secs || examSecs(items)) - Math.max(0, left))), 'gebraucht']]) { const d = h('div'); d.append(h('b', null, v), h('span', null, l)); kv.append(d); }
+    box.append(kv);
+    if (timeUp) box.append(h('p', 'muted small', 'Die Zeit ist abgelaufen. Nicht beantwortete Aufgaben zählen nicht.'));
+    box.append(h('p', 'muted small', pct >= 85 ? 'Sehr stark. So kann die Prüfung kommen.' : pct >= 60 ? 'Gut. Die falschen Aufgaben unten kommen in dein Fehlerheft.' : 'Hier ist noch Luft nach oben. Die falschen Aufgaben kommen in dein Fehlerheft und bald wieder dran.'));
+    const list = h('div', 'list eval-list');
+    items.forEach((it, k) => {
+      const t = content.tasks[it.id]; if (!t) return;
+      const log = examLog.find(x => x.id === it.id);
+      const row = h('div', 'eval-item ' + (!log ? 'skip' : log.ok ? 'ok' : 'bad'));
+      row.append(h('span', 'eval-mark', !log ? '–' : log.ok ? '✓' : '✗'));
+      const txt = h('div', 'stack-s'); txt.style.gap = '4px';
+      txt.append(h('span', 'small', `${k + 1}. ${String(t.q || t.prompt || '').replace(/_{3,}/g, '…').slice(0, 160)}`));
+      if (!log || !log.ok) {
+        const sol = (log && log.solution) || solutionOf(t);
+        if (sol) { const p = h('span', 'small sol', 'Lösung: ' + sol); p.style.whiteSpace = 'pre-line'; txt.append(p); }
+        if (t.explain) txt.append(h('span', 'muted small', t.explain));
+      }
+      row.append(txt); list.append(row);
+    });
+    box.append(list);
+    body.append(box);
+    btn.textContent = 'Fertig'; btn.disabled = false; btn.style.visibility = 'visible'; btn.style.display = '';
+    btn.onclick = () => finish(false);
   }
 
   function riddleIntro() {
@@ -67,8 +252,24 @@ export function runSession({ items, round = null, riddle = null, onEnd }) {
     btn.onclick = () => show(content.tasks[riddle.id], true);
   }
 
+  // Selbstbewertung nach richtiger Antwort; ersetzt so lange den Weiter-Knopf
+  function clearRate() { foot.querySelectorAll('.rate, .typo').forEach(x => x.remove()); btn.style.display = ''; }
+  function askRating(task) {
+    const rate = h('div', 'rate');
+    rate.setAttribute('role', 'group'); rate.setAttribute('aria-label', 'Wie gut wusstest du es?');
+    for (const [label, grade, cls] of [['Sofort gewusst', GRADE.gewusst, 'btn primary'], ['Mit Mühe', GRADE.muehe, 'btn'], ['Nicht gewusst', GRADE.nicht, 'btn']]) {
+      const b = h('button', cls + ' rate-btn', label);
+      b.onclick = () => { rateLast(task.id, grade); clearRate(); next(); };
+      rate.append(b);
+    }
+    btn.style.display = 'none';
+    foot.prepend(rate);
+    setTimeout(() => rate.firstChild.focus({ preventScroll: true }), 30);
+  }
+
   function show(task, isRiddle) {
     if (cleanup) { cleanup(); cleanup = null; }
+    clearRate();
     if (!task) { idx++; if (round) { round.idx = idx; store.save(); } return next(); }
     body.innerHTML = '';
     body.scrollTop = 0;
@@ -89,12 +290,73 @@ export function runSession({ items, round = null, riddle = null, onEnd }) {
       cleanup = ac.cleanup;
       wrap.append(ac);
     }
+    // Höhere Album-Stufen: bewusst als freie Antwort (eintippen statt auswählen)
+    const free = !exam && !isRiddle && !desk && !kidMode() && wantsFree(task);
+    const shown = free ? freeVersion(task) : task;
+    if (free) wrap.append(h('div', 'free-note', 'Freie Antwort: ohne Auswahl, einfach eintippen. Zählt für „Eingebrannt“.'));
     const area = h('div');
     wrap.append(area);
     body.append(wrap);
-    const t0 = performance.now();
+    clockStart();
     let answered = false;
     let enterInput = null;
+    let hinted = false;
+    // Papier-Aufgabe: Stift-Hinweis und „Später am Schreibtisch“ (nicht beim Rätsel)
+    let later = null;
+    if (!isRiddle && isPaperTask(task)) {
+      const note = h('div', 'paper-note');
+      note.append(h('span', 'paper-ico', '✎'), h('span', null, 'Stift und Papier bereitlegen'));
+      if (!desk && !exam) {
+        later = h('button', 'paper-later', 'Später am Schreibtisch');
+        later.onclick = () => {
+          if (answered) return;
+          answered = true;
+          addDesk(task.id);
+          toast('Liegt jetzt unter „Für den Schreibtisch“. Zählt nicht als falsch.');
+          idx++; if (round) { round.idx = idx; store.save(); }
+          next();
+        };
+        note.append(later);
+      }
+      wrap.insertBefore(note, area);
+    }
+    // Werkzeuge unter der Aufgabe: Tipp (nur bei schweren Aufgaben, nicht im Prüfungsmodus) und Fehler melden
+    const tools = h('div', 'task-tools');
+    let tipBtn = null;
+    const hint = rate && !exam && !isRiddle && !kidMode() && shown === task && isHard(task) ? hintFor(task) : null; // nicht im Duell und Einstufungstest
+    if (hint) {
+      tipBtn = h('button', 'tool-btn tip-btn', '💡 Tipp');
+      tipBtn.onclick = () => {
+        if (answered) return;
+        if (!hinted) {
+          hinted = true;
+          const tb = h('div', 'tip-box'); tb.append(h('b', null, 'Tipp: '), document.createTextNode(hint.text));
+          wrap.insertBefore(tb, area);
+          if (hint.cut) {
+            const sol = String(solutionOf(task));
+            const wrong = [...area.querySelectorAll('.opt')].filter(b => b.textContent !== sol && !b.disabled);
+            wrong.sort(() => Math.random() - 0.5).slice(0, Math.min(2, wrong.length - 1)).forEach(b => { b.disabled = true; b.classList.add('dim', 'cut'); });
+          }
+          if (solutionOf(task)) tipBtn.textContent = 'Lösung zeigen'; else tipBtn.remove();
+        } else {
+          // Lösung zeigen: zählt als „Nicht gewusst“
+          [...area.children].forEach(c => { c.style.pointerEvents = 'none'; });
+          api.done(false, { solution: solutionOf(task), shown: true });
+        }
+      };
+      tools.append(tipBtn);
+    }
+    if (!isRiddle && !kidMode()) {
+      const rep = h('button', 'tool-btn report-btn', '⚑ Fehler melden');
+      rep.onclick = () => {
+        if (wrap.querySelector('.report-box')) return;
+        const panel = reportPanel(task, () => panel.remove());
+        tools.after(panel);
+        setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 40);
+      };
+      tools.append(rep);
+    }
+    if (tools.childElementCount) wrap.append(tools);
 
     btn.textContent = 'Prüfen';
     btn.disabled = true;
@@ -118,25 +380,61 @@ export function runSession({ items, round = null, riddle = null, onEnd }) {
       done(ok, info = {}) {
         if (answered) return;
         answered = true;
-        const secs = Math.round((performance.now() - t0) / 1000);
-        recordAnswer(task, ok);
+        const secs = clockSecs();
+        recordAnswer(task, ok, { free });
+        removeDesk(task.id);
+        if (later) later.remove();
+        if (tipBtn) tipBtn.remove();
         const res = { id: task.id, ok, secs, memory: !!info.memory, span: info.span || 0 };
         if (isRiddle) { riddle.done = true; riddle.ok = ok; }
         else { results.push(res); idx++; }
         if (round) { round.idx = idx; round.results = results; store.save(); }
         const fresh = refreshUnlocks();
+        // Prüfungsmodus: keine Rückmeldung, keine Hilfen, gleich weiter; Auswertung am Ende
+        if (exam) {
+          examLog.push({ id: task.id, ok, solution: info.solution || '' });
+          btn.style.visibility = 'hidden';
+          setTimeout(() => { if (!root.hidden) next(); }, 220);
+          return;
+        }
         feedback(area, task, ok, info, fresh);
         if (task.listen && content.audios[task.listen]) area.append(transcript(content.audios[task.listen]));
         btn.disabled = false;
         btn.style.visibility = 'visible';
         btn.textContent = (idx >= items.length && (!riddle || riddle.done)) ? 'Fertig' : 'Weiter';
         btn.onclick = () => next();
-        setTimeout(() => btn.focus({ preventScroll: true }), 30);
+        // Richtig: selbst bewerten (mit Tipp: automatisch „Mit Mühe“). Falsch: zählt als „Nicht gewusst“.
+        const rateable = rate && !isRiddle && !info.memory && !kidMode() && !NO_RATE.includes(task.type);
+        if (rateable && ok && hinted) {
+          rateLast(task.id, GRADE.muehe);
+          area.append(h('p', 'muted small rate-auto', 'Mit Tipp gelöst: zählt als „Mit Mühe“.'));
+          setTimeout(() => btn.focus({ preventScroll: true }), 30);
+        } else if (rateable && ok) askRating(task);
+        else {
+          if (rateable && !ok) {
+            const note = h('p', 'muted small rate-auto', info.shown ? 'Lösung angesehen: zählt als „Nicht gewusst“ und kommt bald wieder.' : 'Zählt als „Nicht gewusst“ und kommt bald wieder.');
+            area.append(note);
+            // „Ich habe mich vertippt“: zählt dann als „Mit Mühe“
+            if (!info.shown) {
+              const typo = h('button', 'btn typo', 'Ich habe mich vertippt');
+              typo.onclick = () => {
+                if (!typoFix(task.id)) return;
+                res.ok = true;
+                if (round) { round.results = results; store.save(); }
+                note.textContent = 'Vertippt: zählt als „Mit Mühe“. Die Aufgabe kommt trotzdem bald wieder.';
+                const fb = area.querySelector('.feedback'); if (fb) { fb.classList.remove('wrong'); fb.classList.add('right'); const h3 = fb.querySelector('h3'); if (h3) h3.textContent = 'Als richtig gezählt'; }
+                typo.remove();
+              };
+              foot.prepend(typo);
+            }
+          }
+          setTimeout(() => btn.focus({ preventScroll: true }), 30);
+        }
       },
     };
-    const fn = renderers[task.type];
-    if (!fn) { area.append(h('p', 'muted', 'Unbekannter Aufgabentyp: ' + task.type)); api.done(true, {}); return; }
-    fn(task, area, api);
+    const fn = renderers[shown.type];
+    if (!fn) { area.append(h('p', 'muted', 'Unbekannter Aufgabentyp: ' + shown.type)); api.done(true, {}); return; }
+    fn(shown, area, api);
     if (kidMode() && store.state.profile && store.state.profile.readAloud) area.prepend(readAloudButton(area));
   }
 
@@ -147,7 +445,16 @@ function feedback(area, task, ok, info, fresh) {
   const fb = h('div', 'feedback ' + (ok ? 'right' : 'wrong'));
   fb.append(h('h3', null, ok ? 'Richtig' : 'Nicht ganz'));
   if (!ok && info.solution) { const s = h('p', 'sol', info.solution); s.style.whiteSpace = 'pre-line'; fb.append(s); }
-  if (task.explain) fb.append(h('p', null, task.explain));
+  if (isPaperTask(task) && task.type !== 'write') {
+    // Papier: kompletter Lösungsweg zum Vergleichen mit der eigenen Rechnung
+    const steps = solutionSteps(task);
+    if (steps.length) {
+      fb.append(h('p', 'steps-title', 'Lösungsweg zum Vergleichen'));
+      const ol = h('ol', 'steps');
+      for (const s of steps) ol.append(h('li', null, s));
+      fb.append(ol);
+    }
+  } else if (task.explain) fb.append(h('p', null, task.explain));
   for (const id of fresh) {
     const p = h('p', null, 'Neuer Punkt auf deiner Karte: ' + content.byTopic[id].name);
     p.style.marginTop = '8px'; p.style.fontWeight = '600';

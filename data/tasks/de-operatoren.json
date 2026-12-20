@@ -5,6 +5,7 @@
    "id": "do01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „nennen“?",
    "options": [
     "Informationen ohne Erklärung aufzählen",
@@ -19,6 +20,7 @@
    "id": "do02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „beschreiben“?",
    "options": [
     "Sachverhalte sachlich und geordnet in eigenen Worten wiedergeben",
@@ -33,6 +35,7 @@
    "id": "do03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „zusammenfassen“?",
    "options": [
     "das Wesentliche knapp und in eigenen Worten wiedergeben",
@@ -47,6 +50,7 @@
    "id": "do04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „erklären“?",
    "options": [
     "Gründe und Zusammenhänge verständlich machen",
@@ -61,6 +65,7 @@
    "id": "do05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Unterschied zwischen „erklären“ und „erläutern“?",
    "options": [
     "Beim Erläutern kommen zusätzlich Beispiele oder Belege dazu.",
@@ -75,6 +80,7 @@
    "id": "do06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „untersuchen“ oder „analysieren“?",
    "options": [
     "einen Text unter einer Fragestellung genau betrachten und die Ergebnisse darstellen",
@@ -89,6 +95,7 @@
    "id": "do07",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „deuten“ oder „interpretieren“?",
    "options": [
     "die Bedeutung eines Textes oder einer Stelle erschließen und mit Belegen begründen",
@@ -103,6 +110,7 @@
    "id": "do08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „vergleichen“?",
    "options": [
     "Gemeinsamkeiten und Unterschiede herausarbeiten",
@@ -117,6 +125,7 @@
    "id": "do09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „Stellung nehmen“?",
    "options": [
     "eine eigene Meinung entwickeln und mit Argumenten begründen",
@@ -131,6 +140,7 @@
    "id": "do10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „beurteilen“ oder „bewerten“?",
    "options": [
     "zu einem begründeten Urteil kommen, nach klaren Maßstäben",
@@ -145,6 +155,7 @@
    "id": "do11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verlangt der Operator „überprüfen“?",
    "options": [
     "eine Aussage am Text auf ihre Richtigkeit hin untersuchen",
@@ -159,6 +170,7 @@
    "id": "do12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Operator passt? „___ drei Gründe, die im Text genannt werden.“",
    "options": [
     "Nenne",
@@ -173,6 +185,7 @@
    "id": "do13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Operator passt? „___, wie die Autorin die Stimmung im Raum sprachlich gestaltet.“",
    "options": [
     "Untersuche",
@@ -187,6 +200,7 @@
    "id": "do14",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Operator passt? „___ die Aussage, dass Schuluniformen Mobbing verhindern.“",
    "options": [
     "Beurteile",
@@ -201,6 +215,7 @@
    "id": "do15",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Operatoren zu.",
    "pairs": [
     [
@@ -226,6 +241,7 @@
    "id": "do16",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne nach Anspruch: vom einfachsten zum schwierigsten.",
    "items": [
     "nennen",
@@ -239,6 +255,7 @@
    "id": "do17",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Bei „zusammenfassen“ darfst du deine eigene Meinung einbauen.",
    "answer": false,
    "reasons": [
@@ -253,6 +270,7 @@
    "id": "do18",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Bei „erläutern“ reichen Behauptungen ohne Beispiel.",
    "answer": false,
    "reasons": [
@@ -267,6 +285,7 @@
    "id": "do19",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was erwartet „Gestalte“ in einer Aufgabe wie „Gestalte einen inneren Monolog der Hauptfigur“?",
    "options": [
     "einen eigenen, passenden Text schreiben, der zum Original passt",
@@ -281,6 +300,7 @@
    "id": "do20",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Operator passt? „___ die beiden Grafiken im Hinblick auf die Handynutzung.“",
    "options": [
     "Vergleiche",

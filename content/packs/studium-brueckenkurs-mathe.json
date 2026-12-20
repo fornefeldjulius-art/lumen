@@ -19,6 +19,7 @@
     {
      "id": "bkak-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Überschlage: 4,9 · 61 ≈ ?",
@@ -37,6 +38,7 @@
     {
      "id": "bkak-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Überschlage: 19,8 · 0,51 ≈ ?",
@@ -55,6 +57,7 @@
     {
      "id": "bkak-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Überschlage: 998 · 1,02 ≈ ?",
@@ -73,6 +76,7 @@
     {
      "id": "bkak-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Überschlage: 0,31 · 0,29 ≈ ?",
@@ -91,6 +95,7 @@
     {
      "id": "bkak-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Ergebnis sagt: Ein Mensch läuft mit 45 m/s. Was folgt?",
@@ -106,6 +111,7 @@
     {
      "id": "bkak-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viele m/s sind 72 km/h?",
@@ -116,6 +122,7 @@
     {
      "id": "bkak-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele cm³ sind 1 Liter?",
@@ -126,6 +133,7 @@
     {
      "id": "bkak-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele m² sind 1 km²?",
@@ -136,6 +144,7 @@
     {
      "id": "bkak-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Verneinung von „Alle Studierenden bestehen die Klausur“?",
@@ -151,6 +160,7 @@
     {
      "id": "bkak-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Verneinung von „Es gibt eine Primzahl, die gerade ist“?",
@@ -166,6 +176,7 @@
     {
      "id": "bkak-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Die Aussage „Wenn n durch 4 teilbar ist, dann ist n gerade“ ist wahr. Welche Aussage folgt?",
@@ -181,6 +192,7 @@
     {
      "id": "bkak-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie widerlegt man eine Allaussage wie „Alle Quadratzahlen sind gerade“?",
@@ -196,6 +208,7 @@
     {
      "id": "bkak-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wann ist „A ⇒ B“ falsch?",
@@ -211,6 +224,7 @@
     {
      "id": "bkak-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet „notwendig“ in „Gerade zu sein ist notwendig dafür, durch 4 teilbar zu sein“?",
@@ -226,6 +240,7 @@
     {
      "id": "bkak-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Rechteck ist 2 m lang und 50 cm breit. Wie groß ist die Fläche in m²?",
@@ -236,6 +251,7 @@
     {
      "id": "bkak-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Größenordnung hat die Einwohnerzahl Deutschlands?",
@@ -251,6 +267,7 @@
     {
      "id": "bkak-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Prüfling erhält bei der Fläche eines Kreises mit r = 2 cm das Ergebnis 12,6 cm. Was ist falsch?",
@@ -266,6 +283,7 @@
     {
      "id": "bkak-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Sekunden hat ein Tag?",
@@ -276,6 +294,7 @@
     {
      "id": "bkak-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Aussage ist äquivalent zu „x² = 9“?",
@@ -291,6 +310,7 @@
     {
      "id": "bkak-020",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne die Schritte beim Lösen einer Sachaufgabe.",
@@ -316,6 +336,7 @@
     {
      "id": "bkte-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne 2/3 + 5/6. (Bruch oder Dezimalzahl)",
@@ -329,6 +350,7 @@
     {
      "id": "bkte-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne 7/12 − 3/8. (Bruch oder Dezimalzahl)",
@@ -342,6 +364,7 @@
     {
      "id": "bkte-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne 4/9 · 3/4. (Bruch oder Dezimalzahl)",
@@ -355,6 +378,7 @@
     {
      "id": "bkte-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne 5/8 : 15/16. (Bruch oder Dezimalzahl)",
@@ -368,6 +392,7 @@
     {
      "id": "bkte-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne 1/6 + 1/10. (Bruch oder Dezimalzahl)",
@@ -381,6 +406,7 @@
     {
      "id": "bkte-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Multipliziere aus: (3x + 2)²",
@@ -399,6 +425,7 @@
     {
      "id": "bkte-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Multipliziere aus: (2x + 5)²",
@@ -417,6 +444,7 @@
     {
      "id": "bkte-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Multipliziere aus: (4x + 1)²",
@@ -435,6 +463,7 @@
     {
      "id": "bkte-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Faktorisiere: x² − 9",
@@ -450,6 +479,7 @@
     {
      "id": "bkte-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Faktorisiere: x² + 5x + 6",
@@ -465,6 +495,7 @@
     {
      "id": "bkte-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Kürze: (x² − 4) / (x + 2) für x ≠ −2",
@@ -480,6 +511,7 @@
     {
      "id": "bkte-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Vereinfache: 1/x + 1/y",
@@ -495,6 +527,7 @@
     {
      "id": "bkte-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Vereinfache: (a/b) : (c/d)",
@@ -510,6 +543,7 @@
     {
      "id": "bkte-014",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "(a + b)² = a² + *b²*",
@@ -519,6 +553,7 @@
     {
      "id": "bkte-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse die Klammer auf: −(3x − 2y + 1)",
@@ -534,6 +569,7 @@
     {
      "id": "bkte-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne 3 − 2 · (4 − 7)².",
@@ -543,6 +579,7 @@
     {
      "id": "bkte-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für welche x ist der Term 1/(x² − 1) nicht definiert?",
@@ -558,6 +595,7 @@
     {
      "id": "bkte-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne (2/3)⁻².",
@@ -568,6 +606,7 @@
     {
      "id": "bkte-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist der Hauptnenner von 1/6, 1/8 und 1/12?",
@@ -583,6 +622,7 @@
     {
      "id": "bkte-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Vereinfache (x² − 2x)/x für x ≠ 0.",
@@ -609,6 +649,7 @@
     {
      "id": "bkpl-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne log_2(8).",
@@ -622,6 +663,7 @@
     {
      "id": "bkpl-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne log_3(81).",
@@ -635,6 +677,7 @@
     {
      "id": "bkpl-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne log_10(1.000).",
@@ -648,6 +691,7 @@
     {
      "id": "bkpl-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne log_5(1/25).",
@@ -661,6 +705,7 @@
     {
      "id": "bkpl-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne log_2(1/8).",
@@ -674,6 +719,7 @@
     {
      "id": "bkpl-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne log_4(2).",
@@ -687,6 +733,7 @@
     {
      "id": "bkpl-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne ln(e^2).",
@@ -699,6 +746,7 @@
     {
      "id": "bkpl-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne ln(e^5).",
@@ -711,6 +759,7 @@
     {
      "id": "bkpl-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne ln(e^−1).",
@@ -723,6 +772,7 @@
     {
      "id": "bkpl-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne 27^(1/3).",
@@ -736,6 +786,7 @@
     {
      "id": "bkpl-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne 16^(3/4).",
@@ -749,6 +800,7 @@
     {
      "id": "bkpl-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne 8^(−2/3).",
@@ -762,6 +814,7 @@
     {
      "id": "bkpl-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne 9^(3/2).",
@@ -775,6 +828,7 @@
     {
      "id": "bkpl-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Regel ist richtig?",
@@ -790,6 +844,7 @@
     {
      "id": "bkpl-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Vereinfache √(x⁶) für x ≥ 0.",
@@ -805,6 +860,7 @@
     {
      "id": "bkpl-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Vereinfache a^(1/2) · a^(1/3).",
@@ -820,6 +876,7 @@
     {
      "id": "bkpl-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist log(1) in jeder Basis b > 0, b ≠ 1?",
@@ -835,6 +892,7 @@
     {
      "id": "bkpl-018",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "√(9 + 16) = √9 + √16 = *7*",
@@ -844,6 +902,7 @@
     {
      "id": "bkpl-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Schreibe 2 · log(x) − log(y) als einen Logarithmus.",
@@ -859,6 +918,7 @@
     {
      "id": "bkpl-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches x gilt 2ˣ = 32?",
@@ -879,6 +939,7 @@
     {
      "id": "bkpz-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 15 % von 240?",
@@ -892,6 +953,7 @@
     {
      "id": "bkpz-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 7,5 % von 80?",
@@ -905,6 +967,7 @@
     {
      "id": "bkpz-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 120 % von 35?",
@@ -918,6 +981,7 @@
     {
      "id": "bkpz-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 0,5 % von 2.000?",
@@ -931,6 +995,7 @@
     {
      "id": "bkpz-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Wert ändert sich von 80 auf 100. Um wie viel Prozent?",
@@ -945,6 +1010,7 @@
     {
      "id": "bkpz-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Wert ändert sich von 250 auf 200. Um wie viel Prozent?",
@@ -959,6 +1025,7 @@
     {
      "id": "bkpz-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Wert ändert sich von 40 auf 46. Um wie viel Prozent?",
@@ -973,6 +1040,7 @@
     {
      "id": "bkpz-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Preis steigt um 20 % und sinkt dann um 20 %. Um wie viel Prozent ist er insgesamt gesunken?",
@@ -983,6 +1051,7 @@
     {
      "id": "bkpz-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Anteil steigt von 10 % auf 12 %. Um wie viele Prozentpunkte?",
@@ -993,6 +1062,7 @@
     {
      "id": "bkpz-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Anteil steigt von 10 % auf 12 %. Um wie viel Prozent?",
@@ -1003,6 +1073,7 @@
     {
      "id": "bkpz-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "1000 € werden 10 Jahre mit 3 % Zinseszins angelegt. Wie hoch ist das Kapital (auf ganze Euro)?",
@@ -1014,6 +1085,7 @@
     {
      "id": "bkpz-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Nach 19 % Mehrwertsteuer kostet ein Gerät 119 €. Wie hoch ist der Nettopreis?",
@@ -1024,6 +1096,7 @@
     {
      "id": "bkpz-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Kapital verdoppelt sich ungefähr nach wie vielen Jahren bei 7 % Zins? (Faustregel 72 : p, auf ganze Jahre)",
@@ -1034,6 +1107,7 @@
     {
      "id": "bkpz-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welcher Faktor beschreibt eine Abnahme um 15 %?",
@@ -1049,6 +1123,7 @@
     {
      "id": "bkpz-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Preis wird um 25 % gesenkt. Um wie viel Prozent muss er steigen, um wieder den alten Wert zu erreichen?",
@@ -1064,6 +1139,7 @@
     {
      "id": "bkpz-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viel Prozent sind 3 von 8?",
@@ -1075,6 +1151,7 @@
     {
      "id": "bkpz-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bei einem jährlichen Zinssatz von 2 % werden die Zinsen monatlich gutgeschrieben. Wie hoch ist der effektive Jahreszins (auf zwei Nachkommastellen in %)?",
@@ -1086,6 +1163,7 @@
     {
      "id": "bkpz-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel Prozent sind 0,35?",
@@ -1096,6 +1174,7 @@
     {
      "id": "bkpz-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Preis von 60 € wird um 15 % erhöht. Neuer Preis?",
@@ -1106,6 +1185,7 @@
     {
      "id": "bkpz-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Nach einem Rabatt von 20 % kostet ein Artikel 48 €. Ursprünglicher Preis?",
@@ -1128,6 +1208,7 @@
     {
      "id": "bkgl-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse x² − 5x + 6 = 0. Gib die größere Lösung an.",
@@ -1141,6 +1222,7 @@
     {
      "id": "bkgl-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 2x² − 3x − 2 = 0. Gib die größere Lösung an.",
@@ -1154,6 +1236,7 @@
     {
      "id": "bkgl-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse x² + 2x − 15 = 0. Gib die größere Lösung an.",
@@ -1167,6 +1250,7 @@
     {
      "id": "bkgl-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 3x² − 12x + 9 = 0. Gib die größere Lösung an.",
@@ -1180,6 +1264,7 @@
     {
      "id": "bkgl-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse x² − x − 12 = 0. Gib die größere Lösung an.",
@@ -1193,6 +1278,7 @@
     {
      "id": "bkgl-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 3(x − 2) = 2x + 5.",
@@ -1202,6 +1288,7 @@
     {
      "id": "bkgl-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse √(x + 7) = x − 5.",
@@ -1211,6 +1298,7 @@
     {
      "id": "bkgl-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse 2/(x − 1) = 1/(x + 2). (x ≠ 1, x ≠ −2)",
@@ -1220,6 +1308,7 @@
     {
      "id": "bkgl-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Löse 3ˣ = 20 (auf zwei Nachkommastellen).",
@@ -1230,6 +1319,7 @@
     {
      "id": "bkgl-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse e^(2x) = 1.",
@@ -1239,6 +1329,7 @@
     {
      "id": "bkgl-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse |x − 3| = 5. Gib die negative Lösung an.",
@@ -1248,6 +1339,7 @@
     {
      "id": "bkgl-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse x⁴ − 5x² + 4 = 0. Gib die größte Lösung an.",
@@ -1257,6 +1349,7 @@
     {
      "id": "bkgl-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Warum muss man bei Wurzelgleichungen eine Probe machen?",
@@ -1272,6 +1365,7 @@
     {
      "id": "bkgl-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele reelle Lösungen hat x² + 4 = 0?",
@@ -1287,6 +1381,7 @@
     {
      "id": "bkgl-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse ln(x) = 0.",
@@ -1296,6 +1391,7 @@
     {
      "id": "bkgl-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welche Umformung ist KEINE Äquivalenzumformung?",
@@ -1311,6 +1407,7 @@
     {
      "id": "bkgl-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "x² = 25, also x = *5*.",
@@ -1320,6 +1417,7 @@
     {
      "id": "bkgl-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 5 − 2x = 3x − 10.",
@@ -1329,6 +1427,7 @@
     {
      "id": "bkgl-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 2ˣ⁺¹ = 16.",
@@ -1338,6 +1437,7 @@
     {
      "id": "bkgl-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse log₂(x) = 5.",
@@ -1358,6 +1458,7 @@
     {
      "id": "bkug-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Löse 3x − 4 < 8.",
@@ -1373,6 +1474,7 @@
     {
      "id": "bkug-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse −2x ≤ 6.",
@@ -1388,6 +1490,7 @@
     {
      "id": "bkug-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse |x| < 3.",
@@ -1403,6 +1506,7 @@
     {
      "id": "bkug-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse |x − 2| ≥ 1.",
@@ -1418,6 +1522,7 @@
     {
      "id": "bkug-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse x² < 9.",
@@ -1433,6 +1538,7 @@
     {
      "id": "bkug-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse x² − 5x + 6 > 0.",
@@ -1448,6 +1554,7 @@
     {
      "id": "bkug-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse (x − 1)/(x + 2) ≥ 0.",
@@ -1463,6 +1570,7 @@
     {
      "id": "bkug-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne |−7| + |3 − 5|.",
@@ -1472,6 +1580,7 @@
     {
      "id": "bkug-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet |a − b| geometrisch?",
@@ -1487,6 +1596,7 @@
     {
      "id": "bkug-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welches Intervall beschreibt 2 ≤ x < 5?",
@@ -1502,6 +1612,7 @@
     {
      "id": "bkug-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 5 − x > 2x + 2.",
@@ -1517,6 +1628,7 @@
     {
      "id": "bkug-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für welche x gilt |2x + 1| = 2x + 1?",
@@ -1532,6 +1644,7 @@
     {
      "id": "bkug-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Aus a < b folgt a² < b² für alle reellen Zahlen.",
@@ -1547,6 +1660,7 @@
     {
      "id": "bkug-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Zahlen erfüllen x² ≥ 0?",
@@ -1562,6 +1676,7 @@
     {
      "id": "bkug-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Löse 1/x > 2 (x ≠ 0).",
@@ -1577,6 +1692,7 @@
     {
      "id": "bkug-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse |x + 4| ≤ 0.",
@@ -1592,6 +1708,7 @@
     {
      "id": "bkug-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was ist |−3,5|?",
@@ -1607,6 +1724,7 @@
     {
      "id": "bkug-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele ganze Zahlen erfüllen |x| ≤ 2?",
@@ -1616,6 +1734,7 @@
     {
      "id": "bkug-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für welche x gilt √(x − 3) als reelle Zahl?",
@@ -1631,6 +1750,7 @@
     {
      "id": "bkug-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse 2 ≤ 3x + 2 ≤ 8.",
@@ -1657,6 +1777,7 @@
     {
      "id": "bkge-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Katheten 5 und 12: Wie lang ist die Hypotenuse?",
@@ -1669,6 +1790,7 @@
     {
      "id": "bkge-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Katheten 8 und 15: Wie lang ist die Hypotenuse?",
@@ -1681,6 +1803,7 @@
     {
      "id": "bkge-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Katheten 9 und 40: Wie lang ist die Hypotenuse?",
@@ -1693,6 +1816,7 @@
     {
      "id": "bkge-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Katheten 12 und 35: Wie lang ist die Hypotenuse?",
@@ -1705,6 +1829,7 @@
     {
      "id": "bkge-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Flächeninhalt eines Kreises mit r = 3?",
@@ -1720,6 +1845,7 @@
     {
      "id": "bkge-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Flächeninhalt eines Kreises mit r = 5?",
@@ -1735,6 +1861,7 @@
     {
      "id": "bkge-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Volumen einer Kugel mit r = 3?",
@@ -1750,6 +1877,7 @@
     {
      "id": "bkge-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Volumen einer Kugel mit r = 6?",
@@ -1765,6 +1893,7 @@
     {
      "id": "bkge-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Zylinder hat r = 2 und h = 5. Wie groß ist das Volumen in Vielfachen von π?",
@@ -1774,6 +1903,7 @@
     {
      "id": "bkge-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Strahlensatz: SA = 4, SB = 10, AC = 6 (AC ∥ BD). Wie lang ist BD?",
@@ -1783,6 +1913,7 @@
     {
      "id": "bkge-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Winkelsumme im Dreieck (in Grad)?",
@@ -1793,6 +1924,7 @@
     {
      "id": "bkge-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Winkelsumme im Sechseck (in Grad)?",
@@ -1803,6 +1935,7 @@
     {
      "id": "bkge-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Quadrat hat die Diagonale 10. Wie groß ist seine Fläche?",
@@ -1812,6 +1945,7 @@
     {
      "id": "bkge-014",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein gleichseitiges Dreieck hat die Seite 2. Wie hoch ist es (auf drei Nachkommastellen)?",
@@ -1822,6 +1956,7 @@
     {
      "id": "bkge-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie ändert sich die Fläche, wenn alle Längen verdreifacht werden?",
@@ -1837,6 +1972,7 @@
     {
      "id": "bkge-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was gilt im Thaleskreis?",
@@ -1852,6 +1988,7 @@
     {
      "id": "bkge-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Rechteck hat Umfang 20 und eine Seite 6. Wie groß ist der Flächeninhalt?",
@@ -1861,6 +1998,7 @@
     {
      "id": "bkge-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was ist der Kosinussatz?",
@@ -1876,6 +2014,7 @@
     {
      "id": "bkge-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Würfel hat das Volumen 27. Wie lang ist die Kante?",
@@ -1885,6 +2024,7 @@
     {
      "id": "bkge-020",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist die Raumdiagonale eines Würfels mit Kante 1 (auf drei Nachkommastellen)?",
@@ -1906,6 +2046,7 @@
     {
      "id": "bktr-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 180° im Bogenmaß?",
@@ -1924,6 +2065,7 @@
     {
      "id": "bktr-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 90° im Bogenmaß?",
@@ -1942,6 +2084,7 @@
     {
      "id": "bktr-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 60° im Bogenmaß?",
@@ -1960,6 +2103,7 @@
     {
      "id": "bktr-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 45° im Bogenmaß?",
@@ -1978,6 +2122,7 @@
     {
      "id": "bktr-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 30° im Bogenmaß?",
@@ -1996,6 +2141,7 @@
     {
      "id": "bktr-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viel sind 360° im Bogenmaß?",
@@ -2014,6 +2160,7 @@
     {
      "id": "bktr-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist sin(0)?",
@@ -2032,6 +2179,7 @@
     {
      "id": "bktr-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist sin(π/6)?",
@@ -2050,6 +2198,7 @@
     {
      "id": "bktr-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist sin(π/4)?",
@@ -2068,6 +2217,7 @@
     {
      "id": "bktr-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist sin(π/3)?",
@@ -2086,6 +2236,7 @@
     {
      "id": "bktr-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist sin(π/2)?",
@@ -2104,6 +2255,7 @@
     {
      "id": "bktr-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Beziehung gilt für alle x?",
@@ -2119,6 +2271,7 @@
     {
      "id": "bktr-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat sin(x)?",
@@ -2134,6 +2287,7 @@
     {
      "id": "bktr-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was ist tan(x)?",
@@ -2149,6 +2303,7 @@
     {
      "id": "bktr-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für wie viele x im Intervall [0; 2π) gilt sin(x) = 1/2?",
@@ -2158,6 +2313,7 @@
     {
      "id": "bktr-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist cos(π)?",
@@ -2173,6 +2329,7 @@
     {
      "id": "bktr-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein rechtwinkliges Dreieck hat die Hypotenuse 10 und α = 30°. Wie lang ist die Gegenkathete?",
@@ -2182,6 +2339,7 @@
     {
      "id": "bktr-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist der Einheitskreis?",
@@ -2197,6 +2355,7 @@
     {
      "id": "bktr-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie lang ist ein Kreisbogen mit Radius 3 und Mittelpunktswinkel π/2 (in Vielfachen von π, Dezimalzahl)?",
@@ -2207,6 +2366,7 @@
     {
      "id": "bktr-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat cos(x)?",
@@ -2233,6 +2393,7 @@
     {
      "id": "bkfu-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist der maximale Definitionsbereich von f(x) = √(x − 2)?",
@@ -2248,6 +2409,7 @@
     {
      "id": "bkfu-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist der maximale Definitionsbereich von f(x) = ln(x + 1)?",
@@ -2263,6 +2425,7 @@
     {
      "id": "bkfu-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist der Wertebereich von f(x) = eˣ?",
@@ -2278,6 +2441,7 @@
     {
      "id": "bkfu-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie lautet die Umkehrfunktion von f(x) = 2x + 3?",
@@ -2293,6 +2457,7 @@
     {
      "id": "bkfu-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie lautet die Umkehrfunktion von f(x) = eˣ?",
@@ -2308,6 +2473,7 @@
     {
      "id": "bkfu-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² und g(x) = x + 1. Was ist f(g(x))?",
@@ -2323,6 +2489,7 @@
     {
      "id": "bkfu-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² und g(x) = x + 1. Was ist g(f(x))?",
@@ -2338,6 +2505,7 @@
     {
      "id": "bkfu-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x² − 3x + 1. Berechne f(2).",
@@ -2347,6 +2515,7 @@
     {
      "id": "bkfu-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 1. Berechne f(−1).",
@@ -2356,6 +2525,7 @@
     {
      "id": "bkfu-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x + 4. Berechne f(3).",
@@ -2365,6 +2535,7 @@
     {
      "id": "bkfu-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion ist streng monoton fallend?",
@@ -2380,6 +2551,7 @@
     {
      "id": "bkfu-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion ist gerade (achsensymmetrisch)?",
@@ -2395,6 +2567,7 @@
     {
      "id": "bkfu-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was ist lim (x → ∞) 1/x?",
@@ -2410,6 +2583,7 @@
     {
      "id": "bkfu-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was ist lim (x → ∞) (3x² + 1)/(x² − 2)?",
@@ -2425,6 +2599,7 @@
     {
      "id": "bkfu-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie verschiebt sich der Graph von f(x) = (x − 2)² gegenüber y = x²?",
@@ -2440,6 +2615,7 @@
     {
      "id": "bkfu-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion hat bei x = 0 eine Polstelle?",
@@ -2455,6 +2631,7 @@
     {
      "id": "bkfu-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wo schneidet f(x) = 2x − 6 die x-Achse?",
@@ -2464,6 +2641,7 @@
     {
      "id": "bkfu-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist eine Funktion?",
@@ -2479,6 +2657,7 @@
     {
      "id": "bkfu-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Nullstellen hat f(x) = x(x − 4)?",
@@ -2494,6 +2673,7 @@
     {
      "id": "bkfu-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion ist umkehrbar auf ganz ℝ?",
@@ -2520,6 +2700,7 @@
     {
      "id": "bkab-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 3x³ − 2x + 1. Berechne f′(1).",
@@ -2532,6 +2713,7 @@
     {
      "id": "bkab-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 4x². Berechne f′(2).",
@@ -2544,6 +2726,7 @@
     {
      "id": "bkab-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 5x². Berechne f′(−1).",
@@ -2556,6 +2739,7 @@
     {
      "id": "bkab-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x² − x + 3. Berechne f′(0).",
@@ -2568,6 +2752,7 @@
     {
      "id": "bkab-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = x · ln(x)?",
@@ -2583,6 +2768,7 @@
     {
      "id": "bkab-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = sin(3x)?",
@@ -2598,6 +2784,7 @@
     {
      "id": "bkab-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = (x + 1)/(x − 1)?",
@@ -2613,6 +2800,7 @@
     {
      "id": "bkab-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = e^(x²)?",
@@ -2628,6 +2816,7 @@
     {
      "id": "bkab-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = √x?",
@@ -2643,6 +2832,7 @@
     {
      "id": "bkab-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Steigung der Tangente an f(x) = x³ bei x = 2?",
@@ -2652,6 +2842,7 @@
     {
      "id": "bkab-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wo hat f(x) = x² − 6x + 5 ein Minimum (x-Wert)?",
@@ -2661,6 +2852,7 @@
     {
      "id": "bkab-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x. Welchen y-Wert hat der lokale Hochpunkt?",
@@ -2670,6 +2862,7 @@
     {
      "id": "bkab-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet f′(x₀) = 0 und f″(x₀) > 0?",
@@ -2685,6 +2878,7 @@
     {
      "id": "bkab-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie lautet die Tangentengleichung an f in x₀?",
@@ -2700,6 +2894,7 @@
     {
      "id": "bkab-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was beschreibt die Ableitung anschaulich?",
@@ -2715,6 +2910,7 @@
     {
      "id": "bkab-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 4x². Berechne f″(x).",
@@ -2724,6 +2920,7 @@
     {
      "id": "bkab-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = ln(x² + 1)?",
@@ -2739,6 +2936,7 @@
     {
      "id": "bkab-018",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Ableitung von f(x) = 1/x ist f′(x) = *1/x²*.",
@@ -2748,6 +2946,7 @@
     {
      "id": "bkab-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ableitung von f(x) = cos(x)?",
@@ -2763,6 +2962,7 @@
     {
      "id": "bkab-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = eˣ + x². Berechne f′(0).",
@@ -2783,6 +2983,7 @@
     {
      "id": "bkin-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 2 über 3x dx.",
@@ -2796,6 +2997,7 @@
     {
      "id": "bkin-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 1 bis 4 über x² dx.",
@@ -2809,6 +3011,7 @@
     {
      "id": "bkin-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 1 über 6x² − 2x + 1 dx.",
@@ -2822,6 +3025,7 @@
     {
      "id": "bkin-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von -2 bis 2 über 4x³ dx.",
@@ -2835,6 +3039,7 @@
     {
      "id": "bkin-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 2 bis 6 über x + 1 dx.",
@@ -2848,6 +3053,7 @@
     {
      "id": "bkin-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Stammfunktion von f(x) = x³?",
@@ -2863,6 +3069,7 @@
     {
      "id": "bkin-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Stammfunktion von f(x) = 1/x (x > 0)?",
@@ -2878,6 +3085,7 @@
     {
      "id": "bkin-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Stammfunktion von f(x) = e^(3x)?",
@@ -2893,6 +3101,7 @@
     {
      "id": "bkin-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Stammfunktion von f(x) = cos(2x)?",
@@ -2908,6 +3117,7 @@
     {
      "id": "bkin-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis π über sin(x) dx.",
@@ -2917,6 +3127,7 @@
     {
      "id": "bkin-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 1 bis e über (1/x) dx.",
@@ -2926,6 +3137,7 @@
     {
      "id": "bkin-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Fläche zwischen f(x) = x und g(x) = x² auf [0; 1] (als Dezimalzahl, drei Nachkommastellen).",
@@ -2936,6 +3148,7 @@
     {
      "id": "bkin-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was gilt für das Integral von −a bis a über eine ungerade Funktion?",
@@ -2951,6 +3164,7 @@
     {
      "id": "bkin-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was besagt der Hauptsatz der Differenzial- und Integralrechnung?",
@@ -2966,6 +3180,7 @@
     {
      "id": "bkin-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 1 über 2x · e^(x²) dx (auf drei Nachkommastellen).",
@@ -2976,6 +3191,7 @@
     {
      "id": "bkin-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Fläche hat das Integral von 0 bis 2 über (−3) dx?",
@@ -2991,6 +3207,7 @@
     {
      "id": "bkin-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Integrale sind linear: ∫(af + bg) = a∫f + b∫g.",
@@ -3006,6 +3223,7 @@
     {
      "id": "bkin-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welche Methode passt zu ∫ x · eˣ dx?",
@@ -3021,6 +3239,7 @@
     {
      "id": "bkin-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Mittelwert von f(x) = x² auf [0; 3]?",
@@ -3030,6 +3249,7 @@
     {
      "id": "bkin-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Stammfunktion von f(x) = 5?",
@@ -3041,6 +3261,44 @@
      ],
      "loesung": "5x + C",
      "erklaerung": "Konstante mal x."
+    },
+    {
+     "id": "bkin-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist das Integral von 0 bis 1 über 2x dx?",
+     "optionen": [
+      "1",
+      "2",
+      "0,5",
+      "4"
+     ],
+     "loesung": "1",
+     "erklaerung": "F(x) = x²: 1 − 0 = 1.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "bkin-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was gibt ein bestimmtes Integral anschaulich an?",
+     "optionen": [
+      "die orientierte Fläche zwischen Graph und x-Achse",
+      "die Steigung des Graphen",
+      "die Nullstellen",
+      "den höchsten Funktionswert"
+     ],
+     "loesung": "die orientierte Fläche zwischen Graph und x-Achse",
+     "erklaerung": "Flächen unter der x-Achse zählen negativ.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ],
    "leitidee": "Analysis"
@@ -3056,6 +3314,7 @@
     {
      "id": "bklg-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System x + y + z = 6; 2x − y + z = 2; x + 2y − z = 7. Wie groß ist x?",
@@ -3068,6 +3327,7 @@
     {
      "id": "bklg-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System x + y + z = 6; 2x − y + z = 2; x + 2y − z = 7. Wie groß ist y?",
@@ -3080,6 +3340,7 @@
     {
      "id": "bklg-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System x + y + z = 6; 2x − y + z = 2; x + 2y − z = 7. Wie groß ist z?",
@@ -3092,6 +3353,7 @@
     {
      "id": "bklg-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System x + 2y = −1; 1y + 3z = 5; 2x + z = 4. Wie groß ist x?",
@@ -3104,6 +3366,7 @@
     {
      "id": "bklg-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System x + 2y = −1; 1y + 3z = 5; 2x + z = 4. Wie groß ist y?",
@@ -3116,6 +3379,7 @@
     {
      "id": "bklg-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System x + 2y = −1; 1y + 3z = 5; 2x + z = 4. Wie groß ist z?",
@@ -3128,6 +3392,7 @@
     {
      "id": "bklg-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System 3x + y − z = 1; x − 2y + z = −3; 2x + 3y + 2z = 8. Wie groß ist x?",
@@ -3140,6 +3405,7 @@
     {
      "id": "bklg-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System 3x + y − z = 1; x − 2y + z = −3; 2x + 3y + 2z = 8. Wie groß ist y?",
@@ -3152,6 +3418,7 @@
     {
      "id": "bklg-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Löse das System 3x + y − z = 1; x − 2y + z = −3; 2x + 3y + 2z = 8. Wie groß ist z?",
@@ -3164,6 +3431,7 @@
     {
      "id": "bklg-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Löse 2x + y = 7 und x − y = 2. Wie groß ist x?",
@@ -3174,6 +3442,7 @@
     {
      "id": "bklg-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Löse 3x + 2y = 12 und x + 4y = 14. Wie groß ist x?",
@@ -3184,6 +3453,7 @@
     {
      "id": "bklg-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Lösungen hat ein LGS, dessen Stufenform die Zeile 0 = 3 enthält?",
@@ -3199,6 +3469,7 @@
     {
      "id": "bklg-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein LGS mit 3 Variablen hat nach dem Gauß-Verfahren nur 2 unabhängige Gleichungen und keinen Widerspruch. Was folgt?",
@@ -3214,6 +3485,7 @@
     {
      "id": "bklg-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für welches a hat x + y = 1, 2x + 2y = a unendlich viele Lösungen?",
@@ -3229,6 +3501,7 @@
     {
      "id": "bklg-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Umformung ist im Gauß-Verfahren erlaubt?",
@@ -3244,6 +3517,7 @@
     {
      "id": "bklg-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was gilt für ein homogenes LGS (alle rechten Seiten 0)?",
@@ -3259,6 +3533,7 @@
     {
      "id": "bklg-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "x + y = 10, x − y = 2. Wie groß ist y?",
@@ -3268,6 +3543,7 @@
     {
      "id": "bklg-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Matrix-Schreibweise eines LGS?",
@@ -3283,6 +3559,7 @@
     {
      "id": "bklg-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wann hat ein quadratisches LGS genau eine Lösung?",
@@ -3298,6 +3575,7 @@
     {
      "id": "bklg-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "2x + y = 7 und x − y = 2. Wie groß ist x?",
@@ -3319,6 +3597,7 @@
     {
      "id": "bkve-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Skalarprodukt von (1 | 2 | 2) und (2 | −1 | 0)?",
@@ -3328,6 +3607,7 @@
     {
      "id": "bkve-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Skalarprodukt von (3 | 0 | 4) und (1 | 1 | 1)?",
@@ -3337,6 +3617,7 @@
     {
      "id": "bkve-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Skalarprodukt von (2 | 3 | −1) und (4 | −2 | 2)?",
@@ -3346,6 +3627,7 @@
     {
      "id": "bkve-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Länge von (1 | 2 | 2)?",
@@ -3355,6 +3637,7 @@
     {
      "id": "bkve-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Länge von (3 | 0 | 4)?",
@@ -3364,6 +3647,7 @@
     {
      "id": "bkve-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Länge von (2 | 6 | 9)?",
@@ -3373,6 +3657,7 @@
     {
      "id": "bkve-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Kreuzprodukt (1 | 0 | 0) × (0 | 1 | 0)?",
@@ -3388,6 +3673,7 @@
     {
      "id": "bkve-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Kreuzprodukt (1 | 2 | 3) × (4 | 5 | 6)?",
@@ -3403,6 +3689,7 @@
     {
      "id": "bkve-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wann sind zwei Vektoren orthogonal?",
@@ -3418,6 +3705,7 @@
     {
      "id": "bkve-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Für welches t ist (t | 1 | 2) orthogonal zu (3 | −3 | 0)?",
@@ -3427,6 +3715,7 @@
     {
      "id": "bkve-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Parameterform einer Geraden durch A(1 | 0 | 2) und B(3 | 1 | 2)?",
@@ -3442,6 +3731,7 @@
     {
      "id": "bkve-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welcher Vektor ist ein Normalenvektor der Ebene 2x − y + 3z = 7?",
@@ -3457,6 +3747,7 @@
     {
      "id": "bkve-013",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Abstand des Ursprungs von der Ebene x + 2y + 2z = 6?",
@@ -3466,6 +3757,7 @@
     {
      "id": "bkve-014",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Abstand der Punkte (1 | 1 | 1) und (4 | 5 | 1)?",
@@ -3475,6 +3767,7 @@
     {
      "id": "bkve-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Winkel zwischen (1 | 0 | 0) und (1 | 1 | 0) in Grad?",
@@ -3485,6 +3778,7 @@
     {
      "id": "bkve-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet lineare Unabhängigkeit dreier Vektoren im ℝ³?",
@@ -3500,6 +3794,7 @@
     {
      "id": "bkve-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Mittelpunkt von A(2 | 4 | 6) und B(0 | 0 | 2): Wie groß ist die z-Koordinate?",
@@ -3509,6 +3804,7 @@
     {
      "id": "bkve-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie berechnet man den Flächeninhalt des von a und b aufgespannten Parallelogramms?",
@@ -3524,6 +3820,7 @@
     {
      "id": "bkve-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Das Skalarprodukt zweier Vektoren ist wieder ein Vektor.",
@@ -3539,6 +3836,7 @@
     {
      "id": "bkve-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Komponenten hat ein Vektor im ℝ³?",
@@ -3559,6 +3857,7 @@
     {
      "id": "bkst-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Möglichkeiten gibt es, 2 aus 6 auszuwählen (ohne Reihenfolge)?",
@@ -3568,6 +3867,7 @@
     {
      "id": "bkst-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Anordnungen hat das Wort ABCDE?",
@@ -3577,6 +3877,7 @@
     {
      "id": "bkst-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele 4-stellige PINs aus den Ziffern 0–9 gibt es?",
@@ -3586,6 +3887,7 @@
     {
      "id": "bkst-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "P(Augensumme 7) bei zwei Würfeln? (Bruch oder Dezimalzahl)",
@@ -3596,6 +3898,7 @@
     {
      "id": "bkst-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "P(mindestens eine 6 bei drei Würfen)? (auf drei Nachkommastellen)",
@@ -3606,6 +3909,7 @@
     {
      "id": "bkst-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "P(A) = 0,4, P(B) = 0,5, A und B unabhängig. Wie groß ist P(A ∩ B)?",
@@ -3616,6 +3920,7 @@
     {
      "id": "bkst-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,1. Wie groß ist P(A ∪ B)?",
@@ -3626,6 +3931,7 @@
     {
      "id": "bkst-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "P(A ∩ B) = 0,12, P(B) = 0,3. Wie groß ist P(A | B)?",
@@ -3636,6 +3942,7 @@
     {
      "id": "bkst-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "X nimmt 1, 2, 3 mit P 0,2; 0,5; 0,3 an. E(X)?",
@@ -3646,6 +3953,7 @@
     {
      "id": "bkst-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "X ~ B(20; 0,25). E(X)?",
@@ -3655,6 +3963,7 @@
     {
      "id": "bkst-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "X ~ B(100; 0,5). Standardabweichung?",
@@ -3664,6 +3973,7 @@
     {
      "id": "bkst-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Arithmetisches Mittel von 2, 4, 4, 4, 5, 5, 7, 9?",
@@ -3674,6 +3984,7 @@
     {
      "id": "bkst-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Median von 2, 4, 4, 4, 5, 5, 7, 9?",
@@ -3684,6 +3995,7 @@
     {
      "id": "bkst-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Arithmetisches Mittel von 1, 3, 3, 8, 10?",
@@ -3694,6 +4006,7 @@
     {
      "id": "bkst-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Median von 1, 3, 3, 8, 10?",
@@ -3704,6 +4017,7 @@
     {
      "id": "bkst-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Standardabweichung (Population) von 2, 4, 4, 4, 5, 5, 7, 9?",
@@ -3713,6 +4027,7 @@
     {
      "id": "bkst-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was misst der Korrelationskoeffizient r?",
@@ -3728,6 +4043,7 @@
     {
      "id": "bkst-018",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine hohe Korrelation beweist, dass ein Merkmal das andere verursacht.",
@@ -3743,6 +4059,7 @@
     {
      "id": "bkst-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welcher Lageparameter ist robust gegen Ausreißer?",
@@ -3758,6 +4075,7 @@
     {
      "id": "bkst-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "P(Kopf) beim fairen Münzwurf?",

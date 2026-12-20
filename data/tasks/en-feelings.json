@@ -1,26 +1,313 @@
 {
  "topic": "en-feelings",
  "tasks": [
-  {"id": "ef01", "lv": 1, "type": "mc", "q": "„stolz“ heißt …", "options": ["proud", "pride", "brave", "loud"], "answer": 0, "explain": "proud ist das Adjektiv. pride ist das Nomen (der Stolz)."},
-  {"id": "ef02", "lv": 1, "type": "mc", "q": "„nervous“ heißt …", "options": ["nervös / aufgeregt", "nervig", "wütend", "müde"], "answer": 0, "explain": "nervig heißt annoying."},
-  {"id": "ef03", "lv": 1, "type": "gap", "q": "enttäuscht → ___", "accept": ["disappointed"], "explain": "I was disappointed with the result. Nomen: disappointment."},
-  {"id": "ef04", "lv": 2, "type": "gap", "q": "neidisch / eifersüchtig → ___", "accept": ["jealous", "envious"], "explain": "jealous passt für beides. envious heißt nur neidisch."},
-  {"id": "ef05", "lv": 1, "type": "match", "q": "Ordne zu.", "pairs": [["ängstlich", "scared"], ["wütend", "angry"], ["erleichtert", "relieved"], ["einsam", "lonely"]], "explain": "Achtung: lonely = einsam (traurig allein), alone = allein."},
-  {"id": "ef06", "lv": 1, "type": "mc", "q": "„reliable“ heißt …", "options": ["zuverlässig", "religiös", "entspannt", "verwandt"], "answer": 0, "explain": "Nomen: reliability. Verb: to rely on = sich verlassen auf."},
-  {"id": "ef07", "lv": 1, "type": "mc", "q": "„shy“ heißt …", "options": ["schüchtern", "frech", "stark", "schlau"], "answer": 0, "explain": "He's a bit shy."},
-  {"id": "ef08", "lv": 1, "type": "mc", "q": "„rude“ heißt …", "options": ["unhöflich", "rot", "ruhig", "rund"], "answer": 0, "explain": "Gegenteil: polite (höflich)."},
-  {"id": "ef09", "lv": 1, "type": "gap", "q": "I'm really ___ in history. It's my favourite subject.", "options": ["interested", "interesting", "interest", "interestingly"], "answer": 0, "explain": "-ed beschreibt ein Gefühl (ich bin interessiert), -ing beschreibt die Sache (Geschichte ist interessant)."},
-  {"id": "ef10", "lv": 1, "type": "gap", "q": "The film was so ___ that I fell asleep.", "options": ["boring", "bored", "bore", "boredom"], "answer": 0, "explain": "Der Film löst das Gefühl aus: boring. Ich fühle es: bored."},
-  {"id": "ef11", "lv": 2, "type": "gap", "q": "selbstbewusst → ___", "accept": ["confident", "self-confident"], "explain": "Achtung: self-conscious heißt das Gegenteil (unsicher, gehemmt)."},
-  {"id": "ef12", "lv": 2, "type": "mc", "q": "„sensible“ heißt …", "options": ["vernünftig", "sensibel", "sinnlos", "empfindlich"], "answer": 0, "explain": "Falscher Freund: sensibel heißt sensitive."},
-  {"id": "ef13", "lv": 2, "type": "mc", "q": "„to be fed up with something“ bedeutet …", "options": ["die Nase voll haben von etwas", "satt sein", "gefüttert werden", "sich freuen auf etwas"], "answer": 0, "explain": "I'm fed up with this rain!"},
-  {"id": "ef14", "lv": 2, "type": "gap", "q": "geduldig → ___", "accept": ["patient"], "explain": "patient heißt auch „der Patient“. Gegenteil: impatient."},
-  {"id": "ef15", "lv": 2, "type": "mc", "q": "Gegenteil von „generous“ (großzügig)?", "options": ["mean", "generic", "friendly", "honest"], "answer": 0, "explain": "BrE: mean = geizig. Es kann auch „gemein“ heißen."},
-  {"id": "ef16", "lv": 2, "type": "gap", "q": "She was ___ of the dark when she was little.", "options": ["afraid", "scary", "fear", "frightening"], "answer": 0, "explain": "to be afraid of something = Angst vor etwas haben. scary = gruselig."},
-  {"id": "ef17", "lv": 3, "type": "mc", "q": "„to feel left out“ bedeutet …", "options": ["sich ausgeschlossen fühlen", "sich ausgeruht fühlen", "rausgehen wollen", "sich verlaufen"], "answer": 0, "explain": "Typisches Thema in Texten über Freundschaft und Mobbing."},
-  {"id": "ef18", "lv": 3, "type": "gap", "q": "das Vorurteil → ___", "accept": ["prejudice"], "explain": "to have prejudices against someone."},
-  {"id": "ef19", "lv": 3, "type": "mc", "q": "„stubborn“ heißt …", "options": ["stur", "stumm", "stolz", "stark"], "answer": 0, "explain": "He's as stubborn as a mule."},
-  {"id": "ef20", "lv": 1, "type": "mc", "q": "Gegenteil von „happy“?", "options": ["sad", "glad", "pleased", "cheerful"], "answer": 0, "explain": "glad, pleased und cheerful sind Synonyme für froh."},
-  {"id": "ef21", "lv": 3, "type": "gap", "q": "He apologised ___ being late.", "options": ["for", "about", "of", "to"], "answer": 0, "explain": "to apologise for something. Bei Personen: to apologise to someone."}
+  {
+   "id": "ef01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„stolz“ heißt …",
+   "options": [
+    "proud",
+    "pride",
+    "brave",
+    "loud"
+   ],
+   "answer": 0,
+   "explain": "proud ist das Adjektiv. pride ist das Nomen (der Stolz)."
+  },
+  {
+   "id": "ef02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„nervous“ heißt …",
+   "options": [
+    "nervös / aufgeregt",
+    "nervig",
+    "wütend",
+    "müde"
+   ],
+   "answer": 0,
+   "explain": "nervig heißt annoying."
+  },
+  {
+   "id": "ef03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "enttäuscht → ___",
+   "accept": [
+    "disappointed"
+   ],
+   "explain": "I was disappointed with the result. Nomen: disappointment."
+  },
+  {
+   "id": "ef04",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "neidisch / eifersüchtig → ___",
+   "accept": [
+    "jealous",
+    "envious"
+   ],
+   "explain": "jealous passt für beides. envious heißt nur neidisch."
+  },
+  {
+   "id": "ef05",
+   "lv": 1,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "ängstlich",
+     "scared"
+    ],
+    [
+     "wütend",
+     "angry"
+    ],
+    [
+     "erleichtert",
+     "relieved"
+    ],
+    [
+     "einsam",
+     "lonely"
+    ]
+   ],
+   "explain": "Achtung: lonely = einsam (traurig allein), alone = allein."
+  },
+  {
+   "id": "ef06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„reliable“ heißt …",
+   "options": [
+    "zuverlässig",
+    "religiös",
+    "entspannt",
+    "verwandt"
+   ],
+   "answer": 0,
+   "explain": "Nomen: reliability. Verb: to rely on = sich verlassen auf."
+  },
+  {
+   "id": "ef07",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„shy“ heißt …",
+   "options": [
+    "schüchtern",
+    "frech",
+    "stark",
+    "schlau"
+   ],
+   "answer": 0,
+   "explain": "He's a bit shy."
+  },
+  {
+   "id": "ef08",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„rude“ heißt …",
+   "options": [
+    "unhöflich",
+    "rot",
+    "ruhig",
+    "rund"
+   ],
+   "answer": 0,
+   "explain": "Gegenteil: polite (höflich)."
+  },
+  {
+   "id": "ef09",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "I'm really ___ in history. It's my favourite subject.",
+   "options": [
+    "interested",
+    "interesting",
+    "interest",
+    "interestingly"
+   ],
+   "answer": 0,
+   "explain": "-ed beschreibt ein Gefühl (ich bin interessiert), -ing beschreibt die Sache (Geschichte ist interessant)."
+  },
+  {
+   "id": "ef10",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "The film was so ___ that I fell asleep.",
+   "options": [
+    "boring",
+    "bored",
+    "bore",
+    "boredom"
+   ],
+   "answer": 0,
+   "explain": "Der Film löst das Gefühl aus: boring. Ich fühle es: bored."
+  },
+  {
+   "id": "ef11",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "selbstbewusst → ___",
+   "accept": [
+    "confident",
+    "self-confident"
+   ],
+   "explain": "Achtung: self-conscious heißt das Gegenteil (unsicher, gehemmt)."
+  },
+  {
+   "id": "ef12",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„sensible“ heißt …",
+   "options": [
+    "vernünftig",
+    "sensibel",
+    "sinnlos",
+    "empfindlich"
+   ],
+   "answer": 0,
+   "explain": "Falscher Freund: sensibel heißt sensitive."
+  },
+  {
+   "id": "ef13",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to be fed up with something“ bedeutet …",
+   "options": [
+    "die Nase voll haben von etwas",
+    "satt sein",
+    "gefüttert werden",
+    "sich freuen auf etwas"
+   ],
+   "answer": 0,
+   "explain": "I'm fed up with this rain!"
+  },
+  {
+   "id": "ef14",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "geduldig → ___",
+   "accept": [
+    "patient"
+   ],
+   "explain": "patient heißt auch „der Patient“. Gegenteil: impatient."
+  },
+  {
+   "id": "ef15",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Gegenteil von „generous“ (großzügig)?",
+   "options": [
+    "mean",
+    "generic",
+    "friendly",
+    "honest"
+   ],
+   "answer": 0,
+   "explain": "BrE: mean = geizig. Es kann auch „gemein“ heißen."
+  },
+  {
+   "id": "ef16",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "She was ___ of the dark when she was little.",
+   "options": [
+    "afraid",
+    "scary",
+    "fear",
+    "frightening"
+   ],
+   "answer": 0,
+   "explain": "to be afraid of something = Angst vor etwas haben. scary = gruselig."
+  },
+  {
+   "id": "ef17",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to feel left out“ bedeutet …",
+   "options": [
+    "sich ausgeschlossen fühlen",
+    "sich ausgeruht fühlen",
+    "rausgehen wollen",
+    "sich verlaufen"
+   ],
+   "answer": 0,
+   "explain": "Typisches Thema in Texten über Freundschaft und Mobbing."
+  },
+  {
+   "id": "ef18",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "das Vorurteil → ___",
+   "accept": [
+    "prejudice"
+   ],
+   "explain": "to have prejudices against someone."
+  },
+  {
+   "id": "ef19",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„stubborn“ heißt …",
+   "options": [
+    "stur",
+    "stumm",
+    "stolz",
+    "stark"
+   ],
+   "answer": 0,
+   "explain": "He's as stubborn as a mule."
+  },
+  {
+   "id": "ef20",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Gegenteil von „happy“?",
+   "options": [
+    "sad",
+    "glad",
+    "pleased",
+    "cheerful"
+   ],
+   "answer": 0,
+   "explain": "glad, pleased und cheerful sind Synonyme für froh."
+  },
+  {
+   "id": "ef21",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "He apologised ___ being late.",
+   "options": [
+    "for",
+    "about",
+    "of",
+    "to"
+   ],
+   "answer": 0,
+   "explain": "to apologise for something. Bei Personen: to apologise to someone."
+  }
  ]
 }

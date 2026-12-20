@@ -1,19 +1,21 @@
 // Service Worker: alles offline verfügbar. Antwortet sofort aus dem Speicher
 // und holt im Hintergrund die neueste Fassung (neue Aufgaben sind beim nächsten Start da).
-const CACHE = 'lumen-v17';
+const CACHE = 'lumen-v21';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/app.js', 'js/store.js', 'js/lock.js', 'js/content.js', 'js/learn.js', 'js/map.js', 'js/tasks.js', 'js/session.js', 'js/media.js', 'js/album.js', 'js/write.js', 'js/duel.js', 'js/nav.js', 'js/ui.js', 'js/profile.js', 'js/own.js', 'js/exams.js', 'js/trainer.js', 'js/packs.js', 'js/kids.js',
-  'data/topics.json', 'data/writing.json', 'data/modules/index.json', 'content/packs/index.json', 'content/packs/abi-mathe-analysis.json', 'content/packs/abi-mathe-stochastik.json', 'content/packs/abi-mathe-geometrie.json', 'content/packs/abi-deutsch-literatur.json', 'content/packs/abi-deutsch-sachtexte.json', 'content/packs/abi-englisch-skills.json', 'content/packs/abi-englisch-topics.json', 'content/packs/msa-mathe.json', 'content/packs/msa-deutsch-lesen.json', 'content/packs/msa-deutsch-sprache.json', 'content/packs/msa-englisch-sprache.json', 'content/packs/msa-englisch-skills.json', 'content/packs/gs-mathe.json', 'content/packs/gs-deutsch.json', 'content/packs/studium-brueckenkurs-mathe.json', 'content/packs/abi-biologie.json', 'content/packs/abi-chemie.json', 'content/packs/abi-physik.json', 'content/packs/studium-wissenschaftliches-arbeiten.json', 'content/packs/studium-statistik.json', 'content/packs/studium-bwl.json', 'content/packs/studium-vwl.json', 'content/packs/studium-programmieren.json', 'content/laender/index.json', 'data/modules/zp10-nrw.json', 'data/modules/msa-mathe.json', 'data/modules/msa-deutsch.json', 'data/modules/msa-englisch.json', 'data/modules/brueckenkurs-mathe.json', 'data/modules/abi-nawi.json', 'data/modules/studium-grundlagen.json', 'data/modules/abi-deutsch.json', 'data/modules/abi-mathe.json', 'data/modules/abi-englisch.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
+  'js/app.js', 'js/store.js', 'js/lock.js', 'js/content.js', 'js/learn.js', 'js/map.js', 'js/tasks.js', 'js/session.js', 'js/media.js', 'js/album.js', 'js/write.js', 'js/duel.js', 'js/nav.js', 'js/ui.js', 'js/profile.js', 'js/modus.js', 'js/fsrs.js', 'js/focus.js', 'js/review.js', 'js/hub.js', 'vendor/ts-fsrs/ts-fsrs.umd.js', 'js/own.js', 'js/exams.js', 'js/trainer.js', 'js/packs.js', 'js/kids.js',
+  'data/topics.json', 'data/writing.json', 'data/modules/index.json', 'content/packs/index.json', 'content/packs/abi-mathe-analysis.json', 'content/packs/abi-mathe-stochastik.json', 'content/packs/abi-mathe-geometrie.json', 'content/packs/abi-deutsch-literatur.json', 'content/packs/abi-deutsch-sachtexte.json', 'content/packs/abi-englisch-skills.json', 'content/packs/abi-englisch-topics.json', 'content/packs/msa-mathe.json', 'content/packs/msa-deutsch-lesen.json', 'content/packs/msa-deutsch-sprache.json', 'content/packs/msa-englisch-sprache.json', 'content/packs/msa-englisch-skills.json', 'content/packs/gs-mathe.json', 'content/packs/gs-deutsch.json', 'content/packs/studium-brueckenkurs-mathe.json', 'content/packs/abi-biologie.json', 'content/packs/abi-chemie.json', 'content/packs/abi-physik.json', 'content/packs/studium-wissenschaftliches-arbeiten.json', 'content/packs/studium-statistik.json', 'content/packs/studium-bwl.json', 'content/packs/studium-vwl.json', 'content/packs/studium-programmieren.json', 'content/packs/sek-deutsch-sprachliche-mittel.json', 'content/laender/index.json', 'data/modules/zp10-nrw.json', 'data/modules/msa-mathe.json', 'data/modules/msa-deutsch.json', 'data/modules/msa-englisch.json', 'data/modules/brueckenkurs-mathe.json', 'data/modules/abi-nawi.json', 'data/modules/studium-grundlagen.json', 'data/modules/abi-deutsch.json', 'data/modules/abi-mathe.json', 'data/modules/abi-englisch.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(SHELL);
+    // cache: 'reload' umgeht den HTTP-Cache des Browsers, sonst landen alte Dateien unter der neuen Version
+    const fresh = url => new Request(url, { cache: 'reload' });
+    await cache.addAll(SHELL.map(fresh));
     try {
       const meta = await (await fetch('data/topics.json', { cache: 'no-cache' })).json();
-      await cache.addAll(meta.topics.map(t => 'data/tasks/' + t.file));
+      await cache.addAll(meta.topics.map(t => fresh('data/tasks/' + t.file)));
     } catch (e) { /* beim nächsten Start erneut */ }
     self.skipWaiting();
   })());
@@ -33,7 +35,7 @@ self.addEventListener('fetch', event => {
     const cache = await caches.open(CACHE);
     const key = req.mode === 'navigate' ? 'index.html' : req;
     const cached = await cache.match(key, { ignoreSearch: true });
-    const network = fetch(req).then(res => {
+    const network = fetch(req.mode === 'navigate' ? req : new Request(req, { cache: 'no-cache' })).then(res => {
       if (res && res.ok) cache.put(key, res.clone());
       return res;
     }).catch(() => null);

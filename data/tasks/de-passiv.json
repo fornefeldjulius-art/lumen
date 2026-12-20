@@ -1,25 +1,298 @@
 {
  "topic": "de-passiv",
  "tasks": [
-  {"id": "dp01", "lv": 1, "type": "mc", "q": "Aktiv oder Passiv?\n„Der Kuchen wird gebacken.“", "options": ["Passiv", "Aktiv"], "answer": 0, "fixed": true, "explain": "werden + Partizip II = Passiv. Wer backt, ist hier nicht wichtig."},
-  {"id": "dp02", "lv": 1, "type": "mc", "q": "Aktiv oder Passiv?\n„Die Polizei sucht den Dieb.“", "options": ["Passiv", "Aktiv"], "answer": 1, "fixed": true, "explain": "Die Handelnde (die Polizei) ist das Subjekt. Das ist Aktiv."},
-  {"id": "dp03", "lv": 1, "type": "mc", "q": "Wie heißt der Satz im Passiv?\n„Der Hausmeister öffnet die Tür.“", "options": ["Die Tür wird vom Hausmeister geöffnet.", "Die Tür hat den Hausmeister geöffnet.", "Der Hausmeister wird die Tür öffnen.", "Die Tür öffnet den Hausmeister."], "answer": 0, "explain": "Das Akkusativobjekt (die Tür) wird zum Subjekt. Der Handelnde kommt mit „von“ dazu."},
-  {"id": "dp04", "lv": 1, "type": "gap", "q": "Das Fenster ___ gerade repariert.", "options": ["wird", "hat", "werden", "haben"], "answer": 0, "explain": "Vorgangspassiv im Präsens: wird + Partizip II. „Fenster“ ist Einzahl, also „wird“."},
-  {"id": "dp05", "lv": 2, "type": "gap", "q": "Die Häuser ___ im Jahr 1900 gebaut.", "options": ["wurden", "wurde", "hat", "haben"], "answer": 0, "explain": "Präteritum Passiv: wurde/wurden + Partizip II. „Die Häuser“ ist Mehrzahl."},
-  {"id": "dp06", "lv": 1, "type": "mc", "q": "Wie bildet man das Vorgangspassiv?", "options": ["werden + Partizip II", "haben + Infinitiv", "sein + Infinitiv", "werden + Infinitiv"], "answer": 0, "explain": "Beispiel: wird gebaut. Achtung: werden + Infinitiv ist das Futur."},
-  {"id": "dp07", "lv": 2, "type": "mc", "q": "Welche Zeitform?\n„Das Auto ist repariert worden.“", "options": ["Perfekt Passiv", "Präteritum Passiv", "Präsens Passiv", "Futur Passiv"], "answer": 0, "explain": "Perfekt Passiv: ist + Partizip II + worden."},
-  {"id": "dp08", "lv": 2, "type": "mc", "q": "Welche Zeitform?\n„Das Auto wurde repariert.“", "options": ["Präteritum Passiv", "Perfekt Passiv", "Präsens Passiv", "Plusquamperfekt Passiv"], "answer": 0, "explain": "Präteritum Passiv: wurde + Partizip II."},
-  {"id": "dp09", "lv": 1, "type": "gap", "q": "Die Brücke ___ morgen eröffnet.", "accept": ["wird"], "explain": "Präsens Passiv mit Zukunftsbedeutung: wird eröffnet."},
-  {"id": "dp10", "lv": 2, "type": "mc", "q": "Warum steht in Sachtexten oft das Passiv?", "options": ["Die Handlung ist wichtiger als die handelnde Person.", "Es ist immer kürzer als das Aktiv.", "Passiv klingt freundlicher.", "Im Passiv braucht man kein Verb."], "answer": 0, "explain": "In Berichten, Anleitungen und Sachtexten zählt oft, was passiert, nicht wer es tut."},
-  {"id": "dp11", "lv": 2, "type": "mc", "q": "Wandle ins Aktiv um:\n„Der Brief wurde von Anna geschrieben.“", "options": ["Anna schrieb den Brief.", "Anna schreibt den Brief.", "Der Brief schrieb Anna.", "Anna wurde den Brief geschrieben."], "answer": 0, "explain": "Die Zeitform bleibt gleich (Präteritum). Anna wird wieder Subjekt."},
-  {"id": "dp12", "lv": 1, "type": "error", "q": "Das Spiel *wurdet* wegen Regen abgesagt.", "fix": "wurde", "explain": "„das Spiel“ ist Einzahl: es wurde abgesagt."},
-  {"id": "dp13", "lv": 2, "type": "error", "q": "Die Arbeiten werden vom Lehrer *korrigieren*.", "fix": "korrigiert", "explain": "Passiv braucht das Partizip II: werden korrigiert."},
-  {"id": "dp14", "lv": 3, "type": "tf", "q": "„Das Geschäft ist geschlossen“ ist ein Zustandspassiv.", "answer": true, "reasons": ["Es beschreibt einen Zustand: sein + Partizip II.", "Es beschreibt einen Vorgang mit „werden“.", "Es ist Aktiv, weil kein „von“ vorkommt."], "reason": 0, "explain": "Vorgang: Das Geschäft wird geschlossen. Ergebnis/Zustand: Das Geschäft ist geschlossen."},
-  {"id": "dp15", "lv": 3, "type": "mc", "q": "Perfekt Passiv von:\n„Man renoviert die Schule.“", "options": ["Die Schule ist renoviert worden.", "Die Schule wurde renoviert.", "Die Schule wird renoviert.", "Die Schule hat renoviert."], "answer": 0, "explain": "Perfekt Passiv: ist + Partizip II + worden. „Man“ fällt im Passiv weg."},
-  {"id": "dp16", "lv": 3, "type": "mc", "q": "Passiv mit Modalverb:\n„Man muss die Hausaufgaben machen.“", "options": ["Die Hausaufgaben müssen gemacht werden.", "Die Hausaufgaben werden machen müssen.", "Die Hausaufgaben müssen machen werden.", "Die Hausaufgaben sind gemusst gemacht."], "answer": 0, "explain": "Modalverb + Partizip II + werden: müssen gemacht werden."},
-  {"id": "dp17", "lv": 2, "type": "mc", "q": "Wer handelt in diesem Satz?\n„Der Ball wird vom Torwart gefangen.“", "options": ["der Torwart", "der Ball", "niemand", "man"], "answer": 0, "explain": "Im Passiv ist der Handelnde nicht das Subjekt, sondern steht nach „von“."},
-  {"id": "dp18", "lv": 2, "type": "gap", "q": "Im Passiv schließt man den Handelnden oft mit ___ an.", "options": ["von", "mit", "für", "bei"], "answer": 0, "explain": "„von“ (bei Personen) oder „durch“ (bei Mitteln und Ursachen)."},
-  {"id": "dp19", "lv": 1, "type": "mc", "q": "Ins Passiv:\n„Man spricht hier Englisch.“", "options": ["Hier wird Englisch gesprochen.", "Hier spricht Englisch.", "Englisch hat hier gesprochen.", "Hier wurde Englisch sprechen."], "answer": 0, "explain": "„man“ verschwindet, das Objekt wird Subjekt: Englisch wird gesprochen."},
-  {"id": "dp20", "lv": 2, "type": "match", "q": "Ordne die Zeitformen zu.", "pairs": [["Präsens Passiv", "wird gebaut"], ["Präteritum Passiv", "wurde gebaut"], ["Perfekt Passiv", "ist gebaut worden"], ["Futur I Passiv", "wird gebaut werden"]], "explain": "Im Perfekt Passiv heißt es „worden“, nicht „geworden“."}
+  {
+   "id": "dp01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Aktiv oder Passiv?\n„Der Kuchen wird gebacken.“",
+   "options": [
+    "Passiv",
+    "Aktiv"
+   ],
+   "answer": 0,
+   "fixed": true,
+   "explain": "werden + Partizip II = Passiv. Wer backt, ist hier nicht wichtig."
+  },
+  {
+   "id": "dp02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Aktiv oder Passiv?\n„Die Polizei sucht den Dieb.“",
+   "options": [
+    "Passiv",
+    "Aktiv"
+   ],
+   "answer": 1,
+   "fixed": true,
+   "explain": "Die Handelnde (die Polizei) ist das Subjekt. Das ist Aktiv."
+  },
+  {
+   "id": "dp03",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wie heißt der Satz im Passiv?\n„Der Hausmeister öffnet die Tür.“",
+   "options": [
+    "Die Tür wird vom Hausmeister geöffnet.",
+    "Die Tür hat den Hausmeister geöffnet.",
+    "Der Hausmeister wird die Tür öffnen.",
+    "Die Tür öffnet den Hausmeister."
+   ],
+   "answer": 0,
+   "explain": "Das Akkusativobjekt (die Tür) wird zum Subjekt. Der Handelnde kommt mit „von“ dazu."
+  },
+  {
+   "id": "dp04",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Das Fenster ___ gerade repariert.",
+   "options": [
+    "wird",
+    "hat",
+    "werden",
+    "haben"
+   ],
+   "answer": 0,
+   "explain": "Vorgangspassiv im Präsens: wird + Partizip II. „Fenster“ ist Einzahl, also „wird“."
+  },
+  {
+   "id": "dp05",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Die Häuser ___ im Jahr 1900 gebaut.",
+   "options": [
+    "wurden",
+    "wurde",
+    "hat",
+    "haben"
+   ],
+   "answer": 0,
+   "explain": "Präteritum Passiv: wurde/wurden + Partizip II. „Die Häuser“ ist Mehrzahl."
+  },
+  {
+   "id": "dp06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wie bildet man das Vorgangspassiv?",
+   "options": [
+    "werden + Partizip II",
+    "haben + Infinitiv",
+    "sein + Infinitiv",
+    "werden + Infinitiv"
+   ],
+   "answer": 0,
+   "explain": "Beispiel: wird gebaut. Achtung: werden + Infinitiv ist das Futur."
+  },
+  {
+   "id": "dp07",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform?\n„Das Auto ist repariert worden.“",
+   "options": [
+    "Perfekt Passiv",
+    "Präteritum Passiv",
+    "Präsens Passiv",
+    "Futur Passiv"
+   ],
+   "answer": 0,
+   "explain": "Perfekt Passiv: ist + Partizip II + worden."
+  },
+  {
+   "id": "dp08",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Zeitform?\n„Das Auto wurde repariert.“",
+   "options": [
+    "Präteritum Passiv",
+    "Perfekt Passiv",
+    "Präsens Passiv",
+    "Plusquamperfekt Passiv"
+   ],
+   "answer": 0,
+   "explain": "Präteritum Passiv: wurde + Partizip II."
+  },
+  {
+   "id": "dp09",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Die Brücke ___ morgen eröffnet.",
+   "accept": [
+    "wird"
+   ],
+   "explain": "Präsens Passiv mit Zukunftsbedeutung: wird eröffnet."
+  },
+  {
+   "id": "dp10",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Warum steht in Sachtexten oft das Passiv?",
+   "options": [
+    "Die Handlung ist wichtiger als die handelnde Person.",
+    "Es ist immer kürzer als das Aktiv.",
+    "Passiv klingt freundlicher.",
+    "Im Passiv braucht man kein Verb."
+   ],
+   "answer": 0,
+   "explain": "In Berichten, Anleitungen und Sachtexten zählt oft, was passiert, nicht wer es tut."
+  },
+  {
+   "id": "dp11",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wandle ins Aktiv um:\n„Der Brief wurde von Anna geschrieben.“",
+   "options": [
+    "Anna schrieb den Brief.",
+    "Anna schreibt den Brief.",
+    "Der Brief schrieb Anna.",
+    "Anna wurde den Brief geschrieben."
+   ],
+   "answer": 0,
+   "explain": "Die Zeitform bleibt gleich (Präteritum). Anna wird wieder Subjekt."
+  },
+  {
+   "id": "dp12",
+   "lv": 1,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Das Spiel *wurdet* wegen Regen abgesagt.",
+   "fix": "wurde",
+   "explain": "„das Spiel“ ist Einzahl: es wurde abgesagt."
+  },
+  {
+   "id": "dp13",
+   "lv": 2,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Die Arbeiten werden vom Lehrer *korrigieren*.",
+   "fix": "korrigiert",
+   "explain": "Passiv braucht das Partizip II: werden korrigiert."
+  },
+  {
+   "id": "dp14",
+   "lv": 3,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "„Das Geschäft ist geschlossen“ ist ein Zustandspassiv.",
+   "answer": true,
+   "reasons": [
+    "Es beschreibt einen Zustand: sein + Partizip II.",
+    "Es beschreibt einen Vorgang mit „werden“.",
+    "Es ist Aktiv, weil kein „von“ vorkommt."
+   ],
+   "reason": 0,
+   "explain": "Vorgang: Das Geschäft wird geschlossen. Ergebnis/Zustand: Das Geschäft ist geschlossen."
+  },
+  {
+   "id": "dp15",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Perfekt Passiv von:\n„Man renoviert die Schule.“",
+   "options": [
+    "Die Schule ist renoviert worden.",
+    "Die Schule wurde renoviert.",
+    "Die Schule wird renoviert.",
+    "Die Schule hat renoviert."
+   ],
+   "answer": 0,
+   "explain": "Perfekt Passiv: ist + Partizip II + worden. „Man“ fällt im Passiv weg."
+  },
+  {
+   "id": "dp16",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Passiv mit Modalverb:\n„Man muss die Hausaufgaben machen.“",
+   "options": [
+    "Die Hausaufgaben müssen gemacht werden.",
+    "Die Hausaufgaben werden machen müssen.",
+    "Die Hausaufgaben müssen machen werden.",
+    "Die Hausaufgaben sind gemusst gemacht."
+   ],
+   "answer": 0,
+   "explain": "Modalverb + Partizip II + werden: müssen gemacht werden."
+  },
+  {
+   "id": "dp17",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wer handelt in diesem Satz?\n„Der Ball wird vom Torwart gefangen.“",
+   "options": [
+    "der Torwart",
+    "der Ball",
+    "niemand",
+    "man"
+   ],
+   "answer": 0,
+   "explain": "Im Passiv ist der Handelnde nicht das Subjekt, sondern steht nach „von“."
+  },
+  {
+   "id": "dp18",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Im Passiv schließt man den Handelnden oft mit ___ an.",
+   "options": [
+    "von",
+    "mit",
+    "für",
+    "bei"
+   ],
+   "answer": 0,
+   "explain": "„von“ (bei Personen) oder „durch“ (bei Mitteln und Ursachen)."
+  },
+  {
+   "id": "dp19",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Ins Passiv:\n„Man spricht hier Englisch.“",
+   "options": [
+    "Hier wird Englisch gesprochen.",
+    "Hier spricht Englisch.",
+    "Englisch hat hier gesprochen.",
+    "Hier wurde Englisch sprechen."
+   ],
+   "answer": 0,
+   "explain": "„man“ verschwindet, das Objekt wird Subjekt: Englisch wird gesprochen."
+  },
+  {
+   "id": "dp20",
+   "lv": 2,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne die Zeitformen zu.",
+   "pairs": [
+    [
+     "Präsens Passiv",
+     "wird gebaut"
+    ],
+    [
+     "Präteritum Passiv",
+     "wurde gebaut"
+    ],
+    [
+     "Perfekt Passiv",
+     "ist gebaut worden"
+    ],
+    [
+     "Futur I Passiv",
+     "wird gebaut werden"
+    ]
+   ],
+   "explain": "Im Perfekt Passiv heißt es „worden“, nicht „geworden“."
+  }
  ]
 }

@@ -5,6 +5,7 @@
    "id": "wve01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange hat man bei Online-Käufen in der EU meist ein Widerrufsrecht?",
    "options": [
     "14 Tage",
@@ -19,6 +20,7 @@
    "id": "wve02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange gilt die gesetzliche Gewährleistung für neue Ware?",
    "options": [
     "2 Jahre",
@@ -33,6 +35,7 @@
    "id": "wve03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Unterschied zwischen Gewährleistung und Garantie?",
    "options": [
     "Gewährleistung ist gesetzlich, Garantie freiwillig.",
@@ -47,6 +50,7 @@
    "id": "wve04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was tust du, wenn ein neues Gerät nach einem Monat kaputtgeht?",
    "options": [
     "beim Verkäufer reklamieren",
@@ -61,6 +65,7 @@
    "id": "wve05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Kassenbon wichtig für?",
    "options": [
     "als Beleg für Umtausch oder Reklamation",
@@ -75,6 +80,7 @@
    "id": "wve06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Abo-Falle?",
    "options": [
     "ein versteckter, teurer Vertrag, oft im Internet oder in Apps",
@@ -89,6 +95,7 @@
    "id": "wve07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Bio“ auf Lebensmitteln?",
    "options": [
     "Sie stammen aus ökologischer Landwirtschaft nach EU-Regeln.",
@@ -103,6 +110,7 @@
    "id": "wve08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Mindesthaltbarkeitsdatum?",
    "options": [
     "bis wann ein Lebensmittel sicher seine Eigenschaften behält",
@@ -117,6 +125,7 @@
    "id": "wve09",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür steht die Verbraucherzentrale?",
    "options": [
     "Sie berät Verbraucher unabhängig.",
@@ -131,6 +140,7 @@
    "id": "wve10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Greenwashing?",
    "options": [
     "Ein Unternehmen stellt sich umweltfreundlicher dar, als es ist.",
@@ -145,6 +155,7 @@
    "id": "wve11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Influencer-Werbung?",
    "options": [
     "Werbung durch bekannte Personen in sozialen Medien",
@@ -159,6 +170,7 @@
    "id": "wve12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeuten die AGB?",
    "options": [
     "Allgemeine Geschäftsbedingungen, die Vertragsregeln des Anbieters",
@@ -173,6 +185,7 @@
    "id": "wve13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gehört bei einem Online-Shop ins Impressum?",
    "options": [
     "Name und Anschrift des Anbieters",
@@ -187,6 +200,7 @@
    "id": "wve14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Ab welchem Alter darf man Verträge ohne Zustimmung der Eltern schließen?",
    "options": [
     "ab 18 Jahren",
@@ -201,6 +215,7 @@
    "id": "wve15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was solltest du vor einem Online-Kauf prüfen?",
    "options": [
     "Bewertungen, Impressum und Zahlungsart",
@@ -215,6 +230,7 @@
    "id": "wve16",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -240,6 +256,7 @@
    "id": "wve17",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Im Laden darf man jede Ware einfach so zurückgeben.",
    "answer": false,
    "reasons": [
@@ -254,6 +271,7 @@
    "id": "wve18",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Schritte einer Reklamation.",
    "items": [
     "Mangel feststellen",
@@ -267,6 +285,7 @@
    "id": "wve19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was macht man bei einer unberechtigten Rechnung?",
    "options": [
     "schriftlich widersprechen und nicht einfach zahlen",
@@ -281,6 +300,7 @@
    "id": "wve20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Button-Lösung“ beim Online-Kauf?",
    "options": [
     "Der Bestellknopf muss klar sagen, dass man zahlungspflichtig bestellt.",

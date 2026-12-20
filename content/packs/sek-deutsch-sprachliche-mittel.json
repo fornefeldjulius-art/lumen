@@ -1,0 +1,5664 @@
+{
+ "id": "sek-deutsch-sprachliche-mittel",
+ "titel": "Sprachliche Mittel",
+ "stufe": "abschluss10",
+ "fach": "deutsch",
+ "klassen": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Stilmittel erkennen, benennen und in ihrer Wirkung deuten (Bildungsstandards Deutsch: Texte analysieren, sprachliche Gestaltungsmittel)",
+ "knoten": [
+  {
+   "id": "sm-bilder",
+   "titel": "Bildhafte Sprache: Metapher, Vergleich und Co.",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "smbi-001",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Metapher?",
+     "optionen": [
+      "bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen",
+      "gleicher Anfangslaut aufeinanderfolgender Wörter",
+      "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+      "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A"
+     ],
+     "loesung": "bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen",
+     "erklaerung": "Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen. Beispiel: Das Leben ist eine Achterbahn.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen?",
+     "optionen": [
+      "Metapher",
+      "Wiederholung",
+      "Ellipse",
+      "Asyndeton"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Beispiel: Er hat ein Herz aus Stein.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-003",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas Leben ist eine Achterbahn.",
+     "optionen": [
+      "Metapher",
+      "Anapher",
+      "Ellipse",
+      "Chiasmus"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen. Wirkung: macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-004",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr hat ein Herz aus Stein.",
+     "optionen": [
+      "Metapher",
+      "Inversion",
+      "Klimax",
+      "Polysyndeton"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen. Wirkung: macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-005",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie ist die Sonne meines Lebens.",
+     "optionen": [
+      "Metapher",
+      "Ellipse",
+      "Anapher",
+      "Asyndeton"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen. Wirkung: macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-006",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Vergleich?",
+     "optionen": [
+      "zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden",
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+      "Auslassung von Satzteilen, die man sich leicht ergänzen kann",
+      "man sagt das Gegenteil von dem, was man meint"
+     ],
+     "loesung": "zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden",
+     "erklaerung": "Vergleich: zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden. Beispiel: Er ist stark wie ein Bär.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden?",
+     "optionen": [
+      "Vergleich",
+      "Wiederholung",
+      "Inversion",
+      "Pleonasmus"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Beispiel: Sie lief schnell wie ein Pfeil.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-008",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr ist stark wie ein Bär.",
+     "optionen": [
+      "Vergleich",
+      "Symbol",
+      "Personifikation",
+      "Euphemismus"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Vergleich: zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden. Wirkung: macht eine Eigenschaft anschaulich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-009",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie lief schnell wie ein Pfeil.",
+     "optionen": [
+      "Vergleich",
+      "Akkumulation",
+      "Antithese",
+      "Chiasmus"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Vergleich: zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden. Wirkung: macht eine Eigenschaft anschaulich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-010",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIhre Augen glänzten wie Sterne.",
+     "optionen": [
+      "Vergleich",
+      "Alliteration",
+      "Parenthese",
+      "Polysyndeton"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Vergleich: zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden. Wirkung: macht eine Eigenschaft anschaulich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-011",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Personifikation?",
+     "optionen": [
+      "Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben",
+      "gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen",
+      "Wortneuschöpfung",
+      "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt"
+     ],
+     "loesung": "Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben",
+     "erklaerung": "Personifikation: Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben. Beispiel: Die Sonne lacht vom Himmel.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-012",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben?",
+     "optionen": [
+      "Personifikation",
+      "Euphemismus",
+      "Neologismus",
+      "Parallelismus"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Beispiel: Der Wind flüstert in den Bäumen.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Sonne lacht vom Himmel.",
+     "optionen": [
+      "Personifikation",
+      "Oxymoron",
+      "Paradoxon",
+      "Hyperbel"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Personifikation: Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben. Wirkung: macht die Darstellung lebendig und anschaulich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-014",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDer Wind flüstert in den Bäumen.",
+     "optionen": [
+      "Personifikation",
+      "Euphemismus",
+      "Diminutiv",
+      "Pleonasmus"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Personifikation: Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben. Wirkung: macht die Darstellung lebendig und anschaulich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-015",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Zeit rennt davon.",
+     "optionen": [
+      "Personifikation",
+      "Akkumulation",
+      "Inversion",
+      "Wiederholung"
+     ],
+     "loesung": "Personifikation",
+     "erklaerung": "Personifikation: Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben. Wirkung: macht die Darstellung lebendig und anschaulich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-016",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Symbol?",
+     "optionen": [
+      "ein konkreter Gegenstand steht für eine abstrakte Idee",
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+      "direkte Anrede abwesender Personen, Dinge oder Begriffe",
+      "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers"
+     ],
+     "loesung": "ein konkreter Gegenstand steht für eine abstrakte Idee",
+     "erklaerung": "Symbol: ein konkreter Gegenstand steht für eine abstrakte Idee. Beispiel: In ihrem Fenster brannte jede Nacht eine Kerze.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: ein konkreter Gegenstand steht für eine abstrakte Idee?",
+     "optionen": [
+      "Symbol",
+      "Oxymoron",
+      "Ellipse",
+      "Euphemismus"
+     ],
+     "loesung": "Symbol",
+     "erklaerung": "Beispiel: Über dem Platz flog eine weiße Taube.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-018",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIn ihrem Fenster brannte jede Nacht eine Kerze.",
+     "optionen": [
+      "Symbol",
+      "Ellipse",
+      "Apostrophe",
+      "Diminutiv"
+     ],
+     "loesung": "Symbol",
+     "erklaerung": "Symbol: ein konkreter Gegenstand steht für eine abstrakte Idee. Wirkung: verdichtet eine tiefere Bedeutung in einem Bild.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-019",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nÜber dem Platz flog eine weiße Taube.",
+     "optionen": [
+      "Symbol",
+      "Parallelismus",
+      "Alliteration",
+      "Antithese"
+     ],
+     "loesung": "Symbol",
+     "erklaerung": "Symbol: ein konkreter Gegenstand steht für eine abstrakte Idee. Wirkung: verdichtet eine tiefere Bedeutung in einem Bild.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-020",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr schenkte ihr einen Ring.",
+     "optionen": [
+      "Symbol",
+      "Inversion",
+      "Vergleich",
+      "Asyndeton"
+     ],
+     "loesung": "Symbol",
+     "erklaerung": "Symbol: ein konkreter Gegenstand steht für eine abstrakte Idee. Wirkung: verdichtet eine tiefere Bedeutung in einem Bild.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Synästhesie?",
+     "optionen": [
+      "Vermischung verschiedener Sinneseindrücke",
+      "ein konkreter Gegenstand steht für eine abstrakte Idee",
+      "Untertreibung durch Verneinung des Gegenteils",
+      "Reihung ohne verbindende Konjunktionen"
+     ],
+     "loesung": "Vermischung verschiedener Sinneseindrücke",
+     "erklaerung": "Synästhesie: Vermischung verschiedener Sinneseindrücke. Beispiel: Das schreiende Rot fiel sofort auf.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Vermischung verschiedener Sinneseindrücke?",
+     "optionen": [
+      "Synästhesie",
+      "Euphemismus",
+      "Asyndeton",
+      "Rhetorische Frage"
+     ],
+     "loesung": "Synästhesie",
+     "erklaerung": "Beispiel: Sie mochte die warmen Farben des Herbstes.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas schreiende Rot fiel sofort auf.",
+     "optionen": [
+      "Synästhesie",
+      "Diminutiv",
+      "Parallelismus",
+      "Euphemismus"
+     ],
+     "loesung": "Synästhesie",
+     "erklaerung": "Synästhesie: Vermischung verschiedener Sinneseindrücke. Wirkung: verstärkt den Sinneseindruck.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie mochte die warmen Farben des Herbstes.",
+     "optionen": [
+      "Synästhesie",
+      "Neologismus",
+      "Litotes",
+      "Polysyndeton"
+     ],
+     "loesung": "Synästhesie",
+     "erklaerung": "Synästhesie: Vermischung verschiedener Sinneseindrücke. Wirkung: verstärkt den Sinneseindruck.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Musik klang süß und weich.",
+     "optionen": [
+      "Synästhesie",
+      "Hyperbel",
+      "Vergleich",
+      "Anapher"
+     ],
+     "loesung": "Synästhesie",
+     "erklaerung": "Synästhesie: Vermischung verschiedener Sinneseindrücke. Wirkung: verstärkt den Sinneseindruck.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Lautmalerei?",
+     "optionen": [
+      "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)",
+      "man sagt das Gegenteil von dem, was man meint",
+      "bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen",
+      "Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren"
+     ],
+     "loesung": "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)",
+     "erklaerung": "Lautmalerei: Nachahmung von Geräuschen durch Wörter (Onomatopoesie). Beispiel: Der Hund bellt: Wau, wau!",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Nachahmung von Geräuschen durch Wörter (Onomatopoesie)?",
+     "optionen": [
+      "Lautmalerei",
+      "Metapher",
+      "Akkumulation",
+      "Oxymoron"
+     ],
+     "loesung": "Lautmalerei",
+     "erklaerung": "Beispiel: Das Feuer knistert im Ofen.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDer Hund bellt: Wau, wau!",
+     "optionen": [
+      "Lautmalerei",
+      "Rhetorische Frage",
+      "Synästhesie",
+      "Asyndeton"
+     ],
+     "loesung": "Lautmalerei",
+     "erklaerung": "Lautmalerei: Nachahmung von Geräuschen durch Wörter (Onomatopoesie). Wirkung: macht Geräusche hörbar und die Szene lebendig.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas Feuer knistert im Ofen.",
+     "optionen": [
+      "Lautmalerei",
+      "Metapher",
+      "Euphemismus",
+      "Parenthese"
+     ],
+     "loesung": "Lautmalerei",
+     "erklaerung": "Lautmalerei: Nachahmung von Geräuschen durch Wörter (Onomatopoesie). Wirkung: macht Geräusche hörbar und die Szene lebendig.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-030",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Bienen summen über der Wiese.",
+     "optionen": [
+      "Lautmalerei",
+      "Chiasmus",
+      "Apostrophe",
+      "Diminutiv"
+     ],
+     "loesung": "Lautmalerei",
+     "erklaerung": "Lautmalerei: Nachahmung von Geräuschen durch Wörter (Onomatopoesie). Wirkung: macht Geräusche hörbar und die Szene lebendig.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-031",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Neologismus?",
+     "optionen": [
+      "Wortneuschöpfung",
+      "Verbindung zweier sich widersprechender Begriffe in einem Ausdruck",
+      "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers",
+      "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören"
+     ],
+     "loesung": "Wortneuschöpfung",
+     "erklaerung": "Neologismus: Wortneuschöpfung. Beispiel: Viele Schüler sind heute echte Smombies.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-032",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Wortneuschöpfung?",
+     "optionen": [
+      "Neologismus",
+      "Paradoxon",
+      "Akkumulation",
+      "Asyndeton"
+     ],
+     "loesung": "Neologismus",
+     "erklaerung": "Beispiel: Die Wutbürger protestierten vor dem Rathaus.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-033",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nViele Schüler sind heute echte Smombies.",
+     "optionen": [
+      "Neologismus",
+      "Litotes",
+      "Oxymoron",
+      "Antithese"
+     ],
+     "loesung": "Neologismus",
+     "erklaerung": "Neologismus: Wortneuschöpfung. Wirkung: zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-034",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Wutbürger protestierten vor dem Rathaus.",
+     "optionen": [
+      "Neologismus",
+      "Enjambement",
+      "Euphemismus",
+      "Alliteration"
+     ],
+     "loesung": "Neologismus",
+     "erklaerung": "Neologismus: Wortneuschöpfung. Wirkung: zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-035",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nKannst du das schnell googeln?",
+     "optionen": [
+      "Neologismus",
+      "Apostrophe",
+      "Paradoxon",
+      "Personifikation"
+     ],
+     "loesung": "Neologismus",
+     "erklaerung": "Neologismus: Wortneuschöpfung. Wirkung: zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-036",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Diminutiv?",
+     "optionen": [
+      "Verkleinerungsform, meist mit -chen oder -lein",
+      "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+      "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A",
+      "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)"
+     ],
+     "loesung": "Verkleinerungsform, meist mit -chen oder -lein",
+     "erklaerung": "Diminutiv: Verkleinerungsform, meist mit -chen oder -lein. Beispiel: Im Gärtchen spielte ein Kätzchen.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-037",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Verkleinerungsform, meist mit -chen oder -lein?",
+     "optionen": [
+      "Diminutiv",
+      "Oxymoron",
+      "Klimax",
+      "Polysyndeton"
+     ],
+     "loesung": "Diminutiv",
+     "erklaerung": "Beispiel: Sie las in einem Büchlein.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smbi-038",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIm Gärtchen spielte ein Kätzchen.",
+     "optionen": [
+      "Diminutiv",
+      "Klimax",
+      "Akkumulation",
+      "Parenthese"
+     ],
+     "loesung": "Diminutiv",
+     "erklaerung": "Diminutiv: Verkleinerungsform, meist mit -chen oder -lein. Wirkung: verniedlicht, drückt Zuneigung oder auch Abwertung aus.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-039",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie las in einem Büchlein.",
+     "optionen": [
+      "Diminutiv",
+      "Asyndeton",
+      "Euphemismus",
+      "Chiasmus"
+     ],
+     "loesung": "Diminutiv",
+     "erklaerung": "Diminutiv: Verkleinerungsform, meist mit -chen oder -lein. Wirkung: verniedlicht, drückt Zuneigung oder auch Abwertung aus.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-040",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas Häuschen lag am See.",
+     "optionen": [
+      "Diminutiv",
+      "Personifikation",
+      "Euphemismus",
+      "Inversion"
+     ],
+     "loesung": "Diminutiv",
+     "erklaerung": "Diminutiv: Verkleinerungsform, meist mit -chen oder -lein. Wirkung: verniedlicht, drückt Zuneigung oder auch Abwertung aus.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smbi-041",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Metapher",
+       "bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen"
+      ],
+      [
+       "Vergleich",
+       "zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden"
+      ],
+      [
+       "Personifikation",
+       "Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben"
+      ],
+      [
+       "Symbol",
+       "ein konkreter Gegenstand steht für eine abstrakte Idee"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smbi-042",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Sie ist die Sonne meines Lebens.",
+       "Metapher"
+      ],
+      [
+       "Ihre Augen glänzten wie Sterne.",
+       "Vergleich"
+      ],
+      [
+       "Die Zeit rennt davon.",
+       "Personifikation"
+      ],
+      [
+       "Er schenkte ihr einen Ring.",
+       "Symbol"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smbi-043",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Synästhesie",
+       "Vermischung verschiedener Sinneseindrücke"
+      ],
+      [
+       "Lautmalerei",
+       "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)"
+      ],
+      [
+       "Neologismus",
+       "Wortneuschöpfung"
+      ],
+      [
+       "Diminutiv",
+       "Verkleinerungsform, meist mit -chen oder -lein"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smbi-044",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Die Musik klang süß und weich.",
+       "Synästhesie"
+      ],
+      [
+       "Die Bienen summen über der Wiese.",
+       "Lautmalerei"
+      ],
+      [
+       "Kannst du das schnell googeln?",
+       "Neologismus"
+      ],
+      [
+       "Das Häuschen lag am See.",
+       "Diminutiv"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm-klang",
+   "titel": "Wiederholung und Klang: Anapher, Alliteration und Co.",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "smkl-001",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Alliteration?",
+     "optionen": [
+      "gleicher Anfangslaut aufeinanderfolgender Wörter",
+      "Wortneuschöpfung",
+      "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt",
+      "gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen"
+     ],
+     "loesung": "gleicher Anfangslaut aufeinanderfolgender Wörter",
+     "erklaerung": "Alliteration: gleicher Anfangslaut aufeinanderfolgender Wörter. Beispiel: Milch macht müde Männer munter.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: gleicher Anfangslaut aufeinanderfolgender Wörter?",
+     "optionen": [
+      "Alliteration",
+      "Diminutiv",
+      "Antithese",
+      "Vergleich"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Beispiel: Bei Wind und Wetter gingen wir los.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-003",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nMilch macht müde Männer munter.",
+     "optionen": [
+      "Alliteration",
+      "Litotes",
+      "Ellipse",
+      "Klimax"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Alliteration: gleicher Anfangslaut aufeinanderfolgender Wörter. Wirkung: macht den Satz klangvoll und leicht einprägsam.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-004",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nBei Wind und Wetter gingen wir los.",
+     "optionen": [
+      "Alliteration",
+      "Ellipse",
+      "Paradoxon",
+      "Hyperbel"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Alliteration: gleicher Anfangslaut aufeinanderfolgender Wörter. Wirkung: macht den Satz klangvoll und leicht einprägsam.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-005",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nMit Kind und Kegel kamen sie an.",
+     "optionen": [
+      "Alliteration",
+      "Hyperbel",
+      "Neologismus",
+      "Euphemismus"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Alliteration: gleicher Anfangslaut aufeinanderfolgender Wörter. Wirkung: macht den Satz klangvoll und leicht einprägsam.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-006",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Anapher?",
+     "optionen": [
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+      "direkte Anrede abwesender Personen, Dinge oder Begriffe",
+      "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt",
+      "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)"
+     ],
+     "loesung": "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+     "erklaerung": "Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse. Beispiel: Nie wieder Krieg, nie wieder Hass!",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse?",
+     "optionen": [
+      "Anapher",
+      "Antithese",
+      "Lautmalerei",
+      "Inversion"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Beispiel: Jeder Tag zählt, jeder Moment zählt.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-008",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nNie wieder Krieg, nie wieder Hass!",
+     "optionen": [
+      "Anapher",
+      "Paradoxon",
+      "Neologismus",
+      "Pleonasmus"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse. Wirkung: wirkt eindringlich und betont das wiederholte Wort.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-009",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nJeder Tag zählt, jeder Moment zählt.",
+     "optionen": [
+      "Anapher",
+      "Inversion",
+      "Lautmalerei",
+      "Parenthese"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse. Wirkung: wirkt eindringlich und betont das wiederholte Wort.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-010",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas Wasser rauscht, das Wasser schwoll.",
+     "optionen": [
+      "Anapher",
+      "Litotes",
+      "Antithese",
+      "Enjambement"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse. Wirkung: wirkt eindringlich und betont das wiederholte Wort.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-011",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Wiederholung?",
+     "optionen": [
+      "mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang",
+      "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören",
+      "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt",
+      "Reihung ohne verbindende Konjunktionen"
+     ],
+     "loesung": "mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang",
+     "erklaerung": "Wiederholung: mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang. Beispiel: Es war kalt, so kalt, so unendlich kalt.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-012",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang?",
+     "optionen": [
+      "Wiederholung",
+      "Inversion",
+      "Apostrophe",
+      "Akkumulation"
+     ],
+     "loesung": "Wiederholung",
+     "erklaerung": "Beispiel: Nein, nein und nochmals nein!",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEs war kalt, so kalt, so unendlich kalt.",
+     "optionen": [
+      "Wiederholung",
+      "Alliteration",
+      "Neologismus",
+      "Akkumulation"
+     ],
+     "loesung": "Wiederholung",
+     "erklaerung": "Wiederholung: mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang. Wirkung: wirkt eindringlich und betont das Wiederholte.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-014",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nNein, nein und nochmals nein!",
+     "optionen": [
+      "Wiederholung",
+      "Akkumulation",
+      "Pleonasmus",
+      "Metapher"
+     ],
+     "loesung": "Wiederholung",
+     "erklaerung": "Wiederholung: mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang. Wirkung: wirkt eindringlich und betont das Wiederholte.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-015",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWarum nur, warum nur hast du das getan?",
+     "optionen": [
+      "Wiederholung",
+      "Alliteration",
+      "Enjambement",
+      "Rhetorische Frage"
+     ],
+     "loesung": "Wiederholung",
+     "erklaerung": "Wiederholung: mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang. Wirkung: wirkt eindringlich und betont das Wiederholte.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-016",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Parallelismus?",
+     "optionen": [
+      "gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen",
+      "Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern",
+      "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt",
+      "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)"
+     ],
+     "loesung": "gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen",
+     "erklaerung": "Parallelismus: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen. Beispiel: Der Himmel ist blau, das Gras ist grün.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen?",
+     "optionen": [
+      "Parallelismus",
+      "Metapher",
+      "Enjambement",
+      "Ironie"
+     ],
+     "loesung": "Parallelismus",
+     "erklaerung": "Beispiel: Ich gehe nach Hause, du gehst zur Schule.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-018",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDer Himmel ist blau, das Gras ist grün.",
+     "optionen": [
+      "Parallelismus",
+      "Hyperbel",
+      "Parenthese",
+      "Diminutiv"
+     ],
+     "loesung": "Parallelismus",
+     "erklaerung": "Parallelismus: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen. Wirkung: schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-019",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch gehe nach Hause, du gehst zur Schule.",
+     "optionen": [
+      "Parallelismus",
+      "Enjambement",
+      "Diminutiv",
+      "Neologismus"
+     ],
+     "loesung": "Parallelismus",
+     "erklaerung": "Parallelismus: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen. Wirkung: schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-020",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nLang war der Weg, schwer war die Last.",
+     "optionen": [
+      "Parallelismus",
+      "Neologismus",
+      "Pleonasmus",
+      "Metapher"
+     ],
+     "loesung": "Parallelismus",
+     "erklaerung": "Parallelismus: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen. Wirkung: schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Chiasmus?",
+     "optionen": [
+      "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A",
+      "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören",
+      "ein konkreter Gegenstand steht für eine abstrakte Idee",
+      "Verkleinerungsform, meist mit -chen oder -lein"
+     ],
+     "loesung": "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A",
+     "erklaerung": "Chiasmus: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A. Beispiel: Die Kunst ist lang, kurz ist das Leben.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A?",
+     "optionen": [
+      "Chiasmus",
+      "Wiederholung",
+      "Diminutiv",
+      "Pleonasmus"
+     ],
+     "loesung": "Chiasmus",
+     "erklaerung": "Beispiel: Eng war das Zimmer, die Fenster waren klein.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Kunst ist lang, kurz ist das Leben.",
+     "optionen": [
+      "Chiasmus",
+      "Klimax",
+      "Wiederholung",
+      "Ironie"
+     ],
+     "loesung": "Chiasmus",
+     "erklaerung": "Chiasmus: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A. Wirkung: spiegelt Satzteile kunstvoll und hebt Gegensätze hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEng war das Zimmer, die Fenster waren klein.",
+     "optionen": [
+      "Chiasmus",
+      "Diminutiv",
+      "Synästhesie",
+      "Symbol"
+     ],
+     "loesung": "Chiasmus",
+     "erklaerung": "Chiasmus: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A. Wirkung: spiegelt Satzteile kunstvoll und hebt Gegensätze hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch liebe den Sommer, den Winter hasse ich.",
+     "optionen": [
+      "Chiasmus",
+      "Neologismus",
+      "Diminutiv",
+      "Symbol"
+     ],
+     "loesung": "Chiasmus",
+     "erklaerung": "Chiasmus: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A. Wirkung: spiegelt Satzteile kunstvoll und hebt Gegensätze hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Pleonasmus?",
+     "optionen": [
+      "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt",
+      "bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen",
+      "Auslassung von Satzteilen, die man sich leicht ergänzen kann",
+      "Wortneuschöpfung"
+     ],
+     "loesung": "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt",
+     "erklaerung": "Pleonasmus: überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt. Beispiel: Auf dem Hof stand ein weißer Schimmel.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt?",
+     "optionen": [
+      "Pleonasmus",
+      "Chiasmus",
+      "Symbol",
+      "Parenthese"
+     ],
+     "loesung": "Pleonasmus",
+     "erklaerung": "Beispiel: Er zeichnete einen runden Kreis.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nAuf dem Hof stand ein weißer Schimmel.",
+     "optionen": [
+      "Pleonasmus",
+      "Neologismus",
+      "Litotes",
+      "Euphemismus"
+     ],
+     "loesung": "Pleonasmus",
+     "erklaerung": "Pleonasmus: überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt. Wirkung: verstärkt, wirkt aber oft überflüssig oder komisch.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr zeichnete einen runden Kreis.",
+     "optionen": [
+      "Pleonasmus",
+      "Klimax",
+      "Synästhesie",
+      "Oxymoron"
+     ],
+     "loesung": "Pleonasmus",
+     "erklaerung": "Pleonasmus: überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt. Wirkung: verstärkt, wirkt aber oft überflüssig oder komisch.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-030",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEin alter Greis saß auf der Bank.",
+     "optionen": [
+      "Pleonasmus",
+      "Wiederholung",
+      "Inversion",
+      "Enjambement"
+     ],
+     "loesung": "Pleonasmus",
+     "erklaerung": "Pleonasmus: überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt. Wirkung: verstärkt, wirkt aber oft überflüssig oder komisch.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-031",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Polysyndeton?",
+     "optionen": [
+      "Reihung mit gehäuft wiederholten Konjunktionen",
+      "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A",
+      "Umstellung der üblichen Wortstellung",
+      "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers"
+     ],
+     "loesung": "Reihung mit gehäuft wiederholten Konjunktionen",
+     "erklaerung": "Polysyndeton: Reihung mit gehäuft wiederholten Konjunktionen. Beispiel: Und es wallet und siedet und brauset und zischt.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-032",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Reihung mit gehäuft wiederholten Konjunktionen?",
+     "optionen": [
+      "Polysyndeton",
+      "Diminutiv",
+      "Pleonasmus",
+      "Ironie"
+     ],
+     "loesung": "Polysyndeton",
+     "erklaerung": "Beispiel: Wir aßen und tranken und lachten und sangen.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-033",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nUnd es wallet und siedet und brauset und zischt.",
+     "optionen": [
+      "Polysyndeton",
+      "Euphemismus",
+      "Klimax",
+      "Personifikation"
+     ],
+     "loesung": "Polysyndeton",
+     "erklaerung": "Polysyndeton: Reihung mit gehäuft wiederholten Konjunktionen. Wirkung: wirkt eindringlich und erzeugt einen Eindruck von Fülle.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-034",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWir aßen und tranken und lachten und sangen.",
+     "optionen": [
+      "Polysyndeton",
+      "Neologismus",
+      "Ironie",
+      "Pleonasmus"
+     ],
+     "loesung": "Polysyndeton",
+     "erklaerung": "Polysyndeton: Reihung mit gehäuft wiederholten Konjunktionen. Wirkung: wirkt eindringlich und erzeugt einen Eindruck von Fülle.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-035",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWeder Geld noch Ruhm noch Macht machten ihn glücklich.",
+     "optionen": [
+      "Polysyndeton",
+      "Parenthese",
+      "Neologismus",
+      "Lautmalerei"
+     ],
+     "loesung": "Polysyndeton",
+     "erklaerung": "Polysyndeton: Reihung mit gehäuft wiederholten Konjunktionen. Wirkung: wirkt eindringlich und erzeugt einen Eindruck von Fülle.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-036",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Asyndeton?",
+     "optionen": [
+      "Reihung ohne verbindende Konjunktionen",
+      "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+      "man sagt das Gegenteil von dem, was man meint",
+      "direkte Anrede abwesender Personen, Dinge oder Begriffe"
+     ],
+     "loesung": "Reihung ohne verbindende Konjunktionen",
+     "erklaerung": "Asyndeton: Reihung ohne verbindende Konjunktionen. Beispiel: Alles rennet, rettet, flüchtet.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-037",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Reihung ohne verbindende Konjunktionen?",
+     "optionen": [
+      "Asyndeton",
+      "Metapher",
+      "Diminutiv",
+      "Antithese"
+     ],
+     "loesung": "Asyndeton",
+     "erklaerung": "Beispiel: Wir lachten, tanzten, sangen.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smkl-038",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nAlles rennet, rettet, flüchtet.",
+     "optionen": [
+      "Asyndeton",
+      "Antithese",
+      "Vergleich",
+      "Synästhesie"
+     ],
+     "loesung": "Asyndeton",
+     "erklaerung": "Asyndeton: Reihung ohne verbindende Konjunktionen. Wirkung: erzeugt Tempo und Dynamik.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-039",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWir lachten, tanzten, sangen.",
+     "optionen": [
+      "Asyndeton",
+      "Metapher",
+      "Lautmalerei",
+      "Hyperbel"
+     ],
+     "loesung": "Asyndeton",
+     "erklaerung": "Asyndeton: Reihung ohne verbindende Konjunktionen. Wirkung: erzeugt Tempo und Dynamik.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-040",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie kam, grüßte, ging.",
+     "optionen": [
+      "Asyndeton",
+      "Rhetorische Frage",
+      "Parenthese",
+      "Personifikation"
+     ],
+     "loesung": "Asyndeton",
+     "erklaerung": "Asyndeton: Reihung ohne verbindende Konjunktionen. Wirkung: erzeugt Tempo und Dynamik.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smkl-041",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Alliteration",
+       "gleicher Anfangslaut aufeinanderfolgender Wörter"
+      ],
+      [
+       "Anapher",
+       "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse"
+      ],
+      [
+       "Wiederholung",
+       "mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang"
+      ],
+      [
+       "Parallelismus",
+       "gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smkl-042",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Mit Kind und Kegel kamen sie an.",
+       "Alliteration"
+      ],
+      [
+       "Das Wasser rauscht, das Wasser schwoll.",
+       "Anapher"
+      ],
+      [
+       "Warum nur, warum nur hast du das getan?",
+       "Wiederholung"
+      ],
+      [
+       "Lang war der Weg, schwer war die Last.",
+       "Parallelismus"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smkl-043",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Chiasmus",
+       "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A"
+      ],
+      [
+       "Pleonasmus",
+       "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt"
+      ],
+      [
+       "Polysyndeton",
+       "Reihung mit gehäuft wiederholten Konjunktionen"
+      ],
+      [
+       "Asyndeton",
+       "Reihung ohne verbindende Konjunktionen"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smkl-044",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Ich liebe den Sommer, den Winter hasse ich.",
+       "Chiasmus"
+      ],
+      [
+       "Ein alter Greis saß auf der Bank.",
+       "Pleonasmus"
+      ],
+      [
+       "Weder Geld noch Ruhm noch Macht machten ihn glücklich.",
+       "Polysyndeton"
+      ],
+      [
+       "Sie kam, grüßte, ging.",
+       "Asyndeton"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm-gegensatz",
+   "titel": "Gegensatz, Steigerung, Über- und Untertreibung",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "smge-001",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Antithese?",
+     "optionen": [
+      "Gegenüberstellung gegensätzlicher Begriffe oder Gedanken",
+      "Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren",
+      "ein konkreter Gegenstand steht für eine abstrakte Idee",
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse"
+     ],
+     "loesung": "Gegenüberstellung gegensätzlicher Begriffe oder Gedanken",
+     "erklaerung": "Antithese: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken. Beispiel: Heiß ist die Liebe, kalt ist der Schnee.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken?",
+     "optionen": [
+      "Antithese",
+      "Wiederholung",
+      "Symbol",
+      "Asyndeton"
+     ],
+     "loesung": "Antithese",
+     "erklaerung": "Beispiel: Gestern noch Freunde, heute Feinde.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-003",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nHeiß ist die Liebe, kalt ist der Schnee.",
+     "optionen": [
+      "Antithese",
+      "Klimax",
+      "Metapher",
+      "Pleonasmus"
+     ],
+     "loesung": "Antithese",
+     "erklaerung": "Antithese: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken. Wirkung: macht einen Gegensatz scharf sichtbar und erzeugt Spannung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-004",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nGestern noch Freunde, heute Feinde.",
+     "optionen": [
+      "Antithese",
+      "Rhetorische Frage",
+      "Personifikation",
+      "Asyndeton"
+     ],
+     "loesung": "Antithese",
+     "erklaerung": "Antithese: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken. Wirkung: macht einen Gegensatz scharf sichtbar und erzeugt Spannung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-005",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDer Geist ist willig, aber das Fleisch ist schwach.",
+     "optionen": [
+      "Antithese",
+      "Rhetorische Frage",
+      "Euphemismus",
+      "Klimax"
+     ],
+     "loesung": "Antithese",
+     "erklaerung": "Antithese: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken. Wirkung: macht einen Gegensatz scharf sichtbar und erzeugt Spannung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-006",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Oxymoron?",
+     "optionen": [
+      "Verbindung zweier sich widersprechender Begriffe in einem Ausdruck",
+      "Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A",
+      "man sagt das Gegenteil von dem, was man meint",
+      "Untertreibung durch Verneinung des Gegenteils"
+     ],
+     "loesung": "Verbindung zweier sich widersprechender Begriffe in einem Ausdruck",
+     "erklaerung": "Oxymoron: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck. Beispiel: Es war ein bittersüßer Abschied.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck?",
+     "optionen": [
+      "Oxymoron",
+      "Diminutiv",
+      "Vergleich",
+      "Symbol"
+     ],
+     "loesung": "Oxymoron",
+     "erklaerung": "Beispiel: Ein beredtes Schweigen erfüllte den Raum.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-008",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEs war ein bittersüßer Abschied.",
+     "optionen": [
+      "Oxymoron",
+      "Inversion",
+      "Klimax",
+      "Parenthese"
+     ],
+     "loesung": "Oxymoron",
+     "erklaerung": "Oxymoron: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck. Wirkung: erzeugt Spannung und zeigt widersprüchliche Gefühle.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-009",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEin beredtes Schweigen erfüllte den Raum.",
+     "optionen": [
+      "Oxymoron",
+      "Euphemismus",
+      "Rhetorische Frage",
+      "Anapher"
+     ],
+     "loesung": "Oxymoron",
+     "erklaerung": "Oxymoron: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck. Wirkung: erzeugt Spannung und zeigt widersprüchliche Gefühle.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-010",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie spürte eine eiskalte Glut.",
+     "optionen": [
+      "Oxymoron",
+      "Chiasmus",
+      "Vergleich",
+      "Enjambement"
+     ],
+     "loesung": "Oxymoron",
+     "erklaerung": "Oxymoron: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck. Wirkung: erzeugt Spannung und zeigt widersprüchliche Gefühle.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-011",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Paradoxon?",
+     "optionen": [
+      "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+      "gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen",
+      "Reihung mit gehäuft wiederholten Konjunktionen",
+      "mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang"
+     ],
+     "loesung": "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+     "erklaerung": "Paradoxon: scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt. Beispiel: Weniger ist mehr.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-012",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt?",
+     "optionen": [
+      "Paradoxon",
+      "Alliteration",
+      "Neologismus",
+      "Rhetorische Frage"
+     ],
+     "loesung": "Paradoxon",
+     "erklaerung": "Beispiel: Ich weiß, dass ich nichts weiß.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWeniger ist mehr.",
+     "optionen": [
+      "Paradoxon",
+      "Neologismus",
+      "Asyndeton",
+      "Parallelismus"
+     ],
+     "loesung": "Paradoxon",
+     "erklaerung": "Paradoxon: scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt. Wirkung: verblüfft und regt zum Nachdenken an.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-014",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch weiß, dass ich nichts weiß.",
+     "optionen": [
+      "Paradoxon",
+      "Parallelismus",
+      "Metapher",
+      "Synästhesie"
+     ],
+     "loesung": "Paradoxon",
+     "erklaerung": "Paradoxon: scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt. Wirkung: verblüfft und regt zum Nachdenken an.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-015",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDer Weg ist das Ziel.",
+     "optionen": [
+      "Paradoxon",
+      "Parallelismus",
+      "Rhetorische Frage",
+      "Asyndeton"
+     ],
+     "loesung": "Paradoxon",
+     "erklaerung": "Paradoxon: scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt. Wirkung: verblüfft und regt zum Nachdenken an.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-016",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Ironie?",
+     "optionen": [
+      "man sagt das Gegenteil von dem, was man meint",
+      "Wortneuschöpfung",
+      "Umstellung der üblichen Wortstellung",
+      "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers"
+     ],
+     "loesung": "man sagt das Gegenteil von dem, was man meint",
+     "erklaerung": "Ironie: man sagt das Gegenteil von dem, was man meint. Beispiel: (Es regnet in Strömen.) „Na super, herrliches Wetter heute!“",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: man sagt das Gegenteil von dem, was man meint?",
+     "optionen": [
+      "Ironie",
+      "Parenthese",
+      "Paradoxon",
+      "Polysyndeton"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Beispiel: (Er kommt eine Stunde zu spät.) „Du bist ja wieder sehr pünktlich.“",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-018",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\n(Es regnet in Strömen.) „Na super, herrliches Wetter heute!“",
+     "optionen": [
+      "Ironie",
+      "Personifikation",
+      "Chiasmus",
+      "Diminutiv"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Ironie: man sagt das Gegenteil von dem, was man meint. Wirkung: kritisiert oder verspottet auf indirekte Weise.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-019",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\n(Er kommt eine Stunde zu spät.) „Du bist ja wieder sehr pünktlich.“",
+     "optionen": [
+      "Ironie",
+      "Synästhesie",
+      "Apostrophe",
+      "Metapher"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Ironie: man sagt das Gegenteil von dem, was man meint. Wirkung: kritisiert oder verspottet auf indirekte Weise.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-020",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\n(Das Glas fällt herunter.) „Das hast du ja toll hinbekommen!“",
+     "optionen": [
+      "Ironie",
+      "Alliteration",
+      "Pleonasmus",
+      "Paradoxon"
+     ],
+     "loesung": "Ironie",
+     "erklaerung": "Ironie: man sagt das Gegenteil von dem, was man meint. Wirkung: kritisiert oder verspottet auf indirekte Weise.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Litotes?",
+     "optionen": [
+      "Untertreibung durch Verneinung des Gegenteils",
+      "ein konkreter Gegenstand steht für eine abstrakte Idee",
+      "Wortneuschöpfung",
+      "Vermischung verschiedener Sinneseindrücke"
+     ],
+     "loesung": "Untertreibung durch Verneinung des Gegenteils",
+     "erklaerung": "Litotes: Untertreibung durch Verneinung des Gegenteils. Beispiel: Das ist nicht schlecht.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Untertreibung durch Verneinung des Gegenteils?",
+     "optionen": [
+      "Litotes",
+      "Symbol",
+      "Vergleich",
+      "Polysyndeton"
+     ],
+     "loesung": "Litotes",
+     "erklaerung": "Beispiel: Er ist nicht unbegabt.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas ist nicht schlecht.",
+     "optionen": [
+      "Litotes",
+      "Metapher",
+      "Neologismus",
+      "Apostrophe"
+     ],
+     "loesung": "Litotes",
+     "erklaerung": "Litotes: Untertreibung durch Verneinung des Gegenteils. Wirkung: hebt etwas vorsichtig hervor, oft höflich oder ironisch.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr ist nicht unbegabt.",
+     "optionen": [
+      "Litotes",
+      "Personifikation",
+      "Synästhesie",
+      "Hyperbel"
+     ],
+     "loesung": "Litotes",
+     "erklaerung": "Litotes: Untertreibung durch Verneinung des Gegenteils. Wirkung: hebt etwas vorsichtig hervor, oft höflich oder ironisch.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas war kein kleiner Fehler.",
+     "optionen": [
+      "Litotes",
+      "Wiederholung",
+      "Klimax",
+      "Diminutiv"
+     ],
+     "loesung": "Litotes",
+     "erklaerung": "Litotes: Untertreibung durch Verneinung des Gegenteils. Wirkung: hebt etwas vorsichtig hervor, oft höflich oder ironisch.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist der Euphemismus?",
+     "optionen": [
+      "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt",
+      "Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht",
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+      "Reihung mit gehäuft wiederholten Konjunktionen"
+     ],
+     "loesung": "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt",
+     "erklaerung": "Euphemismus: Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt. Beispiel: Er ist von uns gegangen.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt?",
+     "optionen": [
+      "Euphemismus",
+      "Lautmalerei",
+      "Klimax",
+      "Parenthese"
+     ],
+     "loesung": "Euphemismus",
+     "erklaerung": "Beispiel: Die Preise werden angepasst.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr ist von uns gegangen.",
+     "optionen": [
+      "Euphemismus",
+      "Klimax",
+      "Anapher",
+      "Rhetorische Frage"
+     ],
+     "loesung": "Euphemismus",
+     "erklaerung": "Euphemismus: Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt. Wirkung: mildert ab oder verschleiert etwas Unangenehmes.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Preise werden angepasst.",
+     "optionen": [
+      "Euphemismus",
+      "Inversion",
+      "Parallelismus",
+      "Neologismus"
+     ],
+     "loesung": "Euphemismus",
+     "erklaerung": "Euphemismus: Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt. Wirkung: mildert ab oder verschleiert etwas Unangenehmes.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-030",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie ist vollschlank.",
+     "optionen": [
+      "Euphemismus",
+      "Chiasmus",
+      "Asyndeton",
+      "Akkumulation"
+     ],
+     "loesung": "Euphemismus",
+     "erklaerung": "Euphemismus: Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt. Wirkung: mildert ab oder verschleiert etwas Unangenehmes.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-031",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Hyperbel?",
+     "optionen": [
+      "starke Übertreibung",
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+      "Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben",
+      "Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren"
+     ],
+     "loesung": "starke Übertreibung",
+     "erklaerung": "Hyperbel: starke Übertreibung. Beispiel: Ich habe dir das schon tausendmal gesagt.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-032",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: starke Übertreibung?",
+     "optionen": [
+      "Hyperbel",
+      "Asyndeton",
+      "Lautmalerei",
+      "Polysyndeton"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Beispiel: Ich sterbe vor Hunger.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-033",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch habe dir das schon tausendmal gesagt.",
+     "optionen": [
+      "Hyperbel",
+      "Wiederholung",
+      "Ellipse",
+      "Polysyndeton"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Hyperbel: starke Übertreibung. Wirkung: verstärkt eine Aussage, oft mit komischer Wirkung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-034",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch sterbe vor Hunger.",
+     "optionen": [
+      "Hyperbel",
+      "Anapher",
+      "Parallelismus",
+      "Personifikation"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Hyperbel: starke Übertreibung. Wirkung: verstärkt eine Aussage, oft mit komischer Wirkung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-035",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Schlange vor dem Kino war kilometerlang.",
+     "optionen": [
+      "Hyperbel",
+      "Anapher",
+      "Wiederholung",
+      "Klimax"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Hyperbel: starke Übertreibung. Wirkung: verstärkt eine Aussage, oft mit komischer Wirkung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-036",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Klimax?",
+     "optionen": [
+      "Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren",
+      "Vermischung verschiedener Sinneseindrücke",
+      "zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden",
+      "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt"
+     ],
+     "loesung": "Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren",
+     "erklaerung": "Klimax: Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren. Beispiel: Er war müde, erschöpft, völlig am Ende.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-037",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren?",
+     "optionen": [
+      "Klimax",
+      "Chiasmus",
+      "Alliteration",
+      "Lautmalerei"
+     ],
+     "loesung": "Klimax",
+     "erklaerung": "Beispiel: Erst Tage, dann Wochen, schließlich Jahre.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smge-038",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr war müde, erschöpft, völlig am Ende.",
+     "optionen": [
+      "Klimax",
+      "Lautmalerei",
+      "Vergleich",
+      "Neologismus"
+     ],
+     "loesung": "Klimax",
+     "erklaerung": "Klimax: Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren. Wirkung: steigert die Spannung und betont das letzte Glied.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-039",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nErst Tage, dann Wochen, schließlich Jahre.",
+     "optionen": [
+      "Klimax",
+      "Lautmalerei",
+      "Diminutiv",
+      "Alliteration"
+     ],
+     "loesung": "Klimax",
+     "erklaerung": "Klimax: Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren. Wirkung: steigert die Spannung und betont das letzte Glied.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-040",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nSie flüsterte, sie sprach, sie schrie.",
+     "optionen": [
+      "Klimax",
+      "Diminutiv",
+      "Polysyndeton",
+      "Parenthese"
+     ],
+     "loesung": "Klimax",
+     "erklaerung": "Klimax: Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren. Wirkung: steigert die Spannung und betont das letzte Glied.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smge-041",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Antithese",
+       "Gegenüberstellung gegensätzlicher Begriffe oder Gedanken"
+      ],
+      [
+       "Oxymoron",
+       "Verbindung zweier sich widersprechender Begriffe in einem Ausdruck"
+      ],
+      [
+       "Paradoxon",
+       "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt"
+      ],
+      [
+       "Ironie",
+       "man sagt das Gegenteil von dem, was man meint"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smge-042",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Der Geist ist willig, aber das Fleisch ist schwach.",
+       "Antithese"
+      ],
+      [
+       "Sie spürte eine eiskalte Glut.",
+       "Oxymoron"
+      ],
+      [
+       "Der Weg ist das Ziel.",
+       "Paradoxon"
+      ],
+      [
+       "(Das Glas fällt herunter.) „Das hast du ja toll hinbekommen!“",
+       "Ironie"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smge-043",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Litotes",
+       "Untertreibung durch Verneinung des Gegenteils"
+      ],
+      [
+       "Euphemismus",
+       "Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt"
+      ],
+      [
+       "Hyperbel",
+       "starke Übertreibung"
+      ],
+      [
+       "Klimax",
+       "Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smge-044",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Das war kein kleiner Fehler.",
+       "Litotes"
+      ],
+      [
+       "Sie ist vollschlank.",
+       "Euphemismus"
+      ],
+      [
+       "Die Schlange vor dem Kino war kilometerlang.",
+       "Hyperbel"
+      ],
+      [
+       "Sie flüsterte, sie sprach, sie schrie.",
+       "Klimax"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm-satzbau",
+   "titel": "Satzbau und Anrede: Ellipse, Inversion und Co.",
+   "ebene": "grundlagen",
+   "voraussetzungen": [],
+   "aufgaben": [
+    {
+     "id": "smsb-001",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Ellipse?",
+     "optionen": [
+      "Auslassung von Satzteilen, die man sich leicht ergänzen kann",
+      "ein konkreter Gegenstand steht für eine abstrakte Idee",
+      "Verbindung zweier sich widersprechender Begriffe in einem Ausdruck",
+      "bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen"
+     ],
+     "loesung": "Auslassung von Satzteilen, die man sich leicht ergänzen kann",
+     "erklaerung": "Ellipse: Auslassung von Satzteilen, die man sich leicht ergänzen kann. Beispiel: Ende gut, alles gut.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Auslassung von Satzteilen, die man sich leicht ergänzen kann?",
+     "optionen": [
+      "Ellipse",
+      "Enjambement",
+      "Synästhesie",
+      "Vergleich"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Beispiel: Je früher, desto besser.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-003",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEnde gut, alles gut.",
+     "optionen": [
+      "Ellipse",
+      "Chiasmus",
+      "Apostrophe",
+      "Akkumulation"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Ellipse: Auslassung von Satzteilen, die man sich leicht ergänzen kann. Wirkung: verknappt die Aussage und erzeugt Tempo oder Spannung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-004",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nJe früher, desto besser.",
+     "optionen": [
+      "Ellipse",
+      "Symbol",
+      "Asyndeton",
+      "Akkumulation"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Ellipse: Auslassung von Satzteilen, die man sich leicht ergänzen kann. Wirkung: verknappt die Aussage und erzeugt Tempo oder Spannung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-005",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nUnd jetzt?",
+     "optionen": [
+      "Ellipse",
+      "Neologismus",
+      "Lautmalerei",
+      "Oxymoron"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Ellipse: Auslassung von Satzteilen, die man sich leicht ergänzen kann. Wirkung: verknappt die Aussage und erzeugt Tempo oder Spannung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-006",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist das Enjambement?",
+     "optionen": [
+      "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers",
+      "Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse",
+      "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+      "Reihung ohne verbindende Konjunktionen"
+     ],
+     "loesung": "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers",
+     "erklaerung": "Enjambement: Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers. Beispiel: Ich warte auf den Tag, / an dem du endlich kommst.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers?",
+     "optionen": [
+      "Enjambement",
+      "Apostrophe",
+      "Pleonasmus",
+      "Anapher"
+     ],
+     "loesung": "Enjambement",
+     "erklaerung": "Beispiel: Die Straße liegt so leer / und still im Abendlicht.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-008",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch warte auf den Tag, / an dem du endlich kommst.",
+     "optionen": [
+      "Enjambement",
+      "Polysyndeton",
+      "Litotes",
+      "Personifikation"
+     ],
+     "loesung": "Enjambement",
+     "erklaerung": "Enjambement: Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers. Wirkung: erzeugt einen fließenden Übergang und hebt den Versanfang hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-009",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDie Straße liegt so leer / und still im Abendlicht.",
+     "optionen": [
+      "Enjambement",
+      "Pleonasmus",
+      "Parenthese",
+      "Parallelismus"
+     ],
+     "loesung": "Enjambement",
+     "erklaerung": "Enjambement: Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers. Wirkung: erzeugt einen fließenden Übergang und hebt den Versanfang hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-010",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIch sah sie lange an / und schwieg.",
+     "optionen": [
+      "Enjambement",
+      "Ellipse",
+      "Apostrophe",
+      "Litotes"
+     ],
+     "loesung": "Enjambement",
+     "erklaerung": "Enjambement: Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers. Wirkung: erzeugt einen fließenden Übergang und hebt den Versanfang hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-011",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Inversion?",
+     "optionen": [
+      "Umstellung der üblichen Wortstellung",
+      "Reihung mit gehäuft wiederholten Konjunktionen",
+      "Nachahmung von Geräuschen durch Wörter (Onomatopoesie)",
+      "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt"
+     ],
+     "loesung": "Umstellung der üblichen Wortstellung",
+     "erklaerung": "Inversion: Umstellung der üblichen Wortstellung. Beispiel: Groß war die Freude.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-012",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Umstellung der üblichen Wortstellung?",
+     "optionen": [
+      "Inversion",
+      "Vergleich",
+      "Neologismus",
+      "Paradoxon"
+     ],
+     "loesung": "Inversion",
+     "erklaerung": "Beispiel: Ins Zimmer trat ein Mann.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nGroß war die Freude.",
+     "optionen": [
+      "Inversion",
+      "Oxymoron",
+      "Euphemismus",
+      "Wiederholung"
+     ],
+     "loesung": "Inversion",
+     "erklaerung": "Inversion: Umstellung der üblichen Wortstellung. Wirkung: hebt das vorangestellte Wort hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-014",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIns Zimmer trat ein Mann.",
+     "optionen": [
+      "Inversion",
+      "Anapher",
+      "Ironie",
+      "Synästhesie"
+     ],
+     "loesung": "Inversion",
+     "erklaerung": "Inversion: Umstellung der üblichen Wortstellung. Wirkung: hebt das vorangestellte Wort hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-015",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nGering ist die Hoffnung.",
+     "optionen": [
+      "Inversion",
+      "Personifikation",
+      "Asyndeton",
+      "Metapher"
+     ],
+     "loesung": "Inversion",
+     "erklaerung": "Inversion: Umstellung der üblichen Wortstellung. Wirkung: hebt das vorangestellte Wort hervor.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-016",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Parenthese?",
+     "optionen": [
+      "Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern",
+      "Auslassung von Satzteilen, die man sich leicht ergänzen kann",
+      "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören",
+      "Verbindung zweier sich widersprechender Begriffe in einem Ausdruck"
+     ],
+     "loesung": "Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern",
+     "erklaerung": "Parenthese: Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern. Beispiel: Mein Bruder – er ist zwei Jahre älter – studiert in Köln.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern?",
+     "optionen": [
+      "Parenthese",
+      "Personifikation",
+      "Hyperbel",
+      "Ironie"
+     ],
+     "loesung": "Parenthese",
+     "erklaerung": "Beispiel: Gestern, das muss ich zugeben, war ich zu müde.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-018",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nMein Bruder – er ist zwei Jahre älter – studiert in Köln.",
+     "optionen": [
+      "Parenthese",
+      "Metapher",
+      "Polysyndeton",
+      "Parallelismus"
+     ],
+     "loesung": "Parenthese",
+     "erklaerung": "Parenthese: Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern. Wirkung: liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-019",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nGestern, das muss ich zugeben, war ich zu müde.",
+     "optionen": [
+      "Parenthese",
+      "Litotes",
+      "Metapher",
+      "Diminutiv"
+     ],
+     "loesung": "Parenthese",
+     "erklaerung": "Parenthese: Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern. Wirkung: liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-020",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nDas Ergebnis (und das überraschte alle) war eindeutig.",
+     "optionen": [
+      "Parenthese",
+      "Ironie",
+      "Wiederholung",
+      "Personifikation"
+     ],
+     "loesung": "Parenthese",
+     "erklaerung": "Parenthese: Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern. Wirkung: liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die rhetorische Frage?",
+     "optionen": [
+      "Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht",
+      "Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern",
+      "zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden",
+      "Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben"
+     ],
+     "loesung": "Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht",
+     "erklaerung": "Rhetorische Frage: Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht. Beispiel: Ist das nicht wunderbar?",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht?",
+     "optionen": [
+      "Rhetorische Frage",
+      "Chiasmus",
+      "Klimax",
+      "Inversion"
+     ],
+     "loesung": "Rhetorische Frage",
+     "erklaerung": "Beispiel: Wie oft soll ich das noch sagen?",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIst das nicht wunderbar?",
+     "optionen": [
+      "Rhetorische Frage",
+      "Neologismus",
+      "Oxymoron",
+      "Klimax"
+     ],
+     "loesung": "Rhetorische Frage",
+     "erklaerung": "Rhetorische Frage: Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht. Wirkung: bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWie oft soll ich das noch sagen?",
+     "optionen": [
+      "Rhetorische Frage",
+      "Enjambement",
+      "Asyndeton",
+      "Diminutiv"
+     ],
+     "loesung": "Rhetorische Frage",
+     "erklaerung": "Rhetorische Frage: Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht. Wirkung: bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nWer möchte schon verlieren?",
+     "optionen": [
+      "Rhetorische Frage",
+      "Polysyndeton",
+      "Parallelismus",
+      "Oxymoron"
+     ],
+     "loesung": "Rhetorische Frage",
+     "erklaerung": "Rhetorische Frage: Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht. Wirkung: bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Apostrophe?",
+     "optionen": [
+      "direkte Anrede abwesender Personen, Dinge oder Begriffe",
+      "scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt",
+      "Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern",
+      "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt"
+     ],
+     "loesung": "direkte Anrede abwesender Personen, Dinge oder Begriffe",
+     "erklaerung": "Apostrophe: direkte Anrede abwesender Personen, Dinge oder Begriffe. Beispiel: O Mond, wie still du wanderst!",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: direkte Anrede abwesender Personen, Dinge oder Begriffe?",
+     "optionen": [
+      "Apostrophe",
+      "Parallelismus",
+      "Euphemismus",
+      "Antithese"
+     ],
+     "loesung": "Apostrophe",
+     "erklaerung": "Beispiel: Ihr Berge, lebt wohl!",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nO Mond, wie still du wanderst!",
+     "optionen": [
+      "Apostrophe",
+      "Symbol",
+      "Chiasmus",
+      "Metapher"
+     ],
+     "loesung": "Apostrophe",
+     "erklaerung": "Apostrophe: direkte Anrede abwesender Personen, Dinge oder Begriffe. Wirkung: wirkt feierlich und gefühlvoll.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nIhr Berge, lebt wohl!",
+     "optionen": [
+      "Apostrophe",
+      "Diminutiv",
+      "Vergleich",
+      "Polysyndeton"
+     ],
+     "loesung": "Apostrophe",
+     "erklaerung": "Apostrophe: direkte Anrede abwesender Personen, Dinge oder Begriffe. Wirkung: wirkt feierlich und gefühlvoll.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-030",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nFreiheit, du bist mein Ziel!",
+     "optionen": [
+      "Apostrophe",
+      "Rhetorische Frage",
+      "Neologismus",
+      "Ellipse"
+     ],
+     "loesung": "Apostrophe",
+     "erklaerung": "Apostrophe: direkte Anrede abwesender Personen, Dinge oder Begriffe. Wirkung: wirkt feierlich und gefühlvoll.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-031",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Was ist die Akkumulation?",
+     "optionen": [
+      "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören",
+      "Umstellung der üblichen Wortstellung",
+      "überflüssige Doppelung: eine Eigenschaft wird genannt, die schon im Wort steckt",
+      "ein konkreter Gegenstand steht für eine abstrakte Idee"
+     ],
+     "loesung": "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören",
+     "erklaerung": "Akkumulation: Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören. Beispiel: Tische, Stühle, Schränke und Betten standen im Hof.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-032",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel ist das: Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören?",
+     "optionen": [
+      "Akkumulation",
+      "Enjambement",
+      "Antithese",
+      "Metapher"
+     ],
+     "loesung": "Akkumulation",
+     "erklaerung": "Beispiel: Äpfel, Birnen, Pflaumen lagen im Korb.",
+     "tags": [
+      "begriff"
+     ]
+    },
+    {
+     "id": "smsb-033",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nTische, Stühle, Schränke und Betten standen im Hof.",
+     "optionen": [
+      "Akkumulation",
+      "Paradoxon",
+      "Oxymoron",
+      "Neologismus"
+     ],
+     "loesung": "Akkumulation",
+     "erklaerung": "Akkumulation: Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören. Wirkung: erzeugt einen Eindruck von Fülle und Vielfalt.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-034",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nÄpfel, Birnen, Pflaumen lagen im Korb.",
+     "optionen": [
+      "Akkumulation",
+      "Wiederholung",
+      "Antithese",
+      "Diminutiv"
+     ],
+     "loesung": "Akkumulation",
+     "erklaerung": "Akkumulation: Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören. Wirkung: erzeugt einen Eindruck von Fülle und Vielfalt.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-035",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welches Stilmittel steckt in diesem Satz?\nEr schrie, tobte, fluchte.",
+     "optionen": [
+      "Akkumulation",
+      "Oxymoron",
+      "Ellipse",
+      "Inversion"
+     ],
+     "loesung": "Akkumulation",
+     "erklaerung": "Akkumulation: Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören. Wirkung: erzeugt einen Eindruck von Fülle und Vielfalt.",
+     "tags": [
+      "erkennen"
+     ]
+    },
+    {
+     "id": "smsb-036",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Ellipse",
+       "Auslassung von Satzteilen, die man sich leicht ergänzen kann"
+      ],
+      [
+       "Enjambement",
+       "Zeilensprung: Der Satz geht über das Versende hinaus in den nächsten Vers"
+      ],
+      [
+       "Inversion",
+       "Umstellung der üblichen Wortstellung"
+      ],
+      [
+       "Parenthese",
+       "Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smsb-037",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Und jetzt?",
+       "Ellipse"
+      ],
+      [
+       "Ich sah sie lange an / und schwieg.",
+       "Enjambement"
+      ],
+      [
+       "Gering ist die Hoffnung.",
+       "Inversion"
+      ],
+      [
+       "Das Ergebnis (und das überraschte alle) war eindeutig.",
+       "Parenthese"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smsb-038",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne die Stilmittel ihrer Erklärung zu.",
+     "loesung": [
+      [
+       "Rhetorische Frage",
+       "Frage, auf die keine Antwort erwartet wird, weil sie schon feststeht"
+      ],
+      [
+       "Apostrophe",
+       "direkte Anrede abwesender Personen, Dinge oder Begriffe"
+      ],
+      [
+       "Akkumulation",
+       "Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören"
+      ]
+     ],
+     "erklaerung": "Die Erklärung beschreibt, woran man das Stilmittel erkennt.",
+     "tags": [
+      "zuordnen"
+     ]
+    },
+    {
+     "id": "smsb-039",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Beispielsatz sein Stilmittel zu.",
+     "loesung": [
+      [
+       "Wer möchte schon verlieren?",
+       "Rhetorische Frage"
+      ],
+      [
+       "Freiheit, du bist mein Ziel!",
+       "Apostrophe"
+      ],
+      [
+       "Er schrie, tobte, fluchte.",
+       "Akkumulation"
+      ]
+     ],
+     "erklaerung": "Achte auf das Merkmal, das den Satz prägt.",
+     "tags": [
+      "zuordnen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm-wirkung",
+   "titel": "Wirkung sprachlicher Mittel",
+   "ebene": "aufbau",
+   "voraussetzungen": [
+    "sm-bilder",
+    "sm-klang",
+    "sm-gegensatz",
+    "sm-satzbau"
+   ],
+   "aufgaben": [
+    {
+     "id": "smwi-001",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Alliteration typischerweise?",
+     "optionen": [
+      "macht den Satz klangvoll und leicht einprägsam",
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+      "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene",
+      "hebt etwas vorsichtig hervor, oft höflich oder ironisch"
+     ],
+     "loesung": "macht den Satz klangvoll und leicht einprägsam",
+     "erklaerung": "Beispiel: Milch macht müde Männer munter.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Anapher typischerweise?",
+     "optionen": [
+      "wirkt eindringlich und betont das wiederholte Wort",
+      "verstärkt den Sinneseindruck",
+      "hebt das vorangestellte Wort hervor",
+      "steigert die Spannung und betont das letzte Glied"
+     ],
+     "loesung": "wirkt eindringlich und betont das wiederholte Wort",
+     "erklaerung": "Beispiel: Nie wieder Krieg, nie wieder Hass!",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-003",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Antithese typischerweise?",
+     "optionen": [
+      "macht einen Gegensatz scharf sichtbar und erzeugt Spannung",
+      "verdichtet eine tiefere Bedeutung in einem Bild",
+      "zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen",
+      "macht eine Eigenschaft anschaulich"
+     ],
+     "loesung": "macht einen Gegensatz scharf sichtbar und erzeugt Spannung",
+     "erklaerung": "Beispiel: Heiß ist die Liebe, kalt ist der Schnee.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-004",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat der Chiasmus typischerweise?",
+     "optionen": [
+      "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor",
+      "macht eine Eigenschaft anschaulich",
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+      "macht Geräusche hörbar und die Szene lebendig"
+     ],
+     "loesung": "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor",
+     "erklaerung": "Beispiel: Die Kunst ist lang, kurz ist das Leben.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-005",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Ellipse typischerweise?",
+     "optionen": [
+      "verknappt die Aussage und erzeugt Tempo oder Spannung",
+      "verstärkt den Sinneseindruck",
+      "erzeugt Spannung und zeigt widersprüchliche Gefühle",
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus"
+     ],
+     "loesung": "verknappt die Aussage und erzeugt Tempo oder Spannung",
+     "erklaerung": "Beispiel: Ende gut, alles gut.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-006",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Enjambement typischerweise?",
+     "optionen": [
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+      "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene",
+      "wirkt eindringlich und erzeugt einen Eindruck von Fülle"
+     ],
+     "loesung": "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+     "erklaerung": "Beispiel: Ich warte auf den Tag, / an dem du endlich kommst.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat der Euphemismus typischerweise?",
+     "optionen": [
+      "mildert ab oder verschleiert etwas Unangenehmes",
+      "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor",
+      "erzeugt Tempo und Dynamik",
+      "wirkt feierlich und gefühlvoll"
+     ],
+     "loesung": "mildert ab oder verschleiert etwas Unangenehmes",
+     "erklaerung": "Beispiel: Er ist von uns gegangen.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-008",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Hyperbel typischerweise?",
+     "optionen": [
+      "verstärkt eine Aussage, oft mit komischer Wirkung",
+      "schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich",
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+      "erzeugt Tempo und Dynamik"
+     ],
+     "loesung": "verstärkt eine Aussage, oft mit komischer Wirkung",
+     "erklaerung": "Beispiel: Ich habe dir das schon tausendmal gesagt.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-009",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Ironie typischerweise?",
+     "optionen": [
+      "kritisiert oder verspottet auf indirekte Weise",
+      "verstärkt den Sinneseindruck",
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+      "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene"
+     ],
+     "loesung": "kritisiert oder verspottet auf indirekte Weise",
+     "erklaerung": "Beispiel: (Es regnet in Strömen.) „Na super, herrliches Wetter heute!“",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-010",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Klimax typischerweise?",
+     "optionen": [
+      "steigert die Spannung und betont das letzte Glied",
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor"
+     ],
+     "loesung": "steigert die Spannung und betont das letzte Glied",
+     "erklaerung": "Beispiel: Er war müde, erschöpft, völlig am Ende.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-011",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Metapher typischerweise?",
+     "optionen": [
+      "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene",
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+      "verblüfft und regt zum Nachdenken an",
+      "hebt das vorangestellte Wort hervor"
+     ],
+     "loesung": "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene",
+     "erklaerung": "Beispiel: Das Leben ist eine Achterbahn.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-012",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat der Neologismus typischerweise?",
+     "optionen": [
+      "zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen",
+      "verknappt die Aussage und erzeugt Tempo oder Spannung",
+      "wirkt eindringlich und erzeugt einen Eindruck von Fülle",
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss"
+     ],
+     "loesung": "zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen",
+     "erklaerung": "Beispiel: Viele Schüler sind heute echte Smombies.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Oxymoron typischerweise?",
+     "optionen": [
+      "erzeugt Spannung und zeigt widersprüchliche Gefühle",
+      "macht eine Eigenschaft anschaulich",
+      "wirkt eindringlich und betont das Wiederholte",
+      "hebt das vorangestellte Wort hervor"
+     ],
+     "loesung": "erzeugt Spannung und zeigt widersprüchliche Gefühle",
+     "erklaerung": "Beispiel: Es war ein bittersüßer Abschied.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-014",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat der Parallelismus typischerweise?",
+     "optionen": [
+      "schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich",
+      "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene",
+      "verblüfft und regt zum Nachdenken an",
+      "bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung"
+     ],
+     "loesung": "schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich",
+     "erklaerung": "Beispiel: Der Himmel ist blau, das Gras ist grün.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-015",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Personifikation typischerweise?",
+     "optionen": [
+      "macht die Darstellung lebendig und anschaulich",
+      "macht den Satz klangvoll und leicht einprägsam",
+      "erzeugt einen Eindruck von Fülle und Vielfalt",
+      "schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich"
+     ],
+     "loesung": "macht die Darstellung lebendig und anschaulich",
+     "erklaerung": "Beispiel: Die Sonne lacht vom Himmel.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-016",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat der Pleonasmus typischerweise?",
+     "optionen": [
+      "verstärkt, wirkt aber oft überflüssig oder komisch",
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+      "steigert die Spannung und betont das letzte Glied",
+      "verstärkt eine Aussage, oft mit komischer Wirkung"
+     ],
+     "loesung": "verstärkt, wirkt aber oft überflüssig oder komisch",
+     "erklaerung": "Beispiel: Auf dem Hof stand ein weißer Schimmel.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die rhetorische Frage typischerweise?",
+     "optionen": [
+      "bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung",
+      "verblüfft und regt zum Nachdenken an",
+      "macht die Darstellung lebendig und anschaulich",
+      "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene"
+     ],
+     "loesung": "bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung",
+     "erklaerung": "Beispiel: Ist das nicht wunderbar?",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-018",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Symbol typischerweise?",
+     "optionen": [
+      "verdichtet eine tiefere Bedeutung in einem Bild",
+      "mildert ab oder verschleiert etwas Unangenehmes",
+      "wirkt eindringlich und erzeugt einen Eindruck von Fülle",
+      "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor"
+     ],
+     "loesung": "verdichtet eine tiefere Bedeutung in einem Bild",
+     "erklaerung": "Beispiel: In ihrem Fenster brannte jede Nacht eine Kerze.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-019",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat der Vergleich typischerweise?",
+     "optionen": [
+      "macht eine Eigenschaft anschaulich",
+      "erzeugt einen Eindruck von Fülle und Vielfalt",
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+      "verblüfft und regt zum Nachdenken an"
+     ],
+     "loesung": "macht eine Eigenschaft anschaulich",
+     "erklaerung": "Beispiel: Er ist stark wie ein Bär.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-020",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Wiederholung typischerweise?",
+     "optionen": [
+      "wirkt eindringlich und betont das Wiederholte",
+      "macht eine Eigenschaft anschaulich",
+      "kritisiert oder verspottet auf indirekte Weise",
+      "mildert ab oder verschleiert etwas Unangenehmes"
+     ],
+     "loesung": "wirkt eindringlich und betont das Wiederholte",
+     "erklaerung": "Beispiel: Es war kalt, so kalt, so unendlich kalt.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Akkumulation typischerweise?",
+     "optionen": [
+      "erzeugt einen Eindruck von Fülle und Vielfalt",
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+      "hebt etwas vorsichtig hervor, oft höflich oder ironisch",
+      "erzeugt Spannung und zeigt widersprüchliche Gefühle"
+     ],
+     "loesung": "erzeugt einen Eindruck von Fülle und Vielfalt",
+     "erklaerung": "Beispiel: Tische, Stühle, Schränke und Betten standen im Hof.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Lautmalerei typischerweise?",
+     "optionen": [
+      "macht Geräusche hörbar und die Szene lebendig",
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+      "macht einen Gegensatz scharf sichtbar und erzeugt Spannung",
+      "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor"
+     ],
+     "loesung": "macht Geräusche hörbar und die Szene lebendig",
+     "erklaerung": "Beispiel: Der Hund bellt: Wau, wau!",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Paradoxon typischerweise?",
+     "optionen": [
+      "verblüfft und regt zum Nachdenken an",
+      "macht den Satz klangvoll und leicht einprägsam",
+      "wirkt eindringlich und betont das wiederholte Wort",
+      "wirkt eindringlich und betont das Wiederholte"
+     ],
+     "loesung": "verblüfft und regt zum Nachdenken an",
+     "erklaerung": "Beispiel: Weniger ist mehr.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Synästhesie typischerweise?",
+     "optionen": [
+      "verstärkt den Sinneseindruck",
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+      "verstärkt eine Aussage, oft mit komischer Wirkung"
+     ],
+     "loesung": "verstärkt den Sinneseindruck",
+     "erklaerung": "Beispiel: Das schreiende Rot fiel sofort auf.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Litotes typischerweise?",
+     "optionen": [
+      "hebt etwas vorsichtig hervor, oft höflich oder ironisch",
+      "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor",
+      "verdichtet eine tiefere Bedeutung in einem Bild",
+      "wirkt eindringlich und betont das Wiederholte"
+     ],
+     "loesung": "hebt etwas vorsichtig hervor, oft höflich oder ironisch",
+     "erklaerung": "Beispiel: Das ist nicht schlecht.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Inversion typischerweise?",
+     "optionen": [
+      "hebt das vorangestellte Wort hervor",
+      "verdichtet eine tiefere Bedeutung in einem Bild",
+      "erzeugt Spannung und zeigt widersprüchliche Gefühle",
+      "macht Geräusche hörbar und die Szene lebendig"
+     ],
+     "loesung": "hebt das vorangestellte Wort hervor",
+     "erklaerung": "Beispiel: Groß war die Freude.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Parenthese typischerweise?",
+     "optionen": [
+      "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+      "wirkt eindringlich und betont das wiederholte Wort",
+      "zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen",
+      "macht die Darstellung lebendig und anschaulich"
+     ],
+     "loesung": "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss",
+     "erklaerung": "Beispiel: Mein Bruder – er ist zwei Jahre älter – studiert in Köln.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Diminutiv typischerweise?",
+     "optionen": [
+      "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+      "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor",
+      "macht einen Gegensatz scharf sichtbar und erzeugt Spannung",
+      "verstärkt, wirkt aber oft überflüssig oder komisch"
+     ],
+     "loesung": "verniedlicht, drückt Zuneigung oder auch Abwertung aus",
+     "erklaerung": "Beispiel: Im Gärtchen spielte ein Kätzchen.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat die Apostrophe typischerweise?",
+     "optionen": [
+      "wirkt feierlich und gefühlvoll",
+      "verstärkt eine Aussage, oft mit komischer Wirkung",
+      "macht Geräusche hörbar und die Szene lebendig",
+      "zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen"
+     ],
+     "loesung": "wirkt feierlich und gefühlvoll",
+     "erklaerung": "Beispiel: O Mond, wie still du wanderst!",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-030",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Asyndeton typischerweise?",
+     "optionen": [
+      "erzeugt Tempo und Dynamik",
+      "kritisiert oder verspottet auf indirekte Weise",
+      "verknappt die Aussage und erzeugt Tempo oder Spannung",
+      "verdichtet eine tiefere Bedeutung in einem Bild"
+     ],
+     "loesung": "erzeugt Tempo und Dynamik",
+     "erklaerung": "Beispiel: Alles rennet, rettet, flüchtet.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-031",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Wirkung hat das Polysyndeton typischerweise?",
+     "optionen": [
+      "wirkt eindringlich und erzeugt einen Eindruck von Fülle",
+      "erzeugt einen fließenden Übergang und hebt den Versanfang hervor",
+      "hebt etwas vorsichtig hervor, oft höflich oder ironisch",
+      "verstärkt eine Aussage, oft mit komischer Wirkung"
+     ],
+     "loesung": "wirkt eindringlich und erzeugt einen Eindruck von Fülle",
+     "erklaerung": "Beispiel: Und es wallet und siedet und brauset und zischt.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-032",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Metapher",
+       "macht Abstraktes anschaulich und eröffnet eine neue Bedeutungsebene"
+      ],
+      [
+       "Vergleich",
+       "macht eine Eigenschaft anschaulich"
+      ],
+      [
+       "Personifikation",
+       "macht die Darstellung lebendig und anschaulich"
+      ],
+      [
+       "Symbol",
+       "verdichtet eine tiefere Bedeutung in einem Bild"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-033",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Synästhesie",
+       "verstärkt den Sinneseindruck"
+      ],
+      [
+       "Lautmalerei",
+       "macht Geräusche hörbar und die Szene lebendig"
+      ],
+      [
+       "Neologismus",
+       "zieht Aufmerksamkeit auf sich und benennt neue Erscheinungen"
+      ],
+      [
+       "Diminutiv",
+       "verniedlicht, drückt Zuneigung oder auch Abwertung aus"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-034",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Alliteration",
+       "macht den Satz klangvoll und leicht einprägsam"
+      ],
+      [
+       "Anapher",
+       "wirkt eindringlich und betont das wiederholte Wort"
+      ],
+      [
+       "Wiederholung",
+       "wirkt eindringlich und betont das Wiederholte"
+      ],
+      [
+       "Parallelismus",
+       "schafft Ordnung und macht Zusammenhänge oder Vergleiche deutlich"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-035",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Chiasmus",
+       "spiegelt Satzteile kunstvoll und hebt Gegensätze hervor"
+      ],
+      [
+       "Pleonasmus",
+       "verstärkt, wirkt aber oft überflüssig oder komisch"
+      ],
+      [
+       "Polysyndeton",
+       "wirkt eindringlich und erzeugt einen Eindruck von Fülle"
+      ],
+      [
+       "Asyndeton",
+       "erzeugt Tempo und Dynamik"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-036",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Antithese",
+       "macht einen Gegensatz scharf sichtbar und erzeugt Spannung"
+      ],
+      [
+       "Oxymoron",
+       "erzeugt Spannung und zeigt widersprüchliche Gefühle"
+      ],
+      [
+       "Paradoxon",
+       "verblüfft und regt zum Nachdenken an"
+      ],
+      [
+       "Ironie",
+       "kritisiert oder verspottet auf indirekte Weise"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-037",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Litotes",
+       "hebt etwas vorsichtig hervor, oft höflich oder ironisch"
+      ],
+      [
+       "Euphemismus",
+       "mildert ab oder verschleiert etwas Unangenehmes"
+      ],
+      [
+       "Hyperbel",
+       "verstärkt eine Aussage, oft mit komischer Wirkung"
+      ],
+      [
+       "Klimax",
+       "steigert die Spannung und betont das letzte Glied"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-038",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Ellipse",
+       "verknappt die Aussage und erzeugt Tempo oder Spannung"
+      ],
+      [
+       "Enjambement",
+       "erzeugt einen fließenden Übergang und hebt den Versanfang hervor"
+      ],
+      [
+       "Inversion",
+       "hebt das vorangestellte Wort hervor"
+      ],
+      [
+       "Parenthese",
+       "liefert Zusatzinformation oder einen Kommentar und unterbricht den Lesefluss"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    },
+    {
+     "id": "smwi-039",
+     "typ": "zuordnen",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ordne jedem Stilmittel seine typische Wirkung zu.",
+     "loesung": [
+      [
+       "Rhetorische Frage",
+       "bezieht den Leser ein und lenkt ihn zur gewünschten Zustimmung"
+      ],
+      [
+       "Apostrophe",
+       "wirkt feierlich und gefühlvoll"
+      ],
+      [
+       "Akkumulation",
+       "erzeugt einen Eindruck von Fülle und Vielfalt"
+      ]
+     ],
+     "erklaerung": "Die Wirkung ergibt sich aus dem Merkmal des Stilmittels.",
+     "tags": [
+      "wirkung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm-analyse",
+   "titel": "Analyse-Sätze bauen",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "sm-wirkung"
+   ],
+   "aufgaben": [
+    {
+     "id": "smas-001",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Alliteration",
+      "„Milch macht müde Männer munter.“ (Z. 2)",
+      "macht",
+      "den Werbespruch klangvoll und leicht zu merken."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-002",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Anapher",
+      "„Nie wieder Krieg, nie wieder Hass!“ (Z. 3)",
+      "unterstreicht",
+      "die Entschlossenheit des Sprechers."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-003",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Antithese",
+      "„Heiß ist die Liebe, kalt ist der Schnee.“ (Z. 4)",
+      "stellt",
+      "zwei Gefühlswelten scharf gegeneinander."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-004",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Der Chiasmus",
+      "„Die Kunst ist lang, kurz ist das Leben.“ (Z. 5)",
+      "betont",
+      "durch die gespiegelte Satzstellung den Gegensatz von Kunst und Leben."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-005",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Ellipse",
+      "„Ende gut, alles gut.“ (Z. 6)",
+      "verknappt",
+      "die Aussage auf das Wesentliche."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-006",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Enjambement",
+      "„Ich warte auf den Tag, / an dem du endlich kommst.“ (Z. 7)",
+      "verbindet",
+      "die beiden Verse und lässt das Warten über die Zeile hinaus andauern."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-007",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Der Euphemismus",
+      "„Er ist von uns gegangen.“ (Z. 8)",
+      "mildert",
+      "die harte Nachricht vom Tod ab."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-008",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Hyperbel",
+      "„Ich habe dir das schon tausendmal gesagt.“ (Z. 9)",
+      "verdeutlicht",
+      "die Ungeduld des Sprechers."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-009",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Ironie",
+      "„Na super, herrliches Wetter heute!“ (Z. 10)",
+      "kritisiert",
+      "das schlechte Wetter auf spöttische Weise."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-010",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Klimax",
+      "„Er war müde, erschöpft, völlig am Ende.“ (Z. 2)",
+      "steigert",
+      "die Erschöpfung der Figur bis zum Äußersten."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-011",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Metapher",
+      "„Das Leben ist eine Achterbahn.“ (Z. 3)",
+      "veranschaulicht",
+      "die Höhen und Tiefen des Lebens."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-012",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Der Neologismus",
+      "„Viele Schüler sind heute echte Smombies.“ (Z. 4)",
+      "benennt",
+      "mit einem neuen Wort, wie sehr manche am Smartphone hängen."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-013",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Oxymoron",
+      "„Es war ein bittersüßer Abschied.“ (Z. 5)",
+      "zeigt",
+      "die widersprüchlichen Gefühle beim Abschied."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-014",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Der Parallelismus",
+      "„Der Himmel ist blau, das Gras ist grün.“ (Z. 6)",
+      "ordnet",
+      "die beiden Bilder gleichwertig nebeneinander."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-015",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Personifikation",
+      "„Die Sonne lacht vom Himmel.“ (Z. 7)",
+      "belebt",
+      "die Natur und vermittelt eine fröhliche Stimmung."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-016",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Der Pleonasmus",
+      "„Auf dem Hof stand ein weißer Schimmel.“ (Z. 8)",
+      "verstärkt",
+      "die Farbe, die im Wort „Schimmel“ schon enthalten ist."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-017",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die rhetorische Frage",
+      "„Ist das nicht wunderbar?“ (Z. 9)",
+      "lenkt",
+      "den Leser zur Zustimmung."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-018",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Symbol",
+      "„In ihrem Fenster brannte jede Nacht eine Kerze.“ (Z. 10)",
+      "steht",
+      "für die Hoffnung, die sie nicht aufgibt."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-019",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Der Vergleich",
+      "„Er ist stark wie ein Bär.“ (Z. 2)",
+      "veranschaulicht",
+      "die große Kraft der Figur."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-020",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Wiederholung",
+      "„Es war kalt, so kalt, so unendlich kalt.“ (Z. 3)",
+      "betont",
+      "die unerträgliche Kälte."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-021",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Akkumulation",
+      "„Tische, Stühle, Schränke und Betten standen im Hof.“ (Z. 4)",
+      "vermittelt",
+      "den Eindruck eines vollständigen Umzugs."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-022",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Lautmalerei",
+      "„Der Hund bellt: Wau, wau!“ (Z. 5)",
+      "macht",
+      "das Bellen für den Leser hörbar."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-023",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Paradoxon",
+      "„Weniger ist mehr.“ (Z. 6)",
+      "regt",
+      "zum Nachdenken über das richtige Maß an."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-024",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Synästhesie",
+      "„Das schreiende Rot fiel sofort auf.“ (Z. 7)",
+      "verstärkt",
+      "den grellen Eindruck der Farbe."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-025",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Litotes",
+      "„Das ist nicht schlecht.“ (Z. 8)",
+      "lobt",
+      "vorsichtig und zurückhaltend."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-026",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Inversion",
+      "„Groß war die Freude.“ (Z. 9)",
+      "hebt",
+      "das Wort „groß“ hervor und betont die Freude."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-027",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Parenthese",
+      "„Mein Bruder – er ist zwei Jahre älter – studiert in Köln.“ (Z. 10)",
+      "liefert",
+      "eine Zusatzinformation zum Bruder."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-028",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Diminutiv",
+      "„Im Gärtchen spielte ein Kätzchen.“ (Z. 2)",
+      "drückt",
+      "Zuneigung und eine gemütliche Stimmung aus."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-029",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Die Apostrophe",
+      "„O Mond, wie still du wanderst!“ (Z. 3)",
+      "drückt",
+      "die feierliche, gefühlvolle Stimmung des Sprechers aus."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-030",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Asyndeton",
+      "„Alles rennet, rettet, flüchtet.“ (Z. 4)",
+      "erzeugt",
+      "Hektik und Tempo bei der Flucht."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-031",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bau den Analyse-Satz: Bring die Bausteine in die richtige Reihenfolge.",
+     "loesung": [
+      "Das Polysyndeton",
+      "„Und es wallet und siedet und brauset und zischt.“ (Z. 5)",
+      "verstärkt",
+      "den Eindruck tosender Bewegung."
+     ],
+     "erklaerung": "Ein guter Analyse-Satz nennt das Mittel, belegt es mit Zitat und Zeile und deutet seine Wirkung.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-032",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Das Oxymoron „Es war ein bittersüßer Abschied.“ (Z. 4) zeigt die widersprüchlichen Gefühle beim Abschied.",
+      "Das Oxymoron zeigt die widersprüchlichen Gefühle beim Abschied.",
+      "In Zeile 4 steht ein Oxymoron: „Es war ein bittersüßer Abschied.“",
+      "Die rhetorische Frage „Es war ein bittersüßer Abschied.“ (Z. 4) zeigt die widersprüchlichen Gefühle beim Abschied."
+     ],
+     "loesung": "Das Oxymoron „Es war ein bittersüßer Abschied.“ (Z. 4) zeigt die widersprüchlichen Gefühle beim Abschied.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-033",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Klimax „Er war müde, erschöpft, völlig am Ende.“ (Z. 4) steigert die Erschöpfung der Figur bis zum Äußersten.",
+      "Die Klimax steigert die Erschöpfung der Figur bis zum Äußersten.",
+      "In Zeile 4 steht eine Klimax: „Er war müde, erschöpft, völlig am Ende.“",
+      "Die Hyperbel „Er war müde, erschöpft, völlig am Ende.“ (Z. 4) steigert die Erschöpfung der Figur bis zum Äußersten."
+     ],
+     "loesung": "Die Klimax „Er war müde, erschöpft, völlig am Ende.“ (Z. 4) steigert die Erschöpfung der Figur bis zum Äußersten.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-034",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Das Diminutiv „Im Gärtchen spielte ein Kätzchen.“ (Z. 4) drückt Zuneigung und eine gemütliche Stimmung aus.",
+      "Das Diminutiv drückt Zuneigung und eine gemütliche Stimmung aus.",
+      "In Zeile 4 steht ein Diminutiv: „Im Gärtchen spielte ein Kätzchen.“",
+      "Die Alliteration „Im Gärtchen spielte ein Kätzchen.“ (Z. 4) drückt Zuneigung und eine gemütliche Stimmung aus."
+     ],
+     "loesung": "Das Diminutiv „Im Gärtchen spielte ein Kätzchen.“ (Z. 4) drückt Zuneigung und eine gemütliche Stimmung aus.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-035",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Litotes „Das ist nicht schlecht.“ (Z. 4) lobt vorsichtig und zurückhaltend.",
+      "Die Litotes lobt vorsichtig und zurückhaltend.",
+      "In Zeile 4 steht eine Litotes: „Das ist nicht schlecht.“",
+      "Die Klimax „Das ist nicht schlecht.“ (Z. 4) lobt vorsichtig und zurückhaltend."
+     ],
+     "loesung": "Die Litotes „Das ist nicht schlecht.“ (Z. 4) lobt vorsichtig und zurückhaltend.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-036",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Das Paradoxon „Weniger ist mehr.“ (Z. 4) regt zum Nachdenken über das richtige Maß an.",
+      "Das Paradoxon regt zum Nachdenken über das richtige Maß an.",
+      "In Zeile 4 steht ein Paradoxon: „Weniger ist mehr.“",
+      "Die Alliteration „Weniger ist mehr.“ (Z. 4) regt zum Nachdenken über das richtige Maß an."
+     ],
+     "loesung": "Das Paradoxon „Weniger ist mehr.“ (Z. 4) regt zum Nachdenken über das richtige Maß an.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-037",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Synästhesie „Das schreiende Rot fiel sofort auf.“ (Z. 4) verstärkt den grellen Eindruck der Farbe.",
+      "Die Synästhesie verstärkt den grellen Eindruck der Farbe.",
+      "In Zeile 4 steht eine Synästhesie: „Das schreiende Rot fiel sofort auf.“",
+      "Die Parenthese „Das schreiende Rot fiel sofort auf.“ (Z. 4) verstärkt den grellen Eindruck der Farbe."
+     ],
+     "loesung": "Die Synästhesie „Das schreiende Rot fiel sofort auf.“ (Z. 4) verstärkt den grellen Eindruck der Farbe.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-038",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Der Chiasmus „Die Kunst ist lang, kurz ist das Leben.“ (Z. 4) betont durch die gespiegelte Satzstellung den Gegensatz von Kunst und Leben.",
+      "Der Chiasmus betont durch die gespiegelte Satzstellung den Gegensatz von Kunst und Leben.",
+      "In Zeile 4 steht ein Chiasmus: „Die Kunst ist lang, kurz ist das Leben.“",
+      "Die Parenthese „Die Kunst ist lang, kurz ist das Leben.“ (Z. 4) betont durch die gespiegelte Satzstellung den Gegensatz von Kunst und Leben."
+     ],
+     "loesung": "Der Chiasmus „Die Kunst ist lang, kurz ist das Leben.“ (Z. 4) betont durch die gespiegelte Satzstellung den Gegensatz von Kunst und Leben.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-039",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Metapher „Das Leben ist eine Achterbahn.“ (Z. 4) veranschaulicht die Höhen und Tiefen des Lebens.",
+      "Die Metapher veranschaulicht die Höhen und Tiefen des Lebens.",
+      "In Zeile 4 steht eine Metapher: „Das Leben ist eine Achterbahn.“",
+      "Das Asyndeton „Das Leben ist eine Achterbahn.“ (Z. 4) veranschaulicht die Höhen und Tiefen des Lebens."
+     ],
+     "loesung": "Die Metapher „Das Leben ist eine Achterbahn.“ (Z. 4) veranschaulicht die Höhen und Tiefen des Lebens.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-040",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Hyperbel „Ich habe dir das schon tausendmal gesagt.“ (Z. 4) verdeutlicht die Ungeduld des Sprechers.",
+      "Die Hyperbel verdeutlicht die Ungeduld des Sprechers.",
+      "In Zeile 4 steht eine Hyperbel: „Ich habe dir das schon tausendmal gesagt.“",
+      "Die Klimax „Ich habe dir das schon tausendmal gesagt.“ (Z. 4) verdeutlicht die Ungeduld des Sprechers."
+     ],
+     "loesung": "Die Hyperbel „Ich habe dir das schon tausendmal gesagt.“ (Z. 4) verdeutlicht die Ungeduld des Sprechers.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-041",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Parenthese „Mein Bruder – er ist zwei Jahre älter – studiert in Köln.“ (Z. 4) liefert eine Zusatzinformation zum Bruder.",
+      "Die Parenthese liefert eine Zusatzinformation zum Bruder.",
+      "In Zeile 4 steht eine Parenthese: „Mein Bruder – er ist zwei Jahre älter – studiert in Köln.“",
+      "Das Enjambement „Mein Bruder – er ist zwei Jahre älter – studiert in Köln.“ (Z. 4) liefert eine Zusatzinformation zum Bruder."
+     ],
+     "loesung": "Die Parenthese „Mein Bruder – er ist zwei Jahre älter – studiert in Köln.“ (Z. 4) liefert eine Zusatzinformation zum Bruder.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-042",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die Wiederholung „Es war kalt, so kalt, so unendlich kalt.“ (Z. 4) betont die unerträgliche Kälte.",
+      "Die Wiederholung betont die unerträgliche Kälte.",
+      "In Zeile 4 steht eine Wiederholung: „Es war kalt, so kalt, so unendlich kalt.“",
+      "Die Apostrophe „Es war kalt, so kalt, so unendlich kalt.“ (Z. 4) betont die unerträgliche Kälte."
+     ],
+     "loesung": "Die Wiederholung „Es war kalt, so kalt, so unendlich kalt.“ (Z. 4) betont die unerträgliche Kälte.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-043",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Der Pleonasmus „Auf dem Hof stand ein weißer Schimmel.“ (Z. 4) verstärkt die Farbe, die im Wort „Schimmel“ schon enthalten ist.",
+      "Der Pleonasmus verstärkt die Farbe, die im Wort „Schimmel“ schon enthalten ist.",
+      "In Zeile 4 steht ein Pleonasmus: „Auf dem Hof stand ein weißer Schimmel.“",
+      "Die Ironie „Auf dem Hof stand ein weißer Schimmel.“ (Z. 4) verstärkt die Farbe, die im Wort „Schimmel“ schon enthalten ist."
+     ],
+     "loesung": "Der Pleonasmus „Auf dem Hof stand ein weißer Schimmel.“ (Z. 4) verstärkt die Farbe, die im Wort „Schimmel“ schon enthalten ist.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-044",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Der Neologismus „Viele Schüler sind heute echte Smombies.“ (Z. 4) benennt mit einem neuen Wort, wie sehr manche am Smartphone hängen.",
+      "Der Neologismus benennt mit einem neuen Wort, wie sehr manche am Smartphone hängen.",
+      "In Zeile 4 steht ein Neologismus: „Viele Schüler sind heute echte Smombies.“",
+      "Die Litotes „Viele Schüler sind heute echte Smombies.“ (Z. 4) benennt mit einem neuen Wort, wie sehr manche am Smartphone hängen."
+     ],
+     "loesung": "Der Neologismus „Viele Schüler sind heute echte Smombies.“ (Z. 4) benennt mit einem neuen Wort, wie sehr manche am Smartphone hängen.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-045",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 3,
+     "hilfsmittel": "ohne",
+     "frage": "Welcher Analyse-Satz ist vollständig und richtig?",
+     "optionen": [
+      "Die rhetorische Frage „Ist das nicht wunderbar?“ (Z. 4) lenkt den Leser zur Zustimmung.",
+      "Die rhetorische Frage lenkt den Leser zur Zustimmung.",
+      "In Zeile 4 steht eine rhetorische Frage: „Ist das nicht wunderbar?“",
+      "Die Personifikation „Ist das nicht wunderbar?“ (Z. 4) lenkt den Leser zur Zustimmung."
+     ],
+     "loesung": "Die rhetorische Frage „Ist das nicht wunderbar?“ (Z. 4) lenkt den Leser zur Zustimmung.",
+     "erklaerung": "Vollständig heißt: Mittel richtig benannt, mit Zitat und Zeile belegt, Wirkung gedeutet.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-046",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Woraus besteht ein guter Analyse-Satz? Bring die Teile in die übliche Reihenfolge.",
+     "loesung": [
+      "Stilmittel benennen",
+      "Textstelle zitieren und Zeile angeben",
+      "Wirkung beschreiben",
+      "Bezug zur Aussage des Textes herstellen"
+     ],
+     "erklaerung": "Benennen, belegen, deuten.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-047",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was fehlt im Satz „Im Text gibt es viele Metaphern.“ für eine gute Analyse?",
+     "optionen": [
+      "Zitat mit Zeilenangabe und die Deutung der Wirkung",
+      "nur ein Ausrufezeichen",
+      "eine Zusammenfassung des Inhalts",
+      "nichts, der Satz reicht"
+     ],
+     "loesung": "Zitat mit Zeilenangabe und die Deutung der Wirkung",
+     "erklaerung": "Bloßes Aufzählen ohne Beleg und Deutung bringt kaum Punkte.",
+     "tags": [
+      "analysesatz"
+     ]
+    },
+    {
+     "id": "smas-048",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Formulierung leitet die Deutung einer Wirkung gut ein?",
+     "optionen": [
+      "Dadurch wird verdeutlicht, dass …",
+      "Im Text steht …",
+      "Ich finde den Text …",
+      "Am Anfang …"
+     ],
+     "loesung": "Dadurch wird verdeutlicht, dass …",
+     "erklaerung": "Weitere: „Das unterstreicht …“, „So entsteht der Eindruck, dass …“.",
+     "tags": [
+      "analysesatz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm-verwechslung",
+   "titel": "Verwechslungs-Paare",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "sm-wirkung"
+   ],
+   "aufgaben": [
+    {
+     "id": "smvw-001",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Metapher von der Vergleich?",
+     "optionen": [
+      "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+      "Das Oxymoron ist ein widersprüchlicher Ausdruck, das Paradoxon eine scheinbar widersprüchliche Aussage.",
+      "Die Inversion stellt in einem Satz um, der Chiasmus spiegelt zwei Satzteile über Kreuz."
+     ],
+     "loesung": "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+     "erklaerung": "Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen. Vergleich: zwei Bereiche werden mit einem Vergleichswort wie „wie“ oder „als ob“ verbunden.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Metapher oder Vergleich?\nSie ist die Sonne meines Lebens.",
+     "optionen": [
+      "Metapher",
+      "Vergleich"
+     ],
+     "loesung": "Metapher",
+     "erklaerung": "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-003",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Metapher oder Vergleich?\nIhre Augen glänzten wie Sterne.",
+     "optionen": [
+      "Vergleich",
+      "Metapher"
+     ],
+     "loesung": "Vergleich",
+     "erklaerung": "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-004",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Anapher von der Parallelismus?",
+     "optionen": [
+      "Die Anapher wiederholt dasselbe Wort am Anfang, der Parallelismus wiederholt den Satzbau.",
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+      "Das Symbol ist ein konkreter Gegenstand mit tieferer Bedeutung, die Metapher eine übertragene Bezeichnung.",
+      "Die Personifikation überträgt gezielt menschliche Eigenschaften, die Metapher beliebige Bedeutungen."
+     ],
+     "loesung": "Die Anapher wiederholt dasselbe Wort am Anfang, der Parallelismus wiederholt den Satzbau.",
+     "erklaerung": "Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse. Parallelismus: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-005",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Anapher von die Wiederholung?",
+     "optionen": [
+      "Die Anapher steht immer am Anfang von Sätzen oder Versen, die Wiederholung kann überall stehen.",
+      "Die Klimax steigert, die Akkumulation häuft gleichrangige Begriffe an.",
+      "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+      "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang."
+     ],
+     "loesung": "Die Anapher steht immer am Anfang von Sätzen oder Versen, die Wiederholung kann überall stehen.",
+     "erklaerung": "Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse. Wiederholung: mehrfaches Aufgreifen desselben Wortes oder Satzteils, nicht nur am Anfang.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-006",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Antithese von das Oxymoron?",
+     "optionen": [
+      "Die Antithese stellt Gegensätze in Sätzen gegenüber, das Oxymoron verbindet sie in einem Ausdruck.",
+      "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt.",
+      "Die Personifikation überträgt gezielt menschliche Eigenschaften, die Metapher beliebige Bedeutungen.",
+      "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie."
+     ],
+     "loesung": "Die Antithese stellt Gegensätze in Sätzen gegenüber, das Oxymoron verbindet sie in einem Ausdruck.",
+     "erklaerung": "Antithese: Gegenüberstellung gegensätzlicher Begriffe oder Gedanken. Oxymoron: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet das Oxymoron von das Paradoxon?",
+     "optionen": [
+      "Das Oxymoron ist ein widersprüchlicher Ausdruck, das Paradoxon eine scheinbar widersprüchliche Aussage.",
+      "Die Personifikation überträgt gezielt menschliche Eigenschaften, die Metapher beliebige Bedeutungen.",
+      "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+      "Das Symbol ist ein konkreter Gegenstand mit tieferer Bedeutung, die Metapher eine übertragene Bezeichnung."
+     ],
+     "loesung": "Das Oxymoron ist ein widersprüchlicher Ausdruck, das Paradoxon eine scheinbar widersprüchliche Aussage.",
+     "erklaerung": "Oxymoron: Verbindung zweier sich widersprechender Begriffe in einem Ausdruck. Paradoxon: scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen Sinn ergibt.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-008",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet der Chiasmus von der Parallelismus?",
+     "optionen": [
+      "Der Chiasmus spiegelt den Satzbau (A-B-B-A), der Parallelismus wiederholt ihn (A-B-A-B).",
+      "Die Inversion stellt in einem Satz um, der Chiasmus spiegelt zwei Satzteile über Kreuz.",
+      "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt.",
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils."
+     ],
+     "loesung": "Der Chiasmus spiegelt den Satzbau (A-B-B-A), der Parallelismus wiederholt ihn (A-B-A-B).",
+     "erklaerung": "Chiasmus: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A. Parallelismus: gleicher Satzbau in aufeinanderfolgenden Sätzen oder Satzteilen.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-009",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet das Asyndeton von das Polysyndeton?",
+     "optionen": [
+      "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie.",
+      "Die Anapher wiederholt dasselbe Wort am Anfang, der Parallelismus wiederholt den Satzbau.",
+      "Die Personifikation überträgt gezielt menschliche Eigenschaften, die Metapher beliebige Bedeutungen.",
+      "Das Symbol ist ein konkreter Gegenstand mit tieferer Bedeutung, die Metapher eine übertragene Bezeichnung."
+     ],
+     "loesung": "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie.",
+     "erklaerung": "Asyndeton: Reihung ohne verbindende Konjunktionen. Polysyndeton: Reihung mit gehäuft wiederholten Konjunktionen.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-010",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Asyndeton oder Polysyndeton?\nSie kam, grüßte, ging.",
+     "optionen": [
+      "Asyndeton",
+      "Polysyndeton"
+     ],
+     "loesung": "Asyndeton",
+     "erklaerung": "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-011",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Asyndeton oder Polysyndeton?\nWeder Geld noch Ruhm noch Macht machten ihn glücklich.",
+     "optionen": [
+      "Polysyndeton",
+      "Asyndeton"
+     ],
+     "loesung": "Polysyndeton",
+     "erklaerung": "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-012",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Hyperbel von die Litotes?",
+     "optionen": [
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+      "Die Klimax steigert, die Akkumulation häuft gleichrangige Begriffe an.",
+      "Das Symbol ist ein konkreter Gegenstand mit tieferer Bedeutung, die Metapher eine übertragene Bezeichnung.",
+      "Die Ellipse lässt etwas weg, die Parenthese schiebt etwas ein."
+     ],
+     "loesung": "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+     "erklaerung": "Hyperbel: starke Übertreibung. Litotes: Untertreibung durch Verneinung des Gegenteils.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Hyperbel oder Litotes?\nDie Schlange vor dem Kino war kilometerlang.",
+     "optionen": [
+      "Hyperbel",
+      "Litotes"
+     ],
+     "loesung": "Hyperbel",
+     "erklaerung": "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-014",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Hyperbel oder Litotes?\nDas war kein kleiner Fehler.",
+     "optionen": [
+      "Litotes",
+      "Hyperbel"
+     ],
+     "loesung": "Litotes",
+     "erklaerung": "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-015",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Ironie von der Euphemismus?",
+     "optionen": [
+      "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt.",
+      "Die Inversion stellt in einem Satz um, der Chiasmus spiegelt zwei Satzteile über Kreuz.",
+      "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils."
+     ],
+     "loesung": "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt.",
+     "erklaerung": "Ironie: man sagt das Gegenteil von dem, was man meint. Euphemismus: Beschönigung: ein unangenehmer Sachverhalt wird mild ausgedrückt.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-016",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Metapher von die Personifikation?",
+     "optionen": [
+      "Die Personifikation überträgt gezielt menschliche Eigenschaften, die Metapher beliebige Bedeutungen.",
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils.",
+      "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt.",
+      "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang."
+     ],
+     "loesung": "Die Personifikation überträgt gezielt menschliche Eigenschaften, die Metapher beliebige Bedeutungen.",
+     "erklaerung": "Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen. Personifikation: Dingen, Tieren oder Begriffen werden menschliche Eigenschaften zugeschrieben.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet das Symbol von die Metapher?",
+     "optionen": [
+      "Das Symbol ist ein konkreter Gegenstand mit tieferer Bedeutung, die Metapher eine übertragene Bezeichnung.",
+      "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+      "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt.",
+      "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht."
+     ],
+     "loesung": "Das Symbol ist ein konkreter Gegenstand mit tieferer Bedeutung, die Metapher eine übertragene Bezeichnung.",
+     "erklaerung": "Symbol: ein konkreter Gegenstand steht für eine abstrakte Idee. Metapher: bildhafter Ausdruck ohne Vergleichswort; ein Wort wird in einen anderen Bereich übertragen.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-018",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Ellipse von die Parenthese?",
+     "optionen": [
+      "Die Ellipse lässt etwas weg, die Parenthese schiebt etwas ein.",
+      "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+      "Die Antithese stellt Gegensätze in Sätzen gegenüber, das Oxymoron verbindet sie in einem Ausdruck.",
+      "Ironie meint das Gegenteil, der Euphemismus meint dasselbe, nur beschönigt."
+     ],
+     "loesung": "Die Ellipse lässt etwas weg, die Parenthese schiebt etwas ein.",
+     "erklaerung": "Ellipse: Auslassung von Satzteilen, die man sich leicht ergänzen kann. Parenthese: Einschub in einen Satz, oft zwischen Gedankenstrichen, Kommas oder Klammern.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-019",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ellipse oder Parenthese?\nUnd jetzt?",
+     "optionen": [
+      "Ellipse",
+      "Parenthese"
+     ],
+     "loesung": "Ellipse",
+     "erklaerung": "Die Ellipse lässt etwas weg, die Parenthese schiebt etwas ein.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-020",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ellipse oder Parenthese?\nDas Ergebnis (und das überraschte alle) war eindeutig.",
+     "optionen": [
+      "Parenthese",
+      "Ellipse"
+     ],
+     "loesung": "Parenthese",
+     "erklaerung": "Die Ellipse lässt etwas weg, die Parenthese schiebt etwas ein.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Klimax von die Akkumulation?",
+     "optionen": [
+      "Die Klimax steigert, die Akkumulation häuft gleichrangige Begriffe an.",
+      "Die Ellipse lässt etwas weg, die Parenthese schiebt etwas ein.",
+      "Der Vergleich nutzt ein Vergleichswort wie „wie“, die Metapher nicht.",
+      "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie."
+     ],
+     "loesung": "Die Klimax steigert, die Akkumulation häuft gleichrangige Begriffe an.",
+     "erklaerung": "Klimax: Steigerung in mindestens drei Schritten, meist vom Schwächeren zum Stärkeren. Akkumulation: Anhäufung von Begriffen, die zu einem gemeinsamen Oberbegriff gehören.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Alliteration von die Anapher?",
+     "optionen": [
+      "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+      "Die Inversion stellt in einem Satz um, der Chiasmus spiegelt zwei Satzteile über Kreuz.",
+      "Das Oxymoron ist ein widersprüchlicher Ausdruck, das Paradoxon eine scheinbar widersprüchliche Aussage.",
+      "Das Asyndeton verzichtet auf Konjunktionen, das Polysyndeton häuft sie."
+     ],
+     "loesung": "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+     "erklaerung": "Alliteration: gleicher Anfangslaut aufeinanderfolgender Wörter. Anapher: Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze, Satzteile oder Verse.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Alliteration oder Anapher?\nMit Kind und Kegel kamen sie an.",
+     "optionen": [
+      "Alliteration",
+      "Anapher"
+     ],
+     "loesung": "Alliteration",
+     "erklaerung": "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Alliteration oder Anapher?\nDas Wasser rauscht, das Wasser schwoll.",
+     "optionen": [
+      "Anapher",
+      "Alliteration"
+     ],
+     "loesung": "Anapher",
+     "erklaerung": "Die Alliteration wiederholt Anfangslaute, die Anapher ganze Wörter am Satzanfang.",
+     "tags": [
+      "verwechslung"
+     ]
+    },
+    {
+     "id": "smvw-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Was unterscheidet die Inversion von der Chiasmus?",
+     "optionen": [
+      "Die Inversion stellt in einem Satz um, der Chiasmus spiegelt zwei Satzteile über Kreuz.",
+      "Das Oxymoron ist ein widersprüchlicher Ausdruck, das Paradoxon eine scheinbar widersprüchliche Aussage.",
+      "Die Anapher wiederholt dasselbe Wort am Anfang, der Parallelismus wiederholt den Satzbau.",
+      "Die Hyperbel übertreibt, die Litotes untertreibt durch Verneinung des Gegenteils."
+     ],
+     "loesung": "Die Inversion stellt in einem Satz um, der Chiasmus spiegelt zwei Satzteile über Kreuz.",
+     "erklaerung": "Inversion: Umstellung der üblichen Wortstellung. Chiasmus: Überkreuzstellung von Satzgliedern nach dem Muster A-B-B-A.",
+     "tags": [
+      "verwechslung"
+     ]
+    }
+   ]
+  }
+ ]
+}

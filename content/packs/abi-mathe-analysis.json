@@ -27,6 +27,7 @@
     {
      "id": "anf-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Ordne jede Funktion ihrer Funktionsklasse zu.",
@@ -53,6 +54,7 @@
     {
      "id": "anf-002",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne jede Funktion ihrer Funktionsklasse zu.",
@@ -79,6 +81,7 @@
     {
      "id": "anf-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welchen Grad hat f(x) = 2x³ − 3x + 1?",
@@ -91,6 +94,7 @@
     {
      "id": "anf-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welchen Grad hat f(x) = −x⁴ + 4x³ + 2?",
@@ -103,6 +107,7 @@
     {
      "id": "anf-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welchen Grad hat f(x) = 5x − 1?",
@@ -115,6 +120,7 @@
     {
      "id": "anf-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welchen Grad hat f(x) = x⁵ − 7?",
@@ -127,6 +133,7 @@
     {
      "id": "anf-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welchen Grad hat f(x) = −3x² + 2x + 1?",
@@ -139,6 +146,7 @@
     {
      "id": "anf-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat der Graph von f(x) = x⁴ − 3x² + 2?",
@@ -156,6 +164,7 @@
     {
      "id": "anf-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat der Graph von f(x) = 2x³ − 5x?",
@@ -173,6 +182,7 @@
     {
      "id": "anf-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat der Graph von f(x) = x² + x?",
@@ -190,6 +200,7 @@
     {
      "id": "anf-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat der Graph von f(x) = −4x⁵ + x³?",
@@ -207,6 +218,7 @@
     {
      "id": "anf-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat der Graph von f(x) = 3x⁴ − 1?",
@@ -224,6 +236,7 @@
     {
      "id": "anf-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Symmetrie hat der Graph von f(x) = x³ + 2?",
@@ -241,6 +254,7 @@
     {
      "id": "anf-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie verhält sich f(x) = 2x² − 1 für sehr große und sehr kleine x?",
@@ -259,6 +273,7 @@
     {
      "id": "anf-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie verhält sich f(x) = −x³ + 3x² für sehr große und sehr kleine x?",
@@ -277,6 +292,7 @@
     {
      "id": "anf-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie verhält sich f(x) = x³ − 5x² für sehr große und sehr kleine x?",
@@ -295,6 +311,7 @@
     {
      "id": "anf-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie verhält sich f(x) = −2x⁴ + 1 für sehr große und sehr kleine x?",
@@ -313,6 +330,7 @@
     {
      "id": "anf-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie verhält sich f(x) = 3x⁵ + x⁴ für sehr große und sehr kleine x?",
@@ -331,6 +349,7 @@
     {
      "id": "anf-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "An welcher Stelle schneidet der Graph von f(x) = x³ − 2x² + 3x − 4 die y-Achse? Gib den y-Wert an.",
@@ -340,6 +359,7 @@
     {
      "id": "anf-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "An welcher Stelle schneidet der Graph von f(x) = 2x² + 5 die y-Achse? Gib den y-Wert an.",
@@ -349,6 +369,7 @@
     {
      "id": "anf-021",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "An welcher Stelle schneidet der Graph von f(x) = −x⁴ + 3x³ + 6x − 2 die y-Achse? Gib den y-Wert an.",
@@ -358,6 +379,7 @@
     {
      "id": "anf-022",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Jede ganzrationale Funktion vom Grad 3 hat mindestens eine Nullstelle.",
@@ -373,6 +395,7 @@
     {
      "id": "anf-023",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Aussage über f(x) = eˣ stimmt?",
@@ -388,6 +411,7 @@
     {
      "id": "anf-024",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Eine ganzrationale Funktion vom Grad 4 kann höchstens 3 Extremstellen haben.",
@@ -414,6 +438,7 @@
     {
      "id": "antr-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Amplitude von f(x) = 3 · sin(2x)?",
@@ -426,6 +451,7 @@
     {
      "id": "antr-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen größten Funktionswert hat f(x) = 3 · sin(2x)?",
@@ -435,6 +461,7 @@
     {
      "id": "antr-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Amplitude von f(x) = −2 · sin(1x) + 1?",
@@ -447,6 +474,7 @@
     {
      "id": "antr-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen größten Funktionswert hat f(x) = −2 · sin(1x) + 1?",
@@ -456,6 +484,7 @@
     {
      "id": "antr-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Amplitude von f(x) = 0,5 · sin(4x) − 1?",
@@ -468,6 +497,7 @@
     {
      "id": "antr-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen größten Funktionswert hat f(x) = 0,5 · sin(4x) − 1?",
@@ -477,6 +507,7 @@
     {
      "id": "antr-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Amplitude von f(x) = 4 · sin(0,5x) + 2?",
@@ -489,6 +520,7 @@
     {
      "id": "antr-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen größten Funktionswert hat f(x) = 4 · sin(0,5x) + 2?",
@@ -498,6 +530,7 @@
     {
      "id": "antr-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Amplitude von f(x) = 1,5 · sin(3x)?",
@@ -510,6 +543,7 @@
     {
      "id": "antr-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welchen größten Funktionswert hat f(x) = 1,5 · sin(3x)?",
@@ -519,6 +553,7 @@
     {
      "id": "antr-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = sin(2x)?",
@@ -537,6 +572,7 @@
     {
      "id": "antr-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = sin(1x)?",
@@ -555,6 +591,7 @@
     {
      "id": "antr-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = sin(4x)?",
@@ -573,6 +610,7 @@
     {
      "id": "antr-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = sin(0,5x)?",
@@ -591,6 +629,7 @@
     {
      "id": "antr-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = cos((π/2) · x)?",
@@ -603,6 +642,7 @@
     {
      "id": "antr-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = cos((π/3) · x)?",
@@ -615,6 +655,7 @@
     {
      "id": "antr-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = cos((π/4) · x)?",
@@ -627,6 +668,7 @@
     {
      "id": "antr-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Periode hat f(x) = cos((π/6) · x)?",
@@ -639,6 +681,7 @@
     {
      "id": "antr-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Ableitung hat f(x) = sin(x)?",
@@ -654,6 +697,7 @@
     {
      "id": "antr-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Ableitung hat f(x) = cos(x)?",
@@ -669,6 +713,7 @@
     {
      "id": "antr-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Ableitung hat f(x) = sin(3x)?",
@@ -684,6 +729,7 @@
     {
      "id": "antr-022",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Der Graph von f(x) = sin(x) ist punktsymmetrisch zum Ursprung.",
@@ -699,6 +745,7 @@
     {
      "id": "antr-023",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Gezeitenmodell: h(t) = 2 · sin((π/6) · t) + 5 (t in Stunden, h in Metern). Nach wie vielen Stunden wiederholt sich der Wasserstand?",
@@ -712,6 +759,7 @@
     {
      "id": "antr-024",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Gezeitenmodell: h(t) = 2 · sin((π/6) · t) + 5 (t in Stunden, h in Metern). Wie hoch steht das Wasser höchstens?",
@@ -735,6 +783,7 @@
     {
      "id": "anab-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 3x². Berechne f′(2).",
@@ -747,6 +796,7 @@
     {
      "id": "anab-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 4x + 1. Berechne f′(1).",
@@ -759,6 +809,7 @@
     {
      "id": "anab-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x³ − x² + 5. Berechne f′(−1).",
@@ -771,6 +822,7 @@
     {
      "id": "anab-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x⁴ + 2x. Berechne f′(2).",
@@ -783,6 +835,7 @@
     {
      "id": "anab-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (1/2)x³ + 3x. Berechne f′(2).",
@@ -795,6 +848,7 @@
     {
      "id": "anab-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 4x³ − 3x² + 2x − 1. Berechne f′(0).",
@@ -807,6 +861,7 @@
     {
      "id": "anab-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = e^(2x). Berechne f′(0).",
@@ -819,6 +874,7 @@
     {
      "id": "anab-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = e^(−1x). Berechne f′(0).",
@@ -831,6 +887,7 @@
     {
      "id": "anab-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = e^(4x). Berechne f′(0).",
@@ -843,6 +900,7 @@
     {
      "id": "anab-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (2x + 1)³. Berechne f′(0).",
@@ -855,6 +913,7 @@
     {
      "id": "anab-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (x² − 3)⁴. Berechne f′(2).",
@@ -867,6 +926,7 @@
     {
      "id": "anab-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x · eˣ. Berechne f′(0).",
@@ -879,6 +939,7 @@
     {
      "id": "anab-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² · eˣ. Berechne f′(0).",
@@ -891,6 +952,7 @@
     {
      "id": "anab-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = ln(x). Berechne f′(4).",
@@ -904,6 +966,7 @@
     {
      "id": "anab-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Regel brauchst du für f(x) = x³ · sin(x)?",
@@ -919,6 +982,7 @@
     {
      "id": "anab-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Regel brauchst du für f(x) = e^(x²)?",
@@ -934,6 +998,7 @@
     {
      "id": "anab-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Ableitung hat f(x) = 5e^(2x)?",
@@ -949,6 +1014,7 @@
     {
      "id": "anab-018",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne jeder Funktion ihre Ableitung zu.",
@@ -975,6 +1041,7 @@
     {
      "id": "anab-019",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne jeder Funktion ihre Ableitung zu.",
@@ -1001,6 +1068,7 @@
     {
      "id": "anab-020",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Ableitung von f(x) = 4x³ ist f′(x) = *4x²*.",
@@ -1010,6 +1078,7 @@
     {
      "id": "anab-021",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Die Ableitung von f(x) = e^(5x) ist f′(x) = *e^(5x)*.",
@@ -1029,6 +1098,7 @@
     {
      "id": "anex-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x. An welcher Stelle x liegt der Hochpunkt?",
@@ -1041,6 +1111,7 @@
     {
      "id": "anex-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x. Welchen y-Wert hat der Tiefpunkt?",
@@ -1053,6 +1124,7 @@
     {
      "id": "anex-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x² + 1. An welcher Stelle x liegt der Hochpunkt?",
@@ -1065,6 +1137,7 @@
     {
      "id": "anex-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x² + 1. Welchen y-Wert hat der Tiefpunkt?",
@@ -1077,6 +1150,7 @@
     {
      "id": "anex-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x² + 9x − 2. An welcher Stelle x liegt der Hochpunkt?",
@@ -1089,6 +1163,7 @@
     {
      "id": "anex-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x² + 9x − 2. Welchen y-Wert hat der Tiefpunkt?",
@@ -1101,6 +1176,7 @@
     {
      "id": "anex-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 12x + 4. An welcher Stelle x liegt der Hochpunkt?",
@@ -1113,6 +1189,7 @@
     {
      "id": "anex-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 12x + 4. Welchen y-Wert hat der Tiefpunkt?",
@@ -1125,6 +1202,7 @@
     {
      "id": "anex-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ + 3x² − 9x. An welcher Stelle x liegt der Hochpunkt?",
@@ -1137,6 +1215,7 @@
     {
      "id": "anex-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ + 3x² − 9x. Welchen y-Wert hat der Tiefpunkt?",
@@ -1149,6 +1228,7 @@
     {
      "id": "anex-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x². An welcher Stelle x liegt der Hochpunkt?",
@@ -1161,6 +1241,7 @@
     {
      "id": "anex-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x². Welchen y-Wert hat der Tiefpunkt?",
@@ -1173,6 +1254,7 @@
     {
      "id": "anex-013",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² − 4x + 1. An welcher Stelle liegt der Extrempunkt?",
@@ -1182,6 +1264,7 @@
     {
      "id": "anex-014",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −2x² + 8x + 3. An welcher Stelle liegt der Extrempunkt?",
@@ -1191,6 +1274,7 @@
     {
      "id": "anex-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 3x² + 6x. An welcher Stelle liegt der Extrempunkt?",
@@ -1200,6 +1284,7 @@
     {
      "id": "anex-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x² − 6x + 2. An welcher Stelle liegt der Extrempunkt?",
@@ -1209,6 +1294,7 @@
     {
      "id": "anex-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was gilt in einem Intervall, in dem f′(x) > 0 ist?",
@@ -1224,6 +1310,7 @@
     {
      "id": "anex-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f′(2) = 0 und f″(2) = −3. Was liegt bei x = 2 vor?",
@@ -1239,6 +1326,7 @@
     {
      "id": "anex-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f′(1) = 0 und f″(1) = 5. Was liegt bei x = 1 vor?",
@@ -1254,6 +1342,7 @@
     {
      "id": "anex-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ hat bei x = 0 einen Extrempunkt, weil f′(0) = 0 ist.",
@@ -1269,6 +1358,7 @@
     {
      "id": "anex-021",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Bringe die Schritte zur Bestimmung von Extrempunkten in die richtige Reihenfolge.",
@@ -1283,6 +1373,7 @@
     {
      "id": "anex-022",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Gewinn wird modelliert durch G(x) = −0,5x² + 40x − 300 (x in Stück, G in Euro). Bei welcher Stückzahl ist der Gewinn am größten?",
@@ -1291,6 +1382,138 @@
      "erklaerung": "G′(x) = −x + 40 = 0 ergibt x = 40. G″(x) = −1 < 0, also Maximum.",
      "tags": [
       "sachkontext"
+     ]
+    },
+    {
+     "id": "anex-023",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Extrempunkte bestimmen: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "f′(x) bilden",
+      "f′(x) = 0 lösen",
+      "mit f″ oder dem Vorzeichenwechsel prüfen",
+      "y-Werte berechnen"
+     ],
+     "erklaerung": "Notwendige, dann hinreichende Bedingung.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anex-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Du hast f′(x) = 0 gelöst und x = 2 erhalten. Welcher Schritt kommt als Nächstes?",
+     "optionen": [
+      "prüfen, ob f″(2) ≠ 0 ist oder f′ bei 2 das Vorzeichen wechselt",
+      "f(2) = 0 setzen",
+      "f″(x) = 0 lösen",
+      "die Stammfunktion bilden"
+     ],
+     "loesung": "prüfen, ob f″(2) ≠ 0 ist oder f′ bei 2 das Vorzeichen wechselt",
+     "erklaerung": "Erst die hinreichende Bedingung zeigt, ob wirklich ein Extrempunkt vorliegt.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anex-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f′(3) = 0 und f″(3) = −4. Was liegt bei x = 3?",
+     "optionen": [
+      "ein Hochpunkt",
+      "ein Tiefpunkt",
+      "ein Wendepunkt",
+      "eine Nullstelle"
+     ],
+     "loesung": "ein Hochpunkt",
+     "erklaerung": "f″ < 0: Rechtskrümmung, also Hochpunkt.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anex-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f′(1) = 0 und f″(1) = 6. Was liegt bei x = 1?",
+     "optionen": [
+      "ein Tiefpunkt",
+      "ein Hochpunkt",
+      "ein Sattelpunkt",
+      "eine Polstelle"
+     ],
+     "loesung": "ein Tiefpunkt",
+     "erklaerung": "f″ > 0: Linkskrümmung, also Tiefpunkt.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anex-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = x² − 4x. An welcher Stelle liegt der Extrempunkt?",
+     "optionen": [
+      "x = 2",
+      "x = 4",
+      "x = −2",
+      "x = 0"
+     ],
+     "loesung": "x = 2",
+     "erklaerung": "f′(x) = 2x − 4 = 0 ⇒ x = 2.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anex-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "f(x) = −x² + 6x. Ist der Extrempunkt ein Hoch- oder Tiefpunkt?",
+     "optionen": [
+      "Hochpunkt",
+      "Tiefpunkt",
+      "Sattelpunkt",
+      "kein Extrempunkt"
+     ],
+     "loesung": "Hochpunkt",
+     "erklaerung": "Nach unten geöffnete Parabel (Vorzeichen vor x² ist minus).",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anex-029",
+     "typ": "rf_begruendung",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wenn f′(x₀) = 0 ist, liegt bei x₀ immer ein Extrempunkt.",
+     "optionen": [
+      "Es kann ein Sattelpunkt sein, zum Beispiel bei f(x) = x³ an der Stelle 0.",
+      "f′(x₀) = 0 reicht immer.",
+      "Bei f′(x₀) = 0 liegt immer ein Wendepunkt."
+     ],
+     "begruendung": "Es kann ein Sattelpunkt sein, zum Beispiel bei f(x) = x³ an der Stelle 0.",
+     "loesung": false,
+     "erklaerung": "f′(x₀) = 0 ist nur die notwendige Bedingung.",
+     "tags": [
+      "kopfvariante"
      ]
     }
    ]
@@ -1306,6 +1529,7 @@
     {
      "id": "anwe-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x² + 2. An welcher Stelle liegt der Wendepunkt?",
@@ -1318,6 +1542,7 @@
     {
      "id": "anwe-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x² + 9x. An welcher Stelle liegt der Wendepunkt?",
@@ -1330,6 +1555,7 @@
     {
      "id": "anwe-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x² + 9x. Welche Steigung hat die Wendetangente?",
@@ -1342,6 +1568,7 @@
     {
      "id": "anwe-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x³ + 6x² − 1. An welcher Stelle liegt der Wendepunkt?",
@@ -1354,6 +1581,7 @@
     {
      "id": "anwe-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x³ + 6x² − 1. Welche Steigung hat die Wendetangente?",
@@ -1366,6 +1594,7 @@
     {
      "id": "anwe-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x³ + 3x² + x. An welcher Stelle liegt der Wendepunkt?",
@@ -1378,6 +1607,7 @@
     {
      "id": "anwe-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x³ + 3x² + x. Welche Steigung hat die Wendetangente?",
@@ -1390,6 +1620,7 @@
     {
      "id": "anwe-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ + 3x² − 4x. An welcher Stelle liegt der Wendepunkt?",
@@ -1402,6 +1633,7 @@
     {
      "id": "anwe-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ + 3x² − 4x. Welche Steigung hat die Wendetangente?",
@@ -1414,6 +1646,7 @@
     {
      "id": "anwe-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −2x³ + 12x² + 5. An welcher Stelle liegt der Wendepunkt?",
@@ -1426,6 +1659,7 @@
     {
      "id": "anwe-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −2x³ + 12x² + 5. Welche Steigung hat die Wendetangente?",
@@ -1438,6 +1672,7 @@
     {
      "id": "anwe-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x + 1. An welcher Stelle liegt der Wendepunkt?",
@@ -1450,6 +1685,7 @@
     {
      "id": "anwe-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x + 1. Welche Steigung hat die Wendetangente?",
@@ -1462,6 +1698,7 @@
     {
      "id": "anwe-014",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x⁴ − 6x². An welcher positiven Stelle liegt ein Wendepunkt?",
@@ -1471,6 +1708,7 @@
     {
      "id": "anwe-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x⁴ − 24x². An welcher positiven Stelle liegt ein Wendepunkt?",
@@ -1480,6 +1718,7 @@
     {
      "id": "anwe-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x⁴ − 54x². An welcher positiven Stelle liegt ein Wendepunkt?",
@@ -1489,6 +1728,7 @@
     {
      "id": "anwe-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet f″(x) > 0?",
@@ -1504,6 +1744,7 @@
     {
      "id": "anwe-018",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wenn f″(x₀) = 0 ist, hat f bei x₀ immer einen Wendepunkt.",
@@ -1519,6 +1760,7 @@
     {
      "id": "anwe-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was beschreibt ein Wendepunkt im Sachzusammenhang oft?",
@@ -1534,6 +1776,7 @@
     {
      "id": "anwe-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie heißt ein Wendepunkt mit waagerechter Tangente?",
@@ -1545,6 +1788,62 @@
      ],
      "loesung": "Sattelpunkt",
      "erklaerung": "Beispiel: f(x) = x³ im Ursprung."
+    },
+    {
+     "id": "anwe-021",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wendepunkte bestimmen: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "f″(x) bilden",
+      "f″(x) = 0 lösen",
+      "prüfen, ob f‴ ≠ 0 ist oder f″ das Vorzeichen wechselt",
+      "y-Wert berechnen"
+     ],
+     "erklaerung": "Wie bei Extrempunkten, nur eine Ableitung weiter.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anwe-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "An welcher Stelle hat f(x) = x³ ihren Wendepunkt?",
+     "optionen": [
+      "x = 0",
+      "x = 1",
+      "x = 3",
+      "f(x) = x³ hat keinen Wendepunkt"
+     ],
+     "loesung": "x = 0",
+     "erklaerung": "f″(x) = 6x = 0 ⇒ x = 0, und f‴(0) = 6 ≠ 0.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anwe-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Du hast f″(x) = 6x − 12 = 0 gelöst und x = 2 erhalten. Welcher Schritt kommt als Nächstes?",
+     "optionen": [
+      "prüfen, ob f‴(2) ≠ 0 ist oder f″ das Vorzeichen wechselt",
+      "f′(2) = 0 setzen",
+      "die Stammfunktion bilden",
+      "x = 2 ist sicher ein Hochpunkt"
+     ],
+     "loesung": "prüfen, ob f‴(2) ≠ 0 ist oder f″ das Vorzeichen wechselt",
+     "erklaerung": "Erst dann ist es sicher ein Wendepunkt.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -1559,6 +1858,7 @@
     {
      "id": "anta-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x². Welche Steigung hat die Tangente an der Stelle x = 3?",
@@ -1571,6 +1871,7 @@
     {
      "id": "anta-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x². Tangente bei x = 3: t(x) = m · x + n. Wie groß ist n?",
@@ -1583,6 +1884,7 @@
     {
      "id": "anta-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² − 2x + 1. Welche Steigung hat die Tangente an der Stelle x = 2?",
@@ -1595,6 +1897,7 @@
     {
      "id": "anta-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² − 2x + 1. Tangente bei x = 2: t(x) = m · x + n. Wie groß ist n?",
@@ -1607,6 +1910,7 @@
     {
      "id": "anta-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x² − 1. Welche Steigung hat die Tangente an der Stelle x = −1?",
@@ -1619,6 +1923,7 @@
     {
      "id": "anta-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x² − 1. Tangente bei x = −1: t(x) = m · x + n. Wie groß ist n?",
@@ -1631,6 +1936,7 @@
     {
      "id": "anta-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³. Welche Steigung hat die Tangente an der Stelle x = 1?",
@@ -1643,6 +1949,7 @@
     {
      "id": "anta-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³. Tangente bei x = 1: t(x) = m · x + n. Wie groß ist n?",
@@ -1655,6 +1962,7 @@
     {
      "id": "anta-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x² + 4x. Welche Steigung hat die Tangente an der Stelle x = 1?",
@@ -1667,6 +1975,7 @@
     {
      "id": "anta-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x² + 4x. Tangente bei x = 1: t(x) = m · x + n. Wie groß ist n?",
@@ -1679,6 +1988,7 @@
     {
      "id": "anta-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x + 2. Welche Steigung hat die Tangente an der Stelle x = 2?",
@@ -1691,6 +2001,7 @@
     {
      "id": "anta-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x + 2. Tangente bei x = 2: t(x) = m · x + n. Wie groß ist n?",
@@ -1703,6 +2014,7 @@
     {
      "id": "anta-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (1/2)x² + 2. Welche Steigung hat die Tangente an der Stelle x = 2?",
@@ -1715,6 +2027,7 @@
     {
      "id": "anta-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (1/2)x² + 2. Tangente bei x = 2: t(x) = m · x + n. Wie groß ist n?",
@@ -1727,6 +2040,7 @@
     {
      "id": "anta-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x². Die Tangente an der Stelle x = 2 hat die Steigung 4. Welche Steigung hat die Normale dort?",
@@ -1740,6 +2054,7 @@
     {
      "id": "anta-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "An welcher Stelle hat f(x) = x² − 6x eine waagerechte Tangente?",
@@ -1749,6 +2064,7 @@
     {
      "id": "anta-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "An welcher Stelle hat f(x) = x² die Tangentensteigung 10?",
@@ -1758,6 +2074,7 @@
     {
      "id": "anta-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie lautet die allgemeine Tangentengleichung an der Stelle x₀?",
@@ -1773,6 +2090,7 @@
     {
      "id": "anta-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Zwei Geraden mit den Steigungen 2 und −0,5 stehen senkrecht aufeinander.",
@@ -1788,6 +2106,7 @@
     {
      "id": "anta-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "An welcher positiven Stelle hat f(x) = x³ die Tangentensteigung 12?",
@@ -1797,6 +2116,7 @@
     {
      "id": "anta-021",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Die Tangente t(x) = 3x − 4 schneidet die x-Achse. An welcher Stelle? (auf zwei Nachkommastellen)",
@@ -1818,6 +2138,7 @@
     {
      "id": "ankd-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − x. Wie lautet die größte Nullstelle?",
@@ -1830,6 +2151,7 @@
     {
      "id": "ankd-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 4x. Wie lautet die größte Nullstelle?",
@@ -1842,6 +2164,7 @@
     {
      "id": "ankd-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 9x. Wie lautet die größte Nullstelle?",
@@ -1854,6 +2177,7 @@
     {
      "id": "ankd-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 16x. Wie lautet die größte Nullstelle?",
@@ -1866,6 +2190,7 @@
     {
      "id": "ankd-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 2x² = x²(x − 2). Was passiert bei x = 0?",
@@ -1884,6 +2209,7 @@
     {
      "id": "ankd-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x² = x²(x − 3). Was passiert bei x = 0?",
@@ -1902,6 +2228,7 @@
     {
      "id": "ankd-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 5x² = x²(x − 5). Was passiert bei x = 0?",
@@ -1920,6 +2247,7 @@
     {
      "id": "ankd-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele verschiedene Nullstellen hat f(x) = x⁴ − 4x²?",
@@ -1929,6 +2257,7 @@
     {
      "id": "ankd-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele verschiedene Nullstellen hat f(x) = x³ − 2x² − 3x?",
@@ -1938,6 +2267,7 @@
     {
      "id": "ankd-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele verschiedene Nullstellen hat f(x) = x³ − x² − x + 1?",
@@ -1947,6 +2277,7 @@
     {
      "id": "ankd-011",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Bringe eine typische Kurvendiskussion in eine sinnvolle Reihenfolge.",
@@ -1962,6 +2293,7 @@
     {
      "id": "ankd-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f ist punktsymmetrisch zum Ursprung und hat bei x = 2 einen Hochpunkt. Was folgt?",
@@ -1977,6 +2309,7 @@
     {
      "id": "ankd-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f ist achsensymmetrisch zur y-Achse und hat bei x = 3 einen Tiefpunkt. Was folgt?",
@@ -1992,6 +2325,7 @@
     {
      "id": "ankd-014",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x² hat einen Hochpunkt und einen Tiefpunkt. Welchen y-Wert hat der Tiefpunkt?",
@@ -2001,6 +2335,7 @@
     {
      "id": "ankd-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 3x² hat einen Wendepunkt. Welchen y-Wert hat er?",
@@ -2010,6 +2345,7 @@
     {
      "id": "ankd-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x⁴ + 8x². Welchen y-Wert haben die beiden Hochpunkte?",
@@ -2019,6 +2355,7 @@
     {
      "id": "ankd-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Weil f′(x) = 3x² − 3 ist, liegen die Extremstellen bei x = *3* und x = −1.",
@@ -2028,6 +2365,7 @@
     {
      "id": "ankd-018",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Jede ganzrationale Funktion vom Grad 3 hat genau einen Wendepunkt.",
@@ -2043,6 +2381,7 @@
     {
      "id": "ankd-019",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ − 6x² + 9x. Welchen y-Wert hat der Hochpunkt?",
@@ -2052,6 +2391,7 @@
     {
      "id": "ankd-020",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Extrempunkte hat f(x) = x⁴ − 2x²?",
@@ -2061,6 +2401,7 @@
     {
      "id": "ankd-021",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Zwischen zwei Nullstellen einer differenzierbaren Funktion liegt immer mindestens eine Stelle mit waagerechter Tangente.",
@@ -2086,6 +2427,7 @@
     {
      "id": "anin-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 2 über f(x) = 3x².",
@@ -2098,6 +2440,7 @@
     {
      "id": "anin-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 1 bis 3 über f(x) = 2x + 1.",
@@ -2110,6 +2453,7 @@
     {
      "id": "anin-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 3 über f(x) = x² − 1.",
@@ -2122,6 +2466,7 @@
     {
      "id": "anin-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von −1 bis 1 über f(x) = 4x³.",
@@ -2134,6 +2479,7 @@
     {
      "id": "anin-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 1 über f(x) = 6x² − 2x.",
@@ -2146,6 +2492,7 @@
     {
      "id": "anin-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 2 über f(x) = x³.",
@@ -2158,6 +2505,7 @@
     {
      "id": "anin-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 1 bis 2 über f(x) = 3x² − 4x + 1.",
@@ -2170,6 +2518,7 @@
     {
      "id": "anin-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne das Integral von 0 bis 1 über f(x) = eˣ (auf zwei Nachkommastellen).",
@@ -2180,6 +2529,7 @@
     {
      "id": "anin-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne das Integral von 0 bis π über f(x) = sin(x).",
@@ -2189,6 +2539,7 @@
     {
      "id": "anin-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion ist eine Stammfunktion von f(x) = 6x²?",
@@ -2204,6 +2555,7 @@
     {
      "id": "anin-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion ist eine Stammfunktion von f(x) = e^(2x)?",
@@ -2219,6 +2571,7 @@
     {
      "id": "anin-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche Funktion ist eine Stammfunktion von f(x) = 1/x (x > 0)?",
@@ -2234,6 +2587,7 @@
     {
      "id": "anin-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Das Integral von a bis b über f ist immer der Flächeninhalt zwischen Graph und x-Achse.",
@@ -2249,6 +2603,7 @@
     {
      "id": "anin-014",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne jeder Funktion eine Stammfunktion zu.",
@@ -2275,6 +2630,7 @@
     {
      "id": "anin-015",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "F ist eine Stammfunktion von f mit F(1) = 4 und F(3) = 10. Berechne das Integral von 1 bis 3 über f.",
@@ -2284,6 +2640,7 @@
     {
      "id": "anin-016",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Stammfunktion von f(x) = x⁴ ist F(x) = *4x³*.",
@@ -2293,6 +2650,7 @@
     {
      "id": "anin-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 0 bis 4 über f(x) = √x. (auf zwei Nachkommastellen)",
@@ -2303,6 +2661,7 @@
     {
      "id": "anin-018",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von −2 bis 2 über f(x) = x³.",
@@ -2312,6 +2671,7 @@
     {
      "id": "anin-019",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Berechne das Integral von 1 bis e über f(x) = 1/x.",
@@ -2321,6 +2681,7 @@
     {
      "id": "anin-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Das Integral über f + g ist gleich der Summe der Integrale über f und über g.",
@@ -2332,6 +2693,119 @@
      "begruendung": "Das Integral ist linear (Summenregel).",
      "loesung": true,
      "erklaerung": "Auch konstante Faktoren darf man vor das Integral ziehen."
+    },
+    {
+     "id": "anin-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist das Integral von 0 bis 2 über 3 dx?",
+     "optionen": [
+      "6",
+      "3",
+      "2",
+      "5"
+     ],
+     "loesung": "6",
+     "erklaerung": "Stammfunktion 3x: 3 · 2 − 0 = 6 (Rechteck 2 · 3).",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anin-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Stammfunktion hat f(x) = 2x?",
+     "optionen": [
+      "F(x) = x²",
+      "F(x) = 2",
+      "F(x) = x²/2",
+      "F(x) = 2x²"
+     ],
+     "loesung": "F(x) = x²",
+     "erklaerung": "Ableitung von x² ist 2x.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anin-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Stammfunktion hat f(x) = x³?",
+     "optionen": [
+      "F(x) = x⁴/4",
+      "F(x) = 3x²",
+      "F(x) = x⁴",
+      "F(x) = 4x⁴"
+     ],
+     "loesung": "F(x) = x⁴/4",
+     "erklaerung": "Exponent um 1 erhöhen und durch den neuen Exponenten teilen.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anin-024",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Bestimmtes Integral berechnen: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "Stammfunktion F bestimmen",
+      "obere Grenze in F einsetzen",
+      "untere Grenze in F einsetzen",
+      "F(b) − F(a) berechnen"
+     ],
+     "erklaerung": "Hauptsatz der Differential- und Integralrechnung.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anin-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Für das Integral von 1 bis 3 über 2x dx hast du F(x) = x² gefunden. Welcher Schritt kommt als Nächstes?",
+     "optionen": [
+      "F(3) − F(1) berechnen",
+      "F(1) − F(3) berechnen",
+      "F(3) + F(1) berechnen",
+      "f(3) − f(1) berechnen"
+     ],
+     "loesung": "F(3) − F(1) berechnen",
+     "erklaerung": "Obere minus untere Grenze, eingesetzt in die Stammfunktion.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anin-026",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist das Integral von 1 bis 3 über 2x dx?",
+     "optionen": [
+      "8",
+      "9",
+      "4",
+      "6"
+     ],
+     "loesung": "8",
+     "erklaerung": "F(3) − F(1) = 9 − 1 = 8.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -2346,6 +2820,7 @@
     {
      "id": "anfl-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche zwischen dem Graphen von f(x) = x² − 1 und der x-Achse? (auf zwei Nachkommastellen)",
@@ -2359,6 +2834,7 @@
     {
      "id": "anfl-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche zwischen dem Graphen von f(x) = x² − 4 und der x-Achse? (auf zwei Nachkommastellen)",
@@ -2372,6 +2848,7 @@
     {
      "id": "anfl-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen dem Graphen von f(x) = x² − 9 und der x-Achse? (auf zwei Nachkommastellen)",
@@ -2385,6 +2862,7 @@
     {
      "id": "anfl-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen dem Graphen von f(x) = x² − 16 und der x-Achse? (auf zwei Nachkommastellen)",
@@ -2398,6 +2876,7 @@
     {
      "id": "anfl-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen f(x) = x² und g(x) = 1x? (auf zwei Nachkommastellen)",
@@ -2411,6 +2890,7 @@
     {
      "id": "anfl-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche zwischen f(x) = x² und g(x) = 2x? (auf zwei Nachkommastellen)",
@@ -2424,6 +2904,7 @@
     {
      "id": "anfl-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen f(x) = x² und g(x) = 3x? (auf zwei Nachkommastellen)",
@@ -2437,6 +2918,7 @@
     {
      "id": "anfl-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen f(x) = x² und g(x) = 4x? (auf zwei Nachkommastellen)",
@@ -2450,6 +2932,7 @@
     {
      "id": "anfl-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche zwischen f(x) = x² und g(x) = 6x? (auf zwei Nachkommastellen)",
@@ -2463,6 +2946,7 @@
     {
      "id": "anfl-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche zwischen f(x) = x³ und der x-Achse im Intervall [−1; 1]?",
@@ -2476,6 +2960,7 @@
     {
      "id": "anfl-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche unter f(x) = 2x im Intervall [0; 3]?",
@@ -2485,6 +2970,7 @@
     {
      "id": "anfl-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen f(x) = −x² + 4 und g(x) = x² − 4? (auf zwei Nachkommastellen)",
@@ -2495,6 +2981,7 @@
     {
      "id": "anfl-013",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Bringe die Schritte zur Fläche zwischen zwei Graphen in die richtige Reihenfolge.",
@@ -2509,6 +2996,7 @@
     {
      "id": "anfl-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Für die Fläche zwischen zwei Graphen ist es egal, ob man f − g oder g − f integriert, wenn man den Betrag nimmt.",
@@ -2524,6 +3012,7 @@
     {
      "id": "anfl-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Warum musst du bei f(x) = sin(x) im Intervall [0; 2π] die Fläche aufteilen?",
@@ -2539,6 +3028,7 @@
     {
      "id": "anfl-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Fläche zwischen f(x) = sin(x) und der x-Achse im Intervall [0; 2π]?",
@@ -2548,6 +3038,7 @@
     {
      "id": "anfl-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Die Gerade x = b begrenzt die Fläche unter f(x) = 3x² ab 0. Für welches b ist die Fläche 8?",
@@ -2557,6 +3048,7 @@
     {
      "id": "anfl-018",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche unter f(x) = 3x² + 1 im Intervall [0; 2]?",
@@ -2566,6 +3058,7 @@
     {
      "id": "anfl-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Was beschreibt das Integral einer Geschwindigkeitsfunktion v(t) über [0; 10]?",
@@ -2581,11 +3074,183 @@
     {
      "id": "anfl-020",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist die Fläche unter f(x) = eˣ im Intervall [0; ln(2)]?",
      "loesung": 1,
      "erklaerung": "F(x) = eˣ: e^(ln 2) − e⁰ = 2 − 1 = 1."
+    },
+    {
+     "id": "anfl-021",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Fläche zwischen zwei Graphen: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "Schnittstellen berechnen",
+      "Differenzfunktion f − g bilden",
+      "Stammfunktion der Differenz bestimmen",
+      "zwischen den Schnittstellen auswerten",
+      "Betrag nehmen"
+     ],
+     "erklaerung": "Erst die Grenzen, dann die Differenz integrieren.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-022",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "f hat im Intervall [−1; 2] eine Nullstelle bei x = 0. Gesucht ist die Fläche zwischen Graph und x-Achse. Welcher Schritt kommt als Nächstes?",
+     "optionen": [
+      "das Intervall bei x = 0 teilen und die Teilflächen einzeln berechnen",
+      "direkt von −1 bis 2 integrieren",
+      "nur von 0 bis 2 integrieren",
+      "die Ableitung bilden"
+     ],
+     "loesung": "das Intervall bei x = 0 teilen und die Teilflächen einzeln berechnen",
+     "erklaerung": "Teile unter der x-Achse würden sonst abgezogen.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Fläche unter f(x) = 2 im Intervall [0; 3]?",
+     "optionen": [
+      "6",
+      "5",
+      "3",
+      "8"
+     ],
+     "loesung": "6",
+     "erklaerung": "Ein Rechteck: 2 · 3 = 6.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie groß ist die Fläche unter f(x) = x im Intervall [0; 4]?",
+     "optionen": [
+      "8",
+      "16",
+      "4",
+      "2"
+     ],
+     "loesung": "8",
+     "erklaerung": "Ein Dreieck: 4 · 4 : 2 = 8.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-025",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Ein bestimmtes Integral ergibt −5. Was bedeutet das für die Fläche?",
+     "optionen": [
+      "Die Fläche liegt unter der x-Achse und ist 5 Flächeneinheiten groß.",
+      "Die Fläche ist −5 Flächeneinheiten groß.",
+      "Es gibt keine Fläche.",
+      "Die Fläche ist 25 Flächeneinheiten groß."
+     ],
+     "loesung": "Die Fläche liegt unter der x-Achse und ist 5 Flächeneinheiten groß.",
+     "erklaerung": "Flächen sind immer positiv; das Vorzeichen zeigt nur die Lage.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-026",
+     "typ": "rf_begruendung",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Schneiden sich zwei Graphen im Intervall, kann man die Fläche zwischen ihnen trotzdem mit einem einzigen Integral über das ganze Intervall berechnen.",
+     "optionen": [
+      "An den Schnittstellen wechselt, welcher Graph oben liegt; man muss teilen.",
+      "Ein Integral reicht immer.",
+      "Schnittstellen spielen keine Rolle."
+     ],
+     "begruendung": "An den Schnittstellen wechselt, welcher Graph oben liegt; man muss teilen.",
+     "loesung": false,
+     "erklaerung": "Sonst heben sich Teilflächen gegenseitig auf.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-027",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Zwischen den Schnittstellen 0 und 2: Welcher Graph liegt oben, f(x) = 2x oder g(x) = x²?",
+     "optionen": [
+      "f(x) = 2x",
+      "g(x) = x²",
+      "beide liegen gleich hoch",
+      "das lässt sich nicht sagen"
+     ],
+     "loesung": "f(x) = 2x",
+     "erklaerung": "Testwert x = 1: f(1) = 2, g(1) = 1.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-028",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Wie prüfst du am schnellsten, welcher Graph zwischen zwei Schnittstellen oben liegt?",
+     "optionen": [
+      "einen Wert zwischen den Schnittstellen einsetzen und vergleichen",
+      "die Ableitungen vergleichen",
+      "die Schnittstellen addieren",
+      "immer den ersten Graphen nehmen"
+     ],
+     "loesung": "einen Wert zwischen den Schnittstellen einsetzen und vergleichen",
+     "erklaerung": "Ein Testwert reicht, weil sich die Lage zwischen zwei Schnittstellen nicht ändert.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "anfl-029",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Welche Fläche schließen f(x) = 3 und die x-Achse von x = 1 bis x = 5 ein?",
+     "optionen": [
+      "12",
+      "15",
+      "8",
+      "4"
+     ],
+     "loesung": "12",
+     "erklaerung": "Rechteck mit Breite 4 und Höhe 3.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -2601,6 +3266,7 @@
     {
      "id": "anre-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Die Parabel f(x) = ax² geht durch P(2 | 12). Bestimme a.",
@@ -2613,6 +3279,7 @@
     {
      "id": "anre-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Die Parabel f(x) = ax² geht durch P(3 | 18). Bestimme a.",
@@ -2625,6 +3292,7 @@
     {
      "id": "anre-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Die Parabel f(x) = ax² geht durch P(−1 | 4). Bestimme a.",
@@ -2637,6 +3305,7 @@
     {
      "id": "anre-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Die Parabel f(x) = ax² geht durch P(4 | −8). Bestimme a.",
@@ -2649,6 +3318,7 @@
     {
      "id": "anre-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Parabel hat den Scheitel S(1 | 2) und geht durch P(3 | 10). Bestimme a in f(x) = a(x − 1)² + 2.",
@@ -2661,6 +3331,7 @@
     {
      "id": "anre-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Parabel hat den Scheitel S(−2 | 1) und geht durch P(0 | 9). Bestimme a in f(x) = a(x + 2)² + 1.",
@@ -2673,6 +3344,7 @@
     {
      "id": "anre-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Parabel hat den Scheitel S(2 | −3) und geht durch P(4 | 5). Bestimme a in f(x) = a(x − 2)² − 3.",
@@ -2685,6 +3357,7 @@
     {
      "id": "anre-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Bedingungen brauchst du, um eine ganzrationale Funktion vom Grad 2 eindeutig zu bestimmen?",
@@ -2694,6 +3367,7 @@
     {
      "id": "anre-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Bedingungen brauchst du, um eine ganzrationale Funktion vom Grad 3 eindeutig zu bestimmen?",
@@ -2703,6 +3377,7 @@
     {
      "id": "anre-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Bedingungen brauchst du, um eine ganzrationale Funktion vom Grad 4 eindeutig zu bestimmen?",
@@ -2712,6 +3387,7 @@
     {
      "id": "anre-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Übersetze die Eigenschaften in Gleichungen.",
@@ -2738,6 +3414,7 @@
     {
      "id": "anre-012",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Übersetze die Eigenschaften in Gleichungen.",
@@ -2764,6 +3441,7 @@
     {
      "id": "anre-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Funktion 3. Grades ist punktsymmetrisch zum Ursprung. Welcher Ansatz passt?",
@@ -2779,6 +3457,7 @@
     {
      "id": "anre-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Eine Funktion 4. Grades ist achsensymmetrisch zur y-Achse. Welcher Ansatz passt?",
@@ -2794,6 +3473,7 @@
     {
      "id": "anre-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = ax³ + bx mit f(1) = 2 und f′(1) = 0. Bestimme a.",
@@ -2803,6 +3483,7 @@
     {
      "id": "anre-016",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = ax² + bx + c mit f(0) = 1, f(1) = 4 und f(2) = 9. Bestimme b.",
@@ -2812,6 +3493,7 @@
     {
      "id": "anre-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = ax³ + bx² hat bei x = 2 einen Extrempunkt und geht durch P(1 | −2). Bestimme a.",
@@ -2821,6 +3503,7 @@
     {
      "id": "anre-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = ax² + c geht durch (0 | 3) und (2 | 11). Bestimme a.",
@@ -2830,6 +3513,7 @@
     {
      "id": "anre-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Eine Gerade hat die Steigung 3 und geht durch (1 | 2). Wie groß ist der y-Achsenabschnitt n?",
@@ -2839,6 +3523,7 @@
     {
      "id": "anre-020",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = ax² + bx hat bei x = 1 einen Extrempunkt und es gilt f(1) = −1. Bestimme b.",
@@ -2848,6 +3533,7 @@
     {
      "id": "anre-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Der Graph berührt die x-Achse bei x = 3. Welche Bedingungen folgen?",
@@ -2874,6 +3560,7 @@
     {
      "id": "anwa-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(t) = 100 · 2ᵗ. Berechne f(3).",
@@ -2884,6 +3571,7 @@
     {
      "id": "anwa-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(t) = 500 · 0,5ᵗ. Berechne f(2).",
@@ -2894,6 +3582,7 @@
     {
      "id": "anwa-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "f(t) = 80 · 1,5ᵗ. Berechne f(2).",
@@ -2904,6 +3593,7 @@
     {
      "id": "anwa-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "f(t) = 1.000 · 0,9ᵗ. Berechne f(2).",
@@ -2914,6 +3604,7 @@
     {
      "id": "anwa-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Ein Bestand wächst jedes Jahr um 3 %. Mit welchem Faktor wird pro Jahr multipliziert?",
@@ -2924,6 +3615,7 @@
     {
      "id": "anwa-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Ein Bestand wächst jedes Jahr um 5 %. Mit welchem Faktor wird pro Jahr multipliziert?",
@@ -2934,6 +3626,7 @@
     {
      "id": "anwa-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Ein Bestand wächst jedes Jahr um 8 %. Mit welchem Faktor wird pro Jahr multipliziert?",
@@ -2944,6 +3637,7 @@
     {
      "id": "anwa-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Ein Bestand wächst jedes Jahr um 12 %. Mit welchem Faktor wird pro Jahr multipliziert?",
@@ -2954,6 +3648,7 @@
     {
      "id": "anwa-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "B(t) = B₀ · e^(0,1t). Berechne die Verdopplungszeit (auf eine Nachkommastelle).",
@@ -2964,6 +3659,7 @@
     {
      "id": "anwa-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "B(t) = B₀ · e^(0,05t). Berechne die Verdopplungszeit (auf eine Nachkommastelle).",
@@ -2974,6 +3670,7 @@
     {
      "id": "anwa-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "B(t) = B₀ · e^(0,2t). Berechne die Verdopplungszeit (auf eine Nachkommastelle).",
@@ -2984,6 +3681,7 @@
     {
      "id": "anwa-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "B(t) = B₀ · e^(−0,1t). Berechne die Halbwertszeit (auf eine Nachkommastelle).",
@@ -2994,6 +3692,7 @@
     {
      "id": "anwa-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "B(t) = B₀ · e^(−0,25t). Berechne die Halbwertszeit (auf eine Nachkommastelle).",
@@ -3004,6 +3703,7 @@
     {
      "id": "anwa-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "Was ist typisch für exponentielles Wachstum?",
@@ -3019,6 +3719,7 @@
     {
      "id": "anwa-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist typisch für beschränktes Wachstum B(t) = S − c · e^(−kt)?",
@@ -3034,6 +3735,7 @@
     {
      "id": "anwa-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "B(t) = 50 · 0,8ᵗ beschreibt eine Abnahme um 20 % pro Zeitschritt.",
@@ -3049,6 +3751,7 @@
     {
      "id": "anwa-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Bakterienkultur verdoppelt sich jede Stunde. Am Anfang sind es 300. Wie viele sind es nach 5 Stunden?",
@@ -3058,6 +3761,7 @@
     {
      "id": "anwa-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ein Stoff hat eine Halbwertszeit von 5 Jahren. Von 800 g sind nach 15 Jahren noch wie viel Gramm übrig?",
@@ -3068,6 +3772,7 @@
     {
      "id": "anwa-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Bestand wächst exponentiell von 100 auf 121 in 2 Jahren. Wie groß ist der jährliche Wachstumsfaktor?",
@@ -3078,6 +3783,7 @@
     {
      "id": "anwa-020",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "B(t) = B₀ · e^(kt) verdoppelt sich in 10 Jahren. Berechne k (auf drei Nachkommastellen).",
@@ -3099,6 +3805,7 @@
     {
      "id": "anae-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x². Berechne die mittlere Änderungsrate im Intervall [1; 3].",
@@ -3111,6 +3818,7 @@
     {
      "id": "anae-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 2x² − x. Berechne die mittlere Änderungsrate im Intervall [0; 4].",
@@ -3123,6 +3831,7 @@
     {
      "id": "anae-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³. Berechne die mittlere Änderungsrate im Intervall [0; 2].",
@@ -3135,6 +3844,7 @@
     {
      "id": "anae-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = −x² + 6x. Berechne die mittlere Änderungsrate im Intervall [1; 5].",
@@ -3147,6 +3857,7 @@
     {
      "id": "anae-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = x² − 4. Berechne die mittlere Änderungsrate im Intervall [2; 6].",
@@ -3159,6 +3870,7 @@
     {
      "id": "anae-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 3x. Berechne die mittlere Änderungsrate im Intervall [1; 7].",
@@ -3171,6 +3883,7 @@
     {
      "id": "anae-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wasser fließt mit der Rate r(t) = 20 (Liter pro Minute) in ein Becken. Wie viele Liter fließen in den ersten 5 Minuten hinein?",
@@ -3184,6 +3897,7 @@
     {
      "id": "anae-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wasser fließt mit der Rate r(t) = 10 + 2t (Liter pro Minute) in ein Becken. Wie viele Liter fließen in den ersten 4 Minuten hinein?",
@@ -3197,6 +3911,7 @@
     {
      "id": "anae-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wasser fließt mit der Rate r(t) = 30 − 3t (Liter pro Minute) in ein Becken. Wie viele Liter fließen in den ersten 6 Minuten hinein?",
@@ -3210,6 +3925,7 @@
     {
      "id": "anae-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die Höhe einer Pflanze ist h(t) = 0,5t² + 2 (t in Wochen, h in cm). Wie schnell wächst sie nach 4 Wochen (in cm pro Woche)?",
@@ -3220,6 +3936,7 @@
     {
      "id": "anae-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(t) gibt die Temperatur in °C nach t Minuten an. Was bedeutet f′(10) = −2?",
@@ -3235,6 +3952,7 @@
     {
      "id": "anae-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "r(t) ist die Zuflussrate in m³/h. Was beschreibt das Integral von 2 bis 5 über r(t)?",
@@ -3250,6 +3968,7 @@
     {
      "id": "anae-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Wann ist ein Bestand am größten, wenn seine Änderungsrate r(t) erst positiv und dann negativ ist?",
@@ -3265,6 +3984,7 @@
     {
      "id": "anae-014",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Ordne die Größen zu.",
@@ -3291,6 +4011,7 @@
     {
      "id": "anae-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Die mittlere Änderungsrate ist die Steigung der Sekante durch zwei Punkte des Graphen.",
@@ -3306,6 +4027,7 @@
     {
      "id": "anae-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Tank enthält am Anfang 200 Liter. Die Abflussrate ist konstant 15 Liter pro Minute. Nach wie vielen Minuten ist er leer? (auf eine Nachkommastelle)",
@@ -3317,6 +4039,7 @@
     {
      "id": "anae-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Die Geschwindigkeit eines Autos ist v(t) = 3t (t in s, v in m/s). Welchen Weg legt es in den ersten 4 Sekunden zurück?",
@@ -3327,6 +4050,7 @@
     {
      "id": "anae-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "K(x) sind die Kosten in Euro für x Stück. Welche Einheit hat K′(x)?",
@@ -3342,6 +4066,7 @@
     {
      "id": "anae-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Ein Bestand ist B(0) = 50. Seine Änderungsrate ist r(t) = 4t. Wie groß ist B(3)?",
@@ -3351,6 +4076,7 @@
     {
      "id": "anae-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "B′(t) < 0 bedeutet, dass der Bestand negativ ist.",
@@ -3376,6 +4102,7 @@
     {
      "id": "angr-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (2x + 1) / (x − 3). Wo liegt die Polstelle?",
@@ -3388,6 +4115,7 @@
     {
      "id": "angr-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (2x + 1) / (x − 3). Welche waagerechte Asymptote hat der Graph? Gib den y-Wert an.",
@@ -3400,6 +4128,7 @@
     {
      "id": "angr-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (2x + 1) / (x − 3). Wo liegt die Nullstelle?",
@@ -3412,6 +4141,7 @@
     {
      "id": "angr-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (x − 4) / (x + 2). Wo liegt die Polstelle?",
@@ -3424,6 +4154,7 @@
     {
      "id": "angr-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (x − 4) / (x + 2). Welche waagerechte Asymptote hat der Graph? Gib den y-Wert an.",
@@ -3436,6 +4167,7 @@
     {
      "id": "angr-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (x − 4) / (x + 2). Wo liegt die Nullstelle?",
@@ -3448,6 +4180,7 @@
     {
      "id": "angr-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (3x + 6) / (x − 1). Wo liegt die Polstelle?",
@@ -3460,6 +4193,7 @@
     {
      "id": "angr-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (3x + 6) / (x − 1). Welche waagerechte Asymptote hat der Graph? Gib den y-Wert an.",
@@ -3472,6 +4206,7 @@
     {
      "id": "angr-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (3x + 6) / (x − 1). Wo liegt die Nullstelle?",
@@ -3484,6 +4219,7 @@
     {
      "id": "angr-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (−x + 2) / (x − 4). Wo liegt die Polstelle?",
@@ -3496,6 +4232,7 @@
     {
      "id": "angr-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (−x + 2) / (x − 4). Welche waagerechte Asymptote hat der Graph? Gib den y-Wert an.",
@@ -3508,6 +4245,7 @@
     {
      "id": "angr-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (−x + 2) / (x − 4). Wo liegt die Nullstelle?",
@@ -3520,6 +4258,7 @@
     {
      "id": "angr-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Welche waagerechte Asymptote hat f(x) = (3x + 1)/(x² + 4)?",
@@ -3535,6 +4274,7 @@
     {
      "id": "angr-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Welche schiefe Asymptote hat f(x) = (x² + 1)/x?",
@@ -3550,6 +4290,7 @@
     {
      "id": "angr-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (x² − 4)/(x − 2). Was liegt bei x = 2 vor?",
@@ -3565,6 +4306,7 @@
     {
      "id": "angr-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
      "frage": "Bei einer Polstelle mit Vorzeichenwechsel gehen die Funktionswerte links und rechts in verschiedene Richtungen (±∞).",
@@ -3580,6 +4322,7 @@
     {
      "id": "angr-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Was ist die Definitionsmenge von f(x) = 5/(x + 3)?",
@@ -3595,6 +4338,7 @@
     {
      "id": "angr-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = 4/(x − 1) + 2. Welchen y-Wert hat die waagerechte Asymptote?",
@@ -3604,6 +4348,7 @@
     {
      "id": "angr-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "Wie viele Polstellen hat f(x) = 1/(x² − 9)?",
@@ -3613,6 +4358,7 @@
     {
      "id": "angr-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "ohne",
      "frage": "f(x) = (2x² + 1)/(x² − 1). Welchen y-Wert hat die waagerechte Asymptote?",

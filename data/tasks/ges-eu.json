@@ -5,6 +5,7 @@
    "id": "geu01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Mitgliedstaaten hat die EU seit dem Brexit?",
    "options": [
     "27",
@@ -19,6 +20,7 @@
    "id": "geu02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Währung haben viele EU-Staaten gemeinsam?",
    "options": [
     "den Euro",
@@ -33,6 +35,7 @@
    "id": "geu03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wo hat das Europäische Parlament seinen Hauptsitz?",
    "options": [
     "in Straßburg",
@@ -47,6 +50,7 @@
    "id": "geu04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer wählt das Europäische Parlament?",
    "options": [
     "die Bürgerinnen und Bürger der EU direkt",
@@ -61,6 +65,7 @@
    "id": "geu05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Schengen-Raum?",
    "options": [
     "ein Gebiet ohne regelmäßige Grenzkontrollen zwischen den Mitgliedern",
@@ -75,6 +80,7 @@
    "id": "geu06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Organe machen in der EU Gesetze (meist gemeinsam)?",
    "options": [
     "das Europäische Parlament und der Rat der EU",
@@ -89,6 +95,7 @@
    "id": "geu07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet der Binnenmarkt?",
    "options": [
     "freier Verkehr von Waren, Personen, Dienstleistungen und Kapital",
@@ -103,6 +110,7 @@
    "id": "geu08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Verträge von 1957 gelten als Grundstein der heutigen EU?",
    "options": [
     "die Römischen Verträge",
@@ -117,6 +125,7 @@
    "id": "geu09",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Farben hat die Europaflagge?",
    "options": [
     "12 goldene Sterne auf blauem Grund",
@@ -131,6 +140,7 @@
    "id": "geu10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Land gehört nicht zur EU?",
    "options": [
     "die Schweiz",
@@ -145,6 +155,7 @@
    "id": "geu11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was macht die Europäische Zentralbank?",
    "options": [
     "Sie sorgt für stabile Preise im Euroraum.",
@@ -159,6 +170,7 @@
    "id": "geu12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Erasmus+?",
    "options": [
     "ein EU-Programm für Austausch in Schule, Ausbildung und Studium",
@@ -173,6 +185,7 @@
    "id": "geu13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was regelt die Datenschutz-Grundverordnung (DSGVO)?",
    "options": [
     "den Schutz persönlicher Daten in der EU",
@@ -187,6 +200,7 @@
    "id": "geu14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hymne der EU?",
    "options": [
     "die „Ode an die Freude“ von Beethoven",
@@ -201,6 +215,7 @@
    "id": "geu15",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die EU-Organe zu.",
    "pairs": [
     [
@@ -226,6 +241,7 @@
    "id": "geu16",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Alle EU-Staaten haben den Euro.",
    "answer": false,
    "reasons": [
@@ -240,6 +256,7 @@
    "id": "geu17",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Alle wie viele Jahre wird das Europäische Parlament gewählt?",
    "answer": 5,
    "explain": "Die letzte Wahl war 2024.",
@@ -249,6 +266,7 @@
    "id": "geu18",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "EU-Recht hat Vorrang vor nationalem Recht.",
    "answer": true,
    "reasons": [
@@ -263,6 +281,7 @@
    "id": "geu19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer ist ein Gründungsmitglied der Europäischen Gemeinschaft (1957)?",
    "options": [
     "Deutschland (Bundesrepublik)",
@@ -277,6 +296,7 @@
    "id": "geu20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Subsidiarität?",
    "options": [
     "Die EU handelt nur, wenn Aufgaben auf unterer Ebene nicht gut gelöst werden können.",

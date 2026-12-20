@@ -5,6 +5,7 @@
    "id": "awa01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Planet ist der Sonne am nächsten?",
    "options": [
     "Merkur",
@@ -19,6 +20,7 @@
    "id": "awa02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher ist der größte Planet unseres Sonnensystems?",
    "options": [
     "Jupiter",
@@ -33,6 +35,7 @@
    "id": "awa03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher Planet wird „Roter Planet“ genannt?",
    "options": [
     "Mars",
@@ -47,6 +50,7 @@
    "id": "awa04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange braucht die Erde für eine Runde um die Sonne?",
    "options": [
     "etwa 365 Tage",
@@ -61,6 +65,7 @@
    "id": "awa05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie lange braucht Sonnenlicht ungefähr bis zur Erde?",
    "options": [
     "etwa 8 Minuten",
@@ -75,6 +80,7 @@
    "id": "awa06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Lichtjahr?",
    "options": [
     "die Strecke, die Licht in einem Jahr zurücklegt",
@@ -89,6 +95,7 @@
    "id": "awa07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer betrat 1969 als erster Mensch den Mond?",
    "options": [
     "Neil Armstrong",
@@ -103,6 +110,7 @@
    "id": "awa08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer war der erste Mensch im Weltall?",
    "options": [
     "Juri Gagarin",
@@ -117,6 +125,7 @@
    "id": "awa09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Warum gibt es Mondphasen?",
    "options": [
     "Wir sehen je nach Stellung unterschiedlich viel vom beleuchteten Teil des Mondes.",
@@ -131,6 +140,7 @@
    "id": "awa10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt unsere Galaxie?",
    "options": [
     "Milchstraße",
@@ -145,6 +155,7 @@
    "id": "awa11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Schwarzes Loch?",
    "options": [
     "ein Bereich, aus dem wegen extremer Schwerkraft nicht einmal Licht entkommt",
@@ -159,6 +170,7 @@
    "id": "awa12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Sonne?",
    "options": [
     "ein Stern",
@@ -173,6 +185,7 @@
    "id": "awa13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die ISS?",
    "options": [
     "die Internationale Raumstation",
@@ -187,6 +200,7 @@
    "id": "awa14",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Planeten hat unser Sonnensystem?",
    "options": [
     "8",
@@ -201,6 +215,7 @@
    "id": "awa15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was verursacht Ebbe und Flut?",
    "options": [
     "vor allem die Anziehungskraft des Mondes",
@@ -215,6 +230,7 @@
    "id": "awa16",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher deutsche Astronaut war zweimal auf der ISS?",
    "options": [
     "Alexander Gerst",
@@ -229,6 +245,7 @@
    "id": "awa17",
    "lv": 1,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Planeten nach ihrem Abstand zur Sonne.",
    "items": [
     "Merkur",
@@ -243,6 +260,7 @@
    "id": "awa18",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -268,6 +286,7 @@
    "id": "awa19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Im Weltall kann man Explosionen hören.",
    "answer": false,
    "reasons": [
@@ -282,6 +301,7 @@
    "id": "awa20",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Wie viele Tage hat ein Schaltjahr?",
    "answer": 366,
    "explain": "Der 29. Februar kommt hinzu."

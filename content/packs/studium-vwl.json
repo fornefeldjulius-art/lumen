@@ -19,6 +19,7 @@
     {
      "id": "vwgb-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist das Grundproblem der Wirtschaft?",
@@ -34,6 +35,7 @@
     {
      "id": "vwgb-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Opportunitätskosten?",
@@ -49,6 +51,7 @@
     {
      "id": "vwgb-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Lea kann am Samstag 8 Stunden für 12 € pro Stunde arbeiten oder ins Festival gehen. Sie geht ins Festival. Wie hoch sind ihre Opportunitätskosten in Euro (nur entgangener Lohn)?",
@@ -59,6 +62,7 @@
     {
      "id": "vwgb-004",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Güterarten zu.",
@@ -85,6 +89,7 @@
     {
      "id": "vwgb-005",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Gütereigenschaften zu.",
@@ -107,6 +112,7 @@
     {
      "id": "vwgb-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Sektoren hat der einfache Wirtschaftskreislauf?",
@@ -122,6 +128,7 @@
     {
      "id": "vwgb-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was fließt im einfachen Wirtschaftskreislauf von Haushalten zu Unternehmen (Güterstrom)?",
@@ -137,6 +144,7 @@
     {
      "id": "vwgb-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was fließt von Unternehmen zu Haushalten als Geldstrom?",
@@ -152,6 +160,7 @@
     {
      "id": "vwgb-009",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die volkswirtschaftlichen Produktionsfaktoren zu.",
@@ -178,6 +187,7 @@
     {
      "id": "vwgb-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Arbeitsteilung?",
@@ -193,6 +203,7 @@
     {
      "id": "vwgb-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist Mikroökonomie?",
@@ -208,6 +219,7 @@
     {
      "id": "vwgb-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist Makroökonomie?",
@@ -223,6 +235,7 @@
     {
      "id": "vwgb-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Homo oeconomicus?",
@@ -238,6 +251,7 @@
     {
      "id": "vwgb-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die soziale Marktwirtschaft?",
@@ -253,6 +267,7 @@
     {
      "id": "vwgb-015",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Wirtschaftsordnungen zu.",
@@ -275,6 +290,7 @@
     {
      "id": "vwgb-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die Produktionsmöglichkeitenkurve?",
@@ -290,6 +306,7 @@
     {
      "id": "vwgb-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Freie Güter wie Luft haben auf Märkten normalerweise einen Preis.",
@@ -305,6 +322,7 @@
     {
      "id": "vwgb-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Bedürfnisse im Sinne der VWL?",
@@ -320,6 +338,7 @@
     {
      "id": "vwgb-019",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne vom Gefühl zur Marktgröße.",
@@ -333,6 +352,7 @@
     {
      "id": "vwgb-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ökonomische Effizienz (Pareto-Effizienz)?",
@@ -358,6 +378,7 @@
     {
      "id": "vwan-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie verläuft eine normale Nachfragekurve?",
@@ -373,6 +394,7 @@
     {
      "id": "vwan-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie verläuft eine normale Angebotskurve?",
@@ -388,6 +410,7 @@
     {
      "id": "vwan-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Das Einkommen der Haushalte steigt (normales Gut).",
@@ -406,6 +429,7 @@
     {
      "id": "vwan-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Der Preis eines Substitutionsguts steigt.",
@@ -424,6 +448,7 @@
     {
      "id": "vwan-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Der Preis eines Komplementärguts steigt.",
@@ -442,6 +467,7 @@
     {
      "id": "vwan-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Das Produkt kommt aus der Mode.",
@@ -460,6 +486,7 @@
     {
      "id": "vwan-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Die Rohstoffkosten der Hersteller steigen.",
@@ -478,6 +505,7 @@
     {
      "id": "vwan-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Eine neue Technik senkt die Produktionskosten.",
@@ -496,6 +524,7 @@
     {
      "id": "vwan-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert? Der Preis des Gutes selbst sinkt.",
@@ -514,6 +543,7 @@
     {
      "id": "vwan-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Die Nachfrage lautet x = 100 − 2·p. Welche Menge wird bei p = 20 nachgefragt?",
@@ -526,6 +556,7 @@
     {
      "id": "vwan-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Die Nachfrage lautet x = 500 − 10·p. Welche Menge wird bei p = 30 nachgefragt?",
@@ -538,6 +569,7 @@
     {
      "id": "vwan-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Die Nachfrage lautet x = 80 − 4·p. Welche Menge wird bei p = 5 nachgefragt?",
@@ -550,6 +582,7 @@
     {
      "id": "vwan-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die Nachfrage lautet x = 120 − 4·p. Ab welchem Preis wird nichts mehr nachgefragt (Prohibitivpreis)?",
@@ -559,6 +592,7 @@
     {
      "id": "vwan-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Angebot lautet x = −20 + 5·p. Ab welchem Preis wird überhaupt angeboten?",
@@ -568,6 +602,7 @@
     {
      "id": "vwan-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Zahlungsbereitschaft?",
@@ -583,6 +618,7 @@
     {
      "id": "vwan-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Giffen-Gut?",
@@ -598,6 +634,7 @@
     {
      "id": "vwan-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist der Snob-Effekt?",
@@ -613,6 +650,7 @@
     {
      "id": "vwan-018",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wenn der Preis eines Gutes steigt, verschiebt sich seine Nachfragekurve nach links.",
@@ -628,6 +666,7 @@
     {
      "id": "vwan-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Drei Haushalte fragen bei p = 5 jeweils 4, 6 und 10 Stück nach. Wie groß ist die Marktnachfrage bei p = 5?",
@@ -637,6 +676,7 @@
     {
      "id": "vwan-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt sich eine erwartete Preiserhöhung in der Zukunft auf die heutige Nachfrage aus?",
@@ -662,6 +702,7 @@
     {
      "id": "vwgg-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Berechne den Gleichgewichtspreis.",
@@ -675,6 +716,7 @@
     {
      "id": "vwgg-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Berechne die Gleichgewichtsmenge.",
@@ -688,6 +730,7 @@
     {
      "id": "vwgg-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 200 − 5·p, Angebot x = 20 + 4·p. Berechne den Gleichgewichtspreis.",
@@ -701,6 +744,7 @@
     {
      "id": "vwgg-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 200 − 5·p, Angebot x = 20 + 4·p. Berechne die Gleichgewichtsmenge.",
@@ -714,6 +758,7 @@
     {
      "id": "vwgg-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 90 − 3·p, Angebot x = -10 + 2·p. Berechne den Gleichgewichtspreis.",
@@ -727,6 +772,7 @@
     {
      "id": "vwgg-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 90 − 3·p, Angebot x = -10 + 2·p. Berechne die Gleichgewichtsmenge.",
@@ -740,6 +786,7 @@
     {
      "id": "vwgg-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 150 − 4·p, Angebot x = 30 + 2·p. Berechne den Gleichgewichtspreis.",
@@ -753,6 +800,7 @@
     {
      "id": "vwgg-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 150 − 4·p, Angebot x = 30 + 2·p. Berechne die Gleichgewichtsmenge.",
@@ -766,6 +814,7 @@
     {
      "id": "vwgg-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Der Staat setzt einen Höchstpreis von 12. Wie groß ist der Nachfrageüberhang?",
@@ -775,6 +824,7 @@
     {
      "id": "vwgg-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Nachfrage x = 100 − 2·p, Angebot x = 10 + 3·p. Der Staat setzt einen Mindestpreis von 25. Wie groß ist der Angebotsüberhang?",
@@ -784,6 +834,7 @@
     {
      "id": "vwgg-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was passiert bei einem Preis über dem Gleichgewichtspreis?",
@@ -799,6 +850,7 @@
     {
      "id": "vwgg-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wozu führt ein wirksamer Höchstpreis (unter dem Gleichgewicht)?",
@@ -814,6 +866,7 @@
     {
      "id": "vwgg-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wozu führt ein wirksamer Mindestpreis (über dem Gleichgewicht)?",
@@ -829,6 +882,7 @@
     {
      "id": "vwgg-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Konsumentenrente?",
@@ -844,6 +898,7 @@
     {
      "id": "vwgg-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Jana würde bis zu 80 € für Konzertkarten zahlen, sie kostet 55 €. Wie groß ist ihre Konsumentenrente?",
@@ -854,6 +909,7 @@
     {
      "id": "vwgg-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt eine Mengensteuer auf den Anbieter im Modell?",
@@ -869,6 +925,7 @@
     {
      "id": "vwgg-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im Gleichgewicht stimmen angebotene und nachgefragte Menge überein.",
@@ -884,6 +941,7 @@
     {
      "id": "vwgg-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Wohlfahrtsverlust (Deadweight Loss)?",
@@ -899,6 +957,7 @@
     {
      "id": "vwgg-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert mit Gleichgewichtspreis und -menge, wenn die Nachfrage steigt (Kurve nach rechts)?",
@@ -914,6 +973,7 @@
     {
      "id": "vwgg-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert mit Gleichgewichtspreis und -menge, wenn das Angebot steigt (Kurve nach rechts)?",
@@ -939,6 +999,7 @@
     {
      "id": "vwel-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Preis ändert sich um 10 %, die nachgefragte Menge um −20 %. Berechne die Preiselastizität der Nachfrage.",
@@ -952,6 +1013,7 @@
     {
      "id": "vwel-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Preis ändert sich um 5 %, die nachgefragte Menge um −2 %. Berechne die Preiselastizität der Nachfrage.",
@@ -965,6 +1027,7 @@
     {
      "id": "vwel-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Preis ändert sich um 20 %, die nachgefragte Menge um −20 %. Berechne die Preiselastizität der Nachfrage.",
@@ -978,6 +1041,7 @@
     {
      "id": "vwel-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Preis ändert sich um 8 %, die nachgefragte Menge um −12 %. Berechne die Preiselastizität der Nachfrage.",
@@ -991,6 +1055,7 @@
     {
      "id": "vwel-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Preis ändert sich um −10 %, die nachgefragte Menge um 5 %. Berechne die Preiselastizität der Nachfrage.",
@@ -1004,6 +1069,7 @@
     {
      "id": "vwel-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Preis steigt von 10 € auf 11 €, Menge ändert sich von 200 auf 180. Berechne die Preiselastizität (einfache Prozentrechnung, zwei Nachkommastellen).",
@@ -1017,6 +1083,7 @@
     {
      "id": "vwel-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Preis steigt von 4 € auf 5 €, Menge ändert sich von 100 auf 90. Berechne die Preiselastizität (einfache Prozentrechnung, zwei Nachkommastellen).",
@@ -1030,6 +1097,7 @@
     {
      "id": "vwel-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Preis steigt von 20 € auf 18 €, Menge ändert sich von 50 auf 60. Berechne die Preiselastizität (einfache Prozentrechnung, zwei Nachkommastellen).",
@@ -1043,6 +1111,7 @@
     {
      "id": "vwel-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet |ε| > 1?",
@@ -1058,6 +1127,7 @@
     {
      "id": "vwel-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Gut hat typischerweise eine unelastische Nachfrage?",
@@ -1073,6 +1143,7 @@
     {
      "id": "vwel-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich der Umsatz bei elastischer Nachfrage, wenn der Preis steigt?",
@@ -1088,6 +1159,7 @@
     {
      "id": "vwel-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was misst die Kreuzpreiselastizität?",
@@ -1103,6 +1175,7 @@
     {
      "id": "vwel-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was misst die Einkommenselastizität?",
@@ -1118,6 +1191,7 @@
     {
      "id": "vwel-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Einkommen steigt um 10 %, die Nachfrage nach Restaurantbesuchen um 15 %. Wie hoch ist die Einkommenselastizität?",
@@ -1128,6 +1202,7 @@
     {
      "id": "vwel-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wovon hängt die Preiselastizität der Nachfrage unter anderem ab?",
@@ -1143,6 +1218,7 @@
     {
      "id": "vwel-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei vollkommen unelastischer Nachfrage verläuft die Nachfragekurve senkrecht.",
@@ -1158,6 +1234,7 @@
     {
      "id": "vwel-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum besteuert der Staat gern Güter mit unelastischer Nachfrage (z. B. Tabak)?",
@@ -1173,6 +1250,7 @@
     {
      "id": "vwel-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Vorzeichen hat die Preiselastizität der Nachfrage normalerweise?",
@@ -1188,6 +1266,7 @@
     {
      "id": "vwel-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die Preiselastizität beträgt −0,5. Der Preis steigt um 10 %. Um wie viel Prozent ändert sich die Menge?",
@@ -1198,6 +1277,7 @@
     {
      "id": "vwel-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die Preiselastizität beträgt −2. Der Preis sinkt um 5 %. Um wie viel Prozent ändert sich die Menge?",
@@ -1218,6 +1298,7 @@
     {
      "id": "vwmf-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Marktformen zu.",
@@ -1244,6 +1325,7 @@
     {
      "id": "vwmf-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Marktform passt am ehesten: Mineralölkonzerne an Tankstellen?",
@@ -1262,6 +1344,7 @@
     {
      "id": "vwmf-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Marktform passt am ehesten: Gemüsestände auf einem großen Wochenmarkt?",
@@ -1280,6 +1363,7 @@
     {
      "id": "vwmf-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Marktform passt am ehesten: ein einziger Wasserversorger in einer Stadt?",
@@ -1298,6 +1382,7 @@
     {
      "id": "vwmf-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Merkmale eines vollkommenen Marktes?",
@@ -1313,6 +1398,7 @@
     {
      "id": "vwmf-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Kartell?",
@@ -1328,6 +1414,7 @@
     {
      "id": "vwmf-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Behörde überwacht in Deutschland den Wettbewerb?",
@@ -1343,6 +1430,7 @@
     {
      "id": "vwmf-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum setzt ein Monopolist im Modell einen höheren Preis als bei vollkommenem Wettbewerb?",
@@ -1358,6 +1446,7 @@
     {
      "id": "vwmf-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein natürliches Monopol?",
@@ -1373,6 +1462,7 @@
     {
      "id": "vwmf-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Fusion?",
@@ -1388,6 +1478,7 @@
     {
      "id": "vwmf-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Preisführer im Oligopol?",
@@ -1403,6 +1494,7 @@
     {
      "id": "vwmf-012",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im Polypol kann ein einzelner Anbieter den Marktpreis stark beeinflussen.",
@@ -1418,6 +1510,7 @@
     {
      "id": "vwmf-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat Wettbewerb?",
@@ -1433,6 +1526,7 @@
     {
      "id": "vwmf-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Markt?",
@@ -1448,6 +1542,7 @@
     {
      "id": "vwmf-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Markteintrittsbarrieren?",
@@ -1463,6 +1558,7 @@
     {
      "id": "vwmf-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist monopolistische Konkurrenz?",
@@ -1478,6 +1574,7 @@
     {
      "id": "vwmf-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „homogene Güter“?",
@@ -1493,6 +1590,7 @@
     {
      "id": "vwmf-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Angebotsmonopol mit staatlicher Grundlage?",
@@ -1508,6 +1606,7 @@
     {
      "id": "vwmf-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Patent im Wettbewerb?",
@@ -1523,6 +1622,7 @@
     {
      "id": "vwmf-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Preisabsprachen zwischen Konkurrenten sind in Deutschland grundsätzlich verboten.",
@@ -1548,6 +1648,7 @@
     {
      "id": "vwge-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Geldfunktionen zu.",
@@ -1570,6 +1671,7 @@
     {
      "id": "vwge-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Verbraucherpreisindex steigt von 110 auf 112,2. Wie hoch ist die Inflationsrate?",
@@ -1584,6 +1686,7 @@
     {
      "id": "vwge-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Verbraucherpreisindex steigt von 105 auf 108,15. Wie hoch ist die Inflationsrate?",
@@ -1598,6 +1701,7 @@
     {
      "id": "vwge-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Verbraucherpreisindex steigt von 120 auf 121,8. Wie hoch ist die Inflationsrate?",
@@ -1612,6 +1716,7 @@
     {
      "id": "vwge-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nominalzins 4 %, Inflationsrate 2,5 %. Wie hoch ist der Realzins (Näherung)?",
@@ -1626,6 +1731,7 @@
     {
      "id": "vwge-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nominalzins 3 %, Inflationsrate 5 %. Wie hoch ist der Realzins (Näherung)?",
@@ -1640,6 +1746,7 @@
     {
      "id": "vwge-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Nominalzins 1,5 %, Inflationsrate 2 %. Wie hoch ist der Realzins (Näherung)?",
@@ -1654,6 +1761,7 @@
     {
      "id": "vwge-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Warenkorb kostet heute 500 €. Bei 2 % Inflation pro Jahr: Was kostet er in 2 Jahren (zwei Nachkommastellen)?",
@@ -1665,6 +1773,7 @@
     {
      "id": "vwge-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist Inflation?",
@@ -1680,6 +1789,7 @@
     {
      "id": "vwge-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Inflationsziel verfolgt die EZB?",
@@ -1695,6 +1805,7 @@
     {
      "id": "vwge-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Leitzins?",
@@ -1710,6 +1821,7 @@
     {
      "id": "vwge-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was tut die EZB typischerweise bei hoher Inflation?",
@@ -1725,6 +1837,7 @@
     {
      "id": "vwge-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist Deflation und warum gilt sie als gefährlich?",
@@ -1740,6 +1853,7 @@
     {
      "id": "vwge-014",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Ursachen der Inflation zu.",
@@ -1762,6 +1876,7 @@
     {
      "id": "vwge-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Stagflation?",
@@ -1777,6 +1892,7 @@
     {
      "id": "vwge-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Inflation trifft Sparer mit festverzinsten Anlagen, wenn der Zins unter der Inflationsrate liegt.",
@@ -1792,6 +1908,7 @@
     {
      "id": "vwge-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo hat die Europäische Zentralbank ihren Sitz?",
@@ -1807,6 +1924,7 @@
     {
      "id": "vwge-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Verbraucherpreisindex (VPI)?",
@@ -1822,6 +1940,7 @@
     {
      "id": "vwge-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Buchgeld (Giralgeld)?",
@@ -1837,6 +1956,7 @@
     {
      "id": "vwge-020",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei 5 % Inflation: Wie viel ist ein Betrag von 100 € nach einem Jahr real noch wert (zwei Nachkommastellen)?",
@@ -1858,6 +1978,7 @@
     {
      "id": "vwbi-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das reale BIP steigt von 4.000 Mrd. € auf 4.100 Mrd. €. Wie hoch ist die Wachstumsrate (Rückgang mit Minus)?",
@@ -1872,6 +1993,7 @@
     {
      "id": "vwbi-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das reale BIP steigt von 3.800 Mrd. € auf 3.762 Mrd. €. Wie hoch ist die Wachstumsrate (Rückgang mit Minus)?",
@@ -1886,6 +2008,7 @@
     {
      "id": "vwbi-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das reale BIP steigt von 2.500 Mrd. € auf 2.575 Mrd. €. Wie hoch ist die Wachstumsrate (Rückgang mit Minus)?",
@@ -1900,6 +2023,7 @@
     {
      "id": "vwbi-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Konsum 2000, Investitionen 800, Staatsausgaben 900, Exporte 1500, Importe 1300 (Mrd. €). Wie hoch ist das BIP?",
@@ -1913,6 +2037,7 @@
     {
      "id": "vwbi-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Konsum 600, Investitionen 200, Staatsausgaben 250, Exporte 300, Importe 350 (Mrd. €). Wie hoch ist das BIP?",
@@ -1926,6 +2051,7 @@
     {
      "id": "vwbi-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Nominales BIP 4.200 Mrd. €, BIP-Deflator 105. Wie hoch ist das reale BIP (zwei Nachkommastellen)?",
@@ -1940,6 +2066,7 @@
     {
      "id": "vwbi-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Nominales BIP 3.300 Mrd. €, BIP-Deflator 110. Wie hoch ist das reale BIP (zwei Nachkommastellen)?",
@@ -1954,6 +2081,7 @@
     {
      "id": "vwbi-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Land hat ein BIP von 400 Mrd. € und 10 Mio. Einwohner. Wie hoch ist das BIP pro Kopf in Euro?",
@@ -1964,6 +2092,7 @@
     {
      "id": "vwbi-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was misst das Bruttoinlandsprodukt?",
@@ -1979,6 +2108,7 @@
     {
      "id": "vwbi-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen nominalem und realem BIP?",
@@ -1994,6 +2124,7 @@
     {
      "id": "vwbi-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen BIP und Bruttonationaleinkommen (BNE)?",
@@ -2009,6 +2140,7 @@
     {
      "id": "vwbi-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Kritik gibt es am BIP als Wohlstandsmaß?",
@@ -2024,6 +2156,7 @@
     {
      "id": "vwbi-013",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Seiten der BIP-Berechnung zu.",
@@ -2046,6 +2179,7 @@
     {
      "id": "vwbi-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Außenbeitrag?",
@@ -2061,6 +2195,7 @@
     {
      "id": "vwbi-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wer berechnet das BIP in Deutschland?",
@@ -2076,6 +2211,7 @@
     {
      "id": "vwbi-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wenn das nominale BIP steigt, wächst die Wirtschaft auf jeden Fall real.",
@@ -2091,6 +2227,7 @@
     {
      "id": "vwbi-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ein Bäcker kauft Mehl für 200 € und verkauft Brot für 500 €. Wie groß ist seine Wertschöpfung?",
@@ -2101,6 +2238,7 @@
     {
      "id": "vwbi-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum werden Vorleistungen beim BIP nicht mitgezählt?",
@@ -2116,6 +2254,7 @@
     {
      "id": "vwbi-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zählt ehrenamtliche Arbeit zum BIP?",
@@ -2131,6 +2270,7 @@
     {
      "id": "vwbi-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist das Produktionspotenzial?",
@@ -2157,6 +2297,7 @@
     {
      "id": "vwko-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Konjunkturphasen beginnend mit dem Aufschwung.",
@@ -2171,6 +2312,7 @@
     {
      "id": "vwko-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "2,6 Mio. Arbeitslose, 44 Mio. Erwerbstätige. Wie hoch ist die Arbeitslosenquote (zwei Nachkommastellen)?",
@@ -2185,6 +2327,7 @@
     {
      "id": "vwko-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "3 Mio. Arbeitslose, 42 Mio. Erwerbstätige. Wie hoch ist die Arbeitslosenquote (zwei Nachkommastellen)?",
@@ -2199,6 +2342,7 @@
     {
      "id": "vwko-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "1,5 Mio. Arbeitslose, 28,5 Mio. Erwerbstätige. Wie hoch ist die Arbeitslosenquote (zwei Nachkommastellen)?",
@@ -2213,6 +2357,7 @@
     {
      "id": "vwko-005",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Arten der Arbeitslosigkeit zu.",
@@ -2239,6 +2384,7 @@
     {
      "id": "vwko-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Arbeitslosigkeit: kurze Suchzeit beim Jobwechsel?",
@@ -2257,6 +2403,7 @@
     {
      "id": "vwko-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Arbeitslosigkeit: Bauarbeiter im Winter?",
@@ -2275,6 +2422,7 @@
     {
      "id": "vwko-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Arbeitslosigkeit: Entlassungen in der Rezession?",
@@ -2293,6 +2441,7 @@
     {
      "id": "vwko-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Arbeitslosigkeit: Qualifikationen passen nicht mehr zu den Stellen?",
@@ -2311,6 +2460,7 @@
     {
      "id": "vwko-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Ziele des magischen Vierecks (Stabilitätsgesetz 1967) zu.",
@@ -2337,6 +2487,7 @@
     {
      "id": "vwko-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Frühindikator der Konjunktur?",
@@ -2352,6 +2503,7 @@
     {
      "id": "vwko-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die Phillips-Kurve (ursprüngliche Form)?",
@@ -2367,6 +2519,7 @@
     {
      "id": "vwko-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Kurzarbeit?",
@@ -2382,6 +2535,7 @@
     {
      "id": "vwko-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In einer Rezession sinkt das reale BIP meist.",
@@ -2397,6 +2551,7 @@
     {
      "id": "vwko-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Erwerbspersonen und Erwerbstätigen?",
@@ -2412,6 +2567,7 @@
     {
      "id": "vwko-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Konjunkturphase passt: hohe Auslastung, steigende Preise und Löhne?",
@@ -2430,6 +2586,7 @@
     {
      "id": "vwko-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Konjunkturphase passt: hohe Arbeitslosigkeit, geringe Investitionen?",
@@ -2448,6 +2605,7 @@
     {
      "id": "vwko-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Konjunkturphase passt: steigende Aufträge und Produktion?",
@@ -2466,6 +2624,7 @@
     {
      "id": "vwko-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Vollbeschäftigung im ökonomischen Sinn?",
@@ -2481,6 +2640,7 @@
     {
      "id": "vwko-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Mindestlohn?",
@@ -2507,6 +2667,7 @@
     {
      "id": "vwst-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Güterarten nach Ausschließbarkeit und Rivalität zu.",
@@ -2533,6 +2694,7 @@
     {
      "id": "vwst-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein negativer externer Effekt?",
@@ -2548,6 +2710,7 @@
     {
      "id": "vwst-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein positiver externer Effekt?",
@@ -2563,6 +2726,7 @@
     {
      "id": "vwst-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist das Trittbrettfahrerproblem?",
@@ -2578,6 +2742,7 @@
     {
      "id": "vwst-005",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Ansätze der Konjunkturpolitik zu.",
@@ -2600,6 +2765,7 @@
     {
      "id": "vwst-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist antizyklische Fiskalpolitik?",
@@ -2615,6 +2781,7 @@
     {
      "id": "vwst-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Multiplikatoreffekt?",
@@ -2630,6 +2797,7 @@
     {
      "id": "vwst-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Die marginale Konsumquote beträgt 0,8. Wie groß ist der einfache Multiplikator?",
@@ -2639,6 +2807,7 @@
     {
      "id": "vwst-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Produkt kostet netto 100 €. Wie hoch ist der Bruttopreis mit 19 % Umsatzsteuer?",
@@ -2649,6 +2818,7 @@
     {
      "id": "vwst-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Buch kostet netto 20 €. Wie hoch ist der Bruttopreis mit dem ermäßigten Satz von 7 %?",
@@ -2660,6 +2830,7 @@
     {
      "id": "vwst-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen direkten und indirekten Steuern?",
@@ -2675,6 +2846,7 @@
     {
      "id": "vwst-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Emissionshandel?",
@@ -2690,6 +2862,7 @@
     {
      "id": "vwst-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was sind meritorische Güter?",
@@ -2705,6 +2878,7 @@
     {
      "id": "vwst-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Marktversagen?",
@@ -2720,6 +2894,7 @@
     {
      "id": "vwst-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist asymmetrische Information?",
@@ -2735,6 +2910,7 @@
     {
      "id": "vwst-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Öffentliche Güter werden von privaten Unternehmen meist in ausreichender Menge angeboten.",
@@ -2750,6 +2926,7 @@
     {
      "id": "vwst-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Subventionierung?",
@@ -2765,6 +2942,7 @@
     {
      "id": "vwst-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Bundeshaushalt?",
@@ -2780,6 +2958,7 @@
     {
      "id": "vwst-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Schuldenbremse?",
@@ -2795,6 +2974,7 @@
     {
      "id": "vwst-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Pigou-Steuer?",
@@ -2821,6 +3001,7 @@
     {
      "id": "vwah-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wechselkurs 1 € = 1,1 $. Wie viel Euro sind 220 $?",
@@ -2835,6 +3016,7 @@
     {
      "id": "vwah-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wechselkurs 1 € = 1,25 $. Wie viel Euro sind 500 $?",
@@ -2849,6 +3031,7 @@
     {
      "id": "vwah-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wechselkurs 1 € = 0,85 $. Wie viel Euro sind 170 $?",
@@ -2863,6 +3046,7 @@
     {
      "id": "vwah-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wechselkurs 1 € = 1,1 $. Wie viel Dollar bekommt man für 300 €?",
@@ -2877,6 +3061,7 @@
     {
      "id": "vwah-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wechselkurs 1 € = 1,05 $. Wie viel Dollar bekommt man für 80 €?",
@@ -2891,6 +3076,7 @@
     {
      "id": "vwah-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert bei einer Abwertung des Euro mit den Exporten der Eurozone?",
@@ -2906,6 +3092,7 @@
     {
      "id": "vwah-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was besagt das Prinzip des komparativen Vorteils (Ricardo)?",
@@ -2921,6 +3108,7 @@
     {
      "id": "vwah-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Land A stellt in einer Stunde 4 Tonnen Weizen oder 2 Stoffballen her. Wie viele Tonnen Weizen kostet ein Stoffballen (Opportunitätskosten)?",
@@ -2930,6 +3118,7 @@
     {
      "id": "vwah-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Land B stellt in einer Stunde 1 Tonne Weizen oder 2 Stoffballen her. Wie viele Tonnen Weizen kostet ein Stoffballen?",
@@ -2940,6 +3129,7 @@
     {
      "id": "vwah-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Handelshemmnisse zu.",
@@ -2966,6 +3156,7 @@
     {
      "id": "vwah-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was enthält die Leistungsbilanz?",
@@ -2981,6 +3172,7 @@
     {
      "id": "vwah-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Protektionismus?",
@@ -2996,6 +3188,7 @@
     {
      "id": "vwah-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Organisation regelt den Welthandel?",
@@ -3011,6 +3204,7 @@
     {
      "id": "vwah-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Leistungsbilanzüberschuss?",
@@ -3026,6 +3220,7 @@
     {
      "id": "vwah-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der EU-Binnenmarkt?",
@@ -3041,6 +3236,7 @@
     {
      "id": "vwah-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Wechselkurs?",
@@ -3056,6 +3252,7 @@
     {
      "id": "vwah-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Freihandel bringt in der Theorie insgesamt Wohlfahrtsgewinne, kann aber einzelne Branchen belasten.",
@@ -3071,6 +3268,7 @@
     {
      "id": "vwah-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Aufwertung des Euro?",
@@ -3086,6 +3284,7 @@
     {
      "id": "vwah-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Terms of Trade?",
@@ -3101,6 +3300,7 @@
     {
      "id": "vwah-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Globalisierung?",

@@ -5,6 +5,7 @@
    "id": "aer01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer erfand die Glühbirne in ihrer alltagstauglichen Form (1879)?",
    "options": [
     "Thomas Edison",
@@ -19,6 +20,7 @@
    "id": "aer02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer baute 1886 das erste Automobil mit Benzinmotor?",
    "options": [
     "Carl Benz",
@@ -33,6 +35,7 @@
    "id": "aer03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer erfand das Telefon (Patent 1876)?",
    "options": [
     "Alexander Graham Bell",
@@ -47,6 +50,7 @@
    "id": "aer04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer entdeckte das Penicillin?",
    "options": [
     "Alexander Fleming",
@@ -61,6 +65,7 @@
    "id": "aer05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer konstruierte 1941 mit der Z3 einen der ersten funktionsfähigen Computer?",
    "options": [
     "Konrad Zuse",
@@ -75,6 +80,7 @@
    "id": "aer06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer entwickelte das World Wide Web?",
    "options": [
     "Tim Berners-Lee",
@@ -89,6 +95,7 @@
    "id": "aer07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was erfanden die Brüder Wright 1903?",
    "options": [
     "ein motorisiertes Flugzeug",
@@ -103,6 +110,7 @@
    "id": "aer08",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer entdeckte die Radioaktivität von Polonium und Radium und erhielt zwei Nobelpreise?",
    "options": [
     "Marie Curie",
@@ -117,6 +125,7 @@
    "id": "aer09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür wurde Wilhelm Conrad Röntgen bekannt?",
    "options": [
     "für die Entdeckung der Röntgenstrahlen",
@@ -131,6 +140,7 @@
    "id": "aer10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer stellte die Relativitätstheorie auf?",
    "options": [
     "Albert Einstein",
@@ -145,6 +155,7 @@
    "id": "aer11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt das Satellitensystem, das ein Navi zur Ortung nutzt?",
    "options": [
     "GPS (bzw. Galileo in Europa)",
@@ -159,6 +170,7 @@
    "id": "aer12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wann kam das erste iPhone auf den Markt?",
    "options": [
     "2007",
@@ -173,6 +185,7 @@
    "id": "aer13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer erfand den Dieselmotor?",
    "options": [
     "Rudolf Diesel",
@@ -187,6 +200,7 @@
    "id": "aer14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was misst ein Barometer?",
    "options": [
     "den Luftdruck",
@@ -201,6 +215,7 @@
    "id": "aer15",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was erfand Johannes Gutenberg?",
    "options": [
     "den Buchdruck mit beweglichen Metalllettern",
@@ -215,6 +230,7 @@
    "id": "aer16",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was macht ein Akku?",
    "options": [
     "Er speichert elektrische Energie und ist wieder aufladbar.",
@@ -229,6 +245,7 @@
    "id": "aer17",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Erfindungen zeitlich.",
    "items": [
     "Buchdruck",
@@ -243,6 +260,7 @@
    "id": "aer18",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Erfindungen zu.",
    "pairs": [
     [
@@ -268,6 +286,7 @@
    "id": "aer19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Künstliche Intelligenz ist eine Erfindung des 21. Jahrhunderts.",
    "answer": false,
    "reasons": [
@@ -282,6 +301,7 @@
    "id": "aer20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „WLAN“?",
    "options": [
     "drahtloses lokales Netzwerk",

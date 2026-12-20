@@ -1,27 +1,283 @@
 {
  "topic": "de-zusammen",
  "tasks": [
-  {"id": "dz01", "lv": 1, "type": "gap", "q": "Am Sonntag wollen wir ___.", "options": ["spazieren gehen", "spazierengehen"], "answer": 0, "explain": "Verb + Verb schreibt man getrennt: spazieren gehen, schwimmen gehen, lesen lernen."},
-  {"id": "dz02", "lv": 1, "type": "gap", "q": "Sie kann gut ___.", "options": ["Rad fahren", "radfahren"], "answer": 0, "explain": "Nomen + Verb schreibt man meist getrennt: Rad fahren, Auto fahren, Klavier spielen."},
-  {"id": "dz03", "lv": 1, "type": "gap", "q": "Kannst du mir das ___?", "options": ["vorlesen", "vor lesen"], "answer": 0, "explain": "Verben mit Vorsilbe (vor-, an-, ab-, mit-) schreibt man im Infinitiv zusammen."},
-  {"id": "dz04", "lv": 1, "type": "gap", "q": "Das Paket wird ___.", "options": ["zurückgeschickt", "zurück geschickt"], "answer": 0, "explain": "„zurück-“ ist hier ein Verbzusatz: zurückschicken, zurückgeschickt."},
-  {"id": "dz05", "lv": 1, "type": "gap", "q": "Mein Bruder lernt gerade ___.", "options": ["Auto fahren", "autofahren"], "answer": 0, "explain": "Nomen + Verb: Auto fahren getrennt. Als Nomen aber: das Autofahren."},
-  {"id": "dz06", "lv": 2, "type": "gap", "q": "In einem Team muss man ___.", "options": ["zusammenhalten", "zusammen halten"], "answer": 0, "explain": "„zusammenhalten“ (füreinander da sein) hat eine neue Bedeutung, darum zusammen. „zusammen halten“ hieße: gemeinsam etwas festhalten."},
-  {"id": "dz07", "lv": 2, "type": "gap", "q": "Er wollte seinen Fehler ___.", "options": ["wiedergutmachen", "wieder gut machen"], "answer": 0, "explain": "„wiedergutmachen“ schreibt man zusammen, es ist ein festes Verb mit eigener Bedeutung."},
-  {"id": "dz08", "lv": 1, "type": "gap", "q": "Wir treffen uns ___.", "options": ["irgendwann", "irgend wann"], "answer": 0, "explain": "Wörter mit „irgend-“ schreibt man zusammen: irgendwann, irgendwo, irgendetwas."},
-  {"id": "dz09", "lv": 2, "type": "gap", "q": "Ich habe ___ Zeit wie du.", "options": ["genauso viel", "genausoviel"], "answer": 0, "explain": "„genauso viel“, „so viel“, „wie viel“ schreibt man getrennt."},
-  {"id": "dz10", "lv": 1, "type": "gap", "q": "Sie trägt ein ___ Kleid.", "options": ["hellblaues", "hell blaues"], "answer": 0, "explain": "Farbzusammensetzungen schreibt man zusammen: hellblau, dunkelrot."},
-  {"id": "dz11", "lv": 2, "type": "gap", "q": "Um Mitternacht war der Platz ___.", "options": ["menschenleer", "Menschen leer"], "answer": 0, "explain": "Nomen + Adjektiv, das sich verkürzen lässt („leer von Menschen“), schreibt man zusammen: menschenleer, kugelrund."},
-  {"id": "dz12", "lv": 1, "type": "gap", "q": "Ich bin heute ___ gekommen.", "options": ["zu Fuß", "zufuß"], "answer": 0, "explain": "„zu Fuß“: Präposition + Nomen schreibt man getrennt."},
-  {"id": "dz13", "lv": 1, "type": "gap", "q": "Es regnete. ___ gingen wir raus.", "options": ["Trotzdem", "Trotz dem"], "answer": 0, "explain": "„trotzdem“ ist ein Adverb und wird zusammengeschrieben."},
-  {"id": "dz14", "lv": 2, "type": "gap", "q": "Er kam ___ zu spät.", "options": ["schon wieder", "schonwieder"], "answer": 0, "explain": "Zwei Adverbien hintereinander bleiben getrennt: schon wieder, noch einmal."},
-  {"id": "dz15", "lv": 3, "type": "gap", "q": "Der Plan ist leider ___.", "options": ["schiefgegangen", "schief gegangen"], "answer": 0, "explain": "„schiefgehen“ bedeutet „misslingen“. Neue Gesamtbedeutung, darum zusammen."},
-  {"id": "dz16", "lv": 1, "type": "gap", "q": "Nach der Schule können wir ___.", "options": ["schwimmen gehen", "schwimmengehen"], "answer": 0, "explain": "Verb + Verb schreibt man getrennt."},
-  {"id": "dz17", "lv": 1, "type": "mc", "q": "Welche Regel stimmt meistens?", "options": ["Verb + Verb wird getrennt geschrieben (spazieren gehen).", "Verb + Verb wird immer zusammengeschrieben.", "Nomen + Verb wird immer zusammengeschrieben.", "Was zusammen klingt, wird zusammengeschrieben."], "answer": 0, "explain": "Faustregel: Verb + Verb und Nomen + Verb meist getrennt. Zusammen, wenn eine neue Bedeutung entsteht. Bei Unsicherheit hilft in der Prüfung das Wörterbuch."},
-  {"id": "dz18", "lv": 1, "type": "tf", "q": "„Klavier spielen“ schreibt man getrennt.", "answer": true, "reasons": ["Nomen + Verb wird meist getrennt geschrieben.", "Alle Wörter mit „spielen“ schreibt man getrennt.", "Weil „Klavier“ ein Fremdwort ist."], "reason": 0, "explain": "Als Nomen aber zusammen: das Klavierspielen."},
-  {"id": "dz19", "lv": 2, "type": "error", "q": "Wir sind gestern lange *spazierengegangen*.", "fix": "spazieren gegangen", "explain": "Verb + Verb bleibt auch im Perfekt getrennt: spazieren gegangen."},
-  {"id": "dz20", "lv": 2, "type": "error", "q": "Ich habe *garnichts* gesagt.", "fix": "gar nichts", "explain": "„gar nichts“, „gar nicht“, „gar kein“ schreibt man immer getrennt."},
-  {"id": "dz21", "lv": 3, "type": "error", "q": "Ich habe heute *soviel* gegessen.", "fix": "so viel", "explain": "Als Mengenangabe getrennt: so viel. Zusammen nur als Konjunktion: „Soviel ich weiß, …“"},
-  {"id": "dz22", "lv": 3, "type": "gap", "q": "Die Zwillinge kann man kaum ___.", "options": ["auseinanderhalten", "auseinander halten"], "answer": 0, "explain": "„auseinanderhalten“ (unterscheiden) ist ein Verb mit Verbzusatz und wird zusammengeschrieben."}
+  {
+   "id": "dz01",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Am Sonntag wollen wir ___.",
+   "options": [
+    "spazieren gehen",
+    "spazierengehen"
+   ],
+   "answer": 0,
+   "explain": "Verb + Verb schreibt man getrennt: spazieren gehen, schwimmen gehen, lesen lernen."
+  },
+  {
+   "id": "dz02",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Sie kann gut ___.",
+   "options": [
+    "Rad fahren",
+    "radfahren"
+   ],
+   "answer": 0,
+   "explain": "Nomen + Verb schreibt man meist getrennt: Rad fahren, Auto fahren, Klavier spielen."
+  },
+  {
+   "id": "dz03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Kannst du mir das ___?",
+   "options": [
+    "vorlesen",
+    "vor lesen"
+   ],
+   "answer": 0,
+   "explain": "Verben mit Vorsilbe (vor-, an-, ab-, mit-) schreibt man im Infinitiv zusammen."
+  },
+  {
+   "id": "dz04",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Das Paket wird ___.",
+   "options": [
+    "zurückgeschickt",
+    "zurück geschickt"
+   ],
+   "answer": 0,
+   "explain": "„zurück-“ ist hier ein Verbzusatz: zurückschicken, zurückgeschickt."
+  },
+  {
+   "id": "dz05",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Mein Bruder lernt gerade ___.",
+   "options": [
+    "Auto fahren",
+    "autofahren"
+   ],
+   "answer": 0,
+   "explain": "Nomen + Verb: Auto fahren getrennt. Als Nomen aber: das Autofahren."
+  },
+  {
+   "id": "dz06",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "In einem Team muss man ___.",
+   "options": [
+    "zusammenhalten",
+    "zusammen halten"
+   ],
+   "answer": 0,
+   "explain": "„zusammenhalten“ (füreinander da sein) hat eine neue Bedeutung, darum zusammen. „zusammen halten“ hieße: gemeinsam etwas festhalten."
+  },
+  {
+   "id": "dz07",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Er wollte seinen Fehler ___.",
+   "options": [
+    "wiedergutmachen",
+    "wieder gut machen"
+   ],
+   "answer": 0,
+   "explain": "„wiedergutmachen“ schreibt man zusammen, es ist ein festes Verb mit eigener Bedeutung."
+  },
+  {
+   "id": "dz08",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Wir treffen uns ___.",
+   "options": [
+    "irgendwann",
+    "irgend wann"
+   ],
+   "answer": 0,
+   "explain": "Wörter mit „irgend-“ schreibt man zusammen: irgendwann, irgendwo, irgendetwas."
+  },
+  {
+   "id": "dz09",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ich habe ___ Zeit wie du.",
+   "options": [
+    "genauso viel",
+    "genausoviel"
+   ],
+   "answer": 0,
+   "explain": "„genauso viel“, „so viel“, „wie viel“ schreibt man getrennt."
+  },
+  {
+   "id": "dz10",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Sie trägt ein ___ Kleid.",
+   "options": [
+    "hellblaues",
+    "hell blaues"
+   ],
+   "answer": 0,
+   "explain": "Farbzusammensetzungen schreibt man zusammen: hellblau, dunkelrot."
+  },
+  {
+   "id": "dz11",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Um Mitternacht war der Platz ___.",
+   "options": [
+    "menschenleer",
+    "Menschen leer"
+   ],
+   "answer": 0,
+   "explain": "Nomen + Adjektiv, das sich verkürzen lässt („leer von Menschen“), schreibt man zusammen: menschenleer, kugelrund."
+  },
+  {
+   "id": "dz12",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ich bin heute ___ gekommen.",
+   "options": [
+    "zu Fuß",
+    "zufuß"
+   ],
+   "answer": 0,
+   "explain": "„zu Fuß“: Präposition + Nomen schreibt man getrennt."
+  },
+  {
+   "id": "dz13",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Es regnete. ___ gingen wir raus.",
+   "options": [
+    "Trotzdem",
+    "Trotz dem"
+   ],
+   "answer": 0,
+   "explain": "„trotzdem“ ist ein Adverb und wird zusammengeschrieben."
+  },
+  {
+   "id": "dz14",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Er kam ___ zu spät.",
+   "options": [
+    "schon wieder",
+    "schonwieder"
+   ],
+   "answer": 0,
+   "explain": "Zwei Adverbien hintereinander bleiben getrennt: schon wieder, noch einmal."
+  },
+  {
+   "id": "dz15",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Der Plan ist leider ___.",
+   "options": [
+    "schiefgegangen",
+    "schief gegangen"
+   ],
+   "answer": 0,
+   "explain": "„schiefgehen“ bedeutet „misslingen“. Neue Gesamtbedeutung, darum zusammen."
+  },
+  {
+   "id": "dz16",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Nach der Schule können wir ___.",
+   "options": [
+    "schwimmen gehen",
+    "schwimmengehen"
+   ],
+   "answer": 0,
+   "explain": "Verb + Verb schreibt man getrennt."
+  },
+  {
+   "id": "dz17",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Regel stimmt meistens?",
+   "options": [
+    "Verb + Verb wird getrennt geschrieben (spazieren gehen).",
+    "Verb + Verb wird immer zusammengeschrieben.",
+    "Nomen + Verb wird immer zusammengeschrieben.",
+    "Was zusammen klingt, wird zusammengeschrieben."
+   ],
+   "answer": 0,
+   "explain": "Faustregel: Verb + Verb und Nomen + Verb meist getrennt. Zusammen, wenn eine neue Bedeutung entsteht. Bei Unsicherheit hilft in der Prüfung das Wörterbuch."
+  },
+  {
+   "id": "dz18",
+   "lv": 1,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "„Klavier spielen“ schreibt man getrennt.",
+   "answer": true,
+   "reasons": [
+    "Nomen + Verb wird meist getrennt geschrieben.",
+    "Alle Wörter mit „spielen“ schreibt man getrennt.",
+    "Weil „Klavier“ ein Fremdwort ist."
+   ],
+   "reason": 0,
+   "explain": "Als Nomen aber zusammen: das Klavierspielen."
+  },
+  {
+   "id": "dz19",
+   "lv": 2,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Wir sind gestern lange *spazierengegangen*.",
+   "fix": "spazieren gegangen",
+   "explain": "Verb + Verb bleibt auch im Perfekt getrennt: spazieren gegangen."
+  },
+  {
+   "id": "dz20",
+   "lv": 2,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Ich habe *garnichts* gesagt.",
+   "fix": "gar nichts",
+   "explain": "„gar nichts“, „gar nicht“, „gar kein“ schreibt man immer getrennt."
+  },
+  {
+   "id": "dz21",
+   "lv": 3,
+   "type": "error",
+   "modus": "kopf",
+   "q": "Ich habe heute *soviel* gegessen.",
+   "fix": "so viel",
+   "explain": "Als Mengenangabe getrennt: so viel. Zusammen nur als Konjunktion: „Soviel ich weiß, …“"
+  },
+  {
+   "id": "dz22",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Die Zwillinge kann man kaum ___.",
+   "options": [
+    "auseinanderhalten",
+    "auseinander halten"
+   ],
+   "answer": 0,
+   "explain": "„auseinanderhalten“ (unterscheiden) ist ein Verb mit Verbzusatz und wird zusammengeschrieben."
+  }
  ]
 }

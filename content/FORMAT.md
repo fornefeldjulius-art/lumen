@@ -38,6 +38,8 @@ Nach jeder Änderung: `node scripts/check-content.js` (0 Fehler nötig). Ein ein
 
 Pflicht immer: `id`, `typ`, `schwierigkeit` (1–3), `frage`, `loesung`, `erklaerung` (1–3 Sätze).
 Optional: `hilfsmittel` (`ohne` | `mit`, Standard `mit`), `tags`, `hinweis`.
+`modus` (`kopf` | `papier`; setzt `node scripts/classify-modus.mjs` automatisch, Ausnahmen in `data/modus-ausnahmen.json`),
+`loesungsweg` (optional, Liste von Schritten für Papier-Aufgaben; sonst wird die Erklärung in Schritte zerlegt),
 `code` (optional, höchstens 800 Zeichen): Programmcode, der unter der Frage in Festbreitenschrift mit erhaltener
 Einrückung erscheint, nur als Text. Nicht bei `fehler_antippen`, `lesetext` und `schreiben_selbstcheck`.
 

@@ -176,6 +176,7 @@
    "id": "er01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Where is Lena spending her exchange?",
    "options": [
     "in Toronto",
@@ -191,6 +192,7 @@
    "id": "er02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What time do classes finish?",
    "options": [
     "at 3:15",
@@ -206,6 +208,7 @@
    "id": "er03",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "In Toronto, the teachers move from room to room.",
    "answer": false,
    "reasons": [
@@ -221,6 +224,7 @@
    "id": "er04",
    "lv": 2,
    "type": "short",
+   "modus": "kopf",
    "q": "What does “school spirit” mean in the text? Explain in your own words.",
    "sample": "It means that students are proud of their school and support it, for example by cheering at a basketball game and wearing the school colours.",
    "keywords": [
@@ -237,6 +241,7 @@
    "id": "er05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What does Lena miss most?",
    "options": [
     "German bread",
@@ -252,6 +257,7 @@
    "id": "er06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "What kind of text is this?",
    "options": [
     "a blog post",
@@ -267,6 +273,7 @@
    "id": "er07",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Last month, the volunteers collected more than how many kilos of rubbish?",
    "answer": 60,
    "explain": "See Z. 12–13.",
@@ -277,6 +284,7 @@
    "id": "er08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Why do the teenagers meet at the beach?",
    "options": [
     "to collect rubbish",
@@ -292,6 +300,7 @@
    "id": "er09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What gave Josh the idea for the group?",
    "options": [
     "a documentary about plastic in the ocean",
@@ -307,6 +316,7 @@
    "id": "er10",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Everybody thinks beach clean-ups are the best solution.",
    "answer": false,
    "reasons": [
@@ -322,6 +332,7 @@
    "id": "er11",
    "lv": 3,
    "type": "short",
+   "modus": "kopf",
    "q": "Josh says, “We need both.” What does he mean?",
    "sample": "Companies should produce less plastic, and at the same time we need people who care about their environment and clean it up.",
    "keywords": [
@@ -337,6 +348,7 @@
    "id": "er12",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is Iqaluit?",
    "options": [
     "the capital of Nunavut",
@@ -352,6 +364,7 @@
    "id": "er13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "How do goods get to Iqaluit?",
    "options": [
     "by plane, and by ship in summer",
@@ -367,6 +380,7 @@
    "id": "er14",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "In December, the sun shines for about how many hours a day?",
    "answer": 4,
    "explain": "See Z. 15.",
@@ -377,6 +391,7 @@
    "id": "er15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What does Annie mean by “country food”?",
    "options": [
     "food from hunting and fishing",
@@ -392,6 +407,7 @@
    "id": "er16",
    "lv": 3,
    "type": "short",
+   "modus": "kopf",
    "q": "Why does Annie want to come back after her studies?",
    "sample": "Because her community needs nurses who speak their language, Inuktitut.",
    "keywords": [
@@ -407,6 +423,7 @@
    "id": "er17",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Where does the writer work?",
    "options": [
     "in a bakery",
@@ -422,6 +439,7 @@
    "id": "er18",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "How much does the writer earn every Saturday?",
    "answer": 40,
    "explain": "“about forty pounds every Saturday” (Z. 20).",
@@ -432,6 +450,7 @@
    "id": "er19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "The writer found a job on the first day.",
    "answer": false,
    "reasons": [
@@ -447,6 +466,7 @@
    "id": "er20",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "What did the writer learn after giving a customer the wrong change?",
    "options": [
     "to count twice",
@@ -462,6 +482,7 @@
    "id": "er21",
    "lv": 3,
    "type": "short",
+   "modus": "kopf",
    "q": "Apart from money, what has the writer gained?",
    "sample": "The writer has become less shy and more confident and knows they can do things they were afraid of.",
    "keywords": [
@@ -476,6 +497,7 @@
    "id": "er22",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "What is the writer's opinion?",
    "options": [
     "A total ban is wrong; clear rules are better.",
@@ -491,6 +513,7 @@
    "id": "er23",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Match the parts of the argument.",
    "pairs": [
     [
@@ -517,6 +540,7 @@
    "id": "er24",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Which phrase introduces the writer's opinion?",
    "options": [
     "In my opinion",
@@ -532,6 +556,7 @@
    "id": "er25",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "What kind of text is this?",
    "options": [
     "a comment",

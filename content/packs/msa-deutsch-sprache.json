@@ -24,6 +24,7 @@
     {
      "id": "mdkm-001",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ich weiß___ dass du recht hast.",
@@ -41,6 +42,7 @@
     {
      "id": "mdkm-002",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Obwohl es regnete___ gingen wir spazieren.",
@@ -58,6 +60,7 @@
     {
      "id": "mdkm-003",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wir kaufen Brot___ Butter und Käse.",
@@ -75,6 +78,7 @@
     {
      "id": "mdkm-004",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er kaufte Brot___ und Butter.",
@@ -92,6 +96,7 @@
     {
      "id": "mdkm-005",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Der Junge___ der dort steht, ist mein Bruder.",
@@ -109,6 +114,7 @@
     {
      "id": "mdkm-006",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ich glaube___ du hast recht.",
@@ -126,6 +132,7 @@
     {
      "id": "mdkm-007",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Lisa___ kommst du heute mit?",
@@ -143,6 +150,7 @@
     {
      "id": "mdkm-008",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er ging nach Hause___ weil er müde war.",
@@ -160,6 +168,7 @@
     {
      "id": "mdkm-009",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Er ging___ ohne sich zu verabschieden.",
@@ -177,6 +186,7 @@
     {
      "id": "mdkm-010",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sie lernt fleißig___ um die Prüfung zu bestehen.",
@@ -194,6 +204,7 @@
     {
      "id": "mdkm-011",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Buch ist spannend___ aber sehr lang.",
@@ -211,6 +222,7 @@
     {
      "id": "mdkm-012",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sowohl Tom___ als auch Lea kommen mit.",
@@ -228,6 +240,7 @@
     {
      "id": "mdkm-013",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Entweder du kommst mit___ oder du bleibst hier.",
@@ -245,6 +258,7 @@
     {
      "id": "mdkm-014",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Mein Opa, ein begeisterter Angler___ fährt jeden Sonntag an den See.",
@@ -262,6 +276,7 @@
     {
      "id": "mdkm-015",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wenn du Zeit hast___ ruf mich an.",
@@ -279,6 +294,7 @@
     {
      "id": "mdkm-016",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Je länger ich warte___ desto nervöser werde ich.",
@@ -296,6 +312,7 @@
     {
      "id": "mdkm-017",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Lisa und Tom___ gehen ins Kino.",
@@ -313,6 +330,7 @@
     {
      "id": "mdkm-018",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sie schlief ein___ als der Film begann.",
@@ -330,6 +348,7 @@
     {
      "id": "mdkm-019",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ja___ ich komme mit.",
@@ -347,6 +366,7 @@
     {
      "id": "mdkm-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wörter leiten häufig einen Nebensatz ein?",
@@ -362,6 +382,7 @@
     {
      "id": "mdkm-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Woran erkennst du einen Nebensatz?",
@@ -388,6 +409,7 @@
     {
      "id": "mdds-001",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ich hoffe, ___ du kommst.",
@@ -401,6 +423,7 @@
     {
      "id": "mdds-002",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Das Buch, ___ du mir geliehen hast, ist toll.",
@@ -414,6 +437,7 @@
     {
      "id": "mdds-003",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er sagt, ___ es heute regnet.",
@@ -427,6 +451,7 @@
     {
      "id": "mdds-004",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ich weiß, ___ das nicht leicht ist.",
@@ -440,6 +465,7 @@
     {
      "id": "mdds-005",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Das Kind, ___ dort spielt, ist meine Schwester.",
@@ -453,6 +479,7 @@
     {
      "id": "mdds-006",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Es ist wichtig, ___ wir zusammenhalten.",
@@ -466,6 +493,7 @@
     {
      "id": "mdds-007",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er kaufte das Haus, ___ am See liegt.",
@@ -479,6 +507,7 @@
     {
      "id": "mdds-008",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Hast du ___ gesehen?",
@@ -492,6 +521,7 @@
     {
      "id": "mdds-009",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich glaube nicht, ___ er das schafft.",
@@ -505,6 +535,7 @@
     {
      "id": "mdds-010",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Problem ist, ___ niemand Zeit hat.",
@@ -518,6 +549,7 @@
     {
      "id": "mdds-011",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Weißt du, ___ das Konzert ausfällt?",
@@ -531,6 +563,7 @@
     {
      "id": "mdds-012",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Fahrrad, ___ vor der Tür steht, gehört mir.",
@@ -544,6 +577,7 @@
     {
      "id": "mdds-013",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sie freut sich, ___ die Ferien beginnen.",
@@ -557,6 +591,7 @@
     {
      "id": "mdds-014",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich mag das Lied, ___ gerade läuft.",
@@ -570,6 +605,7 @@
     {
      "id": "mdds-015",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "___ du so früh kommst, freut mich.",
@@ -583,6 +619,7 @@
     {
      "id": "mdds-016",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "___ ist mein Fahrrad.",
@@ -596,6 +633,7 @@
     {
      "id": "mdds-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Mit welcher Probe findest du heraus, ob „das“ richtig ist?",
@@ -611,6 +649,7 @@
     {
      "id": "mdds-018",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Verwendungen von „das“ zu.",
@@ -633,6 +672,7 @@
     {
      "id": "mdds-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich hoffe, *das* du bald wieder gesund bist.",
@@ -642,6 +682,7 @@
     {
      "id": "mdds-020",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Handy, *dass* ich verloren habe, war neu.",
@@ -662,6 +703,7 @@
     {
      "id": "mdgk-001",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Beim ___ musst du aufpassen.",
@@ -675,6 +717,7 @@
     {
      "id": "mdgk-002",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wir wollen morgen ___.",
@@ -688,6 +731,7 @@
     {
      "id": "mdgk-003",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Das ___ an der Geschichte ist das Ende.",
@@ -701,6 +745,7 @@
     {
      "id": "mdgk-004",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ich wünsche dir alles ___.",
@@ -714,6 +759,7 @@
     {
      "id": "mdgk-005",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er hat etwas ___ erlebt.",
@@ -727,6 +773,7 @@
     {
      "id": "mdgk-006",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wir treffen uns heute ___.",
@@ -740,6 +787,7 @@
     {
      "id": "mdgk-007",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er kommt ___ spät nach Hause.",
@@ -753,6 +801,7 @@
     {
      "id": "mdgk-008",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Das ist zum ___.",
@@ -766,6 +815,7 @@
     {
      "id": "mdgk-009",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Herr Meier, können ___ mir bitte helfen?",
@@ -779,6 +829,7 @@
     {
      "id": "mdgk-010",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die ___ Mauer ist sehr lang.",
@@ -792,6 +843,7 @@
     {
      "id": "mdgk-011",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich esse gern ___ Essen.",
@@ -805,6 +857,7 @@
     {
      "id": "mdgk-012",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sie mag das ___ am liebsten.",
@@ -818,6 +871,7 @@
     {
      "id": "mdgk-013",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Er streicht die Wand ___ an.",
@@ -831,6 +885,7 @@
     {
      "id": "mdgk-014",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im ___ ist er pünktlich.",
@@ -844,6 +899,7 @@
     {
      "id": "mdgk-015",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wir haben ___ gegessen.",
@@ -857,6 +913,7 @@
     {
      "id": "mdgk-016",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Am ___ fahren wir los.",
@@ -870,6 +927,7 @@
     {
      "id": "mdgk-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Signalwörter zeigen eine Nominalisierung an?",
@@ -885,6 +943,7 @@
     {
      "id": "mdgk-018",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich wünsche dir viel *glück*.",
@@ -894,6 +953,7 @@
     {
      "id": "mdgk-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wir treffen uns *Montags* im Jugendzentrum.",
@@ -903,6 +963,7 @@
     {
      "id": "mdgk-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann schreibt man „du“ in Briefen groß?",
@@ -929,6 +990,7 @@
     {
      "id": "mdgz-001",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Am Sonntag wollen wir ___.",
@@ -942,6 +1004,7 @@
     {
      "id": "mdgz-002",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Sie kann gut ___.",
@@ -955,6 +1018,7 @@
     {
      "id": "mdgz-003",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er will beim Umzug ___.",
@@ -968,6 +1032,7 @@
     {
      "id": "mdgz-004",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Kannst du den Text ___?",
@@ -981,6 +1046,7 @@
     {
      "id": "mdgz-005",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wir wollen das Lied gemeinsam ___.",
@@ -994,6 +1060,7 @@
     {
      "id": "mdgz-006",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Er möchte ___ lernen.",
@@ -1007,6 +1074,7 @@
     {
      "id": "mdgz-007",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Das ___ macht mir Spaß.",
@@ -1020,6 +1088,7 @@
     {
      "id": "mdgz-008",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Du musst den Satz ___.",
@@ -1033,6 +1102,7 @@
     {
      "id": "mdgz-009",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich bin ___ gekommen.",
@@ -1046,6 +1116,7 @@
     {
      "id": "mdgz-010",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Paket ist ___ angekommen.",
@@ -1059,6 +1130,7 @@
     {
      "id": "mdgz-011",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Er hat das Geld ___.",
@@ -1072,6 +1144,7 @@
     {
      "id": "mdgz-012",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Unsere Nachbarn wohnen ___.",
@@ -1085,6 +1158,7 @@
     {
      "id": "mdgz-013",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wir sehen uns ___ wieder.",
@@ -1098,6 +1172,7 @@
     {
      "id": "mdgz-014",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bitte ___ das Fenster ___.",
@@ -1111,6 +1186,7 @@
     {
      "id": "mdgz-015",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Am Wochenende gehen wir ___.",
@@ -1124,6 +1200,7 @@
     {
      "id": "mdgz-016",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Er wird beim Wettbewerb ___.",
@@ -1137,6 +1214,7 @@
     {
      "id": "mdgz-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann schreibt man Verbindungen aus zwei Verben in der Regel?",
@@ -1152,6 +1230,7 @@
     {
      "id": "mdgz-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Schreibung ist richtig?",
@@ -1167,6 +1246,7 @@
     {
      "id": "mdgz-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wir gehen heute Nachmittag *Eislaufen*.",
@@ -1176,6 +1256,7 @@
     {
      "id": "mdgz-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum schreibt man „Das Spazierengehen tut gut“ zusammen?",
@@ -1202,6 +1283,7 @@
     {
      "id": "mdfw-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Kompromiss“?",
@@ -1220,6 +1302,7 @@
     {
      "id": "mdfw-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Argument“?",
@@ -1238,6 +1321,7 @@
     {
      "id": "mdfw-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „relevant“?",
@@ -1256,6 +1340,7 @@
     {
      "id": "mdfw-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Konsequenz“?",
@@ -1274,6 +1359,7 @@
     {
      "id": "mdfw-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Toleranz“?",
@@ -1292,6 +1378,7 @@
     {
      "id": "mdfw-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Initiative“?",
@@ -1310,6 +1397,7 @@
     {
      "id": "mdfw-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Fazit“?",
@@ -1328,6 +1416,7 @@
     {
      "id": "mdfw-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Klischee“?",
@@ -1346,6 +1435,7 @@
     {
      "id": "mdfw-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Prognose“?",
@@ -1364,6 +1454,7 @@
     {
      "id": "mdfw-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „objektiv“?",
@@ -1382,6 +1473,7 @@
     {
      "id": "mdfw-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „subjektiv“?",
@@ -1400,6 +1492,7 @@
     {
      "id": "mdfw-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Intention“?",
@@ -1418,6 +1511,7 @@
     {
      "id": "mdfw-013",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Er spielt mit viel Gefühl für ___.",
@@ -1435,6 +1529,7 @@
     {
      "id": "mdfw-014",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wir gehen heute ins ___.",
@@ -1452,6 +1547,7 @@
     {
      "id": "mdfw-015",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In ___ lernen wir etwas über Kräfte.",
@@ -1469,6 +1565,7 @@
     {
      "id": "mdfw-016",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die ___ dauerte zwei Stunden.",
@@ -1486,6 +1583,7 @@
     {
      "id": "mdfw-017",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich habe großes ___ an dem Thema.",
@@ -1503,6 +1601,7 @@
     {
      "id": "mdfw-018",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die ___ im Raum war angespannt.",
@@ -1520,6 +1619,7 @@
     {
      "id": "mdfw-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie schlägst du ein Fremdwort im Wörterbuch nach, wenn du die Schreibung nicht kennst?",
@@ -1535,6 +1635,7 @@
     {
      "id": "mdfw-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Ironie“?",
@@ -1561,6 +1662,7 @@
     {
      "id": "mdwa-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Der HUND bellt laut.“",
@@ -1579,6 +1681,7 @@
     {
      "id": "mdwa-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Der Hund BELLT laut.“",
@@ -1597,6 +1700,7 @@
     {
      "id": "mdwa-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Der Hund bellt LAUT.“",
@@ -1615,6 +1719,7 @@
     {
      "id": "mdwa-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „ER kommt morgen.“",
@@ -1633,6 +1738,7 @@
     {
      "id": "mdwa-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Er kommt MORGEN.“",
@@ -1651,6 +1757,7 @@
     {
      "id": "mdwa-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Das Buch liegt AUF dem Tisch.“",
@@ -1669,6 +1776,7 @@
     {
      "id": "mdwa-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Ich bleibe zu Hause, WEIL ich krank bin.“",
@@ -1687,6 +1795,7 @@
     {
      "id": "mdwa-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „DAS Auto ist neu.“",
@@ -1705,6 +1814,7 @@
     {
      "id": "mdwa-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Die Kinder spielen DRAUSSEN.“",
@@ -1723,6 +1833,7 @@
     {
      "id": "mdwa-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Wir lernen für die PRÜFUNG.“",
@@ -1741,6 +1852,7 @@
     {
      "id": "mdwa-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart hat das großgeschriebene Wort? „Sie liest ein SPANNENDES Buch.“",
@@ -1759,6 +1871,7 @@
     {
      "id": "mdwa-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortarten haben die großgeschriebenen Wörter? „Kommst du MIT DEM Bus?“",
@@ -1774,6 +1887,7 @@
     {
      "id": "mdwa-013",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Proben den Wortarten zu.",
@@ -1800,6 +1914,7 @@
     {
      "id": "mdwa-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart sind „sehr“, „heute“ und „dort“?",
@@ -1815,6 +1930,7 @@
     {
      "id": "mdwa-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Präposition verlangt den Dativ?",
@@ -1830,6 +1946,7 @@
     {
      "id": "mdwa-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welchem Fall steht „den Hund“ in „Ich sehe den Hund“?",
@@ -1845,6 +1962,7 @@
     {
      "id": "mdwa-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Steigerungsform ist richtig?",
@@ -1860,6 +1978,7 @@
     {
      "id": "mdwa-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Form ist in der Standardsprache richtig?",
@@ -1875,6 +1994,7 @@
     {
      "id": "mdwa-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart ist „schnell“ in „Er läuft schnell“?",
@@ -1890,6 +2010,7 @@
     {
      "id": "mdwa-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wortart ist „und“?",
@@ -1917,6 +2038,7 @@
     {
      "id": "mdsg-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „MEINE SCHWESTER liest ein Buch.“",
@@ -1935,6 +2057,7 @@
     {
      "id": "mdsg-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Meine Schwester LIEST ein Buch.“",
@@ -1953,6 +2076,7 @@
     {
      "id": "mdsg-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Meine Schwester liest EIN BUCH.“",
@@ -1971,6 +2095,7 @@
     {
      "id": "mdsg-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Ich schenke MEINEM VATER ein Hemd.“",
@@ -1989,6 +2114,7 @@
     {
      "id": "mdsg-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „AM MORGEN trinkt er Tee.“",
@@ -2007,6 +2133,7 @@
     {
      "id": "mdsg-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Wir treffen uns IM PARK.“",
@@ -2025,6 +2152,7 @@
     {
      "id": "mdsg-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Er spricht SEHR LEISE.“",
@@ -2043,6 +2171,7 @@
     {
      "id": "mdsg-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „WEGEN DES REGENS fällt das Spiel aus.“",
@@ -2061,6 +2190,7 @@
     {
      "id": "mdsg-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Die Lehrerin lobt DIE SCHÜLER.“",
@@ -2079,6 +2209,7 @@
     {
      "id": "mdsg-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „DER BUS kommt zu spät.“",
@@ -2097,6 +2228,7 @@
     {
      "id": "mdsg-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Er hilft SEINEM FREUND.“",
@@ -2115,6 +2247,7 @@
     {
      "id": "mdsg-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied ist großgeschrieben? „Seit drei Jahren wohnt sie IN HAMBURG.“",
@@ -2133,6 +2266,7 @@
     {
      "id": "mdsg-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie findest du heraus, was ein Satzglied ist?",
@@ -2148,6 +2282,7 @@
     {
      "id": "mdsg-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Mit welcher Frage findest du das Subjekt?",
@@ -2163,6 +2298,7 @@
     {
      "id": "mdsg-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele Satzglieder hat der Satz „Am Abend schenkt Tom seiner Oma Blumen.“?",
@@ -2178,6 +2314,7 @@
     {
      "id": "mdsg-016",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bringe die Satzglieder in eine typische Reihenfolge eines Aussagesatzes.",
@@ -2192,6 +2329,7 @@
     {
      "id": "mdsg-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Aussage über das Prädikat stimmt?",
@@ -2207,6 +2345,7 @@
     {
      "id": "mdsg-018",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In „Er hilft seinem Freund“ ist „seinem Freund“ ein *Akkusativobjekt*.",
@@ -2216,6 +2355,7 @@
     {
      "id": "mdsg-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Attribut?",
@@ -2231,6 +2371,7 @@
     {
      "id": "mdsg-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied fehlt in „Ich gebe.“?",
@@ -2258,6 +2399,7 @@
     {
      "id": "mdsa-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Ich gehe nach Hause, weil ich müde bin.“",
@@ -2276,6 +2418,7 @@
     {
      "id": "mdsa-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Ich gehe nach Hause, und du bleibst hier.“",
@@ -2294,6 +2437,7 @@
     {
      "id": "mdsa-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Komm bitte sofort her!“",
@@ -2312,6 +2456,7 @@
     {
      "id": "mdsa-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Kommst du morgen mit?“",
@@ -2330,6 +2475,7 @@
     {
      "id": "mdsa-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Der Zug fährt um acht Uhr ab.“",
@@ -2348,6 +2494,7 @@
     {
      "id": "mdsa-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Obwohl es kalt war, gingen wir schwimmen.“",
@@ -2366,6 +2513,7 @@
     {
      "id": "mdsa-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Satzart liegt vor? „Es regnet, wir bleiben drinnen.“",
@@ -2384,6 +2532,7 @@
     {
      "id": "mdsa-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Nebensatz liegt vor? „Das Buch, das ich lese, ist spannend.“",
@@ -2402,6 +2551,7 @@
     {
      "id": "mdsa-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Nebensatz liegt vor? „Ich glaube, dass er kommt.“",
@@ -2420,6 +2570,7 @@
     {
      "id": "mdsa-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Nebensatz liegt vor? „Er fragt, ob du Zeit hast.“",
@@ -2438,6 +2589,7 @@
     {
      "id": "mdsa-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Nebensatz liegt vor? „Wenn es regnet, bleiben wir drinnen.“",
@@ -2456,6 +2608,7 @@
     {
      "id": "mdsa-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Nebensatz liegt vor? „Die Frau, die dort wartet, ist meine Tante.“",
@@ -2474,6 +2627,7 @@
     {
      "id": "mdsa-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Art von Nebensatz liegt vor? „Ich weiß nicht, wann der Bus kommt.“",
@@ -2492,6 +2646,7 @@
     {
      "id": "mdsa-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo steht das konjugierte Verb im Nebensatz?",
@@ -2507,6 +2662,7 @@
     {
      "id": "mdsa-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo steht das konjugierte Verb im Aussagesatz?",
@@ -2522,6 +2678,7 @@
     {
      "id": "mdsa-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie kannst du zwei kurze Hauptsätze sinnvoll zu einem Satzgefüge verbinden? „Es regnet. Wir bleiben drinnen.“",
@@ -2537,6 +2694,7 @@
     {
      "id": "mdsa-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz ist richtig gebaut?",
@@ -2552,6 +2710,7 @@
     {
      "id": "mdsa-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „Satzreihe“ und „Satzgefüge“?",
@@ -2567,6 +2726,7 @@
     {
      "id": "mdsa-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Satzzeichen steht am Ende eines Aufforderungssatzes?",
@@ -2582,6 +2742,7 @@
     {
      "id": "mdsa-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz enthält einen Relativsatz?",
@@ -2608,6 +2769,7 @@
     {
      "id": "mdzf-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Ich lese ein Buch.“",
@@ -2626,6 +2788,7 @@
     {
      "id": "mdzf-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Ich las ein Buch.“",
@@ -2644,6 +2807,7 @@
     {
      "id": "mdzf-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Ich habe ein Buch gelesen.“",
@@ -2662,6 +2826,7 @@
     {
      "id": "mdzf-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Ich hatte ein Buch gelesen.“",
@@ -2680,6 +2845,7 @@
     {
      "id": "mdzf-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Ich werde ein Buch lesen.“",
@@ -2698,6 +2864,7 @@
     {
      "id": "mdzf-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Ich werde ein Buch gelesen haben.“",
@@ -2716,6 +2883,7 @@
     {
      "id": "mdzf-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Wir fuhren nach Italien.“",
@@ -2734,6 +2902,7 @@
     {
      "id": "mdzf-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Sie ist nach Hause gegangen.“",
@@ -2752,6 +2921,7 @@
     {
      "id": "mdzf-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Er war schon gegangen.“",
@@ -2770,6 +2940,7 @@
     {
      "id": "mdzf-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Satz? „Morgen werden wir gewinnen.“",
@@ -2788,6 +2959,7 @@
     {
      "id": "mdzf-011",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Gestern ___ wir ins Kino. (gehen, Präteritum)",
@@ -2805,6 +2977,7 @@
     {
      "id": "mdzf-012",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Er ___ den Brief schon ___. (schreiben, Plusquamperfekt)",
@@ -2822,6 +2995,7 @@
     {
      "id": "mdzf-013",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sie ___ das Rennen ___. (gewinnen, Perfekt)",
@@ -2839,6 +3013,7 @@
     {
      "id": "mdzf-014",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wir ___ um 8 Uhr ___. (ankommen, Perfekt)",
@@ -2856,6 +3031,7 @@
     {
      "id": "mdzf-015",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Hund ___ laut. (bellen, Präteritum)",
@@ -2873,6 +3049,7 @@
     {
      "id": "mdzf-016",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich ___ dir morgen ___. (helfen, Futur I)",
@@ -2890,6 +3067,7 @@
     {
      "id": "mdzf-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Zeitform nutzt man für etwas, das vor einem anderen vergangenen Ereignis geschah?",
@@ -2905,6 +3083,7 @@
     {
      "id": "mdzf-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Zeitform ist typisch für schriftliches Erzählen?",
@@ -2920,6 +3099,7 @@
     {
      "id": "mdzf-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Gestern *bin* ich ein Eis gegessen.",
@@ -2929,6 +3109,7 @@
     {
      "id": "mdzf-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was drückt das Futur II aus?",
@@ -2956,6 +3137,7 @@
     {
      "id": "mdpa-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Satz im Passiv? „Der Koch bereitet das Essen zu.“",
@@ -2974,6 +3156,7 @@
     {
      "id": "mdpa-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Satz im Passiv? „Die Polizei fasste den Dieb.“",
@@ -2992,6 +3175,7 @@
     {
      "id": "mdpa-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Satz im Passiv? „Man repariert die Straße.“",
@@ -3010,6 +3194,7 @@
     {
      "id": "mdpa-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Satz im Passiv? „Die Schüler haben das Plakat gestaltet.“",
@@ -3028,6 +3213,7 @@
     {
      "id": "mdpa-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Satz im Passiv? „Viele Menschen lesen diese Zeitung.“",
@@ -3046,6 +3232,7 @@
     {
      "id": "mdpa-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster wird geöffnet.“",
@@ -3064,6 +3251,7 @@
     {
      "id": "mdpa-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster wurde geöffnet.“",
@@ -3082,6 +3270,7 @@
     {
      "id": "mdpa-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster ist geöffnet worden.“",
@@ -3100,6 +3289,7 @@
     {
      "id": "mdpa-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster war geöffnet worden.“",
@@ -3118,6 +3308,7 @@
     {
      "id": "mdpa-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform steht der Passivsatz? „Das Fenster wird geöffnet werden.“",
@@ -3136,6 +3327,7 @@
     {
      "id": "mdpa-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wann verwendet man das Passiv oft?",
@@ -3151,6 +3343,7 @@
     {
      "id": "mdpa-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Vorgangs- und Zustandspassiv?",
@@ -3166,6 +3359,7 @@
     {
      "id": "mdpa-013",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Auto ist gestern repariert *geworden*.",
@@ -3175,6 +3369,7 @@
     {
      "id": "mdpa-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz steht im Aktiv?",
@@ -3190,6 +3385,7 @@
     {
      "id": "mdpa-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In einem Passivsatz muss immer genannt werden, wer handelt.",
@@ -3205,6 +3401,7 @@
     {
      "id": "mdpa-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung hat das Passiv in einem Bericht über einen Unfall?",
@@ -3220,6 +3417,7 @@
     {
      "id": "mdpa-017",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Die Schule ___ 1965 ___. (bauen, Passiv Präteritum)",
@@ -3234,6 +3432,7 @@
     {
      "id": "mdpa-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Satz im Aktiv? „Der Brief wurde von Anna geschrieben.“",
@@ -3249,6 +3448,7 @@
     {
      "id": "mdpa-019",
      "typ": "luecke",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Kuchen ___ gerade ___. (backen, Passiv Präsens)",
@@ -3263,6 +3463,7 @@
     {
      "id": "mdpa-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz ist ein Zustandspassiv?",
@@ -3290,6 +3491,7 @@
     {
      "id": "mdkj-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die indirekte Rede? Er sagt: „Ich bin müde.“",
@@ -3308,6 +3510,7 @@
     {
      "id": "mdkj-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die indirekte Rede? Sie sagt: „Ich habe keine Zeit.“",
@@ -3326,6 +3529,7 @@
     {
      "id": "mdkj-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die indirekte Rede? Tom erklärt: „Ich komme später.“",
@@ -3344,6 +3548,7 @@
     {
      "id": "mdkj-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die indirekte Rede? Die Lehrerin sagt: „Ihr könnt gehen.“",
@@ -3362,6 +3567,7 @@
     {
      "id": "mdkj-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die indirekte Rede? Mia sagt: „Ich war krank.“",
@@ -3380,6 +3586,7 @@
     {
      "id": "mdkj-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die indirekte Rede? Er fragt: „Kommst du mit?“",
@@ -3398,6 +3605,7 @@
     {
      "id": "mdkj-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Konjunktiv I von „er ist“?",
@@ -3415,6 +3623,7 @@
     {
      "id": "mdkj-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Konjunktiv I von „sie hat“?",
@@ -3432,6 +3641,7 @@
     {
      "id": "mdkj-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Konjunktiv I von „er kommt“?",
@@ -3449,6 +3659,7 @@
     {
      "id": "mdkj-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Konjunktiv I von „sie kann“?",
@@ -3466,6 +3677,7 @@
     {
      "id": "mdkj-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Konjunktiv I von „er wird“?",
@@ -3483,6 +3695,7 @@
     {
      "id": "mdkj-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet der Konjunktiv I von „sie muss“?",
@@ -3500,6 +3713,7 @@
     {
      "id": "mdkj-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum schreibt man „Sie sagen, sie hätten keine Zeit“ statt „… sie haben keine Zeit“?",
@@ -3515,6 +3729,7 @@
     {
      "id": "mdkj-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wozu verwendet man den Konjunktiv II außer als Ersatzform?",
@@ -3530,6 +3745,7 @@
     {
      "id": "mdkj-015",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Der Bürgermeister betont, die Stadt *hat* genug Geld.",
@@ -3539,6 +3755,7 @@
     {
      "id": "mdkj-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum verwenden Zeitungen in Berichten die indirekte Rede?",
@@ -3554,6 +3771,7 @@
     {
      "id": "mdkj-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz drückt einen unwirklichen Wunsch aus?",
@@ -3569,6 +3787,7 @@
     {
      "id": "mdkj-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die höfliche Bitte mit Konjunktiv II?",
@@ -3584,6 +3803,7 @@
     {
      "id": "mdkj-019",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Sie sagt, sie *ist* gestern im Kino gewesen.",
@@ -3593,6 +3813,7 @@
     {
      "id": "mdkj-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie wird aus „Er sagte: ‚Ich werde morgen kommen.‘“ indirekte Rede?",

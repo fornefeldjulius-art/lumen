@@ -5,6 +5,7 @@
    "id": "wun01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist das Ziel der meisten Unternehmen?",
    "options": [
     "Gewinn erzielen",
@@ -19,6 +20,7 @@
    "id": "wun02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „GmbH“?",
    "options": [
     "Gesellschaft mit beschränkter Haftung",
@@ -33,6 +35,7 @@
    "id": "wun03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer haftet bei einem Einzelunternehmen?",
    "options": [
     "der Inhaber mit seinem gesamten Vermögen",
@@ -47,6 +50,7 @@
    "id": "wun04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Businessplan?",
    "options": [
     "eine Planung der Geschäftsidee mit Zahlen, Markt und Finanzierung",
@@ -61,6 +65,7 @@
    "id": "wun05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Start-up?",
    "options": [
     "ein junges Unternehmen mit innovativer Idee",
@@ -75,6 +80,7 @@
    "id": "wun06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Produktionsfaktoren?",
    "options": [
     "Arbeit, Boden und Kapital (und Wissen)",
@@ -89,6 +95,7 @@
    "id": "wun07",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Aktiengesellschaft (AG)?",
    "options": [
     "ein Unternehmen, dessen Kapital in Aktien aufgeteilt ist",
@@ -103,6 +110,7 @@
    "id": "wun08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Arbeitsteilung?",
    "options": [
     "Aufgaben werden auf Spezialisten verteilt.",
@@ -117,6 +125,7 @@
    "id": "wun09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Unterschied zwischen Umsatz und Gewinn?",
    "options": [
     "Umsatz sind alle Einnahmen, Gewinn bleibt nach Abzug der Kosten.",
@@ -131,6 +140,7 @@
    "id": "wun10",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Kunde?",
    "options": [
     "jemand, der Waren oder Dienstleistungen kauft",
@@ -145,6 +155,7 @@
    "id": "wun11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Betriebsrat?",
    "options": [
     "die gewählte Vertretung der Beschäftigten im Betrieb",
@@ -159,6 +170,7 @@
    "id": "wun12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Corporate Social Responsibility?",
    "options": [
     "Verantwortung von Unternehmen für Gesellschaft und Umwelt",
@@ -173,8 +185,9 @@
    "id": "wun13",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Schülerkiosk verkauft 200 Stück zu 4 €. Jedes Stück kostet im Einkauf 2,5 €. Wie hoch ist der Gewinn?",
-   "answer": 300.0,
+   "answer": 300,
    "explain": "(4 − 2,5) · 200 = 300 €.",
    "unit": "€",
    "tol": 0.01
@@ -183,6 +196,7 @@
    "id": "wun14",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Schülerkiosk verkauft 150 Stück zu 12 €. Jedes Stück kostet im Einkauf 7 €. Wie hoch ist der Gewinn?",
    "answer": 750,
    "explain": "(12 − 7) · 150 = 750 €.",
@@ -193,6 +207,7 @@
    "id": "wun15",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Umsatz 80.000 €, Kosten 65.000 €. Wie hoch ist der Gewinn?",
    "answer": 15000,
    "explain": "80.000 € − 65.000 € = 15.000 €.",
@@ -202,6 +217,7 @@
    "id": "wun16",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Bei welcher Menge erreicht ein Verkauf die Gewinnschwelle? Fixkosten 600 €, Preis 5 €, Kosten pro Stück 2 €.",
    "answer": 200,
    "explain": "Pro Stück bleiben 3 € (Deckungsbeitrag). 600 € : 3 € = 200 Stück.",
@@ -211,6 +227,7 @@
    "id": "wun17",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Rechtsformen zu.",
    "pairs": [
     [
@@ -236,6 +253,7 @@
    "id": "wun18",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Eine Firma mit hohem Umsatz macht immer Gewinn.",
    "answer": false,
    "reasons": [
@@ -250,6 +268,7 @@
    "id": "wun19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Lieferant?",
    "options": [
     "ein Unternehmen, das Waren oder Teile an andere Firmen liefert",
@@ -264,6 +283,7 @@
    "id": "wun20",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne die Schritte einer Unternehmensgründung.",
    "items": [
     "Geschäftsidee",

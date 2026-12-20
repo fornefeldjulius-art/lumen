@@ -5,6 +5,7 @@
    "id": "aeu01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Frankreich?",
    "options": [
     "Paris",
@@ -19,6 +20,7 @@
    "id": "aeu02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Spanien?",
    "options": [
     "Madrid",
@@ -33,6 +35,7 @@
    "id": "aeu03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Italien?",
    "options": [
     "Rom",
@@ -47,6 +50,7 @@
    "id": "aeu04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Polen?",
    "options": [
     "Warschau",
@@ -61,6 +65,7 @@
    "id": "aeu05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Niederlande?",
    "options": [
     "Amsterdam",
@@ -75,6 +80,7 @@
    "id": "aeu06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Belgien?",
    "options": [
     "Brüssel",
@@ -89,6 +95,7 @@
    "id": "aeu07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Österreich?",
    "options": [
     "Wien",
@@ -103,6 +110,7 @@
    "id": "aeu08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Schweiz?",
    "options": [
     "Bern",
@@ -117,6 +125,7 @@
    "id": "aeu09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Dänemark?",
    "options": [
     "Kopenhagen",
@@ -131,6 +140,7 @@
    "id": "aeu10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Schweden?",
    "options": [
     "Stockholm",
@@ -145,6 +155,7 @@
    "id": "aeu11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Norwegen?",
    "options": [
     "Oslo",
@@ -159,6 +170,7 @@
    "id": "aeu12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Finnland?",
    "options": [
     "Helsinki",
@@ -173,6 +185,7 @@
    "id": "aeu13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Portugal?",
    "options": [
     "Lissabon",
@@ -187,6 +200,7 @@
    "id": "aeu14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Hauptstadt von Griechenland?",
    "options": [
     "Athen",
@@ -201,6 +215,7 @@
    "id": "aeu15",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Hauptstädte zu.",
    "pairs": [
     [
@@ -226,6 +241,7 @@
    "id": "aeu16",
    "lv": 3,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Hauptstädte zu.",
    "pairs": [
     [
@@ -251,6 +267,7 @@
    "id": "aeu17",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Land ist flächenmäßig das größte ganz in Europa gelegene Land?",
    "options": [
     "Ukraine",
@@ -265,6 +282,7 @@
    "id": "aeu18",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher ist der längste Fluss Europas?",
    "options": [
     "die Wolga",
@@ -279,6 +297,7 @@
    "id": "aeu19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "An wie viele Länder grenzt Deutschland?",
    "options": [
     "9",
@@ -293,6 +312,7 @@
    "id": "aeu20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welcher ist der höchste Berg der Alpen?",
    "options": [
     "Mont Blanc",

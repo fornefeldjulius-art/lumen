@@ -5,6 +5,7 @@
    "id": "are01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Tomaten auf den Augen haben“?",
    "options": [
     "etwas Offensichtliches nicht sehen",
@@ -19,6 +20,7 @@
    "id": "are02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „jemandem einen Bären aufbinden“?",
    "options": [
     "jemandem eine Lüge erzählen",
@@ -33,6 +35,7 @@
    "id": "are03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „die Katze im Sack kaufen“?",
    "options": [
     "etwas ungeprüft kaufen",
@@ -47,6 +50,7 @@
    "id": "are04",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „ins Fettnäpfchen treten“?",
    "options": [
     "sich ungeschickt und peinlich verhalten",
@@ -61,6 +65,7 @@
    "id": "are05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „auf dem Holzweg sein“?",
    "options": [
     "sich irren",
@@ -75,6 +80,7 @@
    "id": "are06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „etwas auf die lange Bank schieben“?",
    "options": [
     "etwas aufschieben",
@@ -89,6 +95,7 @@
    "id": "are07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „den Nagel auf den Kopf treffen“?",
    "options": [
     "genau das Richtige sagen",
@@ -103,6 +110,7 @@
    "id": "are08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „jemandem die Daumen drücken“?",
    "options": [
     "jemandem Glück wünschen",
@@ -117,6 +125,7 @@
    "id": "are09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Schwein haben“?",
    "options": [
     "Glück haben",
@@ -131,6 +140,7 @@
    "id": "are10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „ins Gras beißen“?",
    "options": [
     "sterben",
@@ -145,6 +155,7 @@
    "id": "are11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „aus allen Wolken fallen“?",
    "options": [
     "sehr überrascht sein",
@@ -159,6 +170,7 @@
    "id": "are12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „die Nase voll haben“?",
    "options": [
     "genug von etwas haben",
@@ -173,6 +185,7 @@
    "id": "are13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „jemandem reinen Wein einschenken“?",
    "options": [
     "jemandem die Wahrheit sagen",
@@ -187,6 +200,7 @@
    "id": "are14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „etwas an die große Glocke hängen“?",
    "options": [
     "etwas überall herumerzählen",
@@ -201,6 +215,7 @@
    "id": "are15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „sich ins Zeug legen“?",
    "options": [
     "sich sehr anstrengen",
@@ -215,6 +230,7 @@
    "id": "are16",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „die Flinte ins Korn werfen“?",
    "options": [
     "vorschnell aufgeben",
@@ -229,6 +245,7 @@
    "id": "are17",
    "lv": 3,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -254,6 +271,7 @@
    "id": "are18",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Redewendung passt? Leon gibt nach dem ersten Fehler sofort auf. Er …",
    "options": [
     "wirft die Flinte ins Korn",
@@ -268,6 +286,7 @@
    "id": "are19",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Sprichwort?",
    "options": [
     "ein fester Satz mit einer Lebensweisheit, z. B. „Übung macht den Meister“",
@@ -282,6 +301,7 @@
    "id": "are20",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "„Einen Kater haben“ bedeutet, ein Haustier zu besitzen.",
    "answer": false,
    "reasons": [

@@ -1,26 +1,319 @@
 {
  "topic": "lo-muster",
  "tasks": [
-  {"id": "lm01", "lv": 1, "type": "mc", "q": "Welcher Buchstabe kommt als Nächstes?\nA, C, E, G, …", "options": ["I", "H", "J", "K"], "answer": 0, "explain": "Immer einen Buchstaben überspringen: A (B) C (D) E (F) G (H) I."},
-  {"id": "lm02", "lv": 1, "type": "mc", "q": "Hund : bellen = Katze : ?", "options": ["miauen", "laufen", "fressen", "schlafen"], "answer": 0, "explain": "Gesucht ist das Geräusch, das das Tier macht."},
-  {"id": "lm03", "lv": 1, "type": "mc", "q": "Was passt nicht?\nApfel, Birne, Kirsche, Karotte", "options": ["Karotte", "Apfel", "Birne", "Kirsche"], "answer": 0, "explain": "Die Karotte ist ein Gemüse, die anderen sind Obst."},
-  {"id": "lm04", "lv": 1, "type": "mc", "q": "Was kommt als Nächstes?\n○ □ △ ○ □ △ ○ □ …", "options": ["△", "○", "□", "◇"], "answer": 0, "explain": "Das Muster ○ □ △ wiederholt sich."},
-  {"id": "lm05", "lv": 2, "type": "mc", "q": "Welcher Buchstabe kommt als Nächstes?\nZ, X, V, T, …", "options": ["R", "S", "Q", "U"], "answer": 0, "explain": "Rückwärts durchs Alphabet, immer einen auslassen: T (S) R."},
-  {"id": "lm06", "lv": 2, "type": "mc", "q": "Buch : lesen = Lied : ?", "options": ["singen", "schreiben", "Musik", "laut"], "answer": 0, "explain": "Was man mit der Sache typischerweise tut: ein Buch liest man, ein Lied singt man."},
-  {"id": "lm07", "lv": 2, "type": "mc", "q": "Was passt nicht?\n2, 3, 5, 9, 11", "options": ["9", "2", "3", "11"], "answer": 0, "explain": "2, 3, 5 und 11 sind Primzahlen. 9 = 3 · 3 nicht."},
-  {"id": "lm08", "lv": 2, "type": "mc", "q": "Ärztin : Krankenhaus = Lehrer : ?", "options": ["Schule", "Schüler", "Unterricht", "Tafel"], "answer": 0, "explain": "Gesucht ist der Arbeitsort."},
-  {"id": "lm09", "lv": 2, "type": "mc", "q": "Was kommt als Nächstes?\nA1, C3, E5, G7, …", "options": ["I9", "H8", "I8", "J9"], "answer": 0, "explain": "Buchstabe und Zahl gehören zusammen: der 9. Buchstabe ist I."},
-  {"id": "lm10", "lv": 2, "type": "mc", "q": "Was passt nicht?\nQuadrat, Dreieck, Würfel, Kreis", "options": ["Würfel", "Quadrat", "Dreieck", "Kreis"], "answer": 0, "explain": "Der Würfel ist ein Körper (3D). Die anderen sind flache Figuren."},
-  {"id": "lm11", "lv": 1, "type": "mc", "q": "kalt : heiß = hell : ?", "options": ["dunkel", "warm", "Licht", "Sonne"], "answer": 0, "explain": "Gesucht ist das Gegenteil."},
-  {"id": "lm12", "lv": 3, "type": "mc", "q": "Was kommt als Nächstes?\nAZ, BY, CX, DW, …", "options": ["EV", "EU", "FV", "EW"], "answer": 0, "explain": "Der erste Buchstabe geht vorwärts (A, B, C, D, E), der zweite rückwärts (Z, Y, X, W, V)."},
-  {"id": "lm13", "lv": 2, "type": "mc", "q": "Finger : Hand = Zeh : ?", "options": ["Fuß", "Bein", "Nagel", "Schuh"], "answer": 0, "explain": "Teil und Ganzes: Finger gehören zur Hand, Zehen zum Fuß."},
-  {"id": "lm14", "lv": 3, "type": "mc", "q": "Was kommt als Nächstes?\nJ, F, M, A, M, J, J, …", "options": ["A", "S", "O", "J"], "answer": 0, "explain": "Anfangsbuchstaben der Monate: Januar, Februar, März, April, Mai, Juni, Juli, August."},
-  {"id": "lm15", "lv": 3, "type": "mc", "q": "Was kommt als Nächstes?\nM, D, M, D, F, S, …", "options": ["S", "M", "F", "D"], "answer": 0, "explain": "Wochentage: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."},
-  {"id": "lm16", "lv": 2, "type": "tf", "q": "Alle Blups sind Rabos. Alle Rabos sind Lumis. Also sind alle Blups Lumis.", "answer": true, "reasons": ["Die Eigenschaft wird weitergegeben (Kettenschluss).", "Das gilt nur, wenn es gleich viele gibt.", "Man kann nichts sagen, weil die Wörter erfunden sind."], "reason": 0, "explain": "Logik funktioniert auch mit erfundenen Wörtern. Wenn A in B steckt und B in C, steckt A in C."},
-  {"id": "lm17", "lv": 3, "type": "tf", "q": "„Manche Katzen sind schwarz.“ Daraus folgt: „Alle schwarzen Tiere sind Katzen.“", "answer": false, "reasons": ["Aus „manche A sind B“ folgt nicht „alle B sind A“.", "Doch, das bedeutet dasselbe.", "Weil Katzen nie schwarz sind."], "reason": 0, "explain": "Es gibt auch schwarze Hunde, Raben und Pferde."},
-  {"id": "lm18", "lv": 3, "type": "mc", "q": "Was passt nicht?\n16, 25, 36, 48, 64", "options": ["48", "16", "25", "64"], "answer": 0, "explain": "16, 25, 36 und 64 sind Quadratzahlen (4², 5², 6², 8²). 48 nicht."},
-  {"id": "lm19", "lv": 2, "type": "order", "q": "Sortiere vom kleinsten zum größten Wert.", "items": ["¼", "0,3", "⅓", "0,35"], "explain": "¼ = 0,25. ⅓ ≈ 0,333. Also 0,25 < 0,3 < 0,333 < 0,35."},
-  {"id": "lm20", "lv": 3, "type": "mc", "q": "Wenn gestern Freitag war, welcher Tag ist übermorgen?", "options": ["Montag", "Sonntag", "Dienstag", "Samstag"], "answer": 0, "explain": "Gestern Freitag → heute Samstag → morgen Sonntag → übermorgen Montag."},
-  {"id": "lm21", "lv": 1, "type": "mc", "q": "Was passt nicht?\nrot, blau, grün, rund", "options": ["rund", "rot", "blau", "grün"], "answer": 0, "explain": "„rund“ ist eine Form, die anderen sind Farben."}
+  {
+   "id": "lm01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Buchstabe kommt als Nächstes?\nA, C, E, G, …",
+   "options": [
+    "I",
+    "H",
+    "J",
+    "K"
+   ],
+   "answer": 0,
+   "explain": "Immer einen Buchstaben überspringen: A (B) C (D) E (F) G (H) I."
+  },
+  {
+   "id": "lm02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Hund : bellen = Katze : ?",
+   "options": [
+    "miauen",
+    "laufen",
+    "fressen",
+    "schlafen"
+   ],
+   "answer": 0,
+   "explain": "Gesucht ist das Geräusch, das das Tier macht."
+  },
+  {
+   "id": "lm03",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was passt nicht?\nApfel, Birne, Kirsche, Karotte",
+   "options": [
+    "Karotte",
+    "Apfel",
+    "Birne",
+    "Kirsche"
+   ],
+   "answer": 0,
+   "explain": "Die Karotte ist ein Gemüse, die anderen sind Obst."
+  },
+  {
+   "id": "lm04",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was kommt als Nächstes?\n○ □ △ ○ □ △ ○ □ …",
+   "options": [
+    "△",
+    "○",
+    "□",
+    "◇"
+   ],
+   "answer": 0,
+   "explain": "Das Muster ○ □ △ wiederholt sich."
+  },
+  {
+   "id": "lm05",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Buchstabe kommt als Nächstes?\nZ, X, V, T, …",
+   "options": [
+    "R",
+    "S",
+    "Q",
+    "U"
+   ],
+   "answer": 0,
+   "explain": "Rückwärts durchs Alphabet, immer einen auslassen: T (S) R."
+  },
+  {
+   "id": "lm06",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Buch : lesen = Lied : ?",
+   "options": [
+    "singen",
+    "schreiben",
+    "Musik",
+    "laut"
+   ],
+   "answer": 0,
+   "explain": "Was man mit der Sache typischerweise tut: ein Buch liest man, ein Lied singt man."
+  },
+  {
+   "id": "lm07",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was passt nicht?\n2, 3, 5, 9, 11",
+   "options": [
+    "9",
+    "2",
+    "3",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "2, 3, 5 und 11 sind Primzahlen. 9 = 3 · 3 nicht."
+  },
+  {
+   "id": "lm08",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Ärztin : Krankenhaus = Lehrer : ?",
+   "options": [
+    "Schule",
+    "Schüler",
+    "Unterricht",
+    "Tafel"
+   ],
+   "answer": 0,
+   "explain": "Gesucht ist der Arbeitsort."
+  },
+  {
+   "id": "lm09",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was kommt als Nächstes?\nA1, C3, E5, G7, …",
+   "options": [
+    "I9",
+    "H8",
+    "I8",
+    "J9"
+   ],
+   "answer": 0,
+   "explain": "Buchstabe und Zahl gehören zusammen: der 9. Buchstabe ist I."
+  },
+  {
+   "id": "lm10",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was passt nicht?\nQuadrat, Dreieck, Würfel, Kreis",
+   "options": [
+    "Würfel",
+    "Quadrat",
+    "Dreieck",
+    "Kreis"
+   ],
+   "answer": 0,
+   "explain": "Der Würfel ist ein Körper (3D). Die anderen sind flache Figuren."
+  },
+  {
+   "id": "lm11",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "kalt : heiß = hell : ?",
+   "options": [
+    "dunkel",
+    "warm",
+    "Licht",
+    "Sonne"
+   ],
+   "answer": 0,
+   "explain": "Gesucht ist das Gegenteil."
+  },
+  {
+   "id": "lm12",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was kommt als Nächstes?\nAZ, BY, CX, DW, …",
+   "options": [
+    "EV",
+    "EU",
+    "FV",
+    "EW"
+   ],
+   "answer": 0,
+   "explain": "Der erste Buchstabe geht vorwärts (A, B, C, D, E), der zweite rückwärts (Z, Y, X, W, V)."
+  },
+  {
+   "id": "lm13",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Finger : Hand = Zeh : ?",
+   "options": [
+    "Fuß",
+    "Bein",
+    "Nagel",
+    "Schuh"
+   ],
+   "answer": 0,
+   "explain": "Teil und Ganzes: Finger gehören zur Hand, Zehen zum Fuß."
+  },
+  {
+   "id": "lm14",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was kommt als Nächstes?\nJ, F, M, A, M, J, J, …",
+   "options": [
+    "A",
+    "S",
+    "O",
+    "J"
+   ],
+   "answer": 0,
+   "explain": "Anfangsbuchstaben der Monate: Januar, Februar, März, April, Mai, Juni, Juli, August."
+  },
+  {
+   "id": "lm15",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was kommt als Nächstes?\nM, D, M, D, F, S, …",
+   "options": [
+    "S",
+    "M",
+    "F",
+    "D"
+   ],
+   "answer": 0,
+   "explain": "Wochentage: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+  },
+  {
+   "id": "lm16",
+   "lv": 2,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "Alle Blups sind Rabos. Alle Rabos sind Lumis. Also sind alle Blups Lumis.",
+   "answer": true,
+   "reasons": [
+    "Die Eigenschaft wird weitergegeben (Kettenschluss).",
+    "Das gilt nur, wenn es gleich viele gibt.",
+    "Man kann nichts sagen, weil die Wörter erfunden sind."
+   ],
+   "reason": 0,
+   "explain": "Logik funktioniert auch mit erfundenen Wörtern. Wenn A in B steckt und B in C, steckt A in C."
+  },
+  {
+   "id": "lm17",
+   "lv": 3,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "„Manche Katzen sind schwarz.“ Daraus folgt: „Alle schwarzen Tiere sind Katzen.“",
+   "answer": false,
+   "reasons": [
+    "Aus „manche A sind B“ folgt nicht „alle B sind A“.",
+    "Doch, das bedeutet dasselbe.",
+    "Weil Katzen nie schwarz sind."
+   ],
+   "reason": 0,
+   "explain": "Es gibt auch schwarze Hunde, Raben und Pferde."
+  },
+  {
+   "id": "lm18",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was passt nicht?\n16, 25, 36, 48, 64",
+   "options": [
+    "48",
+    "16",
+    "25",
+    "64"
+   ],
+   "answer": 0,
+   "explain": "16, 25, 36 und 64 sind Quadratzahlen (4², 5², 6², 8²). 48 nicht."
+  },
+  {
+   "id": "lm19",
+   "lv": 2,
+   "type": "order",
+   "modus": "kopf",
+   "q": "Sortiere vom kleinsten zum größten Wert.",
+   "items": [
+    "¼",
+    "0,3",
+    "⅓",
+    "0,35"
+   ],
+   "explain": "¼ = 0,25. ⅓ ≈ 0,333. Also 0,25 < 0,3 < 0,333 < 0,35."
+  },
+  {
+   "id": "lm20",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wenn gestern Freitag war, welcher Tag ist übermorgen?",
+   "options": [
+    "Montag",
+    "Sonntag",
+    "Dienstag",
+    "Samstag"
+   ],
+   "answer": 0,
+   "explain": "Gestern Freitag → heute Samstag → morgen Sonntag → übermorgen Montag."
+  },
+  {
+   "id": "lm21",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was passt nicht?\nrot, blau, grün, rund",
+   "options": [
+    "rund",
+    "rot",
+    "blau",
+    "grün"
+   ],
+   "answer": 0,
+   "explain": "„rund“ ist eine Form, die anderen sind Farben."
+  }
  ]
 }

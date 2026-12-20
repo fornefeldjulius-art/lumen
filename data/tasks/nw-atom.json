@@ -5,6 +5,7 @@
    "id": "nca01",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Symbole den Elementen zu.",
    "pairs": [
     [
@@ -30,6 +31,7 @@
    "id": "nca02",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Symbole den Elementen zu.",
    "pairs": [
     [
@@ -55,6 +57,7 @@
    "id": "nca03",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Welche Ordnungszahl hat Kohlenstoff (C)?",
    "answer": 6,
    "explain": "Kohlenstoff steht an Stelle 6 im Periodensystem, hat also 6 Protonen."
@@ -63,6 +66,7 @@
    "id": "nca04",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Welche Ordnungszahl hat Sauerstoff (O)?",
    "answer": 8,
    "explain": "Sauerstoff steht an Stelle 8 im Periodensystem, hat also 8 Protonen."
@@ -71,6 +75,7 @@
    "id": "nca05",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Welche Ordnungszahl hat Natrium (Na)?",
    "answer": 11,
    "explain": "Natrium steht an Stelle 11 im Periodensystem, hat also 11 Protonen."
@@ -79,6 +84,7 @@
    "id": "nca06",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Welche Ordnungszahl hat Chlor (Cl)?",
    "answer": 17,
    "explain": "Chlor steht an Stelle 17 im Periodensystem, hat also 17 Protonen."
@@ -87,6 +93,7 @@
    "id": "nca07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woraus besteht ein Atomkern?",
    "options": [
     "aus Protonen und Neutronen",
@@ -101,6 +108,7 @@
    "id": "nca08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Ladung hat ein Elektron?",
    "options": [
     "negativ",
@@ -115,6 +123,7 @@
    "id": "nca09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gibt die Ordnungszahl an?",
    "options": [
     "die Anzahl der Protonen",
@@ -129,6 +138,7 @@
    "id": "nca10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was haben die Elemente einer Hauptgruppe gemeinsam?",
    "options": [
     "die gleiche Anzahl Außenelektronen",
@@ -143,6 +153,7 @@
    "id": "nca11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Elemente nennt man Edelgase?",
    "options": [
     "Helium, Neon, Argon …",
@@ -157,6 +168,7 @@
    "id": "nca12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Außenelektronen hat Sauerstoff?",
    "options": [
     "6",
@@ -171,6 +183,7 @@
    "id": "nca13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Ion?",
    "options": [
     "ein geladenes Teilchen mit zu vielen oder zu wenigen Elektronen",
@@ -185,6 +198,7 @@
    "id": "nca14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Molekül?",
    "options": [
     "ein Teilchen aus mehreren verbundenen Atomen",
@@ -199,6 +213,7 @@
    "id": "nca15",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür steht die Formel H₂O?",
    "options": [
     "Wasser",
@@ -213,6 +228,7 @@
    "id": "nca16",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür steht CO₂?",
    "options": [
     "Kohlenstoffdioxid",
@@ -227,6 +243,7 @@
    "id": "nca17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Isotope?",
    "options": [
     "Atome eines Elements mit unterschiedlich vielen Neutronen",
@@ -241,6 +258,7 @@
    "id": "nca18",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Elementgruppe reagiert heftig mit Wasser?",
    "options": [
     "Alkalimetalle wie Natrium",
@@ -255,6 +273,7 @@
    "id": "nca19",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer ordnete 1869 die Elemente in einem Periodensystem?",
    "options": [
     "Dmitri Mendelejew (und Lothar Meyer)",
@@ -269,6 +288,7 @@
    "id": "nca20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist das Symbol für Kalium?",
    "options": [
     "K",

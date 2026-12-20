@@ -27,6 +27,7 @@
     {
      "id": "abze-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat das Mitochondrium?",
@@ -45,6 +46,7 @@
     {
      "id": "abze-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat der Chloroplast?",
@@ -63,6 +65,7 @@
     {
      "id": "abze-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat das Ribosom?",
@@ -81,6 +84,7 @@
     {
      "id": "abze-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat das raue ER?",
@@ -99,6 +103,7 @@
     {
      "id": "abze-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat der Golgi-Apparat?",
@@ -117,6 +122,7 @@
     {
      "id": "abze-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat das Lysosom?",
@@ -135,6 +141,7 @@
     {
      "id": "abze-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat der Zellkern?",
@@ -153,6 +160,7 @@
     {
      "id": "abze-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Hauptaufgabe hat die Vakuole?",
@@ -171,6 +179,7 @@
     {
      "id": "abze-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet Prokaryoten von Eukaryoten?",
@@ -186,6 +195,7 @@
     {
      "id": "abze-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie ist die Zellmembran nach dem Flüssig-Mosaik-Modell aufgebaut?",
@@ -201,6 +211,7 @@
     {
      "id": "abze-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Osmose?",
@@ -216,6 +227,7 @@
     {
      "id": "abze-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert mit einer Pflanzenzelle in einer stark konzentrierten Salzlösung?",
@@ -231,6 +243,7 @@
     {
      "id": "abze-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was kennzeichnet aktiven Transport?",
@@ -246,6 +259,7 @@
     {
      "id": "abze-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Beobachtung stützt die Endosymbiontentheorie?",
@@ -261,6 +275,7 @@
     {
      "id": "abze-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Struktur haben Pflanzenzellen, aber Tierzellen nicht?",
@@ -276,6 +291,7 @@
     {
      "id": "abze-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Endocytose?",
@@ -291,6 +307,7 @@
     {
      "id": "abze-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Lichtmikroskop vergrößert mit Objektiv 40× und Okular 10×. Wie groß ist die Gesamtvergrößerung?",
@@ -300,6 +317,7 @@
     {
      "id": "abze-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum braucht man für Ribosomen ein Elektronenmikroskop?",
@@ -315,6 +333,7 @@
     {
      "id": "abze-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bakterien besitzen Ribosomen.",
@@ -330,6 +349,7 @@
     {
      "id": "abze-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Diffusion?",
@@ -355,6 +375,7 @@
     {
      "id": "abst-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie lautet die Summengleichung der Fotosynthese?",
@@ -370,6 +391,7 @@
     {
      "id": "abst-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Woher stammt der bei der Fotosynthese freigesetzte Sauerstoff?",
@@ -385,6 +407,7 @@
     {
      "id": "abst-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo läuft der Calvin-Zyklus ab?",
@@ -400,6 +423,7 @@
     {
      "id": "abst-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Produkte der lichtabhängigen Reaktion braucht der Calvin-Zyklus?",
@@ -415,6 +439,7 @@
     {
      "id": "abst-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Enzym fixiert CO₂ im Calvin-Zyklus?",
@@ -430,6 +455,7 @@
     {
      "id": "abst-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo findet die Glykolyse statt?",
@@ -445,6 +471,7 @@
     {
      "id": "abst-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo findet der Citratzyklus statt?",
@@ -460,6 +487,7 @@
     {
      "id": "abst-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Rolle spielt Sauerstoff in der Zellatmung?",
@@ -475,6 +503,7 @@
     {
      "id": "abst-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele ATP gewinnt eine Zelle netto aus einem Glucosemolekül bei der Milchsäuregärung?",
@@ -484,6 +513,7 @@
     {
      "id": "abst-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was entsteht bei der alkoholischen Gärung aus Pyruvat?",
@@ -499,6 +529,7 @@
     {
      "id": "abst-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist das aktive Zentrum eines Enzyms?",
@@ -514,6 +545,7 @@
     {
      "id": "abst-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum sinkt die Enzymaktivität bei sehr hohen Temperaturen?",
@@ -529,6 +561,7 @@
     {
      "id": "abst-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt ein kompetitiver Hemmstoff?",
@@ -544,6 +577,7 @@
     {
      "id": "abst-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was senkt ein Enzym?",
@@ -559,6 +593,7 @@
     {
      "id": "abst-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was gibt der limitierende Faktor bei der Fotosynthese an?",
@@ -574,6 +609,7 @@
     {
      "id": "abst-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo arbeitet die ATP-Synthase in den Mitochondrien?",
@@ -589,6 +625,7 @@
     {
      "id": "abst-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Pflanzen betreiben nur Fotosynthese und keine Zellatmung.",
@@ -604,6 +641,7 @@
     {
      "id": "abst-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Stoff ist der universelle Energieträger der Zelle?",
@@ -619,6 +657,7 @@
     {
      "id": "abst-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung hat eine Erhöhung der CO₂-Konzentration auf die Fotosyntheserate bei viel Licht?",
@@ -634,6 +673,7 @@
     {
      "id": "abst-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat Chlorophyll?",
@@ -659,6 +699,7 @@
     {
      "id": "abge-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welcher DNA-Strang ist komplementär zu ATG CCA?",
@@ -677,6 +718,7 @@
     {
      "id": "abge-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welcher DNA-Strang ist komplementär zu GGC TTA?",
@@ -695,6 +737,7 @@
     {
      "id": "abge-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welcher DNA-Strang ist komplementär zu TTA GCA?",
@@ -713,6 +756,7 @@
     {
      "id": "abge-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine doppelsträngige DNA enthält 20 % Adenin. Wie viel Prozent Guanin enthält sie?",
@@ -723,6 +767,7 @@
     {
      "id": "abge-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine doppelsträngige DNA enthält 30 % Adenin. Wie viel Prozent Guanin enthält sie?",
@@ -733,6 +778,7 @@
     {
      "id": "abge-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine doppelsträngige DNA enthält 15 % Adenin. Wie viel Prozent Guanin enthält sie?",
@@ -743,6 +789,7 @@
     {
      "id": "abge-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele DNA-Kopien entstehen in der PCR aus einem Molekül nach 10 Zyklen (theoretisch)?",
@@ -752,6 +799,7 @@
     {
      "id": "abge-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele DNA-Kopien entstehen in der PCR aus einem Molekül nach 20 Zyklen (theoretisch)?",
@@ -761,6 +809,7 @@
     {
      "id": "abge-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele DNA-Kopien entstehen in der PCR aus einem Molekül nach 30 Zyklen (theoretisch)?",
@@ -770,6 +819,7 @@
     {
      "id": "abge-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Base ersetzt in der RNA das Thymin?",
@@ -785,6 +835,7 @@
     {
      "id": "abge-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „semikonservative Replikation“?",
@@ -800,6 +851,7 @@
     {
      "id": "abge-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was geschieht bei der Transkription?",
@@ -815,6 +867,7 @@
     {
      "id": "abge-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was geschieht bei der Translation?",
@@ -830,6 +883,7 @@
     {
      "id": "abge-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „der genetische Code ist degeneriert (redundant)“?",
@@ -845,6 +899,7 @@
     {
      "id": "abge-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Aus wie vielen Basen besteht ein Codon?",
@@ -854,6 +909,7 @@
     {
      "id": "abge-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Mutation verändert meist das ganze folgende Protein?",
@@ -869,6 +925,7 @@
     {
      "id": "abge-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Spaltungsverhältnis ergibt sich in der F2-Generation eines monohybriden dominant-rezessiven Erbgangs?",
@@ -884,6 +941,7 @@
     {
      "id": "abge-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die dritte Mendelsche Regel?",
@@ -899,6 +957,7 @@
     {
      "id": "abge-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist das Ergebnis der Meiose?",
@@ -914,6 +973,7 @@
     {
      "id": "abge-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Genotyp und Phänotyp?",
@@ -929,6 +989,7 @@
     {
      "id": "abge-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wozu dient CRISPR/Cas9?",
@@ -944,6 +1005,7 @@
     {
      "id": "abge-022",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Temperaturstufe trennt bei der PCR die DNA-Stränge?",
@@ -969,6 +1031,7 @@
     {
      "id": "abne-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist das Ruhepotenzial einer Nervenzelle ungefähr (in mV)?",
@@ -980,6 +1043,7 @@
     {
      "id": "abne-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Ionenbewegung verursacht die Depolarisation beim Aktionspotenzial?",
@@ -995,6 +1059,7 @@
     {
      "id": "abne-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was leistet die Natrium-Kalium-Pumpe?",
@@ -1010,6 +1075,7 @@
     {
      "id": "abne-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet das Alles-oder-Nichts-Prinzip?",
@@ -1025,6 +1091,7 @@
     {
      "id": "abne-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum ist die Erregungsleitung bei myelinisierten Axonen schneller?",
@@ -1040,6 +1107,7 @@
     {
      "id": "abne-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was löst die Transmitterausschüttung an der Synapse aus?",
@@ -1055,6 +1123,7 @@
     {
      "id": "abne-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was macht die Acetylcholinesterase?",
@@ -1070,6 +1139,7 @@
     {
      "id": "abne-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt Curare?",
@@ -1085,6 +1155,7 @@
     {
      "id": "abne-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist räumliche Summation?",
@@ -1100,6 +1171,7 @@
     {
      "id": "abne-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein IPSP?",
@@ -1115,6 +1187,7 @@
     {
      "id": "abne-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Refraktärzeit?",
@@ -1130,6 +1203,7 @@
     {
      "id": "abne-012",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Phasen des Aktionspotenzials zu.",
@@ -1152,6 +1226,7 @@
     {
      "id": "abne-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Woraus besteht ein Neuron grob?",
@@ -1167,6 +1242,7 @@
     {
      "id": "abne-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie wirkt das Insektizid E 605 (Parathion)?",
@@ -1182,6 +1258,7 @@
     {
      "id": "abne-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie wird die Reizstärke im Nervensystem codiert?",
@@ -1197,6 +1274,7 @@
     {
      "id": "abne-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Rezeptorpotenzial?",
@@ -1212,6 +1290,7 @@
     {
      "id": "abne-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine chemische Synapse leitet Signale in beide Richtungen.",
@@ -1227,6 +1306,7 @@
     {
      "id": "abne-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt Langzeitpotenzierung?",
@@ -1242,6 +1322,7 @@
     {
      "id": "abne-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Ladung hat das Zellinnere im Ruhezustand?",
@@ -1257,6 +1338,7 @@
     {
      "id": "abne-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Aufgabe haben die Dendriten?",
@@ -1282,6 +1364,7 @@
     {
      "id": "aboe-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Pflanzenschicht speichert 10.000 kJ. Wie viel Energie steht etwa auf der 2. Konsumentenstufe zur Verfügung (10-%-Regel)?",
@@ -1293,6 +1376,7 @@
     {
      "id": "aboe-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Pflanzenschicht speichert 50.000 kJ. Wie viel Energie steht etwa auf der 3. Konsumentenstufe zur Verfügung (10-%-Regel)?",
@@ -1304,6 +1388,7 @@
     {
      "id": "aboe-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Pflanzenschicht speichert 2.000 kJ. Wie viel Energie steht etwa auf der 1. Konsumentenstufe zur Verfügung (10-%-Regel)?",
@@ -1315,6 +1400,7 @@
     {
      "id": "aboe-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was sind abiotische Faktoren?",
@@ -1330,6 +1416,7 @@
     {
      "id": "aboe-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt eine Toleranzkurve?",
@@ -1345,6 +1432,7 @@
     {
      "id": "aboe-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was besagt das Konkurrenzausschlussprinzip?",
@@ -1360,6 +1448,7 @@
     {
      "id": "aboe-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine ökologische Nische?",
@@ -1375,6 +1464,7 @@
     {
      "id": "aboe-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was sagt die erste Lotka-Volterra-Regel?",
@@ -1390,6 +1480,7 @@
     {
      "id": "aboe-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Symbiose?",
@@ -1405,6 +1496,7 @@
     {
      "id": "aboe-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verläuft logistisches Wachstum einer Population?",
@@ -1420,6 +1512,7 @@
     {
      "id": "aboe-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Destruenten?",
@@ -1435,6 +1528,7 @@
     {
      "id": "aboe-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was kennzeichnet r-Strategen?",
@@ -1450,6 +1544,7 @@
     {
      "id": "aboe-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Sukzession?",
@@ -1465,6 +1560,7 @@
     {
      "id": "aboe-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Rolle spielen Produzenten im Ökosystem?",
@@ -1480,6 +1576,7 @@
     {
      "id": "aboe-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie verstärkt der Mensch den Treibhauseffekt?",
@@ -1495,6 +1592,7 @@
     {
      "id": "aboe-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Neobiota?",
@@ -1510,6 +1608,7 @@
     {
      "id": "aboe-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Parasitismus?",
@@ -1525,6 +1624,7 @@
     {
      "id": "aboe-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Population von 1000 Tieren wächst pro Jahr um 10 % (exponentiell). Wie groß ist sie nach 3 Jahren (auf ganze Tiere)?",
@@ -1534,6 +1634,7 @@
     {
      "id": "aboe-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In einer Nahrungspyramide nimmt die Biomasse meist von unten nach oben zu.",
@@ -1549,6 +1650,7 @@
     {
      "id": "aboe-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Nahrungskette?",
@@ -1575,6 +1677,7 @@
     {
      "id": "abev-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Im Hardy-Weinberg-Gleichgewicht zeigen 4 % einer Population das rezessive Merkmal (aa). Wie groß ist der Anteil heterozygoter Träger (Aa) in Prozent?",
@@ -1586,6 +1689,7 @@
     {
      "id": "abev-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Im Hardy-Weinberg-Gleichgewicht zeigen 9 % einer Population das rezessive Merkmal (aa). Wie groß ist der Anteil heterozygoter Träger (Aa) in Prozent?",
@@ -1597,6 +1701,7 @@
     {
      "id": "abev-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Im Hardy-Weinberg-Gleichgewicht zeigen 16 % einer Population das rezessive Merkmal (aa). Wie groß ist der Anteil heterozygoter Träger (Aa) in Prozent?",
@@ -1608,6 +1713,7 @@
     {
      "id": "abev-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche drei Beobachtungen stehen im Zentrum von Darwins Theorie?",
@@ -1623,6 +1729,7 @@
     {
      "id": "abev-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was behauptete Lamarck?",
@@ -1638,6 +1745,7 @@
     {
      "id": "abev-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind homologe Organe?",
@@ -1653,6 +1761,7 @@
     {
      "id": "abev-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind analoge Organe?",
@@ -1668,6 +1777,7 @@
     {
      "id": "abev-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Gendrift?",
@@ -1683,6 +1793,7 @@
     {
      "id": "abev-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist allopatrische Artbildung?",
@@ -1698,6 +1809,7 @@
     {
      "id": "abev-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt die adaptive Radiation der Darwinfinken?",
@@ -1713,6 +1825,7 @@
     {
      "id": "abev-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Faktoren nennt die synthetische Evolutionstheorie?",
@@ -1728,6 +1841,7 @@
     {
      "id": "abev-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Präadaptation?",
@@ -1743,6 +1857,7 @@
     {
      "id": "abev-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Rudimente?",
@@ -1758,6 +1873,7 @@
     {
      "id": "abev-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo und wann entstand Homo sapiens nach heutigem Wissen?",
@@ -1773,6 +1889,7 @@
     {
      "id": "abev-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Selektionsform verschiebt den Mittelwert eines Merkmals?",
@@ -1788,6 +1905,7 @@
     {
      "id": "abev-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Brückentier (Mosaikform)?",
@@ -1803,6 +1921,7 @@
     {
      "id": "abev-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Individuen passen sich durch Evolution im Laufe ihres Lebens genetisch an.",
@@ -1818,6 +1937,7 @@
     {
      "id": "abev-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist sexuelle Selektion?",
@@ -1833,6 +1953,7 @@
     {
      "id": "abev-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im Hardy-Weinberg-Gleichgewicht ist p = 0,7. Wie groß ist q?",
@@ -1843,6 +1964,7 @@
     {
      "id": "abev-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Belege für die Evolution gibt es?",

@@ -5,6 +5,7 @@
    "id": "wge01",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Du bekommst 25 € Taschengeld im Monat und gibst 18,50 € aus. Wie viel bleibt übrig?",
    "answer": 6.5,
    "explain": "25 € − 18,50 € = 6,50 €.",
@@ -15,6 +16,7 @@
    "id": "wge02",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Du sparst jede Woche 4 €. Wie viel hast du nach 12 Wochen?",
    "answer": 48,
    "explain": "4 € · 12 = 48 €.",
@@ -24,6 +26,7 @@
    "id": "wge03",
    "lv": 2,
    "type": "number",
+   "modus": "papier",
    "q": "Ein Spiel kostet 59,99 €. Du hast 35 € und sparst 6 € pro Woche. Nach wie vielen Wochen kannst du es kaufen?",
    "answer": 5,
    "explain": "Es fehlen 24,99 €. 24,99 : 6 ≈ 4,2, also nach 5 Wochen.",
@@ -33,6 +36,7 @@
    "id": "wge04",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Handyvertrag kostet 12,99 € im Monat. Was kostet er in 24 Monaten?",
    "answer": 311.76,
    "explain": "12,99 € · 24 = 311,76 €.",
@@ -43,6 +47,7 @@
    "id": "wge05",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Eine Packung mit 6 Flaschen kostet 4,20 €. Was kostet eine Flasche?",
    "answer": 0.7,
    "explain": "4,20 € : 6 = 0,70 €.",
@@ -53,6 +58,7 @@
    "id": "wge06",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "Angebot A: 500 g für 2,40 €. Angebot B: 750 g für 3,30 €. Wie viel kostet 1 kg bei B?",
    "answer": 4.4,
    "explain": "3,30 € : 0,75 kg = 4,40 € pro kg (A: 4,80 €). B ist günstiger.",
@@ -63,6 +69,7 @@
    "id": "wge07",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Haushaltsplan?",
    "options": [
     "eine Übersicht über Einnahmen und Ausgaben",
@@ -77,6 +84,7 @@
    "id": "wge08",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Fixkosten?",
    "options": [
     "Ausgaben, die jeden Monat gleich anfallen, z. B. Miete",
@@ -91,6 +99,7 @@
    "id": "wge09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was regelt der „Taschengeldparagraf“?",
    "options": [
     "Minderjährige dürfen Käufe mit ihrem Taschengeld selbst bezahlen und wirksam abschließen.",
@@ -105,6 +114,7 @@
    "id": "wge10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Ab welchem Alter ist man in Deutschland beschränkt geschäftsfähig?",
    "options": [
     "ab 7 Jahren",
@@ -119,6 +129,7 @@
    "id": "wge11",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Impulskauf?",
    "options": [
     "ein spontaner Kauf ohne Planung",
@@ -133,6 +144,7 @@
    "id": "wge12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Inflation“?",
    "options": [
     "Die Preise steigen allgemein, das Geld verliert an Kaufkraft.",
@@ -147,6 +159,7 @@
    "id": "wge13",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wozu dient ein Girokonto?",
    "options": [
     "für den täglichen Zahlungsverkehr",
@@ -161,6 +174,7 @@
    "id": "wge14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Dispokredit?",
    "options": [
     "ein teurer Überziehungskredit auf dem Girokonto",
@@ -175,6 +189,7 @@
    "id": "wge15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist bei In-App-Käufen wichtig?",
    "options": [
     "genau prüfen, was sie wirklich kosten",
@@ -189,6 +204,7 @@
    "id": "wge16",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Schuldenfalle?",
    "options": [
     "Man hat mehr Ausgaben und Raten als Einnahmen und kommt nicht mehr heraus.",
@@ -203,6 +219,7 @@
    "id": "wge17",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne zu.",
    "pairs": [
     [
@@ -228,6 +245,7 @@
    "id": "wge18",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Wenn man nur kleine Beträge ausgibt, kann man nicht in Schulden geraten.",
    "answer": false,
    "reasons": [
@@ -242,6 +260,7 @@
    "id": "wge19",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Schritte für einen größeren Kauf in eine sinnvolle Reihenfolge.",
    "items": [
     "Bedarf prüfen",
@@ -256,6 +275,7 @@
    "id": "wge20",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Vorteil von Bargeld für Jugendliche?",
    "options": [
     "Man sieht genau, wie viel man noch hat.",

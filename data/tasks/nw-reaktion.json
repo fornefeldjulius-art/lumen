@@ -5,6 +5,7 @@
    "id": "ncr01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Woran erkennt man eine chemische Reaktion?",
    "options": [
     "Es entstehen neue Stoffe mit neuen Eigenschaften.",
@@ -19,6 +20,7 @@
    "id": "ncr02",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Verbrennung chemisch gesehen?",
    "options": [
     "eine Reaktion mit Sauerstoff",
@@ -33,6 +35,7 @@
    "id": "ncr03",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was braucht ein Feuer? (Verbrennungsdreieck)",
    "options": [
     "Brennstoff, Sauerstoff und Zündtemperatur",
@@ -47,6 +50,7 @@
    "id": "ncr04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was gilt nach dem Gesetz von der Erhaltung der Masse?",
    "options": [
     "Bei einer Reaktion geht keine Masse verloren.",
@@ -61,6 +65,7 @@
    "id": "ncr05",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Reinstoff?",
    "options": [
     "ein Stoff aus nur einer Teilchenart",
@@ -75,6 +80,7 @@
    "id": "ncr06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie trennt man Salz aus Salzwasser?",
    "options": [
     "durch Eindampfen",
@@ -89,6 +95,7 @@
    "id": "ncr07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie trennt man Sand und Wasser?",
    "options": [
     "durch Filtrieren",
@@ -103,6 +110,7 @@
    "id": "ncr08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Katalysator?",
    "options": [
     "ein Stoff, der eine Reaktion beschleunigt und selbst nicht verbraucht wird",
@@ -117,6 +125,7 @@
    "id": "ncr09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Oxidation im einfachen Sinn?",
    "options": [
     "eine Reaktion eines Stoffes mit Sauerstoff",
@@ -131,6 +140,7 @@
    "id": "ncr10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Redoxreaktion?",
    "options": [
     "Elektronen werden von einem Stoff auf einen anderen übertragen.",
@@ -145,6 +155,7 @@
    "id": "ncr11",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was entsteht beim Rosten von Eisen?",
    "options": [
     "Eisenoxid",
@@ -159,6 +170,7 @@
    "id": "ncr12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „exotherm“?",
    "options": [
     "Die Reaktion gibt Energie ab.",
@@ -173,6 +185,7 @@
    "id": "ncr13",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie heißt die Reaktionsgleichung für die Bildung von Wasser richtig ausgeglichen?",
    "options": [
     "2 H₂ + O₂ → 2 H₂O",
@@ -187,6 +200,7 @@
    "id": "ncr14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Gas weist man mit Kalkwasser nach?",
    "options": [
     "Kohlenstoffdioxid",
@@ -201,6 +215,7 @@
    "id": "ncr15",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welches Gas zeigt die Knallgasprobe?",
    "options": [
     "Wasserstoff",
@@ -215,6 +230,7 @@
    "id": "ncr16",
    "lv": 1,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Trennverfahren zu.",
    "pairs": [
     [
@@ -240,6 +256,7 @@
    "id": "ncr17",
    "lv": 1,
    "type": "tf",
+   "modus": "kopf",
    "q": "Wenn sich Zucker in Tee auflöst, ist das eine chemische Reaktion.",
    "answer": false,
    "reasons": [
@@ -254,6 +271,7 @@
    "id": "ncr18",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Bring die Aggregatzustände von Wasser beim Erwärmen in die richtige Reihenfolge.",
    "items": [
     "Eis (fest)",
@@ -266,6 +284,7 @@
    "id": "ncr19",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Bei welcher Temperatur siedet Wasser auf Meereshöhe?",
    "answer": 100,
    "explain": "100 °C bei normalem Luftdruck. Auf hohen Bergen siedet es früher.",
@@ -275,6 +294,7 @@
    "id": "ncr20",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Bei welcher Temperatur gefriert Wasser?",
    "answer": 0,
    "explain": "0 °C.",

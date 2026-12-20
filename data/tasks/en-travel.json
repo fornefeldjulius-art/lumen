@@ -1,26 +1,312 @@
 {
  "topic": "en-travel",
  "tasks": [
-  {"id": "et01", "lv": 1, "type": "mc", "q": "Wie heißt die U-Bahn in London?", "options": ["the Tube / the Underground", "the U-train", "the metro line", "the deep bus"], "answer": 0, "explain": "In Toronto und Montreal sagt man subway bzw. métro."},
-  {"id": "et02", "lv": 1, "type": "mc", "q": "„the flat“ (britisch) ist …", "options": ["die Wohnung", "die Wohnungstür", "das Flugzeug", "der Flur"], "answer": 0, "explain": "BrE: flat. AmE und Kanada: apartment."},
-  {"id": "et03", "lv": 1, "type": "gap", "q": "die Fahrkarte → ___", "accept": ["ticket"], "explain": "single ticket = einfache Fahrt, return ticket = hin und zurück (BrE)."},
-  {"id": "et04", "lv": 1, "type": "gap", "q": "der Bahnsteig → ___", "accept": ["platform"], "explain": "The train to Edinburgh leaves from platform 4."},
-  {"id": "et05", "lv": 1, "type": "mc", "q": "Welche Währung hat Kanada?", "options": ["Canadian dollar", "pound sterling", "euro", "Canadian pound"], "answer": 0, "explain": "Die 1-Dollar-Münze heißt in Kanada „loonie“, nach dem Vogel darauf."},
-  {"id": "et06", "lv": 1, "type": "mc", "q": "Welche zwei Amtssprachen hat Kanada auf Bundesebene?", "options": ["English and French", "English and Spanish", "French and German", "English and Irish"], "answer": 0, "explain": "Kanada ist offiziell zweisprachig. In Québec spricht die Mehrheit Französisch."},
-  {"id": "et07", "lv": 2, "type": "match", "q": "Britisch → Amerikanisch/Kanadisch", "pairs": [["lift", "elevator"], ["queue", "line"], ["petrol", "gas"], ["holiday", "vacation"]], "explain": "Kanada nutzt oft amerikanische Wörter, schreibt aber manches britisch (colour, centre)."},
-  {"id": "et08", "lv": 1, "type": "gap", "q": "Excuse me, how do I ___ to the station?", "options": ["get", "make", "reach at", "arrive"], "answer": 0, "explain": "to get to a place = irgendwohin kommen."},
-  {"id": "et09", "lv": 2, "type": "gap", "q": "We arrived ___ London at 6 pm.", "options": ["in", "at", "to", "on"], "answer": 0, "explain": "arrive in + Stadt oder Land. arrive at + Gebäude (at the station). Nie „arrive to“."},
-  {"id": "et10", "lv": 2, "type": "gap", "q": "die Unterkunft → ___", "accept": ["accommodation"], "explain": "Achtung, doppeltes c und doppeltes m: accommodation."},
-  {"id": "et11", "lv": 2, "type": "mc", "q": "„a return ticket“ (britisch) ist …", "options": ["eine Hin- und Rückfahrkarte", "eine Rückerstattung", "eine einfache Fahrt", "ein Gutschein"], "answer": 0, "explain": "AmE: round-trip ticket."},
-  {"id": "et12", "lv": 2, "type": "mc", "q": "„to check in“ bedeutet …", "options": ["einchecken / sich anmelden", "nachsehen", "bezahlen", "abreisen"], "answer": 0, "explain": "Das Gegenteil im Hotel: to check out."},
-  {"id": "et13", "lv": 2, "type": "gap", "q": "das Gepäck → ___", "accept": ["luggage", "baggage"], "explain": "Beides ist unzählbar: much luggage, a piece of luggage."},
-  {"id": "et14", "lv": 2, "type": "mc", "q": "Ein „B&B“ ist …", "options": ["eine Pension mit Übernachtung und Frühstück", "ein Bus- und Bahnticket", "eine Bar", "ein Geldautomat"], "answer": 0, "explain": "B&B = bed and breakfast."},
-  {"id": "et15", "lv": 2, "type": "gap", "q": "Could you tell me where the nearest cash machine ___?", "options": ["is", "be", "are being", "was being"], "answer": 0, "explain": "Indirekte Frage: Die Wortstellung ist wie im Aussagesatz (where … is)."},
-  {"id": "et16", "lv": 3, "type": "mc", "q": "„Mind the gap“ in der Londoner U-Bahn heißt …", "options": ["Achte auf den Spalt (zwischen Zug und Bahnsteig)", "Denk an die Pause", "Halte Abstand zum Fahrer", "Merk dir die Haltestelle"], "answer": 0, "explain": "to mind = auf etwas aufpassen."},
-  {"id": "et17", "lv": 3, "type": "mc", "q": "Wer sind die „First Nations“ in Kanada?", "options": ["indigene Völker Kanadas", "die ersten Einwanderer aus Europa", "die ersten Provinzen", "die ersten Eishockeyteams"], "answer": 0, "explain": "Zu den Indigenous peoples gehören First Nations, Inuit und Métis."},
-  {"id": "et18", "lv": 3, "type": "gap", "q": "die Sehenswürdigkeit → ___", "accept": ["sight", "sights", "tourist attraction", "attraction", "landmark"], "explain": "We visited the sights of London. Ein bekanntes Bauwerk ist ein landmark."},
-  {"id": "et19", "lv": 1, "type": "mc", "q": "„the coast“ heißt …", "options": ["die Küste", "die Kosten", "der Mantel", "die Kasse"], "answer": 0, "explain": "Kosten = costs, Mantel = coat."},
-  {"id": "et20", "lv": 1, "type": "gap", "q": "der Flughafen → ___", "accept": ["airport"], "explain": "Heathrow ist der größte Flughafen Londons."},
-  {"id": "et21", "lv": 3, "type": "mc", "q": "„to go sightseeing“ heißt …", "options": ["Sehenswürdigkeiten besichtigen", "die Augen untersuchen lassen", "eine Brille kaufen", "am Rand gehen"], "answer": 0, "explain": "Nicht verwechseln mit sight = Sehvermögen."}
+  {
+   "id": "et01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wie heißt die U-Bahn in London?",
+   "options": [
+    "the Tube / the Underground",
+    "the U-train",
+    "the metro line",
+    "the deep bus"
+   ],
+   "answer": 0,
+   "explain": "In Toronto und Montreal sagt man subway bzw. métro."
+  },
+  {
+   "id": "et02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the flat“ (britisch) ist …",
+   "options": [
+    "die Wohnung",
+    "die Wohnungstür",
+    "das Flugzeug",
+    "der Flur"
+   ],
+   "answer": 0,
+   "explain": "BrE: flat. AmE und Kanada: apartment."
+  },
+  {
+   "id": "et03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Fahrkarte → ___",
+   "accept": [
+    "ticket"
+   ],
+   "explain": "single ticket = einfache Fahrt, return ticket = hin und zurück (BrE)."
+  },
+  {
+   "id": "et04",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Bahnsteig → ___",
+   "accept": [
+    "platform"
+   ],
+   "explain": "The train to Edinburgh leaves from platform 4."
+  },
+  {
+   "id": "et05",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Währung hat Kanada?",
+   "options": [
+    "Canadian dollar",
+    "pound sterling",
+    "euro",
+    "Canadian pound"
+   ],
+   "answer": 0,
+   "explain": "Die 1-Dollar-Münze heißt in Kanada „loonie“, nach dem Vogel darauf."
+  },
+  {
+   "id": "et06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche zwei Amtssprachen hat Kanada auf Bundesebene?",
+   "options": [
+    "English and French",
+    "English and Spanish",
+    "French and German",
+    "English and Irish"
+   ],
+   "answer": 0,
+   "explain": "Kanada ist offiziell zweisprachig. In Québec spricht die Mehrheit Französisch."
+  },
+  {
+   "id": "et07",
+   "lv": 2,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Britisch → Amerikanisch/Kanadisch",
+   "pairs": [
+    [
+     "lift",
+     "elevator"
+    ],
+    [
+     "queue",
+     "line"
+    ],
+    [
+     "petrol",
+     "gas"
+    ],
+    [
+     "holiday",
+     "vacation"
+    ]
+   ],
+   "explain": "Kanada nutzt oft amerikanische Wörter, schreibt aber manches britisch (colour, centre)."
+  },
+  {
+   "id": "et08",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Excuse me, how do I ___ to the station?",
+   "options": [
+    "get",
+    "make",
+    "reach at",
+    "arrive"
+   ],
+   "answer": 0,
+   "explain": "to get to a place = irgendwohin kommen."
+  },
+  {
+   "id": "et09",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "We arrived ___ London at 6 pm.",
+   "options": [
+    "in",
+    "at",
+    "to",
+    "on"
+   ],
+   "answer": 0,
+   "explain": "arrive in + Stadt oder Land. arrive at + Gebäude (at the station). Nie „arrive to“."
+  },
+  {
+   "id": "et10",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Unterkunft → ___",
+   "accept": [
+    "accommodation"
+   ],
+   "explain": "Achtung, doppeltes c und doppeltes m: accommodation."
+  },
+  {
+   "id": "et11",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„a return ticket“ (britisch) ist …",
+   "options": [
+    "eine Hin- und Rückfahrkarte",
+    "eine Rückerstattung",
+    "eine einfache Fahrt",
+    "ein Gutschein"
+   ],
+   "answer": 0,
+   "explain": "AmE: round-trip ticket."
+  },
+  {
+   "id": "et12",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to check in“ bedeutet …",
+   "options": [
+    "einchecken / sich anmelden",
+    "nachsehen",
+    "bezahlen",
+    "abreisen"
+   ],
+   "answer": 0,
+   "explain": "Das Gegenteil im Hotel: to check out."
+  },
+  {
+   "id": "et13",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "das Gepäck → ___",
+   "accept": [
+    "luggage",
+    "baggage"
+   ],
+   "explain": "Beides ist unzählbar: much luggage, a piece of luggage."
+  },
+  {
+   "id": "et14",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Ein „B&B“ ist …",
+   "options": [
+    "eine Pension mit Übernachtung und Frühstück",
+    "ein Bus- und Bahnticket",
+    "eine Bar",
+    "ein Geldautomat"
+   ],
+   "answer": 0,
+   "explain": "B&B = bed and breakfast."
+  },
+  {
+   "id": "et15",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Could you tell me where the nearest cash machine ___?",
+   "options": [
+    "is",
+    "be",
+    "are being",
+    "was being"
+   ],
+   "answer": 0,
+   "explain": "Indirekte Frage: Die Wortstellung ist wie im Aussagesatz (where … is)."
+  },
+  {
+   "id": "et16",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„Mind the gap“ in der Londoner U-Bahn heißt …",
+   "options": [
+    "Achte auf den Spalt (zwischen Zug und Bahnsteig)",
+    "Denk an die Pause",
+    "Halte Abstand zum Fahrer",
+    "Merk dir die Haltestelle"
+   ],
+   "answer": 0,
+   "explain": "to mind = auf etwas aufpassen."
+  },
+  {
+   "id": "et17",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wer sind die „First Nations“ in Kanada?",
+   "options": [
+    "indigene Völker Kanadas",
+    "die ersten Einwanderer aus Europa",
+    "die ersten Provinzen",
+    "die ersten Eishockeyteams"
+   ],
+   "answer": 0,
+   "explain": "Zu den Indigenous peoples gehören First Nations, Inuit und Métis."
+  },
+  {
+   "id": "et18",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "die Sehenswürdigkeit → ___",
+   "accept": [
+    "sight",
+    "sights",
+    "tourist attraction",
+    "attraction",
+    "landmark"
+   ],
+   "explain": "We visited the sights of London. Ein bekanntes Bauwerk ist ein landmark."
+  },
+  {
+   "id": "et19",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the coast“ heißt …",
+   "options": [
+    "die Küste",
+    "die Kosten",
+    "der Mantel",
+    "die Kasse"
+   ],
+   "answer": 0,
+   "explain": "Kosten = costs, Mantel = coat."
+  },
+  {
+   "id": "et20",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "der Flughafen → ___",
+   "accept": [
+    "airport"
+   ],
+   "explain": "Heathrow ist der größte Flughafen Londons."
+  },
+  {
+   "id": "et21",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to go sightseeing“ heißt …",
+   "options": [
+    "Sehenswürdigkeiten besichtigen",
+    "die Augen untersuchen lassen",
+    "eine Brille kaufen",
+    "am Rand gehen"
+   ],
+   "answer": 0,
+   "explain": "Nicht verwechseln mit sight = Sehvermögen."
+  }
  ]
 }

@@ -5,6 +5,7 @@
    "id": "wlo01",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Minijob mit 20 Stunden im Monat und 12,82 € pro Stunde. Wie hoch ist der Monatslohn?",
    "answer": 256.4,
    "explain": "20 · 12,82 € = 256,4 €.",
@@ -15,6 +16,7 @@
    "id": "wlo02",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Minijob mit 35 Stunden im Monat und 14 € pro Stunde. Wie hoch ist der Monatslohn?",
    "answer": 490,
    "explain": "35 · 14 € = 490 €.",
@@ -25,6 +27,7 @@
    "id": "wlo03",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Bruttolohn 2.800 €, Abzüge 1.000 €. Wie hoch ist der Nettolohn?",
    "answer": 1800,
    "explain": "Netto = Brutto − Steuern und Sozialabgaben = 1.800 €.",
@@ -34,6 +37,7 @@
    "id": "wlo04",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Bei einem Bruttolohn von 3.000 € werden etwa 20 % Sozialabgaben abgezogen. Wie viel Euro sind das?",
    "answer": 600,
    "explain": "20 % von 3.000 € = 600 €.",
@@ -43,6 +47,7 @@
    "id": "wlo05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Bruttolohn?",
    "options": [
     "der Lohn vor allen Abzügen",
@@ -57,6 +62,7 @@
    "id": "wlo06",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der Nettolohn?",
    "options": [
     "der ausgezahlte Lohn nach Steuern und Sozialabgaben",
@@ -71,6 +77,7 @@
    "id": "wlo07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Versicherung gehört zu den Sozialversicherungen?",
    "options": [
     "Krankenversicherung",
@@ -85,6 +92,7 @@
    "id": "wlo08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Tarifvertrag?",
    "options": [
     "ein Vertrag zwischen Gewerkschaften und Arbeitgebern über Lohn und Arbeitsbedingungen",
@@ -99,6 +107,7 @@
    "id": "wlo09",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist der gesetzliche Mindestlohn?",
    "options": [
     "der niedrigste erlaubte Stundenlohn",
@@ -113,6 +122,7 @@
    "id": "wlo10",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Stunden dürfen Jugendliche unter 18 höchstens pro Tag arbeiten?",
    "options": [
     "8 Stunden",
@@ -127,6 +137,7 @@
    "id": "wlo11",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist das Prinzip der Rentenversicherung (Generationenvertrag)?",
    "options": [
     "Die heutigen Beschäftigten zahlen die Renten der heutigen Rentner.",
@@ -141,6 +152,7 @@
    "id": "wlo12",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür zahlt man Lohnsteuer?",
    "options": [
     "Sie ist eine Form der Einkommensteuer auf Arbeitslohn.",
@@ -155,6 +167,7 @@
    "id": "wlo13",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Gewerkschaft?",
    "options": [
     "ein Zusammenschluss von Arbeitnehmern zur Vertretung ihrer Interessen",
@@ -169,6 +182,7 @@
    "id": "wlo14",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Urlaubstage stehen Jugendlichen unter 16 Jahren mindestens zu?",
    "options": [
     "30 Werktage",
@@ -183,6 +197,7 @@
    "id": "wlo15",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Arbeitsvertrag?",
    "options": [
     "eine Vereinbarung über Arbeit, Lohn und Arbeitszeit",
@@ -197,6 +212,7 @@
    "id": "wlo16",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bekommt man bei einer Ausbildung?",
    "options": [
     "eine Ausbildungsvergütung",
@@ -211,6 +227,7 @@
    "id": "wlo17",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Steuerprogression?",
    "options": [
     "Wer mehr verdient, zahlt einen höheren Steuersatz.",
@@ -225,6 +242,7 @@
    "id": "wlo18",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Begriffe zu.",
    "pairs": [
     [
@@ -250,6 +268,7 @@
    "id": "wlo19",
    "lv": 2,
    "type": "tf",
+   "modus": "kopf",
    "q": "Wer einen Minijob hat, muss nie Abgaben zahlen.",
    "answer": false,
    "reasons": [
@@ -264,6 +283,7 @@
    "id": "wlo20",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne vom Brutto zum Netto.",
    "items": [
     "Bruttolohn",

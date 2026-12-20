@@ -5,6 +5,7 @@
    "id": "wst01",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wofür verwendet der Staat Steuern?",
    "options": [
     "für Schulen, Straßen, Polizei und soziale Leistungen",
@@ -19,6 +20,7 @@
    "id": "wst02",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist das Bruttoinlandsprodukt (BIP)?",
    "options": [
     "der Wert aller in einem Jahr im Inland hergestellten Waren und Dienstleistungen",
@@ -33,6 +35,7 @@
    "id": "wst03",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Sozialstaat?",
    "options": [
     "Der Staat sichert Menschen in Notlagen ab.",
@@ -47,6 +50,7 @@
    "id": "wst04",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Kindergeld?",
    "options": [
     "eine monatliche Zahlung des Staates an Eltern",
@@ -61,6 +65,7 @@
    "id": "wst05",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was macht die Bundesagentur für Arbeit?",
    "options": [
     "Sie vermittelt Arbeit und zahlt Arbeitslosengeld.",
@@ -75,6 +80,7 @@
    "id": "wst06",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet Konjunktur?",
    "options": [
     "die Schwankungen der Wirtschaftslage über die Zeit",
@@ -89,6 +95,7 @@
    "id": "wst07",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist eine Rezession?",
    "options": [
     "eine Phase, in der die Wirtschaft schrumpft",
@@ -103,6 +110,7 @@
    "id": "wst08",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die Umsatzsteuer (Mehrwertsteuer)?",
    "options": [
     "eine Steuer, die beim Kauf von Waren und Dienstleistungen anfällt",
@@ -117,6 +125,7 @@
    "id": "wst09",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was sind Subventionen?",
    "options": [
     "finanzielle Hilfen des Staates für bestimmte Bereiche",
@@ -131,6 +140,7 @@
    "id": "wst10",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist die „Schuldenbremse“?",
    "options": [
     "eine Regel im Grundgesetz, die neue Staatsschulden begrenzt",
@@ -145,6 +155,7 @@
    "id": "wst11",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist Bürgergeld?",
    "options": [
     "eine Grundsicherung für Menschen ohne ausreichendes Einkommen",
@@ -159,6 +170,7 @@
    "id": "wst12",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wer bekommt BAföG?",
    "options": [
     "Schüler und Studierende, deren Familie die Ausbildung nicht ausreichend finanzieren kann",
@@ -173,6 +185,7 @@
    "id": "wst13",
    "lv": 2,
    "type": "match",
+   "modus": "kopf",
    "q": "Ordne die Konjunkturphasen in sinnvolle Paare.",
    "pairs": [
     [
@@ -198,6 +211,7 @@
    "id": "wst14",
    "lv": 2,
    "type": "order",
+   "modus": "kopf",
    "q": "Ordne den Konjunkturzyklus.",
    "items": [
     "Aufschwung",
@@ -211,6 +225,7 @@
    "id": "wst15",
    "lv": 3,
    "type": "tf",
+   "modus": "kopf",
    "q": "Der Staat kann in einer Krise die Wirtschaft durch höhere Ausgaben stützen.",
    "answer": true,
    "reasons": [
@@ -225,6 +240,7 @@
    "id": "wst16",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Land hat ein BIP von 4.000 Milliarden € und 80 Millionen Einwohner. Wie hoch ist das BIP pro Kopf in Euro?",
    "answer": 50000,
    "explain": "4.000.000.000.000 € : 80.000.000 = 50.000 €.",
@@ -234,6 +250,7 @@
    "id": "wst17",
    "lv": 3,
    "type": "number",
+   "modus": "papier",
    "q": "Das BIP steigt von 4.000 auf 4.080 Milliarden €. Um wie viel Prozent ist es gewachsen?",
    "answer": 2,
    "explain": "80 : 4.000 = 0,02 = 2 %.",
@@ -243,6 +260,7 @@
    "id": "wst18",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Ebene erhebt die Hundesteuer?",
    "options": [
     "die Gemeinde",
@@ -257,6 +275,7 @@
    "id": "wst19",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was ist ein Haushaltsdefizit?",
    "options": [
     "Der Staat gibt mehr aus, als er einnimmt.",
@@ -271,6 +290,7 @@
    "id": "wst20",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Was bedeutet „Steuerhinterziehung“?",
    "options": [
     "Steuern absichtlich nicht oder zu wenig zahlen",

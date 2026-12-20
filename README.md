@@ -22,13 +22,13 @@ die heller leuchtet, je mehr du kannst. Reines HTML, CSS und JavaScript, ohne Se
 
 **Wichtig zu wissen**
 - Die Home-Bildschirm-App auf dem iPhone hat einen eigenen Speicher, getrennt von Safari. Lerne immer in derselben App.
-- Der Fortschritt liegt nur auf dem Gerät. Unter **Mehr → Fortschritt exportieren** sicherst du ihn als Datei.
+- Der Fortschritt liegt nur auf dem Gerät. Unter **Profil → Backup exportieren** sicherst du ihn als Datei.
 - Das Repository ist öffentlich: Wer den GitHub-Link kennt, kann Code und Aufgaben lesen. Die Sperre schützt die App,
   nicht die Dateien. Im Code steht nur der SHA-256-Hash des Codes, nie der Code selbst.
 
 ## Duelle
 
-Unter **Heute → Duell starten** spielst du 8 Aufgaben und schickst den Link (WhatsApp, iMessage …). Wer ihn öffnet,
+Unter **Profil → Duell starten** spielst du 8 Aufgaben und schickst den Link (WhatsApp, iMessage …). Wer ihn öffnet,
 braucht den Lumen-Code, spielt dieselben Aufgaben und schickt das Ergebnis als Link zurück. Öffne ihn, dann siehst du
 den Vergleich. Es gibt keinen Server: alles steckt im Link. Hinweis fürs iPhone: Links aus Nachrichten öffnen in Safari,
 nicht in der App auf dem Home-Bildschirm.
@@ -109,3 +109,10 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
   Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` zum Freischalten).
+
+
+## Kopf oder Papier
+
+Jede Aufgabe ist als Kopf- oder Papier-Aufgabe eingeordnet (Regeln: `js/modus.js`). Nach Änderungen an Aufgaben
+`node scripts/classify-modus.mjs` ausführen (die Generatoren tun das selbst). Von Hand festgelegte Ausnahmen stehen in
+`data/modus-ausnahmen.json`. Kopf-Varianten zu Papier-Themen: `tools/kopf_varianten.py`.

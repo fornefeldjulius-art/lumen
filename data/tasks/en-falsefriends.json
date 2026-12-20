@@ -1,26 +1,331 @@
 {
  "topic": "en-falsefriends",
  "tasks": [
-  {"id": "ff01", "lv": 1, "type": "mc", "q": "„to become“ heißt …", "options": ["werden", "bekommen", "bequem sein", "besuchen"], "answer": 0, "explain": "bekommen heißt to get oder to receive."},
-  {"id": "ff02", "lv": 1, "type": "mc", "q": "„bekommen“ auf Englisch:", "options": ["to get / to receive", "to become", "to welcome", "to overcome"], "answer": 0, "explain": "I got a present. Nicht: I became a present (= Ich wurde ein Geschenk)."},
-  {"id": "ff03", "lv": 2, "type": "mc", "q": "„sensibel“ auf Englisch:", "options": ["sensitive", "sensible", "sentimental", "senseless"], "answer": 0, "explain": "sensible heißt vernünftig."},
-  {"id": "ff04", "lv": 1, "type": "mc", "q": "„the chef“ ist …", "options": ["der Koch / die Köchin", "der Chef", "die Chefin im Büro", "der Kellner"], "answer": 0, "explain": "Chef im Büro: boss."},
-  {"id": "ff05", "lv": 2, "type": "mc", "q": "„eventually“ heißt …", "options": ["schließlich / endlich", "eventuell", "abends", "bei einem Event"], "answer": 0, "explain": "eventuell heißt possibly oder maybe."},
-  {"id": "ff06", "lv": 2, "type": "mc", "q": "„actually“ heißt …", "options": ["eigentlich / tatsächlich", "aktuell", "sofort", "gestern"], "answer": 0, "explain": "aktuell heißt current oder up to date."},
-  {"id": "ff07", "lv": 1, "type": "mc", "q": "„the gift“ ist …", "options": ["das Geschenk", "das Gift", "die Geste", "die Gabel"], "answer": 0, "explain": "Gift heißt poison."},
-  {"id": "ff08", "lv": 1, "type": "mc", "q": "„handy“ (Adjektiv) heißt …", "options": ["praktisch / nützlich", "das Handy", "händisch", "teuer"], "answer": 0, "explain": "Das Handy heißt mobile phone (BrE) oder cell phone (AmE/Kanada)."},
-  {"id": "ff09", "lv": 1, "type": "mc", "q": "„to spend money“ heißt …", "options": ["Geld ausgeben", "Geld spenden", "Geld sparen", "Geld leihen"], "answer": 0, "explain": "spenden heißt to donate."},
-  {"id": "ff10", "lv": 1, "type": "mc", "q": "„brave“ heißt …", "options": ["mutig", "brav", "schön", "böse"], "answer": 0, "explain": "brav heißt well-behaved oder good."},
-  {"id": "ff11", "lv": 1, "type": "mc", "q": "„the map“ ist …", "options": ["die Landkarte", "die Mappe", "die Mütze", "das Menü"], "answer": 0, "explain": "die Mappe heißt folder."},
-  {"id": "ff12", "lv": 2, "type": "mc", "q": "„die Mappe“ auf Englisch:", "options": ["folder", "map", "mop", "mapper"], "answer": 0, "explain": "map = Landkarte."},
-  {"id": "ff13", "lv": 2, "type": "mc", "q": "„also“ (englisch) heißt …", "options": ["auch", "also (folglich)", "als", "allein"], "answer": 0, "explain": "Deutsches „also“ heißt so oder therefore."},
-  {"id": "ff14", "lv": 2, "type": "mc", "q": "„the rent“ ist …", "options": ["die Miete", "die Rente", "die Rendite", "der Rand"], "answer": 0, "explain": "Rente heißt pension."},
-  {"id": "ff15", "lv": 3, "type": "mc", "q": "„the novel“ ist …", "options": ["der Roman", "die Novelle", "die Notiz", "das Nobelhotel"], "answer": 0, "explain": "Für Textanalysen wichtig: novel = Roman, short story = Kurzgeschichte."},
-  {"id": "ff16", "lv": 2, "type": "mc", "q": "„die Rente“ auf Englisch:", "options": ["pension", "rent", "retire money", "rental"], "answer": 0, "explain": "to retire = in Rente gehen."},
-  {"id": "ff17", "lv": 2, "type": "mc", "q": "„a bald man“ ist …", "options": ["ein Mann mit Glatze", "ein Mann, der bald kommt", "ein mutiger Mann", "ein alter Mann"], "answer": 0, "explain": "bald = kahl. Deutsches „bald“ heißt soon."},
-  {"id": "ff18", "lv": 1, "type": "mc", "q": "„bald“ (deutsch) auf Englisch:", "options": ["soon", "bald", "bold", "ball"], "answer": 0, "explain": "See you soon!"},
-  {"id": "ff19", "lv": 3, "type": "mc", "q": "„sympathetic“ heißt …", "options": ["mitfühlend / verständnisvoll", "sympathisch", "symmetrisch", "symbolisch"], "answer": 0, "explain": "sympathisch heißt nice oder likeable."},
-  {"id": "ff20", "lv": 2, "type": "match", "q": "Ordne zu.", "pairs": [["become", "werden"], ["get", "bekommen"], ["gift", "Geschenk"], ["poison", "Gift"]], "explain": "Die beiden klassischen Fallen in einem Satz: I became a gift = Ich wurde ein Geschenk."},
-  {"id": "ff21", "lv": 3, "type": "mc", "q": "„the undertaker“ ist …", "options": ["der Bestatter", "der Unternehmer", "der Untermieter", "der Übernehmer"], "answer": 0, "explain": "Unternehmer heißt entrepreneur oder businessman/businesswoman."}
+  {
+   "id": "ff01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to become“ heißt …",
+   "options": [
+    "werden",
+    "bekommen",
+    "bequem sein",
+    "besuchen"
+   ],
+   "answer": 0,
+   "explain": "bekommen heißt to get oder to receive."
+  },
+  {
+   "id": "ff02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„bekommen“ auf Englisch:",
+   "options": [
+    "to get / to receive",
+    "to become",
+    "to welcome",
+    "to overcome"
+   ],
+   "answer": 0,
+   "explain": "I got a present. Nicht: I became a present (= Ich wurde ein Geschenk)."
+  },
+  {
+   "id": "ff03",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„sensibel“ auf Englisch:",
+   "options": [
+    "sensitive",
+    "sensible",
+    "sentimental",
+    "senseless"
+   ],
+   "answer": 0,
+   "explain": "sensible heißt vernünftig."
+  },
+  {
+   "id": "ff04",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the chef“ ist …",
+   "options": [
+    "der Koch / die Köchin",
+    "der Chef",
+    "die Chefin im Büro",
+    "der Kellner"
+   ],
+   "answer": 0,
+   "explain": "Chef im Büro: boss."
+  },
+  {
+   "id": "ff05",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„eventually“ heißt …",
+   "options": [
+    "schließlich / endlich",
+    "eventuell",
+    "abends",
+    "bei einem Event"
+   ],
+   "answer": 0,
+   "explain": "eventuell heißt possibly oder maybe."
+  },
+  {
+   "id": "ff06",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„actually“ heißt …",
+   "options": [
+    "eigentlich / tatsächlich",
+    "aktuell",
+    "sofort",
+    "gestern"
+   ],
+   "answer": 0,
+   "explain": "aktuell heißt current oder up to date."
+  },
+  {
+   "id": "ff07",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the gift“ ist …",
+   "options": [
+    "das Geschenk",
+    "das Gift",
+    "die Geste",
+    "die Gabel"
+   ],
+   "answer": 0,
+   "explain": "Gift heißt poison."
+  },
+  {
+   "id": "ff08",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„handy“ (Adjektiv) heißt …",
+   "options": [
+    "praktisch / nützlich",
+    "das Handy",
+    "händisch",
+    "teuer"
+   ],
+   "answer": 0,
+   "explain": "Das Handy heißt mobile phone (BrE) oder cell phone (AmE/Kanada)."
+  },
+  {
+   "id": "ff09",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„to spend money“ heißt …",
+   "options": [
+    "Geld ausgeben",
+    "Geld spenden",
+    "Geld sparen",
+    "Geld leihen"
+   ],
+   "answer": 0,
+   "explain": "spenden heißt to donate."
+  },
+  {
+   "id": "ff10",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„brave“ heißt …",
+   "options": [
+    "mutig",
+    "brav",
+    "schön",
+    "böse"
+   ],
+   "answer": 0,
+   "explain": "brav heißt well-behaved oder good."
+  },
+  {
+   "id": "ff11",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the map“ ist …",
+   "options": [
+    "die Landkarte",
+    "die Mappe",
+    "die Mütze",
+    "das Menü"
+   ],
+   "answer": 0,
+   "explain": "die Mappe heißt folder."
+  },
+  {
+   "id": "ff12",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„die Mappe“ auf Englisch:",
+   "options": [
+    "folder",
+    "map",
+    "mop",
+    "mapper"
+   ],
+   "answer": 0,
+   "explain": "map = Landkarte."
+  },
+  {
+   "id": "ff13",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„also“ (englisch) heißt …",
+   "options": [
+    "auch",
+    "also (folglich)",
+    "als",
+    "allein"
+   ],
+   "answer": 0,
+   "explain": "Deutsches „also“ heißt so oder therefore."
+  },
+  {
+   "id": "ff14",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the rent“ ist …",
+   "options": [
+    "die Miete",
+    "die Rente",
+    "die Rendite",
+    "der Rand"
+   ],
+   "answer": 0,
+   "explain": "Rente heißt pension."
+  },
+  {
+   "id": "ff15",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the novel“ ist …",
+   "options": [
+    "der Roman",
+    "die Novelle",
+    "die Notiz",
+    "das Nobelhotel"
+   ],
+   "answer": 0,
+   "explain": "Für Textanalysen wichtig: novel = Roman, short story = Kurzgeschichte."
+  },
+  {
+   "id": "ff16",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„die Rente“ auf Englisch:",
+   "options": [
+    "pension",
+    "rent",
+    "retire money",
+    "rental"
+   ],
+   "answer": 0,
+   "explain": "to retire = in Rente gehen."
+  },
+  {
+   "id": "ff17",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„a bald man“ ist …",
+   "options": [
+    "ein Mann mit Glatze",
+    "ein Mann, der bald kommt",
+    "ein mutiger Mann",
+    "ein alter Mann"
+   ],
+   "answer": 0,
+   "explain": "bald = kahl. Deutsches „bald“ heißt soon."
+  },
+  {
+   "id": "ff18",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„bald“ (deutsch) auf Englisch:",
+   "options": [
+    "soon",
+    "bald",
+    "bold",
+    "ball"
+   ],
+   "answer": 0,
+   "explain": "See you soon!"
+  },
+  {
+   "id": "ff19",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„sympathetic“ heißt …",
+   "options": [
+    "mitfühlend / verständnisvoll",
+    "sympathisch",
+    "symmetrisch",
+    "symbolisch"
+   ],
+   "answer": 0,
+   "explain": "sympathisch heißt nice oder likeable."
+  },
+  {
+   "id": "ff20",
+   "lv": 2,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "become",
+     "werden"
+    ],
+    [
+     "get",
+     "bekommen"
+    ],
+    [
+     "gift",
+     "Geschenk"
+    ],
+    [
+     "poison",
+     "Gift"
+    ]
+   ],
+   "explain": "Die beiden klassischen Fallen in einem Satz: I became a gift = Ich wurde ein Geschenk."
+  },
+  {
+   "id": "ff21",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "„the undertaker“ ist …",
+   "options": [
+    "der Bestatter",
+    "der Unternehmer",
+    "der Untermieter",
+    "der Übernehmer"
+   ],
+   "answer": 0,
+   "explain": "Unternehmer heißt entrepreneur oder businessman/businesswoman."
+  }
  ]
 }

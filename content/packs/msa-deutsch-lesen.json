@@ -76,6 +76,7 @@
     {
      "id": "mdop-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „benennen“?",
@@ -94,6 +95,7 @@
     {
      "id": "mdop-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „beschreiben“?",
@@ -112,6 +114,7 @@
     {
      "id": "mdop-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „zusammenfassen“?",
@@ -130,6 +133,7 @@
     {
      "id": "mdop-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „erklären“?",
@@ -148,6 +152,7 @@
     {
      "id": "mdop-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „erläutern“?",
@@ -166,6 +171,7 @@
     {
      "id": "mdop-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „begründen“?",
@@ -184,6 +190,7 @@
     {
      "id": "mdop-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „vergleichen“?",
@@ -202,6 +209,7 @@
     {
      "id": "mdop-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „Stellung nehmen“?",
@@ -220,6 +228,7 @@
     {
      "id": "mdop-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „deuten“?",
@@ -238,6 +247,7 @@
     {
      "id": "mdop-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „analysieren“?",
@@ -256,6 +266,7 @@
     {
      "id": "mdop-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Aufgaben der passenden Antwortform zu.",
@@ -282,6 +293,7 @@
     {
      "id": "mdop-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Aufgabe sagt: „Belege deine Antwort am Text.“ Was musst du tun?",
@@ -297,6 +309,7 @@
     {
      "id": "mdop-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Ankreuzaufgaben im Leseverstehen wichtig?",
@@ -312,6 +325,7 @@
     {
      "id": "mdop-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „erklären“ und „erläutern“?",
@@ -327,6 +341,7 @@
     {
      "id": "mdop-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei „Stellung nehmen“ reicht der Satz „Ich finde das gut.“",
@@ -342,6 +357,7 @@
     {
      "id": "mdop-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit einer Aufgabe um, die du nicht verstehst?",
@@ -357,6 +373,7 @@
     {
      "id": "mdop-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Beim Operator „benennen“ schreibt man eine *ausführliche* Erklärung.",
@@ -366,6 +383,7 @@
     {
      "id": "mdop-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Aufgabe verlangt einen eigenen Text mit Einleitung, Hauptteil und Schluss?",
@@ -381,6 +399,7 @@
     {
      "id": "mdop-019",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Operatoren ihrer Schwierigkeit zu.",
@@ -403,6 +422,7 @@
     {
      "id": "mdop-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „untersuchen“?",
@@ -429,6 +449,7 @@
     {
      "id": "mdls-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist laut Text Mikroplastik?",
@@ -445,6 +466,7 @@
     {
      "id": "mdls-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie entsteht der größte Teil des Mikroplastiks?",
@@ -461,6 +483,7 @@
     {
      "id": "mdls-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Quelle nennt der Text als eine der größten in Deutschland?",
@@ -477,6 +500,7 @@
     {
      "id": "mdls-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gelangen Fasern aus Kleidung in Flüsse und Meere?",
@@ -493,6 +517,7 @@
     {
      "id": "mdls-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sagt der Text über Kläranlagen?",
@@ -509,6 +534,7 @@
     {
      "id": "mdls-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Aussage über die Gefahr für Menschen stimmt laut Text?",
@@ -525,6 +551,7 @@
     {
      "id": "mdls-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Absicht verfolgt der Text vor allem?",
@@ -541,6 +568,7 @@
     {
      "id": "mdls-008",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Überschrift passt am besten zu Z. 9–10?",
@@ -557,6 +585,7 @@
     {
      "id": "mdls-009",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Rat folgt NICHT aus dem Text?",
@@ -573,6 +602,7 @@
     {
      "id": "mdls-010",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Schritte einer Lesemethode für Sachtexte.",
@@ -587,6 +617,7 @@
     {
      "id": "mdls-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Schlüsselwort?",
@@ -602,6 +633,7 @@
     {
      "id": "mdls-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie erschließt du ein unbekanntes Wort?",
@@ -617,6 +649,7 @@
     {
      "id": "mdls-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Woran erkennst du einen Sachtext?",
@@ -632,6 +665,7 @@
     {
      "id": "mdls-014",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Laut Text halten Kläranlagen das Mikroplastik *vollständig* zurück.",
@@ -641,6 +675,7 @@
     {
      "id": "mdls-015",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „ausreichend erforscht“ (Z. 11)?",
@@ -657,6 +692,7 @@
     {
      "id": "mdls-016",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wofür wird Mikroplastik laut Text manchmal absichtlich hergestellt?",
@@ -673,6 +709,7 @@
     {
      "id": "mdls-017",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo findet man Mikroplastik laut Text inzwischen?",
@@ -689,6 +726,7 @@
     {
      "id": "mdls-018",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat das Wort „zwar“ in Z. 8?",
@@ -705,6 +743,7 @@
     {
      "id": "mdls-019",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum raten Fachleute laut Text zur Vorsicht?",
@@ -721,6 +760,7 @@
     {
      "id": "mdls-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Definition in einem Sachtext?",
@@ -747,6 +787,7 @@
     {
      "id": "mdll-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wer erzählt die Geschichte?",
@@ -763,6 +804,7 @@
     {
      "id": "mdll-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo spielt die Geschichte?",
@@ -779,6 +821,7 @@
     {
      "id": "mdll-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie fühlt sich der Erzähler am Anfang?",
@@ -795,6 +838,7 @@
     {
      "id": "mdll-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum schaut der Erzähler auf sein Handy, obwohl der Akku leer ist?",
@@ -811,6 +855,7 @@
     {
      "id": "mdll-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was erfährt man in Z. 7 f.?",
@@ -827,6 +872,7 @@
     {
      "id": "mdll-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wofür steht die Jacke in der Geschichte?",
@@ -843,6 +889,7 @@
     {
      "id": "mdll-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo liegt der Wendepunkt der Geschichte?",
@@ -859,6 +906,7 @@
     {
      "id": "mdll-008",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet der letzte Satz („dass mir zum ersten Mal an diesem Morgen warm war“)?",
@@ -875,6 +923,7 @@
     {
      "id": "mdll-009",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Merkmal einer Kurzgeschichte zeigt der Anfang?",
@@ -891,6 +940,7 @@
     {
      "id": "mdll-010",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Merkmale der Kurzgeschichte zu.",
@@ -917,6 +967,7 @@
     {
      "id": "mdll-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Symbol in einem literarischen Text?",
@@ -932,6 +983,7 @@
     {
      "id": "mdll-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie kannst du Gefühle einer Figur belegen, wenn sie nicht direkt genannt werden?",
@@ -947,6 +999,7 @@
     {
      "id": "mdll-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein offenes Ende?",
@@ -962,6 +1015,7 @@
     {
      "id": "mdll-014",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Erzählt wird die Geschichte *auktorial*.",
@@ -971,6 +1025,7 @@
     {
      "id": "mdll-015",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat der Satz „Der Akku war seit gestern leer.“ (Z. 6)?",
@@ -987,6 +1042,7 @@
     {
      "id": "mdll-016",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe einen kurzen inneren Monolog (5–7 Sätze) des Erzählers, nachdem Mia „Coole Jacke“ gesagt hat.",
@@ -1003,6 +1059,7 @@
     {
      "id": "mdll-017",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verhalten sich die anderen Jugendlichen an der Haltestelle?",
@@ -1019,6 +1076,7 @@
     {
      "id": "mdll-018",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum ist dem Erzähler die Jacke zu groß?",
@@ -1035,6 +1093,7 @@
     {
      "id": "mdll-019",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist der Erzähler unsicher, wie Mias Satz gemeint ist?",
@@ -1051,6 +1110,7 @@
     {
      "id": "mdll-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Autor und Erzähler?",
@@ -1077,6 +1137,7 @@
     {
      "id": "mddg-001",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Freizeitbeschäftigung wurde am häufigsten genannt?",
@@ -1093,6 +1154,7 @@
     {
      "id": "mddg-002",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Um wie viele Prozentpunkte liegt Sport vor Videospielen?",
@@ -1109,6 +1171,7 @@
     {
      "id": "mddg-003",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele der 500 Befragten treiben mindestens einmal pro Woche Sport?",
@@ -1125,6 +1188,7 @@
     {
      "id": "mddg-004",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ergeben die Prozentwerte zusammen mehr als 100 %?",
@@ -1141,6 +1205,7 @@
     {
      "id": "mddg-005",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie hat sich der Anteil „Bücher lesen“ im Vergleich zu vor acht Jahren verändert?",
@@ -1157,6 +1222,7 @@
     {
      "id": "mddg-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Aussage lässt sich aus der Umfrage NICHT ableiten?",
@@ -1173,6 +1239,7 @@
     {
      "id": "mddg-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Aussage ist richtig?",
@@ -1189,6 +1256,7 @@
     {
      "id": "mddg-008",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Diagrammarten ihrer typischen Verwendung zu.",
@@ -1215,6 +1283,7 @@
     {
      "id": "mddg-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Prozent und Prozentpunkten?",
@@ -1230,6 +1299,7 @@
     {
      "id": "mddg-010",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Schritte beim Auswerten eines Diagramms.",
@@ -1244,6 +1314,7 @@
     {
      "id": "mddg-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was solltest du bei einer Umfrage immer prüfen?",
@@ -1259,6 +1330,7 @@
     {
      "id": "mddg-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie formulierst du einen Vergleich zweier Werte sachlich?",
@@ -1274,6 +1346,7 @@
     {
      "id": "mddg-013",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Anteil „Bücher lesen“ ist um 8 *Prozent* gesunken.",
@@ -1283,6 +1356,7 @@
     {
      "id": "mddg-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Formulierung beschreibt eine steigende Linie in einem Liniendiagramm?",
@@ -1298,6 +1372,7 @@
     {
      "id": "mddg-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum können Diagramme täuschen?",
@@ -1313,6 +1388,7 @@
     {
      "id": "mddg-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viel sind 50 %?",
@@ -1328,6 +1404,7 @@
     {
      "id": "mddg-017",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viele Jugendliche wurden befragt?",
@@ -1344,6 +1421,7 @@
     {
      "id": "mddg-018",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Etwa wie viel Prozent weniger Jugendliche lesen heute Bücher als vor acht Jahren?",
@@ -1360,6 +1438,7 @@
     {
      "id": "mddg-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Werte die Umfrage in 4–6 Sätzen aus (Thema, wichtigste Werte, Auffälligkeit).",
@@ -1377,6 +1456,7 @@
     {
      "id": "mddg-020",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele Befragte gaben „Bücher lesen“ an?",
@@ -1404,6 +1484,7 @@
     {
      "id": "mdia-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform schreibt man eine Inhaltsangabe?",
@@ -1419,6 +1500,7 @@
     {
      "id": "mdia-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gehört in die Einleitung einer Inhaltsangabe?",
@@ -1434,6 +1516,7 @@
     {
      "id": "mdia-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gibt man wörtliche Rede in der Inhaltsangabe wieder?",
@@ -1449,6 +1532,7 @@
     {
      "id": "mdia-004",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In eine Inhaltsangabe gehört die eigene Meinung zum Text.",
@@ -1464,6 +1548,7 @@
     {
      "id": "mdia-005",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Erzähler *stand* allein an der Bushaltestelle.",
@@ -1473,6 +1558,7 @@
     {
      "id": "mdia-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gibst du „Coole Jacke“, sagte sie. in der Inhaltsangabe wieder?",
@@ -1488,6 +1574,7 @@
     {
      "id": "mdia-007",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Teile einer Inhaltsangabe.",
@@ -1501,6 +1588,7 @@
     {
      "id": "mdia-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz passt in eine Inhaltsangabe?",
@@ -1516,6 +1604,7 @@
     {
      "id": "mdia-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viel Text gehört in eine Inhaltsangabe?",
@@ -1531,6 +1620,7 @@
     {
      "id": "mdia-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie formulierst du ein Thema, das über die Handlung hinausgeht?",
@@ -1546,6 +1636,7 @@
     {
      "id": "mdia-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Umformungen für die Inhaltsangabe zu.",
@@ -1568,6 +1659,7 @@
     {
      "id": "mdia-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Satzanfänge helfen, Handlungsschritte zu verbinden?",
@@ -1583,6 +1675,7 @@
     {
      "id": "mdia-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „sachlich“ in der Inhaltsangabe?",
@@ -1598,6 +1691,7 @@
     {
      "id": "mdia-014",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Der Bruder hat gesagt, die Jacke *hält* warm.",
@@ -1607,6 +1701,7 @@
     {
      "id": "mdia-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie formulierst du, was vor der Handlung passiert ist?",
@@ -1622,6 +1717,7 @@
     {
      "id": "mdia-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zitate mit Zeilenangaben gehören in jede Inhaltsangabe.",
@@ -1637,6 +1733,7 @@
     {
      "id": "mdia-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie beginnt ein guter Einleitungssatz?",
@@ -1652,6 +1749,7 @@
     {
      "id": "mdia-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Information ist für die Inhaltsangabe von „Die Jacke“ am unwichtigsten?",
@@ -1667,6 +1765,7 @@
     {
      "id": "mdia-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe eine Inhaltsangabe (5–7 Sätze) zur Kurzgeschichte „Die Jacke“.",
@@ -1684,6 +1783,7 @@
     {
      "id": "mdia-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Angabe gehört NICHT in die Einleitung einer Inhaltsangabe?",
@@ -1711,6 +1811,7 @@
     {
      "id": "mdta-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne den Aufbau einer Textanalyse.",
@@ -1725,6 +1826,7 @@
     {
      "id": "mdta-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Deutungshypothese?",
@@ -1740,6 +1842,7 @@
     {
      "id": "mdta-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie ist ein guter Analyse-Satz aufgebaut?",
@@ -1755,6 +1858,7 @@
     {
      "id": "mdta-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Frage hilft bei der Figurencharakterisierung?",
@@ -1770,6 +1874,7 @@
     {
      "id": "mdta-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Deutung passt zur Jacke in „Die Jacke“?",
@@ -1785,6 +1890,7 @@
     {
      "id": "mdta-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt man bei der Erzählweise?",
@@ -1800,6 +1906,7 @@
     {
      "id": "mdta-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung haben viele kurze Sätze?",
@@ -1815,6 +1922,7 @@
     {
      "id": "mdta-008",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In der Analyse schreibt man: Der *Autor* zieht die Schultern hoch.",
@@ -1824,6 +1932,7 @@
     {
      "id": "mdta-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was gehört in den Schluss einer Textanalyse?",
@@ -1839,6 +1948,7 @@
     {
      "id": "mdta-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verbindest du Absätze in der Analyse?",
@@ -1854,6 +1964,7 @@
     {
      "id": "mdta-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei der Analyse sprachlicher Mittel wichtig?",
@@ -1869,6 +1980,7 @@
     {
      "id": "mdta-012",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Textanalyse besteht vor allem aus einer langen Nacherzählung.",
@@ -1884,6 +1996,7 @@
     {
      "id": "mdta-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In welcher Zeitform schreibt man eine Textanalyse?",
@@ -1899,6 +2012,7 @@
     {
      "id": "mdta-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Stelle in „Die Jacke“ zeigt am deutlichsten die Veränderung des Erzählers?",
@@ -1914,6 +2028,7 @@
     {
      "id": "mdta-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie zitierst du richtig?",
@@ -1929,6 +2044,7 @@
     {
      "id": "mdta-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Innensicht“?",
@@ -1944,6 +2060,7 @@
     {
      "id": "mdta-017",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Die Rückblende in Z. 7 f. steht im *Präteritum*.",
@@ -1953,6 +2070,7 @@
     {
      "id": "mdta-018",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Analysiere in 5–7 Sätzen, wie in „Die Jacke“ die Einsamkeit des Erzählers dargestellt wird. Nutze mindestens zwei Belege.",
@@ -1970,6 +2088,7 @@
     {
      "id": "mdta-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Frage stellst du bei der Untersuchung des Aufbaus einer Kurzgeschichte?",
@@ -1985,6 +2104,7 @@
     {
      "id": "mdta-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie kannst du deine Analyse mit einer eigenen Einschätzung abschließen?",
@@ -2012,6 +2132,7 @@
     {
      "id": "mdin-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Arbeitsschritte für einen informierenden Text aus Materialien.",
@@ -2026,6 +2147,7 @@
     {
      "id": "mdin-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist das Ziel eines informierenden Textes?",
@@ -2041,6 +2163,7 @@
     {
      "id": "mdin-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Überschrift passt zu einem informierenden Artikel über Mikroplastik?",
@@ -2056,6 +2179,7 @@
     {
      "id": "mdin-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit Informationen aus Materialien um?",
@@ -2071,6 +2195,7 @@
     {
      "id": "mdin-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet Adressatenbezug?",
@@ -2086,6 +2211,7 @@
     {
      "id": "mdin-006",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Information gehört in einen informierenden Text für jüngere Schüler zuerst?",
@@ -2102,6 +2228,7 @@
     {
      "id": "mdin-007",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Gliederung passt zu einem Artikel über den Text?",
@@ -2118,6 +2245,7 @@
     {
      "id": "mdin-008",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In einen informierenden Text gehört vor allem die eigene Meinung.",
@@ -2133,6 +2261,7 @@
     {
      "id": "mdin-009",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im informierenden Text schreibt man Zahlen aus den Materialien *ohne* Quellenangabe.",
@@ -2142,6 +2271,7 @@
     {
      "id": "mdin-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz ist sachlich und passt in einen informierenden Text?",
@@ -2157,6 +2287,7 @@
     {
      "id": "mdin-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie baust du ein Diagramm in deinen Text ein?",
@@ -2172,6 +2303,7 @@
     {
      "id": "mdin-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört in den Schluss eines informierenden Textes?",
@@ -2187,6 +2319,7 @@
     {
      "id": "mdin-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Satzverknüpfungen helfen in Sachtexten?",
@@ -2202,6 +2335,7 @@
     {
      "id": "mdin-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Zeitform passt meist zu einem informierenden Text?",
@@ -2217,6 +2351,7 @@
     {
      "id": "mdin-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Material enthält eine Information, die nicht zur Aufgabe passt. Was tust du?",
@@ -2232,6 +2367,7 @@
     {
      "id": "mdin-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie erklärst du ein Fachwort für jüngere Leser?",
@@ -2247,6 +2383,7 @@
     {
      "id": "mdin-017",
      "typ": "lesetext",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Tipp aus dem Text eignet sich als Schluss eines Artikels für Schüler?",
@@ -2263,6 +2400,7 @@
     {
      "id": "mdin-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen einem Bericht und einem informierenden Artikel?",
@@ -2278,6 +2416,7 @@
     {
      "id": "mdin-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe für die Schülerzeitung einen informierenden Absatz (5–7 Sätze) über Mikroplastik. Nutze den Text „Mikroplastik – klein, aber überall“.",
@@ -2295,6 +2434,7 @@
     {
      "id": "mdin-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Einstieg weckt bei einem informierenden Artikel Interesse?",
@@ -2321,6 +2461,7 @@
     {
      "id": "mder-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Erörterung?",
@@ -2336,6 +2477,7 @@
     {
      "id": "mder-002",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Formen der Erörterung zu.",
@@ -2358,6 +2500,7 @@
     {
      "id": "mder-003",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne den Aufbau eines vollständigen Arguments.",
@@ -2372,6 +2515,7 @@
     {
      "id": "mder-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In welcher Reihenfolge ordnet man die Argumente der eigenen Position?",
@@ -2387,6 +2531,7 @@
     {
      "id": "mder-005",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Überleitungen ihrer Funktion zu.",
@@ -2413,6 +2558,7 @@
     {
      "id": "mder-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Einleitung passt zur Frage „Sollen Handys in der Schule verboten werden?“",
@@ -2428,6 +2574,7 @@
     {
      "id": "mder-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Gegenargument?",
@@ -2443,6 +2590,7 @@
     {
      "id": "mder-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie entkräftest du ein Gegenargument?",
@@ -2458,6 +2606,7 @@
     {
      "id": "mder-009",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im Schluss einer Erörterung bringt man ein neues starkes Argument.",
@@ -2473,6 +2622,7 @@
     {
      "id": "mder-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was macht ein Beispiel überzeugend?",
@@ -2488,6 +2638,7 @@
     {
      "id": "mder-011",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das stärkste Argument steht in der linearen Erörterung am *Anfang*.",
@@ -2497,6 +2648,7 @@
     {
      "id": "mder-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Sprache passt zur Erörterung?",
@@ -2512,6 +2664,7 @@
     {
      "id": "mder-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welches Argument ist am stärksten?",
@@ -2527,6 +2680,7 @@
     {
      "id": "mder-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Scheinargument?",
@@ -2542,6 +2696,7 @@
     {
      "id": "mder-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wozu dient eine Stoffsammlung vor dem Schreiben?",
@@ -2557,6 +2712,7 @@
     {
      "id": "mder-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie formulierst du ein abwägendes Fazit?",
@@ -2572,6 +2728,7 @@
     {
      "id": "mder-017",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ordne die Argumenttypen zu.",
@@ -2598,6 +2755,7 @@
     {
      "id": "mder-018",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe einen Argumentabschnitt (4–6 Sätze) zur Frage „Sollen Hausaufgaben abgeschafft werden?“ mit Behauptung, Begründung, Beispiel und Schlussfolgerung.",
@@ -2615,6 +2773,7 @@
     {
      "id": "mder-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Streitfrage?",
@@ -2630,6 +2789,7 @@
     {
      "id": "mder-020",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In der dialektischen Erörterung nennt man *nur* Argumente für die eigene Seite.",
@@ -2650,6 +2810,7 @@
     {
      "id": "mdsn-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Stellungnahme?",
@@ -2665,6 +2826,7 @@
     {
      "id": "mdsn-002",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne den Aufbau einer Stellungnahme.",
@@ -2679,6 +2841,7 @@
     {
      "id": "mdsn-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie beginnt ein Leserbrief an eine Zeitung?",
@@ -2694,6 +2857,7 @@
     {
      "id": "mdsn-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie endet ein formeller Brief?",
@@ -2709,6 +2873,7 @@
     {
      "id": "mdsn-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Formulierung leitet die eigene Meinung ein?",
@@ -2724,6 +2889,7 @@
     {
      "id": "mdsn-006",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "In einem Leserbrief darf man die Verfasser des Artikels beleidigen, wenn man anderer Meinung ist.",
@@ -2739,6 +2905,7 @@
     {
      "id": "mdsn-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Appell am Ende einer Stellungnahme?",
@@ -2754,6 +2921,7 @@
     {
      "id": "mdsn-008",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Mit freundlichen *Gruß*, Lea Krause",
@@ -2763,6 +2931,7 @@
     {
      "id": "mdsn-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du in einem Leserbrief auf den Artikel ein?",
@@ -2778,6 +2947,7 @@
     {
      "id": "mdsn-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Anrede passt in einen Brief an die Schulleiterin Frau Yilmaz?",
@@ -2793,6 +2963,7 @@
     {
      "id": "mdsn-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie schreibt man nach der Anrede „Sehr geehrte Frau Yilmaz,“ weiter?",
@@ -2808,6 +2979,7 @@
     {
      "id": "mdsn-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was macht eine Stellungnahme besonders überzeugend?",
@@ -2823,6 +2995,7 @@
     {
      "id": "mdsn-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Höflichkeitsform verwendet man im formellen Brief?",
@@ -2838,6 +3011,7 @@
     {
      "id": "mdsn-014",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ich danke *ihnen* für Ihre Antwort.",
@@ -2847,6 +3021,7 @@
     {
      "id": "mdsn-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lang ist eine Stellungnahme in der Prüfung meist?",
@@ -2862,6 +3037,7 @@
     {
      "id": "mdsn-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wörter zeigen eine Begründung?",
@@ -2877,6 +3053,7 @@
     {
      "id": "mdsn-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz zeigt eine abwägende Stellungnahme?",
@@ -2892,6 +3069,7 @@
     {
      "id": "mdsn-018",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Teile eines Leserbriefs.",
@@ -2918,6 +3096,7 @@
     {
      "id": "mdsn-019",
      "typ": "schreiben_selbstcheck",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Schreibe eine kurze Stellungnahme (5–7 Sätze) zur Frage: „Sollte der Unterricht an deiner Schule erst um 9 Uhr beginnen?“",
@@ -2935,6 +3114,7 @@
     {
      "id": "mdsn-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wo stehen Ort und Datum in einem formellen Brief?",
@@ -2961,6 +3141,7 @@
     {
      "id": "mdsm-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Sein Herz war aus Stein.“",
@@ -2979,6 +3160,7 @@
     {
      "id": "mdsm-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Sie rannte schnell wie ein Wiesel.“",
@@ -2997,6 +3179,7 @@
     {
      "id": "mdsm-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Die Sonne lacht vom Himmel.“",
@@ -3015,6 +3198,7 @@
     {
      "id": "mdsm-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Wind und Wetter“",
@@ -3033,6 +3217,7 @@
     {
      "id": "mdsm-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Wir lachen. Wir weinen. Wir leben.“",
@@ -3051,6 +3236,7 @@
     {
      "id": "mdsm-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Ich warte schon eine Ewigkeit!“",
@@ -3069,6 +3255,7 @@
     {
      "id": "mdsm-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Wer will schon verlieren?“",
@@ -3087,6 +3274,7 @@
     {
      "id": "mdsm-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Na, das hast du ja toll gemacht! (nach einem Fehler)“",
@@ -3105,6 +3293,7 @@
     {
      "id": "mdsm-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Zisch! Peng! Bumm!“",
@@ -3123,6 +3312,7 @@
     {
      "id": "mdsm-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Er kaufte Brot, Milch, Käse, Eier und Butter.“",
@@ -3141,6 +3331,7 @@
     {
      "id": "mdsm-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Arm und reich, jung und alt“",
@@ -3159,6 +3350,7 @@
     {
      "id": "mdsm-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel liegt vor? „Und dann? Stille.“",
@@ -3177,6 +3369,7 @@
     {
      "id": "mdsm-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung hat eine Anapher in einer Rede?",
@@ -3192,6 +3385,7 @@
     {
      "id": "mdsm-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bewirkt eine Personifikation in der Naturbeschreibung?",
@@ -3207,6 +3401,7 @@
     {
      "id": "mdsm-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz beschreibt ein sprachliches Mittel richtig?",
@@ -3222,6 +3417,7 @@
     {
      "id": "mdsm-016",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Das Mittel in „Sein Herz war aus Stein“ heißt *Vergleich*.",
@@ -3231,6 +3427,7 @@
     {
      "id": "mdsm-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Neologismus?",
@@ -3246,6 +3443,7 @@
     {
      "id": "mdsm-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Mittel findest du oft in Werbung?",
@@ -3261,6 +3459,7 @@
     {
      "id": "mdsm-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Woran erkennst du einen Vergleich?",
@@ -3276,6 +3475,7 @@
     {
      "id": "mdsm-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welches sprachliche Mittel zeigt der Satz „Die Häuser starrten mich mit leeren Fenstern an.“?",

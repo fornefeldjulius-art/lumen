@@ -1,28 +1,388 @@
 {
  "topic": "de-komma",
  "tasks": [
-  {"id": "dk01", "lv": 1, "type": "gap", "q": "Ich komme mit___ wenn du mich abholst.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "„wenn“ leitet einen Nebensatz ein. Haupt- und Nebensatz trennt immer ein Komma."},
-  {"id": "dk02", "lv": 1, "type": "gap", "q": "Wir kaufen Äpfel___ Birnen und Bananen.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Aufzählung: Gleichrangige Wörter trennt man mit Komma."},
-  {"id": "dk03", "lv": 1, "type": "gap", "q": "Wir kaufen Äpfel, Birnen___ und Bananen.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 1, "explain": "Vor „und“ steht in einer Aufzählung kein Komma. „und“ verbindet die Glieder schon."},
-  {"id": "dk04", "lv": 1, "type": "gap", "q": "Der Mann___ der dort steht, ist mein Trainer.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Ein Relativsatz wird vorne und hinten mit Komma abgetrennt."},
-  {"id": "dk05", "lv": 1, "type": "gap", "q": "Weil es regnet___ bleiben wir zu Hause.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Der Nebensatz mit „weil“ endet vor „bleiben“. Dort steht das Komma."},
-  {"id": "dk06", "lv": 1, "type": "gap", "q": "Ich glaube___ dass du recht hast.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Vor „dass“ steht immer ein Komma, weil ein Nebensatz beginnt."},
-  {"id": "dk07", "lv": 2, "type": "gap", "q": "Lisa, meine beste Freundin___ wohnt in Köln.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "„meine beste Freundin“ ist ein Einschub (Apposition). Er wird vorne und hinten mit Komma abgetrennt."},
-  {"id": "dk08", "lv": 1, "type": "gap", "q": "Ich gehe heute ins Kino___ aber morgen nicht.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Vor entgegenstellenden Wörtern wie „aber“, „sondern“, „doch“ steht ein Komma."},
-  {"id": "dk09", "lv": 1, "type": "gap", "q": "Morgen früh fahren wir___ nach Berlin.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 1, "explain": "Ein einfacher Hauptsatz ohne Nebensatz, Einschub oder Aufzählung braucht kein Komma."},
-  {"id": "dk10", "lv": 2, "type": "mc", "q": "Welcher Satz ist richtig?", "options": ["Ich weiß nicht, ob er kommt.", "Ich weiß nicht ob, er kommt.", "Ich weiß, nicht ob er kommt.", "Ich, weiß nicht ob er kommt."], "answer": 0, "explain": "Das Komma steht direkt vor dem Einleitewort des Nebensatzes, hier vor „ob“."},
-  {"id": "dk11", "lv": 2, "type": "mc", "q": "Welcher Satz ist richtig?", "options": ["Nachdem wir gegessen hatten, gingen wir spazieren.", "Nachdem wir gegessen, hatten gingen wir spazieren.", "Nachdem, wir gegessen hatten gingen wir spazieren.", "Nachdem wir gegessen hatten gingen, wir spazieren."], "answer": 0, "explain": "Der Nebensatz endet mit dem gebeugten Verb „hatten“. Danach kommt das Komma."},
-  {"id": "dk12", "lv": 1, "type": "tf", "q": "In einer Aufzählung steht vor „und“ kein Komma.", "answer": true, "reasons": ["„und“ verbindet die letzten Glieder bereits.", "Vor „und“ darf nie ein Komma stehen.", "Kommas gibt es nur bei Nebensätzen."], "reason": 0, "explain": "Achtung: Endet vor „und“ ein Nebensatz oder Einschub, steht dort trotzdem ein Komma."},
-  {"id": "dk13", "lv": 2, "type": "gap", "q": "Sie lernt viel___ um die Prüfung zu bestehen.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Infinitivgruppen mit „um … zu“, „ohne … zu“, „statt … zu“ werden immer mit Komma abgetrennt."},
-  {"id": "dk14", "lv": 2, "type": "gap", "q": "Ohne zu fragen___ nahm er das Rad.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Infinitivgruppe mit „ohne … zu“: Komma ist Pflicht."},
-  {"id": "dk15", "lv": 1, "type": "gap", "q": "Ja___ das mache ich.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Bekräftigungen wie „ja“, „nein“, „doch“ am Satzanfang werden mit Komma abgetrennt."},
-  {"id": "dk16", "lv": 1, "type": "gap", "q": "Kommst du heute___ Tim?", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Eine Anrede wird mit Komma abgetrennt."},
-  {"id": "dk17", "lv": 2, "type": "gap", "q": "Je mehr du übst___ desto besser wirst du.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Bei „je … desto“ steht vor „desto“ ein Komma."},
-  {"id": "dk18", "lv": 3, "type": "mc", "q": "In welchem Satz fehlt ein Komma?", "options": ["Das Buch, das ich lese ist spannend.", "Ich hoffe, du kommst bald.", "Als es dunkel wurde, gingen wir heim.", "Sie rief: „Warte!“"], "answer": 0, "explain": "Der Relativsatz muss auch hinten abgetrennt werden: „Das Buch, das ich lese, ist spannend.“"},
-  {"id": "dk19", "lv": 2, "type": "gap", "q": "Das ist der Ort___ an dem wir uns kennengelernt haben.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Relativsatz mit Präposition („an dem“): Das Komma steht vor der Präposition."},
-  {"id": "dk20", "lv": 2, "type": "gap", "q": "Statt zu lernen___ spielte er am Handy.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Infinitivgruppe mit „statt … zu“: Komma ist Pflicht."},
-  {"id": "dk21", "lv": 1, "type": "gap", "q": "Sie fragt___ wann der Bus kommt.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 0, "explain": "Fragewörter wie „wann“, „wo“, „warum“ können einen Nebensatz einleiten. Davor steht ein Komma."},
-  {"id": "dk22", "lv": 3, "type": "gap", "q": "Weil er krank war___ und Fieber hatte, blieb er zu Hause.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 1, "explain": "Zwei Nebensätze, die mit „und“ verbunden sind, bekommen dazwischen kein Komma. Erst am Ende des ganzen Nebensatzes steht eins."},
-  {"id": "dk23", "lv": 2, "type": "gap", "q": "Ich habe gestern im Park___ einen alten Freund getroffen.", "options": ["Komma", "kein Komma"], "fills": [",", ""], "answer": 1, "explain": "Ortsangaben im Hauptsatz werden nicht abgetrennt."}
+  {
+   "id": "dk01",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ich komme mit___ wenn du mich abholst.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "„wenn“ leitet einen Nebensatz ein. Haupt- und Nebensatz trennt immer ein Komma."
+  },
+  {
+   "id": "dk02",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Wir kaufen Äpfel___ Birnen und Bananen.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Aufzählung: Gleichrangige Wörter trennt man mit Komma."
+  },
+  {
+   "id": "dk03",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Wir kaufen Äpfel, Birnen___ und Bananen.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 1,
+   "explain": "Vor „und“ steht in einer Aufzählung kein Komma. „und“ verbindet die Glieder schon."
+  },
+  {
+   "id": "dk04",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Der Mann___ der dort steht, ist mein Trainer.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Ein Relativsatz wird vorne und hinten mit Komma abgetrennt."
+  },
+  {
+   "id": "dk05",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Weil es regnet___ bleiben wir zu Hause.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Der Nebensatz mit „weil“ endet vor „bleiben“. Dort steht das Komma."
+  },
+  {
+   "id": "dk06",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ich glaube___ dass du recht hast.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Vor „dass“ steht immer ein Komma, weil ein Nebensatz beginnt."
+  },
+  {
+   "id": "dk07",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Lisa, meine beste Freundin___ wohnt in Köln.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "„meine beste Freundin“ ist ein Einschub (Apposition). Er wird vorne und hinten mit Komma abgetrennt."
+  },
+  {
+   "id": "dk08",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ich gehe heute ins Kino___ aber morgen nicht.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Vor entgegenstellenden Wörtern wie „aber“, „sondern“, „doch“ steht ein Komma."
+  },
+  {
+   "id": "dk09",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Morgen früh fahren wir___ nach Berlin.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 1,
+   "explain": "Ein einfacher Hauptsatz ohne Nebensatz, Einschub oder Aufzählung braucht kein Komma."
+  },
+  {
+   "id": "dk10",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Satz ist richtig?",
+   "options": [
+    "Ich weiß nicht, ob er kommt.",
+    "Ich weiß nicht ob, er kommt.",
+    "Ich weiß, nicht ob er kommt.",
+    "Ich, weiß nicht ob er kommt."
+   ],
+   "answer": 0,
+   "explain": "Das Komma steht direkt vor dem Einleitewort des Nebensatzes, hier vor „ob“."
+  },
+  {
+   "id": "dk11",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Satz ist richtig?",
+   "options": [
+    "Nachdem wir gegessen hatten, gingen wir spazieren.",
+    "Nachdem wir gegessen, hatten gingen wir spazieren.",
+    "Nachdem, wir gegessen hatten gingen wir spazieren.",
+    "Nachdem wir gegessen hatten gingen, wir spazieren."
+   ],
+   "answer": 0,
+   "explain": "Der Nebensatz endet mit dem gebeugten Verb „hatten“. Danach kommt das Komma."
+  },
+  {
+   "id": "dk12",
+   "lv": 1,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "In einer Aufzählung steht vor „und“ kein Komma.",
+   "answer": true,
+   "reasons": [
+    "„und“ verbindet die letzten Glieder bereits.",
+    "Vor „und“ darf nie ein Komma stehen.",
+    "Kommas gibt es nur bei Nebensätzen."
+   ],
+   "reason": 0,
+   "explain": "Achtung: Endet vor „und“ ein Nebensatz oder Einschub, steht dort trotzdem ein Komma."
+  },
+  {
+   "id": "dk13",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Sie lernt viel___ um die Prüfung zu bestehen.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Infinitivgruppen mit „um … zu“, „ohne … zu“, „statt … zu“ werden immer mit Komma abgetrennt."
+  },
+  {
+   "id": "dk14",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ohne zu fragen___ nahm er das Rad.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Infinitivgruppe mit „ohne … zu“: Komma ist Pflicht."
+  },
+  {
+   "id": "dk15",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ja___ das mache ich.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Bekräftigungen wie „ja“, „nein“, „doch“ am Satzanfang werden mit Komma abgetrennt."
+  },
+  {
+   "id": "dk16",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Kommst du heute___ Tim?",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Eine Anrede wird mit Komma abgetrennt."
+  },
+  {
+   "id": "dk17",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Je mehr du übst___ desto besser wirst du.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Bei „je … desto“ steht vor „desto“ ein Komma."
+  },
+  {
+   "id": "dk18",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "In welchem Satz fehlt ein Komma?",
+   "options": [
+    "Das Buch, das ich lese ist spannend.",
+    "Ich hoffe, du kommst bald.",
+    "Als es dunkel wurde, gingen wir heim.",
+    "Sie rief: „Warte!“"
+   ],
+   "answer": 0,
+   "explain": "Der Relativsatz muss auch hinten abgetrennt werden: „Das Buch, das ich lese, ist spannend.“"
+  },
+  {
+   "id": "dk19",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Das ist der Ort___ an dem wir uns kennengelernt haben.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Relativsatz mit Präposition („an dem“): Das Komma steht vor der Präposition."
+  },
+  {
+   "id": "dk20",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Statt zu lernen___ spielte er am Handy.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Infinitivgruppe mit „statt … zu“: Komma ist Pflicht."
+  },
+  {
+   "id": "dk21",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Sie fragt___ wann der Bus kommt.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 0,
+   "explain": "Fragewörter wie „wann“, „wo“, „warum“ können einen Nebensatz einleiten. Davor steht ein Komma."
+  },
+  {
+   "id": "dk22",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Weil er krank war___ und Fieber hatte, blieb er zu Hause.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 1,
+   "explain": "Zwei Nebensätze, die mit „und“ verbunden sind, bekommen dazwischen kein Komma. Erst am Ende des ganzen Nebensatzes steht eins."
+  },
+  {
+   "id": "dk23",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Ich habe gestern im Park___ einen alten Freund getroffen.",
+   "options": [
+    "Komma",
+    "kein Komma"
+   ],
+   "fills": [
+    ",",
+    ""
+   ],
+   "answer": 1,
+   "explain": "Ortsangaben im Hauptsatz werden nicht abgetrennt."
+  }
  ]
 }

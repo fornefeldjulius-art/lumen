@@ -1,26 +1,313 @@
 {
  "topic": "aw-erdkunde",
  "tasks": [
-  {"id": "ae01", "lv": 1, "type": "mc", "q": "Welcher Fluss ist auf deutschem Gebiet der längste?", "options": ["Rhein", "Donau", "Elbe", "Weser"], "answer": 0, "explain": "Der Rhein fließt rund 865 km durch Deutschland. Die Donau ist insgesamt länger, in Deutschland aber kürzer."},
-  {"id": "ae02", "lv": 1, "type": "mc", "q": "Welcher ist der höchste Berg Deutschlands?", "options": ["Zugspitze", "Watzmann", "Brocken", "Feldberg"], "answer": 0, "explain": "Die Zugspitze in Bayern ist knapp 2.962 m hoch."},
-  {"id": "ae03", "lv": 1, "type": "mc", "q": "Welche Stadt ist die Hauptstadt von Nordrhein-Westfalen?", "options": ["Düsseldorf", "Köln", "Dortmund", "Bonn"], "answer": 0, "explain": "Köln ist die größte Stadt in NRW, Hauptstadt ist aber Düsseldorf."},
-  {"id": "ae04", "lv": 1, "type": "number", "q": "Wie viele Bundesländer hat Deutschland?", "answer": 16, "explain": "Darunter drei Stadtstaaten: Berlin, Hamburg und Bremen."},
-  {"id": "ae05", "lv": 1, "type": "mc", "q": "Welcher Ozean ist der größte?", "options": ["Pazifik", "Atlantik", "Indischer Ozean", "Arktischer Ozean"], "answer": 0, "explain": "Der Pazifik bedeckt etwa ein Drittel der Erdoberfläche."},
-  {"id": "ae06", "lv": 1, "type": "mc", "q": "Welcher Kontinent ist der größte?", "options": ["Asien", "Afrika", "Nordamerika", "Europa"], "answer": 0, "explain": "Asien ist sowohl flächen- als auch bevölkerungsmäßig der größte Kontinent."},
-  {"id": "ae07", "lv": 2, "type": "mc", "q": "Welches Land hat die meisten Einwohner?", "options": ["Indien", "China", "USA", "Indonesien"], "answer": 0, "explain": "Indien hat China 2023 überholt. Beide haben über 1,4 Milliarden Menschen."},
-  {"id": "ae08", "lv": 2, "type": "mc", "q": "Was ist die Hauptstadt von Australien?", "options": ["Canberra", "Sydney", "Melbourne", "Perth"], "answer": 0, "explain": "Canberra wurde als Kompromiss zwischen Sydney und Melbourne gebaut."},
-  {"id": "ae09", "lv": 1, "type": "mc", "q": "Was ist der Äquator?", "options": ["eine gedachte Linie um die Mitte der Erde", "der Nullmeridian durch London", "die Grenze zwischen Europa und Asien", "eine Klimazone am Nordpol"], "answer": 0, "explain": "Er teilt die Erde in Nord- und Südhalbkugel."},
-  {"id": "ae10", "lv": 1, "type": "match", "q": "Ordne die Hauptstädte zu.", "pairs": [["Frankreich", "Paris"], ["Spanien", "Madrid"], ["Polen", "Warschau"], ["Italien", "Rom"]], "explain": "Alles Nachbarn oder nahe Nachbarn in der EU."},
-  {"id": "ae11", "lv": 1, "type": "number", "q": "Wie viele Kontinente zählt man in Deutschland meistens?", "answer": 7, "explain": "Europa, Asien, Afrika, Nordamerika, Südamerika, Australien/Ozeanien, Antarktika."},
-  {"id": "ae12", "lv": 2, "type": "mc", "q": "Welche ist die größte heiße Wüste der Erde?", "options": ["Sahara", "Gobi", "Kalahari", "Atacama"], "answer": 0, "explain": "Die Sahara in Nordafrika ist ungefähr so groß wie die USA."},
-  {"id": "ae13", "lv": 1, "type": "mc", "q": "In welchem Bundesland liegt Köln?", "options": ["Nordrhein-Westfalen", "Hessen", "Niedersachsen", "Rheinland-Pfalz"], "answer": 0, "explain": "Köln liegt am Rhein in NRW."},
-  {"id": "ae14", "lv": 1, "type": "mc", "q": "Welche Meere grenzen an Deutschland?", "options": ["Nordsee und Ostsee", "Nordsee und Mittelmeer", "Ostsee und Schwarzes Meer", "Atlantik und Ostsee"], "answer": 0, "explain": "Die Nordsee im Nordwesten, die Ostsee im Nordosten."},
-  {"id": "ae15", "lv": 1, "type": "tf", "q": "Die Erde braucht für eine Drehung um sich selbst etwa 24 Stunden.", "answer": true, "reasons": ["Diese Drehung ergibt Tag und Nacht.", "Die Erde umrundet die Sonne in 24 Stunden.", "Der Mond bestimmt die Länge eines Tages."], "reason": 0, "explain": "Für eine Runde um die Sonne braucht die Erde etwa 365 Tage."},
-  {"id": "ae16", "lv": 2, "type": "mc", "q": "Warum gibt es Jahreszeiten?", "options": ["Die Erdachse ist geneigt.", "Die Erde ist im Sommer näher an der Sonne.", "Die Sonne wird im Sommer heißer.", "Der Mond verdeckt im Winter die Sonne."], "answer": 0, "explain": "Durch die Neigung bekommt mal die Nord-, mal die Südhalbkugel steiler einfallendes Sonnenlicht."},
-  {"id": "ae17", "lv": 2, "type": "order", "q": "Sortiere von Norden nach Süden.", "items": ["Hamburg", "Hannover", "Frankfurt am Main", "München"], "explain": "Hamburg liegt im Norden, München im Süden Deutschlands."},
-  {"id": "ae18", "lv": 3, "type": "mc", "q": "Welcher Fluss fließt durch Wien, Budapest und Belgrad?", "options": ["Donau", "Rhein", "Elbe", "Moldau"], "answer": 0, "explain": "Die Donau entspringt im Schwarzwald und mündet ins Schwarze Meer."},
-  {"id": "ae19", "lv": 3, "type": "mc", "q": "Wie heißt die Linie im Pazifik, an der das Datum wechselt?", "options": ["Datumsgrenze", "Äquator", "Nullmeridian", "Wendekreis"], "answer": 0, "explain": "Wer sie nach Westen überquert, springt einen Tag weiter."},
-  {"id": "ae20", "lv": 3, "type": "number", "q": "Die Erde dreht sich in 24 Stunden um 360°. Wie viel Grad sind das pro Stunde?", "answer": 15, "unit": "°", "explain": "360° : 24 = 15°. Darum sind Zeitzonen grob 15 Längengrade breit."},
-  {"id": "ae21", "lv": 2, "type": "mc", "q": "Welches Gebirge trennt Europa grob von Asien?", "options": ["Ural", "Alpen", "Pyrenäen", "Karpaten"], "answer": 0, "explain": "Der Ural in Russland gilt als Teil der Grenze zwischen den Kontinenten."}
+  {
+   "id": "ae01",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Fluss ist auf deutschem Gebiet der längste?",
+   "options": [
+    "Rhein",
+    "Donau",
+    "Elbe",
+    "Weser"
+   ],
+   "answer": 0,
+   "explain": "Der Rhein fließt rund 865 km durch Deutschland. Die Donau ist insgesamt länger, in Deutschland aber kürzer."
+  },
+  {
+   "id": "ae02",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher ist der höchste Berg Deutschlands?",
+   "options": [
+    "Zugspitze",
+    "Watzmann",
+    "Brocken",
+    "Feldberg"
+   ],
+   "answer": 0,
+   "explain": "Die Zugspitze in Bayern ist knapp 2.962 m hoch."
+  },
+  {
+   "id": "ae03",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Stadt ist die Hauptstadt von Nordrhein-Westfalen?",
+   "options": [
+    "Düsseldorf",
+    "Köln",
+    "Dortmund",
+    "Bonn"
+   ],
+   "answer": 0,
+   "explain": "Köln ist die größte Stadt in NRW, Hauptstadt ist aber Düsseldorf."
+  },
+  {
+   "id": "ae04",
+   "lv": 1,
+   "type": "number",
+   "modus": "kopf",
+   "q": "Wie viele Bundesländer hat Deutschland?",
+   "answer": 16,
+   "explain": "Darunter drei Stadtstaaten: Berlin, Hamburg und Bremen."
+  },
+  {
+   "id": "ae05",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Ozean ist der größte?",
+   "options": [
+    "Pazifik",
+    "Atlantik",
+    "Indischer Ozean",
+    "Arktischer Ozean"
+   ],
+   "answer": 0,
+   "explain": "Der Pazifik bedeckt etwa ein Drittel der Erdoberfläche."
+  },
+  {
+   "id": "ae06",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Kontinent ist der größte?",
+   "options": [
+    "Asien",
+    "Afrika",
+    "Nordamerika",
+    "Europa"
+   ],
+   "answer": 0,
+   "explain": "Asien ist sowohl flächen- als auch bevölkerungsmäßig der größte Kontinent."
+  },
+  {
+   "id": "ae07",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welches Land hat die meisten Einwohner?",
+   "options": [
+    "Indien",
+    "China",
+    "USA",
+    "Indonesien"
+   ],
+   "answer": 0,
+   "explain": "Indien hat China 2023 überholt. Beide haben über 1,4 Milliarden Menschen."
+  },
+  {
+   "id": "ae08",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist die Hauptstadt von Australien?",
+   "options": [
+    "Canberra",
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ],
+   "answer": 0,
+   "explain": "Canberra wurde als Kompromiss zwischen Sydney und Melbourne gebaut."
+  },
+  {
+   "id": "ae09",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Was ist der Äquator?",
+   "options": [
+    "eine gedachte Linie um die Mitte der Erde",
+    "der Nullmeridian durch London",
+    "die Grenze zwischen Europa und Asien",
+    "eine Klimazone am Nordpol"
+   ],
+   "answer": 0,
+   "explain": "Er teilt die Erde in Nord- und Südhalbkugel."
+  },
+  {
+   "id": "ae10",
+   "lv": 1,
+   "type": "match",
+   "modus": "kopf",
+   "q": "Ordne die Hauptstädte zu.",
+   "pairs": [
+    [
+     "Frankreich",
+     "Paris"
+    ],
+    [
+     "Spanien",
+     "Madrid"
+    ],
+    [
+     "Polen",
+     "Warschau"
+    ],
+    [
+     "Italien",
+     "Rom"
+    ]
+   ],
+   "explain": "Alles Nachbarn oder nahe Nachbarn in der EU."
+  },
+  {
+   "id": "ae11",
+   "lv": 1,
+   "type": "number",
+   "modus": "kopf",
+   "q": "Wie viele Kontinente zählt man in Deutschland meistens?",
+   "answer": 7,
+   "explain": "Europa, Asien, Afrika, Nordamerika, Südamerika, Australien/Ozeanien, Antarktika."
+  },
+  {
+   "id": "ae12",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche ist die größte heiße Wüste der Erde?",
+   "options": [
+    "Sahara",
+    "Gobi",
+    "Kalahari",
+    "Atacama"
+   ],
+   "answer": 0,
+   "explain": "Die Sahara in Nordafrika ist ungefähr so groß wie die USA."
+  },
+  {
+   "id": "ae13",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "In welchem Bundesland liegt Köln?",
+   "options": [
+    "Nordrhein-Westfalen",
+    "Hessen",
+    "Niedersachsen",
+    "Rheinland-Pfalz"
+   ],
+   "answer": 0,
+   "explain": "Köln liegt am Rhein in NRW."
+  },
+  {
+   "id": "ae14",
+   "lv": 1,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welche Meere grenzen an Deutschland?",
+   "options": [
+    "Nordsee und Ostsee",
+    "Nordsee und Mittelmeer",
+    "Ostsee und Schwarzes Meer",
+    "Atlantik und Ostsee"
+   ],
+   "answer": 0,
+   "explain": "Die Nordsee im Nordwesten, die Ostsee im Nordosten."
+  },
+  {
+   "id": "ae15",
+   "lv": 1,
+   "type": "tf",
+   "modus": "kopf",
+   "q": "Die Erde braucht für eine Drehung um sich selbst etwa 24 Stunden.",
+   "answer": true,
+   "reasons": [
+    "Diese Drehung ergibt Tag und Nacht.",
+    "Die Erde umrundet die Sonne in 24 Stunden.",
+    "Der Mond bestimmt die Länge eines Tages."
+   ],
+   "reason": 0,
+   "explain": "Für eine Runde um die Sonne braucht die Erde etwa 365 Tage."
+  },
+  {
+   "id": "ae16",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Warum gibt es Jahreszeiten?",
+   "options": [
+    "Die Erdachse ist geneigt.",
+    "Die Erde ist im Sommer näher an der Sonne.",
+    "Die Sonne wird im Sommer heißer.",
+    "Der Mond verdeckt im Winter die Sonne."
+   ],
+   "answer": 0,
+   "explain": "Durch die Neigung bekommt mal die Nord-, mal die Südhalbkugel steiler einfallendes Sonnenlicht."
+  },
+  {
+   "id": "ae17",
+   "lv": 2,
+   "type": "order",
+   "modus": "kopf",
+   "q": "Sortiere von Norden nach Süden.",
+   "items": [
+    "Hamburg",
+    "Hannover",
+    "Frankfurt am Main",
+    "München"
+   ],
+   "explain": "Hamburg liegt im Norden, München im Süden Deutschlands."
+  },
+  {
+   "id": "ae18",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welcher Fluss fließt durch Wien, Budapest und Belgrad?",
+   "options": [
+    "Donau",
+    "Rhein",
+    "Elbe",
+    "Moldau"
+   ],
+   "answer": 0,
+   "explain": "Die Donau entspringt im Schwarzwald und mündet ins Schwarze Meer."
+  },
+  {
+   "id": "ae19",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Wie heißt die Linie im Pazifik, an der das Datum wechselt?",
+   "options": [
+    "Datumsgrenze",
+    "Äquator",
+    "Nullmeridian",
+    "Wendekreis"
+   ],
+   "answer": 0,
+   "explain": "Wer sie nach Westen überquert, springt einen Tag weiter."
+  },
+  {
+   "id": "ae20",
+   "lv": 3,
+   "type": "number",
+   "modus": "kopf",
+   "q": "Die Erde dreht sich in 24 Stunden um 360°. Wie viel Grad sind das pro Stunde?",
+   "answer": 15,
+   "unit": "°",
+   "explain": "360° : 24 = 15°. Darum sind Zeitzonen grob 15 Längengrade breit."
+  },
+  {
+   "id": "ae21",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Welches Gebirge trennt Europa grob von Asien?",
+   "options": [
+    "Ural",
+    "Alpen",
+    "Pyrenäen",
+    "Karpaten"
+   ],
+   "answer": 0,
+   "explain": "Der Ural in Russland gilt als Teil der Grenze zwischen den Kontinenten."
+  }
  ]
 }

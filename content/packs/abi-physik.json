@@ -27,6 +27,7 @@
     {
      "id": "apme-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 2 m/s². Welche Geschwindigkeit hat es nach 5 s?",
@@ -38,6 +39,7 @@
     {
      "id": "apme-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 2 m/s². Welche Strecke legt es in 5 s zurück?",
@@ -49,6 +51,7 @@
     {
      "id": "apme-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 3 m/s². Welche Geschwindigkeit hat es nach 4 s?",
@@ -60,6 +63,7 @@
     {
      "id": "apme-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 3 m/s². Welche Strecke legt es in 4 s zurück?",
@@ -71,6 +75,7 @@
     {
      "id": "apme-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 1,5 m/s². Welche Geschwindigkeit hat es nach 10 s?",
@@ -82,6 +87,7 @@
     {
      "id": "apme-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Auto beschleunigt aus dem Stand gleichmäßig mit a = 1,5 m/s². Welche Strecke legt es in 10 s zurück?",
@@ -93,6 +99,7 @@
     {
      "id": "apme-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Stein fällt aus 5 m Höhe (ohne Luftwiderstand, g = 9,81 m/s²). Mit welcher Geschwindigkeit trifft er auf (auf eine Nachkommastelle)?",
@@ -107,6 +114,7 @@
     {
      "id": "apme-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Stein fällt aus 20 m Höhe (ohne Luftwiderstand, g = 9,81 m/s²). Mit welcher Geschwindigkeit trifft er auf (auf eine Nachkommastelle)?",
@@ -121,6 +129,7 @@
     {
      "id": "apme-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Stein fällt aus 45 m Höhe (ohne Luftwiderstand, g = 9,81 m/s²). Mit welcher Geschwindigkeit trifft er auf (auf eine Nachkommastelle)?",
@@ -135,6 +144,7 @@
     {
      "id": "apme-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Kraft beschleunigt einen Körper der Masse 1.200 kg mit 2 m/s²?",
@@ -149,6 +159,7 @@
     {
      "id": "apme-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Kraft beschleunigt einen Körper der Masse 80 kg mit 0,5 m/s²?",
@@ -163,6 +174,7 @@
     {
      "id": "apme-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Kraft beschleunigt einen Körper der Masse 0,5 kg mit 10 m/s²?",
@@ -177,6 +189,7 @@
     {
      "id": "apme-013",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche kinetische Energie hat ein Körper mit m = 2 kg und v = 3 m/s?",
@@ -190,6 +203,7 @@
     {
      "id": "apme-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche kinetische Energie hat ein Körper mit m = 1.000 kg und v = 20 m/s?",
@@ -203,6 +217,7 @@
     {
      "id": "apme-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Wagen (2 kg, 3 m/s) stößt vollkommen unelastisch auf einen ruhenden Wagen (1 kg). Wie schnell bewegen sich beide danach?",
@@ -213,6 +228,7 @@
     {
      "id": "apme-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Körper (m = 0,5 kg) bewegt sich mit 4 m/s auf einer Kreisbahn mit r = 2 m. Wie groß ist die Zentripetalkraft?",
@@ -223,6 +239,7 @@
     {
      "id": "apme-017",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Kran hebt 500 kg in 10 s um 12 m. Welche Leistung braucht er mindestens (g = 9,81 m/s², auf ganze Watt)?",
@@ -234,6 +251,7 @@
     {
      "id": "apme-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was besagt das erste Newtonsche Gesetz?",
@@ -249,6 +267,7 @@
     {
      "id": "apme-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was besagt das dritte Newtonsche Gesetz?",
@@ -264,6 +283,7 @@
     {
      "id": "apme-020",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ohne Luftwiderstand fallen ein schwerer und ein leichter Körper gleich schnell.",
@@ -290,6 +310,7 @@
     {
      "id": "apfe-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "An einem Plattenkondensator liegen 200 V, der Plattenabstand ist 4 cm. Wie groß ist die Feldstärke E (in V/m)?",
@@ -304,6 +325,7 @@
     {
      "id": "apfe-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "An einem Plattenkondensator liegen 1.000 V, der Plattenabstand ist 5 cm. Wie groß ist die Feldstärke E (in V/m)?",
@@ -318,6 +340,7 @@
     {
      "id": "apfe-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "An einem Plattenkondensator liegen 50 V, der Plattenabstand ist 1 cm. Wie groß ist die Feldstärke E (in V/m)?",
@@ -332,6 +355,7 @@
     {
      "id": "apfe-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Kondensator trägt bei 100 V die Ladung 2 µC. Wie groß ist seine Kapazität in µF?",
@@ -343,6 +367,7 @@
     {
      "id": "apfe-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Kondensator trägt bei 50 V die Ladung 5 µC. Wie groß ist seine Kapazität in µF?",
@@ -354,6 +379,7 @@
     {
      "id": "apfe-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Abstand zweier Ladungen wird auf das 2-Fache geändert. Auf das Wievielfache ändert sich die Coulombkraft?",
@@ -367,6 +393,7 @@
     {
      "id": "apfe-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Abstand zweier Ladungen wird auf das 3-Fache geändert. Auf das Wievielfache ändert sich die Coulombkraft?",
@@ -380,6 +407,7 @@
     {
      "id": "apfe-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Abstand zweier Ladungen wird auf das 0,5-Fache geändert. Auf das Wievielfache ändert sich die Coulombkraft?",
@@ -393,6 +421,7 @@
     {
      "id": "apfe-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Elektron durchläuft eine Spannung von 100 V. Welche Energie gewinnt es (in eV)?",
@@ -403,6 +432,7 @@
     {
      "id": "apfe-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Elektron (q = 1,6 · 10⁻¹⁹ C) fliegt mit 10⁶ m/s senkrecht durch ein Magnetfeld mit B = 0,01 T. Wie groß ist die Lorentzkraft (in 10⁻¹⁵ N)?",
@@ -413,6 +443,7 @@
     {
      "id": "apfe-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie verlaufen die Feldlinien zwischen den Platten eines geladenen Plattenkondensators?",
@@ -428,6 +459,7 @@
     {
      "id": "apfe-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Richtung hat die Lorentzkraft?",
@@ -443,6 +475,7 @@
     {
      "id": "apfe-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was besagt die Lenzsche Regel?",
@@ -458,6 +491,7 @@
     {
      "id": "apfe-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann wird in einer Spule eine Spannung induziert?",
@@ -473,6 +507,7 @@
     {
      "id": "apfe-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie ändert sich die Gravitationskraft zwischen Erde und Satellit, wenn der Abstand vom Erdmittelpunkt verdoppelt wird?",
@@ -488,6 +523,7 @@
     {
      "id": "apfe-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Feld in der Physik?",
@@ -503,6 +539,7 @@
     {
      "id": "apfe-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich die Kapazität eines Plattenkondensators, wenn der Plattenabstand halbiert wird?",
@@ -518,6 +555,7 @@
     {
      "id": "apfe-018",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Magnetische Feldlinien sind geschlossen.",
@@ -533,6 +571,7 @@
     {
      "id": "apfe-019",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Auf eine Ladung von 2 · 10⁻⁶ C wirkt im elektrischen Feld eine Kraft von 0,01 N. Wie groß ist die Feldstärke in V/m?",
@@ -543,6 +582,7 @@
     {
      "id": "apfe-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie bewegt sich ein Elektron, das senkrecht in ein homogenes Magnetfeld fliegt?",
@@ -568,6 +608,7 @@
     {
      "id": "apwe-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Eine Schwingung hat die Frequenz 50 Hz. Wie groß ist die Periodendauer T (in s)?",
@@ -579,6 +620,7 @@
     {
      "id": "apwe-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Eine Schwingung hat die Frequenz 440 Hz. Wie groß ist die Periodendauer T (in s)?",
@@ -590,6 +632,7 @@
     {
      "id": "apwe-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Eine Schwingung hat die Frequenz 0,5 Hz. Wie groß ist die Periodendauer T (in s)?",
@@ -601,6 +644,7 @@
     {
      "id": "apwe-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Schall in Luft hat die Frequenz 340 Hz, die Ausbreitungsgeschwindigkeit ist 340 m/s. Wie groß ist die Wellenlänge (in m)?",
@@ -615,6 +659,7 @@
     {
      "id": "apwe-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Schall in Luft hat die Frequenz 1.700 Hz, die Ausbreitungsgeschwindigkeit ist 340 m/s. Wie groß ist die Wellenlänge (in m)?",
@@ -629,6 +674,7 @@
     {
      "id": "apwe-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Radiowelle hat die Frequenz 100.000.000 Hz, die Ausbreitungsgeschwindigkeit ist 300.000.000 m/s. Wie groß ist die Wellenlänge (in m)?",
@@ -643,6 +689,7 @@
     {
      "id": "apwe-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Periodendauer eines Fadenpendels mit l = 1 m (kleine Auslenkung, auf zwei Nachkommastellen)?",
@@ -657,6 +704,7 @@
     {
      "id": "apwe-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Periodendauer eines Fadenpendels mit l = 0,25 m (kleine Auslenkung, auf zwei Nachkommastellen)?",
@@ -671,6 +719,7 @@
     {
      "id": "apwe-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist die Periodendauer eines Fadenpendels mit l = 4 m (kleine Auslenkung, auf zwei Nachkommastellen)?",
@@ -685,6 +734,7 @@
     {
      "id": "apwe-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Federpendel hat m = 0,5 kg und D = 50 N/m. Wie groß ist die Periodendauer (auf zwei Nachkommastellen)?",
@@ -696,6 +746,7 @@
     {
      "id": "apwe-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Federpendel hat m = 2 kg und D = 200 N/m. Wie groß ist die Periodendauer (auf zwei Nachkommastellen)?",
@@ -707,6 +758,7 @@
     {
      "id": "apwe-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann tritt bei zwei Wellen konstruktive Interferenz auf?",
@@ -722,6 +774,7 @@
     {
      "id": "apwe-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet Longitudinal- von Transversalwellen?",
@@ -737,6 +790,7 @@
     {
      "id": "apwe-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt der Doppelspaltversuch mit Licht?",
@@ -752,6 +806,7 @@
     {
      "id": "apwe-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie ändert sich der Streifenabstand beim Doppelspalt, wenn man rotes statt blaues Licht verwendet?",
@@ -767,6 +822,7 @@
     {
      "id": "apwe-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt der Doppler-Effekt?",
@@ -782,6 +838,7 @@
     {
      "id": "apwe-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine stehende Welle?",
@@ -797,6 +854,7 @@
     {
      "id": "apwe-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Resonanz?",
@@ -812,6 +870,7 @@
     {
      "id": "apwe-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Schall breitet sich im Vakuum aus.",
@@ -827,6 +886,7 @@
     {
      "id": "apwe-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Amplitude einer Schwingung?",
@@ -852,6 +912,7 @@
     {
      "id": "apqu-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Energie hat ein Photon mit f = 5 · 10¹⁴ Hz (h = 6,626 · 10⁻³⁴ Js)? Gib das Ergebnis in 10⁻¹⁹ J an (zwei Nachkommastellen).",
@@ -865,6 +926,7 @@
     {
      "id": "apqu-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Energie hat ein Photon mit f = 6 · 10¹⁴ Hz (h = 6,626 · 10⁻³⁴ Js)? Gib das Ergebnis in 10⁻¹⁹ J an (zwei Nachkommastellen).",
@@ -878,6 +940,7 @@
     {
      "id": "apqu-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Energie hat ein Photon mit f = 10 · 10¹⁴ Hz (h = 6,626 · 10⁻³⁴ Js)? Gib das Ergebnis in 10⁻¹⁹ J an (zwei Nachkommastellen).",
@@ -891,6 +954,7 @@
     {
      "id": "apqu-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Energie hat ein Photon mit λ = 500 nm in eV (h = 6,626 · 10⁻³⁴ Js, c = 3 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C; zwei Nachkommastellen)?",
@@ -902,6 +966,7 @@
     {
      "id": "apqu-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Energie hat ein Photon mit λ = 400 nm in eV (h = 6,626 · 10⁻³⁴ Js, c = 3 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C; zwei Nachkommastellen)?",
@@ -913,6 +978,7 @@
     {
      "id": "apqu-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Licht mit Photonenenergie 3 eV trifft auf ein Metall mit Austrittsarbeit 2,3 eV. Welche maximale kinetische Energie haben die Elektronen (eV)?",
@@ -927,6 +993,7 @@
     {
      "id": "apqu-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Licht mit Photonenenergie 4,5 eV trifft auf ein Metall mit Austrittsarbeit 2,1 eV. Welche maximale kinetische Energie haben die Elektronen (eV)?",
@@ -941,6 +1008,7 @@
     {
      "id": "apqu-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wovon hängt die maximale Energie der Fotoelektronen ab?",
@@ -956,6 +1024,7 @@
     {
      "id": "apqu-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt der Fotoeffekt?",
@@ -971,6 +1040,7 @@
     {
      "id": "apqu-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die de-Broglie-Wellenlänge?",
@@ -986,6 +1056,7 @@
     {
      "id": "apqu-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was besagt die Heisenbergsche Unbestimmtheitsrelation?",
@@ -1001,6 +1072,7 @@
     {
      "id": "apqu-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was beobachtet man, wenn Elektronen einzeln durch einen Doppelspalt fliegen?",
@@ -1016,6 +1088,7 @@
     {
      "id": "apqu-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was passiert mit dem Interferenzmuster, wenn man misst, durch welchen Spalt jedes Elektron fliegt?",
@@ -1031,6 +1104,7 @@
     {
      "id": "apqu-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Welle-Teilchen-Dualismus?",
@@ -1046,6 +1120,7 @@
     {
      "id": "apqu-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Einheit hat das Plancksche Wirkungsquantum h?",
@@ -1061,6 +1136,7 @@
     {
      "id": "apqu-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Mit sehr hellem rotem Licht kann man immer Elektronen aus jedem Metall lösen.",
@@ -1076,6 +1152,7 @@
     {
      "id": "apqu-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Austrittsarbeit?",
@@ -1091,6 +1168,7 @@
     {
      "id": "apqu-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie ändert sich die de-Broglie-Wellenlänge eines Elektrons, wenn sich sein Impuls verdoppelt?",
@@ -1106,6 +1184,7 @@
     {
      "id": "apqu-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Farbe hat Licht mit der höchsten Photonenenergie im sichtbaren Bereich?",
@@ -1121,6 +1200,7 @@
     {
      "id": "apqu-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein Photon hat die Energie 3,3 · 10⁻¹⁹ J. Welche Frequenz hat es in 10¹⁴ Hz (h = 6,6 · 10⁻³⁴ Js)?",
@@ -1141,6 +1221,7 @@
     {
      "id": "apke-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Elektron im Wasserstoffatom springt von n = 3 nach n = 2 (Eₙ = −13,6 eV / n²). Welche Energie hat das Photon (eV, zwei Nachkommastellen)?",
@@ -1155,6 +1236,7 @@
     {
      "id": "apke-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Elektron im Wasserstoffatom springt von n = 2 nach n = 1 (Eₙ = −13,6 eV / n²). Welche Energie hat das Photon (eV, zwei Nachkommastellen)?",
@@ -1169,6 +1251,7 @@
     {
      "id": "apke-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Ein Elektron im Wasserstoffatom springt von n = 4 nach n = 2 (Eₙ = −13,6 eV / n²). Welche Energie hat das Photon (eV, zwei Nachkommastellen)?",
@@ -1183,6 +1266,7 @@
     {
      "id": "apke-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Probe enthält 800 radioaktive Kerne mit der Halbwertszeit 5 Tage. Wie viele sind nach 15 Tagen noch nicht zerfallen?",
@@ -1195,6 +1279,7 @@
     {
      "id": "apke-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Probe enthält 1.000 radioaktive Kerne mit der Halbwertszeit 8 Tage. Wie viele sind nach 24 Tagen noch nicht zerfallen?",
@@ -1207,6 +1292,7 @@
     {
      "id": "apke-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Probe enthält 6.400 radioaktive Kerne mit der Halbwertszeit 2 Tage. Wie viele sind nach 10 Tagen noch nicht zerfallen?",
@@ -1219,6 +1305,7 @@
     {
      "id": "apke-007",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Strahlungsarten zu.",
@@ -1241,6 +1328,7 @@
     {
      "id": "apke-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was passiert beim β⁻-Zerfall im Kern?",
@@ -1256,6 +1344,7 @@
     {
      "id": "apke-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie ändern sich Massen- und Ordnungszahl beim α-Zerfall?",
@@ -1271,6 +1360,7 @@
     {
      "id": "apke-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Radium-226 (Ordnungszahl 88) zerfällt durch α-Zerfall. Welche Ordnungszahl hat der Tochterkern?",
@@ -1280,6 +1370,7 @@
     {
      "id": "apke-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Woher stammt die Energie der Sonne?",
@@ -1295,6 +1386,7 @@
     {
      "id": "apke-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was erklärt das Bohrsche Atommodell?",
@@ -1310,6 +1402,7 @@
     {
      "id": "apke-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Massendefekt?",
@@ -1325,6 +1418,7 @@
     {
      "id": "apke-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Einheit der Aktivität?",
@@ -1340,6 +1434,7 @@
     {
      "id": "apke-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum setzen Kernspaltung schwerer Kerne und Kernfusion leichter Kerne Energie frei?",
@@ -1355,6 +1450,7 @@
     {
      "id": "apke-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was löst eine Kettenreaktion bei der Spaltung von U-235 aus?",
@@ -1370,6 +1466,7 @@
     {
      "id": "apke-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Energie entspricht einem Massendefekt von 1 · 10⁻³⁰ kg (c = 3 · 10⁸ m/s)? Gib das Ergebnis in 10⁻¹³ J an.",
@@ -1380,6 +1477,7 @@
     {
      "id": "apke-018",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Man kann vorhersagen, wann ein einzelner radioaktiver Kern zerfällt.",
@@ -1395,6 +1493,7 @@
     {
      "id": "apke-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Woraus besteht ein Atomkern?",
@@ -1410,6 +1509,7 @@
     {
      "id": "apke-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sind Isotope in der Kernphysik?",

@@ -19,6 +19,7 @@
     {
      "id": "wath-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was macht eine gute Forschungsfrage aus?",
@@ -34,6 +35,7 @@
     {
      "id": "wath-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Frage ist am besten eingegrenzt?",
@@ -49,6 +51,7 @@
     {
      "id": "wath-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Exposé?",
@@ -64,6 +67,7 @@
     {
      "id": "wath-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Forschungsstand?",
@@ -79,6 +83,7 @@
     {
      "id": "wath-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Hypothese?",
@@ -94,6 +99,7 @@
     {
      "id": "wath-006",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Schritte zur Themenfindung.",
@@ -108,6 +114,7 @@
     {
      "id": "wath-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum sind Ja/Nein-Fragen als Forschungsfragen oft ungünstig?",
@@ -123,6 +130,7 @@
     {
      "id": "wath-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Erkenntnisinteresse“?",
@@ -138,6 +146,7 @@
     {
      "id": "wath-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Rolle spielt die Betreuung bei der Themenfindung?",
@@ -153,6 +162,7 @@
     {
      "id": "wath-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Thema und Fragestellung?",
@@ -168,6 +178,7 @@
     {
      "id": "wath-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Je breiter ein Thema, desto leichter lässt sich eine gute Hausarbeit schreiben.",
@@ -183,6 +194,7 @@
     {
      "id": "wath-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Methode hilft beim Eingrenzen eines Themas?",
@@ -198,6 +210,7 @@
     {
      "id": "wath-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wozu dient ein Zeitplan?",
@@ -213,6 +226,7 @@
     {
      "id": "wath-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Operationalisierung?",
@@ -228,6 +242,7 @@
     {
      "id": "wath-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört in die Einleitung einer Arbeit?",
@@ -243,6 +258,7 @@
     {
      "id": "wath-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Arbeitsthese?",
@@ -258,6 +274,7 @@
     {
      "id": "wath-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Frage hilft, die Relevanz eines Themas zu prüfen?",
@@ -273,6 +290,7 @@
     {
      "id": "wath-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Forschungsfrage ist empirisch beantwortbar?",
@@ -288,6 +306,7 @@
     {
      "id": "wath-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein „roter Faden“?",
@@ -303,6 +322,7 @@
     {
      "id": "wath-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Abstract?",
@@ -328,6 +348,7 @@
     {
      "id": "ware-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo findest du Bücher, die deine Hochschulbibliothek besitzt?",
@@ -343,6 +364,7 @@
     {
      "id": "ware-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bewirkt der Suchoperator AND?",
@@ -358,6 +380,7 @@
     {
      "id": "ware-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bewirkt der Suchoperator OR?",
@@ -373,6 +396,7 @@
     {
      "id": "ware-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bewirkt die Trunkierung „Lern*“?",
@@ -388,6 +412,7 @@
     {
      "id": "ware-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Schneeballmethode?",
@@ -403,6 +428,7 @@
     {
      "id": "ware-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Fachdatenbank?",
@@ -418,6 +444,7 @@
     {
      "id": "ware-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Fernleihe?",
@@ -433,6 +460,7 @@
     {
      "id": "ware-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum reicht eine allgemeine Suchmaschine für die Literaturrecherche meist nicht?",
@@ -448,6 +476,7 @@
     {
      "id": "ware-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Schlagwort in einem Katalog?",
@@ -463,6 +492,7 @@
     {
      "id": "ware-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine DOI?",
@@ -478,6 +508,7 @@
     {
      "id": "ware-011",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne eine systematische Recherche.",
@@ -492,6 +523,7 @@
     {
      "id": "ware-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Monografie?",
@@ -507,6 +539,7 @@
     {
      "id": "ware-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Sammelband?",
@@ -522,6 +555,7 @@
     {
      "id": "ware-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du vor, wenn du zu viele Treffer bekommst?",
@@ -537,6 +571,7 @@
     {
      "id": "ware-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo findest du aktuelle Forschungsergebnisse meist zuerst?",
@@ -552,6 +587,7 @@
     {
      "id": "ware-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Literaturverwaltungsprogramm?",
@@ -567,6 +603,7 @@
     {
      "id": "ware-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet Open Access?",
@@ -582,6 +619,7 @@
     {
      "id": "ware-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum solltest du Recherchewege notieren?",
@@ -597,6 +635,7 @@
     {
      "id": "ware-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Quelle ist am ehesten wissenschaftlich?",
@@ -612,6 +651,7 @@
     {
      "id": "ware-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine ISBN?",
@@ -637,6 +677,7 @@
     {
      "id": "waqu-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Primärquelle?",
@@ -652,6 +693,7 @@
     {
      "id": "waqu-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Peer Review“?",
@@ -667,6 +709,7 @@
     {
      "id": "waqu-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ist Wikipedia als Quelle in Hausarbeiten in der Regel zitierfähig?",
@@ -682,6 +725,7 @@
     {
      "id": "waqu-004",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Kriterien der Quellenbewertung zu.",
@@ -708,6 +752,7 @@
     {
      "id": "waqu-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Woran erkennst du eine fragwürdige Internetquelle?",
@@ -723,6 +768,7 @@
     {
      "id": "waqu-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist „graue Literatur“?",
@@ -738,6 +784,7 @@
     {
      "id": "waqu-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum ist das Erscheinungsjahr bei Quellen wichtig?",
@@ -753,6 +800,7 @@
     {
      "id": "waqu-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Interessenkonflikt bei einer Studie?",
@@ -768,6 +816,7 @@
     {
      "id": "waqu-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Metaanalyse?",
@@ -783,6 +832,7 @@
     {
      "id": "waqu-010",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Quelle ist automatisch richtig, wenn sie in einem Buch steht.",
@@ -798,6 +848,7 @@
     {
      "id": "waqu-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Sekundärquelle?",
@@ -813,6 +864,7 @@
     {
      "id": "waqu-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum solltest du möglichst Primärquellen lesen?",
@@ -828,6 +880,7 @@
     {
      "id": "waqu-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was sagt ein Impact Factor einer Zeitschrift aus?",
@@ -843,6 +896,7 @@
     {
      "id": "waqu-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Preprint?",
@@ -858,6 +912,7 @@
     {
      "id": "waqu-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie prüfst du die Autorität eines Autors?",
@@ -873,6 +928,7 @@
     {
      "id": "waqu-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Review-Artikel?",
@@ -888,6 +944,7 @@
     {
      "id": "waqu-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Quelle ist für eine Hausarbeit am wenigsten geeignet?",
@@ -903,6 +960,7 @@
     {
      "id": "waqu-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist eine einzelne Studie oft nicht ausreichend für eine starke Aussage?",
@@ -918,6 +976,7 @@
     {
      "id": "waqu-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „zitierfähig“?",
@@ -933,6 +992,7 @@
     {
      "id": "waqu-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Angabe hilft dir, die Seriosität einer Webseite zu prüfen?",
@@ -958,6 +1018,7 @@
     {
      "id": "wazi-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein direktes Zitat?",
@@ -973,6 +1034,7 @@
     {
      "id": "wazi-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein indirektes Zitat (Paraphrase)?",
@@ -988,6 +1050,7 @@
     {
      "id": "wazi-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie kennzeichnest du eine Auslassung in einem direkten Zitat?",
@@ -1003,6 +1066,7 @@
     {
      "id": "wazi-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie kennzeichnest du eine eigene Ergänzung in einem Zitat?",
@@ -1018,6 +1082,7 @@
     {
      "id": "wazi-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „zit. nach“?",
@@ -1033,6 +1098,7 @@
     {
      "id": "wazi-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie sieht ein Kurzbeleg im Autor-Jahr-System (z. B. APA) aus?",
@@ -1048,6 +1114,7 @@
     {
      "id": "wazi-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie zitiert man bei der „deutschen Zitierweise“?",
@@ -1063,6 +1130,7 @@
     {
      "id": "wazi-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie zitierst du eine Quelle mit drei oder mehr Autoren im APA-Stil (7. Auflage) im Text?",
@@ -1078,6 +1146,7 @@
     {
      "id": "wazi-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei langen direkten Zitaten (mehr als etwa 40 Wörter bzw. drei Zeilen) üblich?",
@@ -1093,6 +1162,7 @@
     {
      "id": "wazi-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Muss man Allgemeinwissen zitieren?",
@@ -1108,6 +1178,7 @@
     {
      "id": "wazi-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist bei einem Zitat mit Fehler im Original zu tun?",
@@ -1123,6 +1194,7 @@
     {
      "id": "wazi-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „ebd.“ in Fußnoten?",
@@ -1138,6 +1210,7 @@
     {
      "id": "wazi-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Warum ist eine Seitenangabe bei direkten Zitaten wichtig?",
@@ -1153,6 +1226,7 @@
     {
      "id": "wazi-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Regel gilt für die Wahl des Zitierstils?",
@@ -1168,6 +1242,7 @@
     {
      "id": "wazi-015",
      "typ": "fehler_antippen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei einer Paraphrase ist *keine* Quellenangabe nötig.",
@@ -1177,6 +1252,7 @@
     {
      "id": "wazi-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie zitierst du eine Aussage, die du auf einer Konferenz gehört hast und die nicht veröffentlicht ist?",
@@ -1192,6 +1268,7 @@
     {
      "id": "wazi-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „vgl.“ und einer Angabe ohne „vgl.“ (deutsche Zitierweise)?",
@@ -1207,6 +1284,7 @@
     {
      "id": "wazi-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele direkte Zitate sind in einer Hausarbeit sinnvoll?",
@@ -1222,6 +1300,7 @@
     {
      "id": "wazi-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gibst du eine Quelle an, die du sinngemäß über mehrere Seiten wiedergibst?",
@@ -1237,6 +1316,7 @@
     {
      "id": "wazi-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gehört bei Zitaten in Anführungszeichen?",
@@ -1262,6 +1342,7 @@
     {
      "id": "wali-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gehört mindestens zu einer Buchangabe?",
@@ -1277,6 +1358,7 @@
     {
      "id": "wali-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört zusätzlich zu einem Zeitschriftenartikel?",
@@ -1292,6 +1374,7 @@
     {
      "id": "wali-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört zu einer Internetquelle?",
@@ -1307,6 +1390,7 @@
     {
      "id": "wali-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie wird das Literaturverzeichnis meist sortiert?",
@@ -1322,6 +1406,7 @@
     {
      "id": "wali-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie ordnest du zwei Werke desselben Autors aus demselben Jahr?",
@@ -1337,6 +1422,7 @@
     {
      "id": "wali-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei einem Beitrag in einem Sammelband anzugeben?",
@@ -1352,6 +1438,7 @@
     {
      "id": "wali-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Gehören nur gelesene, aber nicht zitierte Werke ins Literaturverzeichnis?",
@@ -1367,6 +1454,7 @@
     {
      "id": "wali-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Angaben mit DOI im APA-Stil üblich?",
@@ -1382,6 +1470,7 @@
     {
      "id": "wali-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Vorteil eines Literaturverwaltungsprogramms?",
@@ -1397,6 +1486,7 @@
     {
      "id": "wali-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Herausgeber (Hrsg.)?",
@@ -1412,6 +1502,7 @@
     {
      "id": "wali-011",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Kurzbeleg im Text und Eintrag im Literaturverzeichnis müssen zusammenpassen.",
@@ -1427,6 +1518,7 @@
     {
      "id": "wali-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gibst du eine Quelle ohne Autor an?",
@@ -1442,6 +1534,7 @@
     {
      "id": "wali-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „o. J.“?",
@@ -1457,6 +1550,7 @@
     {
      "id": "wali-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gibst du eine Gesetzesstelle in juristischen Arbeiten üblicherweise an?",
@@ -1472,6 +1566,7 @@
     {
      "id": "wali-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Auflage?",
@@ -1487,6 +1582,7 @@
     {
      "id": "wali-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wo steht das Literaturverzeichnis?",
@@ -1502,6 +1598,7 @@
     {
      "id": "wali-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie wird ein Vorname im Literaturverzeichnis meist angegeben?",
@@ -1517,6 +1614,7 @@
     {
      "id": "wali-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Übersetzungen anzugeben?",
@@ -1532,6 +1630,7 @@
     {
      "id": "wali-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wann gehört eine Quelle in den Anhang statt ins Literaturverzeichnis?",
@@ -1547,6 +1646,7 @@
     {
      "id": "wali-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „S.“ in Quellenangaben?",
@@ -1572,6 +1672,7 @@
     {
      "id": "waau-001",
      "typ": "reihenfolge",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Ordne die Teile einer Hausarbeit.",
@@ -1588,6 +1689,7 @@
     {
      "id": "waau-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Regel gilt bei Dezimalgliederungen?",
@@ -1603,6 +1705,7 @@
     {
      "id": "waau-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört ins Fazit?",
@@ -1618,6 +1721,7 @@
     {
      "id": "waau-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Eigenständigkeitserklärung?",
@@ -1633,6 +1737,7 @@
     {
      "id": "waau-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was steht auf dem Titelblatt?",
@@ -1648,6 +1753,7 @@
     {
      "id": "waau-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört in den Anhang?",
@@ -1663,6 +1769,7 @@
     {
      "id": "waau-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was macht gute Kapitelüberschriften aus?",
@@ -1678,6 +1785,7 @@
     {
      "id": "waau-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welche Gliederung ist logischer für eine Arbeit über Ursachen und Folgen?",
@@ -1693,6 +1801,7 @@
     {
      "id": "waau-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie lang sollten Einleitung und Fazit etwa sein?",
@@ -1708,6 +1817,7 @@
     {
      "id": "waau-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wozu dient das Inhaltsverzeichnis?",
@@ -1723,6 +1833,7 @@
     {
      "id": "waau-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Theorieteil?",
@@ -1738,6 +1849,7 @@
     {
      "id": "waau-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie sollten Absätze aufgebaut sein?",
@@ -1753,6 +1865,7 @@
     {
      "id": "waau-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört in den Methodenteil einer empirischen Arbeit?",
@@ -1768,6 +1881,7 @@
     {
      "id": "waau-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Im Fazit dürfen neue Quellen und Argumente eingeführt werden.",
@@ -1783,6 +1897,7 @@
     {
      "id": "waau-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verweist du im Text auf eine Abbildung?",
@@ -1798,6 +1913,7 @@
     {
      "id": "waau-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Abbildungsverzeichnis?",
@@ -1813,6 +1929,7 @@
     {
      "id": "waau-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Glossar?",
@@ -1828,6 +1945,7 @@
     {
      "id": "waau-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum sollte die Forschungsfrage in Einleitung und Fazit wörtlich auftauchen?",
@@ -1843,6 +1961,7 @@
     {
      "id": "waau-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Formatierung ist für Hausarbeiten typisch?",
@@ -1858,6 +1977,7 @@
     {
      "id": "waau-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wozu dient ein Fazit?",
@@ -1883,6 +2003,7 @@
     {
      "id": "wasc-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Formulierung ist wissenschaftlich angemessen?",
@@ -1898,6 +2019,7 @@
     {
      "id": "wasc-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Hedging“ im wissenschaftlichen Schreiben?",
@@ -1913,6 +2035,7 @@
     {
      "id": "wasc-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Darf man in wissenschaftlichen Arbeiten „ich“ schreiben?",
@@ -1928,6 +2051,7 @@
     {
      "id": "wasc-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum solltest du Fachbegriffe definieren?",
@@ -1943,6 +2067,7 @@
     {
      "id": "wasc-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was macht einen guten wissenschaftlichen Absatz aus?",
@@ -1958,6 +2083,7 @@
     {
      "id": "wasc-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Wörter sollte man in wissenschaftlichen Texten vermeiden?",
@@ -1973,6 +2099,7 @@
     {
      "id": "wasc-007",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Konnektoren ihrer Funktion zu.",
@@ -1999,6 +2126,7 @@
     {
      "id": "wasc-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Darstellung und Interpretation von Ergebnissen?",
@@ -2014,6 +2142,7 @@
     {
      "id": "wasc-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit Gegenpositionen in der Literatur um?",
@@ -2029,6 +2158,7 @@
     {
      "id": "wasc-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Satz ist präziser?",
@@ -2044,6 +2174,7 @@
     {
      "id": "wasc-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie überarbeitest du einen Rohtext sinnvoll?",
@@ -2059,6 +2190,7 @@
     {
      "id": "wasc-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Nominalstil und warum ist er problematisch?",
@@ -2074,6 +2206,7 @@
     {
      "id": "wasc-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Zeitform wird oft für die Beschreibung der eigenen Methode verwendet?",
@@ -2089,6 +2222,7 @@
     {
      "id": "wasc-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wozu dienen Fußnoten außer für Belege?",
@@ -2104,6 +2238,7 @@
     {
      "id": "wasc-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Lange, verschachtelte Sätze machen einen Text automatisch wissenschaftlicher.",
@@ -2119,6 +2254,7 @@
     {
      "id": "wasc-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Schreibblockade-Strategie?",
@@ -2134,6 +2270,7 @@
     {
      "id": "wasc-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie formulierst du eine Einschränkung deiner Ergebnisse?",
@@ -2149,6 +2286,7 @@
     {
      "id": "wasc-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Rolle spielt die Zielgruppe einer Arbeit?",
@@ -2164,6 +2302,7 @@
     {
      "id": "wasc-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie sollten Zahlen und Einheiten geschrieben werden?",
@@ -2179,6 +2318,7 @@
     {
      "id": "wasc-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist Korrekturlesen?",
@@ -2204,6 +2344,7 @@
     {
      "id": "wapl-001",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Plagiatsformen zu.",
@@ -2230,6 +2371,7 @@
     {
      "id": "wapl-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Vollplagiat?",
@@ -2248,6 +2390,7 @@
     {
      "id": "wapl-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Übersetzungsplagiat?",
@@ -2266,6 +2409,7 @@
     {
      "id": "wapl-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Ideenplagiat?",
@@ -2284,6 +2428,7 @@
     {
      "id": "wapl-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Selbstplagiat?",
@@ -2302,6 +2447,7 @@
     {
      "id": "wapl-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Plagiat?",
@@ -2317,6 +2463,7 @@
     {
      "id": "wapl-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Folgen kann ein Plagiat haben?",
@@ -2332,6 +2479,7 @@
     {
      "id": "wapl-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie vermeidest du unbeabsichtigte Plagiate beim Exzerpieren?",
@@ -2347,6 +2495,7 @@
     {
      "id": "wapl-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Reicht es, in einem kopierten Satz ein paar Wörter auszutauschen?",
@@ -2362,6 +2511,7 @@
     {
      "id": "wapl-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit KI-Werkzeugen (z. B. Textgeneratoren) in Hausarbeiten um?",
@@ -2377,6 +2527,7 @@
     {
      "id": "wapl-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört zur guten wissenschaftlichen Praxis?",
@@ -2392,6 +2543,7 @@
     {
      "id": "wapl-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist Datenfälschung?",
@@ -2407,6 +2559,7 @@
     {
      "id": "wapl-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wer unabsichtlich plagiiert, kann nicht bestraft werden.",
@@ -2422,6 +2575,7 @@
     {
      "id": "wapl-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Plagiatssoftware?",
@@ -2437,6 +2591,7 @@
     {
      "id": "wapl-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Muss man auch Abbildungen und Tabellen aus fremden Quellen belegen?",
@@ -2452,6 +2607,7 @@
     {
      "id": "wapl-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Ghostwriting-Auftrag für Prüfungsarbeiten?",
@@ -2467,6 +2623,7 @@
     {
      "id": "wapl-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Darf man Formulierungen von Kommilitonen übernehmen?",
@@ -2482,6 +2639,7 @@
     {
      "id": "wapl-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie lange sollten Forschungsdaten nach guter wissenschaftlicher Praxis aufbewahrt werden?",
@@ -2497,6 +2655,7 @@
     {
      "id": "wapl-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Interviews mit Personen ethisch wichtig?",
@@ -2512,6 +2671,7 @@
     {
      "id": "wapl-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was tust du, wenn ein Gedanke in mehreren Quellen vorkommt?",
@@ -2527,6 +2687,7 @@
     {
      "id": "wapl-021",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist der einfachste Schutz vor Plagiaten?",
@@ -2542,6 +2703,7 @@
     {
      "id": "wapl-022",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum sind auch eigene alte Hausarbeiten nicht beliebig wiederverwendbar?",
@@ -2567,6 +2729,7 @@
     {
      "id": "wame-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was kennzeichnet quantitative Forschung?",
@@ -2582,6 +2745,7 @@
     {
      "id": "wame-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was kennzeichnet qualitative Forschung?",
@@ -2597,6 +2761,7 @@
     {
      "id": "wame-003",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne die Gütekriterien zu.",
@@ -2619,6 +2784,7 @@
     {
      "id": "wame-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die unabhängige Variable in einem Experiment?",
@@ -2634,6 +2800,7 @@
     {
      "id": "wame-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Kontrollgruppe?",
@@ -2649,6 +2816,7 @@
     {
      "id": "wame-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „repräsentativ“?",
@@ -2664,6 +2832,7 @@
     {
      "id": "wame-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist eine Zufallsauswahl (Randomisierung) in Experimenten wichtig?",
@@ -2679,6 +2848,7 @@
     {
      "id": "wame-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Pretest?",
@@ -2694,6 +2864,7 @@
     {
      "id": "wame-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Likert-Skala?",
@@ -2709,6 +2880,7 @@
     {
      "id": "wame-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Mixed-Methods-Design?",
@@ -2724,6 +2896,7 @@
     {
      "id": "wame-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Störvariable?",
@@ -2739,6 +2912,7 @@
     {
      "id": "wame-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Inhaltsanalyse?",
@@ -2754,6 +2928,7 @@
     {
      "id": "wame-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Korrelation in einer Umfrage beweist eine Ursache.",
@@ -2769,6 +2944,7 @@
     {
      "id": "wame-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Stichprobe?",
@@ -2784,6 +2960,7 @@
     {
      "id": "wame-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Leitfadeninterview?",
@@ -2799,6 +2976,7 @@
     {
      "id": "wame-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Längsschnitt im Gegensatz zum Querschnitt?",
@@ -2814,6 +2992,7 @@
     {
      "id": "wame-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Hypothese im Unterschied zu einer Forschungsfrage?",
@@ -2829,6 +3008,7 @@
     {
      "id": "wame-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine teilnehmende Beobachtung?",
@@ -2844,6 +3024,7 @@
     {
      "id": "wame-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist Transparenz bei Methoden wichtig?",
@@ -2859,6 +3040,7 @@
     {
      "id": "wame-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Fragebogen?",
@@ -2884,6 +3066,7 @@
     {
      "id": "wapr-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gehört auf eine gute Präsentationsfolie?",
@@ -2899,6 +3082,7 @@
     {
      "id": "wapr-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Handout?",
@@ -2914,6 +3098,7 @@
     {
      "id": "wapr-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie beginnt man einen Vortrag wirkungsvoll?",
@@ -2929,6 +3114,7 @@
     {
      "id": "wapr-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit Fragen aus dem Publikum um?",
@@ -2944,6 +3130,7 @@
     {
      "id": "wapr-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Warum sollte man einen Vortrag laut üben?",
@@ -2959,6 +3146,7 @@
     {
      "id": "wapr-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie stellt man Zahlen in einer Präsentation am besten dar?",
@@ -2974,6 +3162,7 @@
     {
      "id": "wapr-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein wissenschaftliches Poster?",
@@ -2989,6 +3178,7 @@
     {
      "id": "wapr-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gehört auf die letzte Folie?",
@@ -3004,6 +3194,7 @@
     {
      "id": "wapr-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit Nervosität beim Vortrag um?",
@@ -3019,6 +3210,7 @@
     {
      "id": "wapr-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Müssen Abbildungen auf Folien belegt werden?",
@@ -3034,6 +3226,7 @@
     {
      "id": "wapr-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Elevator Pitch?",
@@ -3049,6 +3242,7 @@
     {
      "id": "wapr-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Schriftgröße ist auf Folien meist sinnvoll?",
@@ -3064,6 +3258,7 @@
     {
      "id": "wapr-013",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Gute Präsentationen lesen den Text von den Folien ab.",
@@ -3079,6 +3274,7 @@
     {
      "id": "wapr-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist Feedback nach einem Vortrag?",
@@ -3094,6 +3290,7 @@
     {
      "id": "wapr-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was sollte man vor einem Vortrag prüfen?",
@@ -3109,6 +3306,7 @@
     {
      "id": "wapr-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie viele Folien sind für einen 15-Minuten-Vortrag ungefähr angemessen?",
@@ -3124,6 +3322,7 @@
     {
      "id": "wapr-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Gliederung passt zu einem Forschungsvortrag?",
@@ -3139,6 +3338,7 @@
     {
      "id": "wapr-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Grafiken mit Achsen wichtig?",
@@ -3154,6 +3354,7 @@
     {
      "id": "wapr-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist Blickkontakt im Vortrag?",
@@ -3169,6 +3370,7 @@
     {
      "id": "wapr-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit Kritik an deinen Ergebnissen in einer Diskussion um?",

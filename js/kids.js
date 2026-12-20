@@ -96,9 +96,9 @@ export function renderParents(view) {
   box.append(set);
 
   const more = h('div', 'card stack-s');
-  more.append(h('h2', null, 'Daten'), h('p', 'muted small', 'Alle Daten bleiben auf diesem Gerät. Unter „Mehr“ kannst du den Fortschritt als Datei sichern.'));
-  const b = h('button', 'btn wide', 'Zu „Mehr“ (Sichern, Profil)');
-  b.onclick = () => navigate('/mehr');
+  more.append(h('h2', null, 'Daten'), h('p', 'muted small', 'Alle Daten bleiben auf diesem Gerät. Unter „Profil“ kannst du den Fortschritt als Datei sichern.'));
+  const b = h('button', 'btn wide', 'Zu „Profil“ (Sichern, Profile wechseln)');
+  b.onclick = () => navigate('/profil');
   more.append(b);
   box.append(more);
   view.append(box);

@@ -19,6 +19,7 @@
     {
      "id": "sxla-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne das arithmetische Mittel von 4, 8, 6, 5, 7.",
@@ -32,6 +33,7 @@
     {
      "id": "sxla-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Median von 4, 8, 6, 5, 7.",
@@ -45,6 +47,7 @@
     {
      "id": "sxla-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne das arithmetische Mittel von 12, 15, 11, 18, 14, 20.",
@@ -58,6 +61,7 @@
     {
      "id": "sxla-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Median von 12, 15, 11, 18, 14, 20.",
@@ -71,6 +75,7 @@
     {
      "id": "sxla-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne das arithmetische Mittel von 2, 3, 3, 5, 7, 10.",
@@ -84,6 +89,7 @@
     {
      "id": "sxla-006",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Median von 2, 3, 3, 5, 7, 10.",
@@ -97,6 +103,7 @@
     {
      "id": "sxla-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne das arithmetische Mittel von 21, 25, 22, 30, 27, 23, 26.",
@@ -110,6 +117,7 @@
     {
      "id": "sxla-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Median von 21, 25, 22, 30, 27, 23, 26.",
@@ -123,6 +131,7 @@
     {
      "id": "sxla-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne das arithmetische Mittel von 1,5, 2, 2,5, 3.",
@@ -136,6 +145,7 @@
     {
      "id": "sxla-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Median von 1,5, 2, 2,5, 3.",
@@ -149,6 +159,7 @@
     {
      "id": "sxla-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Modus von 3, 5, 5, 6, 7, 5, 8.",
@@ -158,6 +169,7 @@
     {
      "id": "sxla-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Gewichtetes Mittel: Klausur (Gewicht 2) Note 2, Hausarbeit (Gewicht 1) Note 4. Gesamtnote?",
@@ -168,6 +180,7 @@
     {
      "id": "sxla-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welcher Lageparameter ist für Einkommen meist aussagekräftiger?",
@@ -183,6 +196,7 @@
     {
      "id": "sxla-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welcher Lageparameter passt für nominale Daten wie Lieblingsfarben?",
@@ -198,6 +212,7 @@
     {
      "id": "sxla-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was gilt bei einer rechtsschiefen Verteilung meist?",
@@ -213,6 +228,7 @@
     {
      "id": "sxla-016",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Fünf Werte haben den Mittelwert 10. Ein sechster Wert 22 kommt hinzu. Neuer Mittelwert?",
@@ -222,6 +238,7 @@
     {
      "id": "sxla-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Der Median wird von Ausreißern stark beeinflusst.",
@@ -237,6 +254,7 @@
     {
      "id": "sxla-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Median von 9, 1, 7, 3.",
@@ -246,6 +264,7 @@
     {
      "id": "sxla-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein getrimmtes Mittel?",
@@ -261,6 +280,7 @@
     {
      "id": "sxla-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt ein Lageparameter?",
@@ -286,6 +306,7 @@
     {
      "id": "sxst-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Spannweite von 4, 8, 6, 5, 7.",
@@ -298,6 +319,7 @@
     {
      "id": "sxst-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 4, 8, 6, 5, 7 (zwei Nachkommastellen).",
@@ -311,6 +333,7 @@
     {
      "id": "sxst-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenstandardabweichung s von 4, 8, 6, 5, 7 (zwei Nachkommastellen).",
@@ -324,6 +347,7 @@
     {
      "id": "sxst-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Spannweite von 12, 15, 11, 18, 14, 20.",
@@ -336,6 +360,7 @@
     {
      "id": "sxst-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 12, 15, 11, 18, 14, 20 (zwei Nachkommastellen).",
@@ -349,6 +374,7 @@
     {
      "id": "sxst-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenstandardabweichung s von 12, 15, 11, 18, 14, 20 (zwei Nachkommastellen).",
@@ -362,6 +388,7 @@
     {
      "id": "sxst-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Spannweite von 2, 3, 3, 5, 7, 10.",
@@ -374,6 +401,7 @@
     {
      "id": "sxst-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 2, 3, 3, 5, 7, 10 (zwei Nachkommastellen).",
@@ -387,6 +415,7 @@
     {
      "id": "sxst-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenstandardabweichung s von 2, 3, 3, 5, 7, 10 (zwei Nachkommastellen).",
@@ -400,6 +429,7 @@
     {
      "id": "sxst-010",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Spannweite von 21, 25, 22, 30, 27, 23, 26.",
@@ -412,6 +442,7 @@
     {
      "id": "sxst-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenvarianz s² (mit n − 1) von 21, 25, 22, 30, 27, 23, 26 (zwei Nachkommastellen).",
@@ -425,6 +456,7 @@
     {
      "id": "sxst-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne die Stichprobenstandardabweichung s von 21, 25, 22, 30, 27, 23, 26 (zwei Nachkommastellen).",
@@ -438,6 +470,7 @@
     {
      "id": "sxst-013",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Quartile: Q1 = 12, Q3 = 20. Wie groß ist der Interquartilsabstand?",
@@ -447,6 +480,7 @@
     {
      "id": "sxst-014",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Mittelwert 50, Standardabweichung 5. Wie groß ist der Variationskoeffizient in Prozent?",
@@ -457,6 +491,7 @@
     {
      "id": "sxst-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Warum teilt man bei der Stichprobenvarianz durch n − 1?",
@@ -472,6 +507,7 @@
     {
      "id": "sxst-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Einheit hat die Standardabweichung?",
@@ -487,6 +523,7 @@
     {
      "id": "sxst-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich die Standardabweichung, wenn man zu allen Werten 10 addiert?",
@@ -502,6 +539,7 @@
     {
      "id": "sxst-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich die Standardabweichung, wenn man alle Werte verdoppelt?",
@@ -517,6 +555,7 @@
     {
      "id": "sxst-019",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Zwei Datensätze mit gleichem Mittelwert haben immer die gleiche Streuung.",
@@ -532,6 +571,7 @@
     {
      "id": "sxst-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Streuungsmaß ist robust gegen Ausreißer?",
@@ -543,6 +583,43 @@
      ],
      "loesung": "der Interquartilsabstand",
      "erklaerung": "Er betrachtet nur die mittleren 50 %."
+    },
+    {
+     "id": "sxst-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Varianz einer Messreihe ist 9. Wie groß ist die Standardabweichung?",
+     "optionen": [
+      "3",
+      "81",
+      "4,5",
+      "9"
+     ],
+     "loesung": "3",
+     "erklaerung": "Die Standardabweichung ist die Wurzel der Varianz.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "sxst-022",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Stichprobenvarianz von Hand: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "Mittelwert berechnen",
+      "Abweichungen vom Mittelwert bilden",
+      "Abweichungen quadrieren und addieren",
+      "durch n − 1 teilen"
+     ],
+     "erklaerung": "Die Wurzel daraus ist die Standardabweichung.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -555,6 +632,7 @@
     {
      "id": "sxsk-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Geschlecht“?",
@@ -573,6 +651,7 @@
     {
      "id": "sxsk-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Schulnote“?",
@@ -591,6 +670,7 @@
     {
      "id": "sxsk-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Temperatur in °C“?",
@@ -609,6 +689,7 @@
     {
      "id": "sxsk-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Körpergröße in cm“?",
@@ -627,6 +708,7 @@
     {
      "id": "sxsk-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Postleitzahl“?",
@@ -645,6 +727,7 @@
     {
      "id": "sxsk-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Zufriedenheit (sehr–gar nicht)“?",
@@ -663,6 +746,7 @@
     {
      "id": "sxsk-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Einkommen in €“?",
@@ -681,6 +765,7 @@
     {
      "id": "sxsk-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Studienfach“?",
@@ -699,6 +784,7 @@
     {
      "id": "sxsk-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Jahreszahl“?",
@@ -717,6 +803,7 @@
     {
      "id": "sxsk-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat das Merkmal „Anzahl der Geschwister“?",
@@ -735,6 +822,7 @@
     {
      "id": "sxsk-011",
      "typ": "zuordnen",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ordne zu: Welche Kennwerte sind mindestens sinnvoll?",
@@ -761,6 +849,7 @@
     {
      "id": "sxsk-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein diskretes Merkmal?",
@@ -776,6 +865,7 @@
     {
      "id": "sxsk-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum ist „doppelt so warm“ bei 10 °C → 20 °C nicht sinnvoll?",
@@ -791,6 +881,7 @@
     {
      "id": "sxsk-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Merkmalsträger?",
@@ -806,6 +897,7 @@
     {
      "id": "sxsk-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Ausprägung?",
@@ -821,6 +913,7 @@
     {
      "id": "sxsk-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Dummy-Variable?",
@@ -836,6 +929,7 @@
     {
      "id": "sxsk-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Darf man für Schulnoten einen Mittelwert berechnen?",
@@ -851,6 +945,7 @@
     {
      "id": "sxsk-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Merkmal ist stetig?",
@@ -866,6 +961,7 @@
     {
      "id": "sxsk-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Variable in der Statistik?",
@@ -881,6 +977,7 @@
     {
      "id": "sxsk-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welches Skalenniveau hat die Platzierung in einem Rennen (1., 2., 3.)?",
@@ -906,6 +1003,7 @@
     {
      "id": "sxgr-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Darstellung eignet sich für die Verteilung eines stetigen Merkmals?",
@@ -921,6 +1019,7 @@
     {
      "id": "sxgr-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein Boxplot?",
@@ -936,6 +1035,7 @@
     {
      "id": "sxgr-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Darstellung zeigt den Zusammenhang zweier metrischer Merkmale?",
@@ -951,6 +1051,7 @@
     {
      "id": "sxgr-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann ist ein Kreisdiagramm sinnvoll?",
@@ -966,6 +1067,7 @@
     {
      "id": "sxgr-005",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist am Boxplot ein Ausreißer (häufige Konvention)?",
@@ -981,6 +1083,7 @@
     {
      "id": "sxgr-006",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Häufigkeitstabelle?",
@@ -996,6 +1099,7 @@
     {
      "id": "sxgr-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "In einer Gruppe von 40 Personen haben 10 grüne Augen. Relative Häufigkeit in Prozent?",
@@ -1006,6 +1110,7 @@
     {
      "id": "sxgr-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Kumulierte Häufigkeiten: 20 % bis 18 Jahre, weitere 35 % bis 25 Jahre. Wie viel Prozent sind höchstens 25 Jahre alt?",
@@ -1016,6 +1121,7 @@
     {
      "id": "sxgr-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Achsen in Diagrammen problematisch?",
@@ -1031,6 +1137,7 @@
     {
      "id": "sxgr-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was erkennst du an einem linksschiefen Histogramm?",
@@ -1046,6 +1153,7 @@
     {
      "id": "sxgr-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine bimodale Verteilung?",
@@ -1061,6 +1169,7 @@
     {
      "id": "sxgr-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gehört zu jeder guten Grafik?",
@@ -1076,6 +1185,7 @@
     {
      "id": "sxgr-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Grafik zeigt eine Entwicklung über die Zeit?",
@@ -1091,6 +1201,7 @@
     {
      "id": "sxgr-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei Histogrammen mit ungleichen Klassenbreiten zeigt die Balkenhöhe direkt die Häufigkeit.",
@@ -1106,6 +1217,7 @@
     {
      "id": "sxgr-015",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Klasse von 10 bis 20 enthält 30 Werte. Wie groß ist die Häufigkeitsdichte?",
@@ -1115,6 +1227,7 @@
     {
      "id": "sxgr-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Stamm-Blatt-Diagramm?",
@@ -1130,6 +1243,7 @@
     {
      "id": "sxgr-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Warum sind 3D-Kreisdiagramme problematisch?",
@@ -1145,6 +1259,7 @@
     {
      "id": "sxgr-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt die Box in einem Boxplot?",
@@ -1160,6 +1275,7 @@
     {
      "id": "sxgr-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist eine absolute Häufigkeit?",
@@ -1175,6 +1291,7 @@
     {
      "id": "sxgr-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Grafik passt zu „Anteil der Studierenden pro Fach“ mit 12 Fächern?",
@@ -1201,6 +1318,7 @@
     {
      "id": "sxko-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 1, 2, 3, 4, 5 und y = 2, 4, 5, 4, 5 (zwei Nachkommastellen).",
@@ -1214,6 +1332,7 @@
     {
      "id": "sxko-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x = 1, 2, 3, 4, 5, y = 2, 4, 5, 4, 5: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
@@ -1227,6 +1346,7 @@
     {
      "id": "sxko-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 1, 2, 3, 4, 5 und y = 10, 8, 6, 4, 2 (zwei Nachkommastellen).",
@@ -1240,6 +1360,7 @@
     {
      "id": "sxko-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x = 1, 2, 3, 4, 5, y = 10, 8, 6, 4, 2: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
@@ -1253,6 +1374,7 @@
     {
      "id": "sxko-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 2, 4, 6, 8 und y = 1, 3, 2, 5 (zwei Nachkommastellen).",
@@ -1266,6 +1388,7 @@
     {
      "id": "sxko-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x = 2, 4, 6, 8, y = 1, 3, 2, 5: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
@@ -1279,6 +1402,7 @@
     {
      "id": "sxko-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Berechne den Korrelationskoeffizienten nach Pearson für x = 1, 3, 5, 7, 9 und y = 3, 4, 8, 9, 12 (zwei Nachkommastellen).",
@@ -1292,6 +1416,7 @@
     {
      "id": "sxko-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x = 1, 3, 5, 7, 9, y = 3, 4, 8, 9, 12: Wie groß ist das Bestimmtheitsmaß r² (zwei Nachkommastellen)?",
@@ -1305,6 +1430,7 @@
     {
      "id": "sxko-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Werte kann der Korrelationskoeffizient r annehmen?",
@@ -1320,6 +1446,7 @@
     {
      "id": "sxko-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet r = −0,85?",
@@ -1335,6 +1462,7 @@
     {
      "id": "sxko-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Scheinkorrelation?",
@@ -1350,6 +1478,7 @@
     {
      "id": "sxko-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wann verwendet man den Rangkorrelationskoeffizienten nach Spearman?",
@@ -1365,6 +1494,7 @@
     {
      "id": "sxko-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet r² = 0,64?",
@@ -1380,6 +1510,7 @@
     {
      "id": "sxko-014",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "r = 0 bedeutet, dass es überhaupt keinen Zusammenhang gibt.",
@@ -1395,6 +1526,7 @@
     {
      "id": "sxko-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie beeinflusst ein einzelner Ausreißer die Pearson-Korrelation?",
@@ -1410,6 +1542,7 @@
     {
      "id": "sxko-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist die Kovarianz?",
@@ -1425,6 +1558,7 @@
     {
      "id": "sxko-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein positiver Zusammenhang?",
@@ -1440,6 +1574,7 @@
     {
      "id": "sxko-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ab welchem |r| spricht man nach einer verbreiteten Faustregel (Cohen) von einem starken Zusammenhang?",
@@ -1455,6 +1590,7 @@
     {
      "id": "sxko-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "r = 0,7. Wie viel Prozent der Varianz werden erklärt?",
@@ -1465,6 +1601,7 @@
     {
      "id": "sxko-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was bedeutet r = +1?",
@@ -1490,6 +1627,7 @@
     {
      "id": "sxre-001",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 1, 2, 3, 4, 5, y = 2, 4, 5, 4, 5 (zwei Nachkommastellen).",
@@ -1503,6 +1641,7 @@
     {
      "id": "sxre-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 1, 2, 3, 4, 5, y = 2, 4, 5, 4, 5 (zwei Nachkommastellen).",
@@ -1516,6 +1655,7 @@
     {
      "id": "sxre-003",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 1, 2, 3, 4, 5, y = 10, 8, 6, 4, 2 (zwei Nachkommastellen).",
@@ -1529,6 +1669,7 @@
     {
      "id": "sxre-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 1, 2, 3, 4, 5, y = 10, 8, 6, 4, 2 (zwei Nachkommastellen).",
@@ -1542,6 +1683,7 @@
     {
      "id": "sxre-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 2, 4, 6, 8, y = 1, 3, 2, 5 (zwei Nachkommastellen).",
@@ -1555,6 +1697,7 @@
     {
      "id": "sxre-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 2, 4, 6, 8, y = 1, 3, 2, 5 (zwei Nachkommastellen).",
@@ -1568,6 +1711,7 @@
     {
      "id": "sxre-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme die Steigung b der Regressionsgeraden ŷ = a + b·x für x = 1, 3, 5, 7, 9, y = 3, 4, 8, 9, 12 (zwei Nachkommastellen).",
@@ -1581,6 +1725,7 @@
     {
      "id": "sxre-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Bestimme den Achsenabschnitt a der Regressionsgeraden für x = 1, 3, 5, 7, 9, y = 3, 4, 8, 9, 12 (zwei Nachkommastellen).",
@@ -1594,6 +1739,7 @@
     {
      "id": "sxre-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Die Regressionsgerade lautet ŷ = 2 + 0,5·x. Welcher Wert wird für x = 10 vorhergesagt?",
@@ -1607,6 +1753,7 @@
     {
      "id": "sxre-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Die Regressionsgerade lautet ŷ = 50 + −3·x. Welcher Wert wird für x = 4 vorhergesagt?",
@@ -1620,6 +1767,7 @@
     {
      "id": "sxre-011",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Die Regressionsgerade lautet ŷ = 1,2 + 2,5·x. Welcher Wert wird für x = 6 vorhergesagt?",
@@ -1633,6 +1781,7 @@
     {
      "id": "sxre-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Vorhersage ŷ = 7, beobachteter Wert y = 9. Wie groß ist das Residuum?",
@@ -1642,6 +1791,7 @@
     {
      "id": "sxre-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was minimiert die Methode der kleinsten Quadrate?",
@@ -1657,6 +1807,7 @@
     {
      "id": "sxre-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie interpretiert man b = 2,5 bei ŷ = 1,2 + 2,5x (x: Lernstunden, y: Punkte)?",
@@ -1672,6 +1823,7 @@
     {
      "id": "sxre-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist bei Vorhersagen weit außerhalb des Datenbereichs (Extrapolation) problematisch?",
@@ -1687,6 +1839,7 @@
     {
      "id": "sxre-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine multiple Regression?",
@@ -1702,6 +1855,7 @@
     {
      "id": "sxre-017",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine Regression beweist, dass x die Ursache von y ist.",
@@ -1717,6 +1871,7 @@
     {
      "id": "sxre-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein Residuenplot ohne Muster?",
@@ -1732,6 +1887,7 @@
     {
      "id": "sxre-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie hängen Steigung b und Korrelation r zusammen?",
@@ -1747,6 +1903,7 @@
     {
      "id": "sxre-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Residuum?",
@@ -1758,6 +1915,81 @@
      ],
      "loesung": "die Differenz zwischen beobachtetem und vorhergesagtem Wert",
      "erklaerung": "e = y − ŷ."
+    },
+    {
+     "id": "sxre-021",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "ohne",
+     "frage": "Die Regressionsgerade lautet ŷ = 2 + 3x. Welcher Wert wird für x = 2 vorhergesagt?",
+     "optionen": [
+      "8",
+      "7",
+      "10",
+      "5"
+     ],
+     "loesung": "8",
+     "erklaerung": "2 + 3 · 2 = 8.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "sxre-022",
+     "typ": "reihenfolge",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Regressionsgerade von Hand: Bring die Schritte in die richtige Reihenfolge.",
+     "loesung": [
+      "Mittelwerte x̄ und ȳ berechnen",
+      "Kovarianz und Varianz von x berechnen",
+      "Steigung b = Kovarianz : Varianz",
+      "Achsenabschnitt a = ȳ − b · x̄"
+     ],
+     "erklaerung": "Die Gerade geht durch den Schwerpunkt (x̄ | ȳ).",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "sxre-023",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "b = 2, x̄ = 3, ȳ = 10. Wie groß ist der Achsenabschnitt a?",
+     "optionen": [
+      "4",
+      "16",
+      "6",
+      "7"
+     ],
+     "loesung": "4",
+     "erklaerung": "a = ȳ − b · x̄ = 10 − 6 = 4.",
+     "tags": [
+      "kopfvariante"
+     ]
+    },
+    {
+     "id": "sxre-024",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "ohne",
+     "frage": "Durch welchen Punkt geht jede Regressionsgerade nach der Methode der kleinsten Quadrate?",
+     "optionen": [
+      "(x̄ | ȳ)",
+      "(0 | 0)",
+      "(0 | ȳ)",
+      "durch den ersten Datenpunkt"
+     ],
+     "loesung": "(x̄ | ȳ)",
+     "erklaerung": "Den Schwerpunkt der Punktwolke.",
+     "tags": [
+      "kopfvariante"
+     ]
     }
    ]
   },
@@ -1770,6 +2002,7 @@
     {
      "id": "sxwa-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2. Berechne P(A ∪ B).",
@@ -1783,6 +2016,7 @@
     {
      "id": "sxwa-002",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2. Berechne P(A | B) (drei Nachkommastellen).",
@@ -1796,6 +2030,7 @@
     {
      "id": "sxwa-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,3, P(B) = 0,6, P(A ∩ B) = 0,1. Berechne P(A ∪ B).",
@@ -1809,6 +2044,7 @@
     {
      "id": "sxwa-004",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,3, P(B) = 0,6, P(A ∩ B) = 0,1. Berechne P(A | B) (drei Nachkommastellen).",
@@ -1822,6 +2058,7 @@
     {
      "id": "sxwa-005",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,7, P(B) = 0,5, P(A ∩ B) = 0,4. Berechne P(A ∪ B).",
@@ -1835,6 +2072,7 @@
     {
      "id": "sxwa-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,7, P(B) = 0,5, P(A ∩ B) = 0,4. Berechne P(A | B) (drei Nachkommastellen).",
@@ -1848,6 +2086,7 @@
     {
      "id": "sxwa-007",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Krankheit hat die Häufigkeit 1 %. Ein Test erkennt Kranke mit 99 % und Gesunde mit 95 % richtig. Wie wahrscheinlich ist eine Person mit positivem Test krank? (in %, eine Nachkommastelle)",
@@ -1862,6 +2101,7 @@
     {
      "id": "sxwa-008",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Krankheit hat die Häufigkeit 10 %. Ein Test erkennt Kranke mit 90 % und Gesunde mit 90 % richtig. Wie wahrscheinlich ist eine Person mit positivem Test krank? (in %, eine Nachkommastelle)",
@@ -1876,6 +2116,7 @@
     {
      "id": "sxwa-009",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Eine Krankheit hat die Häufigkeit 0,1 %. Ein Test erkennt Kranke mit 99 % und Gesunde mit 99 % richtig. Wie wahrscheinlich ist eine Person mit positivem Test krank? (in %, eine Nachkommastelle)",
@@ -1890,6 +2131,7 @@
     {
      "id": "sxwa-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was gilt für die Wahrscheinlichkeit des Gegenereignisses?",
@@ -1905,6 +2147,7 @@
     {
      "id": "sxwa-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann sind A und B stochastisch unabhängig?",
@@ -1920,6 +2163,7 @@
     {
      "id": "sxwa-012",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele Möglichkeiten gibt es, aus 10 Personen ein Team aus 3 zu bilden?",
@@ -1929,6 +2173,7 @@
     {
      "id": "sxwa-013",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "P(mindestens einmal 6) bei vier Würfen? (drei Nachkommastellen)",
@@ -1939,6 +2184,7 @@
     {
      "id": "sxwa-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was beschreibt der Satz von Bayes?",
@@ -1954,6 +2200,7 @@
     {
      "id": "sxwa-015",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei einem seltenen Merkmal ist ein positiver Test fast immer richtig, wenn der Test 99 % sensitiv ist.",
@@ -1969,6 +2216,7 @@
     {
      "id": "sxwa-016",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Laplace-Experiment?",
@@ -1984,6 +2232,7 @@
     {
      "id": "sxwa-017",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "P(A) = 0,35. Wie groß ist P(nicht A)?",
@@ -1994,6 +2243,7 @@
     {
      "id": "sxwa-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "A und B unabhängig, P(A) = 0,6, P(B) = 0,5. Wie groß ist P(A ∩ B)?",
@@ -2004,6 +2254,7 @@
     {
      "id": "sxwa-019",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie viele Reihenfolgen gibt es für 4 verschiedene Bücher?",
@@ -2013,6 +2264,7 @@
     {
      "id": "sxwa-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „unvereinbar“ und „unabhängig“?",
@@ -2039,6 +2291,7 @@
     {
      "id": "sxve-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne den z-Wert für x = 130, μ = 100, σ = 15.",
@@ -2052,6 +2305,7 @@
     {
      "id": "sxve-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne den z-Wert für x = 85, μ = 100, σ = 15.",
@@ -2065,6 +2319,7 @@
     {
      "id": "sxve-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne den z-Wert für x = 72, μ = 60, σ = 8.",
@@ -2078,6 +2333,7 @@
     {
      "id": "sxve-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Berechne den z-Wert für x = 500, μ = 520, σ = 40.",
@@ -2091,6 +2347,7 @@
     {
      "id": "sxve-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist P(Z ≤ 1) für die Standardnormalverteilung (drei Nachkommastellen)?",
@@ -2104,6 +2361,7 @@
     {
      "id": "sxve-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist P(Z ≤ 1,96) für die Standardnormalverteilung (drei Nachkommastellen)?",
@@ -2117,6 +2375,7 @@
     {
      "id": "sxve-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist P(Z ≤ −1,5) für die Standardnormalverteilung (drei Nachkommastellen)?",
@@ -2130,6 +2389,7 @@
     {
      "id": "sxve-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie groß ist P(Z ≤ 2,33) für die Standardnormalverteilung (drei Nachkommastellen)?",
@@ -2143,6 +2403,7 @@
     {
      "id": "sxve-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Wie viel Prozent der Werte liegen bei einer Normalverteilung etwa innerhalb von μ ± 2σ?",
@@ -2158,6 +2419,7 @@
     {
      "id": "sxve-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Welche Verteilung beschreibt die Anzahl der Treffer bei n unabhängigen Versuchen mit fester Trefferwahrscheinlichkeit?",
@@ -2173,6 +2435,7 @@
     {
      "id": "sxve-011",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "X ~ B(50; 0,2). Erwartungswert?",
@@ -2182,6 +2445,7 @@
     {
      "id": "sxve-012",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "X ~ B(50; 0,2). Standardabweichung (zwei Nachkommastellen)?",
@@ -2192,6 +2456,7 @@
     {
      "id": "sxve-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was besagt der zentrale Grenzwertsatz?",
@@ -2207,6 +2472,7 @@
     {
      "id": "sxve-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wann verwendet man die t-Verteilung statt der Normalverteilung?",
@@ -2222,6 +2488,7 @@
     {
      "id": "sxve-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Form hat die Dichte der Normalverteilung?",
@@ -2237,6 +2504,7 @@
     {
      "id": "sxve-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Bei der Standardnormalverteilung ist μ = 0 und σ = 1.",
@@ -2252,6 +2520,7 @@
     {
      "id": "sxve-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Etwa wie viel Prozent liegen innerhalb von μ ± σ?",
@@ -2267,6 +2536,7 @@
     {
      "id": "sxve-018",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "IQ ist normalverteilt mit μ = 100, σ = 15. Welcher IQ entspricht z = 2?",
@@ -2276,6 +2546,7 @@
     {
      "id": "sxve-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Poisson-Verteilung?",
@@ -2291,6 +2562,7 @@
     {
      "id": "sxve-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Welche Verteilung hat ein fairer Würfel?",
@@ -2316,6 +2588,7 @@
     {
      "id": "sxsc-001",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "σ = 10, n = 25. Wie groß ist der Standardfehler des Mittelwerts?",
@@ -2329,6 +2602,7 @@
     {
      "id": "sxsc-002",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "σ = 15, n = 100. Wie groß ist der Standardfehler des Mittelwerts?",
@@ -2342,6 +2616,7 @@
     {
      "id": "sxsc-003",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "σ = 8, n = 64. Wie groß ist der Standardfehler des Mittelwerts?",
@@ -2355,6 +2630,7 @@
     {
      "id": "sxsc-004",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "σ = 20, n = 400. Wie groß ist der Standardfehler des Mittelwerts?",
@@ -2368,6 +2644,7 @@
     {
      "id": "sxsc-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x̄ = 50, σ = 10, n = 25. Untere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
@@ -2381,6 +2658,7 @@
     {
      "id": "sxsc-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x̄ = 50, σ = 10, n = 25. Obere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
@@ -2394,6 +2672,7 @@
     {
      "id": "sxsc-007",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x̄ = 100, σ = 15, n = 100. Untere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
@@ -2407,6 +2686,7 @@
     {
      "id": "sxsc-008",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x̄ = 100, σ = 15, n = 100. Obere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
@@ -2420,6 +2700,7 @@
     {
      "id": "sxsc-009",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x̄ = 20, σ = 4, n = 64. Untere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
@@ -2433,6 +2714,7 @@
     {
      "id": "sxsc-010",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "x̄ = 20, σ = 4, n = 64. Obere Grenze des 95-%-Konfidenzintervalls (zwei Nachkommastellen)?",
@@ -2446,6 +2728,7 @@
     {
      "id": "sxsc-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich die Breite eines Konfidenzintervalls, wenn n vervierfacht wird?",
@@ -2461,6 +2744,7 @@
     {
      "id": "sxsc-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie interpretiert man ein 95-%-Konfidenzintervall korrekt?",
@@ -2476,6 +2760,7 @@
     {
      "id": "sxsc-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Stichprobe und Grundgesamtheit?",
@@ -2491,6 +2776,7 @@
     {
      "id": "sxsc-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Punktschätzer?",
@@ -2506,6 +2792,7 @@
     {
      "id": "sxsc-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich das Konfidenzintervall, wenn man 99 % statt 95 % Sicherheit wählt?",
@@ -2521,6 +2808,7 @@
     {
      "id": "sxsc-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Eine größere Stichprobe macht systematische Fehler (Verzerrungen) automatisch kleiner.",
@@ -2536,6 +2824,7 @@
     {
      "id": "sxsc-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher z-Wert gehört zu einem zweiseitigen 95-%-Konfidenzintervall?",
@@ -2551,6 +2840,7 @@
     {
      "id": "sxsc-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Stichprobenfehler?",
@@ -2566,6 +2856,7 @@
     {
      "id": "sxsc-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein erwartungstreuer Schätzer?",
@@ -2581,6 +2872,7 @@
     {
      "id": "sxsc-020",
      "typ": "zahl",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Wie groß muss n mindestens sein, damit bei σ = 10 der Standardfehler höchstens 1 ist?",
@@ -2600,6 +2892,7 @@
     {
      "id": "sxte-001",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "p = 0,03, Signifikanzniveau α = 0,05. Wie entscheidest du?",
@@ -2617,6 +2910,7 @@
     {
      "id": "sxte-002",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "p = 0,08, Signifikanzniveau α = 0,05. Wie entscheidest du?",
@@ -2634,6 +2928,7 @@
     {
      "id": "sxte-003",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "p = 0,004, Signifikanzniveau α = 0,01. Wie entscheidest du?",
@@ -2651,6 +2946,7 @@
     {
      "id": "sxte-004",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "p = 0,02, Signifikanzniveau α = 0,01. Wie entscheidest du?",
@@ -2668,6 +2964,7 @@
     {
      "id": "sxte-005",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Gauß-Test: x̄ = 105, μ₀ = 100, σ = 15, n = 36. Berechne die Prüfgröße z (zwei Nachkommastellen).",
@@ -2681,6 +2978,7 @@
     {
      "id": "sxte-006",
      "typ": "zahl",
+     "modus": "papier",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Gauß-Test: x̄ = 48, μ₀ = 50, σ = 10, n = 100. Berechne die Prüfgröße z (zwei Nachkommastellen).",
@@ -2694,6 +2992,7 @@
     {
      "id": "sxte-007",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "mit",
      "frage": "Was ist die Nullhypothese meist?",
@@ -2709,6 +3008,7 @@
     {
      "id": "sxte-008",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der p-Wert?",
@@ -2724,6 +3024,7 @@
     {
      "id": "sxte-009",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Fehler 1. Art?",
@@ -2739,6 +3040,7 @@
     {
      "id": "sxte-010",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist ein Fehler 2. Art?",
@@ -2754,6 +3056,7 @@
     {
      "id": "sxte-011",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Test vergleicht die Mittelwerte zweier unabhängiger Gruppen (metrisch, annähernd normal)?",
@@ -2769,6 +3072,7 @@
     {
      "id": "sxte-012",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welcher Test prüft den Zusammenhang zweier nominaler Merkmale?",
@@ -2784,6 +3088,7 @@
     {
      "id": "sxte-013",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen statistischer und praktischer Bedeutsamkeit?",
@@ -2799,6 +3104,7 @@
     {
      "id": "sxte-014",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist eine Effektstärke (z. B. Cohens d)?",
@@ -2814,6 +3120,7 @@
     {
      "id": "sxte-015",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Was ist das Problem beim multiplen Testen?",
@@ -2829,6 +3136,7 @@
     {
      "id": "sxte-016",
      "typ": "rf_begruendung",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Ein nicht signifikantes Ergebnis beweist, dass kein Effekt existiert.",
@@ -2844,6 +3152,7 @@
     {
      "id": "sxte-017",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Wann testet man einseitig?",
@@ -2859,6 +3168,7 @@
     {
      "id": "sxte-018",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist die Teststärke (Power)?",
@@ -2874,6 +3184,7 @@
     {
      "id": "sxte-019",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
      "frage": "Was ist das Signifikanzniveau α?",
@@ -2889,6 +3200,7 @@
     {
      "id": "sxte-020",
      "typ": "mc",
+     "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "mit",
      "frage": "Welchen Test nutzt man für die Mittelwerte von mehr als zwei Gruppen?",

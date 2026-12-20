@@ -5,6 +5,7 @@
    "id": "mq01",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = (x − 3)² − 2. Welche x-Koordinate hat der Scheitelpunkt?",
    "answer": 3,
    "explain": "Scheitelpunktform f(x) = (x − d)² + e: S(d|e) = S(3|-2). Achtung beim Vorzeichen in der Klammer."
@@ -13,6 +14,7 @@
    "id": "mq02",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = (x + 1)² + 4. Welche x-Koordinate hat der Scheitelpunkt?",
    "answer": -1,
    "explain": "Scheitelpunktform f(x) = (x − d)² + e: S(d|e) = S(-1|4). Achtung beim Vorzeichen in der Klammer."
@@ -21,6 +23,7 @@
    "id": "mq03",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = (x − 2)² + 5. Welche x-Koordinate hat der Scheitelpunkt?",
    "answer": 2,
    "explain": "Scheitelpunktform f(x) = (x − d)² + e: S(d|e) = S(2|5). Achtung beim Vorzeichen in der Klammer."
@@ -29,6 +32,7 @@
    "id": "mq04",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = (x − 3)² + 1. Welche y-Koordinate hat der Scheitelpunkt?",
    "answer": 1,
    "explain": "S(3|1): Die Zahl hinter der Klammer ist die y-Koordinate."
@@ -37,6 +41,7 @@
    "id": "mq05",
    "lv": 1,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie ist die Parabel f(x) = −2x² + 3 geöffnet?",
    "options": [
     "nach unten",
@@ -51,6 +56,7 @@
    "id": "mq06",
    "lv": 2,
    "type": "mc",
+   "modus": "kopf",
    "q": "Welche Parabel ist schmaler als die Normalparabel?",
    "options": [
     "f(x) = 3x²",
@@ -65,6 +71,7 @@
    "id": "mq07",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² = 9. Gib die positive Lösung an.",
    "answer": 3,
    "explain": "x = ±√9 = ±3. Positiv: 3."
@@ -73,6 +80,7 @@
    "id": "mq08",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² = 16. Gib die positive Lösung an.",
    "answer": 4,
    "explain": "x = ±√16 = ±4. Positiv: 4."
@@ -81,6 +89,7 @@
    "id": "mq09",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² = 25. Gib die positive Lösung an.",
    "answer": 5,
    "explain": "x = ±√25 = ±5. Positiv: 5."
@@ -89,6 +98,7 @@
    "id": "mq10",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² − 5x + 4 = 0. Gib die größere Lösung an.",
    "answer": 4,
    "explain": "pq-Formel: x = −p/2 ± √((p/2)² − q) mit p = -5, q = 4. Lösungen 1 und 4."
@@ -97,6 +107,7 @@
    "id": "mq11",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² − 3x − 10 = 0. Gib die größere Lösung an.",
    "answer": 5,
    "explain": "pq-Formel: x = −p/2 ± √((p/2)² − q) mit p = -3, q = -10. Lösungen -2 und 5."
@@ -105,6 +116,7 @@
    "id": "mq12",
    "lv": 1,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² − 6x + 9 = 0. Gib die größere Lösung an.",
    "answer": 3,
    "explain": "x² − 6x + 9 = (x − 3)². Doppelte Lösung x = 3."
@@ -113,6 +125,7 @@
    "id": "mq13",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "Löse x² + 5x − 6 = 0. Gib die größere Lösung an.",
    "answer": 1,
    "explain": "pq-Formel: x = −p/2 ± √((p/2)² − q) mit p = 5, q = -6. Lösungen -6 und 1."
@@ -121,6 +134,7 @@
    "id": "mq14",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = x² − 4x + 1. Berechne f(5).",
    "answer": 6,
    "explain": "25 − 20 + 1 = 6."
@@ -129,6 +143,7 @@
    "id": "mq15",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "Ein Ball wird hochgeworfen: h(t) = −5t² + 20t (h in m, t in s). Nach wie vielen Sekunden ist er am höchsten?",
    "answer": 2,
    "explain": "Scheitelpunkt bei t = −b : (2a) = −20 : (−10) = 2.",
@@ -138,6 +153,7 @@
    "id": "mq16",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "h(t) = −5t² + 20t. Wie hoch fliegt der Ball maximal?",
    "answer": 20,
    "explain": "h(2) = −20 + 40 = 20 m.",
@@ -147,6 +163,7 @@
    "id": "mq17",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "h(t) = −5t² + 20t. Nach wie vielen Sekunden landet der Ball wieder (h = 0)?",
    "answer": 4,
    "explain": "−5t(t − 4) = 0 → t = 0 oder t = 4.",
@@ -156,6 +173,7 @@
    "id": "mq18",
    "lv": 3,
    "type": "mc",
+   "modus": "kopf",
    "q": "Wie viele Nullstellen hat f(x) = x² + 2x + 5?",
    "options": [
     "keine",
@@ -170,6 +188,7 @@
    "id": "mq19",
    "lv": 3,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = x² − 6x + 11. Bestimme durch quadratische Ergänzung die y-Koordinate des Scheitelpunkts.",
    "answer": 2,
    "explain": "x² − 6x + 9 − 9 + 11 = (x − 3)² + 2. S(3|2)."
@@ -178,6 +197,7 @@
    "id": "mq20",
    "lv": 2,
    "type": "number",
+   "modus": "kopf",
    "q": "f(x) = 2(x + 1)² − 3. Berechne f(1).",
    "answer": 5,
    "explain": "2 · 2² − 3 = 8 − 3 = 5."

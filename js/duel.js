@@ -79,6 +79,7 @@ function play(ids, onDone) {
   const t0 = Date.now();
   runSession({
     items: ids.map(id => ({ id, kind: 'duel' })),
+    rate: false, // Duell: keine Selbstbewertung
     onEnd: ({ results, aborted }) => {
       if (aborted || results.length < ids.length) { onDone(null); return; }
       const r = ids.map(id => (results.find(x => x.id === id) || {}).ok ? '1' : '0').join('');
