@@ -2,12 +2,12 @@
 // Die App fragt nie von sich aus nach einem Fokus und startet keinen Test automatisch.
 import { store, dayNum, dayKey, keyToNum } from './store.js';
 import { content } from './content.js';
-import { h, backBar, toast, openSheet, closeSheet } from './ui.js';
+import { h, pageHead, fold, empty, toast, openSheet, closeSheet } from './ui.js';
 import { navigate } from './nav.js';
 import { runSession } from './session.js';
 import { FAECHER, TRAINING, fachName, profile } from './profile.js';
-import { focusState, subjectTopics, isUnlocked, examTopics, readiness, buildSprint, buildCheck, buildOverallCheck } from './learn.js';
-import { daysLeft } from './exams.js';
+import { focusState, subjectTopics, examTopics, readiness, resetUnstartedRound, refreshUnlocks, buildSprint, buildCheck, buildOverallCheck } from './learn.js';
+import { daysLeft, topicPicker, dayText } from './exams.js';
 
 const S = () => store.state;
 const subjName = s => (FAECHER.some(f => f[0] === s) || TRAINING.some(f => f[0] === s) ? fachName(s) : s);
@@ -30,51 +30,38 @@ export function focusLine(onChange) {
     row.append(b);
     return row;
   }
-  const t = h('button', 'link focus-on', `Fokus: ${subjName(f.subject)}${f.topics.length ? ` (${f.topics.length} Themen)` : ''} ${untilText(f)}${f.only ? ' · nur Fokus' : ''}`);
+  const t = h('button', 'link focus-on', `Fokus: ${subjName(f.subject)}${f.topics.length ? ` (${f.topics.length} ${f.topics.length === 1 ? 'Thema' : 'Themen'})` : ''} ${untilText(f)}${f.only ? ' · nur Fokus' : ''}`);
   t.onclick = () => navigate('/fokus');
   const x = h('button', 'focus-x', '✕'); x.setAttribute('aria-label', 'Fokus beenden');
-  x.onclick = () => { S().settings.focus = null; resetUnstartedRound(); store.save(); toast('Fokus beendet. Die Tagesrunde ist wieder gemischt.'); onChange(); };
+  x.onclick = () => { setFocus(null); toast('Fokus beendet. Die Tagesrunde ist wieder gemischt.'); onChange(); };
   row.append(t, x);
   return row;
 }
-// eine heute noch nicht begonnene Runde neu bauen lassen, damit der Fokus sofort wirkt
-function resetUnstartedRound() {
-  const r = S().round;
-  if (r && r.date === dayKey() && !r.results.length) S().round = null;
-}
+// Fokus setzen (oder mit null beenden): Karte und eine noch nicht begonnene Runde richten sich sofort danach
+function setFocus(f) { S().settings.focus = f; resetUnstartedRound(); refreshUnlocks(); store.save(); }
 
 // ---------- Seite „Fokus wählen“ ----------
 export function renderFocus(view) {
-  const cur = S().settings.focus;
+  const cur = focusState() ? S().settings.focus : null;
   const p = profile();
   const draft = cur ? JSON.parse(JSON.stringify(cur)) : { subject: '', topics: [], until: 'today', date: '', examId: '', only: false };
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/heute', 'Start'), h('h1', null, 'Fokus wählen'), h('p', 'muted', 'Solange der Fokus gilt, kommen etwa 80 % der Tagesrunde aus deinem Fokus. Die restlichen 20 % sind fällige Wiederholungen aus anderen Fächern, damit nichts verblasst.'));
+  box.append(pageHead('Fokus wählen', { back: ['/heute', 'Start'], sub: 'Etwa 80 % der Tagesrunde kommen dann aus deinem Fokus. Der Rest sind fällige Wiederholungen.' }));
 
-  // Fach
   const subjects = [...p.subjects.filter(s => subjectTopics(s).length), ...S().own.subjects.map(s => s.name)];
+  if (!subjects.length) {
+    box.append(empty('Du hast noch keine Fächer gewählt.', 'Fächer wählen', () => navigate('/angaben'), true));
+    view.append(box); return;
+  }
   const sBox = h('div', 'choices');
   const tBox = h('div', 'stack-s');
-  const drawTopics = () => {
-    tBox.replaceChildren();
-    if (!draft.subject) return;
-    const ts = subjectTopics(draft.subject).filter(t => isUnlocked(t.id) || draft.topics.includes(t.id));
-    tBox.append(h('p', 'eyebrow', 'Themen (optional)'), h('p', 'muted small', 'Ohne Auswahl zählt das ganze Fach.'));
-    const w = h('div', 'choices');
-    for (const t of ts.slice(0, 80)) {
-      const b = h('button', 'choice small-choice' + (draft.topics.includes(t.id) ? ' sel' : ''), t.name);
-      b.onclick = () => { const i = draft.topics.indexOf(t.id); if (i >= 0) draft.topics.splice(i, 1); else draft.topics.push(t.id); b.classList.toggle('sel'); };
-      w.append(b);
-    }
-    tBox.append(w);
-  };
+  const drawTopics = () => tBox.replaceChildren(...(draft.subject ? [topicPicker(draft.subject, draft.topics)] : []));
   for (const s of subjects) {
     const b = h('button', 'choice' + (draft.subject === s ? ' sel' : ''), subjName(s));
     b.onclick = () => { draft.subject = s; draft.topics = []; sBox.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); drawTopics(); };
     sBox.append(b);
   }
-  if (!subjects.length) sBox.append(h('p', 'muted small', 'Wähle zuerst Fächer im Profil.'));
-  box.append(h('p', 'eyebrow', 'Fach'), sBox, tBox);
+  box.append(block('Fach', sBox), tBox);
   drawTopics();
 
   // Dauer
@@ -84,7 +71,7 @@ export function renderFocus(view) {
   const exSel = h('select', 'date-input');
   for (const e of exams) exSel.append(new Option(`${e.name} (${new Date(e.date + 'T12:00:00').toLocaleDateString('de-DE', { day: 'numeric', month: 'short' })})`, e.id));
   if (draft.examId) exSel.value = draft.examId;
-  const extra = h('div');
+  const extra = h('div', 'stack-s');
   const drawExtra = () => extra.replaceChildren(...(draft.until === 'date' ? [dateIn] : draft.until === 'exam' ? [exams.length ? exSel : h('p', 'muted small', 'Noch keine Prüfung eingetragen.')] : []));
   for (const [v, l] of [['today', 'Nur heute'], ['date', 'Bis zu einem Datum'], ['exam', 'Bis zu einer Prüfung']]) {
     const b = h('button', 'choice' + (draft.until === v ? ' sel' : ''), l);
@@ -92,12 +79,12 @@ export function renderFocus(view) {
     dBox.append(b);
   }
   drawExtra();
-  box.append(h('p', 'eyebrow', 'Wie lange?'), dBox, extra);
+  box.append(block('Wie lange?', dBox, extra));
 
   // Nur Fokus
   const only = h('label', 'toggle-row');
   const cb = h('input'); cb.type = 'checkbox'; cb.checked = !!draft.only;
-  only.append(cb, h('span', null, 'Nur Fokus (100 %, keine Wiederholungen aus anderen Fächern)'));
+  only.append(cb, h('span', null, 'Nur Fokus, keine anderen Wiederholungen'));
   box.append(only);
 
   const go = h('button', 'btn primary wide', cur ? 'Fokus ändern' : 'Fokus starten');
@@ -105,28 +92,26 @@ export function renderFocus(view) {
     if (!draft.subject) { toast('Wähle ein Fach.'); return; }
     if (draft.until === 'date' && !/^\d{4}-\d{2}-\d{2}$/.test(dateIn.value)) { toast('Wähle ein Datum.'); return; }
     if (draft.until === 'exam' && !exams.length) { toast('Trag zuerst eine Prüfung ein.'); return; }
-    S().settings.focus = { subject: draft.subject, topics: draft.topics, until: draft.until, date: draft.until === 'date' ? dateIn.value : '', examId: draft.until === 'exam' ? exSel.value : '', only: cb.checked, set: dayNum() };
-    resetUnstartedRound();
-    store.save();
+    setFocus({ subject: draft.subject, topics: draft.topics, until: draft.until, date: draft.until === 'date' ? dateIn.value : '', examId: draft.until === 'exam' ? exSel.value : '', only: cb.checked, set: dayNum() });
     toast('Fokus gesetzt. Die Tagesrunde richtet sich danach.');
     navigate('/heute', { replace: true });
   };
   box.append(go);
   if (cur) {
     const end = h('button', 'link danger', 'Fokus beenden');
-    end.onclick = () => { S().settings.focus = null; resetUnstartedRound(); store.save(); navigate('/heute', { replace: true }); };
+    end.onclick = () => { setFocus(null); navigate('/heute', { replace: true }); };
     const w = h('div', 'center'); w.append(end); box.append(w);
   }
 
   // Gesamt-Test
-  const gt = h('div', 'card stack-s');
-  gt.append(h('h3', null, 'Gesamt-Test'), h('p', 'muted small', 'Eine einmalige Runde quer durch alle deine Fächer und Themen. Zeigt dir, wo du gerade stehst.'));
   const gb = h('button', 'btn wide', 'Gesamt-Test starten');
   gb.onclick = () => runCheck(buildOverallCheck(), 'Gesamt-Test', () => navigate('/fokus', { replace: true }));
-  gt.append(gb);
-  box.append(gt);
+  box.append(fold('Gesamt-Test', [h('p', 'muted small', 'Eine einmalige Runde quer durch deine Fächer und Themen. Sie zeigt dir, wo du gerade stehst.'), gb], 'Einmal quer durch alle Fächer'));
   view.append(box);
 }
+
+// Abschnitt mit kleiner Überschrift
+function block(title, ...els) { const g = h('section', 'group'); g.append(h('h2', 'group-title', title), ...els); return g; }
 
 // Ergebnis nach Gesamt- oder Abschluss-Test: pro Fach richtig/gesamt
 function runCheck(items, title, back, onResult) {
@@ -152,42 +137,46 @@ function runCheck(items, title, back, onResult) {
   });
 }
 
-// ---------- Startseite: Arbeits-Modus ----------
-export function workCards(onChange) {
-  const today = dayNum(), key = dayKey();
-  const list = S().exams.filter(e => e.sprints > 0 && e.date && daysLeft(e) >= 0).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 2);
-  return list.map(e => {
-    const d = daysLeft(e);
-    const ready = Math.round(readiness(e, today) * 100);
-    const c = h('div', 'card stack-s work-card');
-    const top = h('div', 'spread');
-    top.append(h('h3', null, e.name), h('span', 'pill', d === 0 ? 'heute' : d === 1 ? 'morgen' : `in ${d} Tagen`));
-    const bar = h('div', 'bar'); const fill = h('i'); fill.style.width = ready + '%'; bar.append(fill);
-    bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `Bereit für die Arbeit: ${ready} %`);
-    c.append(top, h('p', 'muted small', `Bereit für ${{ klassenarbeit: 'die Arbeit', test: 'den Test' }[e.kind] || 'die Prüfung'}: ${ready} %`), bar);
-    const topics = examTopics(e);
-    if (d === 0) {
-      c.append(h('p', 'small', 'Heute ist es so weit. Viel Erfolg! Danach laufen die Themen im normalen Lernplan weiter.'));
-    } else if (d === 1) {
-      if (e.final === key) c.append(h('p', 'small', `Abschluss-Test erledigt: ${e.finalScore} % richtig. Morgen schaffst du das.`));
-      else {
-        const b = h('button', 'btn primary wide', 'Abschluss-Test starten');
-        b.onclick = () => runCheck(buildCheck(topics, 20, 'final'), 'Abschluss-Test', onChange, score => { e.final = key; e.finalScore = score; store.save(); });
-        c.append(h('p', 'muted small', 'Morgen ist die Arbeit: ein Test mit allen Themen.'), b);
-      }
-    } else {
-      const done = e.log[key] || 0;
-      if (done >= e.sprints) c.append(h('p', 'small', `Heute alle ${e.sprints} ${e.sprints === 1 ? 'Sprint' : 'Sprints'} geschafft.`));
-      else {
-        const b = h('button', 'btn primary wide', `Sprint ${done + 1} von ${e.sprints} starten · 5 Min.`);
-        b.onclick = () => {
-          const items = buildSprint(topics);
-          if (!items.length) { toast('Für diese Themen gibt es noch keine Aufgaben.'); return; }
-          runSession({ items, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log[key] = (e.log[key] || 0) + 1; store.save(); } onChange(); } });
-        };
-        c.append(b);
-      }
-    }
-    return c;
-  });
+// ---------- Arbeits-Modus: Sprints und Abschluss-Test ----------
+// Was steht heute für diese Prüfung an? { label, start(danach) } oder null
+export function workDue(e) {
+  const d = daysLeft(e), key = dayKey();
+  if (!e.sprints || d == null || d < 1) return null;
+  const topics = examTopics(e);
+  if (!topics.length) return null;
+  if (d === 1) {
+    if (e.final === key) return null;
+    return { label: 'Abschluss-Test starten', start: after => runCheck(buildCheck(topics, 20, 'final'), 'Abschluss-Test', after, score => { e.final = key; e.finalScore = score; store.save(); after(); }) };
+  }
+  const done = (e.log || {})[key] || 0;
+  if (done >= e.sprints) return null;
+  return {
+    label: `Sprint ${done + 1} von ${e.sprints} starten · 5 Min.`,
+    start: after => {
+      const items = buildSprint(topics);
+      if (!items.length) { toast('Für diese Themen gibt es noch keine Aufgaben.'); return; }
+      runSession({ items, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log = e.log || {}; e.log[key] = (e.log[key] || 0) + 1; store.save(); } after(); } });
+    },
+  };
+}
+// Kurzer Satz zum heutigen Stand im Arbeits-Modus
+function workNote(e) {
+  const d = daysLeft(e), key = dayKey();
+  if (d === 0) return 'Heute ist es so weit. Viel Erfolg.';
+  if (d === 1) return e.final === key ? `Abschluss-Test erledigt: ${e.finalScore} % richtig. Morgen schaffst du das.` : e.sprints ? 'Morgen ist es so weit: ein Test mit allen Themen.' : '';
+  if (e.sprints && ((e.log || {})[key] || 0) >= e.sprints) return e.sprints === 1 ? 'Der Sprint für heute ist geschafft.' : e.sprints === 2 ? 'Beide Sprints für heute sind geschafft.' : `Alle ${e.sprints} Sprints für heute sind geschafft.`;
+  return '';
+}
+// Karte mit „Bereit“-Balken und dem Knopf für heute. name: Name der Prüfung mit anzeigen
+export function workCard(e, after, { name = true } = {}) {
+  const ready = Math.round(readiness(e) * 100);
+  const c = h('div', 'card work-card');
+  if (name) { const top = h('div', 'spread'); top.append(h('h3', null, e.name), h('span', 'pill', dayText(e))); c.append(top); }
+  const bar = h('div', 'bar'); const fill = h('i'); fill.style.width = ready + '%'; bar.append(fill);
+  bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `Bereit: ${ready} %`);
+  c.append(h('p', 'muted small', `Bereit: ${ready} %`), bar);
+  const note = workNote(e); if (note) c.append(h('p', 'small', note));
+  const due = workDue(e);
+  if (due) { const b = h('button', 'btn primary wide', due.label); b.onclick = () => due.start(after); c.append(b); }
+  return c;
 }

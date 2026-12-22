@@ -62,3 +62,51 @@ export async function shareFile(blob, name, title) {
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   return 'downloaded';
 }
+
+// ---------- Einheitliche Seiten-Bausteine (Update 3) ----------
+// Seitenkopf: optional Zurück, Überschrift, ein kurzer Satz darunter
+export function pageHead(title, { back = null, sub = '' } = {}) {
+  const w = h('header', 'page-head');
+  if (back) w.append(backBar(back[0], back[1]));
+  w.append(h('h1', null, title));
+  if (sub) w.append(h('p', 'muted', sub));
+  return w;
+}
+// Zeile in einer Liste: Titel, kleiner Text darunter, Wert rechts (oder ›)
+export function row({ title, sub = '', value = '', onClick, danger = false, label = '' }) {
+  const b = h('button', 'row-item' + (danger ? ' danger' : ''));
+  const l = h('span', 'row-text');
+  l.append(h('span', 'row-title', title));
+  if (sub) l.append(h('span', 'row-sub', sub));
+  b.append(l);
+  if (value !== '') b.append(h('span', 'row-value', String(value)));
+  b.append(h('span', 'row-arrow', '›'));
+  if (label) b.setAttribute('aria-label', label);
+  b.onclick = onClick;
+  return b;
+}
+// Gruppe: kleine Überschrift und eine Karte mit Zeilen
+export function group(title, rows) {
+  const s = h('section', 'group');
+  if (title) s.append(h('h2', 'group-title', title));
+  const c = h('div', 'card rows'); c.append(...rows.filter(Boolean));
+  s.append(c);
+  return s;
+}
+// Aufklappbarer Bereich für Selteneres
+export function fold(title, body, sub = '') {
+  const d = h('details', 'card fold');
+  const s = h('summary', 'fold-head');
+  const t = h('span', 'row-text'); t.append(h('span', 'row-title', title)); if (sub) t.append(h('span', 'row-sub', sub));
+  s.append(t, h('span', 'fold-arrow', '›'));
+  const b = h('div', 'fold-body'); b.append(...[].concat(body).filter(Boolean));
+  d.append(s, b);
+  return d;
+}
+// Leerer Zustand: ein freundlicher Satz und ein passender Knopf
+export function empty(text, label, onClick, primary = false) {
+  const c = h('div', 'card empty');
+  c.append(h('p', null, text));
+  if (label) { const b = h('button', 'btn' + (primary ? ' primary' : ''), label); b.onclick = onClick; c.append(b); }
+  return c;
+}

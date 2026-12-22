@@ -2,85 +2,145 @@
 // mit Tesseract.js direkt auf dem Gerät, automatische Aufgaben, Export und Import als Datei.
 import { store, sanitizeOwn } from './store.js';
 import { content, syncOwn } from './content.js';
-import { h, toast, backBar, shareFile } from './ui.js';
+import { h, pageHead, row, group, fold, empty, toast, shareFile } from './ui.js';
 import { navigate } from './nav.js';
 import { runSession } from './session.js';
 import { refreshSet, topicStats } from './learn.js';
 
 const uid = p => p + Math.random().toString(36).slice(2, 10);
 const own = () => store.state.own;
+const cardsN = n => (n === 1 ? '1 Karte' : `${n} Karten`), topicsN = n => (n === 1 ? '1 Thema' : `${n} Themen`);
 const changed = () => { store.save(); syncOwn(store.state.own); };
 
 // ---------- Übersicht ----------
 export function renderOwn(view) {
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/profil', 'Profil'), h('h1', null, 'Eigener Stoff'));
-  box.append(h('p', 'muted', 'Eigene Fächer, Themen und Karten. Jedes Thema wird ein Punkt auf deiner Karte und kommt in die Tagesrunde.'));
-  const acts = h('div', 'stack-s');
-  const add = h('button', 'btn primary wide', 'Neues Thema anlegen');
-  add.onclick = () => newTopic();
+  // leer gebliebene „Neues Thema“-Einträge wieder wegräumen
+  if (own().topics.some(t => t.name === 'Neues Thema' && !t.cards.length)) { own().topics = own().topics.filter(t => t.name !== 'Neues Thema' || t.cards.length); changed(); }
+  const topics = own().topics;
+  box.append(pageHead('Eigener Stoff', { back: ['/profil', 'Profil'], sub: topics.length ? 'Jedes Thema ist ein Punkt auf deiner Karte und kommt in die Tagesrunde.' : '' }));
   const scan = h('button', 'btn wide', 'Vokabeln abfotografieren');
   scan.onclick = () => newTopic(true);
-  acts.append(add, scan);
-  box.append(acts);
-
-  const subs = own().subjects;
-  if (!own().topics.length) box.append(h('p', 'muted center', 'Noch nichts angelegt. Leg los mit einem Thema, zum Beispiel „Latein · Lektion 5“.'));
-  const groups = [...subs.map(s => [s.id, s.name]), ['', 'Ohne Fach']];
-  for (const [sid, sname] of groups) {
-    const ts = own().topics.filter(t => t.subject === sid);
-    if (!ts.length) continue;
-    const c = h('div', 'card');
-    c.append(h('p', 'eyebrow', sname));
-    const list = h('div', 'list');
-    for (const t of ts) {
-      const it = h('button', 'list-item plain');
-      const st = topicStats(t.id);
-      const left = h('div', 'stack-s'); left.style.gap = '2px';
-      left.append(h('span', null, t.name), h('span', 'pct', `${t.cards.length} Karten · ${Math.round(st.brightness * 100)} %`));
-      it.append(left, h('span', 'pct', '›'));
-      it.onclick = () => navigate('/stoff/' + t.id);
-      list.append(it);
-    }
-    c.append(list);
-    box.append(c);
+  if (!topics.length) box.append(empty('Noch nichts angelegt. Leg los, zum Beispiel mit „Latein, Lektion 5“.', 'Neues Thema anlegen', () => newTopic(), true), scan);
+  else {
+    const add = h('button', 'btn primary wide', 'Neues Thema anlegen');
+    add.onclick = () => newTopic();
+    const acts = h('div', 'stack-s'); acts.append(add, scan);
+    box.append(acts);
+  }
+  const known = new Set(own().subjects.map(s => s.id));
+  for (const [sid, sname] of [...own().subjects.map(s => [s.id, s.name]), ['', 'Ohne Fach']]) {
+    const ts = topics.filter(t => (known.has(t.subject) ? t.subject : '') === sid);
+    if (ts.length) box.append(group(sname, ts.map(t => row({ title: t.name, sub: t.cards.length === 1 ? 'Eine Karte' : `${t.cards.length} Karten`, value: Math.round(topicStats(t.id).brightness * 100) + ' %', onClick: () => navigate('/stoff/' + t.id) }))));
   }
 
-  const io = h('div', 'card stack');
-  io.append(h('h2', null, 'Mit Freunden teilen'), h('p', 'muted small', 'Exportiere deinen Stoff als Datei und schick sie weiter. Wer sie importiert, bekommt deine Themen und Karten, nicht deinen Fortschritt.'));
-  const ex = h('button', 'btn primary wide', 'Allen Stoff teilen');
+  const ex = h('button', 'btn wide', 'Allen Stoff teilen');
+  ex.disabled = !topics.length;
   ex.onclick = () => exportOwn();
   const im = h('button', 'btn wide', 'Stoff importieren');
   const file = h('input'); file.type = 'file'; file.accept = '.json,application/json'; file.hidden = true;
   im.onclick = () => file.click();
   file.onchange = async () => { const f = file.files[0]; file.value = ''; if (f) importOwn(await f.text()); };
-  io.append(ex, im, file);
-  box.append(io);
+  box.append(fold('Teilen und importieren', [h('p', 'muted small', 'Schick deinen Stoff als Datei weiter. Wer sie importiert, bekommt deine Themen und Karten, nicht deinen Fortschritt.'), ex, im, file], 'Stoff als Datei verschicken'));
   view.append(box);
 }
 
 function newTopic(scan = false) {
   const t = { id: uid('ot-'), subject: own().subjects[0] ? own().subjects[0].id : '', name: 'Neues Thema', kind: 'vocab', langA: 'Latein', langB: 'Deutsch', created: Date.now(), cards: [] };
   own().topics.push(t);
+  infoOpen = t.id;
   changed();
   navigate('/stoff/' + t.id + (scan ? '/foto' : ''));
 }
 
 // ---------- Thema bearbeiten ----------
+let infoOpen = ''; // Thema, dessen Angaben gerade aufgeklappt sind
 export function renderOwnTopic(view, id, mode) {
   const t = own().topics.find(x => x.id === id);
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/stoff', 'Eigener Stoff'));
-  if (!t) { box.append(h('p', 'muted', 'Dieses Thema gibt es nicht mehr.')); view.append(box); return; }
+  const back = ['/stoff', 'Eigener Stoff'];
+  if (!t) { box.append(pageHead('Eigener Stoff', { back }), empty('Dieses Thema gibt es nicht mehr.', 'Zum eigenen Stoff', () => navigate('/stoff'))); view.append(box); return; }
   if (mode === 'foto') return renderScan(view, box, t);
+  const head = pageHead(t.name, { back });
+  box.append(head);
 
-  const name = h('input', 'answer-input title-input'); name.value = t.name; name.maxLength = 60; name.setAttribute('aria-label', 'Name des Themas');
-  name.onchange = () => { t.name = name.value.trim().slice(0, 60) || 'Eigenes Thema'; changed(); };
-  box.append(name);
+  const acts = h('div', 'stack-s');
+  const play = h('button', 'btn primary wide', 'Üben');
+  play.onclick = () => { const items = refreshSet(t.id, Math.min(10, t.cards.length * 2)); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate('/stoff/' + t.id, { replace: true }) }); };
+  const scan = h('button', 'btn grow', 'Foto');
+  scan.setAttribute('aria-label', 'Karten per Foto hinzufügen');
+  scan.onclick = () => navigate('/stoff/' + t.id + '/foto');
+  const share = h('button', 'btn grow', 'Teilen');
+  share.setAttribute('aria-label', 'Thema teilen');
+  share.onclick = () => exportOwn(t);
+  const two = h('div', 'row'); two.append(scan, share);
+  acts.append(play, two);
+  const hint = h('p', 'muted small'); acts.append(hint);
+  // Knöpfe und Hinweis passen immer zur Zahl der Karten
+  const sync = () => {
+    const n = t.cards.length;
+    play.disabled = n < 2; share.disabled = !n; hint.hidden = n >= 4;
+    hint.textContent = n < 2 ? 'Zum Üben brauchst du mindestens 2 Karten.' : 'Ab 4 Karten gibt es auch Auswahl- und Zuordnungsaufgaben.';
+  };
+  sync();
+  box.append(acts, topicInfo(t, head));
 
+  // Karten
+  const c = h('section', 'group');
+  c.append(h('h2', 'group-title', 'Karten'));
+  const cols = t.kind === 'vocab' ? [t.langA || 'Wort', t.langB || 'Übersetzung'] : t.kind === 'term' ? ['Begriff', 'Definition'] : ['Frage', 'Antwort'];
+  const list = h('div', 'cards-edit');
+  const rowFor = card => {
+    const r = h('div', 'card-row');
+    const a = h('input', 'cell-in'); a.value = card.a; a.placeholder = cols[0]; a.maxLength = 300;
+    const b = h('input', 'cell-in'); b.value = card.b; b.placeholder = cols[1]; b.maxLength = 300;
+    const ex = h('input', 'cell-in ex'); ex.value = card.ex; ex.placeholder = t.kind === 'vocab' ? 'Beispielsatz (optional)' : t.kind === 'term' ? 'Beispiel (optional)' : 'Erklärung (optional)'; ex.maxLength = 300;
+    const del = h('button', 'icon-btn', '×'); del.setAttribute('aria-label', 'Karte löschen');
+    const save = () => { card.a = a.value.trim().slice(0, 300); card.b = b.value.trim().slice(0, 300); card.ex = ex.value.trim().slice(0, 300); changed(); };
+    a.onchange = save; b.onchange = save; ex.onchange = save;
+    del.onclick = () => { t.cards = t.cards.filter(x => x !== card); changed(); r.remove(); sync(); };
+    r.append(a, b, del, ex);
+    return r;
+  };
+  t.cards.forEach(card => list.append(rowFor(card)));
+  const addRow = h('div', 'card-row new');
+  const na = h('input', 'cell-in'); na.placeholder = cols[0];
+  const nb = h('input', 'cell-in'); nb.placeholder = cols[1];
+  const ok = h('button', 'icon-btn plus', '+'); ok.setAttribute('aria-label', 'Karte hinzufügen');
+  const addCard = () => {
+    const a = na.value.trim(), b = nb.value.trim();
+    if (!a || !b) { toast('Bitte beide Seiten ausfüllen.'); return; }
+    const card = { id: uid('c'), a: a.slice(0, 300), b: b.slice(0, 300), ex: '' };
+    t.cards.push(card); changed();
+    list.append(rowFor(card)); na.value = ''; nb.value = ''; na.focus();
+    sync();
+  };
+  ok.onclick = addCard;
+  nb.onkeydown = e => { if (e.key === 'Enter') addCard(); };
+  addRow.append(na, nb, ok);
+  const cc = h('div', 'card stack-s'); cc.append(list, addRow);
+  c.append(cc);
+  box.append(c);
+
+  const del = h('button', 'link danger', 'Thema löschen');
+  del.onclick = () => {
+    if (!confirm(`„${t.name}“ mit ${cardsN(t.cards.length)} löschen? Das lässt sich nicht rückgängig machen.`)) return;
+    own().topics = own().topics.filter(x => x !== t); changed(); navigate('/stoff', { replace: true });
+  };
+  const dw = h('div', 'center'); dw.append(del);
+  box.append(dw);
+  view.append(box);
+}
+
+// Angaben zum Thema: Name, Fach, Art der Karten, Sprachen (bei neuen Themen aufgeklappt)
+const KIND_NAMES = [['vocab', 'Vokabeln'], ['term', 'Begriff und Definition'], ['qa', 'Frage und Antwort']];
+function topicInfo(t, head) {
+  const field = (text, el, tag = 'label') => { const w = h(tag, 'field'); w.append(h('span', 'group-title', text), el); return w; };
+  const again = () => navigate('/stoff/' + t.id, { replace: true });
+  const name = h('input', 'answer-input small-input'); name.value = t.name; name.maxLength = 60;
+  name.onchange = () => { t.name = name.value.trim().slice(0, 60) || 'Eigenes Thema'; head.querySelector('h1').textContent = t.name; changed(); };
   // Fach wählen oder neu anlegen
-  const fRow = h('div', 'row');
-  const sel = h('select', 'date-input'); sel.style.flex = '1';
+  const sel = h('select', 'date-input');
   sel.append(new Option('Ohne Fach', ''));
   for (const s of own().subjects) sel.append(new Option(s.name, s.id));
   sel.append(new Option('+ Neues Fach …', '__new'));
@@ -89,91 +149,31 @@ export function renderOwnTopic(view, id, mode) {
     if (sel.value === '__new') {
       const n = (prompt('Name des Fachs (z. B. Latein)') || '').trim().slice(0, 40);
       if (n) { const s = { id: uid('os-'), name: n }; own().subjects.push(s); t.subject = s.id; }
-      changed(); navigate('/stoff/' + t.id, { replace: true }); return;
+      changed(); again(); return;
     }
     t.subject = sel.value; changed();
   };
-  fRow.append(sel);
-  box.append(fRow);
-
-  // Art der Karten
   const kind = h('div', 'choices');
-  for (const [k, label] of [['vocab', 'Vokabeln'], ['term', 'Begriff und Definition'], ['qa', 'Frage und Antwort']]) {
-    const b = h('button', 'choice' + (t.kind === k ? ' sel' : ''), label);
-    b.onclick = () => { t.kind = k; changed(); navigate('/stoff/' + t.id, { replace: true }); };
+  for (const [k, label] of KIND_NAMES) {
+    const b = h('button', 'choice small-choice' + (t.kind === k ? ' sel' : ''), label);
+    b.onclick = () => { t.kind = k; changed(); again(); };
     kind.append(b);
   }
-  box.append(kind);
+  const body = [field('Name', name), field('Fach', sel), field('Art der Karten', kind, 'div')];
   if (t.kind === 'vocab') {
     const langs = h('div', 'row');
-    const la = h('input', 'answer-input small-input'); la.value = t.langA; la.placeholder = 'Sprache links';
-    const lb = h('input', 'answer-input small-input'); lb.value = t.langB; lb.placeholder = 'Sprache rechts';
+    const la = h('input', 'answer-input small-input'); la.value = t.langA; la.placeholder = 'Sprache links'; la.setAttribute('aria-label', 'Sprache links');
+    const lb = h('input', 'answer-input small-input'); lb.value = t.langB; lb.placeholder = 'Sprache rechts'; lb.setAttribute('aria-label', 'Sprache rechts');
     la.onchange = () => { t.langA = la.value.trim().slice(0, 20); changed(); };
     lb.onchange = () => { t.langB = lb.value.trim().slice(0, 20); changed(); };
     langs.append(la, h('span', 'muted', '→'), lb);
-    box.append(langs);
+    body.push(field('Sprachen', langs, 'div'));
   }
-
-  const acts = h('div', 'row');
-  const play = h('button', 'btn primary', 'Üben');
-  play.style.flex = '1';
-  play.disabled = t.cards.length < 2;
-  play.onclick = () => { const items = refreshSet(t.id, Math.min(10, t.cards.length * 2)); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate('/stoff/' + t.id, { replace: true }) }); };
-  const scan = h('button', 'btn', 'Foto');
-  scan.onclick = () => navigate('/stoff/' + t.id + '/foto');
-  const share = h('button', 'btn', 'Teilen');
-  share.disabled = !t.cards.length;
-  share.setAttribute('aria-label', 'Thema teilen');
-  share.onclick = () => exportOwn(t);
-  acts.append(play, scan, share);
-  box.append(acts);
-  if (t.cards.length < 4) box.append(h('p', 'muted small', 'Ab 4 Karten erzeugt Lumen auch Auswahl- und Zuordnungsaufgaben.'));
-
-  // Karten
-  const c = h('div', 'card stack-s');
-  c.append(h('p', 'eyebrow', `${t.cards.length} Karten`));
-  const head = t.kind === 'vocab' ? [t.langA || 'Wort', t.langB || 'Übersetzung'] : t.kind === 'term' ? ['Begriff', 'Definition'] : ['Frage', 'Antwort'];
-  const list = h('div', 'cards-edit');
-  const rowFor = card => {
-    const r = h('div', 'card-row');
-    const a = h('input', 'cell-in'); a.value = card.a; a.placeholder = head[0]; a.maxLength = 300;
-    const b = h('input', 'cell-in'); b.value = card.b; b.placeholder = head[1]; b.maxLength = 300;
-    const ex = h('input', 'cell-in ex'); ex.value = card.ex; ex.placeholder = t.kind === 'vocab' ? 'Beispielsatz (optional)' : t.kind === 'term' ? 'Beispiel (optional)' : 'Erklärung (optional)'; ex.maxLength = 300;
-    const del = h('button', 'icon-btn', '×'); del.setAttribute('aria-label', 'Karte löschen');
-    const save = () => { card.a = a.value.trim().slice(0, 300); card.b = b.value.trim().slice(0, 300); card.ex = ex.value.trim().slice(0, 300); changed(); };
-    a.onchange = save; b.onchange = save; ex.onchange = save;
-    del.onclick = () => { t.cards = t.cards.filter(x => x !== card); changed(); r.remove(); };
-    r.append(a, b, del, ex);
-    return r;
-  };
-  t.cards.forEach(card => list.append(rowFor(card)));
-  c.append(list);
-  const addRow = h('div', 'card-row new');
-  const na = h('input', 'cell-in'); na.placeholder = head[0];
-  const nb = h('input', 'cell-in'); nb.placeholder = head[1];
-  const ok = h('button', 'icon-btn plus', '+'); ok.setAttribute('aria-label', 'Karte hinzufügen');
-  const addCard = () => {
-    const a = na.value.trim(), b = nb.value.trim();
-    if (!a || !b) { toast('Bitte beide Seiten ausfüllen.'); return; }
-    const card = { id: uid('c'), a: a.slice(0, 300), b: b.slice(0, 300), ex: '' };
-    t.cards.push(card); changed();
-    list.append(rowFor(card)); na.value = ''; nb.value = ''; na.focus();
-    play.disabled = t.cards.length < 2;
-  };
-  ok.onclick = addCard;
-  nb.onkeydown = e => { if (e.key === 'Enter') addCard(); };
-  addRow.append(na, nb, ok);
-  c.append(addRow);
-  box.append(c);
-
-  const del = h('button', 'link danger', 'Thema löschen');
-  del.onclick = () => {
-    if (!confirm(`„${t.name}“ mit ${t.cards.length} Karten löschen? Das lässt sich nicht rückgängig machen.`)) return;
-    own().topics = own().topics.filter(x => x !== t); changed(); navigate('/stoff', { replace: true });
-  };
-  const dw = h('div', 'center'); dw.append(del);
-  box.append(dw);
-  view.append(box);
+  const subject = own().subjects.find(s => s.id === t.subject);
+  const f = fold('Angaben', body, [subject ? subject.name : 'Ohne Fach', KIND_NAMES.find(k => k[0] === t.kind)?.[1]].filter(Boolean).join(' · '));
+  f.open = infoOpen === t.id;
+  f.addEventListener('toggle', () => { if (f.isConnected) infoOpen = f.open ? t.id : ''; });
+  return f;
 }
 
 // ---------- Foto: Texterkennung auf dem Gerät ----------
@@ -255,14 +255,14 @@ export async function recognize(fileOrCanvas, langs, onProgress) {
 }
 
 function renderScan(view, box, t) {
-  box.append(h('h1', null, 'Vokabeln abfotografieren'));
-  box.append(h('p', 'muted', 'Fotografiere eine Seite aus deinem Vokabelbuch. Die Texterkennung läuft komplett auf deinem Handy. Das Foto wird nicht gespeichert, nur der erkannte Text.'));
+  box.append(pageHead('Vokabeln abfotografieren', { back: ['/stoff/' + t.id, t.name], sub: 'Die Texterkennung läuft auf deinem Handy. Das Foto wird nicht gespeichert, nur der erkannte Text.' }));
   const langRow = h('div', 'row');
   const la = h('select', 'date-input'); const lb = h('select', 'date-input');
-  for (const s of [la, lb]) { s.style.flex = '1'; for (const l of Object.keys(LANGS)) s.append(new Option(l, l)); }
+  for (const s of [la, lb]) { s.classList.add('grow'); for (const l of Object.keys(LANGS)) s.append(new Option(l, l)); }
   la.value = LANGS[t.langA] ? t.langA : 'Latein'; lb.value = LANGS[t.langB] ? t.langB : 'Deutsch';
   langRow.append(la, h('span', 'muted', '→'), lb);
-  box.append(h('p', 'eyebrow', 'Sprachen auf der Seite'), langRow);
+  const lf = h('div', 'field'); lf.append(h('span', 'group-title', 'Sprachen auf der Seite'), langRow);
+  box.append(lf);
   const file = h('input'); file.type = 'file'; file.accept = 'image/*'; file.setAttribute('capture', 'environment'); file.hidden = true;
   const take = h('button', 'btn primary wide', 'Foto aufnehmen oder auswählen');
   take.onclick = () => file.click();
@@ -282,6 +282,7 @@ function renderScan(view, box, t) {
       status.replaceChildren();
       t.langA = la.value; t.langB = lb.value;
       showPairs(table, t, pairs);
+      if (pairs.length) { take.classList.remove('primary'); take.textContent = 'Anderes Foto wählen'; } // Haupt-Knopf ist jetzt „Ausgewählte speichern“
     } catch (e) {
       console.warn(e);
       status.replaceChildren(h('p', 'muted', 'Die Texterkennung hat nicht geklappt. Versuch es mit einem helleren, geraden Foto.'));
@@ -292,7 +293,7 @@ function renderScan(view, box, t) {
 
 export function showPairs(table, t, pairs) {
   table.hidden = false;
-  table.replaceChildren(h('p', 'eyebrow', `${pairs.length} Zeilen erkannt · prüfen und korrigieren`));
+  table.replaceChildren(h('p', 'eyebrow', `${pairs.length === 1 ? '1 Zeile' : pairs.length + ' Zeilen'} erkannt · prüfen und korrigieren`));
   if (!pairs.length) { table.append(h('p', 'muted', 'Kein Text gefunden.')); return; }
   const have = new Set(t.cards.map(c => c.a.toLowerCase()));
   const rows = pairs.map(([a, b]) => {
@@ -315,7 +316,7 @@ export function showPairs(table, t, pairs) {
       t.cards.push({ id: uid('c'), a: a.slice(0, 300), b: b.slice(0, 300), ex: '' }); n++;
     }
     changed();
-    toast(`${n} Karten gespeichert.`);
+    toast(`${cardsN(n)} gespeichert.`);
     navigate('/stoff/' + t.id, { replace: true });
   };
   table.append(save);
@@ -347,7 +348,7 @@ function importOwn(text) {
   try { inc = parseOwnFile(text); } catch (e) { alert(e.message); return; }
   const cards = inc.topics.reduce((a, t) => a + t.cards.length, 0);
   if (!inc.topics.length) { alert('In der Datei sind keine Themen.'); return; }
-  if (!confirm(`${inc.topics.length} Themen mit ${cards} Karten übernehmen?`)) return;
+  if (!confirm(`${topicsN(inc.topics.length)} mit ${cardsN(cards)} übernehmen?`)) return;
   // neue IDs vergeben, damit nichts Vorhandenes überschrieben wird
   const map = {};
   for (const s of inc.subjects) {
@@ -358,6 +359,6 @@ function importOwn(text) {
     own().topics.push({ ...t, id: uid('ot-'), subject: map[t.subject] || '', cards: t.cards.map(c => ({ ...c, id: uid('c') })) });
   }
   changed();
-  toast(`${inc.topics.length} Themen übernommen.`);
+  toast(`${topicsN(inc.topics.length)} übernommen.`);
   navigate('/stoff', { replace: true });
 }

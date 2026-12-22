@@ -1,0 +1,61 @@
+/* Karte und „Themen zum Wiederholen“ (Update 3). Design-Werte stehen in app.css. */
+
+/* ---------- Karte: immer dunkelblau, auch im hellen Design ---------- */
+.map-wrap { position: fixed; inset: 0; background: #0F1E3D; }
+.map-wrap canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; display: block; }
+.map-head { position: absolute; top: calc(var(--s8) + var(--safe-t)); left: var(--s5); right: var(--s5); color: #E9EEF7; pointer-events: none; }
+.map-head p { color: #8A94A6; font-size: var(--t-s); }
+.map-legend { position: absolute; left: var(--s5); right: var(--s5); bottom: calc(var(--tab-h) + var(--safe-b) + var(--s3)); display: flex; gap: var(--s4); font-size: var(--t-xs); color: #8A94A6; pointer-events: none; flex-wrap: wrap; }
+.map-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: var(--s1); vertical-align: -1px; }
+.map-fit { position: absolute; right: var(--s4); top: calc(var(--s3) + var(--safe-t)); background: rgba(255,255,255,.08); color: #C9D3E6; border: 0; border-radius: var(--r-m); height: var(--tap); padding: 0 var(--s4); font-size: var(--t-s); cursor: pointer; }
+.map-legend .lg-glow { background: #6EA8FF; box-shadow: 0 0 8px #6EA8FF; }
+.map-legend .lg-grey { background: #8A94A6; }
+.map-legend .lg-due { border: 1px dashed #C9D3E6; }
+.help-float { position: absolute; left: var(--s4); right: var(--s4); bottom: calc(var(--tab-h) + var(--safe-b) + var(--s8)); z-index: 5; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+.map-wrap { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.map-head { top: calc(var(--s4) + var(--safe-t)); left: var(--s5); right: var(--s5); display: grid; gap: var(--s1); }
+.map-head h1 { font-size: var(--t-2xl); line-height: 1.25; }
+.map-head p { min-height: 1.45em; font-size: var(--t-s); color: #9AA5B8; }
+.map-fit { top: calc(var(--s4) + var(--safe-t)); right: var(--s4); min-height: var(--tap); height: auto; padding: 0 var(--s4); border-radius: var(--r-m); font-size: var(--t-s); }
+/* weicher Rand, damit verschobene Punkte nicht durch Kopf und Legende scheinen */
+.map-head, .map-foot { isolation: isolate; }
+.map-head::before, .map-foot::before { content: ""; position: absolute; z-index: -1; left: calc(-1 * var(--s5)); right: calc(-1 * var(--s5)); pointer-events: none; }
+.map-head::before { top: calc(-1 * var(--s4) - var(--safe-t)); bottom: calc(-1 * var(--s2)); background: linear-gradient(to top, rgba(15, 30, 61, 0), #0F1E3D var(--s4)); }
+.map-foot::before { top: calc(-1 * var(--s2)); bottom: calc(-1 * var(--s3) - var(--tab-h) - var(--safe-b)); background: linear-gradient(to bottom, rgba(15, 30, 61, 0), #0F1E3D var(--s3)); }
+.map-foot { position: absolute; left: var(--s4); right: var(--s4); bottom: calc(var(--tab-h) + var(--safe-b) + var(--s3)); display: grid; gap: var(--s3); max-width: 528px; margin: 0 auto; }
+.map-wrap .btn.primary { background: var(--glow); border-color: var(--glow); color: #0B1630; }
+.map-foot .btn { font-size: var(--t-m); padding: var(--s2) var(--s3); }
+.map-legend { position: static; min-width: 0; display: flex; flex-wrap: nowrap; justify-content: center; gap: var(--s4); overflow: hidden; white-space: nowrap; font-size: var(--t-xs); line-height: 1.5; min-height: calc(1.5 * var(--t-xs)); color: #9AA5B8; }
+.map-legend > span { display: inline-flex; align-items: center; gap: var(--s1); }
+.map-legend i { flex: none; margin: 0 2px 0 0; }
+.map-legend .lg-glow { margin-left: var(--s2); }
+.map-legend.tight { gap: var(--s2); }
+.map-legend.tight > span:first-child { display: none; }
+.map-wrap .mark-icon, .mark-icon { position: static; width: 15px; height: 15px; flex: none; touch-action: auto; }
+.map-wrap .help-float { left: 0; right: 0; bottom: calc(100% + var(--s3)); -webkit-user-select: text; user-select: text; }
+.map-empty { position: absolute; left: var(--s5); right: var(--s5); top: 50%; transform: translateY(-60%); max-width: 420px; margin: 0 auto; }
+.map-empty .card { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .12); color: #E9EEF7; }
+
+/* Blatt zu einem Punkt */
+.map-sheet h2 { padding-right: var(--s8); overflow-wrap: anywhere; }
+.map-remove { justify-self: center; font-size: var(--t-s); }
+.map-topics { margin: 0 calc(-1 * var(--s4)); }
+.map-topics .row-item { color: var(--text); }
+.map-locked { cursor: default; }
+.map-locked .row-title { color: var(--muted); font-weight: 400; }
+
+/* ---------- Themen zum Wiederholen ---------- */
+.rep-chips { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.rep-chip { min-height: var(--tap); padding: 0 var(--s4); display: inline-flex; align-items: center; gap: var(--s2); border: 1px solid var(--line); border-radius: var(--r-full); background: var(--card); color: var(--text); font-size: var(--t-m); font-weight: 600; cursor: pointer; }
+.rep-chip .rep-n { font-size: var(--t-s); font-weight: 400; color: var(--muted); }
+.rep-chip[aria-pressed="true"] { border-color: var(--link); background: var(--ok-bg); color: var(--link); }
+.rep-chip[aria-pressed="true"] .rep-n { color: inherit; }
+.rep-item { color: var(--text); }
+.rep-item[aria-checked="true"] { background: var(--ok-bg); }
+.rep-check { flex: none; width: 24px; height: 24px; border: 2px solid var(--muted); border-radius: var(--s2); position: relative; }
+.rep-item[aria-checked="true"] .rep-check { background: var(--link); border-color: var(--link); }
+.rep-item[aria-checked="true"] .rep-check::after { content: ""; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px; border: solid var(--card); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.rep-foot { position: sticky; bottom: calc(var(--tab-h) + var(--safe-b) + var(--s3)); z-index: 2; }
+.rep-foot { isolation: isolate; }
+.rep-foot::before { content: ""; position: absolute; z-index: -1; left: calc(-1 * var(--s5)); right: calc(-1 * var(--s5)); top: calc(-1 * var(--s4)); bottom: calc(-1 * var(--s5)); background: linear-gradient(to top, var(--bg) 60%, transparent); pointer-events: none; }
+.rep-foot .btn { box-shadow: 0 4px 18px rgba(15, 30, 61, .22); }

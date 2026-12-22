@@ -29,7 +29,13 @@ function render(p) {
 export function navigate(p, { replace = false } = {}) {
   if (!p.startsWith('/')) p = '/' + p;
   if (location.hash === '#' + p) { renderFn(p); return; }
-  if (replace) { history.replaceState(null, '', '#' + p); render(p); }
+  if (replace) {
+    // Ziel ist genau die Seite davor: zurückgehen, sonst stünde sie zweimal im Verlauf (toter Zurück-Tipp)
+    if (visited.length >= 2 && visited[visited.length - 2] === p && !overlayOpen()) { history.back(); return; }
+    history.replaceState(null, '', '#' + p);
+    visited.pop(); visited.push(p);
+    renderFn(p);
+  }
   else location.hash = p; // löst hashchange → render aus
 }
 

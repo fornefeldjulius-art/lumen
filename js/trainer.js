@@ -1,18 +1,19 @@
 // Prüfungstrainer: Module aus data/modules/*.json (ZP10, Abitur …). Neue Module brauchen keinen neuen Code.
 import { store } from './store.js';
 import { content, loadLand } from './content.js';
-import { h, backBar, closeSheet, toast, openSheet } from './ui.js';
+import { h, pageHead, row, group, fold, empty, closeSheet, toast, openSheet } from './ui.js';
 import { navigate, currentPath } from './nav.js';
 import { topicStats, isUnlocked, refreshSet } from './learn.js';
 import { runSession } from './session.js';
 import { openWriting, writingStatus } from './write.js';
 import { profile, suggestModules } from './profile.js';
-import { examList } from './exams.js';
+import { examList, daysLeft } from './exams.js';
+import { workDue, workCard } from './focus.js';
 
 const modById = id => content.modules.find(m => m.id === id);
 export function myModules() {
   const p = profile();
-  const ids = p.modules && p.modules.length ? p.modules : suggestModules(p);
+  const ids = p.onboarded || (p.modules || []).length ? p.modules || [] : suggestModules(p);
   return ids.map(modById).filter(Boolean);
 }
 
@@ -23,33 +24,66 @@ export function practiceTopic(topicId, n) {
   closeSheet(() => runSession({ items: list, onEnd: () => navigate(back, { replace: true }) }));
 }
 
-// ---------- Seite „Prüfen“ ----------
+// ---------- Seite „Prüfungen“ ----------
+// Haupt-Knopf: der nächste Sprint oder Abschluss-Test von heute, sonst „Prüfung eintragen“.
 export function renderTrainer(view) {
   const box = h('div', 'stack fade-in');
-  box.append(h('h1', null, 'Prüfungen'));
-  box.append(examList());
-  box.append(landCard());
-  box.append(h('p', 'eyebrow', 'Prüfungstrainer'));
+  box.append(pageHead('Prüfungen'));
+  const again = () => navigate('/pruefen', { replace: true });
+  const add = () => navigate('/pruefung/neu');
+  const main = store.state.exams.filter(e => e.date && daysLeft(e) >= 0).sort((a, b) => a.date.localeCompare(b.date)).find(workDue) || null;
+  const addBtn = primary => { const b = h('button', 'btn wide' + (primary ? ' primary' : ''), 'Prüfung eintragen'); b.onclick = add; return b; };
+  if (!store.state.exams.length) box.append(empty('Noch keine Prüfungen.', 'Prüfung eintragen', add, true));
+  else if (main) box.append(workCard(main, again), ...examList(main), addBtn(false));
+  else box.append(addBtn(true), ...examList());
+
   const mine = myModules();
-  for (const m of mine) box.append(moduleCard(m, true));
-  if (!mine.length) box.append(h('p', 'muted small', 'Noch kein Modul gewählt. Unten findest du alle Module.'));
-  const others = content.modules.filter(m => !mine.includes(m));
-  if (others.length) {
-    box.append(h('p', 'eyebrow', 'Weitere Module'));
-    for (const m of others) box.append(moduleCard(m, false));
-  }
+  if (mine.length) box.append(group('Prüfungstrainer', mine.map(moduleRow)));
+  if (content.modules.length) box.append(moduleFold(mine));
+  const land = landFold(); if (land) box.append(land);
   view.append(box);
 }
 
-// Prüfungen des eigenen Bundeslands aus content/laender (nur sichere Angaben, sonst Hinweis)
-function landCard() {
+const moduleRow = m => row({ title: m.name, sub: m.long || '', onClick: () => navigate('/modul/' + m.id) });
+
+// Alle Module: antippen öffnet sie, der Knopf legt sie in „Prüfungstrainer“ oder nimmt sie heraus
+let modulesOpen = false;
+function moduleFold(mine) {
+  const list = h('div', 'list');
+  for (const m of [...mine, ...content.modules.filter(x => !mine.includes(x))]) {
+    const active = mine.includes(m);
+    const it = h('div', 'list-item');
+    const open = h('button', 'pick row-text');
+    open.append(h('span', 'row-title', m.name), h('span', 'row-sub', m.long || ''));
+    open.onclick = () => navigate('/modul/' + m.id);
+    const tog = h('button', 'btn small-btn', active ? 'Entfernen' : 'Hinzufügen');
+    tog.setAttribute('aria-label', `${m.name} ${active ? 'entfernen' : 'hinzufügen'}`);
+    tog.onclick = () => {
+      const p = profile();
+      const ids = mine.map(x => x.id), y = window.scrollY;
+      p.modules = active ? ids.filter(x => x !== m.id) : [...ids, m.id];
+      store.save();
+      navigate('/pruefen', { replace: true });
+      window.scrollTo(0, y); // Stelle und offene Liste behalten
+    };
+    it.append(open, tog);
+    list.append(it);
+  }
+  const others = content.modules.length - mine.length;
+  const f = fold('Weitere Module', list, others ? `${others} zum Hinzufügen` : 'Module entfernen');
+  f.open = modulesOpen;
+  f.addEventListener('toggle', () => { if (f.isConnected) modulesOpen = f.open; });
+  return f;
+}
+
+// Prüfungen des eigenen Bundeslands aus content/laender (nur sichere Angaben, sonst Hinweis). Lädt erst beim Aufklappen.
+function landFold() {
   const p = profile();
-  if (p.stage === 'studium' || p.stage === 'beruf') return h('div');
-  const c = h('div', 'card stack-s');
-  c.append(h('p', 'eyebrow', 'Deine Prüfungen · ' + (p.land || 'Bundesland')));
-  const body = h('div', 'stack-s'); c.append(body);
+  if (p.stage === 'studium' || p.stage === 'beruf') return null;
+  const body = h('div', 'stack-s');
   body.append(h('p', 'muted small', 'Lädt …'));
-  loadLand(p.land).then(l => {
+  const f = fold('Prüfungen in ' + (p.land || 'deinem Bundesland'), body, 'Teile, Zeiten und Hilfsmittel');
+  f.addEventListener('toggle', () => loadLand(p.land).then(l => {
     body.replaceChildren();
     if (!l) { body.append(h('p', 'muted small', 'Für dein Bundesland ist noch nichts hinterlegt.')); return; }
     const abi = p.grade >= 11 || (p.examTypes || []).includes('Abitur');
@@ -59,14 +93,14 @@ function landCard() {
     const more = h('button', 'btn wide', p.focus && p.focus.length ? 'Schwerpunkte bearbeiten' : 'Schwerpunktthemen eintragen');
     more.onclick = () => navigate('/angaben');
     body.append(h('p', 'muted small', content.laenderHinweis), more);
-  });
-  return c;
+  }), { once: true });
+  return f;
 }
 
 function examInfo(x) {
   const det = h('details', 'exam-info');
   det.append(h('summary', null, x.name + (x.verifiziert ? '' : ' · noch nicht geprüft')));
-  const d = h('div', 'stack-s'); d.style.gap = '4px'; d.style.paddingTop = '6px';
+  const d = h('div', 'stack-s');
   det.append(d);
   if (x.verifiziert && x.teile.length) {
     for (const t of x.teile) d.append(h('p', 'small', `${t.name}: ${t.ca ? 'ca. ' : ''}${t.minuten} Minuten · ${t.hilfsmittel || 'Hilfsmittel siehe Vorgaben'}`));
@@ -82,51 +116,39 @@ function examInfo(x) {
   return det;
 }
 
-function moduleCard(m, active) {
-  const c = h('div', 'card stack-s');
-  const top = h('div', 'spread');
-  const left = h('div', 'stack-s'); left.style.gap = '2px';
-  left.append(h('h2', null, m.name), h('span', 'muted small', m.long || ''));
-  top.append(left);
-  c.append(top);
-  const row = h('div', 'row');
-  const open = h('button', active ? 'btn primary' : 'btn', 'Öffnen'); open.style.flex = '1';
-  open.onclick = () => navigate('/modul/' + m.id);
-  row.append(open);
-  const tog = h('button', 'btn', active ? 'Entfernen' : 'Hinzufügen');
-  tog.onclick = () => {
-    const p = profile();
-    if (!p.modules || !p.modules.length) p.modules = myModules().map(x => x.id);
-    if (active) p.modules = p.modules.filter(x => x !== m.id); else p.modules.push(m.id);
-    store.save();
-    navigate('/pruefen', { replace: true });
-  };
-  row.append(tog);
-  c.append(row);
-  return c;
-}
-
 // ---------- Modul-Seite ----------
 export function renderModule(view, id) {
   const m = modById(id);
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/pruefen', 'Prüfen'));
-  if (!m) { box.append(h('p', 'muted', 'Dieses Modul gibt es nicht.')); view.append(box); return; }
-  box.append(h('p', 'eyebrow', m.region || ''), h('h1', null, m.name));
-  if (m.long) box.append(h('p', 'muted', m.long));
-  if (Array.isArray(m.modi) && m.modi.length) box.append(modeCard(m));
-  for (const s of m.sections) box.append(section(s));
+  const back = ['/pruefen', 'Prüfungen'];
+  if (!m) { box.append(pageHead('Modul', { back }), empty('Dieses Modul gibt es nicht.', 'Zu den Prüfungen', () => navigate('/pruefen'))); view.append(box); return; }
+  box.append(pageHead(m.name, { back, sub: [m.region, m.long].filter(Boolean).join(' · ') }));
+  // Haupt-Knopf ist nur der erste Übungs-Knopf der Seite
+  let used = false;
+  const btnClass = ok => { const c = 'btn wide' + (ok && !used ? ' primary' : ''); if (ok) used = true; return c; };
+  if (Array.isArray(m.modi) && m.modi.length) box.append(modeCard(m, btnClass));
+  const special = m.sections.map(s => s.special && content.byTopic[s.special.topic] && s.special).filter(Boolean);
+  if (special.length) {
+    const c = h('div', 'card stack-s');
+    for (const sp of special) { const b = h('button', btnClass(true), sp.label || 'Starten'); b.onclick = () => practiceTopic(sp.topic, sp.n || 10); c.append(b); }
+    box.append(c);
+  }
+  const g = h('section', 'group');
+  g.append(h('h2', 'group-title', 'Bereiche'), ...m.sections.map(section));
+  if (m.sections.length === 1) g.querySelector('.fold').open = true;
+  box.append(g);
   view.append(box);
 }
 
 // Prüfungsteile getrennt üben (z. B. Teil A ohne, Teil B mit Hilfsmitteln): Aufgaben aus allen Bereichen des Moduls
-function modeCard(m) {
+function modeCard(m, btnClass) {
   const c = h('div', 'card stack-s');
   c.append(h('h2', null, m.modiTitel || 'Wie in der Prüfung'));
   for (const mo of m.modi) {
     const pool = modePool(m, mo);
-    const b = h('button', 'btn primary wide', mo.label || 'Üben');
-    b.disabled = !pool.flat().length;
+    const some = !!pool.flat().length;
+    const b = h('button', btnClass(some), mo.label || 'Üben');
+    b.disabled = !some;
     b.onclick = () => startMode(mo.gewichte ? weightedPool(m, mo) : pool, mo.n || 8, mo.gewichte, mo.einstieg ? res => showGaps(m, pool, res) : null);
     c.append(b);
     if (mo.note) c.append(h('p', 'muted small', mo.note));
@@ -171,13 +193,13 @@ function showGaps(m, pool, results) {
   const list = h('div', 'list');
   for (const r of rows) {
     const it = h('div', 'list-item');
-    const left = h('div', 'stack-s'); left.style.gap = '2px';
+    const left = h('div', 'row-text');
     left.append(h('span', null, r.s.title), h('span', 'pct', `${r.ok} von ${r.n} richtig${r.ok < r.n ? ' · Lücke' : ' · sicher'}`));
     it.append(left);
     if (r.ok < r.n) {
       // schwächstes Thema des Bereichs üben
       const tid = (r.s.topics || []).filter(t => content.byTopic[t]).sort((a, b) => topicStats(a).brightness - topicStats(b).brightness)[0];
-      const b = h('button', 'btn', 'Üben'); b.style.minHeight = '44px';
+      const b = h('button', 'btn small-btn', 'Üben');
       b.onclick = () => practiceTopic(tid, 8);
       it.append(b);
     }
@@ -207,48 +229,25 @@ function startMode(pool, n, weights, onDone) {
   runSession({ items: out, onEnd: ({ results, aborted } = {}) => { navigate(back, { replace: true }); if (onDone && !aborted && results && results.length) setTimeout(() => onDone(results), 350); } });
 }
 
+// Ein Bereich zum Aufklappen: Themen und Schreibaufgaben, antippen startet sie
 function section(s) {
-  const c = h('div', 'card stack');
-  const head = h('div', 'stack-s');
-  head.append(h('h2', null, s.title));
-  if (s.note) head.append(h('p', 'muted small', s.note));
-  c.append(head);
-  if (s.special && content.byTopic[s.special.topic]) {
-    const b = h('button', 'btn primary wide', s.special.label || 'Starten');
-    b.onclick = () => practiceTopic(s.special.topic, s.special.n || 10);
-    c.append(b);
-  }
-  const list = h('div', 'list');
-  for (const tid of s.topics || []) {
-    const t = content.byTopic[tid];
-    if (!t) continue;
-    const st = topicStats(tid);
-    const it = h('div', 'list-item');
-    const left = h('div', 'stack-s'); left.style.gap = '2px';
-    left.append(h('span', null, t.name), h('span', 'pct', `${Math.round(st.brightness * 100)} %${st.due ? ' · ' + st.due + ' fällig' : ''}${isUnlocked(tid) ? '' : ' · noch nicht auf der Karte'}`));
-    const b = h('button', 'btn', 'Üben'); b.style.minHeight = '44px'; b.style.padding = '8px 16px';
-    b.onclick = () => practiceTopic(tid, 8);
-    it.append(left, b);
-    list.append(it);
-  }
-  c.append(list);
+  const body = [];
+  if (s.note) body.push(h('p', 'muted small', s.note));
+  const topics = (s.topics || []).filter(tid => content.byTopic[tid]);
+  const rows = topics.map(tid => {
+    const t = content.byTopic[tid], st = topicStats(tid);
+    return row({
+      title: t.name, value: Math.round(st.brightness * 100) + ' %', label: `${t.name} üben`, onClick: () => practiceTopic(tid, 8),
+      sub: [st.due ? st.due + ' fällig' : '', isUnlocked(tid) ? '' : 'noch nicht auf der Karte'].filter(Boolean).join(' · '),
+    });
+  });
+  if (rows.length) { const l = h('div', 'rows'); l.append(...rows); body.push(l); }
   const ws = (s.writing || []).map(w => content.writing.find(p => p.id === w)).filter(Boolean);
   if (ws.length) {
-    const wrap = h('div', 'stack-s');
-    wrap.append(h('p', 'eyebrow', 'Schreiben · mit Musterlösung und Checkliste'));
-    const wl = h('div', 'list');
-    for (const p of ws) {
-      const it = h('div', 'list-item');
-      const left = h('div', 'stack-s'); left.style.gap = '2px';
-      left.append(h('span', null, p.title), h('span', 'pct', `${p.label} · ${writingStatus(p.id)}`));
-      const b = h('button', 'btn', 'Schreiben'); b.style.minHeight = '44px'; b.style.padding = '8px 14px';
-      const back = currentPath();
-      b.onclick = () => openWriting(p, () => navigate(back, { replace: true }));
-      it.append(left, b);
-      wl.append(it);
-    }
-    wrap.append(wl);
-    c.append(wrap);
+    const back = currentPath();
+    const l = h('div', 'rows');
+    l.append(...ws.map(p => row({ title: p.title, sub: `${p.label} · ${writingStatus(p.id)}`, onClick: () => openWriting(p, () => navigate(back, { replace: true })) })));
+    body.push(h('p', 'eyebrow', 'Schreiben mit Musterlösung und Checkliste'), l);
   }
-  return c;
+  return fold(s.title, body, [rows.length ? (rows.length === 1 ? 'Ein Thema' : `${rows.length} Themen`) : '', ws.length ? (ws.length === 1 ? 'eine Schreibaufgabe' : `${ws.length} Schreibaufgaben`) : ''].filter(Boolean).join(' · '));
 }

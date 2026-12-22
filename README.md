@@ -2,7 +2,7 @@
 
 Online: https://fornefeldjulius-art.github.io/lumen/
 
-Lern-Webseite fürs Handy: jeden Tag eine ruhige Runde mit 15 Aufgaben, dazu eine Gehirn-Karte,
+Lern-Webseite fürs Handy: jeden Tag eine ruhige Runde, dazu eine Gehirn-Karte,
 die heller leuchtet, je mehr du kannst. Reines HTML, CSS und JavaScript, ohne Server, 0 Euro.
 
 ## Online stellen mit GitHub Pages (einmalig, etwa 10 Minuten)
@@ -22,13 +22,13 @@ die heller leuchtet, je mehr du kannst. Reines HTML, CSS und JavaScript, ohne Se
 
 **Wichtig zu wissen**
 - Die Home-Bildschirm-App auf dem iPhone hat einen eigenen Speicher, getrennt von Safari. Lerne immer in derselben App.
-- Der Fortschritt liegt nur auf dem Gerät. Unter **Profil → Backup exportieren** sicherst du ihn als Datei.
+- Der Fortschritt liegt nur auf dem Gerät. Unter **Profil → Einstellungen** sicherst du ihn als Datei.
 - Das Repository ist öffentlich: Wer den GitHub-Link kennt, kann Code und Aufgaben lesen. Die Sperre schützt die App,
   nicht die Dateien. Im Code steht nur der SHA-256-Hash des Codes, nie der Code selbst.
 
 ## Duelle
 
-Unter **Profil → Duell starten** spielst du 8 Aufgaben und schickst den Link (WhatsApp, iMessage …). Wer ihn öffnet,
+Unter **Profil → Duell** spielst du 8 Aufgaben und schickst den Link (WhatsApp, iMessage …). Wer ihn öffnet,
 braucht den Lumen-Code, spielt dieselben Aufgaben und schickt das Ergebnis als Link zurück. Öffne ihn, dann siehst du
 den Vergleich. Es gibt keinen Server: alles steckt im Link. Hinweis fürs iPhone: Links aus Nachrichten öffnen in Safari,
 nicht in der App auf dem Home-Bildschirm.
@@ -109,6 +109,11 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
   Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` zum Freischalten).
+  `shots.mjs` startet einen eigenen Webserver. Mit `LUMEN_PORT=93xx` laufen mehrere Tests gleichzeitig.
+- Klick-Tests ohne Code, mit eigenem Server und Browser (`tools/ui.mjs`): `node tools/ui-teil1.mjs leer|voll|auf|dunkel|gross|kind|ablauf|sonntag`,
+  `node tools/ui-teil2.mjs` (Karte), `node tools/ui-teil3.mjs` (Flamme), `node tools/ui-fixes.mjs <Teil>` (behobene Fehler).
+  Weitere Testseiten: `tools/maptest.html`, `tools/flametest.html`.
+- Meilensteine der Flamme ändern: Konstante `MEILENSTEINE` oben in `js/flame.js`.
 
 
 ## Kopf oder Papier

@@ -4,9 +4,7 @@ import { store } from './store.js';
 import { content } from './content.js';
 import { textCard } from './media.js';
 import { overlay } from './nav.js';
-import { toast } from './ui.js';
-
-const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+import { h } from './ui.js';
 
 function draft(id) {
   const w = store.state.writing || (store.state.writing = {});
@@ -27,7 +25,7 @@ export function openWriting(p, onClose) {
   const d = draft(p.id);
   const top = h('div', 's-top');
   const close = h('button', 's-close', '×'); close.setAttribute('aria-label', 'Schließen');
-  const title = h('span', 'muted small', p.label); title.style.flex = '1';
+  const title = h('span', 'muted small grow', p.label);
   top.append(close, title);
   const body = h('div', 's-body');
   const foot = h('div', 's-foot');

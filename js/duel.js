@@ -4,10 +4,10 @@
 import { store } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
+import { inPlan, fitsLevel } from './learn.js';
 import { questionText } from './album.js';
-import { copyText, toast, backBar } from './ui.js';
+import { h, pageHead, row, group, empty, copyText, toast } from './ui.js';
 
-const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const N = 8;
 const OK_TYPES = new Set(['mc', 'gap', 'number', 'match', 'order', 'tf', 'error']);
 
@@ -41,15 +41,28 @@ export function parseDuel(hash) {
 }
 
 // ---------- Duell anlegen ----------
-function pickTasks() {
-  const want = { de: 3, ma: 2, en: 2, lo: 1 };
-  const out = [];
-  for (const [sid, n] of Object.entries(want)) {
-    const pool = content.topics.filter(t => t.subject === sid && !t.special)
-      .flatMap(t => content.taskList[t.id])
-      .filter(t => OK_TYPES.has(t.type) && t.lv <= 2 && !t.text && !t.listen);
-    for (let k = 0; k < n && pool.length; k++) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0].id);
-  }
+export function pickTasks() {
+  // Nur Stoff meiner Klasse und Fächer, reihum aus den Fächern (Deutsch, Mathe, Englisch zuerst). Eigener Stoff geht
+  // nicht: den kennt das andere Handy nicht. Reicht es nicht für 8 Aufgaben, kommen weitere Fächer meiner Klasse dazu.
+  const fill = (ok, out, used) => {
+    const pools = {};
+    for (const t of content.topics) {
+      if (t.own || t.special || !ok(t)) continue;
+      const list = (content.taskList[t.id] || []).filter(k => OK_TYPES.has(k.type) && k.lv <= 2 && !k.text && !k.listen && !used.has(k.id));
+      if (list.length) (pools[t.subject] = pools[t.subject] || []).push(...list);
+    }
+    const order = Object.keys(pools).sort((a, b) => (['de', 'ma', 'en'].includes(b) - ['de', 'ma', 'en'].includes(a)) || Math.random() - 0.5);
+    for (let k = 0; out.length < N && order.some(s => pools[s].length); k++) {
+      const pool = pools[order[k % order.length]];
+      if (!pool.length) continue;
+      const t = pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
+      used.add(t.id); out.push(t.id);
+    }
+    return out;
+  };
+  const used = new Set();
+  const out = fill(inPlan, [], used);
+  if (out.length < N) fill(fitsLevel, out, used);
   return out.sort(() => Math.random() - 0.5);
 }
 const duels = () => store.state.duels || (store.state.duels = {});
@@ -92,7 +105,7 @@ export async function startNewDuel(ui) {
   const name = await askName(ui);
   const d = { id: Math.random().toString(36).slice(2, 10), ids: pickTasks(), created: Date.now() };
   play(d.ids, res => {
-    if (!res) { ui.go('heute'); return; }
+    if (!res) { ui.go('duell'); return; }
     d.a = { n: name, ...res }; d.role = 'a';
     duels()[d.id] = d; store.save();
     ui.go('duell', d.id);
@@ -114,17 +127,33 @@ export function receiveDuel(d, ui) {
 }
 
 // ---------- Ansicht ----------
+// Übersicht (#/duell): Duell starten, offene und gespielte Duelle
+function duelOverview(view, ui) {
+  const box = h('div', 'stack fade-in');
+  const list = duelList();
+  box.append(pageHead('Duell', { back: ['/profil', 'Profil'], sub: 'Dieselben 8 Aufgaben für euch beide. Wer hat mehr richtig?' }));
+  const start = () => startNewDuel(ui);
+  if (!list.length) { box.append(empty('Noch keine Duelle. Fordere eine Freundin oder einen Freund heraus.', 'Duell starten', start, true)); view.append(box); return; }
+  const b = h('button', 'btn primary wide', 'Duell starten'); b.onclick = start;
+  box.append(b);
+  const open = list.filter(isOpen), rest = list.filter(d => !isOpen(d));
+  const line = d => row({ title: duelStatus(d), sub: d.created > 1e12 ? new Date(d.created).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' }) : '', onClick: () => ui.go('duell', d.id) });
+  if (open.length) box.append(group('Wartet auf dich', open.map(line)));
+  if (rest.length) box.append(group('Deine Duelle', rest.slice(0, 20).map(line)));
+  view.append(box);
+}
+
 export function renderDuel(view, id, ui) {
+  if (!id) return duelOverview(view, ui);
   const d = duels()[id];
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/heute', 'Start'));
-  if (!d) { box.append(h('p', 'muted', 'Dieses Duell gibt es nicht mehr.')); view.append(box); return; }
+  const head = (title, sub = '') => pageHead(title, { back: ['/duell', 'Duelle'], sub });
+  if (!d) { box.append(head('Duell'), empty('Dieses Duell gibt es nicht mehr.', 'Zu den Duellen', () => ui.go('duell'))); view.append(box); return; }
   const me = store.state.settings.name || 'Du';
 
   // B hat noch nicht gespielt
   if (d.role === 'b' && !d.b) {
-    box.append(h('p', 'eyebrow', 'Duell'), h('h1', null, `${d.a.n} fordert dich heraus`));
-    box.append(h('p', 'muted', `${d.ids.length} Aufgaben aus Deutsch, Mathe, Englisch und Logik. ${d.a.n} hatte ${score(d.a)} von ${d.ids.length} richtig.`));
+    box.append(head(`${d.a.n} fordert dich heraus`, `${d.ids.length} Aufgaben aus Deutsch, Mathe, Englisch und Logik. ${d.a.n} hatte ${score(d.a)} von ${d.ids.length} richtig.`));
     box.append(h('p', 'muted small', 'Keine Uhr läuft mit. Bei Gleichstand zählt die Zeit.'));
     const go = h('button', 'btn primary wide', 'Duell annehmen');
     go.onclick = async () => {
@@ -142,8 +171,7 @@ export function renderDuel(view, id, ui) {
 
   // A wartet auf Antwort
   if (d.role === 'a' && !d.b) {
-    box.append(h('p', 'eyebrow', 'Duell'), h('h1', null, `${score(d.a)} von ${d.ids.length} richtig`));
-    box.append(h('p', 'muted', `In ${fmtTime(d.a.t)}. Schick den Link an eine Freundin oder einen Freund. Wer mehr richtig hat, gewinnt.`));
+    box.append(head(`${score(d.a)} von ${d.ids.length} richtig`, `In ${fmtTime(d.a.t)}. Schick den Link an eine Freundin oder einen Freund. Wer mehr richtig hat, gewinnt.`));
     box.append(shareButton(d, `Lumen-Duell: Ich habe ${score(d.a)} von ${d.ids.length}. Schaffst du mehr?`, 'Herausforderung senden'));
     box.append(h('p', 'muted small', 'Wer den Link öffnet, braucht den Lumen-Code. Das Ergebnis kommt als Link zurück: einfach öffnen.'));
     box.append(questionList(d));
@@ -154,18 +182,16 @@ export function renderDuel(view, id, ui) {
   // Vergleich
   const sa = score(d.a), sb = score(d.b);
   let winner = sa > sb ? d.a : sb > sa ? d.b : d.a.t < d.b.t ? d.a : d.b.t < d.a.t ? d.b : null;
-  const head = h('div', 'card navy stack-s center');
-  head.append(h('p', 'eyebrow', 'Duell-Ergebnis'));
+  const res = h('div', 'card navy stack-s center');
   const sc = h('div', 'duel-score');
   sc.append(player(d.a, winner === d.a), h('span', 'duel-vs', ':'), player(d.b, winner === d.b));
-  head.append(sc);
-  head.append(h('p', null, winner ? `${winner.n} gewinnt${sa === sb ? ' (schneller)' : ''}.` : 'Unentschieden.'));
-  box.append(head);
+  res.append(sc, h('p', null, winner ? `${winner.n} gewinnt${sa === sb ? ' (schneller)' : ''}.` : 'Unentschieden.'));
+  box.append(head('Duell-Ergebnis'), res);
   if (d.role === 'b') {
     box.append(shareButton(d, `Lumen-Duell: ${d.a.n} ${sa} : ${sb} ${d.b.n}`, `Ergebnis an ${d.a.n} senden`));
   }
   box.append(questionList(d));
-  if (d.role !== 'x') box.append(h('p', 'muted small center', `Gespielt als ${me}.`));
+  if (d.role !== 'x' && store.state.settings.name) box.append(h('p', 'muted small center', `Gespielt als ${me}.`));
   view.append(box);
 }
 
@@ -176,14 +202,13 @@ function player(p, win) {
 }
 
 function questionList(d) {
-  const card = h('div', 'card');
-  card.append(h('p', 'eyebrow', 'Die Aufgaben'));
-  if (d.b) card.append(h('p', 'muted small', `Links ${d.a.n}, rechts ${d.b.n}`));
-  const list = h('div', 'list');
+  const card = h('section', 'group');
+  card.append(h('h2', 'group-title', d.b ? `Die Aufgaben · links ${d.a.n}, rechts ${d.b.n}` : 'Die Aufgaben'));
+  const list = h('div', 'card list');
   d.ids.forEach((id, i) => {
     const t = content.tasks[id];
     const it = h('div', 'list-item');
-    const q = h('span', 'small', questionText(t)); q.style.flex = '1';
+    const q = h('span', 'small grow', questionText(t));
     const marks = h('span', 'duel-marks');
     marks.append(mark(d.a, i));
     if (d.b) marks.append(mark(d.b, i));
@@ -207,11 +232,13 @@ function shareButton(d, text, label) {
   return b;
 }
 
+const isOpen = d => d.role === 'b' && !d.b;
+export const openDuels = () => duelList().filter(isOpen);
 export function duelList() {
   return Object.values(duels()).sort((a, b) => b.created - a.created);
 }
 export function duelStatus(d) {
   if (d.role === 'b' && !d.b) return `${d.a.n} wartet auf dich`;
-  if (!d.b) return `wartet auf Antwort · du ${score(d.a)}/${d.ids.length}`;
+  if (!d.b) return `Wartet auf Antwort · du ${score(d.a)}/${d.ids.length}`;
   return `${d.a.n} ${score(d.a)} : ${score(d.b)} ${d.b.n}`;
 }

@@ -1,9 +1,9 @@
 // Kindermodus (Klasse 1–4): Vorlesen und Eltern-Bereich.
 import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
-import { h, backBar, toast } from './ui.js';
+import { h, pageHead, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { kidMode, topicStats, visibleTopic, isUnlocked } from './learn.js';
+import { kidMode, topicStats, visibleTopic, isUnlocked, resetUnstartedRound, refreshUnlocks } from './learn.js';
 
 // ---------- Vorlesen (Sprachausgabe des Geräts, Deutsch) ----------
 export function canSpeakDe() { return 'speechSynthesis' in window; }
@@ -35,7 +35,7 @@ let unlockedUntil = 0; // nach richtiger Rechenaufgabe 10 Minuten offen
 
 export function renderParents(view) {
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/heute', 'Start'), h('h1', null, 'Für Eltern'));
+  box.append(pageHead('Für Eltern', { back: ['/heute', 'Start'] }));
   if (Date.now() > unlockedUntil) {
     const a = 13 + Math.floor(Math.random() * 27), b = 12 + Math.floor(Math.random() * 7);
     const c = h('div', 'card stack');
@@ -78,10 +78,10 @@ export function renderParents(view) {
   set.append(h('h2', null, 'Einstellungen'));
   const row = (label, opts, cur, pick) => {
     const r = h('div', 'stack-s'); r.append(h('span', 'muted small', label));
-    const w = h('div', 'row');
+    const w = h('div', 'choices'); w.setAttribute('role', 'group'); w.setAttribute('aria-label', label);
     for (const [v, l] of opts) {
-      const b = h('button', 'btn' + (v === cur ? ' primary' : ''), l); b.style.flex = '1';
-      b.onclick = () => { pick(v); store.save(); view.replaceChildren(); renderParents(view); };
+      const b = h('button', 'choice' + (v === cur ? ' sel' : ''), l); b.setAttribute('aria-pressed', String(v === cur));
+      b.onclick = () => { pick(v); resetUnstartedRound(); refreshUnlocks(); store.save(); view.replaceChildren(); renderParents(view); };
       w.append(b);
     }
     r.append(w); return r;
@@ -90,14 +90,14 @@ export function renderParents(view) {
     row('Tägliche Lernzeit', [[5, '5 Minuten'], [10, '10 Minuten']], p.minutes, v => (p.minutes = v)),
     row('Vorlesen', [[true, 'An'], [false, 'Aus']], !!p.readAloud, v => (p.readAloud = v)),
     row('Klasse', [[1, '1'], [2, '2'], [3, '3'], [4, '4']], p.grade, v => (p.grade = v)),
-    row('Ansicht', [[true, 'Kindermodus'], [false, 'Normal']], kidMode(), v => { p.kidMode = v; document.body.classList.toggle('kid', kidMode()); }),
+    row('Ansicht', [[true, 'Kindermodus'], [false, 'Normal']], kidMode(), v => { p.kidMode = v; setTimeout(() => navigate('/eltern'), 0); }),
   );
   if (!canSpeakDe()) set.append(h('p', 'muted small', 'Dieses Gerät unterstützt keine Sprachausgabe.'));
   box.append(set);
 
   const more = h('div', 'card stack-s');
-  more.append(h('h2', null, 'Daten'), h('p', 'muted small', 'Alle Daten bleiben auf diesem Gerät. Unter „Profil“ kannst du den Fortschritt als Datei sichern.'));
-  const b = h('button', 'btn wide', 'Zu „Profil“ (Sichern, Profile wechseln)');
+  more.append(h('h2', null, 'Daten'), h('p', 'muted small', 'Alle Daten bleiben auf diesem Gerät. Unter „Profil → Einstellungen“ sicherst du den Fortschritt, unter „Erweitert“ wechselst du Profile.'));
+  const b = h('button', 'btn wide', 'Zum Profil');
   b.onclick = () => navigate('/profil');
   more.append(b);
   box.append(more);

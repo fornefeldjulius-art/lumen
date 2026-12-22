@@ -2,14 +2,12 @@
 import { content } from './content.js';
 import { renderers, fmtNumber } from './tasks.js';
 import { recordAnswer, refreshUnlocks, isPaperTask, rateLast, GRADE, wantsFree, freeVersion, typoFix, isHard } from './learn.js';
-import { toast } from './ui.js';
+import { h, toast } from './ui.js';
 import { store, dayNum } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
 import { kidMode } from './learn.js';
 import { readAloudButton } from './kids.js';
-
-const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
 // ---------- Aktive Lernzeit ----------
 // Die Uhr läuft nur, solange die App sichtbar ist; pro Aufgabe zählen höchstens 3 Minuten.
@@ -94,20 +92,20 @@ export function solutionOf(task) {
 const REPORT_KINDS = ['Antwort ist falsch', 'Frage ist unklar', 'Tippfehler', 'Anderes'];
 function reportPanel(task, onClose) {
   const box = h('div', 'report-box card stack-s');
-  box.append(h('h3', null, 'Fehler in dieser Aufgabe melden'), h('p', 'muted small', 'Die Meldung bleibt auf deinem Handy. Unter „Profil → Gemeldete Fehler“ kannst du alle Meldungen als Datei exportieren.'));
+  box.append(h('h3', null, 'Fehler in dieser Aufgabe melden'), h('p', 'muted small', 'Die Meldung bleibt auf deinem Handy. Unter „Profil → Einstellungen → Erweitert“ kannst du alle Meldungen als Datei exportieren.'));
   let kind = '';
   const ch = h('div', 'choices');
   for (const k of REPORT_KINDS) { const b = h('button', 'choice small-choice', k); b.onclick = () => { kind = k; ch.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); send.disabled = false; }; ch.append(b); }
   const note = h('textarea', 'answer-input report-note'); note.maxLength = 300; note.rows = 2; note.placeholder = 'Was stimmt nicht? (optional)';
   const row = h('div', 'row');
-  const send = h('button', 'btn primary', 'Melden'); send.disabled = true; send.style.flex = '1';
+  const send = h('button', 'btn grow', 'Melden'); send.disabled = true;
   const no = h('button', 'btn', 'Abbrechen');
   send.onclick = () => {
     const st = store.state; if (!Array.isArray(st.reports)) st.reports = [];
     const topic = content.byTopic[task.topic];
     st.reports.push({ id: task.id, topic: topic ? topic.name : '', q: String(task.q || task.prompt || '').slice(0, 200), kind, note: note.value.trim().slice(0, 300), day: dayNum() });
     if (st.reports.length > 200) st.reports.splice(0, st.reports.length - 200);
-    store.save(); toast('Danke! Die Meldung liegt unter „Profil → Gemeldete Fehler“.'); onClose();
+    store.save(); toast('Danke. Die Meldung liegt unter „Einstellungen → Erweitert“.'); onClose();
   };
   no.onclick = onClose;
   row.append(send, no);
@@ -138,6 +136,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   root.innerHTML = '';
   root.className = 'session' + (exam ? ' exam' : '');
   document.body.style.overflow = 'hidden';
+  if (kidMode()) pause = null; // im Kindermodus gibt es keinen Profil-Tab zum Fortsetzen
   const pausable = !!(round || pause) && !exam;
   const top = h('div', 's-top');
   const close = h('button', 's-close' + (pausable ? ' s-pause' : ''), pausable ? 'Pause' : '×');
@@ -178,7 +177,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     document.body.style.overflow = '';
     // Pause: Übung mit offenen Aufgaben merken, um genau dort weiterzumachen
     if (pause) {
-      if (aborted && idx > 0 && idx < items.length) { store.state.paused = { label: pause.label, items: items.map(i => ({ id: i.id, kind: i.kind || '' })), idx, day: dayNum() }; store.save(); toast('Pausiert. Auf der Startseite geht es genau hier weiter.'); }
+      if (aborted && idx > 0 && idx < items.length) { store.state.paused = { label: pause.label, items: items.map(i => ({ id: i.id, kind: i.kind || '' })), idx, day: dayNum() }; store.save(); toast('Pausiert. Unter Profil geht es genau hier weiter.'); }
       else if (resumed || !aborted) { if (resumed) { store.state.paused = null; store.save(); } }
     }
     if (round && aborted && idx < items.length) toast('Pausiert. „Weiter lernen“ bringt dich genau hierher zurück.');
@@ -224,11 +223,11 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
       const log = examLog.find(x => x.id === it.id);
       const row = h('div', 'eval-item ' + (!log ? 'skip' : log.ok ? 'ok' : 'bad'));
       row.append(h('span', 'eval-mark', !log ? '–' : log.ok ? '✓' : '✗'));
-      const txt = h('div', 'stack-s'); txt.style.gap = '4px';
+      const txt = h('div', 'row-text');
       txt.append(h('span', 'small', `${k + 1}. ${String(t.q || t.prompt || '').replace(/_{3,}/g, '…').slice(0, 160)}`));
       if (!log || !log.ok) {
         const sol = (log && log.solution) || solutionOf(t);
-        if (sol) { const p = h('span', 'small sol', 'Lösung: ' + sol); p.style.whiteSpace = 'pre-line'; txt.append(p); }
+        if (sol) { txt.append(h('span', 'small sol', 'Lösung: ' + sol)); }
         if (t.explain) txt.append(h('span', 'muted small', t.explain));
       }
       row.append(txt); list.append(row);
@@ -241,9 +240,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
 
   function riddleIntro() {
     body.innerHTML = '';
-    const box = h('div', 'stack fade-in');
-    box.style.paddingTop = '12vh';
-    box.style.textAlign = 'center';
+    const box = h('div', 'stack riddle-intro fade-in');
     box.append(h('div', 'riddle-badge', 'Tagesrätsel'));
     box.append(h('h2', null, 'Zum Schluss: ein Rätsel für heute.'));
     box.append(h('p', 'muted', 'Lass dir Zeit. Es gibt keine Uhr.'));
@@ -444,7 +441,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
 function feedback(area, task, ok, info, fresh) {
   const fb = h('div', 'feedback ' + (ok ? 'right' : 'wrong'));
   fb.append(h('h3', null, ok ? 'Richtig' : 'Nicht ganz'));
-  if (!ok && info.solution) { const s = h('p', 'sol', info.solution); s.style.whiteSpace = 'pre-line'; fb.append(s); }
+  if (!ok && info.solution) { fb.append(h('p', 'sol', info.solution)); }
   if (isPaperTask(task) && task.type !== 'write') {
     // Papier: kompletter Lösungsweg zum Vergleichen mit der eigenen Rechnung
     const steps = solutionSteps(task);
@@ -456,9 +453,7 @@ function feedback(area, task, ok, info, fresh) {
     }
   } else if (task.explain) fb.append(h('p', null, task.explain));
   for (const id of fresh) {
-    const p = h('p', null, 'Neuer Punkt auf deiner Karte: ' + content.byTopic[id].name);
-    p.style.marginTop = '8px'; p.style.fontWeight = '600';
-    fb.append(p);
+    fb.append(h('p', 'new-topic', 'Neuer Punkt auf deiner Karte: ' + content.byTopic[id].name));
   }
   area.append(fb);
   setTimeout(() => fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 60);

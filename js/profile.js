@@ -2,9 +2,9 @@
 import { store, dayNum } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
-import { h, backBar, toast } from './ui.js';
+import { h, pageHead, row, group, fold, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { LEVEL_D, topicRec, topicRelevant } from './learn.js';
+import { LEVEL_D, topicRec, topicRelevant, matchesSubject, inPlan, resetUnstartedRound, refreshUnlocks } from './learn.js';
 
 export const LANDS = ['Baden-Württemberg', 'Bayern', 'Berlin', 'Brandenburg', 'Bremen', 'Hamburg', 'Hessen', 'Mecklenburg-Vorpommern', 'Niedersachsen', 'Nordrhein-Westfalen', 'Rheinland-Pfalz', 'Saarland', 'Sachsen', 'Sachsen-Anhalt', 'Schleswig-Holstein', 'Thüringen'];
 export const SCHOOLS = ['Grundschule', 'Hauptschule', 'Realschule', 'Gesamtschule', 'Sekundarschule', 'Gymnasium', 'Berufskolleg', 'Sonstige'];
@@ -119,7 +119,15 @@ function stageFromGrade(d) {
 }
 
 // Werte, die aus „Wo stehst du?“ folgen
+// Angaben je Stufe merken: Wer sich vertippt oder zurückwechselt, bekommt seine alte Auswahl wieder
+const stageMemo = {};
+const STAGE_KEYS = ['school', 'track', 'g8', 'grade', 'subjects', 'examTypes', 'difficulties', 'minutes'];
 function applyStage(d, st) {
+  if (st === d.stage && d.onboarded) return;
+  if (d.onboarded) stageMemo[d.stage] = JSON.parse(JSON.stringify(Object.fromEntries(STAGE_KEYS.map(k => [k, d[k]]))));
+  if (stageMemo[st]) { Object.assign(d, JSON.parse(JSON.stringify(stageMemo[st])), { stage: st }); return; }
+  if (d.stage === 'oberstufe' && st !== 'oberstufe') d.examTypes = d.examTypes.filter(x => x !== 'Abitur');
+  if (d.stage === 'studium' && st !== 'studium' && !d.subjects.includes('de')) d.subjects = ['de', ...d.subjects];
   d.stage = st;
   if (st === 'grundschule') { d.school = 'Grundschule'; d.subjects = ['de', 'ma']; d.examTypes = []; d.difficulties = {}; if (d.grade > 4) d.grade = 2; if (d.minutes > 10) d.minutes = 10; }
   else {
@@ -156,6 +164,8 @@ export function editStep(step) {
 }
 
 export function renderSetup(view, stepArg) {
+  // Einrichtung ist fertig (Zurück-Geste vom Start aus): nicht wieder öffnen
+  if (!editMode && (store.state.profile || {}).onboarded) { setTimeout(() => navigate('/heute', { replace: true }), 0); return; }
   if (!draft) draft = JSON.parse(JSON.stringify(store.state.profile || defaultProfile()));
   STEPS = stepsFor(draft);
   const step = Math.max(0, STEPS.indexOf(stepArg || 'stage'));
@@ -188,32 +198,32 @@ export function renderSetup(view, stepArg) {
   const toggle = (arr, v) => { const i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); };
 
   if (id === 'stage') {
-    box.append(h('p', 'eyebrow', 'Willkommen bei Lumen'), h('h1', null, 'Wo stehst du?'), h('p', 'muted', 'Danach passen sich die nächsten Fragen an.'));
+    box.append(pageHead(editMode ? 'Wo stehst du?' : 'Willkommen. Wo stehst du?', { sub: 'Danach passen sich die nächsten Fragen an.' }));
     box.append(choice(STAGES, draft.stage, v => { applyStage(draft, v); setTimeout(() => next(editMode ? null : (QUICK_STEPS[v] || STEPS)[1]), 150); }));
     const skip = h('button', 'link', 'Einrichtung überspringen'); skip.onclick = () => finishSetup(true);
     box.append(skip);
   } else if (id === 'field') {
-    box.append(h('h1', null, 'Was studierst du?'), h('p', 'muted', 'Wähle ein Fach oder schreib es selbst.'));
+    box.append(pageHead('Was studierst du?', { sub: 'Wähle ein Fach oder schreib es selbst.' }));
     box.append(choice(STUDY_FIELDS.map(f => [f, f]), draft.studyField, v => { draft.studyField = v; setTimeout(() => next(), 150); }));
     const inp = h('input', 'answer-input'); inp.placeholder = 'Anderes Studienfach'; inp.maxLength = 60;
     if (draft.studyField && !STUDY_FIELDS.includes(draft.studyField)) inp.value = draft.studyField;
     inp.oninput = () => { draft.studyField = inp.value.trim(); };
     box.append(inp, nextBtn());
   } else if (id === 'semester') {
-    box.append(h('h1', null, 'In welchem Semester bist du?'));
+    box.append(pageHead('In welchem Semester bist du?'));
     const c = choice([1, 2, 3, 4, 5, 6, 7, 8, 9].map(g => [g, g === 9 ? '9+' : String(g)]), draft.semester || 1, v => { draft.semester = v; setTimeout(() => next(), 150); });
     c.classList.add('grid5'); box.append(c);
     box.append(h('p', 'muted small', 'Vor dem ersten Semester? Wähle 1: Der Brückenkurs Mathe ist genau dafür gedacht.'));
   } else if (id === 'name') {
-    box.append(h('h1', null, 'Wie heißt du?'), h('p', 'muted', 'Optional. Lumen nutzt den Namen nur für die Begrüßung.'));
+    box.append(pageHead('Wie heißt du?', { sub: 'Optional. Lumen nutzt den Namen nur für die Begrüßung.' }));
     const inp = h('input', 'answer-input'); inp.value = draft.name; inp.maxLength = 30; inp.placeholder = 'Vorname'; inp.autocomplete = 'given-name';
     inp.oninput = () => { draft.name = inp.value.trim(); };
     box.append(inp, nextBtn());
   } else if (id === 'land') {
-    box.append(h('h1', null, 'In welchem Bundesland gehst du zur Schule?'));
+    box.append(pageHead('In welchem Bundesland gehst du zur Schule?'));
     box.append(choice(LANDS.map(l => [l, l]), draft.land, v => { draft.land = v; setTimeout(() => next(), 150); }));
   } else if (id === 'school') {
-    box.append(h('h1', null, 'Welche Schulform?'));
+    box.append(pageHead('Welche Schulform?'));
     const schools = draft.stage === 'oberstufe' ? ['Gymnasium', 'Gesamtschule', 'Berufskolleg', 'Sonstige'] : ['Hauptschule', 'Realschule', 'Sekundarschule', 'Gesamtschule', 'Gymnasium', 'Sonstige'];
     box.append(choice(schools.map(l => [l, l]), draft.school, v => {
       draft.school = v;
@@ -222,13 +232,13 @@ export function renderSetup(view, stepArg) {
       setTimeout(nextDep, 150);
     }));
   } else if (id === 'g8') {
-    box.append(h('h1', null, 'G8 oder G9?'), h('p', 'muted', 'G9: Abitur nach Klasse 13. G8: Abitur nach Klasse 12. Wenn du unsicher bist, nimm G9.'));
+    box.append(pageHead('G8 oder G9?', { sub: 'G9: Abitur nach Klasse 13. G8: Abitur nach Klasse 12. Wenn du unsicher bist, nimm G9.' }));
     box.append(choice([[false, 'G9 · Abitur nach 13 Jahren'], [true, 'G8 · Abitur nach 12 Jahren']], !!draft.g8, v => {
       draft.g8 = v; if (!gradeOptions(draft).includes(draft.grade)) draft.grade = gradeOptions(draft).slice(-1)[0];
       setTimeout(nextDep, 150);
     }));
   } else if (id === 'track') {
-    box.append(h('h1', null, 'Welcher Bildungsgang?'), h('p', 'muted', 'Am Berufskolleg zählt der Bildungsgang statt der Klasse.'));
+    box.append(pageHead('Welcher Bildungsgang?', { sub: 'Am Berufskolleg zählt der Bildungsgang statt der Klasse.' }));
     box.append(choice(BK_TRACKS, draft.track, v => {
       draft.track = v;
       if (v === 'bg') { if (!draft.examTypes.includes('Abitur')) draft.examTypes = ['Abitur']; if (draft.grade < 11) draft.grade = 11; }
@@ -237,13 +247,12 @@ export function renderSetup(view, stepArg) {
       setTimeout(nextDep, 150);
     }));
   } else if (id === 'grade') {
-    box.append(h('h1', null, draft.school === 'Berufskolleg' ? 'Welche Jahrgangsstufe?' : 'Welche Klasse oder Jahrgangsstufe?'));
-    if (draft.school === 'Gymnasium') box.append(h('p', 'muted', draft.g8 ? 'G8: Klasse 10 ist die Einführungsphase der Oberstufe.' : 'G9: Die Oberstufe beginnt mit Klasse 11.'));
+    box.append(pageHead(draft.school === 'Berufskolleg' ? 'Welche Jahrgangsstufe?' : 'Welche Klasse oder Jahrgangsstufe?', { sub: draft.school !== 'Gymnasium' ? '' : draft.g8 ? 'G8: Klasse 10 ist die Einführungsphase der Oberstufe.' : 'G9: Die Oberstufe beginnt mit Klasse 11.' }));
     const grades = gradeOptions(draft);
     const c = choice(grades.map(g => [g, String(g)]), draft.grade, v => { draft.grade = v; if (v <= 2) draft.readAloud = true; stageFromGrade(draft); setTimeout(() => next(), 150); });
     c.classList.add('grid5'); box.append(c);
   } else if (id === 'subjects') {
-    box.append(h('h1', null, 'Welche Fächer willst du lernen?'), h('p', 'muted', 'Nur diese Fächer kommen in deine Tagesrunde.'));
+    box.append(pageHead('Welche Fächer willst du lernen?', { sub: 'Nur diese Fächer kommen in deine Tagesrunde.' }));
     box.append(choice(FAECHER, draft.subjects, v => toggle(draft.subjects, v), true));
     box.append(h('p', 'eyebrow', 'Training'), choice(TRAINING, draft.subjects, v => toggle(draft.subjects, v), true));
     const own = h('div', 'stack-s');
@@ -251,18 +260,18 @@ export function renderSetup(view, stepArg) {
     const list = h('div', 'choices');
     const drawOwn = () => { list.replaceChildren(...draft.custom.map(c => { const b = h('button', 'choice sel', c + '  ×'); b.onclick = () => { toggle(draft.custom, c); drawOwn(); }; return b; })); };
     drawOwn();
-    const row = h('div', 'row');
-    const inp = h('input', 'answer-input'); inp.placeholder = 'z. B. Latein'; inp.maxLength = 30; inp.style.flex = '1';
-    const add = h('button', 'btn', 'Hinzufügen');
+    const line = h('div', 'row');
+    const inp = h('input', 'answer-input small-input'); inp.placeholder = 'z. B. Latein'; inp.maxLength = 30; inp.setAttribute('aria-label', 'Eigenes Fach');
+    const add = h('button', 'btn small-btn', 'Hinzufügen');
     add.onclick = () => { const v = inp.value.trim(); if (v && !draft.custom.includes(v) && draft.custom.length < 20) { draft.custom.push(v); inp.value = ''; drawOwn(); } };
-    row.append(inp, add);
-    own.append(list, row, h('p', 'muted small', 'Für eigene Fächer legst du später unter „Eigener Stoff“ Karten an, auch per Foto.'));
+    line.append(inp, add);
+    own.append(list, line, h('p', 'muted small', 'Für eigene Fächer legst du später unter „Eigener Stoff“ Karten an, auch per Foto.'));
     box.append(own, nextBtn('Weiter', () => { if (!draft.subjects.length && !draft.custom.length) { toast('Wähle mindestens ein Fach.'); return; } next(); }));
   } else if (id === 'exams') {
-    box.append(h('h1', null, 'Welche Prüfungen stehen an?'), h('p', 'muted', 'Mehrere möglich. Daten trägst du später unter „Prüfungen“ ein.'));
+    box.append(pageHead('Welche Prüfungen stehen an?', { sub: 'Mehrere möglich. Daten trägst du später unter „Prüfungen“ ein.' }));
     box.append(choice(EXAM_TYPES.map(e => [e, e]), draft.examTypes, v => toggle(draft.examTypes, v), true), nextBtn());
   } else if (id === 'difficulties') {
-    box.append(h('h1', null, 'Was fällt dir schwer?'), h('p', 'muted', 'Kreuze an, was du üben willst. Diese Themen kommen öfter dran.'));
+    box.append(pageHead('Was fällt dir schwer?', { sub: 'Kreuze an, was du üben willst. Diese Themen kommen öfter dran.' }));
     const fs = draft.subjects.filter(f => DIFFICULTIES[f]);
     if (!fs.length) box.append(h('p', 'muted', 'Für deine Fächer gibt es hier nichts anzukreuzen.'));
     for (const f of fs) {
@@ -271,18 +280,18 @@ export function renderSetup(view, stepArg) {
     }
     box.append(nextBtn());
   } else if (id === 'minutes') {
-    box.append(h('h1', null, 'Wie lange willst du täglich lernen?'), h('p', 'muted', 'Die Tagesrunde richtet sich danach. Danach ist Schluss, versprochen.'));
+    box.append(pageHead('Wie lange willst du täglich lernen?', { sub: 'Die Tagesrunde richtet sich danach. Danach ist Schluss, versprochen.' }));
     const mins = draft.stage === 'grundschule' ? [[5, '5 Minuten'], [10, '10 Minuten · empfohlen']] : [[10, '10 Minuten'], [20, '20 Minuten · empfohlen'], [30, '30 Minuten']];
     box.append(choice(mins, draft.minutes, v => { draft.minutes = v; setTimeout(() => next(), 150); }));
   } else if (id === 'test') {
-    box.append(h('h1', null, 'Kurzer Einstufungstest'), h('p', 'muted', '10 Aufgaben aus deinen Fächern. Damit startet Lumen auf deinem Niveau. Keine Sorge: Fehler sind hier ausdrücklich erwünscht.'));
+    box.append(pageHead('Kurzer Einstufungstest', { sub: '10 Aufgaben aus deinen Fächern. Damit startet Lumen auf deinem Niveau. Keine Sorge: Fehler sind hier ausdrücklich erwünscht.' }));
     box.append(nextBtn('Test starten', () => { saveDraft(); placementTest(() => next('done')); }));
     const skip = h('button', 'link', 'Überspringen'); skip.onclick = () => next('done');
     box.append(skip);
   } else if (id === 'done') {
     saveDraft();
     const p = profile();
-    box.append(h('h1', null, p.name ? `Alles bereit, ${p.name}.` : 'Alles bereit.'));
+    box.append(pageHead(p.name ? `Alles bereit, ${p.name}.` : 'Alles bereit.'));
     const c = h('div', 'card stack-s');
     c.append(h('p', null, p.stage === 'studium' ? `Studium${p.studyField ? ': ' + p.studyField : ''}, ${p.semester}. Semester` : p.stage === 'beruf' ? 'Ausbildung oder Beruf' : `${p.stage === 'grundschule' ? `Grundschule, Klasse ${p.grade}` : schoolLine(p)}, ${p.land}`));
     c.append(h('p', 'muted small', `Fächer: ${[...p.subjects.map(fachName), ...p.custom].join(', ') || '–'}`));
@@ -296,7 +305,7 @@ export function renderSetup(view, stepArg) {
 }
 
 function leaveEdit(save) {
-  if (save) saveDraft();
+  if (save) { saveDraft(); planChanged(); }
   if (laterKey) { const p = profile(); p.later = (p.later || []).filter(k => k !== laterKey); p.laterDay = dayNum(); store.save(); }
   const to = editReturn;
   editMode = false; draft = null; laterKey = ''; editReturn = '/angaben';
@@ -305,8 +314,11 @@ function leaveEdit(save) {
 
 function saveDraft() {
   const p = profile();
+  const old = p.onboarded ? suggestModules(p) : [];
   Object.assign(p, draft);
-  if (!p.modules || !p.modules.length) p.modules = suggestModules(p);
+  // Prüfungstrainer: neue Vorschläge kommen dazu, alte fallen weg. Selbst Hinzugefügtes und Entferntes bleibt so.
+  const now = suggestModules(p);
+  p.modules = [...(p.modules || []).filter(m => !old.includes(m) || now.includes(m)), ...now.filter(m => !old.includes(m))].filter((m, k, a) => a.indexOf(m) === k);
   // eigene Fächer gleich als Fach unter „Eigener Stoff“ anlegen
   for (const name of p.custom) {
     if (!store.state.own.subjects.some(s => s.name === name)) store.state.own.subjects.push({ id: 'own-' + Math.random().toString(36).slice(2, 9), name });
@@ -314,12 +326,18 @@ function saveDraft() {
   store.save();
 }
 
+// Klasse, Schulform oder Fächer geändert: Karte und eine noch nicht begonnene Runde neu ausrichten
+function planChanged() { resetUnstartedRound(); refreshUnlocks(); store.save(); }
+
 function finishSetup(skipped, startNow = false) {
   if (draft) saveDraft();
   const p = profile();
   if (!p.onboarded) { p.later = (LATER[p.stage] || LATER.sek1).slice(); p.laterDay = dayNum(); }
   p.onboarded = true;
-  store.save();
+  // Name, der beim Anlegen des Profils eingegeben wurde
+  const named = (store.meta.list.find(x => x.id === store.pid) || {}).name;
+  if (!p.name && named) { p.name = named.slice(0, 20); p.later = (p.later || []).filter(k => k !== 'name'); }
+  planChanged();
   draft = null;
   if (skipped) toast('Du kannst alles jederzeit unter „Profil“ ändern.');
   navigate(startNow ? '/heute/los' : '/heute', { replace: true });
@@ -328,16 +346,20 @@ function finishSetup(skipped, startNow = false) {
 // ---------- Einstufungstest ----------
 export function placementTest(onDone) {
   const p = profile();
-  const subjects = ['de', 'ma', 'en'].filter(s => p.subjects.includes(s));
-  const pools = subjects.length ? subjects : ['lo'];
+  // Deutsch, Mathe, Englisch zuerst, sonst die übrigen gewählten Fächer mit passenden Aufgaben
+  const topicsOf = s => content.topics.filter(t => matchesSubject(t, s) && !t.special && !t.own && inPlan(t) && topicRelevant(t.id) > 0.5);
+  const has = s => topicsOf(s).some(t => (content.taskList[t.id] || []).some(k => !k.text && !k.listen && k.type !== 'short' && k.type !== 'write'));
+  const main = ['de', 'ma', 'en'].filter(s => p.subjects.includes(s) && has(s));
+  const pools = main.length ? main : p.subjects.filter(has).slice(0, 4);
+  if (!pools.length) { toast('Für deine Fächer gibt es noch keinen Einstufungstest.'); onDone(false); return; }
   const per = [];
   for (let k = 0; k < 10; k++) per.push(pools[k % pools.length]);
   const used = new Set();
   const items = [];
   per.forEach((s, k) => {
     const lv = 1 + (k % 3);
-    const cand = content.topics.filter(t => t.subject === s && !t.special && topicRelevant(t.id) > 0.5)
-      .flatMap(t => content.taskList[t.id]).filter(t => t.lv === lv && !used.has(t.id) && !t.text && !t.listen && t.type !== 'short');
+    const all = topicsOf(s).flatMap(t => content.taskList[t.id]).filter(t => !used.has(t.id) && !t.text && !t.listen && t.type !== 'short' && t.type !== 'write');
+    const exact = all.filter(t => t.lv === lv), cand = exact.length ? exact : all;
     if (!cand.length) return;
     const t = cand[Math.floor(Math.random() * cand.length)];
     used.add(t.id); items.push({ id: t.id, kind: 'test' });
@@ -349,81 +371,74 @@ export function placementTest(onDone) {
       if (!aborted) {
         // Startwert je Fach: viele richtige schwerere Aufgaben → höherer Wert
         for (const s of pools) {
-          const rs = results.filter(r => content.byTopic[content.tasks[r.id].topic].subject === s);
+          const rs = results.filter(r => matchesSubject(content.byTopic[content.tasks[r.id].topic], s));
           if (!rs.length) continue;
           const pts = rs.reduce((a, r) => a + (r.ok ? LEVEL_D[content.tasks[r.id].lv] : 700), 0) / rs.length;
           const R = Math.round(Math.max(800, Math.min(1250, pts - 50)));
-          for (const t of content.topics.filter(x => x.subject === s)) { const rec = topicRec(t.id); if (!rec.n) rec.R = R; }
+          for (const t of content.topics.filter(x => matchesSubject(x, s))) { const rec = topicRec(t.id); if (!rec.n) rec.R = R; }
         }
         p.placed = true;
         store.save();
       }
-      onDone();
+      onDone(!aborted);
     },
   });
 }
 
 // ---------- Profil-Seite ----------
 // „Meine Schwerpunktthemen“: Pflichtlektüren und Jahresschwerpunkte trägt jeder selbst ein (wechseln jedes Jahr)
-function focusCard(p) {
+function focusFold(p) {
   if (!Array.isArray(p.focus)) p.focus = [];
-  const c = h('div', 'card stack-s');
-  c.append(h('h2', null, 'Meine Schwerpunktthemen'),
-    h('p', 'muted small', 'Pflichtlektüren und Schwerpunkte für deine Prüfung. ' + (content.laenderHinweis || 'Prüfe die aktuellen Vorgaben deines Landes auf der Seite deines Kultusministeriums.')));
+  const c = h('div', 'stack-s');
+  c.append(h('p', 'muted small', 'Pflichtlektüren und Schwerpunkte für deine Prüfung. ' + (content.laenderHinweis || 'Prüfe die aktuellen Vorgaben deines Landes auf der Seite deines Kultusministeriums.')));
   const list = h('div', 'list');
   const draw = () => {
     list.replaceChildren();
     for (const [i, f] of p.focus.entries()) {
       const it = h('div', 'list-item');
-      const x = h('button', 'btn', '×'); x.setAttribute('aria-label', 'Entfernen'); x.style.minHeight = '40px'; x.style.padding = '6px 14px';
+      const x = h('button', 'icon-btn', '×'); x.setAttribute('aria-label', f + ' entfernen');
       x.onclick = () => { p.focus.splice(i, 1); store.save(); draw(); };
       it.append(h('span', null, f), x); list.append(it);
     }
     if (!p.focus.length) list.append(h('p', 'muted small', 'Noch nichts eingetragen.'));
   };
   draw();
-  const row = h('div', 'row');
-  const inp = h('input', 'answer-input'); inp.placeholder = 'z. B. „Der Trafikant“'; inp.maxLength = 80; inp.style.flex = '1';
-  const add = h('button', 'btn', 'Hinzufügen');
+  const line = h('div', 'row');
+  const inp = h('input', 'answer-input small-input'); inp.placeholder = 'z. B. „Der Trafikant“'; inp.maxLength = 80; inp.setAttribute('aria-label', 'Schwerpunktthema');
+  const add = h('button', 'btn small-btn', 'Hinzufügen');
   add.onclick = () => {
     const v = inp.value.trim().slice(0, 80);
     if (!v || p.focus.includes(v) || p.focus.length >= 20) return;
     p.focus.push(v); store.save(); inp.value = ''; draw();
   };
   inp.addEventListener('keydown', e => { if (e.key === 'Enter') add.onclick(); });
-  row.append(inp, add);
-  c.append(list, row);
-  return c;
+  line.append(inp, add);
+  c.append(list, line);
+  return fold('Meine Schwerpunktthemen', c, p.focus.length ? p.focus.join(', ') : 'Pflichtlektüren und Jahresthemen');
 }
 
 export function renderProfile(view) {
   const p = profile();
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/profil', 'Profil'), h('h1', null, 'Meine Angaben'));
-  const row = (label, value, step) => {
-    const it = h('button', 'list-item plain');
-    const left = h('div', 'stack-s'); left.style.gap = '2px';
-    left.append(h('span', 'muted small', label), h('span', null, value || '–'));
-    it.append(left, h('span', 'pct', '›'));
-    it.onclick = () => editStep(step);
-    return it;
-  };
-  const c = h('div', 'card list');
-  c.append(row('Wo stehst du?', stageName(p.stage), 'stage'), row('Vorname', p.name, 'name'));
-  if (p.stage === 'studium') c.append(row('Studienfach', p.studyField, 'field'), row('Semester', String(p.semester), 'semester'));
-  else c.append(row('Bundesland', p.land, 'land'));
-  if (['sek1', 'oberstufe'].includes(p.stage)) c.append(row('Schulform', p.school, 'school'));
-  if (p.school === 'Gymnasium' && ['sek1', 'oberstufe'].includes(p.stage)) c.append(row('G8 oder G9', p.g8 ? 'G8' : 'G9', 'g8'));
-  if (p.school === 'Berufskolleg' && ['sek1', 'oberstufe'].includes(p.stage)) c.append(row('Bildungsgang', trackName(p.track), 'track'));
-  if (p.stage === 'grundschule' || (['sek1', 'oberstufe'].includes(p.stage) && (p.school !== 'Berufskolleg' || p.track === 'bg'))) c.append(row(p.school === 'Berufskolleg' ? 'Jahrgangsstufe' : 'Klasse', String(p.grade), 'grade'));
-  c.append(
-    row('Fächer', [...p.subjects.map(fachName), ...p.custom].join(', '), 'subjects'), row('Prüfungen', p.examTypes.join(', '), 'exams'),
-    row('Schwierigkeiten', Object.entries(p.difficulties).flatMap(([f, ks]) => ks.map(k => ((DIFFICULTIES[f] || []).find(d => d[0] === k) || [k, k])[1])).join(', '), 'difficulties'),
-    row('Tägliche Lernzeit', p.minutes + ' Minuten', 'minutes'));
-  box.append(c);
-  box.append(focusCard(p));
-  const t = h('button', 'btn wide', 'Einstufungstest wiederholen');
-  t.onclick = () => placementTest(() => { toast('Startniveau aktualisiert.'); navigate('/angaben'); });
-  box.append(t, h('p', 'muted small', 'Änderungen wirken sofort auf Karte und Tagesrunde. Dein Fortschritt bleibt erhalten.'));
+  const line = (title, value, step) => row({ title, sub: value || 'Noch offen', onClick: () => editStep(step) });
+  const school = ['sek1', 'oberstufe'].includes(p.stage), bk = p.school === 'Berufskolleg';
+  box.append(pageHead('Meine Angaben', { back: ['/profil', 'Profil'], sub: 'Änderungen wirken sofort auf Karte und Tagesrunde. Dein Fortschritt bleibt erhalten.' }));
+  box.append(group(school || p.stage === 'grundschule' ? 'Schule' : 'Ausbildung', [
+    line(p.stage === 'grundschule' || school ? 'Stufe' : 'Wo stehst du?', stageName(p.stage), 'stage'),
+    p.stage === 'studium' ? line('Studienfach', p.studyField, 'field') : null,
+    p.stage === 'studium' ? line('Semester', String(p.semester), 'semester') : line('Bundesland', p.land, 'land'),
+    school ? line('Schulform', p.school, 'school') : null,
+    school && p.school === 'Gymnasium' ? line('G8 oder G9', p.g8 ? 'G8' : 'G9', 'g8') : null,
+    school && bk ? line('Bildungsgang', trackName(p.track), 'track') : null,
+    p.stage === 'grundschule' || (school && (!bk || p.track === 'bg')) ? line(bk ? 'Jahrgangsstufe' : 'Klasse', String(p.grade), 'grade') : null,
+  ]));
+  box.append(group('Lernen', [
+    line('Fächer', [...p.subjects.map(fachName), ...p.custom].join(', '), 'subjects'),
+    line('Prüfungen', p.examTypes.join(', '), 'exams'),
+    line('Schwierigkeiten', Object.entries(p.difficulties).flatMap(([f, ks]) => ks.map(k => ((DIFFICULTIES[f] || []).find(d => d[0] === k) || [k, k])[1])).join(', '), 'difficulties'),
+    line('Tägliche Lernzeit', p.minutes + ' Minuten', 'minutes'),
+    line('Vorname', p.name, 'name'),
+  ]));
+  box.append(focusFold(p));
   view.append(box);
 }

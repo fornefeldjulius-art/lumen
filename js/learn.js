@@ -1,5 +1,5 @@
 // Lernlogik: verteiltes Wiederholen, Wert pro Thema (wie Elo beim Schach), Helligkeit, Tagesrunde.
-import { store, dayNum, dayKey, weekday, keyToNum } from './store.js';
+import { store, dayNum, dayKey, weekday, keyToNum, REAL_STAMP } from './store.js';
 import { content } from './content.js';
 import { classify } from './modus.js';
 import { F, Rating, State } from './fsrs.js';
@@ -57,11 +57,54 @@ export function migrateToFsrs() {
     if (rec.L == null) rec.L = rec.c > 0 ? (rec.g >= 4 ? 2 : 1) : 0;
     n++;
   }
+  n += repairCards();
   if (n) store.save();
   return n;
 }
+// Reparatur (Update 3): Seit Update 2 wurden Zeitstempel beim Laden auf 1970 gekappt. FSRS hielt jede Aufgabe für
+// uralt, setzte die Stabilität viel zu hoch und plante sie Monate zu spät ein. Tagesnummern (last, due, n) stimmen.
+// Darum: Zeitstempel daraus neu setzen und die Stabilität auf das begrenzen, was in der Zeit seit dem ersten Lerntag
+// höchstens möglich war. Lieber einmal zu früh wiederholen als vergessen.
+function repairCards() {
+  const recs = Object.values(S().tasks).filter(r => r.f);
+  if (!recs.some(r => r.f.lr != null && r.f.lr < REAL_STAMP)) return 0;
+  const firstDay = Object.keys(S().days || {}).sort()[0];
+  const start = firstDay ? keyToNum(firstDay) : Math.min(...recs.map(r => (r.last == null ? dayNum() : r.last)));
+  const memo = new Map();
+  // beste mögliche Stabilität: n richtige Antworten, gleichmäßig über span Tage verteilt
+  const bound = (n, span) => {
+    n = Math.min(n, span + 1);
+    const key = n + '/' + span;
+    if (!memo.has(key)) {
+      let c = F.createEmptyCard(dayToDate(0));
+      for (let i = 0; i < n; i++) { const at = dayToDate(n > 1 ? Math.round(i * span / (n - 1)) : 0); c = scheduler.next(c, at, GRADE.gewusst).card; }
+      memo.set(key, c.stability);
+    }
+    return memo.get(key);
+  };
+  let n = 0;
+  for (const r of recs) {
+    if (r.last == null) continue;
+    const f = r.f;
+    if (r.n > 1) {
+      const max = r4(bound(Math.min(r.n, 60), Math.max(0, r.last - start)));
+      if (f.s > max) {
+        f.s = max;
+        const days = Math.max(1, Math.round(max));
+        if (f.sd > days) f.sd = days;
+        r.due = Math.min(r.due, r.last + f.sd);
+        r.i = INTERVALS.reduce((k, d, j) => (f.sd >= d ? j : k), 0);
+      }
+    }
+    f.lr = +dayToDate(r.last); f.du = +dayToDate(r.due);
+    n++;
+  }
+  return n;
+}
 function applyGrade(rec, before, now, grade) {
-  const c = scheduler.next(before, now, grade).card;
+  // Kalendertage statt Uhrzeiten: abends gelernt und morgens wiederholt ist ein Tag Abstand
+  const prev = before.last_review ? { ...before, last_review: dayToDate(dayNum(new Date(before.last_review))) } : before;
+  const c = scheduler.next(prev, dayToDate(dayNum(now)), grade).card;
   // „Nicht gewusst“: morgen wieder (ein Wiederholungsschritt), FSRS rechnet danach mit der neuen Stabilität weiter
   if (grade === GRADE.nicht) { c.due = dayToDate(dayNum(now) + 1); c.scheduled_days = 1; }
   rec.f = fromCard(c);
@@ -70,9 +113,12 @@ function applyGrade(rec, before, now, grade) {
   rec.i = INTERVALS.reduce((k, d, j) => (c.scheduled_days >= d ? j : k), 0);
 }
 // Abrufwahrscheinlichkeit einer Aufgabe zum Zeitpunkt „when“ (0 … 1)
+// Gerechnet wird in ganzen Kalendertagen, damit die Uhrzeit des Lernens nichts ändert.
 export function recall(rec, when = new Date()) {
   if (!rec || !rec.n) return 0;
-  try { return Math.max(0, Math.min(1, scheduler.retrievability(cardOf(rec, when), when, false))); } catch { return 0; }
+  const c = cardOf(rec, when);
+  if (rec.last != null) c.last_review = dayToDate(rec.last);
+  try { return Math.max(0, Math.min(1, scheduler.retrievability(c, dayToDate(dayNum(when)), false))); } catch { return 0; }
 }
 
 // ---------- Album „Eingebrannt“: Stufen pro Aufgabe ----------
@@ -186,17 +232,18 @@ export function mistakes() {
 // ---------- Helligkeit eines Themas ----------
 // Nach FSRS: mittlere Abrufwahrscheinlichkeit der geübten Aufgaben für morgen
 // („Wie viel weißt du morgen noch?“), mal Abdeckung (ab 6 geübten Aufgaben voll).
+// Zuletzt falsch beantwortete Aufgaben zählen als nicht gewusst. Verblasst ist nur, was man schon einmal konnte.
 export function topicStats(id, today = dayNum()) {
   const list = content.taskList[id] || [];
   const t = S().topics[id];
   const when = new Date(dayToDate(today).getTime() + DAY);
-  let seen = 0, due = 0, sumR = 0;
+  let seen = 0, due = 0, sumR = 0, known = 0;
   for (const task of list) {
     const r = S().tasks[task.id];
     if (!r || !r.n) continue;
     seen++;
     if (r.due <= today) due++;
-    sumR += recall(r, when);
+    if (r.r === 1) { known++; sumR += recall(r, when); }
   }
   const R = t ? t.R : START_R;
   if (!t || t.last == null || seen === 0) {
@@ -206,11 +253,11 @@ export function topicStats(id, today = dayNum()) {
   const cover = clamp(seen / 6);
   const skill = 0.5 * clamp((R - 850) / 350) + 0.5 * cover;
   const brightness = clamp(retention * cover);
-  return { R, skill, retention, brightness, due, seen, total: list.length, last: t.last, faded: retention < 0.8, fresh: false };
+  return { R, skill, retention, brightness, due, seen, total: list.length, last: t.last, faded: known > 0 && sumR / known < 0.8, fresh: false };
 }
 
 export function subjectStats(subjectId, today = dayNum()) {
-  const ts = content.topics.filter(t => t.subject === subjectId && isUnlocked(t.id));
+  const ts = content.topics.filter(t => t.subject === subjectId && onMap(t) && isUnlocked(t.id));
   if (!ts.length) return { brightness: 0, due: 0 };
   let b = 0, due = 0;
   for (const t of ts) { const s = topicStats(t.id, today); b += s.brightness; due += s.due; }
@@ -218,10 +265,16 @@ export function subjectStats(subjectId, today = dayNum()) {
 }
 
 // ---------- Wachsen der Karte ----------
+// Voraussetzungen zählen nur, wenn sie selbst zum Stoff meiner Klasse gehören. Sonst könnte man sie nie erfüllen,
+// und eine dazugeholte Wiederholung würde Themen sperren, die vorher offen waren.
+const openRequires = t => (t.requires || []).filter(r => inPlan(content.byTopic[r]));
 export function isUnlocked(id) {
   const t = content.byTopic[id];
   if (!t) return false;
-  if (!t.requires || t.requires.length === 0 || S().unlocked.includes(id)) return true;
+  if (S().unlocked.includes(id) || !openRequires(t).length) return true;
+  // selbst gewählte Wiederholungen und Themen aus Fokus oder Prüfung sind sofort offen
+  const x = extraTopics().get(id);
+  if (x === 'review' || x === 'auto') return true;
   // Kindermodus: Themen der eigenen und früherer Klassen sind sofort offen
   const p = S().profile;
   return kidMode() && t.stufe === 'grundschule' && t.grades && p && t.grades[0] <= p.grade;
@@ -232,8 +285,8 @@ export function refreshUnlocks() {
   while (changed) {
     changed = false;
     for (const t of content.topics) {
-      if (isUnlocked(t.id)) continue;
-      if (t.requires.every(r => isUnlocked(r) && topicStats(r).brightness >= UNLOCK_AT)) {
+      if (!onMap(t) || isUnlocked(t.id)) continue;
+      if (openRequires(t).every(r => isUnlocked(r) && topicStats(r).brightness >= UNLOCK_AT)) {
         S().unlocked.push(t.id);
         fresh.push(t.id);
         changed = true;
@@ -243,9 +296,13 @@ export function refreshUnlocks() {
   if (fresh.length) store.save();
   return fresh;
 }
+// Gleichnamige Themen in einer Liste unterscheiden: Klassen dazuschreiben
+export function topicLabel(t, list) {
+  if (!t.grades || !list.some(x => x !== t && x.name === t.name)) return t.name;
+  return `${t.name} (Klasse ${t.grades[0] === t.grades[1] ? t.grades[0] : t.grades.join(' bis ')})`;
+}
 export function unlockHint(id) {
-  const t = content.byTopic[id];
-  return (t.requires || []).map(r => content.byTopic[r].name).join(', ');
+  return openRequires(content.byTopic[id]).map(r => topicLabel(content.byTopic[r], [content.byTopic[id]])).join(', ');
 }
 
 // ---------- Aufgaben auswählen ----------
@@ -296,47 +353,111 @@ function prio(topicId) {
 }
 
 // ---------- Profil: Relevanz eines Themas ----------
-// 1 = normal, kleiner = außerhalb von Klasse/Schulform/Fächern, größer = angekreuzte Schwierigkeit.
 // Kindermodus: Klasse 1–4 (abschaltbar im Eltern-Bereich). Dann gibt es nur Grundschul-Themen, sonst keine.
 export function kidMode() { const p = S().profile; return !!p && p.grade <= 4 && p.kidMode !== false; }
+// Grobe Stufe: Grundschule, Schule oder Studium (für die Suche)
 export function visibleTopic(t) {
   if (!t) return false;
   if (t.own) return true;
-  if (kidMode()) return t.stufe === 'grundschule';
-  const st = (S().profile || {}).stage;
-  // Studium: Studienpakete plus Logik, Gedächtnis, Allgemeinwissen. Schule: alles außer Grundschule und Studium.
-  if (st === 'studium') return t.stufe === 'studium' || ['lo', 'ge', 'aw'].includes(t.subject);
+  const p = S().profile || {};
+  if (p.stage === 'grundschule' || kidMode()) return t.stufe === 'grundschule';
+  if (p.stage === 'studium') return t.stufe === 'studium' || ['lo', 'ge', 'aw'].includes(t.subject);
   return t.stufe !== 'grundschule' && t.stufe !== 'studium';
 }
 export function topicFach(t) { return t.fach || (['de', 'ma', 'en', 'lo', 'ge', 'aw'].includes(t.subject) ? t.subject : null); }
+// Gehört das Thema zu diesem Fach? Allgemeinwissen zählt nur als Allgemeinwissen (auch wenn es z. B. zu Erdkunde passt).
+export function matchesSubject(t, s) { return t.subject === 'aw' ? s === 'aw' : topicFach(t) === s || t.subject === s; }
 // Gehört das Thema zu einem gewählten Fach? Eigener Stoff und Themen ohne Fach (z. B. Studienpakete) immer.
 export function topicChosen(t) {
   if (!t || t.own) return true;
   const p = S().profile;
   if (!p) return true;
+  if (t.subject === 'aw') return p.subjects.includes('aw');
   const f = topicFach(t);
-  return !f || p.subjects.includes(f) || (t.subject === 'aw' && p.subjects.includes('aw'));
+  return !f || p.subjects.includes(f);
 }
 export const fachChosen = f => { const p = S().profile; return !p || p.subjects.includes(f); };
+
+// ---------- Mein Stoff: Was gehört auf die Karte und in die Tagesrunde? ----------
+// Klasse, nach der gefiltert wird. Beruf und Bildungsgänge, die auf den Abschluss nach Klasse 10 zielen, zählen als 10.
+export function planGrade(p = S().profile) {
+  if (!p) return 10;
+  if (p.stage === 'beruf') return 10;
+  if (p.school === 'Berufskolleg' && !['hhs', 'fos', 'bg'].includes(p.track)) return 10;
+  return p.grade;
+}
+// Passt das Thema zu Klasse und Schulform (ohne auf das Fach zu achten)?
+export function fitsLevel(t) {
+  if (!visibleTopic(t)) return false;
+  const p = S().profile;
+  if (t.own || !p || p.stage === 'studium') return true;
+  const g = planGrade(p);
+  if (t.grades && (g < t.grades[0] || g > t.grades[1])) return false;
+  return !t.schools || t.schools.includes('all') || t.schools.includes(p.school);
+}
+export const inPlan = t => fitsLevel(t) && topicChosen(t);
+
+// Themen, die zusätzlich dazukommen: selbst gewählte Wiederholungen (state.review), Fokus und offene Prüfungen.
+// Ergebnis: Map id → 'review' | 'auto'. Gemerkt, solange sich die Auswahl nicht ändert.
+let extraSig = '', extraMap = new Map();
+export function extraTopics() {
+  const s = S(), p = s.profile, f = (s.settings || {}).focus, today = dayNum();
+  const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.kidMode, p.subjects].join() : '', (s.review || []).join(),
+    f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics].join()).join(';')].join('|');
+  if (sig === extraSig) return extraMap;
+  const m = new Map();
+  const auto = (topics, subject) => {
+    if (topics && topics.length) { for (const id of topics) if (content.byTopic[id]) m.set(id, 'auto'); return; }
+    if (subject) for (const t of content.topics) if (!t.special && !topicChosen(t) && matchesSubject(t, subject) && fitsLevel(t)) m.set(t.id, 'subject');
+  };
+  if (focusState(today)) auto(f.topics, f.subject);
+  for (const e of s.exams || []) if (!e.date || keyToNum(e.date) >= today) auto(e.topics, e.subject);
+  for (const id of s.review || []) if (content.byTopic[id]) m.set(id, 'review');
+  extraSig = sig; extraMap = m;
+  return m;
+}
+// Gehört das Thema auf meine Karte (und damit in Tagesrunde, Album und Tests)?
+export function onMap(t) { return !!t && (t.own || inPlan(t) || extraTopics().has(t.id)); }
+// 'review' = selbst zum Wiederholen gewählt, 'auto' = kommt aus Fokus oder Prüfung, null = normaler Stoff
+export function extraKind(id) {
+  const t = content.byTopic[id];
+  if (!t || t.own || inPlan(t)) return null;
+  const k = extraTopics().get(id);
+  return k === 'review' ? 'review' : k ? 'auto' : null;
+}
+// Themen aus früheren Klassen zu einem Fach, nach Klasse sortiert (die neuesten zuerst): [{ grade, topics }]
+export function reviewCandidates(fach) {
+  const g = (S().profile || {}).stage === 'studium' ? 14 : planGrade();
+  const by = {};
+  for (const t of content.topics) {
+    if (t.own || t.special || t.stufe === 'studium' || !t.grades || t.grades[1] >= g || !matchesSubject(t, fach) || inPlan(t) || !(content.taskList[t.id] || []).length) continue;
+    (by[t.grades[1]] = by[t.grades[1]] || []).push(t);
+  }
+  return Object.keys(by).map(Number).sort((a, b) => b - a).map(grade => ({ grade, topics: by[grade].sort((a, b) => a.name.localeCompare(b.name, 'de')) }));
+}
+export function toggleReview(id, on) {
+  const r = S().review || (S().review = []);
+  const i = r.indexOf(id);
+  if (on && i < 0 && content.byTopic[id]) r.push(id);
+  if (!on && i >= 0) r.splice(i, 1);
+  resetUnstartedRound();
+  store.save();
+}
+// Eine heute noch nicht begonnene Runde neu bauen lassen, damit eine Änderung sofort wirkt
+export function resetUnstartedRound() {
+  const r = S().round;
+  if (r && r.date === dayKey() && !r.results.length) S().round = null;
+}
+
+// Gewicht in der Tagesrunde: 0 = nicht auf meiner Karte, größer = angekreuzte Schwierigkeit
 export function topicRelevant(id) {
   const t = content.byTopic[id];
-  if (!t || !visibleTopic(t)) return 0;
+  if (!onMap(t)) return 0;
+  if (t.own) return 1.2;
   const p = S().profile;
-  if (!p || t.own) return t.own ? 1.2 : 1;
-  // nur gewählte Fächer: andere kommen gar nicht in die Runde
-  if (!topicChosen(t)) return 0;
-  let w = 1;
-  const fach = topicFach(t);
-  if (t.grades) {
-    if (p.grade < t.grades[0]) { if (kidMode()) return 0; w *= 0.25; } // Kinder bekommen nichts aus höheren Klassen
-    else if (p.grade > t.grades[1]) w *= 0.6;
-  }
-  if (t.schools && !t.schools.includes('all') && !t.schools.includes(p.school)) w *= 0.4;
-  const diffs = (p.difficulties || {})[fach] || [];
-  if (t.skills && t.skills.some(k => diffs.includes(k))) w *= 2;
-  return w;
+  const diffs = ((p && p.difficulties) || {})[topicFach(t)] || [];
+  return t.skills && t.skills.some(k => diffs.includes(k)) ? 2 : 1;
 }
-export function inFocus(id) { return topicRelevant(id) >= 0.5; }
 
 // Prüfungen in den nächsten 14 Tagen ziehen ihre Themen nach vorne
 export function examBoost(id, today = dayNum()) {
@@ -346,7 +467,7 @@ export function examBoost(id, today = dayNum()) {
     if (!e.date) continue;
     const d = Math.floor(Date.parse(e.date + 'T00:00:00Z') / 86400000) - today;
     if (d < 0 || d > 14) continue;
-    if (e.topics.length ? e.topics.includes(id) : (t && (topicFach(t) === e.subject || t.subject === e.subject))) b = Math.max(b, 4);
+    if (e.topics.length ? e.topics.includes(id) : (t && e.subject && matchesSubject(t, e.subject))) b = Math.max(b, 4);
   }
   return b;
 }
@@ -568,15 +689,17 @@ export function mixTopics(items) {
   return out;
 }
 
-// Runde nachträglich an „Unterwegs“ anpassen: offene Papier-Aufgaben durch Kopf-Aufgaben desselben Themas ersetzen
+// Offenen Rest der Runde anpassen: Themen, die nicht mehr auf der Karte stehen, fallen weg.
+// „Unterwegs“: Papier-Aufgaben durch Kopf-Aufgaben desselben Themas ersetzen.
 export function adaptRound(round) {
-  if (!onTheGo() || !round) return false;
+  if (!round) return false;
   const used = new Set(round.items.map(i => i.id));
   const out = round.items.slice(0, round.idx);
   let changed = false;
   for (const it of round.items.slice(round.idx)) {
     const task = content.tasks[it.id];
-    if (!task || !isPaperTask(task)) { out.push(it); continue; }
+    if (!task || !onMap(content.byTopic[task.topic])) { changed = true; continue; }
+    if (!onTheGo() || !isPaperTask(task)) { out.push(it); continue; }
     changed = true;
     if (it.kind === 'deep') continue;
     const alt = pickTask(task.topic, used, { head: true });
@@ -601,9 +724,14 @@ export function focusState(today = dayNum()) {
   const end = focusEnd(f);
   return today >= f.set && today <= end ? { ...f, end } : null;
 }
-// Themen eines Fachs (oder eines eigenen Fachs) bzw. die gewählten Themen
+// Themen eines Fachs auf meinem Niveau, dazu gewählte Wiederholungen dieses Fachs
 export function subjectTopics(subject) {
-  return content.topics.filter(t => !t.special && visibleTopic(t) && (topicFach(t) === subject || t.subject === subject) && (content.taskList[t.id] || []).length);
+  return content.topics.filter(t => !t.special && matchesSubject(t, subject) && (fitsLevel(t) || extraKind(t.id) === 'review') && (content.taskList[t.id] || []).length);
+}
+// Für die Themen-Auswahl bei Fokus und Prüfung: jetziger Stoff und Themen aus früheren Klassen. subject '' = alle Fächer
+export function pickerTopics(subject) {
+  if (subject) return { now: subjectTopics(subject), earlier: reviewCandidates(subject).flatMap(g => g.topics).filter(t => !(S().review || []).includes(t.id)) };
+  return { now: content.topics.filter(t => !t.special && onMap(t) && (content.taskList[t.id] || []).length), earlier: [] };
 }
 export function focusTopics(f) {
   if (f.topics && f.topics.length) return f.topics.map(id => content.byTopic[id]).filter(Boolean);
@@ -626,10 +754,13 @@ export function readiness(e, today = dayNum()) {
 export function buildSprint(topics, secs = 300, kind = 'sprint') {
   const used = new Set(); const items = []; let spent = 0, guard = 0;
   const ts = topics.filter(t => (content.taskList[t.id] || []).length);
+  const count = {}; // höchstens die Hälfte aus einem Thema, sonst lässt es sich nicht mischen
   while (ts.length && spent < secs - 20 && guard++ < 60) {
-    const t = weighted(ts, c => 1.25 - topicStats(c.id).brightness);
+    const open = ts.length > 1 ? ts.filter(c => (count[c.id] || 0) <= items.length / 2) : ts;
+    const t = weighted(open, c => 1.25 - topicStats(c.id).brightness);
     const task = pickTask(t.id, used);
     if (!task || task.type === 'write' || task.text) { if (task) used.add(task.id); continue; }
+    count[t.id] = (count[t.id] || 0) + 1;
     used.add(task.id); items.push({ id: task.id, kind }); spent += estimate(task);
   }
   return mixTopics(items);
@@ -682,7 +813,7 @@ function hash(s) { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(
 
 export function snapshotBrightness() {
   const out = {};
-  for (const t of content.topics) if (isUnlocked(t.id)) out[t.id] = Math.round(topicStats(t.id).brightness * 100);
+  for (const t of content.topics) if (onMap(t) && isUnlocked(t.id)) out[t.id] = Math.round(topicStats(t.id).brightness * 100);
   return out;
 }
 
@@ -729,21 +860,31 @@ export function previousDay(key) {
   return keys.length ? { key: keys[keys.length - 1], ...S().days[keys[keys.length - 1]] } : null;
 }
 
-// Serie mit einem Ruhetag pro Woche (Montag bis Sonntag)
-export function streak(today = dayNum()) {
-  const done = k => S().days[dayKey(k)] && S().days[dayKey(k)].done;
-  let n = 0;
-  let d = done(today) ? today : today - 1;
-  const restUsed = new Set();
-  const weekOf = x => x - ((weekday(x) + 6) % 7); // Montag der Woche
-  let restThisWeek = false;
-  for (let guard = 0; guard < 400; guard++) {
-    if (done(d)) { n++; d--; continue; }
-    const w = weekOf(d);
-    if (!restUsed.has(w) && done(d - 1)) { restUsed.add(w); if (w === weekOf(today)) restThisWeek = true; d--; continue; }
-    break;
+// ---------- Flamme (Serie) ----------
+// Jeder Tag mit erreichtem Tagesziel lässt sie um 1 wachsen. Pro Woche (Montag bis Sonntag) darf ein Tag ausfallen,
+// der Joker wird automatisch genutzt. Ein zweiter verpasster Tag in derselben Woche löscht die Flamme.
+// Ergebnis: { days, best, doneToday, jokerUsed (diese Woche), out (erloschen und noch nicht neu entzündet), marks }
+// marks: Tag (dayNum) → 'done' | 'joker' | 'miss', heute ohne Tagesziel → 'open'. Tage vor dem ersten Lerntag fehlen.
+export function flameState(today = dayNum()) {
+  const days = S().days;
+  const keys = Object.keys(days).filter(k => days[k].done).map(keyToNum).filter(n => n <= today);
+  const saved = (S().flame || {}).best || 0;
+  const monday = x => x - ((weekday(x) + 6) % 7);
+  const res = { days: 0, best: saved, doneToday: false, jokerUsed: false, out: false, marks: {} };
+  if (!keys.length) return res;
+  const done = new Set(keys);
+  let jokerWeek = null;
+  for (let d = Math.min(...keys); d <= today; d++) {
+    if (done.has(d)) { res.days++; res.out = false; res.best = Math.max(res.best, res.days); res.marks[d] = 'done'; continue; }
+    if (d === today) { res.marks[d] = 'open'; break; }
+    if (res.days > 0 && jokerWeek !== monday(d)) { jokerWeek = monday(d); res.marks[d] = 'joker'; continue; }
+    if (res.days > 0) { res.days = 0; res.out = true; }
+    res.marks[d] = 'miss';
   }
-  return { days: n, restThisWeek };
+  res.doneToday = done.has(today);
+  res.jokerUsed = jokerWeek === monday(today);
+  return res;
 }
+export function streak(today = dayNum()) { const f = flameState(today); return { days: f.days, restThisWeek: f.jokerUsed }; }
 
 function clamp(x, a = 0, b = 1) { return Math.max(a, Math.min(b, x)); }

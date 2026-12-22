@@ -23,6 +23,8 @@ export function fresh() {
     bonus: null,   // { date } freiwillige Bonusrunde
     paused: null,  // pausierte Übung: { label, items, idx, day }
     reports: [],   // gemeldete Fehler in Aufgaben
+    review: [],    // Themen aus früheren Klassen, die ich zum Wiederholen auf die Karte geholt habe
+    flame: { best: 0, party: '', note: '' }, // Flamme: längste Serie, Tag der letzten Meilenstein-Animation, Tag des letzten Hinweises „erloschen“
     snap: null,    // Album-Stand zu Wochenbeginn (Wochenrückblick)
   };
 }
@@ -127,7 +129,7 @@ export const store = {
   // Profile: Liste, neues Profil, wechseln (lädt die App neu), löschen
   profiles() {
     const me = this.meta.list.find(x => x.id === this.pid);
-    if (me && this.state.profile) me.name = this.state.profile.name || '';
+    if (me && this.state.profile && this.state.profile.name) me.name = this.state.profile.name;
     return this.meta.list;
   },
   async saveMeta() { if (!this.noPersist) await kvSet(META, this.meta); },
@@ -164,6 +166,9 @@ export const store = {
     if (!data || data.app !== 'lumen' || typeof data.state !== 'object' || !data.state) throw new Error('Keine Lumen-Sicherung');
     const st = sanitizeState(data.state, true);
     this.state = upgrade(st);
+    // die Datei selbst ist ein Backup vom Tag des Exports
+    const day = str(data.exported, 40).slice(0, 10);
+    if (dateOk(day) && day > this.state.settings.lastBackup) this.state.settings.lastBackup = day;
     this.save();
     return this.state;
   },
@@ -176,6 +181,9 @@ addEventListener('visibilitychange', () => { if (document.visibilityState === 'h
 const isObj = x => x && typeof x === 'object' && !Array.isArray(x);
 const str = (x, max = 200) => (typeof x === 'string' ? x.slice(0, max) : '');
 const num = (x, lo = -1e9, hi = 1e9) => (typeof x === 'number' && Number.isFinite(x) ? Math.min(hi, Math.max(lo, x)) : 0);
+// Zeitstempel in Millisekunden (etwa 1,8e12) brauchen eine eigene Grenze, num() würde sie bei 1e9 kappen
+const stamp = x => num(x, 0, 1e14);
+export const REAL_STAMP = 1e12; // alles darunter (1970 bis 2001) ist ein gekappter Zeitstempel aus Update 2
 const idOk = k => typeof k === 'string' && /^[A-Za-z0-9_.:-]{1,80}$/.test(k);
 const dateOk = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
 
@@ -191,12 +199,16 @@ export function sanitizeState(st, strict = false) {
   if (!isObj(st)) throw new Error('Falsches Format');
   if (strict && (!isObj(st.tasks) || !isObj(st.topics))) throw new Error('Keine Lumen-Sicherung');
   const out = fresh();
-  out.created = num(st.created) || Date.now();
+  out.created = stamp(st.created);
+  if (out.created < REAL_STAMP) { // gekappt oder fehlt: erster Lerntag, sonst jetzt
+    const first = Object.keys(isObj(st.days) ? st.days : {}).filter(dateOk).sort()[0];
+    out.created = first ? Math.min(Date.now(), Date.parse(first + 'T12:00:00Z')) : Date.now();
+  }
   for (const [k, r] of Object.entries(isObj(st.tasks) ? st.tasks : {})) {
     if (!idOk(k) || !isObj(r)) continue;
     out.tasks[k] = { i: num(r.i, -1, 4), due: num(r.due), last: r.last == null ? null : num(r.last), n: num(r.n, 0, 1e6), c: num(r.c, 0, 1e6), r: r.r ? 1 : 0, g: num(r.g, 0, 4) };
     // FSRS-Karte (Stabilität, Schwierigkeit, Zustand, Wiederholungen, Fehler, Abstand, letzte Wiederholung, fällig) und Album-Stufe
-    if (isObj(r.f)) out.tasks[k].f = { s: num(r.f.s, 0, 1e5), d: num(r.f.d, 1, 10), st: num(r.f.st, 0, 3), rp: num(r.f.rp, 0, 1e6), lp: num(r.f.lp, 0, 1e6), sd: num(r.f.sd, 0, 1e5), lr: r.f.lr == null ? null : num(r.f.lr), du: num(r.f.du) };
+    if (isObj(r.f)) out.tasks[k].f = { s: num(r.f.s, 0, 1e5), d: num(r.f.d, 1, 10), st: num(r.f.st, 0, 3), rp: num(r.f.rp, 0, 1e6), lp: num(r.f.lp, 0, 1e6), sd: num(r.f.sd, 0, 1e5), lr: r.f.lr == null ? null : stamp(r.f.lr), du: stamp(r.f.du) };
     if (r.L != null) out.tasks[k].L = num(r.L, 0, 4);
   }
   for (const [k, t] of Object.entries(isObj(st.topics) ? st.topics : {})) {
@@ -212,7 +224,7 @@ export function sanitizeState(st, strict = false) {
   if (isObj(st.round) && dateOk(st.round.date) && Array.isArray(st.round.items)) {
     const r = st.round;
     out.round = {
-      date: r.date, kind: str(r.kind, 10) || 'day', idx: num(r.idx, 0, 500), started: num(r.started), minutes: num(r.minutes, 0, 120),
+      date: r.date, kind: str(r.kind, 10) || 'day', idx: num(r.idx, 0, 500), started: stamp(r.started), minutes: num(r.minutes, 0, 120),
       items: r.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
       results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
       riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok } : null,
@@ -221,7 +233,7 @@ export function sanitizeState(st, strict = false) {
   }
   const s = isObj(st.settings) ? st.settings : {};
   out.desk = Array.isArray(st.desk) ? [...new Set(st.desk.filter(idOk))].slice(0, 300) : [];
-  out.settings = { examDate: dateOk(s.examDate) ? s.examDate : '', name: str(s.name, 20), showAll: !!s.showAll, place: s.place === 'unterwegs' ? 'unterwegs' : 'schreibtisch' };
+  out.settings = { examDate: dateOk(s.examDate) ? s.examDate : '', name: str(s.name, 20), place: s.place === 'unterwegs' ? 'unterwegs' : 'schreibtisch' };
   // Lesbarkeit, Hilfe-Hinweise, Backup, Kalender
   out.settings.fontSize = ['s', 'm', 'l'].includes(s.fontSize) ? s.fontSize : 'm';
   out.settings.theme = ['auto', 'light', 'dark'].includes(s.theme) ? s.theme : 'auto';
@@ -239,12 +251,12 @@ export function sanitizeState(st, strict = false) {
   } : null;
   for (const [k, w] of Object.entries(isObj(st.writing) ? st.writing : {})) {
     if (!idOk(k) || !isObj(w)) continue;
-    out.writing[k] = { text: str(w.text, 20000), checks: Array.isArray(w.checks) ? w.checks.slice(0, 30).map(Boolean) : [], done: !!w.done, updated: num(w.updated) || null };
+    out.writing[k] = { text: str(w.text, 20000), checks: Array.isArray(w.checks) ? w.checks.slice(0, 30).map(Boolean) : [], done: !!w.done, updated: stamp(w.updated) || null };
   }
   for (const [k, d] of Object.entries(isObj(st.duels) ? st.duels : {})) {
     if (!idOk(k) || !isObj(d) || !Array.isArray(d.ids)) continue;
     const pl = p => (isObj(p) ? { n: str(p.n, 20), r: str(p.r, 12).replace(/[^01]/g, ''), t: num(p.t, 0, 36000) } : null);
-    out.duels[k] = { id: k, ids: d.ids.filter(idOk).slice(0, 12), a: pl(d.a), b: pl(d.b), role: ['a', 'b', 'x'].includes(d.role) ? d.role : 'x', created: num(d.created) };
+    out.duels[k] = { id: k, ids: d.ids.filter(idOk).slice(0, 12), a: pl(d.a), b: pl(d.b), role: ['a', 'b', 'x'].includes(d.role) ? d.role : 'x', created: stamp(d.created) };
   }
   out.profile = sanitizeProfile(st.profile);
   out.exams = (Array.isArray(st.exams) ? st.exams : []).filter(isObj).slice(0, 100).map(e => ({
@@ -266,6 +278,9 @@ export function sanitizeState(st, strict = false) {
   out.reports = (Array.isArray(st.reports) ? st.reports : []).filter(r => isObj(r) && idOk(r.id)).slice(-200).map(r => ({
     id: r.id, topic: str(r.topic, 80), q: str(r.q, 200), kind: str(r.kind, 30), note: str(r.note, 300), day: num(r.day),
   }));
+  out.review = Array.isArray(st.review) ? [...new Set(st.review.filter(idOk))].slice(0, 300) : [];
+  const fl = isObj(st.flame) ? st.flame : {};
+  out.flame = { best: Math.round(num(fl.best, 0, 1e5)), party: dateOk(fl.party) ? fl.party : '', note: dateOk(fl.note) ? fl.note : '' };
   out.snap = isObj(st.snap) && Array.isArray(st.snap.c) ? { day: num(st.snap.day), c: st.snap.c.slice(0, 5).map(x => num(x, 0, 1e6)) } : null;
   return out;
 }
@@ -296,7 +311,7 @@ export function sanitizeOwn(o) {
     .map(s => ({ id: s.id, name: str(s.name, 40) || 'Eigenes Fach' }));
   out.topics = (Array.isArray(o.topics) ? o.topics : []).filter(t => isObj(t) && idOk(t.id)).slice(0, 300).map(t => ({
     id: t.id, subject: idOk(t.subject) ? t.subject : '', name: str(t.name, 60) || 'Eigenes Thema',
-    kind: ['qa', 'term'].includes(t.kind) ? t.kind : 'vocab', langA: str(t.langA, 20), langB: str(t.langB, 20), created: num(t.created),
+    kind: ['qa', 'term'].includes(t.kind) ? t.kind : 'vocab', langA: str(t.langA, 20), langB: str(t.langB, 20), created: stamp(t.created),
     cards: (Array.isArray(t.cards) ? t.cards : []).filter(c => isObj(c) && idOk(c.id)).slice(0, 2000)
       .map(c => ({ id: c.id, a: str(c.a, 300), b: str(c.b, 300), ex: str(c.ex, 300) })).filter(c => c.a && c.b),
   }));

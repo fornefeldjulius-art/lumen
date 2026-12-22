@@ -1,0 +1,109 @@
+/* Flamme, Flammen-Fenster, Meilenstein-Animation (Update 3). Design-Werte stehen in app.css. */
+
+/* ---------- Zeichnung ---------- */
+.flame { position: relative; display: block; flex: none; width: var(--fw); height: calc(var(--fw) * 1.5); --halo: .32; --size: .86; }
+.flame-s { --fw: 28px; }
+.flame-l { --fw: 124px; }
+.flame-xl { --fw: 180px; }
+/* Stufen: größer und heller */
+.flame.st1 { --size: .89; --halo: .4; }
+.flame.st2 { --size: .92; --halo: .48; }
+.flame.st3 { --size: .95; --halo: .56; }
+.flame.st4 { --size: .98; --halo: .72; }
+.flame.st5 { --size: 1.02; --halo: .9; }
+.fl { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform-origin: 49% 93%; scale: var(--size); }
+.fl-glow { position: absolute; left: 50%; top: 58%; width: 230%; aspect-ratio: 1; margin: -115% 0 0 -115%; border-radius: 50%; opacity: var(--halo); pointer-events: none;
+  background: radial-gradient(circle, rgba(110,168,255,.75) 0%, rgba(110,168,255,.44) 18%, rgba(110,168,255,.2) 34%, rgba(110,168,255,.07) 48%, rgba(110,168,255,.018) 59%, rgba(110,168,255,0) 70%); }
+/* Ruhiges Flackern: nur transform und opacity, jede Schicht etwas versetzt */
+.fl-body { animation: flSway 5.2s ease-in-out infinite; }
+.fl-inner { animation: flSway 4.1s ease-in-out -1.3s infinite; }
+.fl-core { animation: flRise 3.3s ease-in-out -.7s infinite; }
+.fl-left { animation: flLick 4.7s ease-in-out -2.1s infinite; }
+.fl-right { animation: flLick 5.6s ease-in-out -3.4s infinite reverse; }
+.fl-glow { animation: flGlow 4.4s ease-in-out infinite; }
+@keyframes flSway {
+  0%, 100% { transform: none; }
+  28% { transform: skewX(-1.8deg) scale(.985, 1.025); }
+  55% { transform: skewX(.6deg) scale(1.01, .985); }
+  78% { transform: skewX(1.6deg) scale(.99, 1.015); }
+}
+@keyframes flRise { 0%, 100% { transform: none; } 40% { transform: skewX(1.6deg) scale(.95, 1.07); } 70% { transform: skewX(-1.2deg) scale(1.03, .96); } }
+@keyframes flLick { 0%, 100% { transform: none; opacity: .9; } 35% { transform: skewX(-2.6deg) scale(.98, 1.05); opacity: 1; } 68% { transform: skewX(1.8deg) scale(1.01, .95); opacity: .72; } }
+@keyframes flGlow { 0%, 100% { transform: none; } 50% { transform: scale(1.06); } }
+/* Gedimmt: heute noch offen */
+.flame.is-dim { opacity: .5; }
+.flame.is-dim .fl-glow { opacity: calc(var(--halo) * .4); }
+.flame.is-dim .fl-core { visibility: hidden; }
+.flame.pulse { animation: flPulse 3.6s ease-in-out infinite; }
+@keyframes flPulse { 0%, 100% { opacity: .5; } 50% { opacity: .92; } }
+/* Aus: feine Umrisslinie mit Docht */
+.fl-line, .fl-wick { fill: none; stroke: var(--muted); stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.25px; }
+.fl-line { opacity: .55; }
+.fl-wick { opacity: .9; }
+
+/* ---------- Startseite ---------- */
+.flame-btn { isolation: isolate; flex: none; display: inline-flex; align-items: center; justify-content: center; gap: var(--s1); min-width: 60px; min-height: 48px; padding: 0 var(--s2); background: none; border: 0; border-radius: var(--r-m); cursor: pointer; touch-action: manipulation; }
+.flame-btn:active { transform: scale(.97); }
+.flame-num { font-size: var(--t-l); font-weight: 650; font-variant-numeric: tabular-nums; color: var(--text); }
+.flame-btn.is-dim .flame-num, .flame-btn.is-off .flame-num { color: var(--muted); }
+
+/* ---------- Flammen-Fenster ---------- */
+.flame-page { isolation: isolate; }
+/* Schein liegt hinter Überschrift und Zahl */
+.flame-hero .flame, .flame-btn .flame { z-index: -1; }
+.flame-hero { display: grid; justify-items: center; gap: var(--s2); text-align: center; }
+.flame-count { display: flex; align-items: baseline; gap: var(--s2); }
+.flame-count b { font-size: var(--t-num); font-weight: 650; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.flame-count span { font-size: var(--t-l); color: var(--muted); }
+.flame-text { font-size: var(--t-m); max-width: 300px; text-wrap: balance; }
+.flame-hero .btn { margin-top: var(--s2); min-width: 200px; }
+.flame-next { display: grid; gap: var(--s2); text-align: center; }
+.flame-sub { font-size: var(--t-s); color: var(--muted); }
+.flame-facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
+.flame-facts .card { display: grid; gap: var(--s1); padding: var(--s3) var(--s4); }
+.flame-facts b { font-size: var(--t-l); }
+.flame-cal { display: grid; gap: var(--s3); padding: var(--s4); }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px 0; justify-items: center; align-items: center; }
+.cal-head { font-size: var(--t-xs); color: var(--muted); }
+.cal-dot { --miss: color-mix(in srgb, var(--muted) 34%, var(--card)); display: block; width: 16px; height: 16px; border-radius: 50%; }
+.cal-dot.done { background: var(--glow); box-shadow: 0 0 8px 1px rgba(110,168,255,.5); }
+.cal-dot.joker { border: 1.5px solid var(--glow); background: linear-gradient(90deg, var(--glow) 50%, transparent 50%); }
+.cal-dot.miss { background: var(--miss); }
+.cal-dot.none { border: 1.5px solid var(--line); }
+.cal-dot.open { border: 1.5px solid var(--glow); }
+.cal-dot.future { background: var(--line); opacity: .45; }
+.cal-dot.today { outline: 1.5px solid var(--text); outline-offset: 3px; }
+.cal-legend { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--s1) var(--s4); font-size: var(--t-xs); color: var(--muted); }
+.cal-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.cal-legend .cal-dot { width: 10px; height: 10px; box-shadow: none; }
+.flame-badges { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s2); }
+.badge { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: var(--t-s); font-weight: 650; font-variant-numeric: tabular-nums; background: var(--card); border: 1.5px solid var(--glow); box-shadow: inset 0 0 10px rgba(110,168,255,.28); }
+.badge.next { background: none; border: 1.5px dashed color-mix(in srgb, var(--muted) 45%, transparent); box-shadow: none; color: var(--muted); font-weight: 500; }
+
+/* ---------- Meilenstein-Animation ---------- */
+/* Immer dunkel, damit das Licht wirkt */
+.flame-party { position: fixed; inset: 0; z-index: 60; display: grid; align-content: center; justify-items: center; gap: var(--s3); padding: var(--s6); text-align: center; color: #E9EEF7; outline: none; cursor: pointer; touch-action: none; overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, #1B3263 0%, #0F1E3D 48%, #0B1630 100%); animation: fpIn .35s ease-out both; }
+.flame-party.out { animation: fpOut .26s ease-in both; pointer-events: none; }
+@keyframes fpIn { from { opacity: 0; } }
+@keyframes fpOut { to { opacity: 0; } }
+.fp-stage { position: relative; display: grid; place-items: center; }
+.fp-flame { position: relative; transform-origin: 49% 93%; animation: fpFlare 2s var(--ease) both; }
+@keyframes fpFlare { 0% { transform: scale(.72); opacity: 0; } 14% { opacity: 1; } 24% { transform: scale(.8, .76); } 48% { transform: scale(1.12, 1.24); } 68% { transform: scale(.98, .97); } 84% { transform: scale(1.01, 1.03); } 100% { transform: none; } }
+.fp-ring { position: absolute; left: 50%; top: 60%; width: 200px; height: 200px; margin: -100px 0 0 -100px; border-radius: 50%; opacity: 0;
+  background: radial-gradient(circle, rgba(110,168,255,0) 38%, rgba(110,168,255,.16) 52%, rgba(140,186,255,.48) 61%, rgba(110,168,255,.16) 66%, rgba(110,168,255,0) 70%);
+  animation: fpRing 1.35s cubic-bezier(.15,.6,.3,1) .6s both; }
+.fp-ring.two { animation-delay: .95s; }
+@keyframes fpRing { 0% { transform: scale(.3); opacity: 0; } 18% { opacity: .9; } 100% { transform: scale(3.6); opacity: 0; } }
+.fp-spark { position: absolute; left: 50%; bottom: 26%; width: 5px; height: 5px; margin-left: -2px; border-radius: 50%; background: #DCEAFF; box-shadow: 0 0 8px 2px rgba(110,168,255,.7); opacity: 0; animation: fpSpark 1.5s ease-out var(--d) both; }
+@keyframes fpSpark { 0% { transform: translate(var(--x), 0) scale(.6); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(calc(var(--x) + var(--dx)), var(--up)) scale(.3); opacity: 0; } }
+.fp-num { font-size: calc(var(--t-num) * 1.6); font-weight: 650; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; animation: fpIn .5s ease-out .35s both; }
+.fp-text { font-size: var(--t-l); color: #C9D3E6; animation: fpText .6s var(--ease) 1.35s both; }
+@keyframes fpText { from { opacity: 0; transform: translateY(8px); } }
+
+/* Bewegung reduzieren: Flamme steht still, die Meilenstein-Seite blendet nur ruhig ein */
+@media (prefers-reduced-motion: reduce) {
+  .fl, .fl-glow, .flame.pulse, .flame-party *, .flame-page { animation: none !important; }
+  .flame-party { animation: fpIn .7s ease-out both !important; }
+  .flame-party.out { animation: fpOut .26s ease-in both !important; }
+}

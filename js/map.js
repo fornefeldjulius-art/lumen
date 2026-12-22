@@ -1,153 +1,148 @@
-// Gehirn-Karte: Punkte und feine Linien auf Dunkelblau, leichte Kräfte-Simulation,
-// Verschieben mit einem Finger, Zoomen mit zwei Fingern (oder Mausrad).
+// Gehirn-Karte: Punkte und feine Linien auf Dunkelblau. Die Anordnung füllt die freie Fläche zwischen
+// Kopf und Knopf und hält Platz für die Namen. Verschieben mit einem Finger, Zoomen mit zwei (oder Mausrad),
+// langes Drücken auf zusätzliche Themen.
 import { content } from './content.js';
-import { topicStats, subjectStats, isUnlocked, inFocus, visibleTopic, topicChosen } from './learn.js';
+import { topicStats, subjectStats, isUnlocked, onMap, extraKind } from './learn.js';
 import { dayNum, store } from './store.js';
 
-const LAYOUT_KEY = 'lumen.layout.v2';
+const LAYOUT_KEY = 'lumen.layout.v3';
 const BG = '#0F1E3D';
+const FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif';
+const LONG_MS = 550;      // so lange gedrückt halten
+const SLOP = 10;          // so weit darf der Finger dabei wackeln
+const FAR_FROM = 45;      // ab so vielen Themen zeigt die Karte von weitem nur die Fächer
+const LINE_W = 108;       // breiteste Zeile eines Themen-Namens
+const MARK = '#A9C9FF';
+
+// Fächer, die auf der Karte stehen
+export function mapSubjects() {
+  const on = new Set(content.topics.filter(onMap).map(t => t.subject));
+  return content.subjects.filter(s => on.has(s.id));
+}
 
 export class BrainMap {
+  // opts: onTap(knoten), onLong(knoten), onView(), area() → { top, bottom } freier Bereich in Pixeln
   constructor(canvas, opts = {}) {
     this.c = canvas;
     this.ctx = canvas.getContext('2d');
-    this.opts = Object.assign({ interactive: true, labels: true, onTap: null }, opts);
+    this.opts = opts;
     this.view = { x: 0, y: 0, k: 1 };
     this.pointers = new Map();
-    this.alpha = 0;
     this.raf = 0;
-    this.build();
+    this.still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.resize();
+    this.build();
     this.fit(false);
-    if (this.opts.interactive) this.bind();
-    this._onResize = () => { this.resize(); this.draw(); };
+    this.bind();
+    this._onResize = () => {
+      const w = this.w, bot = this.area.bottom;
+      this.resize();
+      // Neu anordnen nur, wenn sich die Fläche wirklich ändert (nicht bei jeder Bewegung der Browser-Leiste)
+      if (Math.abs(this.w - w) > 2 || Math.abs(this.area.bottom - bot) > 60) this.build();
+      this.fit(false);
+    };
     window.addEventListener('resize', this._onResize);
-    this.kick(this.isNew ? 0.5 : 0.04);
   }
 
   destroy() {
+    this.dead = true;
     cancelAnimationFrame(this.raf);
+    clearTimeout(this.longTimer);
     window.removeEventListener('resize', this._onResize);
-    this.saveLayout();
   }
+
+  // Nach einer Änderung am Stoff: neu aufbauen, Punkte gleiten an ihren neuen Platz
+  rebuild() { this.build(); this.fit(true); }
 
   // ---------- Aufbau ----------
   build() {
-    const today = dayNum();
-    let cache = {};
-    cache = (store.layout && store.layout[LAYOUT_KEY]) || {};
-    const nodes = [];
-    const links = [];
-    const byId = {};
-    const now = performance.now();
+    const today = dayNum(), now = performance.now();
+    const fs = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fs')) || 1;
+    this.fs = fs * (document.body.classList.contains('kid') ? 1.12 : 1);
+    const nodes = [], links = [], byId = {};
     const add = n => { nodes.push(n); byId[n.id] = n; return n; };
 
-    const hub = add({ id: 'hub', kind: 'hub', r: 4, fixed: true, x: 0, y: 0, b: 0.5 });
-    // Nur gewählte Fächer; mit „Alle Fächer zeigen“ die anderen grau
-    const all = !!this.opts.showAll;
-    const chosenSub = id => id === 'own' || content.topics.some(t => t.subject === id && visibleTopic(t) && topicChosen(t));
-    const subs = content.subjects.filter(s => s.id === 'own' || content.topics.some(t => t.subject === s.id && visibleTopic(t) && (all || topicChosen(t))));
-    subs.forEach((s, k) => {
-      const ang = -Math.PI / 2 + (k / subs.length) * Math.PI * 2;
+    const subs = mapSubjects();
+    const topics = content.topics.filter(t => onMap(t) && isUnlocked(t.id));
+    this.total = topics.length;
+    this.far = subs.length > 1 && topics.length > FAR_FROM;
+    const few = topics.length <= 14;
+    const hub = subs.length > 2 ? add({ id: 'hub', kind: 'hub', r: 4, b: 0.5, box: { w: 20, t: 10, b: 10 } }) : null;
+    for (const s of subs) {
       const st = subjectStats(s.id, today);
-      // Hauptpunkte fest auf einer hohen Ellipse: ruhiges, stabiles Bild im Hochformat
-      const many = content.topics.length > 45;
-      add({ id: s.id, kind: 'subject', name: s.name, r: many ? 14 : 11, x: Math.cos(ang) * (many ? 250 : 125), y: Math.sin(ang) * (many ? 430 : 235),
-            b: st.brightness, due: st.due, ang, fixed: true, off: !chosenSub(s.id) });
-      links.push({ a: hub, b: byId[s.id], len: 0, str: 0 });
-    });
-    for (const t of content.topics) {
-      if (!isUnlocked(t.id) || !visibleTopic(t) || (!all && !topicChosen(t))) continue;
-      const parent = byId[t.subject];
+      const mine = topics.filter(t => t.subject === s.id);
+      const n = add({ id: s.id, kind: 'subject', name: s.name, r: subs.length === 1 ? 20 : few ? 16 : 14, b: st.brightness, due: st.due, count: mine.length,
+        extra: mine.map(t => extraKind(t.id)).sort((a, b) => (a === 'review' ? -1 : 0) - (b === 'review' ? -1 : 0)).find(Boolean) || null });
+      this.label(n);
+      if (hub) links.push({ a: hub, b: n });
+    }
+    for (const t of topics) {
       const st = topicStats(t.id, today);
-      const cached = cache[t.id];
-      const seed = hashUnit(t.id);
-      const ang = parent.ang + (seed - 0.5) * 1.6;
-      const p = cached || { x: parent.x + Math.cos(ang) * 75, y: parent.y + Math.sin(ang) * 75 };
-      add({ id: t.id, kind: 'topic', name: t.name, r: 6.5, x: p.x, y: p.y, b: st.brightness, due: st.due,
-            faded: st.faded && !st.fresh, fresh: st.fresh, born: cached ? 0 : now, subj: t.subject, dim: !inFocus(t.id), off: !topicChosen(t), level: t.level || 1 });
-      links.push({ a: parent, b: byId[t.id], len: 44 + 18 * (t.level || 1), str: 0.16 });
+      this.label(add({ id: t.id, kind: 'topic', name: t.name, r: few ? 9 : 7.5, b: st.brightness, due: st.due,
+        faded: st.faded && !st.fresh, fresh: st.fresh, subj: t.subject, extra: extraKind(t.id), level: t.level || 1 }));
     }
-    for (const t of content.topics) {
-      if (!byId[t.id]) continue;
-      for (const r of t.requires || []) if (byId[r]) links.push({ a: byId[r], b: byId[t.id], len: 60, str: 0.01, pre: true });
+    // Baut ein Thema auf einem anderen auf, hängt es an diesem, sonst am Fach
+    for (const t of topics) {
+      const req = (t.requires || []).filter(r => byId[r] && content.byTopic[r].subject === t.subject);
+      for (const r of req.length ? req : [t.subject]) links.push({ a: byId[r], b: byId[t.id], pre: !!req.length });
     }
-    for (const n of nodes) { n.vx = 0; n.vy = 0; }
+
+    // Lage: gemerkt, solange dieselben Punkte auf derselben Fläche stehen
+    const W = this.w - 16, H = this.area.bottom - this.area.top;
+    const sig = [Math.round(W), Math.round(H / 24), this.fs, nodes.map(n => n.id).join()].join('|');
+    const old = (store.layout || {})[LAYOUT_KEY];
+    let lay = old && old.sig === sig ? old : null;
+    if (!lay) {
+      lay = { sig, ...arrange(nodes, links, W, H) };
+      store.saveLayout({ [LAYOUT_KEY]: lay });
+    }
+    this.scale = lay.scale; this.worldW = W * lay.scale; this.worldH = H * lay.scale;
+
+    // Übergang: bekannte Punkte gleiten von der alten Stelle, neue wachsen aus ihrem Fach
+    const from = this.nodes ? Object.fromEntries(this.nodes.map(n => [n.id, n])) : old && !this.still ? old.pos : null;
+    for (const n of nodes) {
+      const p = lay.pos[n.id];
+      n.x = p.x; n.y = p.y;
+      if (this.still) continue;
+      const f = from && (from[n.id] || (n.subj && from[n.subj]));
+      if (f && Math.hypot(f.x - p.x, f.y - p.y) > 1) { n.fx = f.x; n.fy = f.y; }
+      if (n.kind === 'topic' && !(from && from[n.id])) n.born = !old || (from && !from[n.id]);
+    }
     this.nodes = nodes; this.links = links; this.byId = byId;
-    const isNew = nodes.some(n => n.kind === 'topic' && !cache[n.id]);
-    this.isNew = isNew;
-    if (isNew) { for (let i = 0; i < 260; i++) this.step(Math.max(0.02, 1 - i / 260)); }
-    // frisch geborene Punkte starten am Hauptpunkt und wandern an ihren Platz
-    if (Object.keys(cache).length) {
-      for (const n of nodes) if (n.born) { const p = byId[content.byTopic[n.id].subject]; n.tx = n.x; n.ty = n.y; n.x = p.x; n.y = p.y; }
-    }
+    this.t0 = nodes.some(n => n.fx != null || n.born) ? now : 0;
+    if (this.t0) this.loop();
   }
 
-  saveLayout() {
-    const out = {};
-    for (const n of this.nodes) if (n.kind !== 'hub') out[n.id] = { x: Math.round(n.x), y: Math.round(n.y) };
-    store.saveLayout({ ...(store.layout || {}), [LAYOUT_KEY]: out });
+  // Namen auf höchstens zwei Zeilen umbrechen und den Platz dafür merken
+  label(n) {
+    const sub = n.kind === 'subject';
+    n.font = `${sub ? 600 : 400} ${Math.round((sub ? 14 : 12) * this.fs * 10) / 10}px ${FONT}`;
+    n.lh = Math.round((sub ? 17 : 14.5) * this.fs);
+    this.ctx.font = n.font;
+    n.lines = wrap(this.ctx, n.name, (sub ? 150 : LINE_W) * this.fs);
+    n.tw = Math.max(...n.lines.map(l => this.ctx.measureText(l).width));
+    n.box = { w: Math.max(n.tw + 10, 46), t: n.r + 9, b: n.r + 8 + n.lines.length * n.lh + 3 };
   }
-
-  // ---------- Kräfte ----------
-  step(alpha) {
-    const N = this.nodes;
-    for (let i = 0; i < N.length; i++) {
-      const a = N[i];
-      for (let j = i + 1; j < N.length; j++) {
-        const b = N[j];
-        let dx = b.x - a.x, dy = b.y - a.y;
-        let d2 = dx * dx + dy * dy;
-        if (d2 < 1) { dx = Math.random() - 0.5; dy = Math.random() - 0.5; d2 = 1; }
-        const d = Math.sqrt(d2);
-        // gleiche Familie stößt sich schwächer ab als fremde Punkte, damit Unterpunkte bei ihrem Fach bleiben
-        const fam = (a.kind === 'topic' ? a.subj : a.id) === (b.kind === 'topic' ? b.subj : b.id);
-        const strength = (a.kind === 'hub' || b.kind === 'hub') ? 2200 : fam ? 650 : 1100;
-        const f = (strength / d2) * alpha;
-        const fx = dx / d * f, fy = dy / d * f;
-        a.vx -= fx; a.vy -= fy; b.vx += fx; b.vy += fy;
-      }
-    }
-    for (const l of this.links) {
-      const dx = l.b.x - l.a.x, dy = l.b.y - l.a.y;
-      const d = Math.sqrt(dx * dx + dy * dy) || 1;
-      const f = (d - l.len) * l.str * alpha;
-      const fx = dx / d * f, fy = dy / d * f;
-      l.a.vx += fx; l.a.vy += fy; l.b.vx -= fx; l.b.vy -= fy;
-    }
-    for (const n of N) {
-      if (n.fixed) { n.vx = n.vy = 0; continue; }
-      // Hochformat: seitlich stärker zur Mitte ziehen als nach oben und unten
-      n.vx -= n.x * 0.0045 * alpha; n.vy -= n.y * 0.0012 * alpha;
-      n.vx *= 0.6; n.vy *= 0.6;
-      n.x += n.vx; n.y += n.vy;
-    }
-  }
-
-  kick(a) { this.alpha = Math.max(this.alpha, a); this.loop(); }
 
   loop() {
-    if (this.raf) return;
+    if (this.raf || this.dead) return;
     const tick = () => {
       this.raf = 0;
-      const now = performance.now();
-      let busy = false;
-      // Geburts-Animation
-      for (const n of this.nodes) {
-        if (n.tx != null) {
-          n.x += (n.tx - n.x) * 0.06; n.y += (n.ty - n.y) * 0.06;
-          if (Math.abs(n.tx - n.x) + Math.abs(n.ty - n.y) < 0.5) { n.tx = n.ty = null; }
-          busy = true;
-        }
-        if (n.born && now - n.born < 1400) busy = true;
-      }
-      if (this.alpha > 0.01) { this.step(this.alpha); this.alpha *= 0.96; busy = true; }
+      const t = (performance.now() - this.t0) / 700;
+      if (t >= 1) { this.t0 = 0; for (const n of this.nodes) { n.fx = n.fy = null; n.born = false; } }
       this.draw();
-      if (busy) this.raf = requestAnimationFrame(tick);
-      else { this.saveLayout(); if (!this.userMoved && this.opts.autoFit !== false) this.fit(true); }
+      if (this.t0) this.raf = requestAnimationFrame(tick);
     };
     this.raf = requestAnimationFrame(tick);
   }
+  // Wo der Punkt gerade ist (auf dem Weg an seinen Platz)
+  at(n) {
+    if (!this.t0 || n.fx == null) return n;
+    const e = ease(Math.min(1, (performance.now() - this.t0) / 700));
+    return { x: n.fx + (n.x - n.fx) * e, y: n.fy + (n.y - n.fy) * e };
+  }
+  screen(n) { const p = this.at(n); return { x: p.x * this.view.k + this.view.x, y: p.y * this.view.k + this.view.y }; }
+  born(n) { return n.born && this.t0 ? ease(Math.min(1, (performance.now() - this.t0) / 700)) : 1; }
 
   // ---------- Ansicht ----------
   resize() {
@@ -156,232 +151,443 @@ export class BrainMap {
     this.w = Math.max(1, r.width); this.h = Math.max(1, r.height);
     this.c.width = Math.round(this.w * dpr); this.c.height = Math.round(this.h * dpr);
     this.dpr = dpr;
+    this.area = this.opts.area ? this.opts.area() : { top: 0, bottom: this.h };
+    if (this.area.bottom - this.area.top < 160) this.area.bottom = this.area.top + 160;
   }
 
-  // Bildschirm-Lage eines Punkts (in der Vorschau quer gedreht)
-  pos(x, y) { return this.opts.rotate ? { x: y, y: -x } : { x, y }; }
+  fitView() { return { k: 1 / this.scale, x: this.w / 2, y: (this.area.top + this.area.bottom) / 2 }; }
+  fit(animate = true) { this.kFit = 1 / this.scale; this.moveTo(this.fitView(), animate); }
+  isFit() { const v = this.view, f = this.fitView(); return Math.abs(v.k / f.k - 1) < 0.03 && Math.hypot(v.x - f.x, v.y - f.y) < 12; }
 
-  fit(animate = true) {
-    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-    for (const n of this.nodes) {
-      const { x, y } = this.pos(n.tx ?? n.x, n.ty ?? n.y);
-      x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
-    }
-    const pad = this.opts.interactive ? 64 : 40;
-    const top = this.opts.interactive ? 60 : 0;
-    const bottom = this.opts.interactive ? 80 : 14;
-    const k = Math.min((this.w - pad * 2) / Math.max(1, x1 - x0), (this.h - pad * 2 - top - bottom) / Math.max(1, y1 - y0), 2.2);
-    const target = { k, x: this.w / 2 - ((x0 + x1) / 2) * k, y: (this.h + top - bottom) / 2 - ((y0 + y1) / 2) * k };
-    this.kFit = k;
-    if (!animate) { this.view = target; return; }
-    const from = { ...this.view }; const t0 = performance.now();
-    const run = () => {
-      const t = Math.min(1, (performance.now() - t0) / 350); const e = 1 - Math.pow(1 - t, 3);
+  moveTo(target, animate = true) {
+    const run = this.run = {}; // eine neue Bewegung löst die alte ab
+    if (!animate || this.still) { this.view = target; this.changed(); return; }
+    const from = { ...this.view }, t0 = performance.now();
+    const tick = () => {
+      if (this.run !== run || this.dead) return;
+      const t = Math.min(1, (performance.now() - t0) / 380), e = ease(t);
       this.view = { k: from.k + (target.k - from.k) * e, x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e };
-      this.draw(); if (t < 1) requestAnimationFrame(run);
+      this.draw();
+      if (t < 1) requestAnimationFrame(tick); else this.changed();
     };
-    run();
+    tick();
+  }
+  changed() { this.draw(); if (this.opts.onView) this.opts.onView(); }
+
+  // Ein Fach groß zeigen: alle seine Themen füllen die freie Fläche
+  zoomTo(node) {
+    const fam = this.nodes.filter(n => n === node || n.subj === node.id);
+    const x0 = Math.min(...fam.map(n => n.x)), x1 = Math.max(...fam.map(n => n.x)), y0 = Math.min(...fam.map(n => n.y)), y1 = Math.max(...fam.map(n => n.y));
+    const top = this.area.top, bottom = this.area.bottom;
+    const k = Math.max(this.kFit * 1.75, Math.min(1.5, (this.w - 124 * this.fs) / Math.max(1, x1 - x0), (bottom - top - 76) / Math.max(1, y1 - y0)));
+    this.moveTo({ k, x: this.w / 2 - (x0 + x1) / 2 * k, y: (top + bottom) / 2 - 10 - (y0 + y1) / 2 * k });
   }
 
-  // ---------- Zeichnen ----------
+  // Wie sichtbar die Themen sind: bei vielen Themen von weitem nur die Fächer, beim Hineinzoomen alles
+  topicVis() { return this.far ? Math.max(0, Math.min(1, (this.view.k / this.kFit - 1.25) / 0.35)) : 1; }
+
+  radius(n) { return n.r * (0.88 + 0.3 * Math.sqrt(n.b || 0)) * Math.max(0.85, Math.min(1.6, Math.sqrt(this.view.k))) * this.born(n) * (n.kind === 'subject' && this.far ? 1 + (this.nodes.length - this.total < 5 ? 0.8 : 0.25) * (1 - this.topicVis()) : 1); }
+
+  // ---------- Zeichnen (alles in Bildschirm-Pixeln, bleibt darum immer scharf) ----------
   draw() {
-    const { ctx, dpr, view } = this;
+    const { ctx, dpr } = this;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.fillStyle = BG; ctx.fillRect(0, 0, this.w, this.h);
-    ctx.save();
-    ctx.translate(view.x, view.y); ctx.scale(view.k, view.k);
-    if (this.opts.rotate) ctx.rotate(-Math.PI / 2);
-    const now = performance.now();
-    const tv = this.topicVis();
-
-    // Linien
-    ctx.lineWidth = 1 / view.k;
-    for (const l of this.links) {
-      const b = Math.sqrt(Math.min(l.a.b ?? 0, l.b.b ?? 0));
-      const grow = Math.min(bornScale(l.a, now), bornScale(l.b, now)) * (l.a.kind === 'topic' || l.b.kind === 'topic' ? tv : 1);
-      if (grow < 0.02) continue;
-      ctx.strokeStyle = `rgba(110,168,255,${((l.pre ? 0.06 : 0.12) + 0.4 * b) * grow})`;
-      ctx.beginPath(); ctx.moveTo(l.a.x, l.a.y); ctx.lineTo(l.b.x, l.b.y); ctx.stroke();
-    }
-
-    // Punkte
-    for (const n of this.nodes) {
-      const s = bornScale(n, now);
-      const b = Math.sqrt(n.b || 0); // fürs Auge: schon kleine Fortschritte sichtbar
-      ctx.globalAlpha = n.off ? (n.kind === 'topic' ? tv * 0.3 : 0.45) : n.kind === 'topic' ? tv * (n.dim ? 0.4 : 1) : 1;
-      if (ctx.globalAlpha < 0.02) continue;
-      if (n.kind === 'hub') {
-        ctx.fillStyle = 'rgba(233,238,247,.35)'; circle(ctx, n.x, n.y, n.r); continue;
-      }
-      const r = n.r * (0.85 + 0.35 * b) * s;
-      const grey = n.faded || n.off;
-      // Leuchten
-      if (b > 0.02) {
-        const gr = r * (2.4 + 3.2 * b);
-        const g = ctx.createRadialGradient(n.x, n.y, r * 0.4, n.x, n.y, gr);
-        const col = grey ? '138,148,166' : '110,168,255';
-        g.addColorStop(0, `rgba(${col},${(grey ? 0.25 : 0.55) * b * s})`);
-        g.addColorStop(1, `rgba(${col},0)`);
-        ctx.fillStyle = g; circle(ctx, n.x, n.y, gr);
-      }
-      // Kern
-      if (n.fresh || b < 0.02) {
-        ctx.fillStyle = 'rgba(138,148,166,.28)'; circle(ctx, n.x, n.y, r);
-        ctx.strokeStyle = 'rgba(138,148,166,.6)'; ctx.lineWidth = 1 / view.k; ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, Math.PI * 2); ctx.stroke();
-      } else if (grey) {
-        ctx.fillStyle = `rgba(138,148,166,${0.45 + 0.4 * b})`; circle(ctx, n.x, n.y, r);
-      } else {
-        ctx.fillStyle = mix([74, 107, 158], [110, 168, 255], Math.min(1, b * 1.6), 1);
-        circle(ctx, n.x, n.y, r);
-        if (b > 0.5) { ctx.fillStyle = `rgba(255,255,255,${(b - 0.5) * 1.4})`; circle(ctx, n.x, n.y, r * 0.5); }
-      }
-      // fällig: feiner Ring
-      if (n.due > 0) {
-        ctx.strokeStyle = 'rgba(201,211,230,.85)'; ctx.lineWidth = 1.2 / view.k;
-        ctx.setLineDash([2.5 / view.k, 2.5 / view.k]);
-        ctx.beginPath(); ctx.arc(n.x, n.y, r + 4.5, 0, Math.PI * 2); ctx.stroke();
-        ctx.setLineDash([]);
-      }
-    }
     ctx.globalAlpha = 1;
-    ctx.restore();
+    ctx.fillStyle = BG; ctx.fillRect(0, 0, this.w, this.h);
+    const tv = this.topicVis();
+    for (const n of this.nodes) { const p = this.screen(n); n.sx = p.x; n.sy = p.y; n.sr = this.radius(n); }
 
-    // Beschriftung in Bildschirm-Pixeln (bleibt scharf). Überlappende Namen werden weggelassen:
-    // erst die Hauptpunkte, dann die hellsten Unterpunkte.
-    if (this.opts.labels) {
-      ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-      const placed = [];
-      const order = this.nodes.filter(n => n.kind !== 'hub')
-        .sort((a, b) => (a.kind === 'subject' ? -1 : 0) - (b.kind === 'subject' ? -1 : 0) || (b.b || 0) - (a.b || 0));
-      for (const n of order) {
-        const isSub = n.kind === 'subject';
-        if (!isSub && (tv < 0.6 || !this.opts.interactive)) continue;
-        ctx.globalAlpha = n.off ? (isSub ? 0.5 : tv * 0.4) : isSub ? 1 : tv * (n.dim ? 0.55 : 1);
-        const P = this.pos(n.x, n.y);
-        const sx = P.x * view.k + view.x, sy = P.y * view.k + view.y;
-        const r = n.r * (0.85 + 0.35 * Math.sqrt(n.b || 0)) * view.k;
-        const s = bornScale(n, now);
-        ctx.font = isSub ? '600 13px -apple-system, system-ui, sans-serif' : '12px -apple-system, system-ui, sans-serif';
-        const w = ctx.measureText(n.name).width;
-        const box = { x0: sx - w / 2 - 3, x1: sx + w / 2 + 3, y0: sy + r + 5, y1: sy + r + 5 + (isSub ? 17 : 15) };
-        if (placed.some(p => box.x0 < p.x1 && box.x1 > p.x0 && box.y0 < p.y1 && box.y1 > p.y0)) continue;
-        placed.push(box);
-        ctx.fillStyle = isSub ? `rgba(233,238,247,${0.95 * s})` : `rgba(169,180,200,${0.9 * s})`;
-        ctx.fillText(n.name, sx, sy + r + 7);
+    ctx.lineWidth = 1;
+    for (const l of this.links) {
+      const vis = (l.b.kind === 'topic' ? tv : 1) * Math.min(this.born(l.a), this.born(l.b));
+      if (vis < 0.02) continue;
+      const b = Math.sqrt(Math.min(l.a.b || 0, l.b.b || 0));
+      ctx.strokeStyle = `rgba(110,168,255,${(0.2 + 0.35 * b) * vis})`;
+      ctx.beginPath(); ctx.moveTo(l.a.sx, l.a.sy); ctx.lineTo(l.b.sx, l.b.sy); ctx.stroke();
+    }
+
+    for (const n of this.nodes) {
+      ctx.globalAlpha = n.kind === 'topic' ? tv : 1;
+      if (ctx.globalAlpha < 0.02) continue;
+      if (n.kind === 'hub') { ctx.fillStyle = 'rgba(169,201,255,.45)'; circle(ctx, n.sx, n.sy, n.r); continue; }
+      const { sx: x, sy: y, sr: r } = n;
+      const b = Math.sqrt(n.b || 0); // fürs Auge: schon kleine Fortschritte sichtbar
+      if (b > 0.02) {
+        const gr = r * (2 + 1.9 * b);
+        const g = ctx.createRadialGradient(x, y, r * 0.4, x, y, gr);
+        const col = n.faded ? '138,148,166' : '110,168,255';
+        g.addColorStop(0, `rgba(${col},${(n.faded ? 0.25 : 0.55) * b})`);
+        g.addColorStop(1, `rgba(${col},0)`);
+        ctx.fillStyle = g; circle(ctx, x, y, gr);
       }
-      ctx.globalAlpha = 1;
+      if (n.fresh || b < 0.02) {
+        ctx.fillStyle = '#26375B'; circle(ctx, x, y, r);
+        ctx.strokeStyle = 'rgba(169,180,200,.7)'; ctx.lineWidth = 1.2; ring(ctx, x, y, r);
+      } else if (n.faded) {
+        ctx.fillStyle = mix([72, 84, 108], [150, 160, 178], b); circle(ctx, x, y, r);
+      } else {
+        ctx.fillStyle = mix([62, 94, 148], [110, 168, 255], Math.min(1, b * 1.4)); circle(ctx, x, y, r);
+        if (b > 0.5) { ctx.fillStyle = `rgba(255,255,255,${(b - 0.5) * 1.4})`; circle(ctx, x, y, r * 0.5); }
+      }
+      // fällig: feiner gestrichelter Ring
+      if (n.due > 0 && n.kind === 'topic') {
+        ctx.strokeStyle = 'rgba(201,211,230,.9)'; ctx.lineWidth = 1.3;
+        ctx.setLineDash([3, 3]); ring(ctx, x, y, r + 4.5); ctx.setLineDash([]);
+      }
+      // Zeichen für Wiederholung oder Prüfung am Rand; von weitem trägt es das Fach
+      const show = n.kind === 'topic' ? 1 : this.far ? 1 - tv : 0;
+      if (n.extra && show > 0.02) { ctx.globalAlpha *= show; drawMark(ctx, n.extra, x + r * 0.75 + 4, y - r * 0.75 - 4, 7.5); }
+    }
+    this.drawLabels(tv);
+    ctx.globalAlpha = 1;
+  }
+
+  // Namen: erst die Fächer, dann zusätzliche und helle Themen. Was andere Namen oder Punkte verdecken würde, bleibt weg.
+  drawLabels(tv) {
+    const { ctx } = this;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.lineJoin = 'round';
+    const vis = this.nodes.filter(n => n.kind !== 'hub' && (n.kind === 'subject' || tv > 0.5));
+    const rank = n => (n.kind === 'subject' ? 10 : 0) + (n.extra ? 3 : 0) + (n.due ? 1 : 0) + (n.b || 0);
+    const placed = [];
+    this.hidden = 0;
+    for (const n of vis.sort((a, b) => rank(b) - rank(a))) {
+      const sub = n.kind === 'subject';
+      const hgt = n.lines.length * n.lh;
+      let y0 = n.sy + n.sr + 7;
+      const box = { x0: n.sx - n.tw / 2 - 2, x1: n.sx + n.tw / 2 + 2, y0: y0 - 1, y1: y0 + hgt };
+      const count = sub && this.far && tv < 0.5 ? `${n.count} ${n.count === 1 ? 'Thema' : 'Themen'}` : '';
+      if (count) box.y1 += 15 * this.fs;
+      const free = () => placed.every(p => box.x0 >= p.x1 || box.x1 <= p.x0 || box.y0 >= p.y1 || box.y1 <= p.y0)
+        && vis.every(o => o === n || o.sx + o.sr < box.x0 || o.sx - o.sr > box.x1 || o.sy + o.sr < box.y0 || o.sy - o.sr > box.y1);
+      // Fachnamen bleiben immer stehen: unter dem Punkt, sonst darüber, sonst eine Zeile tiefer
+      const clear = () => placed.every(p => box.x0 >= p.x1 || box.x1 <= p.x0 || box.y0 >= p.y1 || box.y1 <= p.y0);
+      if (sub && !clear()) {
+        const low = y0, h = box.y1 - box.y0;
+        for (const y of [n.sy - n.sr - 6 - (h - 1), low + n.lh, low + 2 * n.lh, low]) { y0 = y; box.y0 = y - 1; box.y1 = box.y0 + h; if (y >= this.area.top && clear()) break; }
+      }
+      if (!sub && !free()) {
+        // unter dem Punkt kein Platz: darüber versuchen
+        y0 = n.sy - n.sr - 6 - hgt; box.y0 = y0 - 1; box.y1 = y0 + hgt;
+        if (y0 < this.area.top || !free()) { this.hidden++; continue; }
+      }
+      placed.push(box);
+      ctx.globalAlpha = (sub ? 1 : tv) * this.born(n);
+      ctx.font = n.font; ctx.strokeStyle = BG; ctx.lineWidth = 4;
+      n.lines.forEach((l, i) => ctx.strokeText(l, n.sx, y0 + i * n.lh));
+      ctx.fillStyle = sub ? '#E9EEF7' : '#B9C4D8';
+      n.lines.forEach((l, i) => ctx.fillText(l, n.sx, y0 + i * n.lh));
+      if (count) { ctx.font = `${12 * this.fs}px ${FONT}`; ctx.fillStyle = '#9AA5B8'; ctx.fillText(count, n.sx, y0 + hgt); }
     }
   }
 
   // ---------- Bedienung ----------
   bind() {
     const c = this.c;
+    const local = e => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    const stopLong = () => { clearTimeout(this.longTimer); this.longTimer = 0; };
     c.addEventListener('pointerdown', e => {
-      c.setPointerCapture(e.pointerId);
-      this.userMoved = true;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      try { c.setPointerCapture(e.pointerId); } catch { /* Finger schon weg */ }
+      this.run = null;
       this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      if (this.pointers.size === 1) this.tap = { x: e.clientX, y: e.clientY, t: performance.now(), moved: 0 };
-      else this.tap = null;
       this.pinch = null;
+      stopLong();
+      if (this.pointers.size > 1) { this.tap = null; return; }
+      const tap = this.tap = { x: e.clientX, y: e.clientY, t: performance.now(), node: this.hit(...local(e)) };
+      if (tap.node && tap.node.extra && tap.node.kind === 'topic' && this.opts.onLong) {
+        this.longTimer = setTimeout(() => {
+          if (this.tap !== tap || this.dead) return;
+          this.tap = null; // danach zählt der Finger nicht mehr als Tippen oder Schieben
+          this.pointers.clear();
+          if (navigator.vibrate) navigator.vibrate(12);
+          this.opts.onLong(tap.node);
+        }, LONG_MS);
+      }
     });
     c.addEventListener('pointermove', e => {
       const p = this.pointers.get(e.pointerId);
       if (!p) return;
-      const rect = c.getBoundingClientRect();
       if (this.pointers.size === 1) {
-        const dx = e.clientX - p.x, dy = e.clientY - p.y;
-        this.view.x += dx; this.view.y += dy;
-        if (this.tap) this.tap.moved += Math.abs(dx) + Math.abs(dy);
+        // kleines Wackeln ist noch kein Schieben
+        if (this.tap && Math.hypot(e.clientX - this.tap.x, e.clientY - this.tap.y) < SLOP) return;
+        if (this.tap) { this.tap = null; stopLong(); }
+        this.view.x += e.clientX - p.x; this.view.y += e.clientY - p.y;
         p.x = e.clientX; p.y = e.clientY;
       } else if (this.pointers.size === 2) {
         p.x = e.clientX; p.y = e.clientY;
-        const [a, b] = [...this.pointers.values()];
+        const [a, b] = [...this.pointers.values()], rect = c.getBoundingClientRect();
         const mx = (a.x + b.x) / 2 - rect.left, my = (a.y + b.y) / 2 - rect.top;
-        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        const dist = Math.max(1, Math.hypot(a.x - b.x, a.y - b.y));
         if (this.pinch) {
-          const f = dist / this.pinch.dist;
-          this.zoomAt(this.pinch.mx, this.pinch.my, f);
+          this.zoomAt(this.pinch.mx, this.pinch.my, dist / this.pinch.dist);
           this.view.x += mx - this.pinch.mx; this.view.y += my - this.pinch.my;
         }
         this.pinch = { dist, mx, my };
       }
+      this.keepInside();
       this.schedule();
     });
     const end = e => {
-      if (!this.pointers.has(e.pointerId)) return;
-      this.pointers.delete(e.pointerId);
+      if (!this.pointers.delete(e.pointerId)) return;
       this.pinch = null;
-      if (this.tap && this.pointers.size === 0 && this.tap.moved < 10 && performance.now() - this.tap.t < 450) {
-        const rect = c.getBoundingClientRect();
-        const hit = this.hit(e.clientX - rect.left, e.clientY - rect.top);
-        if (hit && this.opts.onTap) this.opts.onTap(hit);
-      }
-      if (this.pointers.size === 0) this.tap = null;
+      stopLong();
+      const tap = this.tap;
+      this.tap = null;
+      if (e.type === 'pointerup' && tap && this.pointers.size === 0 && performance.now() - tap.t < 450 && tap.node && this.opts.onTap) this.opts.onTap(tap.node);
     };
     c.addEventListener('pointerup', end);
     c.addEventListener('pointercancel', end);
+    // kein nachträglicher Klick (würde ein gerade geöffnetes Blatt gleich wieder schließen), kein iPhone-Menü
+    c.addEventListener('touchend', e => { if (e.cancelable) e.preventDefault(); }, { passive: false });
+    c.addEventListener('contextmenu', e => e.preventDefault());
     c.addEventListener('wheel', e => {
       e.preventDefault();
-      this.userMoved = true;
-      const rect = c.getBoundingClientRect();
-      this.zoomAt(e.clientX - rect.left, e.clientY - rect.top, Math.exp(-e.deltaY * 0.0015));
+      this.run = null;
+      this.zoomAt(...local(e), Math.exp(-e.deltaY * 0.0015));
+      this.keepInside();
       this.schedule();
     }, { passive: false });
   }
 
   zoomAt(sx, sy, f) {
-    const k = Math.max(0.35, Math.min(4, this.view.k * f));
+    const k = Math.max(this.kFit * 0.8, Math.min(Math.max(2.5, this.kFit * 3), this.view.k * f));
     const real = k / this.view.k;
     this.view.x = sx - (sx - this.view.x) * real;
     this.view.y = sy - (sy - this.view.y) * real;
     this.view.k = k;
   }
+  // Die Karte lässt sich nicht ganz aus dem Bild schieben
+  keepInside() {
+    const v = this.view, mx = this.worldW * v.k / 2 - 40, my = this.worldH * v.k / 2 - 60;
+    v.x = Math.max(-mx, Math.min(this.w + mx, v.x));
+    v.y = Math.max(this.area.top - my, Math.min(this.area.bottom + my, v.y));
+  }
 
   schedule() {
     if (this._pending) return;
     this._pending = true;
-    requestAnimationFrame(() => { this._pending = false; this.draw(); });
-  }
-
-  // Wie sichtbar die Unterpunkte sind: weit weg nur die Hauptbereiche, beim Reinzoomen alles
-  topicVis() {
-    const topics = this.nodes.filter(n => n.kind === 'topic').length;
-    if (!this.opts.interactive) return topics > 45 ? 0.35 : 0.8;
-    if (topics <= 45 || !this.kFit) return 1;
-    const r = this.view.k / this.kFit;
-    return Math.max(0, Math.min(1, (r - 1.3) / 0.5));
-  }
-
-  zoomTo(node, factor = 2.3) {
-    const k = Math.min(4, (this.kFit || this.view.k) * factor);
-    const P = this.pos(node.x, node.y);
-    const target = { k, x: this.w / 2 - P.x * k, y: this.h / 2 - P.y * k };
-    const from = { ...this.view }; const t0 = performance.now();
-    const run = () => { const t = Math.min(1, (performance.now() - t0) / 400); const e = 1 - Math.pow(1 - t, 3); this.view = { k: from.k + (target.k - from.k) * e, x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e }; this.draw(); if (t < 1) requestAnimationFrame(run); };
-    run();
+    requestAnimationFrame(() => { this._pending = false; if (!this.dead) this.changed(); });
   }
 
   hit(sx, sy) {
     let best = null, bd = Infinity;
     const tv = this.topicVis();
     for (const n of this.nodes) {
-      if (n.kind === 'hub' || (n.kind === 'topic' && tv < 0.3)) continue;
-      const P = this.pos(n.x, n.y);
-      const x = P.x * this.view.k + this.view.x, y = P.y * this.view.k + this.view.y;
-      const d = Math.hypot(sx - x, sy - y);
-      const reach = n.r * this.view.k + 22;
-      if (d < reach && d < bd) { bd = d; best = n; }
+      if (n.kind === 'hub' || (n.kind === 'topic' && tv < 0.5)) continue;
+      const p = this.screen(n), r = this.radius(n);
+      let d = Math.hypot(sx - p.x, sy - p.y);
+      // auch der Name unter dem Punkt ist antippbar
+      if (Math.abs(sx - p.x) < n.tw / 2 && sy > p.y && sy < p.y + r + 10 + n.lines.length * n.lh) d = Math.min(d, 18);
+      if (d < Math.max(24, r + 12) && d < bd) { bd = d; best = n; }
     }
     return best;
   }
 
   litCount() {
     const t = this.nodes.filter(n => n.kind === 'topic');
-    return { lit: t.filter(n => n.b >= 0.04 && !n.faded).length, total: t.length };
+    return { lit: t.filter(n => n.b >= 0.04 && !n.faded).length, total: t.length, due: t.some(n => n.due > 0), faded: t.some(n => n.faded),
+      review: t.some(n => n.extra === 'review'), auto: t.some(n => n.extra === 'auto') };
   }
 }
 
+// ---------- Anordnung ----------
+// Verteilt Punkte samt Namen auf eine Fläche W × H (Mitte = 0,0). Reicht der Platz nicht für alle Namen,
+// wächst die Welt um `scale`, und die Namen erscheinen beim Hineinzoomen. Gleiche Punkte ergeben immer dieselbe Lage.
+export function arrange(nodes, links, W, H) {
+  const need = nodes.reduce((a, n) => a + n.box.w * (n.box.t + n.box.b), 0);
+  let scale = Math.max(1, Math.sqrt(need / (0.6 * W * H)));
+  let best = null;
+  for (let round = 0; round < 6; round++) {
+    for (let seed = 1; seed <= (nodes.length > 60 ? 2 : 5); seed++) {
+      const r = place(nodes, links, W * scale, H * scale, seed + round * 10, scale);
+      if (!best || r.score < best.score) best = { ...r, scale };
+    }
+    if (best.overlap < 1) break;
+    scale *= 1.09;
+    if (round < 5) best = null;
+  }
+  stretch(best.P, 'x', W * best.scale, best.scale, p => [-p.w / 2, p.w / 2]);
+  stretch(best.P, 'y', H * best.scale, best.scale, p => [p.oy - p.h / 2, p.oy + p.h / 2]);
+  const pos = {};
+  nodes.forEach((n, i) => { pos[n.id] = { x: Math.round(best.P[i].x * 10) / 10, y: Math.round(best.P[i].y * 10) / 10 }; });
+  return { scale: Math.round(best.scale * 1000) / 1000, pos };
+}
+
+// Bleibt am Rand Platz, die Anordnung mittig rücken und bis dorthin auseinanderziehen (dabei kann nichts neu überlappen)
+function stretch(P, axis, size, scale, reach) {
+  const many = P.filter(p => !p.top).length > 1;
+  const edge = f => { let a = Infinity, b = -Infinity; for (const p of P) { const [l, r] = reach(p); a = Math.min(a, p[axis] * f + l * scale); b = Math.max(b, p[axis] * f + r * scale); } return [a, b]; };
+  const fits = f => { const [a, b] = edge(f); return many ? b - a <= size : a >= -size / 2 && b <= size / 2; };
+  let f = 1;
+  while (f < 1.4 && fits(f + 0.02)) f += 0.02;
+  const [a, b] = edge(f), shift = many ? -(a + b) / 2 : 0; // ein einzelnes Fach bleibt genau in der Mitte
+  for (const p of P) p[axis] = p[axis] * f + shift;
+}
+
+function place(nodes, links, W, H, seed, scale) {
+  const rnd = random(seed);
+  const idx = new Map(nodes.map((n, i) => [n.id, i]));
+  const subs = nodes.filter(n => n.kind === 'subject');
+  const fam = id => nodes.filter(n => n.subj === id);
+  // 1) Fächer: jedes bekommt Platz nach der Zahl seiner Themen
+  const C = subs.map((s, k) => {
+    const size = Math.sqrt(fam(s.id).length + 2);
+    const a = -Math.PI / 2 + (k / subs.length) * Math.PI * 2 + (subs.length === 2 ? 0.25 : (rnd() - 0.5) * 0.5);
+    const far = subs.length === 1 ? 0 : 0.28;
+    return { id: s.id, size, w: 0, h: 0, min: 0, x: Math.cos(a) * W * far, y: Math.sin(a) * H * far };
+  });
+  if (C.length > 1) {
+    const sum = C.reduce((a, c) => a + c.size * c.size, 0);
+    for (const c of C) {
+      const s = subs.find(x => x.id === c.id);
+      const part = Math.sqrt(0.8 * c.size * c.size / sum);
+      c.min = s.box.w; c.w = Math.min(W * 0.9, Math.max(W * part, s.box.w)); c.h = Math.min(H * 0.9, Math.max(H * part, 80));
+    }
+    for (let i = 0; i < 300; i++) {
+      push(C, 1.05, 0.12);
+      for (const c of C) {
+        // die Mitte bleibt für den kleinen Mittelpunkt frei
+        if (C.length > 2) { const d = Math.hypot(c.x / W, c.y / H) || 0.01, m = Math.min(0.2, 0.09 + C.length * 0.015); if (d < m) { c.x *= m / d; c.y *= m / d; } }
+        const w = Math.max(c.w, c.min * scale); c.x = clamp(c.x, -(W - w) / 2, (W - w) / 2); c.y = clamp(c.y, -(H - c.h) / 2, (H - c.h) / 2);
+      }
+    }
+  }
+  const home = Object.fromEntries(C.map(c => [c.id, c]));
+  // 2) Themen: gleichmäßig um ihr Fach starten, nach außen gerichtet
+  const P = nodes.map(n => ({ x: 0, y: 0, w: n.box.w, h: n.box.t + n.box.b, oy: (n.box.b - n.box.t) / 2, fix: n.kind === 'hub' ? 0 : n.kind === 'subject' ? 0.15 : 1, home: home[n.subj] || home[n.id] || null, top: n.kind === 'topic' }));
+  for (const s of subs) {
+    const c = home[s.id], list = fam(s.id);
+    Object.assign(P[idx.get(s.id)], { x: c.x, y: c.y });
+    const out = C.length > 1 ? Math.atan2(c.y / H, c.x / W) : -Math.PI / 2;
+    list.forEach((t, k) => {
+      const a = out + ((k + 0.5) / list.length) * Math.PI * 2 + (rnd() - 0.5) * 0.4;
+      const rr = (0.6 + 0.4 * ((k % 2) || rnd())) * 0.42;
+      const w = C.length > 1 ? c.w : W, h = C.length > 1 ? c.h : H;
+      Object.assign(P[idx.get(t.id)], { x: c.x + Math.cos(a) * w * rr, y: c.y + Math.sin(a) * h * rr });
+    });
+  }
+  const L = links.map(l => [P[idx.get(l.a.id)], P[idx.get(l.b.id)]]);
+  // Am Rand zählt die Größe der Namen in der Gesamtansicht (dort ist die Welt um `scale` verkleinert)
+  const wall = p => { const w = p.w * scale; p.x = clamp(p.x, -(W - w) / 2, (W - w) / 2); p.y = clamp(p.y, -H / 2 + (p.h / 2 - p.oy) * scale, H / 2 - (p.h / 2 + p.oy) * scale); };
+  // Abstand, bei dem alle Punkte die Fläche gleichmäßig füllen (bei wenigen Themen nicht bis in die Ecken)
+  const avg = P.reduce((a, p) => a + p.w * p.h, 0) / P.length;
+  const reach = clamp(Math.sqrt(W * H / (P.length * avg)) * 1.12, 1.05, P.length < 9 ? 2.7 : 1.9);
+  for (let i = 0; i < 260; i++) {
+    const cool = 1 - i / 300;
+    push(P, reach, 0.1 * cool);
+    for (const [a, b] of L) {
+      if (!b.top) continue;
+      const dx = b.x - a.x, dy = b.y - a.y, f = 0.012 * cool;
+      b.x -= dx * f * b.fix; b.y -= dy * f * 0.6 * b.fix;
+    }
+    for (const p of P) { if (p.top && C.length > 1) { p.x += (p.home.x - p.x) * 0.025 * cool; p.y += (p.home.y - p.y) * 0.025 * cool; } else if (!p.top && p.home) { p.x += (p.home.x - p.x) * 0.1; p.y += (p.home.y - p.y) * 0.1; } wall(p); }
+  }
+  // 3) Restliche Überschneidungen auflösen
+  let overlap = 0;
+  for (let i = 0; i < 160; i++) { overlap = separate(P); P.forEach(wall); if (!overlap) break; }
+  let len = 0;
+  for (const [a, b] of L) len += Math.hypot((b.x - a.x) / W, (b.y - a.y) / H);
+  return { P, overlap, score: overlap * 10 + len * 20 + crossings(L) * 12 };
+}
+
+// weiches Abstoßen im Maß der Namen-Kästen (breit, aber flach)
+function push(P, reach, f) {
+  for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+    const a = P[i], b = P[j], w = (a.w + b.w) / 2, h = (a.h + b.h) / 2;
+    let ux = (b.x - a.x) / w, uy = (b.y + (b.oy || 0) - a.y - (a.oy || 0)) / h;
+    let d = Math.hypot(ux, uy);
+    if (d >= reach) continue;
+    if (d < 0.01) { ux = 0.01 * (i % 2 ? 1 : -1); uy = 0.01; d = 0.014; }
+    const s = (reach - d) * f / d, fa = a.fix ?? 1, fb = b.fix ?? 1;
+    a.x -= ux * s * w * fa; a.y -= uy * s * h * fa; b.x += ux * s * w * fb; b.y += uy * s * h * fb;
+  }
+}
+// überlappende Kästen auf dem kürzesten Weg auseinanderschieben; Ergebnis = Überlappung in Pixeln
+function separate(P) {
+  let sum = 0;
+  for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+    const a = P[i], b = P[j];
+    const dx = b.x - a.x, dy = b.y + b.oy - a.y - a.oy;
+    const ox = (a.w + b.w) / 2 - Math.abs(dx), oy = (a.h + b.h) / 2 - Math.abs(dy);
+    if (ox <= 0.5 || oy <= 0.5) continue;
+    sum += Math.min(ox, oy);
+    const t = a.fix + b.fix || 1;
+    if (ox < oy) { const m = ox * 0.55 * (dx < 0 ? -1 : 1); a.x -= m * a.fix / t; b.x += m * b.fix / t; }
+    else { const m = oy * 0.55 * (dy < 0 ? -1 : 1); a.y -= m * a.fix / t; b.y += m * b.fix / t; }
+  }
+  return sum;
+}
+function crossings(L) {
+  const side = (a, b, c) => (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x) > 0;
+  let n = 0;
+  for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) {
+    const [a, b] = L[i], [c, d] = L[j];
+    if (a === c || a === d || b === c || b === d) continue;
+    if (side(a, b, c) !== side(a, b, d) && side(c, d, a) !== side(c, d, b)) n++;
+  }
+  return n;
+}
+
+// Höchstens zwei Zeilen; was nicht passt, endet mit …
+function wrap(ctx, text, max) {
+  const fits = s => ctx.measureText(s).width <= max;
+  const cut = s => { if (fits(s)) return s; while (s.length > 3 && !fits(s + '…')) s = s.slice(0, -1); return s.replace(/[\s,:;.–-]+$/, '') + '…'; };
+  if (fits(text)) return [text];
+  // „Satzbau und Anrede: Ellipse, Inversion und Co.“: der Teil vor dem Doppelpunkt sagt genug
+  const head = text.split(': ')[0];
+  if (head !== text && head.includes(' ') && ctx.measureText(text).width > max * 1.8) return wrap(ctx, head, max);
+  const dash = text.includes(' ') ? 0 : text.lastIndexOf('-') + 1; // „Verwechslungs-Paare“
+  if (dash) return [cut(text.slice(0, dash)), cut(text.slice(dash))];
+  const words = text.split(' ');
+  let first = words.shift();
+  while (words.length && fits(first + ' ' + words[0])) first += ' ' + words.shift();
+  if (!words.length || !fits(first)) return [cut(first + (words.length ? ' ' + words.join(' ') : ''))];
+  const rest = words.join(' ');
+  if (!fits(rest)) return [first, cut(rest)];
+  // passt in zwei Zeilen: möglichst gleich lang aufteilen
+  const all = text.split(' ');
+  let best = [first, rest], bw = Infinity;
+  for (let i = 1; i < all.length; i++) {
+    const a = all.slice(0, i).join(' '), b = all.slice(i).join(' '), w = Math.max(ctx.measureText(a).width, ctx.measureText(b).width);
+    if (w < bw) { bw = w; best = [a, b]; }
+  }
+  return best;
+}
+
+// ---------- Zeichen ----------
+// 'review' = kreisförmiger Pfeil, 'auto' = kleine Fahne (aus Fokus oder Prüfung). s = Radius des runden Untergrunds
+export function drawMark(ctx, kind, x, y, s) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.fillStyle = '#1B2D55'; circle(ctx, 0, 0, s);
+  ctx.strokeStyle = 'rgba(169,201,255,.45)'; ctx.lineWidth = s * 0.12; ring(ctx, 0, 0, s);
+  ctx.strokeStyle = ctx.fillStyle = kind === 'review' ? MARK : '#D5DCE8';
+  ctx.lineWidth = s * 0.2; ctx.lineCap = ctx.lineJoin = 'round';
+  if (kind === 'review') {
+    const r = s * 0.5, end = -0.5;
+    ctx.beginPath(); ctx.arc(0, 0, r, 0.45, Math.PI * 2 + end - 0.25); ctx.stroke();
+    // Pfeilspitze in Laufrichtung am Ende des Bogens
+    ctx.translate(Math.cos(end) * r, Math.sin(end) * r); ctx.rotate(end + Math.PI / 2);
+    ctx.beginPath(); ctx.moveTo(s * 0.24, 0); ctx.lineTo(-s * 0.24, -s * 0.32); ctx.lineTo(-s * 0.24, s * 0.32); ctx.closePath(); ctx.fill();
+  } else {
+    ctx.beginPath(); ctx.moveTo(-s * 0.28, s * 0.55); ctx.lineTo(-s * 0.28, -s * 0.52); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-s * 0.28, -s * 0.52); ctx.lineTo(s * 0.5, -s * 0.22); ctx.lineTo(-s * 0.28, s * 0.1); ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+}
+// dasselbe Zeichen als kleines Bild für Legende und Listen
+export function markIcon(kind, size = 16) {
+  const c = document.createElement('canvas');
+  c.width = c.height = size * 3; c.className = 'mark-icon'; c.setAttribute('aria-hidden', 'true');
+  const ctx = c.getContext('2d'); ctx.scale(3, 3);
+  drawMark(ctx, kind, size / 2, size / 2, size / 2 - 0.7);
+  return c;
+}
+
+const clamp = (x, a, b) => (a > b ? (a + b) / 2 : Math.max(a, Math.min(b, x)));
+const ease = t => 1 - Math.pow(1 - t, 3);
 function circle(ctx, x, y, r) { ctx.beginPath(); ctx.arc(x, y, Math.max(0, r), 0, Math.PI * 2); ctx.fill(); }
-function mix(a, b, t, alpha) { return `rgba(${a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(',')},${alpha})`; }
-function bornScale(n, now) { if (!n.born) return 1; const t = Math.min(1, (now - n.born) / 1200); return t * t * (3 - 2 * t); }
-function hashUnit(s) { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967295; }
+function ring(ctx, x, y, r) { ctx.beginPath(); ctx.arc(x, y, Math.max(0, r), 0, Math.PI * 2); ctx.stroke(); }
+function mix(a, b, t) { return `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(',')})`; }
+// fester Zufall: dieselbe Zahl ergibt immer dieselbe Folge
+function random(seed) { let s = seed * 2654435761 >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }

@@ -1,0 +1,187 @@
+// Seite „Karte“: Gehirn-Karte mit Themen-Blatt.
+import { store, dayNum, keyToNum } from './store.js';
+import { content } from './content.js';
+import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, unlockHint, topicRec, kidMode } from './learn.js';
+import { BrainMap, mapSubjects, markIcon } from './map.js';
+import { runSession } from './session.js';
+import { startExam, helpOnce } from './review.js';
+import { navigate, currentPath } from './nav.js';
+import { h, openSheet, closeSheet, empty, row, toast } from './ui.js';
+
+let view = null, activeMap = null, refresh = null;
+export function renderMap(v) { view = v; karte(); }
+export function destroyMap() { if (activeMap) { activeMap.destroy(); activeMap = null; } refresh = null; }
+
+// ---------- Karte ----------
+function karte() {
+  const wrap = h('div', 'map-wrap fade-in');
+  const head = h('div', 'map-head');
+  const sub = h('p');
+  head.append(h('h1', null, 'Karte'), sub);
+  view.append(wrap);
+
+  if (!mapSubjects().length) {
+    const none = !((store.state.profile || {}).subjects || []).length;
+    const box = h('div', 'map-empty');
+    box.append(empty(none ? 'Wähle deine Fächer, dann wächst hier deine Karte.' : 'Für deine Fächer gibt es in deiner Klasse noch keine Themen.', none ? 'Fächer wählen' : 'Fächer ändern', () => navigate('/angaben'), true));
+    wrap.append(head, box);
+    return;
+  }
+
+  const cv = h('canvas');
+  cv.setAttribute('role', 'img');
+  const fit = h('button', 'map-fit', 'Alles zeigen');
+  fit.hidden = true;
+  const foot = h('div', 'map-foot');
+  const more = h('button', 'btn primary wide', 'Themen zum Wiederholen hinzufügen');
+  more.onclick = () => navigate('/wiederholen');
+  const legend = h('div', 'map-legend');
+  foot.append(more, legend);
+  wrap.append(cv, head, fit, foot);
+  const tip = helpOnce('karte', true); if (tip) foot.append(tip); // liegt über dem Knopf, verdeckt ihn nicht
+
+  const title = () => {
+    const c = activeMap.litCount();
+    sub.textContent = `${c.lit} von ${c.total} ${c.total === 1 ? 'Thema leuchtet' : 'Themen leuchten'}` + (activeMap.far && activeMap.topicVis() < 0.5 ? ' · Tippe auf ein Fach' : '');
+  };
+  const info = () => {
+    title();
+    const c = activeMap.litCount();
+    cv.setAttribute('aria-label', 'Karte mit ' + mapSubjects().map(s => s.name).join(', '));
+    // nur erklären, was auch zu sehen ist
+    legend.replaceChildren();
+    const item = (sign, label) => { const s = h('span'); s.append(sign, document.createTextNode(label)); legend.append(s); };
+    if (c.lit) item(h('i', 'lg-glow'), 'frisch');
+    if (c.faded) item(h('i', 'lg-grey'), 'verblasst');
+    if (c.due) item(h('i', 'lg-due'), 'fällig');
+    if (c.review) item(markIcon('review', 15), 'Wiederholung');
+    if (c.auto) item(markIcon('auto', 15), autoLabel());
+    // passt nicht alles in eine Zeile: enger setzen (immer ohne „tight“ messen)
+    legend.classList.remove('tight');
+    const need = [...legend.children].reduce((a, x) => a + x.offsetWidth + 16, 0);
+    legend.classList.toggle('tight', need > legend.clientWidth);
+  };
+  requestAnimationFrame(() => {
+    if (!cv.isConnected) return; // Seite schon wieder verlassen
+    activeMap = new BrainMap(cv, {
+      area: () => { const r = cv.getBoundingClientRect(); return { top: head.getBoundingClientRect().bottom - r.top + 10, bottom: foot.getBoundingClientRect().top - r.top - 10 }; },
+      onTap: n => (n.kind === 'subject' && activeMap.topicVis() < 0.5 ? activeMap.zoomTo(n) : nodeSheet(n.id)),
+      onLong: n => extraSheet(n.id),
+      onView: () => { if (activeMap) { fit.hidden = activeMap.isFit(); title(); } },
+    });
+    window.__lumenMap = activeMap;
+    info();
+    fit.onclick = () => activeMap.fit(true);
+    refresh = () => {
+      if (!mapSubjects().length) { destroyMap(); view.replaceChildren(); karte(); return; }
+      activeMap.rebuild(); info();
+    };
+  });
+}
+
+// ---------- Zusätzliche Themen (Wiederholung, Fokus, Prüfung) ----------
+// Woher kommt ein Thema, das nicht zu meiner Klasse oder meinen Fächern gehört?
+function autoSource(t) {
+  const today = dayNum();
+  const e = (store.state.exams || []).find(x => (!x.date || keyToNum(x.date) >= today) && (x.topics && x.topics.length ? x.topics.includes(t.id) : x.subject && matchesSubject(t, x.subject)));
+  return e ? { exam: e } : { focus: true };
+}
+function autoLabel() {
+  const kinds = new Set(activeMap.nodes.filter(n => n.kind === 'topic' && n.extra === 'auto').map(n => (autoSource(content.byTopic[n.id]).exam ? 'Prüfung' : 'Fokus')));
+  return [...kinds].sort().reverse().join('/');
+}
+function autoText(t) {
+  const { exam } = autoSource(t);
+  return exam ? `Kommt aus deiner Prüfung${exam.name ? ` „${exam.name}“` : ''} und verschwindet danach von selbst.` : 'Kommt aus deinem Fokus und verschwindet danach von selbst.';
+}
+
+// Langes Drücken: Wiederholung entfernen oder erklären, woher das Thema kommt
+function extraSheet(id) {
+  const t = content.byTopic[id], kind = extraKind(id);
+  if (!kind) return;
+  const el = h('div', 'stack map-sheet');
+  if (kind === 'review') {
+    el.append(h('h2', null, `${t.name} aus den Wiederholungen entfernen?`), h('p', 'muted', 'Dein Fortschritt bleibt gespeichert.'));
+    const yes = h('button', 'btn primary wide', 'Entfernen');
+    yes.onclick = () => {
+      toggleReview(id, false);
+      closeSheet(() => { if (refresh) refresh(); toast('Aus den Wiederholungen entfernt'); });
+    };
+    const no = h('button', 'btn wide', 'Behalten');
+    no.onclick = () => closeSheet();
+    el.append(yes, no);
+  } else {
+    el.append(h('h2', null, t.name), h('p', 'muted', autoText(t)));
+    const ok = h('button', 'btn wide', 'Verstanden');
+    ok.onclick = () => closeSheet();
+    el.append(ok);
+  }
+  openSheet(el);
+}
+
+// ---------- Blatt zu einem Punkt ----------
+function nodeSheet(id) {
+  if (content.bySubject[id]) return subjectSheet(id);
+  const t = content.byTopic[id], s = topicStats(id), kind = extraKind(id);
+  const el = h('div', 'stack map-sheet');
+  const head = h('div', 'stack-s');
+  head.append(h('p', 'eyebrow', content.bySubject[t.subject].name), h('h2', null, t.name));
+  // höchstens ein Satz: das Wichtigste zuerst
+  const note = kind === 'auto' ? autoText(t) : s.faded ? 'Verblasst gerade. Eine kurze Wiederholung bringt den Punkt zurück.' : t.special === 'riddle' ? 'Jeden Tag kommt ein neues Rätsel in der Tagesrunde.' : '';
+  if (note) head.append(h('p', 'muted', note));
+  const kv = h('div', 'kv');
+  kv.append(kvItem(Math.round(s.brightness * 100) + ' %', 'Stand'), kvItem(String(topicRec(id).R), 'Wert'),
+    kvItem(s.last == null ? 'noch nie' : relDay(s.last), 'zuletzt geübt'), kvItem(String(s.due), s.due === 1 ? 'Aufgabe fällig' : 'Aufgaben fällig'));
+  const count = (content.taskList[id] || []).length;
+  const b = h('button', 'btn primary wide', count > 1 ? `Üben · ${Math.min(5, count)} Aufgaben` : 'Üben');
+  b.disabled = !count;
+  b.onclick = () => practice(id, 5);
+  el.append(head, kv, b);
+  if (!t.special && !kidMode() && count >= 4) {
+    const ex = h('button', 'btn wide', 'Prüfungsmodus mit Timer');
+    const back = currentPath() || '/karte';
+    ex.onclick = () => closeSheet(() => startExam([t], t.name, back));
+    el.append(ex);
+  }
+  if (kind === 'review') {
+    const rm = h('button', 'link map-remove', 'Aus Wiederholungen entfernen');
+    rm.onclick = () => extraSheet(id);
+    el.append(rm);
+  }
+  openSheet(el);
+}
+
+function subjectSheet(sid) {
+  const s = subjectStats(sid);
+  const el = h('div', 'stack map-sheet');
+  const head = h('div', 'stack-s');
+  head.append(h('h2', null, content.bySubject[sid].name), h('p', 'muted', `Stand ${Math.round(s.brightness * 100)} % · ${s.due} fällig`));
+  const list = h('div', 'map-topics');
+  const all = content.topics.filter(x => x.subject === sid && onMap(x));
+  for (const t of all.filter(x => isUnlocked(x.id))) {
+    const st = topicStats(t.id), kind = extraKind(t.id);
+    const more = [kind === 'review' ? 'Wiederholung' : kind ? (autoSource(t).exam ? 'aus deiner Prüfung' : 'aus deinem Fokus') : '', st.due ? `${st.due} fällig` : '', st.faded ? 'verblasst' : ''].filter(Boolean).join(' · ');
+    list.append(row({ title: topicLabel(t, all), sub: more, value: st.fresh ? 'neu' : Math.round(st.brightness * 100) + ' %', onClick: () => nodeSheet(t.id) }));
+  }
+  for (const t of all.filter(x => !isUnlocked(x.id))) {
+    const it = h('div', 'row-item map-locked'), l = h('span', 'row-text');
+    l.append(h('span', 'row-title', topicLabel(t, all)), h('span', 'row-sub', 'kommt nach: ' + unlockHint(t.id)));
+    it.append(l); list.append(it);
+  }
+  el.append(head, list);
+  openSheet(el);
+}
+
+function kvItem(v, l) { const d = h('div'); d.append(h('b', null, v), h('span', null, l)); return d; }
+
+function practice(topicId, n) {
+  const list = refreshSet(topicId, n);
+  if (!list.length) return;
+  const back = currentPath() || '/heute';
+  closeSheet(() => runSession({ items: list, pause: { label: content.byTopic[topicId].name }, onEnd: () => navigate(back) }));
+}
+
+function relDay(n) {
+  const d = dayNum() - n;
+  return d <= 0 ? 'heute' : d === 1 ? 'gestern' : `vor ${d} Tagen`;
+}

@@ -1,9 +1,9 @@
 // Fehlerheft, Suche, Wochenrückblick und kurze Hilfe beim ersten Öffnen.
 import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { content } from './content.js';
-import { h, backBar, toast } from './ui.js';
+import { h, pageHead, row, group, empty, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { mistakes, mixTopics, topicStats, refreshSet, visibleTopic, topicChosen, isUnlocked, buildCheck, topicRelevant } from './learn.js';
+import { mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant } from './learn.js';
 import { runSession, examSecs } from './session.js';
 import { albumCounts, questionText } from './album.js';
 
@@ -16,61 +16,48 @@ export function practiseMistakes(back = '/fehler') {
   runSession({ items: mixTopics(list), pause: { label: 'Fehler wiederholen' }, onEnd: () => navigate(back) });
 }
 
-export function mistakesCard() {
-  const m = mistakes();
-  if (!m.length) return null;
-  const c = h('div', 'card stack-s');
-  const top = h('div', 'spread'); top.append(h('h3', null, 'Fehlerheft'), h('span', 'pill', String(m.length)));
-  c.append(top, h('p', 'muted small', m.length === 1 ? 'Eine Aufgabe war zuletzt falsch.' : `${m.length} Aufgaben waren zuletzt falsch. Richtig beantwortet verschwinden sie hier.`));
-  const row = h('div', 'row');
-  const b = h('button', 'btn primary', 'Fehler wiederholen'); b.style.flex = '1';
-  b.onclick = () => practiseMistakes('/heute');
-  const all = h('button', 'btn', 'Ansehen'); all.onclick = () => navigate('/fehler');
-  row.append(b, all); c.append(row);
-  return c;
-}
-
+const PAGE = 20;
 export function renderMistakes(view) {
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/heute', 'Start'), h('h1', null, 'Fehlerheft'));
   const m = mistakes();
-  box.append(h('p', 'muted', 'Alle Aufgaben, die du zuletzt falsch beantwortet hast, an einem Ort. Sobald du eine richtig beantwortest, verschwindet sie hier.'));
-  if (!m.length) { box.append(h('div', 'card center muted', 'Keine offenen Fehler. Stark!')); view.append(box); return; }
-  const b = h('button', 'btn primary wide', `Fehler wiederholen · ${Math.min(15, m.length)} Aufgaben`);
+  box.append(pageHead('Fehlerheft', { back: ['/profil', 'Profil'], sub: m.length ? 'Zuletzt falsch beantwortet. Richtig gelöst verschwinden sie hier.' : '' }));
+  if (!m.length) { box.append(empty('Keine offenen Fehler. Gut gemacht.', 'Tagesrunde starten', () => navigate('/heute'), true)); view.append(box); return; }
+  const n = Math.min(15, m.length);
+  const b = h('button', 'btn primary wide', `Fehler wiederholen · ${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}`);
   b.onclick = () => practiseMistakes('/fehler');
   box.append(b);
-  const list = h('div', 'card list');
-  for (const x of m.slice(0, 100)) {
-    const it = h('button', 'list-item plain mistake');
-    const left = h('div', 'stack-s'); left.style.gap = '2px';
-    const topic = content.byTopic[x.task.topic];
-    left.append(h('span', 'muted small', `${topic.name} · ${x.wrong}× falsch · ${rel(x.last)}`), h('span', 'small', qText(x.task).slice(0, 140)));
-    it.append(left, h('span', 'pct', '›'));
-    it.onclick = () => runSession({ items: [{ id: x.id, kind: 'fehler' }], onEnd: () => navigate('/fehler') });
-    list.append(it);
+  const line = x => {
+    const r = row({ title: qText(x.task).slice(0, 140), sub: `${content.byTopic[x.task.topic].name} · ${x.wrong}× falsch · ${rel(x.last)}`, onClick: () => runSession({ items: [{ id: x.id, kind: 'fehler' }], onEnd: () => navigate('/fehler') }) });
+    r.classList.add('quiet');
+    return r;
+  };
+  const g = group(m.length === 1 ? 'Eine Aufgabe' : `${m.length} Aufgaben`, m.slice(0, PAGE).map(line));
+  box.append(g);
+  if (m.length > PAGE) {
+    const more = h('button', 'btn wide', 'Alle zeigen');
+    more.onclick = () => { more.remove(); g.querySelector('.rows').append(...m.slice(PAGE, 200).map(line)); };
+    box.append(more);
   }
-  box.append(list);
-  if (m.length > 100) box.append(h('p', 'muted small center', `und ${m.length - 100} weitere`));
   view.append(box);
 }
 
 // ---------- Suche ----------
-const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+const plain = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
 let index = null;
 function buildIndex() {
-  const topics = content.topics.filter(t => !t.special && visibleTopic(t) && (content.taskList[t.id] || []).length);
+  const topics = content.topics.filter(t => !t.special && onMap(t) && (content.taskList[t.id] || []).length);
   const ok = new Set(topics.map(t => t.id));
   index = {
-    topics: topics.map(t => ({ t, key: fold(t.name + ' ' + (content.bySubject[t.subject] || {}).name) })),
-    tasks: Object.values(content.tasks).filter(t => ok.has(t.topic) && !t.text && !t.listen && t.type !== 'write').map(t => ({ t, key: fold(qText(t) + ' ' + (t.options ? t.options.join(' ') : '')) })),
+    topics: topics.map(t => ({ t, key: plain(t.name + ' ' + (content.bySubject[t.subject] || {}).name) })),
+    tasks: Object.values(content.tasks).filter(t => ok.has(t.topic) && !t.text && !t.listen && t.type !== 'write').map(t => ({ t, key: plain(qText(t) + ' ' + (t.options ? t.options.join(' ') : '')) })),
   };
 }
 
 export function renderSearch(view, q0 = '') {
-  if (!index || index.n !== content.topics.length) { buildIndex(); index.n = content.topics.length; }
+  buildIndex(); // jedes Mal neu: Stoff, Fächer und eigene Karten können sich geändert haben
   const box = h('div', 'stack fade-in');
-  box.append(backBar('/heute', 'Start'), h('h1', null, 'Suche'));
-  const inp = h('input', 'answer-input search-input');
+  box.append(pageHead('Suche', { back: ['/profil', 'Profil'] }));
+  const inp = h('input', 'answer-input');
   inp.type = 'search'; inp.placeholder = 'Thema oder Aufgabe, z. B. Brüche'; inp.value = q0; inp.maxLength = 60;
   inp.setAttribute('aria-label', 'Suchen'); inp.autocomplete = 'off'; inp.spellcheck = false;
   const res = h('div', 'stack');
@@ -79,56 +66,52 @@ export function renderSearch(view, q0 = '') {
   const back = () => '/suche/' + encodeURIComponent(inp.value.trim());
   const draw = () => {
     res.replaceChildren();
-    const words = fold(inp.value).split(/\s+/).filter(w => w.length >= 2);
+    const words = plain(inp.value).split(/\s+/).filter(w => w.length >= 2);
     history.replaceState(null, '', '#' + back());
-    if (!words.length) { res.append(h('p', 'muted small', 'Tippe mindestens zwei Buchstaben. Gesucht wird in allen Themen und Aufgaben deiner Stufe.')); return; }
+    if (!words.length) { res.append(h('p', 'muted small', 'Gesucht wird in allen Themen und Aufgaben auf deiner Karte.')); return; }
     const hit = k => words.every(w => k.includes(w));
     const ts = index.topics.filter(x => hit(x.key)).map(x => x.t)
       .sort((a, b) => (topicChosen(b) - topicChosen(a)) || a.name.localeCompare(b.name)).slice(0, 12);
-    const ks = index.tasks.filter(x => hit(x.key)).map(x => x.t);
+    // zuerst Aufgaben aus passenden Themen, dann ganze Wörter, dann Wortteile
+    const inTopic = new Set(ts.map(t => t.id));
+    const rank = x => (inTopic.has(x.t.topic) ? 0 : words.every(w => (' ' + x.key.replace(/[^a-z0-9]+/g, ' ')).includes(' ' + w)) ? 1 : 2);
+    const ks = index.tasks.filter(x => hit(x.key)).map(x => [rank(x), x.t]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
     if (!ts.length && !ks.length) { res.append(h('p', 'muted', 'Nichts gefunden. Versuch ein anderes Wort.')); return; }
     if (ts.length) {
-      const c = h('div', 'card stack-s');
-      c.append(h('p', 'eyebrow', `Themen · ${ts.length}`));
+      const g = h('section', 'group');
+      const c = h('div', 'card list');
+      g.append(h('h2', 'group-title', `Themen · ${ts.length}`), c);
       for (const t of ts) {
-        const row = h('div', 'search-topic');
-        const left = h('div', 'stack-s'); left.style.gap = '2px';
+        const line = h('div', 'list-item');
+        const left = h('div', 'row-text');
         const st = topicStats(t.id);
         left.append(h('span', null, t.name), h('span', 'muted small', `${content.bySubject[t.subject].name} · ${Math.round(st.brightness * 100)} %${isUnlocked(t.id) ? '' : ' · noch nicht auf der Karte'}`));
-        const acts = h('div', 'row');
+        const acts = h('div', 'row tight');
         const learn = h('button', 'btn small-btn', 'Üben');
         learn.onclick = () => { const items = refreshSet(t.id, 5); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate(back()) }); };
         const ex = h('button', 'btn small-btn', 'Prüfung');
         ex.setAttribute('aria-label', 'Prüfungsmodus: ' + t.name);
         ex.onclick = () => startExam([t], t.name, back());
         acts.append(learn, ex);
-        row.append(left, acts);
-        c.append(row);
+        line.append(left, acts);
+        c.append(line);
       }
-      res.append(c);
+      res.append(g);
     }
     if (ks.length) {
-      const c = h('div', 'card stack-s');
-      const head = h('div', 'spread'); head.append(h('p', 'eyebrow', `Aufgaben · ${ks.length > 300 ? 'über 300' : ks.length}`));
-      const all = h('button', 'btn small-btn', `Alle üben (${Math.min(10, ks.length)})`);
-      all.onclick = () => runSession({ items: mixTopics(ks.slice(0, 10).map(t => ({ id: t.id, kind: 'suche' }))), pause: { label: 'Suche: ' + inp.value.trim() }, onEnd: () => navigate(back()) });
-      head.append(all); c.append(head);
-      const list = h('div', 'list');
-      for (const t of ks.slice(0, 30)) {
-        const it = h('button', 'list-item plain');
-        const left = h('div', 'stack-s'); left.style.gap = '2px';
-        left.append(h('span', 'muted small', content.byTopic[t.topic].name), h('span', 'small', qText(t).slice(0, 140)));
-        it.append(left, h('span', 'pct', '›'));
+      const g = group(`Aufgaben · ${ks.length > 300 ? 'über 300' : ks.length}`, ks.slice(0, PAGE).map(t => {
         // direkt üben: die gefundene Aufgabe und vier passende aus demselben Thema
-        it.onclick = () => {
+        const r = row({ title: qText(t).slice(0, 140), sub: content.byTopic[t.topic].name, onClick: () => {
           const more = refreshSet(t.topic, 6).filter(x => x.id !== t.id).slice(0, 4);
           runSession({ items: [{ id: t.id, kind: 'suche' }, ...more], pause: { label: content.byTopic[t.topic].name }, onEnd: () => navigate(back()) });
-        };
-        list.append(it);
-      }
-      c.append(list);
-      if (ks.length > 30) c.append(h('p', 'muted small', 'Die ersten 30 Treffer. Mit mehr Wörtern wird die Suche genauer.'));
-      res.append(c);
+        } });
+        r.classList.add('quiet');
+        return r;
+      }));
+      const all = h('button', 'btn wide', ks.length === 1 ? 'Aufgabe üben' : `${Math.min(10, ks.length)} Aufgaben üben`);
+      all.onclick = () => runSession({ items: mixTopics(ks.slice(0, 10).map(t => ({ id: t.id, kind: 'suche' }))), pause: { label: 'Suche: ' + inp.value.trim() }, onEnd: () => navigate(back()) });
+      res.append(g, all);
+      if (ks.length > PAGE) res.append(h('p', 'muted small center', `Die ersten ${PAGE} Treffer. Mit mehr Wörtern wird die Suche genauer.`));
     }
   };
   let tm = null;
@@ -145,7 +128,7 @@ export function startExam(topics, title, back, n = 10) {
   runSession({ items, exam: { secs: examSecs(items), title: 'Prüfungsmodus · ' + title }, rate: false, onEnd: () => navigate(back) });
 }
 
-// ---------- Wochenrückblick (Sonntag) ----------
+// ---------- Wochenrückblick ----------
 // Album-Stand zu Wochenbeginn merken, damit der Rückblick zeigen kann, was dazugekommen ist.
 export function updateSnap(today = dayNum()) {
   const st = store.state;
@@ -163,33 +146,37 @@ export function weekReview(today = dayNum()) {
   const was = (st.snap && st.snap.c) || now;
   const weak = content.topics.filter(t => !t.special && isUnlocked(t.id) && topicRelevant(t.id) > 0 && topicStats(t.id).seen >= 3)
     .map(t => ({ t, b: topicStats(t.id).brightness })).filter(x => x.b < 0.75).sort((a, b) => a.b - b.b).slice(0, 3);
-  return { days: days.length, minutes, tasks, burned: now[4], burnedNew: Math.max(0, now[4] - was[4]), securedNew: Math.max(0, (now[3] + now[4]) - (was[3] + was[4])), weak };
+  return { days: days.length, minutes, tasks, burned: now[4], securedNew: Math.max(0, (now[3] + now[4]) - (was[3] + was[4])), weak };
 }
 
-export function weekReviewCard(today = dayNum()) {
-  if (weekday(today) !== 0) return null;
-  const w = weekReview(today);
-  const c = h('div', 'card stack-s week-review');
-  c.append(h('p', 'eyebrow', 'Wochenrückblick'), h('h3', null, w.days ? `${w.days} von 7 Tagen gelernt` : 'Diese Woche war ruhig'));
-  const kv = h('div', 'kv');
-  for (const [v, l] of [[String(w.tasks), 'Aufgaben geübt'], [`+${w.burnedNew}`, `eingebrannt (${w.burned})`], [`${w.minutes} Min.`, 'Lernzeit']]) { const d = h('div'); d.append(h('b', null, v), h('span', null, l)); kv.append(d); }
-  c.append(kv);
-  if (w.securedNew) c.append(h('p', 'muted small', `${w.securedNew} Aufgaben sind diese Woche „Sicher“ oder „Eingebrannt“ geworden.`));
+// Seite „Wochenrückblick“ (#/rueckblick): jeden Tag die letzten 7 Tage
+export function renderWeek(view) {
+  const w = weekReview();
+  const box = h('div', 'stack fade-in');
+  const any = w.days || w.tasks;
+  box.append(pageHead('Wochenrückblick', { back: ['/profil', 'Profil'], sub: any ? `In den letzten 7 Tagen hast du an ${w.days} ${w.days === 1 ? 'Tag' : 'Tagen'} dein Tagesziel erreicht.` : '' }));
+  if (!any) { box.append(empty('In den letzten 7 Tagen war es ruhig. Eine kurze Runde reicht für den Anfang.', 'Tagesrunde starten', () => navigate('/heute'), true)); view.append(box); return; }
+  const stats = h('div', 'stat-row');
+  for (const [v, l] of [[w.tasks, w.tasks === 1 ? 'Aufgabe geübt' : 'Aufgaben geübt'], [w.minutes, w.minutes === 1 ? 'Minute gelernt' : 'Minuten gelernt'], [w.burned, 'eingebrannt']]) { const d = h('div', 'stat'); d.append(h('b', null, String(v)), h('span', null, l)); stats.append(d); }
+  box.append(stats);
+  if (w.securedNew) box.append(h('p', 'muted small', w.securedNew === 1 ? 'Eine Aufgabe sitzt seit dieser Woche sicher.' : `${w.securedNew} Aufgaben sitzen seit dieser Woche sicher.`));
   if (w.weak.length) {
-    c.append(h('p', 'small', 'Schwachstellen: ' + w.weak.map(x => `${x.t.name} (${Math.round(x.b * 100)} %)`).join(', ')));
-    const b = h('button', 'btn wide', 'Schwachstellen üben');
-    b.onclick = () => { const items = buildCheck(w.weak.map(x => x.t), 9, 'weak'); if (items.length) runSession({ items, pause: { label: 'Schwachstellen' }, onEnd: () => navigate('/heute') }); };
-    c.append(b);
-  } else c.append(h('p', 'muted small', 'Keine echten Schwachstellen. Weiter so.'));
-  return c;
+    const c = h('div', 'card list');
+    for (const x of w.weak) { const it = h('div', 'list-item'); it.append(h('span', null, x.t.name), h('span', 'pct', Math.round(x.b * 100) + ' %')); c.append(it); }
+    const g = h('section', 'group'); g.append(h('h2', 'group-title', 'Deine Schwachstellen'), c);
+    const b = h('button', 'btn primary wide', 'Schwachstellen üben');
+    b.onclick = () => { const items = buildCheck(w.weak.map(x => x.t), 9, 'weak'); if (items.length) runSession({ items, pause: { label: 'Schwachstellen' }, onEnd: () => navigate('/rueckblick') }); };
+    box.append(g, b);
+  } else box.append(h('p', 'muted', 'Gerade gibt es keine echten Schwachstellen. Weiter so.'));
+  view.append(box);
 }
 
 // ---------- Kurze Hilfe beim ersten Öffnen ----------
 const HELP = {
-  karte: 'Jeder Punkt ist ein Thema. Je heller er leuchtet, desto sicherer weißt du es morgen noch. Tippe auf einen Punkt zum Üben, mit zwei Fingern zoomst du.',
+  karte: 'Jeder Punkt ist ein Thema. Je heller er leuchtet, desto sicherer weißt du es morgen noch. Du siehst nur deinen eigenen Stoff. Themen aus früheren Klassen holst du mit „Themen zum Wiederholen hinzufügen“ dazu.',
   album: 'Hier siehst du, wie fest jede Aufgabe sitzt: Gelernt, Gefestigt (30 Tage), Sicher (90 Tage) und Eingebrannt (180 Tage, frei eingetippt).',
-  pruefen: 'Trag deine Prüfungen mit Datum ein. Lumen zählt die Tage und übt die Themen in den letzten zwei Wochen verstärkt. Unten findest du die Prüfungstrainer.',
-  arbeit: 'Arbeits-Modus: Für Klassenarbeiten und Tests übst du jeden Tag in kurzen 5-Minuten-Sprints. „Bereit“ zeigt, wie sicher du die Themen kannst. Am Tag davor kommt ein Abschluss-Test.',
+  pruefen: 'Trag deine Prüfungen mit Datum ein. Lumen zählt die Tage und übt die Themen in den letzten zwei Wochen verstärkt.',
+  arbeit: 'Bis zum Termin übst du jeden Tag in kurzen Sprints von 5 Minuten. „Bereit“ zeigt, wie sicher du die Themen kannst. Am Tag davor kommt ein Abschluss-Test.',
 };
 export function helpOnce(key, floating = false) {
   const seen = store.state.settings.help || (store.state.settings.help = []);
