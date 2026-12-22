@@ -331,6 +331,7 @@ const HELP_ALL = [
   ['Fehlerheft', 'Unter Profil liegen alle Aufgaben, die du zuletzt falsch oder nicht gewusst hast. „Fehler wiederholen“ übt bis zu 15 davon. Richtig beantwortet verschwinden sie.'],
   ['Album', 'Jede Aufgabe steigt auf: Gelernt, Gefestigt (nach 30 Tagen noch gewusst), Sicher (90 Tage) und Eingebrannt (180 Tage und frei eingetippt).'],
   ['Prüfungen und Sprints', 'Trag Klassenarbeiten, Tests und Prüfungen mit Datum ein. Bis dahin übst du jeden Tag in Sprints von 5 Minuten. „Bereit“ zeigt deinen Stand, am Vortag kommt ein Abschluss-Test.'],
+  ['ZP10-Termine und Fahrplan', 'In Klasse 10 in Nordrhein-Westfalen trägst du unter „Prüfungen“ alle ZP10-Termine mit einem Tipp ein. Der Fahrplan verteilt die Themen auf die Wochen bis dahin. Ein Thema ist geschafft, wenn du 10 Aufgaben daraus richtig hast.'],
   ['Prüfungstrainer', 'Unter „Prüfungen“ findest du fertige Module, zum Beispiel für die ZP10 oder das Abitur, nach Bereichen sortiert. Unter „Weitere Module“ fügst du welche hinzu oder entfernst sie.'],
   ['Prüfungsmodus', 'Mit Timer, ohne Hilfen und mit einer Auswertung am Ende. Du startest ihn als Probeprüfung bei deinen Prüfungen, an jedem Thema auf der Karte und in der Suche.'],
   ['Einstufungstest', 'Unter „Einstellungen → Erweitert“ zeigst du mit 10 Aufgaben, wo du gerade stehst. Danach wählt Lumen passend schwere Aufgaben. Dein Fortschritt bleibt erhalten.'],

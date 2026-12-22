@@ -539,3 +539,8 @@ html.dark .profile-row.me .avatar { background: var(--glow); color: #0B1630; }
 .help-item p { margin: 0 0 var(--s4); line-height: 1.5; }
 .fold-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); padding: 0 var(--s4) var(--s4); }
 .card.empty { display: grid; gap: var(--s4); justify-items: center; text-align: center; padding: var(--s6) var(--s5); }
+
+/* Fahrplan: kommende Wochen */
+.plan-week { display: grid; gap: var(--s1); padding: var(--s3) 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; hyphens: auto; }
+.plan-week:last-child { border-bottom: 0; }
+.plan-exam { font-weight: 600; }

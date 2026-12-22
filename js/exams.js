@@ -10,6 +10,7 @@ import { workDue, workCard } from './focus.js';
 import { startExam } from './review.js';
 export const KINDS = [['klassenarbeit', 'Klassenarbeit'], ['test', 'Test'], ['pruefung', 'Prüfung']];
 
+export const newExamId = () => newId();
 const exams = () => store.state.exams;
 const newId = () => 'p' + Math.random().toString(36).slice(2, 9);
 export const daysLeft = e => (e.date ? keyToNum(e.date) - dayNum() : null);
@@ -157,6 +158,17 @@ function examForm(e, isNew, main = true) {
   }
   const spWrap = h('section', 'group');
   spWrap.append(h('h2', 'group-title', 'Sprints pro Tag'), h('p', 'muted small', 'Je 5 Minuten aus diesen Themen. Am Tag davor kommt ein Abschluss-Test.'), sp);
+  // Bei weit entfernten Prüfungen beginnen die Sprints erst später (von der ZP10-Eintragung gesetzt)
+  let lead = e.lead || 0;
+  if (lead) {
+    const lc = h('div', 'choices');
+    for (const [v, l] of [[lead, `${Math.round(lead / 7)} Wochen vorher`], [0, 'Ab heute']]) {
+      const b = h('button', 'choice small-choice' + (v === lead ? ' sel' : ''), l);
+      b.onclick = () => { lead = v; lc.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); };
+      lc.append(b);
+    }
+    spWrap.append(h('p', 'muted small', 'Beginn der Sprints'), lc);
+  }
   out.push(spWrap);
 
   const save = h('button', 'btn wide' + (main ? ' primary' : ''), 'Speichern');
@@ -166,7 +178,7 @@ function examForm(e, isNew, main = true) {
     const topics = chosen.filter(t => content.byTopic[t]);
     // Alte Einträge ohne Fach und Themen darf man weiter ändern, dort steht schon ein Hinweis
     if (!subjectId() && !topics.length && (isNew || !bare)) { toast('Wähle ein Fach oder Themen, sonst kann Lumen nicht dafür üben.'); return; }
-    Object.assign(e, { name: name.value.trim().slice(0, 80) || 'Prüfung', subject: subjectId(), date: date.value, topics, kind, sprints });
+    Object.assign(e, { name: name.value.trim().slice(0, 80) || 'Prüfung', subject: subjectId(), date: date.value, topics, kind, sprints, lead });
     e.log = e.log || {}; e.final = e.final || ''; e.finalScore = e.finalScore ?? null;
     if (isNew) exams().push(e);
     changed();
@@ -182,6 +194,6 @@ function examForm(e, isNew, main = true) {
   return out;
 }
 // Karte und heutige Runde richten sich sofort nach den Prüfungen
-function changed() { resetUnstartedRound(); refreshUnlocks(); store.save(); }
+export function changed() { resetUnstartedRound(); refreshUnlocks(); store.save(); }
 
 function field(text, el, tag = 'label') { const w = h(tag, 'field'); w.append(h('span', 'group-title', text), el); return w; }

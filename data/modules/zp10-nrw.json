@@ -12,6 +12,33 @@
    10
   ]
  },
+ "termine": {
+  "jahr": 2027,
+  "land": "Nordrhein-Westfalen",
+  "klasse": 10,
+  "uhr": "9:00",
+  "quelle": "Schulministerium NRW, „Zentrale Prüfungen 10 – Termine 2027“ (standardsicherung.schulministerium.nrw.de), geprüft am 22.12.2026",
+  "liste": [
+   {
+    "fach": "de",
+    "name": "ZP10 Deutsch",
+    "datum": "2027-05-11",
+    "nach": "2027-05-25"
+   },
+   {
+    "fach": "en",
+    "name": "ZP10 Englisch",
+    "datum": "2027-05-13",
+    "nach": "2027-06-01"
+   },
+   {
+    "fach": "ma",
+    "name": "ZP10 Mathe",
+    "datum": "2027-05-20",
+    "nach": "2027-06-03"
+   }
+  ]
+ },
  "sections": [
   {
    "title": "Deutsch",
@@ -33,7 +60,8 @@
     "w-de-4a",
     "w-de-4b",
     "w-de-sn"
-   ]
+   ],
+   "fach": "de"
   },
   {
    "title": "Mathe · Teil 1",
@@ -45,25 +73,33 @@
    },
    "topics": [
     "ma-kopf",
+    "msa-brueche",
     "ma-prozent",
     "ma-terme",
+    "msa-gleichungen",
     "ma-potenzen",
     "ma-flaechen",
     "ma-pythagoras",
     "ma-wahrsch"
-   ]
+   ],
+   "fach": "ma"
   },
   {
    "title": "Mathe · Teil 2",
    "note": "Mit Taschenrechner und Formelsammlung.",
    "topics": [
     "ma-linear",
+    "msa-lgs",
     "ma-quadratisch",
     "ma-exponentiell",
+    "msa-koerper",
+    "msa-aehnlichkeit",
     "ma-trigo",
     "ma-statistik",
-    "ma-wahrsch"
-   ]
+    "ma-wahrsch",
+    "msa-baumdiagramm"
+   ],
+   "fach": "ma"
   },
   {
    "title": "Englisch",
@@ -88,7 +124,8 @@
     "w-en-continue",
     "w-en-ending",
     "w-en-web"
-   ]
+   ],
+   "fach": "en"
   }
  ]
 }

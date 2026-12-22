@@ -3,6 +3,7 @@ import { store, dayNum, dayKey, weekday, keyToNum, REAL_STAMP } from './store.js
 import { content } from './content.js';
 import { classify } from './modus.js';
 import { F, Rating, State } from './fsrs.js';
+import { planTopicsNow } from './plan.js';
 
 export const INTERVALS = [1, 3, 7, 14, 30];      // alte feste Abstände (nur noch für die Übernahme alter Stände)
 export const LEVEL_D = { 1: 900, 2: 1100, 3: 1300 }; // Schwierigkeit der Stufen als Wert
@@ -600,7 +601,8 @@ function buildRoundInner({ bonus = false } = {}) {
   };
   const pool = normalPool();
   const poolIds = new Set(pool.map(t => t.id));
-  const weight = id => prio(id) * topicRelevant(id) * examBoost(id, today);
+  const plan = planTopicsNow(today); // Themen dieser Woche aus dem Fahrplan kommen öfter
+  const weight = id => prio(id) * topicRelevant(id) * Math.max(examBoost(id, today), plan.has(id) ? 3 : 1);
 
   // Fokus (nie automatisch, nur wenn selbst gewählt)
   const focus = !bonus && !kidMode() ? focusState(today) : null;

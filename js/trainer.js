@@ -9,6 +9,7 @@ import { openWriting, writingStatus } from './write.js';
 import { profile, suggestModules } from './profile.js';
 import { examList, daysLeft } from './exams.js';
 import { workDue, workCard } from './focus.js';
+import { datesCard, planRow } from './fahrplan.js';
 
 const modById = id => content.modules.find(m => m.id === id);
 export function myModules() {
@@ -25,7 +26,7 @@ export function practiceTopic(topicId, n) {
 }
 
 // ---------- Seite „Prüfungen“ ----------
-// Haupt-Knopf: der nächste Sprint oder Abschluss-Test von heute, sonst „Prüfung eintragen“.
+// Haupt-Knopf: der nächste Sprint oder Abschluss-Test von heute, sonst die ZP10-Termine, sonst „Prüfung eintragen“.
 export function renderTrainer(view) {
   const box = h('div', 'stack fade-in');
   box.append(pageHead('Prüfungen'));
@@ -33,9 +34,12 @@ export function renderTrainer(view) {
   const add = () => navigate('/pruefung/neu');
   const main = store.state.exams.filter(e => e.date && daysLeft(e) >= 0).sort((a, b) => a.date.localeCompare(b.date)).find(workDue) || null;
   const addBtn = primary => { const b = h('button', 'btn wide' + (primary ? ' primary' : ''), 'Prüfung eintragen'); b.onclick = add; return b; };
-  if (!store.state.exams.length) box.append(empty('Noch keine Prüfungen.', 'Prüfung eintragen', add, true));
-  else if (main) box.append(workCard(main, again), ...examList(main), addBtn(false));
-  else box.append(addBtn(true), ...examList());
+  const dates = datesCard('/pruefen', { primary: !main }), plan = planRow();
+  if (main) box.append(workCard(main, again));
+  box.append(...[dates, plan].filter(Boolean));
+  if (!store.state.exams.length) box.append(empty('Noch keine Prüfungen.', 'Prüfung eintragen', add, !dates));
+  else if (main) box.append(...examList(main), addBtn(false));
+  else box.append(addBtn(!dates), ...examList());
 
   const mine = myModules();
   if (mine.length) box.append(group('Prüfungstrainer', mine.map(moduleRow)));
@@ -123,6 +127,7 @@ export function renderModule(view, id) {
   const back = ['/pruefen', 'Prüfungen'];
   if (!m) { box.append(pageHead('Modul', { back }), empty('Dieses Modul gibt es nicht.', 'Zu den Prüfungen', () => navigate('/pruefen'))); view.append(box); return; }
   box.append(pageHead(m.name, { back, sub: [m.region, m.long].filter(Boolean).join(' · ') }));
+  if (m.termine) box.append(...[datesCard('/modul/' + m.id, { hidden: true }), planRow()].filter(Boolean));
   // Haupt-Knopf ist nur der erste Übungs-Knopf der Seite
   let used = false;
   const btnClass = ok => { const c = 'btn wide' + (ok && !used ? ' primary' : ''); if (ok) used = true; return c; };

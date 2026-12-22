@@ -142,7 +142,7 @@ function runCheck(items, title, back, onResult) {
 // Was steht heute für diese Prüfung an? { label, start(danach) } oder null
 export function workDue(e) {
   const d = daysLeft(e), key = dayKey();
-  if (!e.sprints || d == null || d < 1) return null;
+  if (!e.sprints || d == null || d < 1 || (e.lead && d > e.lead)) return null;
   const topics = examTopics(e);
   if (!topics.length) return null;
   if (d === 1) {
@@ -160,11 +160,13 @@ export function workDue(e) {
     },
   };
 }
+const keyToDate = key => new Date(key + 'T12:00:00').getTime();
 // Kurzer Satz zum heutigen Stand im Arbeits-Modus
 function workNote(e) {
   const d = daysLeft(e), key = dayKey();
   if (d === 0) return 'Heute ist es so weit. Viel Erfolg.';
   if (d === 1 && e.final === key) return `Abschluss-Test erledigt: ${e.finalScore} % richtig. ${e.finalScore < 60 ? 'Schau dir heute noch kurz die Fehler im Fehlerheft an.' : 'Morgen schaffst du das.'}`;
+  if (e.sprints && e.lead && d > e.lead) return `Die täglichen Sprints beginnen am ${new Date(keyToDate(e.date) - e.lead * 86400000).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}.`;
   if (d === 1) return e.sprints ? 'Morgen ist es so weit. Mach heute den Abschluss-Test mit allen Themen.' : '';
   if (e.sprints && ((e.log || {})[key] || 0) >= e.sprints) return e.sprints === 1 ? 'Der Sprint für heute ist geschafft.' : e.sprints === 2 ? 'Beide Sprints für heute sind geschafft.' : `Alle ${e.sprints} Sprints für heute sind geschafft.`;
   return '';

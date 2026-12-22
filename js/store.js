@@ -26,6 +26,7 @@ export function fresh() {
     review: [],    // Themen aus früheren Klassen, die ich zum Wiederholen auf die Karte geholt habe
     flame: { best: 0, party: '', note: '' }, // Flamme: längste Serie, Tag der letzten Meilenstein-Animation, Tag des letzten Hinweises „erloschen“
     snap: null,    // Album-Stand zu Wochenbeginn (Wochenrückblick)
+    plan: null,    // Fahrplan bis zur ZP10: { modul, jahr, since, start, items: [{ w: Montag, f: Fach, t: Thema oder Schreibaufgabe }], log } (fahrplan.js)
   };
 }
 
@@ -159,6 +160,7 @@ function mergeInto(mine, theirs, base = {}) {
     if (MAPS.includes(k)) { for (const [id, t] of Object.entries(theirs[k])) if (!Object.hasOwn(mine[k], id) || better[k](mine[k][id], t)) mine[k][id] = t; }
     else if (Array.isArray(mine[k])) addNew(mine[k], theirs[k], was);
     else if (k === 'own') for (const l of ['subjects', 'topics']) addNew(mine.own[l], theirs.own[l], was && was[l]);
+    else if (k === 'plan' && mine.plan && theirs.plan && mine.plan.since === theirs.plan.since) mine.plan.log = { ...theirs.plan.log, ...mine.plan.log };
     else if (k === 'flame') for (const f of ['best', 'party', 'note']) if (theirs.flame[f] > mine.flame[f]) mine.flame[f] = theirs.flame[f];
   }
   return mine;
@@ -397,6 +399,7 @@ export function sanitizeState(st, strict = false) {
   out.settings.fontSize = ['s', 'm', 'l'].includes(s.fontSize) ? s.fontSize : 'm';
   out.settings.theme = ['auto', 'light', 'dark'].includes(s.theme) ? s.theme : 'auto';
   out.settings.help = Array.isArray(s.help) ? s.help.filter(idOk).slice(0, 30) : [];
+  out.settings.zpOff = num(s.zpOff, 0, 2100); // Jahr, für das der ZP10-Vorschlag ausgeblendet ist
   out.settings.lastBackup = dateOk(s.lastBackup) ? s.lastBackup : '';
   out.settings.backupSnooze = dateOk(s.backupSnooze) ? s.backupSnooze : '';
   out.settings.calTime = typeof s.calTime === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(s.calTime) ? s.calTime : '17:00';
@@ -424,6 +427,7 @@ export function sanitizeState(st, strict = false) {
     date: dateOk(e.date) ? e.date : '', topics: Array.isArray(e.topics) ? e.topics.filter(idOk).slice(0, 100) : [],
     // Arbeits-Modus: Art, Sprints pro Tag (0 = aus), erledigte Sprints je Tag, Abschluss-Test erledigt am
     kind: ['pruefung', 'klassenarbeit', 'test'].includes(e.kind) ? e.kind : 'pruefung', sprints: num(e.sprints, 0, 5),
+    lead: Math.round(num(e.lead, 0, 365)), // Sprints beginnen erst so viele Tage vorher (0 = sofort)
     log: isObj(e.log) ? Object.fromEntries(Object.entries(e.log).filter(([k]) => dateOk(k)).slice(-120).map(([k, v]) => [k, num(v, 0, 10)])) : {},
     final: dateOk(e.final) ? e.final : '', finalScore: e.finalScore == null ? null : num(e.finalScore, 0, 100),
   }));
@@ -442,6 +446,12 @@ export function sanitizeState(st, strict = false) {
   const fl = isObj(st.flame) ? st.flame : {};
   out.flame = { best: Math.round(num(fl.best, 0, 1e5)), party: dateOk(fl.party) ? fl.party : '', note: dateOk(fl.note) ? fl.note : '' };
   out.snap = isObj(st.snap) && Array.isArray(st.snap.c) ? { day: num(st.snap.day), c: st.snap.c.slice(0, 5).map(x => num(x, 0, 1e6)) } : null;
+  const pl = isObj(st.plan) && idOk(st.plan.modul) && Array.isArray(st.plan.items) ? st.plan : null;
+  out.plan = pl ? {
+    modul: pl.modul, jahr: num(pl.jahr, 0, 2100), since: num(pl.since), start: num(pl.start),
+    items: pl.items.filter(x => isObj(x) && idOk(x.t) && idOk(x.f)).slice(0, 300).map(x => ({ w: num(x.w), f: x.f, t: x.t })),
+    log: Object.fromEntries(Object.entries(isObj(pl.log) ? pl.log : {}).filter(([k]) => idOk(k)).slice(-60).map(([k, v]) => [k, num(v)])),
+  } : null;
   return out;
 }
 

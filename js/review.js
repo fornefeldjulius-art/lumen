@@ -122,10 +122,11 @@ export function renderSearch(view, q0 = '') {
 
 // ---------- Prüfungsmodus ----------
 // Mit Timer, ohne Tipps und Erklärungen, Auswertung am Ende.
-export function startExam(topics, title, back, n = 10) {
+// onDone: nur wenn die Prüfung bis zum Ende geschrieben wurde
+export function startExam(topics, title, back, n = 10, onDone = null) {
   const items = buildCheck(topics, n, 'exam');
   if (!items.length) { toast('Für diese Auswahl gibt es noch keine Aufgaben.'); return; }
-  runSession({ items, exam: { secs: examSecs(items), title: 'Prüfungsmodus · ' + title }, rate: false, onEnd: () => navigate(back) });
+  runSession({ items, exam: { secs: examSecs(items), title: 'Prüfungsmodus · ' + title }, rate: false, onEnd: ({ results, aborted } = {}) => { if (onDone && !aborted && results && results.length) onDone(results); navigate(back); } });
 }
 
 // ---------- Wochenrückblick ----------
