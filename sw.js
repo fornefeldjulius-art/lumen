@@ -1,6 +1,6 @@
 // Service Worker: alles offline verfügbar. Antwortet sofort aus dem Speicher
 // und holt im Hintergrund die neueste Fassung (neue Aufgaben sind beim nächsten Start da).
-const CACHE = 'lumen-v22';
+const CACHE = 'lumen-v23';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/map.css', 'css/flame.css',
   'js/app.js', 'js/store.js', 'js/lock.js', 'js/content.js', 'js/learn.js', 'js/map.js', 'js/tasks.js', 'js/session.js', 'js/media.js', 'js/album.js', 'js/write.js', 'js/duel.js', 'js/nav.js', 'js/ui.js', 'js/profile.js', 'js/modus.js', 'js/fsrs.js', 'js/focus.js', 'js/review.js', 'js/hub.js', 'vendor/ts-fsrs/ts-fsrs.umd.js', 'js/own.js', 'js/exams.js', 'js/trainer.js', 'js/packs.js', 'js/kids.js', 'js/home.js', 'js/mapview.js', 'js/repeat.js', 'js/flame.js',
@@ -28,12 +28,16 @@ self.addEventListener('activate', event => {
   })());
 });
 
+// Nur die App-Adresse selbst (Ordner oder index.html) ist die App. Andere direkt geöffnete Dateien behalten ihre Adresse.
+const ROOT = new URL(self.registration.scope).pathname;
+const isApp = url => { const p = new URL(url).pathname; return p === ROOT || p === ROOT + 'index.html'; };
+
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    const key = req.mode === 'navigate' ? 'index.html' : req;
+    const key = req.mode === 'navigate' && isApp(req.url) ? 'index.html' : req;
     const cached = await cache.match(key, { ignoreSearch: true });
     const network = fetch(req.mode === 'navigate' ? req : new Request(req, { cache: 'no-cache' })).then(res => {
       if (res && res.ok) cache.put(key, res.clone());

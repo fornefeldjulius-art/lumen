@@ -6,7 +6,7 @@ import { navigate } from './nav.js';
 import { profile, schoolLine, placementTest } from './profile.js';
 import { openDuels } from './duel.js';
 import { mistakes, resetUnstartedRound, kidMode } from './learn.js';
-import { runSession, deskList, pausedSession, resumePaused, dropPaused } from './session.js';
+import { runSession, deskList, pausedSessions, resumePaused, dropPaused } from './session.js';
 
 const st = () => store.state;
 const fmtDay = key => new Date(key + 'T12:00:00').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -89,6 +89,7 @@ function profilesFold() {
   add.onclick = async () => {
     const n = (prompt('Name für das neue Profil') || '').trim().slice(0, 30);
     if (!n) return;
+    try { sessionStorage.setItem('lumen.vorherigesProfil', store.pid); } catch { /* egal */ } // für „Zurück“ auf der ersten Frage
     try { await store.createProfile(n); } catch (e) { toast(e.message); return; }
     location.hash = '#/einrichtung'; location.reload();
   };
@@ -138,7 +139,7 @@ export function backupReminder(today = dayNum()) {
   if (!Object.values(st().days).some(d => d.done)) return null;
   const c = h('div', 'backup-note');
   const t = h('div', 'row-text');
-  t.append(h('b', null, 'Backup exportieren'), h('span', 'muted small', s.lastBackup ? `Letztes Backup: ${fmtDay(s.lastBackup)}` : 'Noch kein Backup. Dein Fortschritt liegt nur auf diesem Handy.'));
+  t.append(h('b', null, 'Backup exportieren'), h('span', 'muted small', s.lastBackup ? `Letztes Backup: ${fmtDay(s.lastBackup)}` : 'Noch kein Backup. Dein Fortschritt liegt nur auf diesem Gerät.'));
   const acts = h('div', 'row');
   const b = h('button', 'btn small-btn', 'Exportieren');
   b.onclick = async () => { await exportProgress(); c.remove(); };
@@ -247,7 +248,7 @@ export function renderHub(view) {
   const nd = openDuels().length;
   const desk = deskList().filter(id => content.tasks[id]);
   box.append(group('Üben', [
-    pausedRow(again),
+    ...pausedSessions().map(pz => pausedRow(pz, again)),
     row({ title: 'Fehlerheft', value: nm || '', onClick: () => navigate('/fehler') }),
     desk.length ? row({ title: 'Für den Schreibtisch', sub: 'Stift und Papier bereitlegen', value: desk.length, onClick: () => runSession({ items: desk.map(id => ({ id, kind: 'desk' })), desk: true, onEnd: again }) }) : null,
     row({ title: 'Suche', onClick: () => navigate('/suche') }),
@@ -265,14 +266,12 @@ export function renderHub(view) {
 }
 
 // Pausierte Übung: antippen macht genau dort weiter, daneben klein „Verwerfen“
-function pausedRow(again) {
-  const pz = pausedSession();
-  if (!pz) return null;
+function pausedRow(pz, again) {
   const w = h('div', 'row-pair');
   const x = h('button', 'link', 'Verwerfen');
-  x.setAttribute('aria-label', 'Pausierte Übung verwerfen');
-  x.onclick = () => { dropPaused(); again(); };
-  w.append(row({ title: 'Pausierte Übung', sub: `${pz.label} · ${pz.idx} von ${pz.items.length} geschafft`, onClick: () => resumePaused(again) }), x);
+  x.setAttribute('aria-label', `Pausierte Übung „${pz.label}“ verwerfen`);
+  x.onclick = () => { dropPaused(pz); again(); };
+  w.append(row({ title: 'Pausierte Übung', sub: `${pz.label} · ${pz.idx} von ${pz.items.length} geschafft`, onClick: () => resumePaused(pz, again) }), x);
   return w;
 }
 
@@ -317,29 +316,34 @@ export function renderAdvanced(view) {
 // ---------- Hilfe ----------
 const HELP_ALL = [
   ['Weiter lernen', 'Der große Knopf auf der Startseite startet deine Tagesrunde oder macht genau dort weiter, wo du aufgehört hast. Der Ring zeigt, wie viel vom Tagesziel geschafft ist. Ist er voll, gibt es noch eine freiwillige Bonusrunde.'],
+  ['Tagesrätsel', 'Am Ende der Tagesrunde wartet jeden Tag ein Rätsel, ganz ohne Uhr. Es gehört zum Tagesziel und kommt, wenn du das Training „Logik“ gewählt hast.'],
+  ['Wochen-Check', 'Sonntags fragt die Tagesrunde vor allem ab, was du in der Woche geübt hast und was noch wackelt. Dafür brauchst du mindestens 8 geübte Aufgaben. Mit einem Fokus fällt er aus.'],
   ['Flamme', 'Sie wächst mit jedem Tagesziel um 1. Einmal pro Woche darfst du aussetzen, der Ruhetag-Joker springt automatisch ein. Bei besonderen Zahlen erreichst du einen Meilenstein. Tippe auf die Flamme, um mehr zu sehen.'],
   ['Karte', 'Jeder Punkt ist ein Thema aus deinem eigenen Stoff. Hell heißt: Du weißt es morgen noch. Grau heißt: Es verblasst. Tippe auf einen Punkt zum Üben.'],
   ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder. Themen aus deinem Fokus und deinen Prüfungen erscheinen automatisch.'],
   ['Unterwegs oder am Schreibtisch', 'Unterwegs bekommst du nur Kopf-Aufgaben. Am Schreibtisch kommen auch Aufgaben mit Stift und Papier. Mit „Später am Schreibtisch“ hebst du sie auf, sie liegen dann unter Profil.'],
   ['Fokus', 'Mit „Fokus wählen“ kommen etwa 80 % der Tagesrunde aus einem Fach. Der Rest sind fällige Wiederholungen. Dort findest du auch den Gesamt-Test.'],
-  ['Pause', 'Oben links in jeder Runde steht „Pause“. Die Tagesrunde setzt du mit „Weiter lernen“ fort, jede andere Übung unter Profil.'],
+  ['Pause', 'In der Tagesrunde und beim Üben eines Themas steht oben links „Pause“. Die Tagesrunde setzt du mit „Weiter lernen“ fort, andere Übungen unter Profil. Sprints, Tests und Duelle haben ein ×: Brichst du ab, fängst du neu an.'],
   ['Selbstbewertung', 'Nach einer richtigen Antwort sagst du, wie gut du es wusstest: „Sofort gewusst“, „Mit Mühe“ oder „Nicht gewusst“. Danach plant Lumen, wann die Aufgabe wiederkommt.'],
   ['Tipp', 'Bei schweren Aufgaben gibt es zuerst einen Tipp. Mit Tipp gelöst zählt als „Mit Mühe“. Danach kannst du dir auch die Lösung zeigen lassen, das zählt als „Nicht gewusst“.'],
   ['Ich habe mich vertippt', 'Nach einer falschen Antwort kannst du sagen, dass du es eigentlich wusstest. Die Aufgabe zählt dann als „Mit Mühe“.'],
-  ['Themen mischen', 'Jede Runde wechselt zwischen Themen ab. Das ist anstrengender als Blöcke, aber du merkst es dir viel besser.'],
-  ['Fehlerheft', 'Unter Profil liegen alle Aufgaben, die du zuletzt falsch hattest. „Fehler wiederholen“ übt bis zu 15 davon. Richtig beantwortet verschwinden sie.'],
+  ['Themen mischen', 'Jede Tagesrunde wechselt zwischen Themen ab. Das ist anstrengender als Blöcke, aber du merkst es dir viel besser.'],
+  ['Fehlerheft', 'Unter Profil liegen alle Aufgaben, die du zuletzt falsch oder nicht gewusst hast. „Fehler wiederholen“ übt bis zu 15 davon. Richtig beantwortet verschwinden sie.'],
   ['Album', 'Jede Aufgabe steigt auf: Gelernt, Gefestigt (nach 30 Tagen noch gewusst), Sicher (90 Tage) und Eingebrannt (180 Tage und frei eingetippt).'],
   ['Prüfungen und Sprints', 'Trag Klassenarbeiten, Tests und Prüfungen mit Datum ein. Bis dahin übst du jeden Tag in Sprints von 5 Minuten. „Bereit“ zeigt deinen Stand, am Vortag kommt ein Abschluss-Test.'],
+  ['Prüfungstrainer', 'Unter „Prüfungen“ findest du fertige Module, zum Beispiel für die ZP10 oder das Abitur, nach Bereichen sortiert. Unter „Weitere Module“ fügst du welche hinzu oder entfernst sie.'],
   ['Prüfungsmodus', 'Mit Timer, ohne Hilfen und mit einer Auswertung am Ende. Du startest ihn als Probeprüfung bei deinen Prüfungen, an jedem Thema auf der Karte und in der Suche.'],
+  ['Einstufungstest', 'Unter „Einstellungen → Erweitert“ zeigst du mit 10 Aufgaben, wo du gerade stehst. Danach wählt Lumen passend schwere Aufgaben. Dein Fortschritt bleibt erhalten.'],
   ['Suche', 'Unter Profil findest du Themen und Aufgaben. Aus jedem Treffer kannst du direkt üben.'],
   ['Eigener Stoff', 'Unter Profil legst du eigene Themen und Karten an, auch per Foto. Du kannst sie als Datei verschicken. Wer sie importiert, bekommt deine Karten, nicht deinen Fortschritt.'],
+  ['Duell', 'Unter Profil spielst du 8 Aufgaben und schickst sie als Link weiter. Wer mehr richtig hat, gewinnt, bei Gleichstand zählt die Zeit. Zum Öffnen braucht man den Lumen-Code.'],
   ['Wochenrückblick', 'Unter Profil siehst du jederzeit deine letzten 7 Tage und übst deine Schwachstellen.'],
-  ['Backup', 'Alles liegt nur auf deinem Handy. Unter „Einstellungen“ sicherst du deinen Fortschritt als Datei. Lumen erinnert dich alle 7 Tage im Profil.'],
+  ['Backup', 'Alles liegt nur auf diesem Gerät. Unter „Einstellungen“ sicherst du deinen Fortschritt als Datei. Lumen erinnert dich alle 7 Tage im Profil.'],
   ['Lesbarkeit', 'Schriftgröße und Darstellung stellst du unter „Einstellungen“ ein.'],
   ['Kalender', 'Unter „Einstellungen → Erweitert“ erstellt Lumen eine Kalenderdatei mit Lernzeiten und Prüfungen. Öffnen, in den Kalender übernehmen, fertig.'],
   ['Mehrere Profile', 'Unter „Einstellungen → Erweitert“ kann jede Person auf diesem Gerät ein eigenes Profil anlegen.'],
   ['Fehler melden', 'Stimmt bei einer Aufgabe etwas nicht? Tippe auf „Fehler melden“. Die Meldungen stehen unter „Einstellungen → Erweitert“ und lassen sich als Datei exportieren.'],
-  ['Datenschutz', 'Lumen hat keine Konten, keine Werbung und keine Tracker. Daten verlassen das Handy nur, wenn du selbst etwas exportierst oder teilst.'],
+  ['Datenschutz', 'Lumen hat keine Konten, keine Werbung und keine Tracker. Daten verlassen das Gerät nur, wenn du selbst etwas exportierst oder teilst.'],
 ];
 export function renderHelp(view) {
   const box = h('div', 'stack fade-in');

@@ -91,6 +91,7 @@ export function renderFocus(view) {
   go.onclick = () => {
     if (!draft.subject) { toast('Wähle ein Fach.'); return; }
     if (draft.until === 'date' && !/^\d{4}-\d{2}-\d{2}$/.test(dateIn.value)) { toast('Wähle ein Datum.'); return; }
+    if (draft.until === 'date' && dateIn.value < dayKey()) { toast('Das Datum liegt in der Vergangenheit.'); return; }
     if (draft.until === 'exam' && !exams.length) { toast('Trag zuerst eine Prüfung ein.'); return; }
     setFocus({ subject: draft.subject, topics: draft.topics, until: draft.until, date: draft.until === 'date' ? dateIn.value : '', examId: draft.until === 'exam' ? exSel.value : '', only: cb.checked, set: dayNum() });
     toast('Fokus gesetzt. Die Tagesrunde richtet sich danach.');
@@ -163,7 +164,8 @@ export function workDue(e) {
 function workNote(e) {
   const d = daysLeft(e), key = dayKey();
   if (d === 0) return 'Heute ist es so weit. Viel Erfolg.';
-  if (d === 1) return e.final === key ? `Abschluss-Test erledigt: ${e.finalScore} % richtig. Morgen schaffst du das.` : e.sprints ? 'Morgen ist es so weit: ein Test mit allen Themen.' : '';
+  if (d === 1 && e.final === key) return `Abschluss-Test erledigt: ${e.finalScore} % richtig. ${e.finalScore < 60 ? 'Schau dir heute noch kurz die Fehler im Fehlerheft an.' : 'Morgen schaffst du das.'}`;
+  if (d === 1) return e.sprints ? 'Morgen ist es so weit. Mach heute den Abschluss-Test mit allen Themen.' : '';
   if (e.sprints && ((e.log || {})[key] || 0) >= e.sprints) return e.sprints === 1 ? 'Der Sprint für heute ist geschafft.' : e.sprints === 2 ? 'Beide Sprints für heute sind geschafft.' : `Alle ${e.sprints} Sprints für heute sind geschafft.`;
   return '';
 }

@@ -1,11 +1,11 @@
 // Fehlerheft, Suche, Wochenrückblick und kurze Hilfe beim ersten Öffnen.
 import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { content } from './content.js';
-import { h, pageHead, row, group, empty, toast } from './ui.js';
+import { h, pageHead, row, group, toast } from './ui.js';
 import { navigate } from './nav.js';
 import { mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant } from './learn.js';
 import { runSession, examSecs } from './session.js';
-import { albumCounts, questionText } from './album.js';
+import { albumCounts, questionText, emptyRound } from './album.js';
 
 const qText = t => questionText(t).replace(/\s+/g, ' ').trim();
 
@@ -20,8 +20,8 @@ const PAGE = 20;
 export function renderMistakes(view) {
   const box = h('div', 'stack fade-in');
   const m = mistakes();
-  box.append(pageHead('Fehlerheft', { back: ['/profil', 'Profil'], sub: m.length ? 'Zuletzt falsch beantwortet. Richtig gelöst verschwinden sie hier.' : '' }));
-  if (!m.length) { box.append(empty('Keine offenen Fehler. Gut gemacht.', 'Tagesrunde starten', () => navigate('/heute'), true)); view.append(box); return; }
+  box.append(pageHead('Fehlerheft', { back: ['/profil', 'Profil'], sub: m.length ? 'Zuletzt falsch oder nicht gewusst. Richtig gelöst verschwinden sie hier.' : '' }));
+  if (!m.length) { box.append(emptyRound('Keine offenen Fehler. Gut gemacht.')); view.append(box); return; }
   const n = Math.min(15, m.length);
   const b = h('button', 'btn primary wide', `Fehler wiederholen · ${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}`);
   b.onclick = () => practiseMistakes('/fehler');
@@ -115,7 +115,7 @@ export function renderSearch(view, q0 = '') {
     }
   };
   let tm = null;
-  inp.oninput = () => { clearTimeout(tm); tm = setTimeout(draw, 160); };
+  inp.oninput = () => { clearTimeout(tm); tm = setTimeout(() => { if (inp.isConnected) draw(); }, 160); }; // Seite schon verlassen: Adresse nicht mehr ändern
   draw();
   setTimeout(() => inp.focus({ preventScroll: true }), 60);
 }
@@ -155,11 +155,11 @@ export function renderWeek(view) {
   const box = h('div', 'stack fade-in');
   const any = w.days || w.tasks;
   box.append(pageHead('Wochenrückblick', { back: ['/profil', 'Profil'], sub: any ? `In den letzten 7 Tagen hast du an ${w.days} ${w.days === 1 ? 'Tag' : 'Tagen'} dein Tagesziel erreicht.` : '' }));
-  if (!any) { box.append(empty('In den letzten 7 Tagen war es ruhig. Eine kurze Runde reicht für den Anfang.', 'Tagesrunde starten', () => navigate('/heute'), true)); view.append(box); return; }
-  const stats = h('div', 'stat-row');
-  for (const [v, l] of [[w.tasks, w.tasks === 1 ? 'Aufgabe geübt' : 'Aufgaben geübt'], [w.minutes, w.minutes === 1 ? 'Minute gelernt' : 'Minuten gelernt'], [w.burned, 'eingebrannt']]) { const d = h('div', 'stat'); d.append(h('b', null, String(v)), h('span', null, l)); stats.append(d); }
+  if (!any) { box.append(emptyRound('In den letzten 7 Tagen war es ruhig. Eine kurze Runde reicht für den Anfang.')); view.append(box); return; }
+  const stats = h('div', 'stat-row'); // \u00ad: erlaubte Trennstelle für schmale Handys mit großer Schrift
+  for (const [v, l] of [[w.tasks, w.tasks === 1 ? 'Aufgabe geübt' : 'Auf\u00adgaben geübt'], [w.minutes, w.minutes === 1 ? 'Minute in Tages\u00adrunden' : 'Minuten in Tages\u00adrunden'], [w.burned, 'insge\u00adsamt einge\u00adbrannt']]) { const d = h('div', 'stat'); d.append(h('b', null, String(v)), h('span', null, l)); stats.append(d); }
   box.append(stats);
-  if (w.securedNew) box.append(h('p', 'muted small', w.securedNew === 1 ? 'Eine Aufgabe sitzt seit dieser Woche sicher.' : `${w.securedNew} Aufgaben sitzen seit dieser Woche sicher.`));
+  if (w.securedNew) box.append(h('p', 'muted small', w.securedNew === 1 ? 'Eine Aufgabe sitzt seit Montag sicher.' : `${w.securedNew} Aufgaben sitzen seit Montag sicher.`));
   if (w.weak.length) {
     const c = h('div', 'card list');
     for (const x of w.weak) { const it = h('div', 'list-item'); it.append(h('span', null, x.t.name), h('span', 'pct', Math.round(x.b * 100) + ' %')); c.append(it); }

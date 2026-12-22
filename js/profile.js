@@ -1,10 +1,10 @@
 // Einrichtung beim ersten Start (eine Frage pro Bildschirm) und Profil-Seite.
-import { store, dayNum } from './store.js';
+import { store, dayNum, sanitizeProfile } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
 import { h, pageHead, row, group, fold, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { LEVEL_D, topicRec, topicRelevant, matchesSubject, inPlan, resetUnstartedRound, refreshUnlocks } from './learn.js';
+import { LEVEL_D, topicRec, topicRelevant, matchesSubject, inPlan, fitsLevel, resetUnstartedRound, refreshUnlocks } from './learn.js';
 
 export const LANDS = ['Baden-Württemberg', 'Bayern', 'Berlin', 'Brandenburg', 'Bremen', 'Hamburg', 'Hessen', 'Mecklenburg-Vorpommern', 'Niedersachsen', 'Nordrhein-Westfalen', 'Rheinland-Pfalz', 'Saarland', 'Sachsen', 'Sachsen-Anhalt', 'Schleswig-Holstein', 'Thüringen'];
 export const SCHOOLS = ['Grundschule', 'Hauptschule', 'Realschule', 'Gesamtschule', 'Sekundarschule', 'Gymnasium', 'Berufskolleg', 'Sonstige'];
@@ -99,7 +99,8 @@ const LATER = {
   studium: ['minutes', 'name'],
   beruf: ['minutes', 'name', 'land'],
 };
-export const LATER_TITLES = { minutes: 'Wie lange willst du täglich lernen?', exams: 'Welche Prüfungen stehen an?', difficulties: 'Was fällt dir schwer?', name: 'Wie heißt du?', land: 'In welchem Bundesland gehst du zur Schule?' };
+export const LATER_TITLES = { minutes: 'Wie lange willst du täglich lernen?', exams: 'Was ist dein Abschluss-Ziel?', difficulties: 'Was fällt dir schwer?', name: 'Wie heißt du?', land: 'In welchem Bundesland gehst du zur Schule?' };
+const ALL_STEPS = [...new Set(Object.values(STAGE_STEPS).flat())];
 let STEPS = STAGE_STEPS.sek1;
 const stepTable = () => (editMode ? STAGE_STEPS : QUICK_STEPS);
 // Schritte, die zur Auswahl passen: G8/G9 nur am Gymnasium, Bildungsgang nur am Berufskolleg,
@@ -144,6 +145,41 @@ let editMode = false; // aus dem Profil: nur eine Frage ändern, dann zurück
 let editReturn = '/angaben';
 let laterKey = '';
 
+// Entwurf der Einrichtung zwischenspeichern (je Profil), damit Neuladen die Antworten nicht verliert
+const draftKey = () => 'lumen.einrichtung.' + store.pid;
+function keepDraft() {
+  if (!draft || editMode) return;
+  try { sessionStorage.setItem(draftKey(), JSON.stringify(draft)); } catch { /* dann eben ohne */ }
+}
+function dropDraft() { try { sessionStorage.removeItem(draftKey()); } catch { /* egal */ } }
+function readDraft() {
+  try {
+    const d = sanitizeProfile(JSON.parse(sessionStorage.getItem(draftKey())));
+    return d && SCHOOLS.includes(d.school) && LANDS.includes(d.land) ? { ...d, onboarded: false, placed: false } : null;
+  } catch { return null; }
+}
+
+// Gerade angelegtes Profil abbrechen: zurück zum vorherigen Profil, das leere neue verschwindet.
+// null, wenn es kein anderes Profil gibt (allererster Start).
+function cancelNewProfile() {
+  const others = store.meta.list.filter(x => x.id !== store.pid);
+  if (!others.length) return null;
+  const old = store.pid;
+  let busy = false; // ein Doppeltipp darf nicht noch einmal wechseln und löschen
+  return async () => {
+    if (busy) return; busy = true;
+    let last = null; try { last = sessionStorage.getItem('lumen.vorherigesProfil'); } catch { /* egal */ }
+    const to = (others.find(x => x.id === last) || others[0]).id;
+    const unused = old !== 'p0' && !Object.keys(store.state.tasks).length && !Object.keys(store.state.days).length;
+    dropDraft(); draft = null;
+    await store.switchTo(to);
+    // Erst das vorherige Profil laden, dann löschen: das aktive Profil lässt sich nicht löschen.
+    store.noPersist = true; await store.load(); store.noPersist = false;
+    if (unused) await store.deleteProfile(old);
+    location.hash = '#/heute'; location.reload();
+  };
+}
+
 // Später-Frage: eine Frage aus der Einrichtung einzeln stellen, danach zurück zur Startseite
 export function laterQuestion(today) {
   const p = store.state.profile;
@@ -166,20 +202,26 @@ export function editStep(step) {
 export function renderSetup(view, stepArg) {
   // Einrichtung ist fertig (Zurück-Geste vom Start aus): nicht wieder öffnen
   if (!editMode && (store.state.profile || {}).onboarded) { setTimeout(() => navigate('/heute', { replace: true }), 0); return; }
-  if (!draft) draft = JSON.parse(JSON.stringify(store.state.profile || defaultProfile()));
+  if (!draft) draft = JSON.parse(JSON.stringify((!editMode && readDraft()) || store.state.profile || defaultProfile()));
   STEPS = stepsFor(draft);
   const step = Math.max(0, STEPS.indexOf(stepArg || 'stage'));
-  const id = STEPS[step];
+  // Im Profil immer genau die gewünschte Frage zeigen, auch wenn sie bei der Einrichtung dieser Stufe nicht vorkommt
+  const id = editMode && ALL_STEPS.includes(stepArg) ? stepArg : STEPS[step];
+  keepDraft();
   view.className = 'view setup';
   const box = h('div', 'stack fade-in');
+  for (const ev of ['click', 'input']) box.addEventListener(ev, keepDraft); // läuft nach dem Knopf selbst
   const top = h('div', 'setup-top');
   const back = h('button', 'back', '‹ Zurück');
-  back.onclick = () => (editMode ? leaveEdit(false) : step === 0 ? finishSetup(true) : navigate('/einrichtung/' + STEPS[step - 1]));
+  // Auf der ersten Frage geht es nur zurück, wenn es noch ein anderes Profil gibt
+  const onBack = editMode ? () => leaveEdit(false) : step > 0 ? () => navigate('/einrichtung/' + STEPS[step - 1]) : cancelNewProfile();
+  back.onclick = onBack;
   const bar = h('div', 'bar'); const fill = h('i'); fill.style.width = ((step + 1) / STEPS.length * 100) + '%'; bar.append(fill);
-  top.append(back, bar);
+  if (onBack) top.append(back);
+  top.append(bar);
   box.append(top);
   if (laterKey && editMode) box.append(h('p', 'eyebrow', 'Kurze Frage'));
-  const following = () => { const all = stepTable()[draft.stage] || stepTable().sek1; const act = stepsFor(draft); return all.slice(all.indexOf(id) + 1).find(x => act.includes(x)); };
+  const following = () => { const all = stepTable()[draft.stage] || stepTable().sek1; const act = stepsFor(draft); return all.includes(id) ? all.slice(all.indexOf(id) + 1).find(x => act.includes(x)) : undefined; };
   const next = to => { if (editMode) return leaveEdit(true); const n = to || following(); if (n) navigate('/einrichtung/' + n); else finishSetup(false, true); };
   // im Profil: nach Schulform, G8/G9 oder Bildungsgang noch die abhängigen Fragen stellen
   const nextDep = () => { const f = following(); if (editMode && ['g8', 'track', 'grade'].includes(f)) navigate('/einrichtung/' + f, { replace: true }); else next(); };
@@ -195,19 +237,21 @@ export function renderSetup(view, stepArg) {
     }
     return wrap;
   };
+  const onEnter = (inp, fn) => inp.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); fn(); } });
   const toggle = (arr, v) => { const i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); };
 
   if (id === 'stage') {
     box.append(pageHead(editMode ? 'Wo stehst du?' : 'Willkommen. Wo stehst du?', { sub: 'Danach passen sich die nächsten Fragen an.' }));
     box.append(choice(STAGES, draft.stage, v => { applyStage(draft, v); setTimeout(() => next(editMode ? null : (QUICK_STEPS[v] || STEPS)[1]), 150); }));
     const skip = h('button', 'link', 'Einrichtung überspringen'); skip.onclick = () => finishSetup(true);
-    box.append(skip);
+    if (!editMode) box.append(skip);
   } else if (id === 'field') {
     box.append(pageHead('Was studierst du?', { sub: 'Wähle ein Fach oder schreib es selbst.' }));
     box.append(choice(STUDY_FIELDS.map(f => [f, f]), draft.studyField, v => { draft.studyField = v; setTimeout(() => next(), 150); }));
     const inp = h('input', 'answer-input'); inp.placeholder = 'Anderes Studienfach'; inp.maxLength = 60;
     if (draft.studyField && !STUDY_FIELDS.includes(draft.studyField)) inp.value = draft.studyField;
     inp.oninput = () => { draft.studyField = inp.value.trim(); };
+    onEnter(inp, () => next());
     box.append(inp, nextBtn());
   } else if (id === 'semester') {
     box.append(pageHead('In welchem Semester bist du?'));
@@ -218,6 +262,7 @@ export function renderSetup(view, stepArg) {
     box.append(pageHead('Wie heißt du?', { sub: 'Optional. Lumen nutzt den Namen nur für die Begrüßung.' }));
     const inp = h('input', 'answer-input'); inp.value = draft.name; inp.maxLength = 30; inp.placeholder = 'Vorname'; inp.autocomplete = 'given-name';
     inp.oninput = () => { draft.name = inp.value.trim(); };
+    onEnter(inp, () => next());
     box.append(inp, nextBtn());
   } else if (id === 'land') {
     box.append(pageHead('In welchem Bundesland gehst du zur Schule?'));
@@ -249,12 +294,20 @@ export function renderSetup(view, stepArg) {
   } else if (id === 'grade') {
     box.append(pageHead(draft.school === 'Berufskolleg' ? 'Welche Jahrgangsstufe?' : 'Welche Klasse oder Jahrgangsstufe?', { sub: draft.school !== 'Gymnasium' ? '' : draft.g8 ? 'G8: Klasse 10 ist die Einführungsphase der Oberstufe.' : 'G9: Die Oberstufe beginnt mit Klasse 11.' }));
     const grades = gradeOptions(draft);
-    const c = choice(grades.map(g => [g, String(g)]), draft.grade, v => { draft.grade = v; if (v <= 2) draft.readAloud = true; stageFromGrade(draft); setTimeout(() => next(), 150); });
+    const c = choice(grades.map(g => [g, String(g)]), draft.grade, v => {
+      // Neue Nutzer unter Klasse 9 haben noch kein Abschluss-Ziel. Kommen sie in Klasse 9, gilt wieder der übliche Vorschlag.
+      if (draft.grade < 9 && v >= 9 && !draft.examTypes.length) draft.examTypes = ['ZP10'];
+      draft.grade = v; if (v <= 2) draft.readAloud = true; stageFromGrade(draft); setTimeout(() => next(), 150);
+    });
     c.classList.add('grid5'); box.append(c);
   } else if (id === 'subjects') {
     box.append(pageHead('Welche Fächer willst du lernen?', { sub: 'Nur diese Fächer kommen in deine Tagesrunde.' }));
-    box.append(choice(FAECHER, draft.subjects, v => toggle(draft.subjects, v), true));
-    box.append(h('p', 'eyebrow', 'Training'), choice(TRAINING, draft.subjects, v => toggle(draft.subjects, v), true));
+    // Grundschule und Studium: nur Fächer zeigen, für die es dort Aufgaben gibt (oder die schon gewählt sind)
+    const offered = list => (!['grundschule', 'studium'].includes(draft.stage) ? list
+      : list.filter(([f]) => draft.subjects.includes(f) || content.topics.some(t => !t.special && !t.own && matchesSubject(t, f) && fitsLevel(t) && (content.taskList[t.id] || []).length)));
+    const training = offered(TRAINING);
+    box.append(choice(offered(FAECHER), draft.subjects, v => toggle(draft.subjects, v), true));
+    if (training.length) box.append(h('p', 'eyebrow', 'Training'), choice(training, draft.subjects, v => toggle(draft.subjects, v), true));
     const own = h('div', 'stack-s');
     own.append(h('p', 'eyebrow', 'Eigene Fächer'));
     const list = h('div', 'choices');
@@ -264,11 +317,12 @@ export function renderSetup(view, stepArg) {
     const inp = h('input', 'answer-input small-input'); inp.placeholder = 'z. B. Latein'; inp.maxLength = 30; inp.setAttribute('aria-label', 'Eigenes Fach');
     const add = h('button', 'btn small-btn', 'Hinzufügen');
     add.onclick = () => { const v = inp.value.trim(); if (v && !draft.custom.includes(v) && draft.custom.length < 20) { draft.custom.push(v); inp.value = ''; drawOwn(); } };
+    onEnter(inp, add.onclick);
     line.append(inp, add);
     own.append(list, line, h('p', 'muted small', 'Für eigene Fächer legst du später unter „Eigener Stoff“ Karten an, auch per Foto.'));
-    box.append(own, nextBtn('Weiter', () => { if (!draft.subjects.length && !draft.custom.length) { toast('Wähle mindestens ein Fach.'); return; } next(); }));
+    box.append(own, nextBtn('Weiter', () => { add.onclick(); /* getippter Text zählt mit */ if (!draft.subjects.length && !draft.custom.length) { toast('Wähle mindestens ein Fach.'); return; } next(); }));
   } else if (id === 'exams') {
-    box.append(pageHead('Welche Prüfungen stehen an?', { sub: 'Mehrere möglich. Daten trägst du später unter „Prüfungen“ ein.' }));
+    box.append(pageHead('Was ist dein Abschluss-Ziel?', { sub: 'Mehrere möglich. Danach richtet sich dein Prüfungstrainer. Termine trägst du unter „Prüfungen“ ein.' }));
     box.append(choice(EXAM_TYPES.map(e => [e, e]), draft.examTypes, v => toggle(draft.examTypes, v), true), nextBtn());
   } else if (id === 'difficulties') {
     box.append(pageHead('Was fällt dir schwer?', { sub: 'Kreuze an, was du üben willst. Diese Themen kommen öfter dran.' }));
@@ -306,7 +360,8 @@ export function renderSetup(view, stepArg) {
 
 function leaveEdit(save) {
   if (save) { saveDraft(); planChanged(); }
-  if (laterKey) { const p = profile(); p.later = (p.later || []).filter(k => k !== laterKey); p.laterDay = dayNum(); store.save(); }
+  if (laterKey && !save) postponeLater(dayNum()); // Zurück ohne Antwort: wie „Später“
+  else if (laterKey) { const p = profile(); p.later = (p.later || []).filter(k => k !== laterKey); p.laterDay = dayNum(); store.save(); }
   const to = editReturn;
   editMode = false; draft = null; laterKey = ''; editReturn = '/angaben';
   navigate(to, { replace: true });
@@ -332,14 +387,17 @@ function planChanged() { resetUnstartedRound(); refreshUnlocks(); store.save(); 
 function finishSetup(skipped, startNow = false) {
   if (draft) saveDraft();
   const p = profile();
-  if (!p.onboarded) { p.later = (LATER[p.stage] || LATER.sek1).slice(); p.laterDay = dayNum(); }
+  if (!p.onboarded) {
+    p.later = (LATER[p.stage] || LATER.sek1).slice(); p.laterDay = dayNum();
+    if (p.grade < 9) p.examTypes = p.examTypes.filter(x => x !== 'ZP10'); // die ZP10 ist dann noch weit weg
+  }
   p.onboarded = true;
   // Name, der beim Anlegen des Profils eingegeben wurde
   const named = (store.meta.list.find(x => x.id === store.pid) || {}).name;
   if (!p.name && named) { p.name = named.slice(0, 20); p.later = (p.later || []).filter(k => k !== 'name'); }
   planChanged();
-  draft = null;
-  if (skipped) toast('Du kannst alles jederzeit unter „Profil“ ändern.');
+  draft = null; dropDraft();
+  if (skipped) toast(`Lumen startet mit ${['studium', 'beruf'].includes(p.stage) || p.school === 'Berufskolleg' ? `„${stageName(p.stage)}“` : `Klasse ${p.grade}`}. Ändern kannst du das unter Profil → Meine Angaben.`);
   navigate(startNow ? '/heute/los' : '/heute', { replace: true });
 }
 
@@ -375,7 +433,13 @@ export function placementTest(onDone) {
           if (!rs.length) continue;
           const pts = rs.reduce((a, r) => a + (r.ok ? LEVEL_D[content.tasks[r.id].lv] : 700), 0) / rs.length;
           const R = Math.round(Math.max(800, Math.min(1250, pts - 50)));
-          for (const t of content.topics.filter(x => matchesSubject(x, s))) { const rec = topicRec(t.id); if (!rec.n) rec.R = R; }
+          for (const t of content.topics.filter(x => matchesSubject(x, s))) {
+            const rec = topicRec(t.id);
+            if (!rec.n) { rec.R = R; continue; }
+            // schon geübt: nur die Hälfte des Wegs zum Testergebnis. Wer alles richtig hat, rutscht nie ab.
+            const mid = Math.round((rec.R + R) / 2);
+            rec.R = rs.every(r => r.ok) ? Math.max(rec.R, mid) : mid;
+          }
         }
         p.placed = true;
         store.save();
@@ -432,10 +496,12 @@ export function renderProfile(view) {
     school && bk ? line('Bildungsgang', trackName(p.track), 'track') : null,
     p.stage === 'grundschule' || (school && (!bk || p.track === 'bg')) ? line(bk ? 'Jahrgangsstufe' : 'Klasse', String(p.grade), 'grade') : null,
   ]));
+  // Abschluss-Ziel und Schwierigkeiten gibt es nur bei Stufen, die danach fragen
+  const asks = step => (STAGE_STEPS[p.stage] || STAGE_STEPS.sek1).includes(step);
   box.append(group('Lernen', [
     line('Fächer', [...p.subjects.map(fachName), ...p.custom].join(', '), 'subjects'),
-    line('Prüfungen', p.examTypes.join(', '), 'exams'),
-    line('Schwierigkeiten', Object.entries(p.difficulties).flatMap(([f, ks]) => ks.map(k => ((DIFFICULTIES[f] || []).find(d => d[0] === k) || [k, k])[1])).join(', '), 'difficulties'),
+    asks('exams') ? line('Abschluss-Ziel', p.examTypes.join(', '), 'exams') : null,
+    asks('difficulties') ? line('Schwierigkeiten', Object.entries(p.difficulties).flatMap(([f, ks]) => ks.map(k => ((DIFFICULTIES[f] || []).find(d => d[0] === k) || [k, k])[1])).join(', '), 'difficulties') : null,
     line('Tägliche Lernzeit', p.minutes + ' Minuten', 'minutes'),
     line('Vorname', p.name, 'name'),
   ]));

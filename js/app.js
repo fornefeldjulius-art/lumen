@@ -1,10 +1,10 @@
 // Lumen: Start, Navigation und Bildschirme.
-import { store } from './store.js';
+import { store, dayKey } from './store.js';
 import { isUnlocked as lockOpen, showLock } from './lock.js';
 import { loadContent, content, syncOwn } from './content.js';
 import { migrateToFsrs, refreshUnlocks, kidMode } from './learn.js';
-import { startRouter, navigate } from './nav.js';
-import { openSheet, closeSheet, backBar } from './ui.js';
+import { startRouter, navigate, currentPath, overlayOpen, onOverlaysClosed } from './nav.js';
+import { openSheet, closeSheet, backBar, toast } from './ui.js';
 import { parseDuel, receiveDuel, renderDuel } from './duel.js';
 import { renderHome, renderResult } from './home.js';
 import { renderMap, destroyMap } from './mapview.js';
@@ -34,6 +34,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:' && (!['localho
 lockOpen().then(open => (open ? start() : showLock(start)));
 
 async function start() {
+  addEventListener('lumen-nicht-gespeichert', () => toast('Dein Fortschritt konnte gerade nicht gespeichert werden. Sichere ihn unter „Profil → Einstellungen“.'));
   await store.load();
   applyLook(); // Schriftgröße und Darstellung aus dem Profil
   if (['localhost', '127.0.0.1'].includes(location.hostname)) window.__lumen = { store, content }; // nur für Tests
@@ -50,14 +51,44 @@ async function start() {
   const duelHash = () => {
     if (!location.hash.startsWith('#duell=')) return false;
     const d = parseDuel(location.hash.slice(1));
-    history.replaceState(null, '', '#/heute');
-    if (d) receiveDuel(d, ui); else render('/heute');
+    history.replaceState(null, '', '#/heute'); // gezeichnet wird vom Router
+    if (d) receiveDuel(d, ui); else toast('Der Duell-Link ist unvollständig. Lass ihn dir nochmal schicken.');
     return true;
   };
   window.addEventListener('hashchange', duelHash);
+  watch();
   if (duelHash()) { startRouter(render); return; }
   if (needsSetup() && !(location.hash || '').startsWith('#/einrichtung')) history.replaceState(null, '', '#/einrichtung');
   startRouter(render);
+}
+
+// ---------- Aktuell bleiben ----------
+// Die App bleibt oft tagelang offen. Beim Zurückkehren: neuer Tag → Seite neu zeichnen, anderes Fenster hat gespeichert → neu laden.
+let drawnDay = '';
+// Nicht stören: offene Übung oder Blatt, Einrichtung, angefangene Eingaben
+const busy = () => overlayOpen() || !document.getElementById('session').hidden || (currentPath() || '').startsWith('/einrichtung')
+  || [...view.querySelectorAll('input, textarea')].some(i => !['checkbox', 'radio', 'file'].includes(i.type) && i.value !== i.defaultValue);
+function checkDay() {
+  if (document.hidden || drawnDay === dayKey() || busy()) return;
+  refreshUnlocks(); updateSnap();
+  render(currentPath() || '/heute');
+}
+async function checkFresh() {
+  checkDay();
+  if (document.hidden || busy() || !await store.outdated() || busy()) return;
+  await store.flushChanged(); // eigene Änderungen kommen dazu, nichts geht verloren
+  location.reload();
+}
+function watch() {
+  for (const [target, name] of [[document, 'visibilitychange'], [window, 'pageshow'], [window, 'focus']]) target.addEventListener(name, checkFresh);
+  onOverlaysClosed(checkFresh); // war beim Zurückkehren etwas offen, wird es jetzt nachgeholt
+  setInterval(checkDay, 60000);
+  addEventListener('lumen-abgeglichen', e => {
+    if (e.detail === 'ersetzt' && !overlayOpen()) location.reload(); // der echte Stand ist wieder da
+    else syncOwn(store.state.own);
+  });
+  // Dauerhaften Speicher anfragen, damit der Browser den Fortschritt nicht von selbst löscht
+  try { navigator.storage?.persist?.().then(ok => { store.persisted = ok; }).catch(() => {}); } catch { /* geht auch ohne */ }
 }
 
 const TABS = ['heute', 'karte', 'pruefen', 'album', 'profil', 'eltern'];
@@ -81,6 +112,9 @@ function render(path) {
   const [, tabRaw, argRaw, sub] = path.split('/');
   const name = ALIAS[tabRaw] || tabRaw;
   const tab = Object.hasOwn(PAGES, name) ? name : 'heute';
+  // Ohne Einrichtung gibt es nur Duell und Einrichtung (z. B. nach einem Duell-Link beim allerersten Start)
+  if (needsSetup() && tab !== 'einrichtung' && tab !== 'duell') { navigate('/einrichtung', { replace: true }); return; }
+  drawnDay = dayKey();
   let arg; try { arg = argRaw ? decodeURIComponent(argRaw) : undefined; } catch { arg = undefined; }
   document.body.classList.toggle('kid', kidMode());
   destroyMap();

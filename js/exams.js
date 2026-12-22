@@ -1,6 +1,6 @@
 // Meine Prüfungen: Liste, Seite einer Prüfung und Formular. Die nächste steht mit Countdown auf der Startseite.
 // In den letzten 14 Tagen vor einer Prüfung bekommt die Tagesrunde mehr Aufgaben aus ihren Themen (learn.js).
-import { store, dayNum, keyToNum } from './store.js';
+import { store, dayNum, dayKey, keyToNum } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, row, group, fold, empty, toast } from './ui.js';
 import { navigate } from './nav.js';
@@ -45,7 +45,7 @@ export function examList(main = null) {
   const sorted = [...exams()].sort((a, b) => (a.date || '9').localeCompare(b.date || '9'));
   const line = e => row({
     title: e.name, value: dayText(e), onClick: () => navigate('/pruefung/' + e.id),
-    sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit ${Math.round(readiness(e) * 100)} %` : '', e !== main && workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : ''].filter(Boolean).join(' · '),
+    sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit: ${Math.round(readiness(e) * 100)} %` : '', e !== main && workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : ''].filter(Boolean).join(' · '),
   });
   const past = sorted.filter(e => daysLeft(e) != null && daysLeft(e) < 0);
   const open = sorted.filter(e => !past.includes(e));
@@ -126,19 +126,25 @@ function examForm(e, isNew, main = true) {
   for (const [k, l] of KINDS) { const b = h('button', 'choice' + (k === kind ? ' sel' : ''), l); b.onclick = () => { kind = k; kindBox.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); }; kindBox.append(b); }
   out.push(field('Art', kindBox, 'div'));
   const name = h('input', 'answer-input small-input'); name.placeholder = 'z. B. Mathearbeit Nr. 3'; name.maxLength = 80; name.value = e.name;
+  name.addEventListener('keydown', ev => { if (ev.key === 'Enter' && !ev.isComposing) { ev.preventDefault(); name.blur(); } });
   const subj = h('select', 'date-input');
-  subj.append(new Option('Alle Fächer', ''));
+  // „Mehrere Fächer“ wird ohne Fach gespeichert, dann müssen Themen gewählt sein
+  const MIX = '*', bare = !e.subject && !e.topics.length;
+  subj.append(new Option('Fach wählen …', ''), new Option('Mehrere Fächer', MIX));
   const p = profile();
   for (const [fid, fname] of FAECHER) subj.append(new Option(fname + (p.subjects.includes(fid) ? '' : ' (nicht gewählt)'), fid));
   for (const s of store.state.own.subjects) subj.append(new Option(s.name, s.name));
-  subj.value = e.subject;
+  if (e.subject && ![...subj.options].some(o => o.value === e.subject)) subj.append(new Option(subjectLabel(e.subject), e.subject)); // z. B. gelöschtes eigenes Fach
+  subj.value = e.subject || (e.topics.length ? MIX : '');
+  const subjectId = () => (subj.value === MIX ? '' : subj.value);
+  let shown = subjectId();
   const date = h('input', 'date-input'); date.type = 'date'; date.value = e.date;
   out.push(field('Name', name), field('Fach', subj), field('Datum', date));
 
   const topicsBox = h('div');
   const chosen = [...e.topics];
-  const drawTopics = () => topicsBox.replaceChildren(topicPicker(subj.value, chosen));
-  subj.onchange = () => { chosen.length = 0; drawTopics(); };
+  const drawTopics = () => topicsBox.replaceChildren(topicPicker(subjectId(), chosen));
+  subj.onchange = () => { if (subjectId() === shown) return; shown = subjectId(); chosen.length = 0; drawTopics(); };
   drawTopics();
   out.push(topicsBox);
   // Arbeits-Modus: wie oft am Tag ein kurzer Sprint (5 Minuten) bis zum Termin
@@ -156,7 +162,11 @@ function examForm(e, isNew, main = true) {
   const save = h('button', 'btn wide' + (main ? ' primary' : ''), 'Speichern');
   save.onclick = () => {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date.value)) { toast('Bitte ein Datum wählen.'); return; }
-    Object.assign(e, { name: name.value.trim().slice(0, 80) || 'Prüfung', subject: subj.value, date: date.value, topics: chosen.filter(t => content.byTopic[t]), kind, sprints });
+    if (date.value < dayKey() && date.value !== e.date) { toast('Das Datum liegt in der Vergangenheit.'); return; }
+    const topics = chosen.filter(t => content.byTopic[t]);
+    // Alte Einträge ohne Fach und Themen darf man weiter ändern, dort steht schon ein Hinweis
+    if (!subjectId() && !topics.length && (isNew || !bare)) { toast('Wähle ein Fach oder Themen, sonst kann Lumen nicht dafür üben.'); return; }
+    Object.assign(e, { name: name.value.trim().slice(0, 80) || 'Prüfung', subject: subjectId(), date: date.value, topics, kind, sprints });
     e.log = e.log || {}; e.final = e.final || ''; e.finalScore = e.finalScore ?? null;
     if (isNew) exams().push(e);
     changed();

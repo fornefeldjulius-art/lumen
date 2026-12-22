@@ -55,6 +55,12 @@ Einrückung erscheint, nur als Text. Nicht bei `fehler_antippen`, `lesetext` und
 | `lesetext` | `text` = ID aus `texte`, `optionen`, `loesung` | wie mc, mit Text darüber |
 | `schreiben_selbstcheck` | `loesung` = Musterlösung, `checkliste` (≥ 3), `umfang` | Selbstbewertung, ab 60 % richtig |
 
+`text` (optional bei jedem Typ, Pflicht bei `lesetext`): ID aus `texte`. Der Text steht dann aufgeklappt über der Aufgabe.
+Immer setzen, wenn die Frage sich auf einen Text des Pakets bezieht („Die Jacke“, „laut Text“, „M1“, „Z. 7“, „the article“),
+sonst sieht man nur die Frage. `check-content.js` gibt dafür einen Hinweis aus. Nicht zusammen mit `hoertext`. Aufgaben mit
+`text` kommen in der Tagesrunde nur als Block in der Tiefen-Aufgabe, sonst beim Üben des Themas.
+Im Generator: `k.zu(JACKE).schreiben(...)` (tools/packkit.py).
+
 Jede Aufgabe außer `lesetext` und `schreiben_selbstcheck` kann mit `"hoertext": "<id>"` an einen Hörtext gebunden werden.
 Hörtexte stehen im Paket unter `hoertexte` und werden von der Sprachausgabe des Geräts vorgelesen (lokal, kostenlos):
 

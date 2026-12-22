@@ -1,9 +1,9 @@
 // Album „Eingebrannt“: jede geübte Aufgabe steigt in Stufen auf (siehe learn.js, levelAfter):
 // Gelernt (einmal richtig) → Gefestigt (richtig nach ≥ 30 Tagen) → Sicher (≥ 90 Tage)
 // → Eingebrannt (≥ 180 Tage und als freie Antwort eingetippt).
-import { store } from './store.js';
+import { store, dayKey } from './store.js';
 import { content } from './content.js';
-import { fmtNumber } from './tasks.js';
+import { numberSolution } from './tasks.js';
 import { h, pageHead, fold, empty } from './ui.js';
 import { navigate } from './nav.js';
 import { LEVELS, freeVersion, onMap } from './learn.js';
@@ -46,7 +46,7 @@ export function solutionText(t) {
   switch (t.type) {
     case 'mc': return t.options[t.answer];
     case 'gap': return t.options ? t.options[t.answer] : t.accept[0];
-    case 'number': return fmtNumber(t.answer) + (t.unit ? ' ' + t.unit : '');
+    case 'number': return numberSolution(t);
     case 'match': return t.pairs.map(p => p[0] + ' → ' + p[1]).join('\n');
     case 'order': return t.items.map((x, i) => `${i + 1}. ${x}`).join('\n');
     case 'tf': return (t.answer ? 'Richtig' : 'Falsch') + ', weil: ' + t.reasons[t.reason];
@@ -58,6 +58,12 @@ export function solutionText(t) {
   }
 }
 
+// Leere Seite mit Weg in die Tagesrunde (startet sie direkt). Ist das Tagesziel schon geschafft, geht es zum Start.
+export function emptyRound(text) {
+  const done = !!(store.state.days[dayKey()] || {}).done;
+  return empty(text, done ? 'Zum Start' : 'Tagesrunde starten', () => navigate(done ? '/heute' : '/heute/los'), true);
+}
+
 const PAGE = 20;
 export function renderAlbum(view, { openSheet }) {
   const cards = albumCards();
@@ -65,7 +71,7 @@ export function renderAlbum(view, { openSheet }) {
   for (const c of cards) counts[c.g]++;
   const box = h('div', 'stack fade-in');
   box.append(pageHead('Album'));
-  if (!cards.length) { box.append(empty('Noch nichts gelernt. Nach deiner ersten Tagesrunde stehen hier die ersten Aufgaben.', 'Tagesrunde starten', () => navigate('/heute'), true)); view.append(box); return; }
+  if (!cards.length) { box.append(emptyRound('Noch nichts gelernt. Nach deiner ersten Tagesrunde stehen hier die ersten Aufgaben.')); view.append(box); return; }
   const tiers = h('div', 'tiers');
   for (let g = 1; g <= 4; g++) { const d = h('div', 'tier t' + g); d.append(h('b', null, String(counts[g])), h('span', null, TIERS[g])); tiers.append(d); }
   box.append(tiers);

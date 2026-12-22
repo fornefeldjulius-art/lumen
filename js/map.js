@@ -13,6 +13,8 @@ const SLOP = 10;          // so weit darf der Finger dabei wackeln
 const FAR_FROM = 45;      // ab so vielen Themen zeigt die Karte von weitem nur die Fächer
 const LINE_W = 108;       // breiteste Zeile eines Themen-Namens
 const MARK = '#A9C9FF';
+const PAD = { x: 46, top: 24, bottom: 40 }; // Platz um einen Punkt am Rand, damit auch sein Name zu lesen ist
+export const LIT_AT = 0.4; // ab hier „leuchtet“ ein Thema (gleiche Schwelle wie UNLOCK_AT in learn.js)
 
 // Fächer, die auf der Karte stehen
 export function mapSubjects() {
@@ -109,6 +111,8 @@ export class BrainMap {
       if (n.kind === 'topic' && !(from && from[n.id])) n.born = !old || (from && !from[n.id]);
     }
     this.nodes = nodes; this.links = links; this.byId = byId;
+    const dots = nodes.filter(n => n.kind !== 'hub'), xs = dots.map(n => n.x), ys = dots.map(n => n.y);
+    this.edge = { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys), y1: Math.max(...ys) }; // äußerste Punkte
     this.t0 = nodes.some(n => n.fx != null || n.born) ? now : 0;
     if (this.t0) this.loop();
   }
@@ -333,6 +337,7 @@ export class BrainMap {
       stopLong();
       const tap = this.tap;
       this.tap = null;
+      if (!tap && !this.pointers.size) this.bringBack();
       if (e.type === 'pointerup' && tap && this.pointers.size === 0 && performance.now() - tap.t < 450 && tap.node && this.opts.onTap) this.opts.onTap(tap.node);
     };
     c.addEventListener('pointerup', end);
@@ -345,6 +350,7 @@ export class BrainMap {
       this.run = null;
       this.zoomAt(...local(e), Math.exp(-e.deltaY * 0.0015));
       this.keepInside();
+      const s = this.backShift(); this.view.x += s.x; this.view.y += s.y;
       this.schedule();
     }, { passive: false });
   }
@@ -356,11 +362,34 @@ export class BrainMap {
     this.view.y = sy - (sy - this.view.y) * real;
     this.view.k = k;
   }
-  // Die Karte lässt sich nicht ganz aus dem Bild schieben
+  // Die Karte lässt sich nicht aus dem Bild schieben: Von weitem bleiben 70 % der freien Fläche mit Karte gefüllt,
+  // nah dran die Hälfte. So kommt man noch an jeden Punkt am Rand. Eine kleinere Karte bleibt ganz im Bild.
   keepInside() {
-    const v = this.view, mx = this.worldW * v.k / 2 - 40, my = this.worldH * v.k / 2 - 60;
-    v.x = Math.max(-mx, Math.min(this.w + mx, v.x));
-    v.y = Math.max(this.area.top - my, Math.min(this.area.bottom + my, v.y));
+    const v = this.view, e = this.edge, { top, bottom } = this.area;
+    const part = 0.5 + 0.2 * clamp((1.75 - v.k / this.kFit) / 0.75, 0, 1);
+    const hold = (pos, a, b, from, to) => { // a, b = Rand der Karte ohne Verschiebung, from, to = freie Fläche
+      const m = Math.min(b - a, (to - from) * part);
+      return clamp(pos, from + m - b, to - m - a);
+    };
+    v.x = hold(v.x, e.x0 * v.k - PAD.x, e.x1 * v.k + PAD.x, 0, this.w);
+    v.y = hold(v.y, e.y0 * v.k - PAD.top, e.y1 * v.k + PAD.bottom, top, bottom);
+  }
+  // Weg, bis der nächste Punkt gut zu sehen ist (0, wenn schon einer im Bild ist)
+  backShift() {
+    const tv = this.topicVis(), v = this.view, { top, bottom } = this.area;
+    let best = { x: 0, y: 0 }, bd = Infinity;
+    for (const n of this.nodes) {
+      if (n.kind === 'hub' || (n.kind === 'topic' && tv < 0.5)) continue;
+      const sx = n.x * v.k + v.x, sy = n.y * v.k + v.y;
+      const x = clamp(sx, PAD.x, this.w - PAD.x) - sx, y = clamp(sy, top + PAD.top, bottom - PAD.bottom) - sy, d = Math.hypot(x, y);
+      if (d < bd) { bd = d; best = { x, y }; }
+    }
+    return best;
+  }
+  // Nach dem Loslassen in einer leeren Ecke: zum nächsten Punkt gleiten
+  bringBack() {
+    const s = this.backShift();
+    if (Math.hypot(s.x, s.y) > 1) this.moveTo({ k: this.view.k, x: this.view.x + s.x, y: this.view.y + s.y });
   }
 
   schedule() {
@@ -385,7 +414,7 @@ export class BrainMap {
 
   litCount() {
     const t = this.nodes.filter(n => n.kind === 'topic');
-    return { lit: t.filter(n => n.b >= 0.04 && !n.faded).length, total: t.length, due: t.some(n => n.due > 0), faded: t.some(n => n.faded),
+    return { lit: t.filter(n => n.b >= LIT_AT && !n.faded).length, glow: t.some(n => n.b >= 0.04 && !n.faded), total: t.length, due: t.some(n => n.due > 0), faded: t.some(n => n.faded),
       review: t.some(n => n.extra === 'review'), auto: t.some(n => n.extra === 'auto') };
   }
 }

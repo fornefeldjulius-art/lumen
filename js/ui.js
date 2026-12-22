@@ -3,6 +3,21 @@ import { overlay, goBack } from './nav.js';
 
 export const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
+// ---------- Hintergrund sperren ----------
+// Liegt ein Blatt oder eine Übung oben, ist alles dahinter auch per Tab-Taste nicht erreichbar (inert).
+export function syncInert() {
+  const app = document.getElementById('app'), session = document.getElementById('session'), sheet = document.getElementById('sheet-wrap');
+  if (!app || !session || !sheet) return;
+  app.inert = !session.hidden || !sheet.hidden;
+  session.inert = !sheet.hidden;
+}
+// Fokus in ein Overlay setzen. Ergebnis: Funktion, die ihn danach zurückgibt (nie in ein Textfeld, sonst ginge die Tastatur auf)
+export function moveFocus(el) {
+  const from = document.activeElement;
+  el.tabIndex = -1; el.focus({ preventScroll: true });
+  return () => { if (from && from !== document.body && from.isConnected && !from.matches('input, textarea, select')) from.focus({ preventScroll: true }); };
+}
+
 // ---------- Blatt ----------
 let sheetOv = null;
 export function openSheet(el) {
@@ -13,13 +28,18 @@ export function openSheet(el) {
   close.setAttribute('aria-label', 'Schließen');
   close.onclick = () => closeSheet();
   sheet.append(close, el);
+  const title = el.querySelector('h1, h2, h3');
+  sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); sheet.setAttribute('aria-label', title ? title.textContent : 'Hinweis');
   wrap.hidden = false;
   wrap.querySelector('.sheet-bg').onclick = () => closeSheet();
-  if (!sheetOv || !sheetOv.open) sheetOv = overlay(() => { wrap.hidden = true; sheet.replaceChildren(); });
+  if (sheetOv && sheetOv.open) { sheet.focus({ preventScroll: true }); return; } // nur der Inhalt wechselt
+  const back = moveFocus(sheet);
+  syncInert();
+  sheetOv = overlay(() => { wrap.hidden = true; sheet.replaceChildren(); syncInert(); back(); });
 }
 export function closeSheet(after) {
   if (sheetOv && sheetOv.open) sheetOv.close(after);
-  else { document.getElementById('sheet-wrap').hidden = true; after && after(); }
+  else { document.getElementById('sheet-wrap').hidden = true; syncInert(); after && after(); }
 }
 export function sheetOpen() { return !!(sheetOv && sheetOv.open); }
 

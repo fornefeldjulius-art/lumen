@@ -1,10 +1,10 @@
 // Themen aus früheren Klassen zum Wiederholen auf die Karte holen (#/wiederholen).
 import { store } from './store.js';
 import { content } from './content.js';
-import { topicLabel, inPlan, reviewCandidates, toggleReview, extraKind, topicStats, topicFach } from './learn.js';
+import { topicLabel, inPlan, planGrade, reviewCandidates, toggleReview, extraKind, topicStats, topicFach } from './learn.js';
 import { fachName } from './profile.js';
 import { navigate, goBack } from './nav.js';
-import { h, pageHead, empty } from './ui.js';
+import { h, pageHead, empty, fold as foldBox } from './ui.js';
 
 // Umlaute, Akzente und Groß-/Kleinschreibung zählen beim Suchen nicht (ae = ä)
 const fold = s => String(s).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -80,10 +80,16 @@ export function renderRepeat(view, arg) {
     if (top.length) list.append(part('Schon auf deiner Karte', top.map(id => item(content.byTopic[id], true))));
     if (!fach) return;
     let rest = 0;
+    const primary = []; // ab Klasse 5: Grundschul-Themen zugeklappt, damit die Liste kurz bleibt (die Suche findet sie weiter)
     for (const g of groups[fach]) {
       const ts = g.topics.filter(t => !top.includes(t.id));
       rest += ts.length;
-      if (ts.length) list.append(part('Klasse ' + g.grade, ts.map(t => item(t, false))));
+      if (ts.length && g.grade <= 4 && planGrade() >= 5) primary.push({ grade: g.grade, topics: ts });
+      else if (ts.length) list.append(part('Klasse ' + g.grade, ts.map(t => item(t, false))));
+    }
+    if (primary.length) {
+      const n = primary.reduce((a, g) => a + g.topics.length, 0);
+      list.append(foldBox('Grundschule (Klasse 1 bis 4)', primary.flatMap(g => { const c = h('div', 'rows'); c.append(...g.topics.map(t => item(t, false))); return [h('p', 'eyebrow', 'Klasse ' + g.grade), c]; }), n === 1 ? 'Ein Thema' : `${n} Themen`));
     }
     if (!rest) list.append(h('p', 'muted small', `Alle früheren Themen aus ${fachName(fach)} sind schon auf deiner Karte.`));
   };
@@ -95,6 +101,6 @@ export function renderRepeat(view, arg) {
     chips.append(b);
   }
   let tm = null;
-  inp.oninput = () => { clearTimeout(tm); tm = setTimeout(draw, 120); };
+  inp.oninput = () => { clearTimeout(tm); tm = setTimeout(() => { if (inp.isConnected) draw(); }, 120); };
   draw(); count();
 }

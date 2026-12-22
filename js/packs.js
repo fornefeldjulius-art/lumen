@@ -105,6 +105,12 @@ export function convertTask(a, texts = {}, audios = {}) {
     need(a.typ !== 'schreiben_selbstcheck' && a.typ !== 'lesetext', 'hoertext passt nicht zu diesem Typ');
     t.listen = a.hoertext;
   }
+  // Lesetext über der Aufgabe: bei jedem Typ möglich, beim Typ lesetext Pflicht
+  if (a.text !== undefined || a.typ === 'lesetext') {
+    need(isStr(a.text) && Object.hasOwn(texts, a.text), `Text „${a.text}“ fehlt im Paket (Feld texte)`);
+    need(a.hoertext === undefined, 'text und hoertext gehen nicht zusammen');
+    t.text = a.text;
+  }
   const opts = () => {
     need(Array.isArray(a.optionen) && a.optionen.length >= 2 && a.optionen.every(isStr), 'optionen: mindestens zwei Texte');
     need(new Set(a.optionen.map(o => String(o).replace(/\s+/g, ' ').trim())).size === a.optionen.length, 'optionen doppelt (auch Unterschiede nur in Leerzeichen zählen als doppelt)');
@@ -115,7 +121,6 @@ export function convertTask(a, texts = {}, audios = {}) {
     case 'lesetext': {
       t.type = 'mc'; t.options = opts(); t.answer = t.options.indexOf(a.loesung);
       need(t.answer >= 0, 'loesung steht nicht in optionen');
-      if (a.typ === 'lesetext') { need(isStr(a.text) && texts[a.text], `Text „${a.text}“ fehlt im Paket (Feld texte)`); t.text = a.text; }
       break;
     }
     case 'luecke': {

@@ -21,7 +21,7 @@ export function practiceTopic(topicId, n) {
   const list = refreshSet(topicId, n);
   if (!list.length) { toast('Für dieses Thema gibt es noch keine Aufgaben.'); return; }
   const back = currentPath() || '/pruefen';
-  closeSheet(() => runSession({ items: list, onEnd: () => navigate(back, { replace: true }) }));
+  closeSheet(() => runSession({ items: list, pause: { label: content.byTopic[topicId].name }, onEnd: () => navigate(back, { replace: true }) }));
 }
 
 // ---------- Seite „Prüfungen“ ----------

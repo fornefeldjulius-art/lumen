@@ -3,7 +3,7 @@ import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { kidMode, topicStats, visibleTopic, isUnlocked, resetUnstartedRound, refreshUnlocks } from './learn.js';
+import { kidMode, topicStats, onMap, isUnlocked, resetUnstartedRound, refreshUnlocks } from './learn.js';
 
 // ---------- Vorlesen (Sprachausgabe des Geräts, Deutsch) ----------
 export function canSpeakDe() { return 'speechSynthesis' in window; }
@@ -17,6 +17,7 @@ export function speakDe(text) {
   u.rate = 0.9;
   speechSynthesis.speak(u);
 }
+export function stopSpeaking() { if (canSpeakDe()) speechSynthesis.cancel(); }
 
 // Vorlese-Knopf über einer Aufgabe: liest Frage und Antwortmöglichkeiten
 export function readAloudButton(area) {
@@ -63,7 +64,8 @@ export function renderParents(view) {
   prog.append(h('h2', null, 'Fortschritt'),
     h('p', null, `Diese Woche: ${done} von 7 Tagen geübt` + (total ? `, ${Math.round(correct / total * 100)} % richtig.` : '.')));
   const list = h('div', 'list');
-  const topics = content.topics.filter(t => visibleTopic(t) && isUnlocked(t.id)).map(t => [t, topicStats(t.id)]).sort((x, y) => y[1].brightness - x[1].brightness);
+  // nur Themen auf der Karte des Kindes, geübte zuerst
+  const topics = content.topics.filter(t => onMap(t) && isUnlocked(t.id)).map(t => [t, topicStats(t.id)]).sort((x, y) => (x[1].fresh - y[1].fresh) || (y[1].brightness - x[1].brightness));
   for (const [t, st] of topics.slice(0, 12)) {
     const it = h('div', 'list-item');
     it.append(h('span', null, t.name), h('span', 'pct', Math.round(st.brightness * 100) + ' %'));

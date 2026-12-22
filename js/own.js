@@ -96,7 +96,15 @@ export function renderOwnTopic(view, id, mode) {
     const b = h('input', 'cell-in'); b.value = card.b; b.placeholder = cols[1]; b.maxLength = 300;
     const ex = h('input', 'cell-in ex'); ex.value = card.ex; ex.placeholder = t.kind === 'vocab' ? 'Beispielsatz (optional)' : t.kind === 'term' ? 'Beispiel (optional)' : 'Erklärung (optional)'; ex.maxLength = 300;
     const del = h('button', 'icon-btn', '×'); del.setAttribute('aria-label', 'Karte löschen');
-    const save = () => { card.a = a.value.trim().slice(0, 300); card.b = b.value.trim().slice(0, 300); card.ex = ex.value.trim().slice(0, 300); changed(); };
+    const save = () => {
+      // Eine Karte mit leerer Seite würde beim nächsten Start ganz verschwinden: alten Text zurückholen
+      if (!a.value.trim() || !b.value.trim()) {
+        if (!a.value.trim()) a.value = card.a;
+        if (!b.value.trim()) b.value = card.b;
+        toast('Beide Seiten müssen ausgefüllt sein. Zum Löschen tippe auf ×.');
+      }
+      card.a = a.value.trim().slice(0, 300); card.b = b.value.trim().slice(0, 300); card.ex = ex.value.trim().slice(0, 300); changed();
+    };
     a.onchange = save; b.onchange = save; ex.onchange = save;
     del.onclick = () => { t.cards = t.cards.filter(x => x !== card); changed(); r.remove(); sync(); };
     r.append(a, b, del, ex);
@@ -255,7 +263,7 @@ export async function recognize(fileOrCanvas, langs, onProgress) {
 }
 
 function renderScan(view, box, t) {
-  box.append(pageHead('Vokabeln abfotografieren', { back: ['/stoff/' + t.id, t.name], sub: 'Die Texterkennung läuft auf deinem Handy. Das Foto wird nicht gespeichert, nur der erkannte Text.' }));
+  box.append(pageHead('Vokabeln abfotografieren', { back: ['/stoff/' + t.id, t.name], sub: 'Die Texterkennung läuft auf deinem Gerät. Das Foto wird nicht gespeichert, nur der erkannte Text.' }));
   const langRow = h('div', 'row');
   const la = h('select', 'date-input'); const lb = h('select', 'date-input');
   for (const s of [la, lb]) { s.classList.add('grow'); for (const l of Object.keys(LANGS)) s.append(new Option(l, l)); }
@@ -263,7 +271,7 @@ function renderScan(view, box, t) {
   langRow.append(la, h('span', 'muted', '→'), lb);
   const lf = h('div', 'field'); lf.append(h('span', 'group-title', 'Sprachen auf der Seite'), langRow);
   box.append(lf);
-  const file = h('input'); file.type = 'file'; file.accept = 'image/*'; file.setAttribute('capture', 'environment'); file.hidden = true;
+  const file = h('input'); file.type = 'file'; file.accept = 'image/*'; file.hidden = true; // ohne „capture“: sonst öffnet das iPhone nur die Kamera
   const take = h('button', 'btn primary wide', 'Foto aufnehmen oder auswählen');
   take.onclick = () => file.click();
   const status = h('div', 'stack-s');
@@ -343,12 +351,22 @@ export function parseOwnFile(text) {
   return sanitizeOwn(data.own);
 }
 
+// Zwei Themen sind gleich, wenn Name, Fach und alle Karten übereinstimmen (Reihenfolge egal)
+const topicKey = (t, subjects) => JSON.stringify([t.name, (subjects.find(s => s.id === t.subject) || {}).name || '', t.cards.map(c => JSON.stringify([c.a, c.b, c.ex])).sort()]);
+
 function importOwn(text) {
   let inc;
   try { inc = parseOwnFile(text); } catch (e) { alert(e.message); return; }
-  const cards = inc.topics.reduce((a, t) => a + t.cards.length, 0);
   if (!inc.topics.length) { alert('In der Datei sind keine Themen.'); return; }
-  if (!confirm(`${topicsN(inc.topics.length)} mit ${cardsN(cards)} übernehmen?`)) return;
+  // Themen, die es genau so schon gibt, nicht doppelt anlegen
+  const have = new Set(own().topics.map(t => topicKey(t, own().subjects)));
+  const all = inc.topics.length;
+  inc.topics = inc.topics.filter(t => { const k = topicKey(t, inc.subjects); if (have.has(k)) return false; have.add(k); return true; });
+  const skipped = all - inc.topics.length;
+  if (!inc.topics.length) { toast('Diesen Stoff hast du schon. Es wurde nichts doppelt angelegt.'); return; }
+  const cards = inc.topics.reduce((a, t) => a + t.cards.length, 0);
+  const dup = !skipped ? '' : skipped === 1 ? ' 1 Thema hast du schon, es wird übersprungen.' : ` ${skipped} Themen hast du schon, sie werden übersprungen.`;
+  if (!confirm(`${topicsN(inc.topics.length)} mit ${cardsN(cards)} übernehmen?${dup}`)) return;
   // neue IDs vergeben, damit nichts Vorhandenes überschrieben wird
   const map = {};
   for (const s of inc.subjects) {
@@ -359,6 +377,6 @@ function importOwn(text) {
     own().topics.push({ ...t, id: uid('ot-'), subject: map[t.subject] || '', cards: t.cards.map(c => ({ ...c, id: uid('c') })) });
   }
   changed();
-  toast(`${topicsN(inc.topics.length)} übernommen.`);
+  toast(`${topicsN(inc.topics.length)} übernommen.${skipped ? ` ${skipped} schon vorhanden.` : ''}`);
   navigate('/stoff', { replace: true });
 }

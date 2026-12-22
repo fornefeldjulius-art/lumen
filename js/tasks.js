@@ -6,13 +6,34 @@ const norm = (s, cs) => { let t = String(s).trim().replace(/\s+/g, ' ').replace(
 
 export function parseNumber(s) {
   let t = String(s).trim().replace(/\s/g, '').replace(/[^\d.,\/-]+$/, '').replace(/^\+/, '').replace(/^[−–]/, '-');
-  if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(t)) t = t.replace(/\./g, '');
+  if (/^-?[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(t)) t = t.replace(/\./g, '');
   t = t.replace(',', '.');
   if (/^-?\d+\/\d+$/.test(t)) { const [a, b] = t.split('/').map(Number); return b ? a / b : NaN; }
   return t === '' ? NaN : Number(t);
 }
+// Drei Nachkommastellen, bei kleinen Zahlen so viele, dass drei gültige Stellen stehen bleiben (0,00227 statt 0,002)
 export function fmtNumber(x) {
-  return Number.isInteger(x) ? String(x) : String(Math.round(x * 1000) / 1000).replace('.', ',');
+  if (Number.isInteger(x) || !Number.isFinite(x)) return String(x);
+  const d = Math.min(12, Math.max(3, 2 - Math.floor(Math.log10(Math.abs(x)))));
+  return x.toFixed(d).replace(/\.?0+$/, '').replace('.', ',');
+}
+// Hat die Zahl höchstens drei Nachkommastellen? (Rechenfehler wie 0,04000000000000001 zählen nicht)
+const isShort = x => /^-?\d+(\.\d{1,3})?$/.test(String(Number(x.toPrecision(12))));
+// Lösung einer Zahlenaufgabe als Text, z. B. „0,167 (gerundet)“
+export function numberSolution(task) {
+  const t = fmtNumber(task.answer), exact = Math.abs(parseNumber(t) - task.answer) <= Math.abs(task.answer) * 1e-9;
+  return t + (task.unit ? ' ' + task.unit : '') + (exact ? '' : ' (gerundet)');
+}
+// Stimmt die Eingabe? Bei langen Dezimalzahlen (1/6 = 0,1666…) zählt auch die richtig gerundete Zahl:
+// mindestens zwei Nachkommastellen, bei kleinen Zahlen mindestens zwei gültige Stellen (1/36 → 0,028).
+export function numberOk(text, task) {
+  const v = parseNumber(text), x = task.answer;
+  if (Number.isNaN(v)) return false;
+  if (Math.abs(v - x) <= (task.tol ?? 1e-9)) return true;
+  const m = String(text).replace(/\D+$/, '').match(/[.,](\d+)$/);
+  if (isShort(x) || !m || String(text).includes('/')) return false;
+  const n = m[1].length;
+  return n >= Math.max(2, 1 - Math.floor(Math.log10(Math.abs(x)))) && Math.abs(v - Number(x.toFixed(n))) < 1e-9;
 }
 
 function question(el, task, text) {
@@ -98,19 +119,48 @@ function textInput(el, ph, mode = 'text') {
 }
 
 // ---------- Zahl eingeben ----------
-function number(task, el, api) {
-  question(el, task);
+// Die Zahlentastatur am iPhone hat weder Minus noch Schrägstrich. Darum stehen neben jedem Zahlenfeld eigene
+// Tasten (bei allen Zahlenaufgaben, sonst würden sie das Vorzeichen verraten). Im Kindermodus braucht man sie nicht.
+function numberInput(el, ph, mode, api, { unit = '', slash = true } = {}) {
   const row = h('div', 'unit-row');
   el.append(row);
-  const inp = textInput(row, 'Zahl', 'decimal');
-  if (task.unit) row.append(h('span', null, task.unit));
+  const inp = textInput(row, ph, mode);
+  if (unit) row.append(h('span', null, unit));
+  if (api.kid) return inp;
+  const keys = h('div', 'num-keys');
+  const key = (text, label, change) => {
+    const b = h('button', 'icon-btn', text);
+    b.setAttribute('aria-label', label);
+    // Das Feld behält den Fokus, damit die Tastatur offen bleibt
+    b.onpointerdown = b.onmousedown = e => e.preventDefault();
+    b.onclick = () => {
+      if (inp.disabled) return;
+      const pos = change(inp.selectionStart ?? inp.value.length, inp.selectionEnd ?? inp.value.length);
+      inp.focus({ preventScroll: true });
+      inp.setSelectionRange(pos, pos);
+      inp.dispatchEvent(new Event('input', { bubbles: true }));
+    };
+    keys.append(b);
+  };
+  key('±', 'Vorzeichen wechseln', from => {
+    const minus = /^\s*[-−–]/;
+    if (minus.test(inp.value)) { const old = inp.value.length; inp.value = inp.value.replace(minus, ''); return Math.max(0, from - (old - inp.value.length)); }
+    inp.value = '−' + inp.value; return from + 1;
+  });
+  if (slash) key('/', 'Bruchstrich einfügen', (from, to) => { inp.value = inp.value.slice(0, from) + '/' + inp.value.slice(to); return from + 1; });
+  row.append(keys);
+  return inp;
+}
+const hasDigit = inp => () => /\d/.test(inp.value);
+function number(task, el, api) {
+  question(el, task);
+  const inp = numberInput(el, 'Zahl', 'decimal', api, { unit: task.unit });
   api.setCheck(() => {
-    const v = parseNumber(inp.value);
-    if (Number.isNaN(v)) { inp.classList.add('wrong'); setTimeout(() => inp.classList.remove('wrong'), 600); return; }
-    const ok = Math.abs(v - task.answer) <= (task.tol ?? 1e-9);
+    if (Number.isNaN(parseNumber(inp.value))) { inp.classList.add('wrong'); setTimeout(() => inp.classList.remove('wrong'), 600); return; }
+    const ok = numberOk(inp.value, task);
     inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
-    api.done(ok, { solution: fmtNumber(task.answer) + (task.unit ? ' ' + task.unit : '') });
-  }, inp);
+    api.done(ok, { solution: numberSolution(task) });
+  }, inp, hasDigit(inp));
 }
 
 // ---------- Zuordnen ----------
@@ -122,17 +172,17 @@ function match(task, el, api) {
   const colL = h('div', 'col'), colR = h('div', 'col');
   wrap.append(colL, colR); el.append(wrap);
   const pairs = new Map(); // links-Index -> rechts-Index
-  let selL = null;
-  const chipsL = left.map(x => { const c = h('button', 'chip', x.t); c.onclick = () => { selL = x.i; chipsL.forEach(z => z.classList.remove('sel')); c.classList.add('sel'); }; colL.append(c); return c; });
-  const chipsR = right.map(x => { const c = h('button', 'chip', x.t); c.dataset.i = x.i; c.onclick = () => pick(x.i, c); colR.append(c); return c; });
+  let selL = null, selR = null; // angetippte Karte links oder rechts, bis die passende Seite dazukommt
+  const mark = () => { chipsL.forEach((c, l) => c.classList.toggle('sel', l === selL)); chipsR.forEach(c => c.classList.toggle('sel', +c.dataset.i === selR)); };
+  const chipsL = left.map(x => { const c = h('button', 'chip', x.t); c.onclick = () => { selL = x.i; if (selR != null) pair(); else mark(); }; colL.append(c); return c; });
+  const chipsR = right.map(x => { const c = h('button', 'chip', x.t); c.dataset.i = x.i; c.onclick = () => { selR = x.i; if (selL != null) pair(); else mark(); }; colR.append(c); return c; });
   let n = 0;
   const label = (c, num) => { const old = c.querySelector('.pair-n'); if (old) old.remove(); if (num) { const s = h('span', 'pair-n', num); c.prepend(s); } };
-  function pick(ri) {
-    if (selL == null) return;
-    for (const [l, r] of pairs) if (r === ri) { pairs.delete(l); label(chipsL[l], null); chipsL[l].classList.remove('paired'); }
-    pairs.set(selL, ri);
+  function pair() {
+    for (const [l, r] of pairs) if (r === selR) { pairs.delete(l); label(chipsL[l], null); chipsL[l].classList.remove('paired'); }
+    pairs.set(selL, selR);
     refresh();
-    selL = null; chipsL.forEach(z => z.classList.remove('sel'));
+    selL = selR = null; mark();
     if (pairs.size === task.pairs.length) api.setCheck(check); else api.setCheck(null);
   }
   function refresh() {
@@ -221,9 +271,12 @@ function error(task, el, api) {
     let t = tok;
     if (/\*/.test(t)) { bad = k; t = t.replace(/\*/g, ''); }
     const w = h('span', 'word', t);
+    w.setAttribute('role', 'button'); w.tabIndex = 0;
+    w.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); w.onclick(); } };
     w.onclick = () => {
       if (words.dataset.done) return;
       words.dataset.done = '1';
+      [...words.children].forEach(x => x.removeAttribute('tabindex'));
       const ok = k === bad;
       w.classList.add(ok ? 'right' : 'wrong');
       const target = words.children[bad];
@@ -371,14 +424,14 @@ function chain(task, el, api) {
   };
   function ask() {
     hint.textContent = 'Welches Ergebnis hast du?';
-    const inp = textInput(el, 'Ergebnis', 'numeric');
+    const inp = numberInput(el, 'Ergebnis', 'numeric', api, { slash: false });
     api.setCheck(() => {
       const v = parseNumber(inp.value);
       if (Number.isNaN(v)) return;
       const ok = v === task.answer;
       inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
       api.done(ok, { solution: `${task.start} ${task.ops.join(' ')} = ${task.answer}`, memory: true });
-    }, inp);
+    }, inp, hasDigit(inp));
   }
 }
 
@@ -489,10 +542,8 @@ function write(task, el, api) {
   ta.spellcheck = !task.noSpell;
   const wc = h('p', 'wc');
   const count = () => { const n = (ta.value.trim().match(/\S+/g) || []).length; wc.textContent = n + ' Wörter' + (task.words ? ' · Ziel: ' + task.words : ''); return n; };
-  ta.addEventListener('input', count); count();
   el.append(ta, wc);
-  api.setCheck(() => {
-    if (count() < 3) return;
+  const check = () => {
     ta.disabled = true; api.setCheck(null); if (api.hide) api.hide();
     const box = h('div', 'feedback neutral');
     box.append(h('h3', null, 'Musterlösung'));
@@ -511,7 +562,10 @@ function write(task, el, api) {
     box.append(ok);
     el.append(box);
     setTimeout(() => box.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
-  }, null);
+  };
+  // „Prüfen“ ist erst ab drei Wörtern aktiv
+  const upd = () => api.setCheck(count() < 3 ? null : check);
+  ta.addEventListener('input', upd); upd();
 }
 
 export const renderers = { mc, gap, number, match, order, tf, error, digits, pattern, short, write, sequence, pairs, chain, memo };

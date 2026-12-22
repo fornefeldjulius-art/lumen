@@ -2,7 +2,7 @@
 import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { content } from './content.js';
 import { nextExam, daysLeft } from './exams.js';
-import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount } from './learn.js';
+import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState } from './learn.js';
 import { runSession } from './session.js';
 import { weekReview } from './review.js';
 import { focusLine } from './focus.js';
@@ -33,12 +33,12 @@ function heute(arg) {
   }
   const kid = kidMode();
   const round = st.round && st.round.date === key ? st.round : null;
-  // das Tagesrätsel gehört zum Tagesziel und zählt mit
-  const doneN = round ? round.results.length + (round.riddle && round.riddle.done ? 1 : 0) : 0;
+  // das Tagesrätsel gehört zum Tagesziel und zählt mit, auf später verschobene Aufgaben auch (idx statt results)
+  const doneN = round ? round.idx + (round.riddle && round.riddle.done ? 1 : 0) : 0;
   const totalN = round ? round.items.length + (round.riddle ? 1 : 0) : 0;
-  const onlyRiddle = !!round && !!round.riddle && !round.riddle.done && round.results.length >= round.items.length;
-  const isWeek = round ? round.kind === 'week' : weekday(today) === 0 && weekTaskCount(today) >= 8;
-  const mins = round ? round.minutes || profile().minutes : profile().minutes;
+  const onlyRiddle = !!round && !!round.riddle && !round.riddle.done && round.idx >= round.items.length;
+  const isWeek = round ? round.kind === 'week' : weekday(today) === 0 && weekTaskCount(today) >= 8 && (kid || !focusState(today)); // mit Fokus gibt es keinen Wochen-Check
+  const mins = profile().minutes; // immer die gewählte Lernzeit
 
   let title = kid ? 'Los geht’s ▶' : 'Weiter lernen', sub, action = startDaily;
   if (done && bonusOpen(day)) { sub = 'Bonusrunde · 5 Minuten, freiwillig'; action = startBonus; }
@@ -79,7 +79,7 @@ function goalRing(doneN, totalN, mins, complete) {
   const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('class', 'ring'); svg.setAttribute('aria-hidden', 'true');
   const mk = (cls, dash) => { const ci = document.createElementNS(NS, 'circle'); ci.setAttribute('cx', '32'); ci.setAttribute('cy', '32'); ci.setAttribute('r', '27'); ci.setAttribute('class', cls); if (dash != null) { ci.setAttribute('stroke-dasharray', `${dash} 200`); ci.setAttribute('transform', 'rotate(-90 32 32)'); } return ci; };
   const L = 2 * Math.PI * 27;
-  svg.append(mk('ring-bg'), mk('ring-fg', (frac * L).toFixed(1)));
+  svg.append(mk('ring-bg')); if (frac > 0) svg.append(mk('ring-fg', (frac * L).toFixed(1))); // bei 0 % kein Punkt
   const wrap = h('span', 'ring-wrap'); wrap.append(svg, h('span', 'ring-pct', Math.round(frac * 100) + ' %'));
   const txt = h('span', 'row-text');
   txt.append(h('span', 'eyebrow', 'Tagesziel'), h('b', null, complete ? 'Geschafft' : `${mins} Minuten`), h('span', 'muted small', complete ? 'Zum Ergebnis' : totalN ? `${doneN} von ${totalN}` : 'Noch offen'));
@@ -94,8 +94,8 @@ function examMini() {
   const c = h('button', 'card exam-mini');
   if (!e) { c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', null, '+ Eintragen')); c.onclick = () => go('pruefung', 'neu'); return c; }
   const d = daysLeft(e);
-  c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', 'cd-num', d === 0 ? 'Heute' : d === 1 ? 'Morgen' : `${d} Tage`), h('span', 'muted small ellip', e.name));
-  c.onclick = () => go('pruefen');
+  c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', 'cd-num', d === 0 ? 'Heute' : d === 1 ? 'Morgen' : `${d} Tage`), h('span', 'muted small two-lines', e.name));
+  c.onclick = () => go('pruefung', e.id);
   return c;
 }
 
@@ -146,12 +146,16 @@ function noTasks() {
 // ---------- Bonusrunde (einmal am Tag, freiwillig) ----------
 const bonusOpen = day => !day.bonus && !(store.state.bonus && store.state.bonus.date === dayKey());
 function startBonus() {
-  const day = today0();
+  // App über Nacht offen: Der Tag hat gewechselt, heute kommt zuerst die Tagesrunde
+  const key = dayKey();
+  if (!(today0() && today0().done)) return startDaily();
   const r = buildRound({ bonus: true });
   runSession({
     items: r.items,
     onEnd: ({ results } = {}) => {
-      if (results && results.length) day.bonus = true; else store.state.bonus = null; // nur kurz geöffnet: bleibt offen
+      const day = store.state.days[key]; // Tag, an dem die Runde begonnen hat
+      if (!results || !results.length) store.state.bonus = null; // nur kurz geöffnet: bleibt offen
+      else if (day) day.bonus = true;
       store.save(); go('heute');
     },
   });
@@ -173,9 +177,14 @@ function resultView(key, day) {
   const rel = prev ? relDay(keyToNum(prev.key)) : '';
   cmp.append(h('h2', 'group-title', !prev ? 'Dein erster Tag' : rel === 'gestern' ? 'Im Vergleich zu gestern' : `Im Vergleich zum letzten Mal (${rel})`));
   const row = h('div', 'stat-row');
-  row.append(stat('Richtige', day.correct, prev && day.correct - prev.correct, true));
-  row.append(stat('Sek. pro Aufgabe', day.secs, prev && day.secs - prev.secs, false));
-  row.append(stat('Gedächtnis', day.span || '–', prev && day.span && prev.span ? day.span - prev.span : null, true));
+  // Prozent statt Anzahl: die Runden sind verschieden lang
+  const pct = d => (d.total ? Math.round(d.correct / d.total * 100) : null);
+  const now = pct(day), before = prev ? pct(prev) : null;
+  row.append(stat('Richtige', now == null ? '–' : now + ' %', now != null && before != null ? now - before : null, true, ' %\u2011Punkte'));
+  if (!kidMode()) {
+    row.append(stat('Sek. pro Aufgabe', day.secs, prev && day.secs - prev.secs, false));
+    if (day.span) row.append(stat('Längste gemerkte Reihe', day.span, prev && prev.span ? day.span - prev.span : null, true));
+  }
   cmp.append(row);
   box.append(cmp);
 
@@ -232,12 +241,12 @@ function laterCard(key) {
   return c;
 }
 
-function stat(label, value, delta, higherIsBetter) {
+function stat(label, value, delta, higherIsBetter, unit = '') {
   const s = h('div', 'stat');
   s.append(h('b', null, String(value)), h('span', null, label));
   if (delta != null && !Number.isNaN(delta) && delta !== 0) {
     const better = higherIsBetter ? delta > 0 : delta < 0;
-    const d = h('div', 'delta ' + (better ? 'up' : 'down'), (delta > 0 ? '+' : '') + delta);
+    const d = h('div', 'delta ' + (better ? 'up' : 'down'), (delta > 0 ? '+' : '−') + Math.abs(delta) + unit);
     s.append(d);
   } else if (delta === 0) s.append(h('div', 'delta down', 'gleich'));
   return s;

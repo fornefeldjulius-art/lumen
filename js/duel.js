@@ -28,15 +28,21 @@ export function duelLink(d) {
 const cleanPlayer = p => p && typeof p === 'object'
   ? { n: String(p.n || 'Jemand').slice(0, 20), r: String(p.r || '').replace(/[^01]/g, '').slice(0, N), t: Math.max(0, Math.min(36000, Number(p.t) || 0)) }
   : null;
+// null = Link unvollständig oder kaputt
 export function parseDuel(hash) {
   const m = /^#?duell=([A-Za-z0-9_-]+)$/.exec(hash || '');
   if (!m) return null;
   try {
     const d = JSON.parse(unb64(m[1]));
     if (!d || d.v !== 1 || !Array.isArray(d.ids)) return null;
-    const ids = d.ids.slice(0, N).map(String).filter(id => content.tasks[id]);
-    if (ids.length < 3) return null;
-    return { id: String(d.id).replace(/[^a-z0-9]/gi, '').slice(0, 12), ids, a: cleanPlayer(d.a), b: cleanPlayer(d.b) };
+    const all = d.ids.slice(0, N).map(String), known = all.map(id => Object.hasOwn(content.tasks, id));
+    const ids = all.filter((_, i) => known[i]);
+    const id = String(d.id || '').replace(/[^a-z0-9]/gi, '').slice(0, 12);
+    const a = cleanPlayer(d.a), b = cleanPlayer(d.b);
+    // jede Aufgabe braucht ein Ergebnis von A (und von B, wenn B dabei ist)
+    if (!id || ids.length < 3 || !a || a.r.length !== all.length || (d.b && (!b || b.r.length !== all.length))) return null;
+    for (const p of [a, b]) if (p) p.r = [...p.r].filter((_, i) => known[i]).join(''); // unbekannte Aufgaben fallen bei beiden weg
+    return { id, ids, a, b };
   } catch { return null; }
 }
 
@@ -66,6 +72,8 @@ export function pickTasks() {
   return out.sort(() => Math.random() - 0.5);
 }
 const duels = () => store.state.duels || (store.state.duels = {});
+// Ohne Ergebnis von A lässt sich ein Duell weder anzeigen noch spielen
+const getDuel = id => { const d = Object.hasOwn(duels(), id) ? duels()[id] : null; return d && d.a && Array.isArray(d.ids) ? d : null; };
 const score = p => (p && p.r ? [...p.r].filter(c => c === '1').length : 0);
 
 // ---------- Name ----------
@@ -82,6 +90,7 @@ function askName(ui) {
       if (!v) { inp.focus(); return; }
       store.state.settings.name = v; store.save(); ui.closeSheet(() => resolve(v)); // erst weiter, wenn das Blatt zu ist
     };
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); b.click(); } });
     el.append(inp, b);
     ui.openSheet(el);
     setTimeout(() => inp.focus(), 100);
@@ -114,7 +123,7 @@ export async function startNewDuel(ui) {
 
 // Link geöffnet
 export function receiveDuel(d, ui) {
-  const mine = duels()[d.id];
+  const mine = getDuel(d.id);
   if (mine) {
     // eigenes Duell: Antwort von B übernehmen
     if (mine.role === 'a' && d.b && !mine.b) { mine.b = d.b; store.save(); toast(`${d.b.n} hat geantwortet.`); }
@@ -145,7 +154,7 @@ function duelOverview(view, ui) {
 
 export function renderDuel(view, id, ui) {
   if (!id) return duelOverview(view, ui);
-  const d = duels()[id];
+  const d = getDuel(id);
   const box = h('div', 'stack fade-in');
   const head = (title, sub = '') => pageHead(title, { back: ['/duell', 'Duelle'], sub });
   if (!d) { box.append(head('Duell'), empty('Dieses Duell gibt es nicht mehr.', 'Zu den Duellen', () => ui.go('duell'))); view.append(box); return; }
@@ -153,8 +162,8 @@ export function renderDuel(view, id, ui) {
 
   // B hat noch nicht gespielt
   if (d.role === 'b' && !d.b) {
-    box.append(head(`${d.a.n} fordert dich heraus`, `${d.ids.length} Aufgaben aus Deutsch, Mathe, Englisch und Logik. ${d.a.n} hatte ${score(d.a)} von ${d.ids.length} richtig.`));
-    box.append(h('p', 'muted small', 'Keine Uhr läuft mit. Bei Gleichstand zählt die Zeit.'));
+    box.append(head(`${d.a.n} fordert dich heraus`, `Ihr bekommt dieselben ${d.ids.length} Aufgaben. ${d.a.n} hatte ${score(d.a)} von ${d.ids.length} richtig.`));
+    box.append(h('p', 'muted small', 'Bei Gleichstand gewinnt, wer schneller war.'));
     const go = h('button', 'btn primary wide', 'Duell annehmen');
     go.onclick = async () => {
       const name = await askName(ui);
@@ -207,6 +216,7 @@ function questionList(d) {
   const list = h('div', 'card list');
   d.ids.forEach((id, i) => {
     const t = content.tasks[id];
+    if (!t) return; // Aufgabe gibt es nicht mehr
     const it = h('div', 'list-item');
     const q = h('span', 'small grow', questionText(t));
     const marks = h('span', 'duel-marks');
@@ -235,7 +245,7 @@ function shareButton(d, text, label) {
 const isOpen = d => d.role === 'b' && !d.b;
 export const openDuels = () => duelList().filter(isOpen);
 export function duelList() {
-  return Object.values(duels()).sort((a, b) => b.created - a.created);
+  return Object.keys(duels()).map(getDuel).filter(Boolean).sort((a, b) => b.created - a.created);
 }
 export function duelStatus(d) {
   if (d.role === 'b' && !d.b) return `${d.a.n} wartet auf dich`;

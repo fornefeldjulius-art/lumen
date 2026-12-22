@@ -21,7 +21,7 @@ export function fresh() {
     exams: [],     // Meine Prüfungen: { id, name, subject, date, topics }
     own: { subjects: [], topics: [] }, // Eigener Stoff
     bonus: null,   // { date } freiwillige Bonusrunde
-    paused: null,  // pausierte Übung: { label, items, idx, day }
+    paused: [],    // pausierte Übungen, neueste zuerst: { id, label, items, idx, day }
     reports: [],   // gemeldete Fehler in Aufgaben
     review: [],    // Themen aus früheren Klassen, die ich zum Wiederholen auf die Karte geholt habe
     flame: { best: 0, party: '', note: '' }, // Flamme: längste Serie, Tag der letzten Meilenstein-Animation, Tag des letzten Hinweises „erloschen“
@@ -34,36 +34,76 @@ let dbPromise = null;
 function db() {
   if (!('indexedDB' in globalThis)) return Promise.reject(new Error('keine IndexedDB'));
   if (!dbPromise) {
-    dbPromise = new Promise((resolve, reject) => {
+    const mine = dbPromise = new Promise((resolve, reject) => {
       const req = indexedDB.open(DB_NAME, 1);
       req.onupgradeneeded = () => req.result.createObjectStore(DB_STORE);
-      req.onsuccess = () => resolve(req.result);
+      req.onsuccess = () => {
+        const d = req.result, drop = () => { if (dbPromise === mine) dbPromise = null; };
+        d.onclose = drop; // das iPhone trennt die Verbindung manchmal im Hintergrund
+        d.onversionchange = () => { d.close(); drop(); };
+        resolve(d);
+      };
       req.onerror = () => reject(req.error);
       req.onblocked = () => reject(new Error('IndexedDB blockiert'));
     });
   }
   return dbPromise;
 }
-let useFallback = false;
-export async function kvGet(key) {
-  if (!useFallback) {
+// Ein Vorgang in der Datenbank. work(speicher, ergebnis) stellt die Anfragen. Klappt es nicht, wird die Verbindung
+// verworfen, neu geöffnet und genau einmal wiederholt. Erst wenn auch das scheitert, gibt es einen Fehler.
+async function idb(mode, work) {
+  for (let again = false; ; again = true) {
+    let used = null;
     try {
-      const d = await db();
-      return await new Promise((res, rej) => { const r = d.transaction(DB_STORE).objectStore(DB_STORE).get(key); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
-    } catch (e) { console.warn('Lumen: IndexedDB nicht verfügbar, nutze Ersatz', e); useFallback = true; }
+      used = db();
+      const d = await used;
+      return await new Promise((res, rej) => {
+        const tx = d.transaction(DB_STORE, mode); let out;
+        tx.oncomplete = () => res(out);
+        tx.onerror = tx.onabort = () => rej(tx.error || new Error('Vorgang abgebrochen'));
+        work(tx.objectStore(DB_STORE), v => { out = v; });
+      });
+    } catch (e) {
+      if (dbPromise === used) dbPromise = null;
+      if (again) throw e;
+    }
   }
-  const raw = localStorage.getItem('lumen.kv.' + key);
-  return raw == null ? undefined : JSON.parse(raw);
+}
+const idbGet = key => idb('readonly', (os, out) => { const r = os.get(key); r.onsuccess = () => out(r.result); });
+
+// Ersatz in localStorage: { base, value }. base = Stand der Datenbank, auf dem er aufbaut (null: sie war nicht lesbar).
+// Er wird erst gelöscht, wenn der Inhalt sicher in der Datenbank steht. Gibt es ihn, fehlt sein Inhalt dort also noch.
+const parse = raw => { try { return raw == null ? undefined : JSON.parse(raw); } catch { return undefined; } };
+const lsGet = key => { try { return parse(localStorage.getItem(key)); } catch { return undefined; } };
+const lsDrop = key => { try { localStorage.removeItem(key); } catch { /* egal */ } };
+const ersatzGet = key => { const e = lsGet('lumen.ersatz.' + key); return e && 'value' in e ? e : undefined; };
+const ersatzSet = (key, value, base) => localStorage.setItem('lumen.ersatz.' + key, JSON.stringify({ base, value }));
+const ersatzDrop = key => lsDrop('lumen.ersatz.' + key);
+const OLD_KV = 'lumen.kv.'; // Ersatz bis Update 3, ohne Hinweis, ob er neuer ist
+
+const readable = new Set(); // Schlüssel, die in dieser Sitzung schon in der Datenbank gelesen oder geschrieben wurden
+export async function kvGet(key) {
+  let v;
+  try { v = await idbGet(key); readable.add(key); } catch (e) {
+    console.warn('Lumen: IndexedDB nicht verfügbar, nutze Ersatz', e);
+    const x = ersatzGet(key);
+    return x ? x.value : lsGet(OLD_KV + key);
+  }
+  const x = ersatzGet(key), old = v === undefined && !x ? lsGet(OLD_KV + key) : undefined;
+  if (x) v = x.base === null && key === META && v ? joinMeta(v, x.value) : x.value;
+  else if (old !== undefined) v = old;
+  else return v;
+  try { await kvSet(key, v); lsDrop(OLD_KV + key); } catch { /* bleibt im Ersatz */ }
+  return v;
 }
 export async function kvSet(key, value) {
-  if (!useFallback) {
-    try {
-      const d = await db();
-      await new Promise((res, rej) => { const tx = d.transaction(DB_STORE, 'readwrite'); tx.objectStore(DB_STORE).put(value, key); tx.oncomplete = res; tx.onerror = () => rej(tx.error); tx.onabort = () => rej(tx.error); });
-      return;
-    } catch (e) { console.warn('Lumen: IndexedDB nicht verfügbar, nutze Ersatz', e); useFallback = true; }
+  try {
+    await idb('readwrite', os => os.put(value, key));
+    readable.add(key); ersatzDrop(key);
+  } catch (e) {
+    console.warn('Lumen: IndexedDB nicht verfügbar, nutze Ersatz', e);
+    ersatzSet(key, value, readable.has(key) ? 0 : null);
   }
-  localStorage.setItem('lumen.kv.' + key, JSON.stringify(value));
 }
 
 // ---------- Mehrere Profile ----------
@@ -71,14 +111,14 @@ export async function kvSet(key, value) {
 const META = 'profiles';
 const keyOf = (base, pid) => (pid === 'p0' ? base : base + ':' + pid);
 async function kvDel(key) {
-  if (!useFallback) {
-    try {
-      const d = await db();
-      await new Promise((res, rej) => { const tx = d.transaction(DB_STORE, 'readwrite'); tx.objectStore(DB_STORE).delete(key); tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
-      return;
-    } catch (e) { useFallback = true; }
-  }
-  localStorage.removeItem('lumen.kv.' + key);
+  ersatzDrop(key); lsDrop(OLD_KV + key);
+  try { await idb('readwrite', os => os.delete(key)); } catch (e) { console.warn('Lumen: Löschen fehlgeschlagen', e); }
+}
+// Profil-Liste aus der Datenbank um Profile aus dem Ersatz ergänzen
+function joinMeta(m, x) {
+  const list = cleanMeta(m).list;
+  for (const p of cleanMeta(x).list) if (!list.some(y => y.id === p.id)) list.push(p);
+  return { active: cleanMeta(x).active, list };
 }
 function cleanMeta(m) {
   const list = (isObj(m) && Array.isArray(m.list) ? m.list : []).filter(x => isObj(x) && /^p[a-z0-9]{1,12}$/.test(x.id)).slice(0, 12).map(x => ({ id: x.id, name: str(x.name, 30) }));
@@ -87,17 +127,71 @@ function cleanMeta(m) {
   return { active, list };
 }
 
+// ---------- Zwei Stände zusammenführen ----------
+// Nötig, wenn ein anderes Fenster inzwischen gespeichert hat oder ein Ersatz-Stand neben der Datenbank liegt.
+const TAB = Math.random().toString(36).slice(2, 10); // dieses Fenster
+const MAPS = ['tasks', 'topics', 'days', 'writing', 'duels'];
+const fieldsOf = st => Object.fromEntries(Object.keys(fresh()).filter(k => k !== 'v' && k !== 'created').map(k => [k, JSON.stringify(st[k])]));
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// theirs übernehmen, gleiche Einträge aber als dasselbe Objekt behalten (eine offene Übung hält sie noch fest)
+function adopt(mine, theirs, isMap) {
+  if (Array.isArray(mine) && Array.isArray(theirs)) return theirs.map(x => (isObj(x) && x.id && mine.find(y => y.id === x.id && same(x, y))) || x);
+  if (isMap) return Object.fromEntries(Object.entries(theirs).map(([k, v]) => [k, same(mine[k], v) ? mine[k] : v]));
+  return theirs;
+}
+// Listen: was drüben neu dazukam. Was schon in base stand und hier fehlt, wurde hier gelöscht.
+function addNew(mine, theirs, base) {
+  const id = x => (isObj(x) ? x.id : x), has = new Set([...mine, ...(base || [])].map(id));
+  mine.push(...theirs.filter(x => !has.has(id(x))));
+}
+// base: Felder beim letzten gemeinsamen Stand. Hat nur eine Seite ein Feld geändert, gilt diese. Haben beide geändert,
+// bleibt pro Eintrag der weitere Fortschritt. Ergebnis steht in mine.
+function mergeInto(mine, theirs, base = {}) {
+  const now = fieldsOf(mine), other = fieldsOf(theirs);
+  const better = {
+    tasks: (m, t) => t.n > m.n, topics: (m, t) => t.n > m.n, writing: (m, t) => (t.updated || 0) > (m.updated || 0),
+    days: (m, t) => (t.done === m.done ? t.total > m.total : t.done), duels: (m, t) => !m.b && !!t.b,
+  };
+  for (const k of Object.keys(now)) {
+    if (now[k] === other[k] || other[k] === base[k]) continue;
+    if (now[k] === base[k]) { mine[k] = adopt(mine[k], theirs[k], MAPS.includes(k)); continue; }
+    const was = parse(base[k]);
+    if (MAPS.includes(k)) { for (const [id, t] of Object.entries(theirs[k])) if (!Object.hasOwn(mine[k], id) || better[k](mine[k][id], t)) mine[k][id] = t; }
+    else if (Array.isArray(mine[k])) addNew(mine[k], theirs[k], was);
+    else if (k === 'own') for (const l of ['subjects', 'topics']) addNew(mine.own[l], theirs.own[l], was && was[l]);
+    else if (k === 'flame') for (const f of ['best', 'party', 'note']) if (theirs.flame[f] > mine.flame[f]) mine.flame[f] = theirs.flame[f];
+  }
+  return mine;
+}
+const tell = (name, detail) => dispatchEvent(new CustomEvent('lumen-' + name, { detail }));
+
 export const store = {
   state: fresh(),
   layout: {},        // Lage der Punkte auf der Karte (nur Optik)
   noPersist: false,  // für Tests: nichts dauerhaft speichern
   migrated: false,
+  persisted: null,   // Hat der Browser dauerhaften Speicher zugesagt? (null = nicht gefragt)
   pid: 'p0',
   meta: { active: 'p0', list: [{ id: 'p0', name: '' }] },
+  // rev: Nummer des Stands in der Datenbank, auf dem state aufbaut (null: Datenbank war beim Laden nicht lesbar)
+  _loaded: false, _rev: 0, _base: {}, _force: false, _failed: false,
   async load() {
     this.meta = cleanMeta(await kvGet(META));
     this.pid = this.meta.active;
-    let st = await kvGet(keyOf('state', this.pid));
+    const key = keyOf('state', this.pid);
+    let stored = null, st;
+    try { stored = await idbGet(key); this._rev = stored ? num(stored.rev) : 0; } catch (e) { console.warn('Lumen: IndexedDB nicht lesbar', e); this._rev = null; }
+    st = stored;
+    // Liegt ein Ersatz-Stand in localStorage? Baut er auf dem Stand der Datenbank auf, ist er neuer. Sonst zusammenführen.
+    const x = ersatzGet(key), old = x ? null : lsGet(OLD_KV + key);
+    const join = v => { try { return mergeInto(sanitizeState(stored), sanitizeState(v)); } catch { return stored; } };
+    if (x && isObj(x.value)) {
+      if (!stored) { st = x.value; if (this._rev === null) this._rev = x.base; }
+      else st = x.base != null && x.base >= this._rev ? x.value : join(x.value);
+    } else if (isObj(old)) {
+      if (!stored) st = old; else if (old.created && old.created === stored.created) st = join(old);
+    }
+    const moved = !!st && st !== stored;
     if (!st && this.pid === 'p0') {
       // einmalige Übernahme aus localStorage (Version 1)
       try {
@@ -106,7 +200,10 @@ export const store = {
       } catch (e) { console.warn('Lumen: alter Speicher nicht lesbar', e); }
     }
     this.state = st ? upgrade(sanitizeState(st)) : fresh();
+    this._base = st && st === stored ? fieldsOf(this.state) : {};
     this.layout = (await kvGet(keyOf('layout', this.pid))) || {};
+    this._loaded = true;
+    if (moved && await this.flush()) lsDrop(OLD_KV + key); // erst löschen, wenn er in der Datenbank steht
     if (this.migrated) {
       await kvSet('state', this.state);
       const check = await kvGet('state');
@@ -118,12 +215,59 @@ export const store = {
   save() {
     if (this.noPersist) return;
     clearTimeout(this._timer);
-    this._timer = setTimeout(() => this.flush(), 120);
+    this._timer = setTimeout(() => this.flushChanged(), 120);
   },
+  // Hat sich seit dem letzten Speichern etwas geändert (auch ohne save())?
+  changed() {
+    if (!this._loaded) return false;
+    const now = fieldsOf(this.state);
+    return Object.keys(now).some(k => now[k] !== this._base[k]);
+  },
+  async flushChanged() { return this.noPersist || !this.changed() ? false : this.flush(); },
+  // Hat ein anderes Fenster einen Stand gespeichert, den dieses noch nicht kennt?
+  _foreign(rec) { return !!rec && (this._rev === null || (num(rec.rev) > this._rev && rec.by !== TAB)); },
+  async outdated() {
+    if (this.noPersist || !this._loaded) return false;
+    try { return this._foreign(await idbGet(keyOf('state', this.pid))); } catch { return false; }
+  },
+  // Speichert den ganzen Stand. Ergebnis: true = steht in der Datenbank
   async flush() {
     clearTimeout(this._timer);
-    if (this.noPersist) return;
-    try { await kvSet(keyOf('state', this.pid), this.state); } catch (e) { console.warn('Lumen: Speichern fehlgeschlagen', e); }
+    if (this.noPersist) return false;
+    const key = keyOf('state', this.pid);
+    let rev, base, joined = '';
+    try {
+      // Lesen und Schreiben in einem Vorgang, damit kein anderes Fenster dazwischenkommt
+      await idb('readwrite', os => {
+        const r = os.get(key);
+        r.onsuccess = () => {
+          const rec = r.result;
+          if (!this._force && this._foreign(rec)) joined = this._join(rec) || joined;
+          base = fieldsOf(this.state);
+          rev = Math.max(num(rec && rec.rev), num(this._rev)) + 1;
+          os.put({ ...this.state, rev, by: TAB }, key);
+        };
+      });
+    } catch (e) {
+      console.warn('Lumen: IndexedDB nicht verfügbar, nutze Ersatz', e);
+      try { ersatzSet(key, this.state, this._rev); this._failed = false; } catch (e2) {
+        console.warn('Lumen: Speichern fehlgeschlagen', e2);
+        if (!this._failed) { this._failed = true; tell('nicht-gespeichert'); }
+      }
+      return false;
+    }
+    this._rev = rev; this._base = base; this._force = false; this._failed = false;
+    ersatzDrop(key);
+    if (joined) tell('abgeglichen', joined);
+    return true;
+  },
+  _join(rec) {
+    try {
+      const other = upgrade(sanitizeState(rec));
+      // Datenbank war beim Laden nicht lesbar: ihr Stand ist der richtige, von hier kommt nur der Fortschritt dazu
+      if (this._rev === null) { this.state = mergeInto(other, this.state); return 'ersetzt'; }
+      mergeInto(this.state, other, this._base); return 'ergänzt';
+    } catch (e) { console.warn('Lumen: anderer Stand nicht lesbar', e); return ''; }
   },
   saveLayout(layout) { this.layout = layout; if (!this.noPersist) kvSet(keyOf('layout', this.pid), layout).catch(() => {}); },
   // Profile: Liste, neues Profil, wechseln (lädt die App neu), löschen
@@ -133,7 +277,13 @@ export const store = {
     return this.meta.list;
   },
   async saveMeta() { if (!this.noPersist) await kvSet(META, this.meta); },
+  // Profil-Liste neu lesen: ein anderes Fenster kann Profile angelegt oder gelöscht haben
+  async syncMeta() {
+    const m = this.noPersist ? null : await kvGet(META).catch(() => null);
+    if (isObj(m)) this.meta = cleanMeta(m);
+  },
   async switchTo(pid) {
+    await this.syncMeta();
     if (!this.meta.list.some(x => x.id === pid)) return;
     this.profiles();
     await this.flush();
@@ -141,13 +291,16 @@ export const store = {
     await this.saveMeta();
   },
   async createProfile(name) {
+    await this.syncMeta();
     if (this.meta.list.length >= 12) throw new Error('Höchstens 12 Profile');
     const pid = 'p' + Math.random().toString(36).slice(2, 9);
     this.meta.list.push({ id: pid, name: str(name, 30) });
+    await this.saveMeta();
     await this.switchTo(pid);
     return pid;
   },
   async deleteProfile(pid) {
+    await this.syncMeta();
     if (pid === this.pid || !this.meta.list.some(x => x.id === pid)) return false;
     this.meta.list = this.meta.list.filter(x => x.id !== pid);
     await this.saveMeta();
@@ -169,13 +322,14 @@ export const store = {
     // die Datei selbst ist ein Backup vom Tag des Exports
     const day = str(data.exported, 40).slice(0, 10);
     if (dateOk(day) && day > this.state.settings.lastBackup) this.state.settings.lastBackup = day;
+    this._force = true; // die Datei ersetzt den Stand, auch wenn ein anderes Fenster inzwischen gespeichert hat
     this.save();
     return this.state;
   },
 };
-// Beim Verlassen sofort speichern
-addEventListener('pagehide', () => store.flush());
-addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') store.flush(); });
+// Beim Verlassen sofort speichern, aber nur, wenn sich hier etwas geändert hat
+addEventListener('pagehide', () => store.flushChanged());
+addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') store.flushChanged(); });
 
 // ---------- Prüfen und Bereinigen ----------
 const isObj = x => x && typeof x === 'object' && !Array.isArray(x);
@@ -185,7 +339,12 @@ const num = (x, lo = -1e9, hi = 1e9) => (typeof x === 'number' && Number.isFinit
 const stamp = x => num(x, 0, 1e14);
 export const REAL_STAMP = 1e12; // alles darunter (1970 bis 2001) ist ein gekappter Zeitstempel aus Update 2
 const idOk = k => typeof k === 'string' && /^[A-Za-z0-9_.:-]{1,80}$/.test(k);
-const dateOk = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
+// echter Kalendertag zwischen 2020 und 2100 (unsinnige Jahre würden die Flamme über Jahrhunderte rechnen lassen)
+const dateOk = d => {
+  if (typeof d !== 'string' || !/^(20[2-9]\d|2100)-\d{2}-\d{2}$/.test(d)) return false;
+  const t = Date.parse(d + 'T00:00:00Z');
+  return !Number.isNaN(t) && new Date(t).toISOString().slice(0, 10) === d;
+};
 
 // Alte Fehlwerte reparieren: früher zählte die Zeit von Rundenstart bis -ende, auch über Nacht.
 // Mehr als 3 Minuten pro Aufgabe ist unmöglich; dann aus der mittleren Zeit pro Aufgabe neu schätzen.
@@ -256,6 +415,7 @@ export function sanitizeState(st, strict = false) {
   for (const [k, d] of Object.entries(isObj(st.duels) ? st.duels : {})) {
     if (!idOk(k) || !isObj(d) || !Array.isArray(d.ids)) continue;
     const pl = p => (isObj(p) ? { n: str(p.n, 20), r: str(p.r, 12).replace(/[^01]/g, ''), t: num(p.t, 0, 36000) } : null);
+    if (!isObj(d.a) || !d.ids.some(idOk)) continue; // ohne Ergebnis von A nicht spielbar
     out.duels[k] = { id: k, ids: d.ids.filter(idOk).slice(0, 12), a: pl(d.a), b: pl(d.b), role: ['a', 'b', 'x'].includes(d.role) ? d.role : 'x', created: stamp(d.created) };
   }
   out.profile = sanitizeProfile(st.profile);
@@ -269,12 +429,12 @@ export function sanitizeState(st, strict = false) {
   }));
   out.own = sanitizeOwn(st.own);
   out.bonus = isObj(st.bonus) && dateOk(st.bonus.date) ? { date: st.bonus.date } : null;
-  const pz = st.paused;
-  out.paused = isObj(pz) && Array.isArray(pz.items) && pz.items.length ? {
+  // bis Update 3 gab es nur eine pausierte Übung (Objekt statt Liste, ohne id)
+  out.paused = (Array.isArray(st.paused) ? st.paused : [st.paused]).filter(pz => isObj(pz) && Array.isArray(pz.items)).slice(0, 8).map((pz, i) => ({
+    id: idOk(pz.id) ? pz.id : 'z' + num(pz.day) + i,
     label: str(pz.label, 60) || 'Übung', idx: num(pz.idx, 0, 200), day: num(pz.day),
     items: pz.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
-  } : null;
-  if (out.paused && out.paused.idx >= out.paused.items.length) out.paused = null;
+  })).filter(pz => pz.idx < pz.items.length);
   out.reports = (Array.isArray(st.reports) ? st.reports : []).filter(r => isObj(r) && idOk(r.id)).slice(-200).map(r => ({
     id: r.id, topic: str(r.topic, 80), q: str(r.q, 200), kind: str(r.kind, 30), note: str(r.note, 300), day: num(r.day),
   }));

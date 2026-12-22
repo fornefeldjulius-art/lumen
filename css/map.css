@@ -33,6 +33,11 @@
 .map-legend.tight > span:first-child { display: none; }
 .map-wrap .mark-icon, .mark-icon { position: static; width: 15px; height: 15px; flex: none; touch-action: auto; }
 .map-wrap .help-float { left: 0; right: 0; bottom: calc(100% + var(--s3)); -webkit-user-select: text; user-select: text; }
+/* kleiner Bildschirm oder große Schrift: der Text scrollt, „Verstanden“ bleibt sichtbar (--tip-room setzt mapview.js) */
+.map-wrap .help-float { max-height: var(--tip-room, 60vh); grid-template-rows: auto minmax(0, 1fr) auto; }
+.map-wrap .help-float p { overflow-y: auto; overscroll-behavior: contain; }
+/* unten auslaufen lassen: zeigt, dass der Text weitergeht */
+@media (max-height: 640px) { .map-wrap .help-float p { padding-bottom: 1.2em; -webkit-mask-image: linear-gradient(to top, transparent, #000 1.4em); mask-image: linear-gradient(to top, transparent, #000 1.4em); } }
 .map-empty { position: absolute; left: var(--s5); right: var(--s5); top: 50%; transform: translateY(-60%); max-width: 420px; margin: 0 auto; }
 .map-empty .card { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .12); color: #E9EEF7; }
 

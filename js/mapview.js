@@ -1,8 +1,8 @@
 // Seite „Karte“: Gehirn-Karte mit Themen-Blatt.
 import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
-import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, unlockHint, topicRec, kidMode } from './learn.js';
-import { BrainMap, mapSubjects, markIcon } from './map.js';
+import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, inPlan, topicRec, kidMode } from './learn.js';
+import { BrainMap, mapSubjects, markIcon, LIT_AT } from './map.js';
 import { runSession } from './session.js';
 import { startExam, helpOnce } from './review.js';
 import { navigate, currentPath } from './nav.js';
@@ -42,7 +42,7 @@ function karte() {
 
   const title = () => {
     const c = activeMap.litCount();
-    sub.textContent = `${c.lit} von ${c.total} ${c.total === 1 ? 'Thema leuchtet' : 'Themen leuchten'}` + (activeMap.far && activeMap.topicVis() < 0.5 ? ' · Tippe auf ein Fach' : '');
+    sub.textContent = `${c.lit} von ${c.total} ${c.total === 1 ? 'Thema' : 'Themen'} ${c.lit === 1 || c.total === 1 ? 'leuchtet' : 'leuchten'}` + (activeMap.far && activeMap.topicVis() < 0.5 ? ' · Tippe auf ein Fach' : '');
   };
   const info = () => {
     title();
@@ -51,7 +51,7 @@ function karte() {
     // nur erklären, was auch zu sehen ist
     legend.replaceChildren();
     const item = (sign, label) => { const s = h('span'); s.append(sign, document.createTextNode(label)); legend.append(s); };
-    if (c.lit) item(h('i', 'lg-glow'), 'frisch');
+    if (c.glow) item(h('i', 'lg-glow'), 'frisch');
     if (c.faded) item(h('i', 'lg-grey'), 'verblasst');
     if (c.due) item(h('i', 'lg-due'), 'fällig');
     if (c.review) item(markIcon('review', 15), 'Wiederholung');
@@ -64,7 +64,12 @@ function karte() {
   requestAnimationFrame(() => {
     if (!cv.isConnected) return; // Seite schon wieder verlassen
     activeMap = new BrainMap(cv, {
-      area: () => { const r = cv.getBoundingClientRect(); return { top: head.getBoundingClientRect().bottom - r.top + 10, bottom: foot.getBoundingClientRect().top - r.top - 10 }; },
+      area: () => {
+        const r = cv.getBoundingClientRect(), a = { top: head.getBoundingClientRect().bottom - r.top + 10, bottom: foot.getBoundingClientRect().top - r.top - 10 };
+        // Hinweis „Kurz erklärt“: Kopfzeile und ein Stück Karte bleiben immer frei
+        if (tip) tip.style.setProperty('--tip-room', Math.max(150, Math.round((a.bottom - a.top) * 0.7)) + 'px');
+        return a;
+      },
       onTap: n => (n.kind === 'subject' && activeMap.topicVis() < 0.5 ? activeMap.zoomTo(n) : nodeSheet(n.id)),
       onLong: n => extraSheet(n.id),
       onView: () => { if (activeMap) { fit.hidden = activeMap.isFit(); title(); } },
@@ -165,11 +170,20 @@ function subjectSheet(sid) {
   }
   for (const t of all.filter(x => !isUnlocked(x.id))) {
     const it = h('div', 'row-item map-locked'), l = h('span', 'row-text');
-    l.append(h('span', 'row-title', topicLabel(t, all)), h('span', 'row-sub', 'kommt nach: ' + unlockHint(t.id)));
+    l.append(h('span', 'row-title', topicLabel(t, all)), h('span', 'row-sub', lockHint(t)));
     it.append(l); list.append(it);
   }
   el.append(head, list);
   openSheet(el);
+}
+
+// Wann ein gesperrtes Thema kommt: nennt die Grundlagen, die dafür noch nicht hell genug sind
+function lockHint(t) {
+  const need = (t.requires || []).map(r => content.byTopic[r]).filter(inPlan);
+  const open = need.filter(r => !isUnlocked(r.id) || topicStats(r.id).brightness < LIT_AT);
+  const names = (open.length ? open : need).map(r => `„${topicLabel(r, [t])}“`);
+  const list = names.length > 1 ? names.slice(0, -1).join(', ') + ' und ' + names[names.length - 1] : names[0];
+  return `kommt, wenn ${list} zu ${LIT_AT * 100} % ${names.length > 1 ? 'leuchten' : 'leuchtet'}`;
 }
 
 function kvItem(v, l) { const d = h('div'); d.append(h('b', null, v), h('span', null, l)); return d; }

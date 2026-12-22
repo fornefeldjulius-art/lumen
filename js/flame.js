@@ -205,7 +205,7 @@ export function renderFlame(view) {
     hero.append(n);
   } else {
     hero.append(h('p', 'flame-text', f.out ? SATZ_AUS : SATZ_NEU));
-    const b = h('button', 'btn primary', 'Weiter lernen'); b.onclick = () => navigate('/heute');
+    const b = h('button', 'btn primary', 'Weiter lernen'); b.onclick = () => navigate('/heute/los');
     hero.append(b);
   }
   box.append(hero);

@@ -141,10 +141,60 @@ export function freeVersion(task) {
   if (task.type === 'gap' && !task.options) return task;
   if ((task.type === 'mc' || (task.type === 'gap' && task.options)) && !task.code) {
     const right = task.options[task.answer];
-    if (typeof right !== 'string' || right.length > 32 || /…|\n/.test(right)) return null;
-    return { ...task, type: 'gap', options: undefined, fills: undefined, accept: [right], placeholder: 'Antwort eintippen', free: true };
+    if (typeof right !== 'string' || right.length > 32 || /…|\n/.test(right) || !typeable(task, right)) return null;
+    return { ...task, type: 'gap', options: undefined, fills: undefined, accept: spellings(right, task.q), placeholder: 'Antwort eintippen', free: true };
   }
   return null;
+}
+// Ergibt die Frage auch ohne Auswahl einen Sinn, und lässt sich die Antwort eindeutig eintippen? Im Zweifel nein.
+// „Welche/Which …“ fragt meist nach einer der Optionen. Erlaubt sind nur Oberbegriffe mit einer festen Antwort.
+const NAMED = /\b(?:welche[rsnmn]?|which)\s+(?:\S+\s+)?(?:stilmittel|sprachliche|stylistic|device|zeitform|wortart|satzglied|satzart|fall|buchstaben?|wochentag|tag|monat|epoche|metrum|reimschema|skalenniveau|argumenttyp|fehlschluss|bindung|marktform|konjunkturphase|organisationsform|begriff|einheit|fluss|stadt|land|bundesland|kontinent|ozean|planet|gebirge|gewässer|provinz|währung|sprache|organ|sinnesorgan|hormon|enzym|nährstoff|gas|instrument|komponist|krieg|krankheit|bundeskanzler|jahr|year|city|country)\b/i;
+const NEEDS_OPTIONS = /\b(?:welche[rsnm]?|which|folgenden?|following|davon|dieser|these|am besten|am ehesten|best|richtig|falsch|correct|wrong|stimmt|trifft|gilt|gehört|gehören|belongs?|passt|passen|fits?|beispiel|example|typisch\w*|eignet|warum|weshalb|wieso|why|wozu|wofür brauch\w*|woran|passiert|happens|beschreibt|describes|zeigt|shows?|sagt|aussage|statement|synonym|kind of|(?:wer|was) (?:ist ein|tust|tut|spart|wiegt|hilft|brauch\w*) )/i;
+// „Wie …“ nur, wenn nach einem Namen oder einer Zahl gefragt ist („Wie heißt“, „Wie viele“), nicht „Wie bewegt sich …“
+const HOW_OPEN = /(?:^|[.!?“”"] )(?:wie (?!hei(?:ß|ss)|hieß|nenn|viel|groß|hoch|lang|alt|spät|oft|weit|schnell|teuer|lautet|liest|schreibt)|how (?!many|much|old|long|far|do you say))/i;
+const NUMBER_WORD = /^(?:zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen)\b/i;
+const TRANSLATION = /heißt|bedeutet|mean|englisch|deutsch|german|capital/i;
+const squeeze = s => s.replace(/\s+/g, ' ').trim();
+const bare = s => squeeze(s.replace(/\s\(.*?\)/g, ' ').replace(/(\p{L}{3})\((?:in|r|n|s)\)/gu, '$1')); // Zusatz in Klammern weg, cos(x) bleibt
+const LEAD_ARTICLE = /^(?:[Dd](?:er|ie|as|em|en|es)|[Ee]in(?:e[nmrs]?)?|[Tt]he|an?|to) (?=\S)/;
+const LEAD_PREP = /^(?:etwa|ca\.|rund|ungefähr|about|um|am|im|in|an|auf|bei|beim|mit|aus|nach|vom|von|zum|zur|ab|at|on|from) (?=(?:der|die|das|dem|den|einem|einer|the|an?) |[\p{Lu}\d])/u;
+const core = s => s.replace(LEAD_PREP, '').replace(LEAD_ARTICLE, ''); // „in der Schweiz“ → „Schweiz“
+function typeable(task, right) {
+  const q = task.q, main = bare(right);
+  if (/[²³⁰¹⁴-⁹⁺⁻₀-₉√∫Σπμσλαβγ·×÷≤≥≠≈∞→⇒⟨|=~<>^+()"ˣⁿ⅓⅔½¼¾\p{Extended_Pictographic}]/u.test(main.replace(/\d/g, '')) || !/[\p{L}\d]/u.test(main)) return false; // auf dem Handy nicht eindeutig zu tippen
+  if (/−/.test(main) && !/^−[\d.,/]+$/.test(main)) return false; // Terme lassen sich verschieden schreiben
+  if (/^(?:ja|nein|yes|no|true|false|richtig|falsch|beide|both|keine?s?|none|alle|all|nichts|immer|nie|sind|ist|hat|kann)\b/i.test(main) || NUMBER_WORD.test(core(main))) return false;
+  if (/\d\. \p{Lu}\p{L}+ \d{4}/u.test(main) || /\p{Ll}[.!?]$/u.test(main)) return false; // Datum mit Tag, ganze Sätze
+  const named = NAMED.test(q), n = Math.max(...main.split(/ \/ /).map(p => core(p).split(' ').length));
+  if (n > 2 || (n > 1 && !named && (task.text || task.listen || /bedeutet|was ist (?:der|die|das|eine?) /i.test(q)) && !/^\d/.test(core(main)))) return false; // Umschreibungen trifft niemand Wort für Wort
+  // Lücke mit Auswahl: fast immer passen mehrere Wörter, nur „das/dass“ ist eindeutig
+  if (task.type === 'gap') return /^dass$/i.test(right) || (/^das$/i.test(right) && task.options.some(o => /^dass$/i.test(o)));
+  if (named) return !/\b(?:folgenden?|davon|dieser|am besten|nicht|not)\b/i.test(q);
+  return !NEEDS_OPTIONS.test(q) && !HOW_OPEN.test(q);
+}
+// Alle Schreibweisen, die als richtig zählen: ohne Klammer, Artikel und Verhältniswort, dazu echte Alternativen
+function spellings(right, q) {
+  const out = new Set([right]);
+  const add = x => {
+    for (const t of [x, x.replace(LEAD_PREP, ''), core(x)]) {
+      out.add(t);
+      out.add(t.replace(/^−/, '-').replace(/(\d)\.(?=\d{3}(?!\d))/g, '$1')); // „−1“ und „50.000“
+      out.add(t.normalize('NFD').replace(/[\u0300-\u0307\u0309-\u036f]/g, '').normalize('NFC')); // „Québec“ ohne Akzent, ä ö ü bleiben
+      const num = /^(−?[\d.,:]+) (?:€|%|Uhr|(\p{L}+))$/u.exec(t);
+      if (num && (!num[2] || /wie viele/i.test(q))) { out.add(num[1]); out.add(num[1].replace(/\.(?=\d{3}(?!\d))/g, '')); } // Zahl ohne Einheit
+    }
+  };
+  const main = bare(right);
+  add(main);
+  // „Tube / Underground“ sind Alternativen, „3/4“ nicht. Kommas trennen nur bei Übersetzungen, sonst sind es Aufzählungen.
+  for (const p of main.split(/ \/ /)) {
+    const list = p.split(/, /);
+    (TRANSLATION.test(q) && list.every(x => x.length > 3) ? list : [p]).forEach(add);
+  }
+  if (/^wer /i.test(q) && /^\p{Lu}\p{L}+ \p{Lu}\p{L}+$/u.test(main)) add(main.split(' ')[1]); // Nachname reicht
+  // „Gegensatz (Antithese)“: auch das Wort in der Klammer allein
+  for (const [, x] of right.matchAll(/\s\(([^)]*)\)/g)) if (/^[\p{L}-]{4,}$/u.test(x)) add(x);
+  return [...out];
 }
 // Für die höheren Stufen fragt die App bewusst frei ab: schon gelernt und ≥ 30 Tage nicht gesehen
 export function wantsFree(task, today = dayNum()) {
@@ -490,7 +540,7 @@ function deepItems(today, used, maxSecs) {
   const relevantTopics = content.topics.filter(t => isUnlocked(t.id) && topicRelevant(t.id) >= 0.5);
   const reading = () => {
     const byText = {};
-    for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text) (byText[task.text] = byText[task.text] || []).push(task);
+    for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text && task.type !== 'write') (byText[task.text] = byText[task.text] || []).push(task);
     const texts = Object.entries(byText);
     if (!texts.length) return null;
     // am längsten nicht gelesener Text, Deutsch bevorzugt
@@ -691,6 +741,7 @@ export function mixTopics(items) {
 
 // Offenen Rest der Runde anpassen: Themen, die nicht mehr auf der Karte stehen, fallen weg.
 // „Unterwegs“: Papier-Aufgaben durch Kopf-Aufgaben desselben Themas ersetzen.
+// Für alles, was wegfällt, rücken Aufgaben aus dem jetzigen Stoff nach, sonst wäre der Tag sofort geschafft.
 export function adaptRound(round) {
   if (!round) return false;
   const used = new Set(round.items.map(i => i.id));
@@ -698,15 +749,35 @@ export function adaptRound(round) {
   let changed = false;
   for (const it of round.items.slice(round.idx)) {
     const task = content.tasks[it.id];
-    if (!task || !onMap(content.byTopic[task.topic])) { changed = true; continue; }
-    if (!onTheGo() || !isPaperTask(task)) { out.push(it); continue; }
+    const stays = task && onMap(content.byTopic[task.topic]);
+    if (stays && (!onTheGo() || !isPaperTask(task))) { out.push(it); continue; }
     changed = true;
-    if (it.kind === 'deep') continue;
-    const alt = pickTask(task.topic, used, { head: true });
-    if (alt) { used.add(alt.id); out.push({ ...it, id: alt.id }); }
+    const alt = stays && it.kind !== 'deep' ? pickTask(task.topic, used, { head: true }) : null;
+    if (alt) used.add(alt.id);
+    const next = alt ? { ...it, id: alt.id } : refill(used, out[out.length - 1]);
+    if (next) out.push(next);
   }
-  if (changed) { round.items = out; store.save(); }
-  return changed;
+  if (!changed) return false;
+  // Gar kein Stoff mehr: Runde leeren. Die Startseite zeigt dann „keine Aufgaben“, ein geschaffter Tag entsteht nicht.
+  if (out.length === round.idx) { out.length = 0; round.idx = 0; round.results = []; }
+  round.items = out;
+  store.save();
+  return true;
+}
+// Eine Ersatz-Aufgabe aus dem jetzigen Stoff, möglichst nicht aus dem Thema direkt davor
+function refill(used, prev) {
+  const last = prev && content.tasks[prev.id] ? content.tasks[prev.id].topic : '';
+  let pool = normalPool();
+  while (pool.length) {
+    const others = pool.filter(t => t.id !== last);
+    const t = weighted(others.length ? others : pool, c => (1.1 - topicStats(c.id).brightness) * prio(c.id) * topicRelevant(c.id) * examBoost(c.id));
+    for (let task; (task = pickTask(t.id, used, { head: onTheGo() }));) {
+      used.add(task.id);
+      if (isShort(task)) return { id: task.id, kind: 'fill' };
+    }
+    pool = pool.filter(x => x !== t); // Thema ist leer
+  }
+  return null;
 }
 
 // ---------- Fokus für die Tagesrunde ----------
@@ -743,43 +814,94 @@ export function examTopics(e) {
   if (e.topics && e.topics.length) return e.topics.map(id => content.byTopic[id]).filter(Boolean);
   return e.subject ? subjectTopics(e.subject).filter(t => isUnlocked(t.id)) : [];
 }
-// „Bereit für die Arbeit“: mittlere Helligkeit der Themen, berechnet für den Tag der Arbeit
+// „Bereit für die Arbeit“: mittlere Helligkeit der Themen, berechnet für den Tag der Arbeit, höchstens aber eine Woche voraus
 export function readiness(e, today = dayNum()) {
   const ts = examTopics(e);
   if (!ts.length || !e.date) return 0;
-  const day = Math.max(today, keyToNum(e.date) - 1);
+  // Bis zu einer fernen Prüfung wird ja weiter geübt, das Vergessen über Monate wäre irreführend.
+  const day = today + Math.max(0, Math.min(7, keyToNum(e.date) - today - 1));
   return ts.reduce((a, t) => a + topicStats(t.id, day).brightness, 0) / ts.length;
 }
-// Ein Sprint: etwa 5 Minuten aus den Themen, schwache Themen und fällige Aufgaben zuerst
+const isShort = x => x.type !== 'write' && !x.text && !x.listen; // steht für sich, ohne Text oder Tonspur
+// Lesetexte und Höraufgaben der Themen als Blöcke: alle Fragen zu EINEM Text bleiben direkt hintereinander.
+// Fällige und lange nicht geübte Texte zuerst. Ergebnis: [{ tasks, topic }]
+function mediaBlocks(topics) {
+  const today = dayNum(), by = new Map();
+  for (const t of topics) for (const task of content.taskList[t.id] || []) {
+    if (task.type === 'write' || isShort(task)) continue;
+    const key = task.text ? 't:' + task.text : 'h:' + task.listen;
+    if (!by.has(key)) by.set(key, { tasks: [], topic: t.id });
+    by.get(key).tasks.push(task);
+  }
+  const score = b => {
+    const recs = b.tasks.map(x => S().tasks[x.id]).filter(Boolean);
+    return Math.max(-1, ...recs.map(r => r.last ?? -1)) - 5 * recs.filter(r => r.due <= today).length + Math.random();
+  };
+  return [...by.values()].map(b => ({ ...b, s: score(b) })).sort((a, b) => a.s - b.s);
+}
+// Block als Aufgaben der Runde, höchstens max Fragen und etwa secs Sekunden (mindestens drei Fragen)
+function blockItems(block, kind, max, secs = Infinity) {
+  const out = []; let spent = 0;
+  for (const task of block.tasks.slice(0, max)) {
+    const e = estimate(task, !out.length);
+    if (out.length >= 3 && spent + e > secs) break;
+    out.push({ id: task.id, kind }); spent += e;
+  }
+  return { items: out, secs: spent };
+}
+// Ein Sprint: etwa 5 Minuten aus den Themen, schwache Themen und fällige Aufgaben zuerst.
+// Themen, die nur aus Lese- oder Höraufgaben bestehen, kommen als ein Text mit seinen Fragen dazu.
 export function buildSprint(topics, secs = 300, kind = 'sprint') {
   const used = new Set(); const items = []; let spent = 0, guard = 0;
-  const ts = topics.filter(t => (content.taskList[t.id] || []).length);
+  const ts = topics.filter(t => (content.taskList[t.id] || []).some(isShort));
+  const reading = topics.filter(t => !ts.includes(t));
+  // Lese- und Hör-Themen neben anderen: nur manchmal ein Text, je nach ihrem Anteil. Allein: so viele Texte, wie in die Zeit passen.
+  const texts = [];
+  const addTexts = (from, one) => {
+    for (const b of mediaBlocks(from)) {
+      const r = blockItems(b, kind, Infinity, secs - spent);
+      if (texts.length && (one || spent + r.secs > secs + 20)) break;
+      texts.push(...r.items); spent += r.secs;
+    }
+  };
+  if (!ts.length || Math.random() < reading.length / topics.length) addTexts(reading, !!ts.length);
   const count = {}; // höchstens die Hälfte aus einem Thema, sonst lässt es sich nicht mischen
   while (ts.length && spent < secs - 20 && guard++ < 60) {
     const open = ts.length > 1 ? ts.filter(c => (count[c.id] || 0) <= items.length / 2) : ts;
     const t = weighted(open, c => 1.25 - topicStats(c.id).brightness);
     const task = pickTask(t.id, used);
-    if (!task || task.type === 'write' || task.text) { if (task) used.add(task.id); continue; }
+    if (!task || !isShort(task)) { if (task) used.add(task.id); continue; }
     count[t.id] = (count[t.id] || 0) + 1;
     used.add(task.id); items.push({ id: task.id, kind }); spent += estimate(task);
   }
-  return mixTopics(items);
+  if (ts.length && !texts.length && spent < secs / 2) addTexts(topics, false); // zu wenig kurze Aufgaben
+  return [...mixTopics(items), ...texts];
 }
-// Abschluss-Test am Tag vor der Arbeit und Gesamt-Test: reihum aus allen Themen
+// Abschluss-Test am Tag vor der Arbeit und Gesamt-Test: reihum aus allen Themen.
+// Themen, die nur aus Lese- oder Höraufgaben bestehen, bekommen ihren Anteil als Block (ein Text, seine Fragen).
 export function buildCheck(topics, n = 20, kind = 'check') {
   const used = new Set(); const items = [];
-  const ts = topics.filter(t => (content.taskList[t.id] || []).length).sort(() => Math.random() - 0.5);
-  for (let round = 0; items.length < n && round < 12; round++) {
+  const ts = topics.filter(t => (content.taskList[t.id] || []).some(isShort)).sort(() => Math.random() - 0.5);
+  const media = topics.filter(t => !ts.includes(t));
+  const texts = [];
+  const addBlocks = (from, max) => {
+    for (const b of mediaBlocks(from)) {
+      const room = max - texts.length;
+      if (room >= Math.min(2, b.tasks.length)) texts.push(...blockItems(b, kind, room).items);
+    }
+  };
+  addBlocks(media, ts.length ? Math.round(n * Math.min(0.5, media.length / topics.length)) : n);
+  for (let miss = 0; ts.length && items.length + texts.length < n && miss < ts.length;) {
+    miss = 0;
     for (const t of ts) {
-      if (items.length >= n) break;
-      const task = pickTask(t.id, used);
-      if (!task) continue;
-      used.add(task.id);
-      if (task.type === 'write' || task.text || task.listen) continue;
-      items.push({ id: task.id, kind });
+      if (items.length + texts.length >= n) break;
+      let task;
+      while ((task = pickTask(t.id, used))) { used.add(task.id); if (isShort(task)) break; }
+      if (task) items.push({ id: task.id, kind }); else miss++;
     }
   }
-  return interleave(items);
+  if (ts.length) addBlocks(ts, n - items.length); // zu wenig kurze Aufgaben: mit Texten auffüllen
+  return [...interleave(items), ...texts];
 }
 // Gesamt-Test: quer durch alle gewählten Fächer und freigeschalteten Themen
 export function buildOverallCheck(n = 24) {

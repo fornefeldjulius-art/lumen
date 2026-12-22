@@ -4,7 +4,7 @@ import { store } from './store.js';
 import { content } from './content.js';
 import { textCard } from './media.js';
 import { overlay } from './nav.js';
-import { h } from './ui.js';
+import { h, syncInert, moveFocus } from './ui.js';
 
 function draft(id) {
   const w = store.state.writing || (store.state.writing = {});
@@ -32,7 +32,9 @@ export function openWriting(p, onClose) {
   const btn = h('button', 'btn primary wide s-main');
   foot.append(btn);
   root.append(top, body, foot);
-  const ov = overlay(() => { store.save(); root.hidden = true; root.replaceChildren(); document.body.style.overflow = ''; onClose && onClose(); });
+  const back = moveFocus(root);
+  syncInert();
+  const ov = overlay(() => { store.save(); root.hidden = true; root.replaceChildren(); document.body.style.overflow = ''; syncInert(); back(); onClose && onClose(); });
   const exit = () => ov.close();
   close.onclick = exit;
 
