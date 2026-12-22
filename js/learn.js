@@ -259,6 +259,26 @@ export function typoFix(taskId) {
   return true;
 }
 
+// ---------- „Woran lag’s?“ ----------
+// Freiwillige Angabe nach einer falschen Antwort: 1 nicht gewusst, 2 verrechnet (Flüchtigkeit), 3 Frage falsch gelesen
+export const WHY = { 1: 'nicht gewusst', 2: 'Flüchtigkeit', 3: 'falsch gelesen' };
+// entry: schon gemachte Angabe zu dieser Antwort. Zweimal dasselbe tippen nimmt sie zurück. Rückgabe: Eintrag oder null
+export function setWhy(taskId, w, entry = null) {
+  const st = S();
+  if (entry && (entry.w === w || !w)) { st.why = st.why.filter(x => x !== entry && x.id !== entry.id); store.save(); return null; }
+  if (entry) entry.w = w;
+  else { entry = { id: 'w' + Math.random().toString(36).slice(2, 10), t: taskId, d: dayNum(), w }; st.why.push(entry); if (st.why.length > 400) st.why.splice(0, st.why.length - 400); }
+  store.save();
+  return entry;
+}
+// Muster der letzten Tage: { n, 1: …, 2: …, 3: … }
+export function whyStats(days, today = dayNum()) {
+  const out = { n: 0, 1: 0, 2: 0, 3: 0 };
+  for (const x of S().why || []) if (x.d > today - days) { out.n++; out[x.w]++; }
+  return out;
+}
+export function whyOf(taskId) { const l = (S().why || []).filter(x => x.t === taskId); return l.length ? l[l.length - 1].w : 0; }
+
 // Schwere Aufgabe: Stufe 3 oder voraussichtlich unter 40 % Erfolg (nach dem Wert des Themas)
 export function isHard(task) {
   if (!task || !task.lv) return false;
@@ -454,7 +474,7 @@ let extraSig = '', extraMap = new Map();
 export function extraTopics() {
   const s = S(), p = s.profile, f = (s.settings || {}).focus, today = dayNum();
   const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.kidMode, p.subjects].join() : '', (s.review || []).join(),
-    f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics].join()).join(';')].join('|');
+    f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics, e.rev ? [e.rev.day, e.rev.hard].join() : ''].join()).join(';')].join('|');
   if (sig === extraSig) return extraMap;
   const m = new Map();
   const auto = (topics, subject) => {
@@ -463,9 +483,15 @@ export function extraTopics() {
   };
   if (focusState(today)) auto(f.topics, f.subject);
   for (const e of s.exams || []) if (!e.date || keyToNum(e.date) >= today) auto(e.topics, e.subject);
+  for (const id of hardTopics(today)) if (content.byTopic[id]) m.set(id, 'auto');
   for (const id of s.review || []) if (content.byTopic[id]) m.set(id, 'review');
   extraSig = sig; extraMap = m;
   return m;
+}
+// „Was kam dran?“: Themen, die in einer Prüfung schwierig waren, kommen danach vier Wochen lang öfter
+export const HARD_DAYS = 28;
+export function hardTopics(today = dayNum()) {
+  return new Set((S().exams || []).filter(e => e.rev && today - e.rev.day < HARD_DAYS).flatMap(e => e.rev.hard));
 }
 // Gehört das Thema auf meine Karte (und damit in Tagesrunde, Album und Tests)?
 export function onMap(t) { return !!t && (t.own || inPlan(t) || extraTopics().has(t.id)); }
@@ -602,7 +628,8 @@ function buildRoundInner({ bonus = false } = {}) {
   const pool = normalPool();
   const poolIds = new Set(pool.map(t => t.id));
   const plan = planTopicsNow(today); // Themen dieser Woche aus dem Fahrplan kommen öfter
-  const weight = id => prio(id) * topicRelevant(id) * Math.max(examBoost(id, today), plan.has(id) ? 3 : 1);
+  const hard = hardTopics(today);     // schwierig in der letzten Prüfung
+  const weight = id => prio(id) * topicRelevant(id) * Math.max(examBoost(id, today), plan.has(id) || hard.has(id) ? 3 : 1);
 
   // Fokus (nie automatisch, nur wenn selbst gewählt)
   const focus = !bonus && !kidMode() ? focusState(today) : null;
@@ -904,6 +931,30 @@ export function buildCheck(topics, n = 20, kind = 'check') {
   }
   if (ts.length) addBlocks(ts, n - items.length); // zu wenig kurze Aufgaben: mit Texten auffüllen
   return [...interleave(items), ...texts];
+}
+// Generalprobe: Aufgaben für einen Prüfungsteil. parts: [{ themen, bloecke, max }] für Texte, Hörtexte und Aufgaben mit Kontext,
+// [{ themen, aufgaben, hilfe }] für einzelne Aufgaben. Lange nicht gesehene zuerst, ohne Selbstbewertung und Gedächtnisspiele.
+export function probeItems(parts) {
+  const out = [], used = new Set();
+  const fits = (x, s) => !['short', 'write', ...MEMORY_TYPES].includes(x.type) && (!s.hilfe || x.aid === s.hilfe) && !used.has(x.id);
+  const take = x => { used.add(x.id); out.push(x.id); };
+  for (const s of parts || []) {
+    const topics = s.themen.map(id => content.byTopic[id]).filter(Boolean);
+    if (s.bloecke) {
+      let n = 0;
+      for (const b of mediaBlocks(topics)) {
+        const ts = b.tasks.filter(x => fits(x, s)).slice(0, s.max || 10);
+        if (ts.length < 3) continue;
+        ts.forEach(take);
+        if (++n >= s.bloecke) break;
+      }
+      continue;
+    }
+    const lists = topics.map(t => (content.taskList[t.id] || []).filter(x => isShort(x) && fits(x, s))
+      .map(x => [x, ((S().tasks[x.id] || {}).last ?? -30) + Math.random() * 20]).sort((a, b) => a[1] - b[1]).map(x => x[0])).filter(l => l.length).sort(() => Math.random() - 0.5);
+    for (let i = 0, n = 0; n < s.aufgaben && lists.some(l => l.length); i++) { const x = lists[i % lists.length].shift(); if (x) { take(x); n++; } }
+  }
+  return out;
 }
 // Gesamt-Test: quer durch alle gewählten Fächer und freigeschalteten Themen
 export function buildOverallCheck(n = 24) {

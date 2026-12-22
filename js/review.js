@@ -3,7 +3,7 @@ import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, row, group, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant } from './learn.js';
+import { whyStats, whyOf, WHY, mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant } from './learn.js';
 import { runSession, examSecs } from './session.js';
 import { albumCounts, questionText, emptyRound } from './album.js';
 
@@ -26,8 +26,9 @@ export function renderMistakes(view) {
   const b = h('button', 'btn primary wide', `Fehler wiederholen · ${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}`);
   b.onclick = () => practiseMistakes('/fehler');
   box.append(b);
+  const why = whyCard(30); if (why) box.append(why);
   const line = x => {
-    const r = row({ title: qText(x.task).slice(0, 140), sub: `${content.byTopic[x.task.topic].name} · ${x.wrong}× falsch · ${rel(x.last)}`, onClick: () => runSession({ items: [{ id: x.id, kind: 'fehler' }], onEnd: () => navigate('/fehler') }) });
+    const r = row({ title: qText(x.task).slice(0, 140), sub: `${content.byTopic[x.task.topic].name} · ${x.wrong}× falsch${whyOf(x.id) ? ' · ' + WHY[whyOf(x.id)] : ''} · ${rel(x.last)}`, onClick: () => runSession({ items: [{ id: x.id, kind: 'fehler' }], onEnd: () => navigate('/fehler') }) });
     r.classList.add('quiet');
     return r;
   };
@@ -39,6 +40,22 @@ export function renderMistakes(view) {
     box.append(more);
   }
   view.append(box);
+}
+
+// „Woran lag’s?“: Muster aus den freiwilligen Angaben nach falschen Antworten (ab 3 Angaben)
+export function whyCard(days) {
+  const s = whyStats(days);
+  if (s.n < 3) return null;
+  const c = h('div', 'card stack-s');
+  c.append(h('h2', null, 'Woran lag’s?'), h('p', 'muted small', `${s.n} Angaben aus den letzten ${days} Tagen`));
+  const kv = h('div', 'kv kv3');
+  for (const [w, l] of [[1, 'nicht gewusst'], [2, 'Flüchtig\u00adkeit'], [3, 'falsch gelesen']]) { const d = h('div'); d.append(h('b', null, String(s[w])), h('span', null, l)); kv.append(d); }
+  const top = [1, 2, 3].find(w => s[w] >= s.n / 2);
+  c.append(kv, h('p', 'small', top === 1 ? 'Meistens hat Wissen gefehlt. Dagegen hilft Wiederholen, am besten jeden Tag ein bisschen.'
+    : top === 2 ? 'Meistens war es Flüchtigkeit. Du kannst den Stoff: Prüf dein Ergebnis zum Schluss mit einer Probe oder einem Überschlag.'
+      : top === 3 ? 'Meistens war die Frage falsch gelesen. Lies sie zweimal und achte darauf, was genau gesucht ist.'
+        : 'Es ist gemischt. Lies die Frage zweimal und prüf dein Ergebnis kurz, dann bleiben nur die echten Lücken.'));
+  return c;
 }
 
 // ---------- Suche ----------
@@ -169,6 +186,7 @@ export function renderWeek(view) {
     b.onclick = () => { const items = buildCheck(w.weak.map(x => x.t), 9, 'weak'); if (items.length) runSession({ items, pause: { label: 'Schwachstellen' }, onEnd: () => navigate('/rueckblick') }); };
     box.append(g, b);
   } else box.append(h('p', 'muted', 'Gerade gibt es keine echten Schwachstellen. Weiter so.'));
+  const why = whyCard(7); if (why) box.append(why);
   view.append(box);
 }
 

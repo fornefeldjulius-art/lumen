@@ -1,0 +1,567 @@
+{
+ "id": "msa-kontexte",
+ "titel": "Mathe: Aufgaben mit Kontext (ZP10, Teil 2)",
+ "stufe": "abschluss10",
+ "fach": "mathe",
+ "klassen": [
+  9,
+  10
+ ],
+ "schulformen": [
+  "alle"
+ ],
+ "niveau": "beide",
+ "grundlage": "Aufbau nach den Vorgaben für die ZP10 Mathematik NRW 2027 (zweiter Prüfungsteil), eigene Aufgaben",
+ "texte": {
+  "mk-tarife": {
+   "titel": "Zwei Handytarife",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Mia vergleicht zwei Tarife für mobiles Internet.",
+    "Tarif S: 6 € Grundpreis im Monat, dazu 2 € pro Gigabyte.",
+    "Tarif L: 15 € Grundpreis im Monat, dazu 0,50 € pro Gigabyte.",
+    "x steht für die Zahl der Gigabyte, y für die Kosten in Euro."
+   ]
+  },
+  "mk-bruecke": {
+   "titel": "Die Bogenbrücke",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Ein Brückenbogen über einem Kanal hat die Form einer Parabel.",
+    "Sie wird durch f(x) = −0,02x² + 8 beschrieben.",
+    "x ist der Abstand von der Mitte in Metern, f(x) die Höhe des Bogens",
+    "über dem Wasser in Metern. Die Wasseroberfläche liegt auf der x-Achse."
+   ]
+  },
+  "mk-kerzen": {
+   "titel": "Kerzen für den Weihnachtsmarkt",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Eine Klasse gießt Kerzen für den Weihnachtsmarkt.",
+    "Die Zylinder-Kerze hat einen Radius von 3 cm und ist 10 cm hoch.",
+    "Die Kegel-Kerze hat denselben Radius und dieselbe Höhe.",
+    "1 cm³ Wachs wiegt 0,95 g. Ein Kilogramm Wachs kostet 8 €."
+   ]
+  },
+  "mk-auto": {
+   "titel": "Wertverlust beim Auto",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Familie Yilmaz kauft ein neues Auto für 24.000 €.",
+    "Es verliert jedes Jahr 15 % an Wert, immer bezogen auf den",
+    "Wert vom Jahr davor."
+   ]
+  },
+  "mk-seilbahn": {
+   "titel": "Die Seilbahn",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Eine Seilbahn startet an der Talstation auf 620 m Höhe",
+    "und endet an der Bergstation auf 1.220 m Höhe.",
+    "Auf der Karte (waagerecht gemessen) sind die Stationen 1.500 m entfernt.",
+    "Das Seil wird vereinfacht als gerade Strecke betrachtet.",
+    "Die Gondel fährt 5 m pro Sekunde."
+   ]
+  },
+  "mk-gluecksrad": {
+   "titel": "Das Glücksrad auf dem Schulfest",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Die 10b baut ein Glücksrad mit zehn gleich großen Feldern:",
+    "2 goldene, 3 blaue und 5 graue.",
+    "Gold: Preis im Wert von 3 €. Blau: Preis im Wert von 0,50 €.",
+    "Grau: kein Preis. Einmal drehen kostet 1 €."
+   ]
+  },
+  "mk-klassenfahrt": {
+   "titel": "Kosten der Klassenfahrt",
+   "art": "Aufgabe mit Kontext",
+   "zeilen": [
+    "Die 10a plant ihre Klassenfahrt mit einer Tabellenkalkulation.",
+    "Es fahren 25 Schülerinnen und Schüler mit.",
+    "Zeile 1: A1 Posten | B1 Preis pro Person | C1 Anzahl | D1 Summe",
+    "Zeile 2: A2 Bus | B2 18,00 € | C2 25 | D2 450,00 €",
+    "Zeile 3: A3 Unterkunft | B3 52,50 € | C3 25 | D3 …",
+    "Zeile 4: A4 Eintritte | B4 9,00 € | C4 25 | D4 225,00 €",
+    "Zeile 5: A5 Gesamt | D5 …"
+   ]
+  }
+ },
+ "knoten": [
+  {
+   "id": "msa-kontexte",
+   "titel": "Aufgaben mit Kontext",
+   "ebene": "pruefung",
+   "voraussetzungen": [
+    "msa-linear",
+    "msa-prozent"
+   ],
+   "aufgaben": [
+    {
+     "id": "mkt-001",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Wie viel kostet Tarif S bei 4 Gigabyte im Monat?",
+     "text": "mk-tarife",
+     "einheit": "€",
+     "loesung": 14,
+     "erklaerung": "6 € + 4 · 2 € = 14 €."
+    },
+    {
+     "id": "mkt-002",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "b) Welche Gleichung beschreibt die Kosten von Tarif L?",
+     "text": "mk-tarife",
+     "optionen": [
+      "y = 0,5x + 15",
+      "y = 15x + 0,5",
+      "y = 15,5x",
+      "y = 0,5x − 15"
+     ],
+     "loesung": "y = 0,5x + 15",
+     "erklaerung": "Der Grundpreis ist der y-Achsenabschnitt (15), der Preis pro Gigabyte die Steigung (0,5)."
+    },
+    {
+     "id": "mkt-003",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "c) Mia hat 22 € für Tarif L bezahlt. Wie viele Gigabyte hat sie verbraucht?",
+     "text": "mk-tarife",
+     "einheit": "GB",
+     "loesung": 14,
+     "erklaerung": "22 = 0,5x + 15. Minus 15: 7 = 0,5x. Geteilt durch 0,5: x = 14."
+    },
+    {
+     "id": "mkt-004",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "d) Bei wie vielen Gigabyte kosten beide Tarife gleich viel?",
+     "text": "mk-tarife",
+     "einheit": "GB",
+     "loesung": 6,
+     "erklaerung": "Gleichsetzen: 2x + 6 = 0,5x + 15. Also 1,5x = 9 und x = 6."
+    },
+    {
+     "id": "mkt-005",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "e) Mia braucht 12 Gigabyte im Monat. Um wie viel Prozent ist Tarif L dann günstiger als Tarif S?",
+     "text": "mk-tarife",
+     "toleranz": 0.01,
+     "einheit": "%",
+     "loesung": 30,
+     "erklaerung": "Tarif S: 6 + 24 = 30 €. Tarif L: 15 + 6 = 21 €. Unterschied: 9 €. 9 : 30 = 0,3 = 30 %."
+    },
+    {
+     "id": "mkt-006",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Wie hoch ist der Bogen in der Mitte?",
+     "text": "mk-bruecke",
+     "einheit": "m",
+     "loesung": 8,
+     "erklaerung": "In der Mitte ist x = 0, also f(0) = 8."
+    },
+    {
+     "id": "mkt-007",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "b) Woran erkennst du in der Gleichung, dass die Parabel nach unten geöffnet ist?",
+     "text": "mk-bruecke",
+     "optionen": [
+      "Der Faktor vor x² ist negativ.",
+      "Die Zahl 8 ist positiv.",
+      "Der Faktor vor x² ist kleiner als 1.",
+      "Es gibt kein x ohne Quadrat."
+     ],
+     "loesung": "Der Faktor vor x² ist negativ.",
+     "erklaerung": "Das Vorzeichen vor x² bestimmt die Öffnung: Minus heißt nach unten geöffnet."
+    },
+    {
+     "id": "mkt-008",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "c) Wie hoch ist der Bogen 10 m von der Mitte entfernt?",
+     "text": "mk-bruecke",
+     "einheit": "m",
+     "loesung": 6,
+     "erklaerung": "f(10) = −0,02 · 100 + 8 = −2 + 8 = 6."
+    },
+    {
+     "id": "mkt-009",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "d) Wie breit ist der Bogen auf Höhe der Wasseroberfläche?",
+     "text": "mk-bruecke",
+     "einheit": "m",
+     "loesung": 40,
+     "erklaerung": "Nullstellen: 0,02x² = 8, also x² = 400 und x = ±20. Von −20 bis 20 sind es 40 m."
+    },
+    {
+     "id": "mkt-010",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "e) Ein Schiff ragt 5 m hoch aus dem Wasser. Wie breit ist der Bogen in dieser Höhe? (eine Nachkommastelle)",
+     "text": "mk-bruecke",
+     "toleranz": 0.1,
+     "einheit": "m",
+     "loesung": 24.5,
+     "erklaerung": "−0,02x² + 8 = 5, also x² = 3 : 0,02 = 150 und x ≈ ±12,25. Breite: 2 · 12,25 ≈ 24,5 m."
+    },
+    {
+     "id": "mkt-011",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Welches Volumen hat die Zylinder-Kerze? (auf ganze cm³)",
+     "text": "mk-kerzen",
+     "toleranz": 1,
+     "einheit": "cm³",
+     "loesung": 283,
+     "erklaerung": "V = π · r² · h = π · 3² · 10 ≈ 283 cm³."
+    },
+    {
+     "id": "mkt-012",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "b) Wie schwer ist die Zylinder-Kerze? (auf ganze Gramm)",
+     "text": "mk-kerzen",
+     "toleranz": 2,
+     "einheit": "g",
+     "loesung": 269,
+     "erklaerung": "282,7 cm³ · 0,95 g ≈ 269 g."
+    },
+    {
+     "id": "mkt-013",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "c) Wie viele Kegel-Kerzen lassen sich aus dem Wachs einer Zylinder-Kerze gießen?",
+     "text": "mk-kerzen",
+     "optionen": [
+      "3",
+      "2",
+      "4",
+      "6"
+     ],
+     "loesung": "3",
+     "erklaerung": "Kegel: V = 1/3 · π · r² · h. Das ist genau ein Drittel des Zylinders."
+    },
+    {
+     "id": "mkt-014",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "d) Um die Mantelfläche der Zylinder-Kerze soll Papier geklebt werden. Wie groß ist die Fläche? (auf ganze cm²)",
+     "text": "mk-kerzen",
+     "toleranz": 1,
+     "einheit": "cm²",
+     "loesung": 188,
+     "erklaerung": "M = 2 · π · r · h = 2 · π · 3 · 10 ≈ 188 cm²."
+    },
+    {
+     "id": "mkt-015",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "e) Wie viel kostet das Wachs für 40 Zylinder-Kerzen? (auf ganze Euro)",
+     "text": "mk-kerzen",
+     "toleranz": 1,
+     "einheit": "€",
+     "loesung": 86,
+     "erklaerung": "Eine Kerze braucht etwa 0,2686 kg Wachs, 40 Kerzen etwa 10,74 kg. 10,74 · 8 € ≈ 86 €."
+    },
+    {
+     "id": "mkt-016",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Wie viel ist das Auto nach einem Jahr noch wert?",
+     "text": "mk-auto",
+     "einheit": "€",
+     "loesung": 20400,
+     "erklaerung": "24.000 € · 0,85 = 20.400 €."
+    },
+    {
+     "id": "mkt-017",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "b) Welcher Term beschreibt den Wert nach n Jahren?",
+     "text": "mk-auto",
+     "optionen": [
+      "24.000 · 0,85ⁿ",
+      "24.000 · 0,15ⁿ",
+      "24.000 − 0,85 · n",
+      "24.000 · 1,15ⁿ"
+     ],
+     "loesung": "24.000 · 0,85ⁿ",
+     "erklaerung": "Es bleiben jedes Jahr 100 % − 15 % = 85 %. Der Wachstumsfaktor ist 0,85."
+    },
+    {
+     "id": "mkt-018",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "c) Wie viel ist das Auto nach 4 Jahren noch wert? (auf ganze Euro)",
+     "text": "mk-auto",
+     "toleranz": 1,
+     "einheit": "€",
+     "loesung": 12528,
+     "erklaerung": "24.000 · 0,85⁴ ≈ 12.528 €."
+    },
+    {
+     "id": "mkt-019",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "d) Nach wie vielen vollen Jahren ist das Auto zum ersten Mal weniger als halb so viel wert wie neu?",
+     "text": "mk-auto",
+     "einheit": "Jahre",
+     "loesung": 5,
+     "erklaerung": "Ausprobieren: 0,85⁴ ≈ 0,522 und 0,85⁵ ≈ 0,444. Nach 5 Jahren ist der Wert unter 50 %."
+    },
+    {
+     "id": "mkt-020",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "e) Ein anderes Auto ist in einem Jahr von 18.000 € auf 14.400 € gefallen. Wie viel Prozent hat es verloren?",
+     "text": "mk-auto",
+     "einheit": "%",
+     "loesung": 20,
+     "erklaerung": "14.400 : 18.000 = 0,8. Es bleiben 80 %, also hat es 20 % verloren."
+    },
+    {
+     "id": "mkt-021",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Wie groß ist der Höhenunterschied zwischen den Stationen?",
+     "text": "mk-seilbahn",
+     "einheit": "m",
+     "loesung": 600,
+     "erklaerung": "1.220 m − 620 m = 600 m."
+    },
+    {
+     "id": "mkt-022",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "b) Wie lang ist das Seil? (auf ganze Meter)",
+     "text": "mk-seilbahn",
+     "toleranz": 1,
+     "einheit": "m",
+     "loesung": 1616,
+     "erklaerung": "Pythagoras: s² = 1.500² + 600² = 2.610.000, also s ≈ 1.616 m."
+    },
+    {
+     "id": "mkt-023",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "c) Unter welchem Winkel steigt das Seil an? (eine Nachkommastelle)",
+     "text": "mk-seilbahn",
+     "toleranz": 0.1,
+     "einheit": "°",
+     "loesung": 21.8,
+     "erklaerung": "tan α = 600 : 1.500 = 0,4, also α ≈ 21,8°."
+    },
+    {
+     "id": "mkt-024",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "d) Wie viel Prozent Steigung hat das Seil?",
+     "text": "mk-seilbahn",
+     "einheit": "%",
+     "loesung": 40,
+     "erklaerung": "Steigung = Höhenunterschied : waagerechte Entfernung = 600 : 1.500 = 0,4 = 40 %."
+    },
+    {
+     "id": "mkt-025",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "e) Wie viele Minuten dauert eine Fahrt? (eine Nachkommastelle)",
+     "text": "mk-seilbahn",
+     "toleranz": 0.1,
+     "einheit": "min",
+     "loesung": 5.4,
+     "erklaerung": "1.616 m : 5 m/s ≈ 323 s. Geteilt durch 60 sind das etwa 5,4 Minuten."
+    },
+    {
+     "id": "mkt-026",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Wie groß ist die Wahrscheinlichkeit für Gold? (in Prozent)",
+     "text": "mk-gluecksrad",
+     "einheit": "%",
+     "loesung": 20,
+     "erklaerung": "2 von 10 Feldern sind golden: 2/10 = 0,2 = 20 %."
+    },
+    {
+     "id": "mkt-027",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "b) Emre dreht zweimal. Wie groß ist die Wahrscheinlichkeit für zweimal Gold? (in Prozent)",
+     "text": "mk-gluecksrad",
+     "toleranz": 0.001,
+     "einheit": "%",
+     "loesung": 4,
+     "erklaerung": "Pfadregel: 0,2 · 0,2 = 0,04 = 4 %."
+    },
+    {
+     "id": "mkt-028",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "c) Wie groß ist die Wahrscheinlichkeit, bei zwei Drehungen mindestens einmal Gold zu treffen? (in Prozent)",
+     "text": "mk-gluecksrad",
+     "toleranz": 0.001,
+     "einheit": "%",
+     "loesung": 36,
+     "erklaerung": "Gegenereignis: zweimal kein Gold = 0,8 · 0,8 = 0,64. 1 − 0,64 = 0,36 = 36 %."
+    },
+    {
+     "id": "mkt-029",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "d) Das Rad wird 200-mal gedreht. Wie oft ist Gold zu erwarten?",
+     "text": "mk-gluecksrad",
+     "loesung": 40,
+     "erklaerung": "200 · 0,2 = 40."
+    },
+    {
+     "id": "mkt-030",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "e) Welchen Gewinn kann die Klasse bei 200 Drehungen erwarten?",
+     "text": "mk-gluecksrad",
+     "einheit": "€",
+     "loesung": 50,
+     "erklaerung": "Einnahmen: 200 €. Ausgaben: 40 · 3 € + 60 · 0,50 € = 150 €. Gewinn: 50 €."
+    },
+    {
+     "id": "mkt-031",
+     "typ": "zahl",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "a) Welcher Betrag gehört in Zelle D3?",
+     "text": "mk-klassenfahrt",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 1312.5,
+     "erklaerung": "52,50 € · 25 = 1.312,50 €."
+    },
+    {
+     "id": "mkt-032",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 1,
+     "hilfsmittel": "mit",
+     "frage": "b) Mit welcher Formel wird D2 berechnet?",
+     "text": "mk-klassenfahrt",
+     "optionen": [
+      "=B2*C2",
+      "=B2+C2",
+      "=B1*C1",
+      "=D2*C2"
+     ],
+     "loesung": "=B2*C2",
+     "erklaerung": "Preis pro Person mal Anzahl. Formeln beginnen mit einem Gleichheitszeichen."
+    },
+    {
+     "id": "mkt-033",
+     "typ": "mc",
+     "modus": "kopf",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "c) Welche Formel berechnet die Gesamtkosten in D5?",
+     "text": "mk-klassenfahrt",
+     "optionen": [
+      "=SUMME(D2:D4)",
+      "=SUMME(B2:B4)",
+      "=D2*D3*D4",
+      "=SUMME(D2:D5)"
+     ],
+     "loesung": "=SUMME(D2:D4)",
+     "erklaerung": "Addiert werden die Summen in D2, D3 und D4. D5 selbst darf nicht dabei sein."
+    },
+    {
+     "id": "mkt-034",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 2,
+     "hilfsmittel": "mit",
+     "frage": "d) Wie viel Prozent der Gesamtkosten entfallen auf die Unterkunft? (auf ganze Prozent)",
+     "text": "mk-klassenfahrt",
+     "toleranz": 0.5,
+     "einheit": "%",
+     "loesung": 66,
+     "erklaerung": "Gesamt: 450 + 1.312,50 + 225 = 1.987,50 €. 1.312,50 : 1.987,50 ≈ 0,66 = 66 %."
+    },
+    {
+     "id": "mkt-035",
+     "typ": "zahl",
+     "modus": "papier",
+     "schwierigkeit": 3,
+     "hilfsmittel": "mit",
+     "frage": "e) Der Förderverein übernimmt 20 % der Gesamtkosten. Wie viel zahlt jede Person noch?",
+     "text": "mk-klassenfahrt",
+     "toleranz": 0.001,
+     "einheit": "€",
+     "loesung": 63.6,
+     "erklaerung": "Pro Person: 18 + 52,50 + 9 = 79,50 €. Davon 80 %: 79,50 € · 0,8 = 63,60 €."
+    }
+   ]
+  }
+ ]
+}

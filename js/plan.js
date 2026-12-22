@@ -22,7 +22,7 @@ export function zpModule(today = dayNum()) {
       && T.liste.some(t => keyToNum(examDate(t)) >= today);
   }) || null;
 }
-const isZp = e => /\bZP\s?10\b|\bZAP\b|zentrale pr/i.test(e.name);
+export const isZp = e => /\bZP\s?10\b|\bZAP\b|zentrale pr/i.test(e.name);
 // Schon eingetragene Prüfung zu einem Termin: am richtigen Tag (auch Nachschreibtag) oder mit ZP10 im Namen
 function examFor(t) {
   const own = S().exams.filter(e => e.date && e.subject === t.fach);

@@ -7,9 +7,11 @@ import { topicStats, isUnlocked, refreshSet } from './learn.js';
 import { runSession } from './session.js';
 import { openWriting, writingStatus } from './write.js';
 import { profile, suggestModules } from './profile.js';
-import { examList, daysLeft } from './exams.js';
+import { examList, daysLeft, askCard } from './exams.js';
 import { workDue, workCard } from './focus.js';
 import { datesCard, planRow } from './fahrplan.js';
+import { probeRows, runningRow } from './probe.js';
+import { spickReady } from './spick.js';
 
 const modById = id => content.modules.find(m => m.id === id);
 export function myModules() {
@@ -36,7 +38,10 @@ export function renderTrainer(view) {
   const addBtn = primary => { const b = h('button', 'btn wide' + (primary ? ' primary' : ''), 'Prüfung eintragen'); b.onclick = add; return b; };
   const dates = datesCard('/pruefen', { primary: !main }), plan = planRow();
   if (main) box.append(workCard(main, again));
-  box.append(...[dates, plan].filter(Boolean));
+  // Am Abend davor (nach dem Abschluss-Test) und am Tag selbst: Spickzettel
+  const soon = store.state.exams.filter(e => spickReady(e) && daysLeft(e) <= 1 && !workDue(e));
+  if (soon.length) box.append(group('', soon.map(e => row({ title: 'Spickzettel ' + e.name, sub: `${daysLeft(e) ? 'Morgen' : 'Heute'} ist es so weit. Das Wichtigste auf einer Seite`, onClick: () => navigate('/spickzettel/' + e.id) }))));
+  box.append(...[runningRow(), askCard('/pruefen'), dates, plan].filter(Boolean));
   if (!store.state.exams.length) box.append(empty('Noch keine Prüfungen.', 'Prüfung eintragen', add, !dates));
   else if (main) box.append(...examList(main), addBtn(false));
   else box.append(addBtn(!dates), ...examList());
@@ -128,6 +133,7 @@ export function renderModule(view, id) {
   if (!m) { box.append(pageHead('Modul', { back }), empty('Dieses Modul gibt es nicht.', 'Zu den Prüfungen', () => navigate('/pruefen'))); view.append(box); return; }
   box.append(pageHead(m.name, { back, sub: [m.region, m.long].filter(Boolean).join(' · ') }));
   if (m.termine) box.append(...[datesCard('/modul/' + m.id, { hidden: true }), planRow()].filter(Boolean));
+  if (m.probe) box.append(group('Generalprobe mit echter Zeit', probeRows(m)));
   // Haupt-Knopf ist nur der erste Übungs-Knopf der Seite
   let used = false;
   const btnClass = ok => { const c = 'btn wide' + (ok && !used ? ' primary' : ''); if (ok) used = true; return c; };
@@ -139,7 +145,7 @@ export function renderModule(view, id) {
     box.append(c);
   }
   const g = h('section', 'group');
-  g.append(h('h2', 'group-title', 'Bereiche'), ...m.sections.map(section));
+  g.append(h('h2', 'group-title', 'Bereiche'), ...m.sections.map(s => section(s, s.fach === 'de' ? m.wahlhilfe : null)));
   if (m.sections.length === 1) g.querySelector('.fold').open = true;
   box.append(g);
   view.append(box);
@@ -235,7 +241,7 @@ function startMode(pool, n, weights, onDone) {
 }
 
 // Ein Bereich zum Aufklappen: Themen und Schreibaufgaben, antippen startet sie
-function section(s) {
+function section(s, help = null) {
   const body = [];
   if (s.note) body.push(h('p', 'muted small', s.note));
   const topics = (s.topics || []).filter(tid => content.byTopic[tid]);
@@ -253,6 +259,7 @@ function section(s) {
     const l = h('div', 'rows');
     l.append(...ws.map(p => row({ title: p.title, sub: `${p.label} · ${writingStatus(p.id)}`, onClick: () => openWriting(p, () => navigate(back, { replace: true })) })));
     body.push(h('p', 'eyebrow', 'Schreiben mit Musterlösung und Checkliste'), l);
+    if (help) body.push(fold(help.titel, help.punkte.map(x => h('p', 'small', x)), 'Typ 4a, 2 oder 4b'));
   }
   return fold(s.title, body, [rows.length ? (rows.length === 1 ? 'Ein Thema' : `${rows.length} Themen`) : '', ws.length ? (ws.length === 1 ? 'eine Schreibaufgabe' : `${ws.length} Schreibaufgaben`) : ''].filter(Boolean).join(' · '));
 }

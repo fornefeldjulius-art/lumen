@@ -58,7 +58,13 @@
    ],
    "writing": [
     "w-de-4a",
+    "w-de-4a2",
+    "w-de-4a3",
     "w-de-4b",
+    "w-de-2b",
+    "w-de-2c",
+    "w-de-4b1",
+    "w-de-4b2",
     "w-de-sn"
    ],
    "fach": "de"
@@ -97,7 +103,8 @@
     "ma-trigo",
     "ma-statistik",
     "ma-wahrsch",
-    "msa-baumdiagramm"
+    "msa-baumdiagramm",
+    "msa-kontexte"
    ],
    "fach": "ma"
   },
@@ -117,6 +124,9 @@
     "en-falsefriends"
    ],
    "writing": [
+    "w-en-zp1",
+    "w-en-zp2",
+    "w-en-zp3",
     "w-en-comment",
     "w-en-email",
     "w-en-letter",
@@ -127,5 +137,166 @@
    ],
    "fach": "en"
   }
- ]
+ ],
+ "probeQuelle": "Aufbau nach den Vorgaben für 2027, Zeiten nach den Durchführungsfolien 2026 des Schulministeriums NRW (Mittlerer Schulabschluss). Alle Aufgaben sind eigene Übungsaufgaben.",
+ "probe": {
+  "de": {
+   "auswahl": 10,
+   "restzeit": true,
+   "teile": [
+    {
+     "titel": "Teil 1 · Leseverstehen",
+     "min": 30,
+     "hilfen": "Wörterbuch zur deutschen Rechtschreibung",
+     "aufgaben": [
+      {
+       "themen": [
+        "de-lesen",
+        "md-lesen-sachtext",
+        "md-lesen-literatur",
+        "md-diagramme"
+       ],
+       "bloecke": 3,
+       "max": 7
+      }
+     ]
+    },
+    {
+     "titel": "Teil 2 · Schreiben",
+     "min": 130,
+     "plus": "120 und 10 Bonus",
+     "hilfen": "Wörterbuch zur deutschen Rechtschreibung",
+     "jetzt": "Du wählst eine von zwei Aufgaben und schreibst dazu einen längeren Text. Ein Rechtschreibwörterbuch ist erlaubt.",
+     "aufgaben": [],
+     "wahl": [
+      [
+       "w-de-4a",
+       "w-de-4a2",
+       "w-de-4a3"
+      ],
+      [
+       "w-de-4b",
+       "w-de-2b",
+       "w-de-2c",
+       "w-de-4b1",
+       "w-de-4b2"
+      ]
+     ]
+    }
+   ]
+  },
+  "ma": {
+   "auswahl": 0,
+   "restzeit": true,
+   "teile": [
+    {
+     "titel": "Teil 1 · Basisaufgaben",
+     "min": 30,
+     "hilfen": "nur Zirkel und Geodreieck",
+     "aufgaben": [
+      {
+       "themen": [
+        "msa-kopfrechnen",
+        "msa-brueche",
+        "msa-prozent",
+        "msa-terme",
+        "msa-potenzen",
+        "msa-gleichungen",
+        "msa-flaechen",
+        "msa-koerper",
+        "msa-pythagoras",
+        "msa-linear",
+        "msa-wahrscheinlichkeit",
+        "msa-statistik"
+       ],
+       "hilfe": "ohne",
+       "aufgaben": 16
+      }
+     ]
+    },
+    {
+     "titel": "Teil 2 · Aufgaben mit Kontext",
+     "min": 100,
+     "plus": "90 und 10 Bonus",
+     "hilfen": "Taschenrechner, Formelsammlung, Zirkel und Geodreieck",
+     "jetzt": "Jetzt sind Taschenrechner und Formelsammlung erlaubt. Leg beides bereit.",
+     "aufgaben": [
+      {
+       "themen": [
+        "msa-kontexte"
+       ],
+       "bloecke": 4,
+       "max": 6
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "auswahl": 0,
+   "restzeit": false,
+   "rat": "Teil dir Teil 2 ein: etwa 40 Minuten für Lesen und Wortschatz, der Rest fürs Schreiben.",
+   "teile": [
+    {
+     "titel": "Teil 1 · Hörverstehen",
+     "min": 20,
+     "hilfen": "keine Wörterbücher",
+     "aufgaben": [
+      {
+       "themen": [
+        "en-hoeren",
+        "me-listening"
+       ],
+       "bloecke": 2,
+       "max": 6
+      }
+     ]
+    },
+    {
+     "titel": "Teil 2 · Lesen, Wortschatz, Schreiben",
+     "min": 120,
+     "plus": "100, dazu 10 Auswahl und 10 Bonus",
+     "hilfen": "keine Wörterbücher",
+     "jetzt": "Erst kommen Fragen zu einem Text und zum Wortschatz, danach die Schreibaufgabe mit drei Teilen. Alles läuft auf einer Uhr. Wörterbücher sind nicht erlaubt.",
+     "aufgaben": [
+      {
+       "themen": [
+        "en-lesen",
+        "me-reading"
+       ],
+       "bloecke": 1,
+       "max": 8
+      },
+      {
+       "themen": [
+        "en-media",
+        "en-environment",
+        "en-travel",
+        "en-feelings",
+        "en-everyday"
+       ],
+       "aufgaben": 10
+      }
+     ],
+     "wahl": [
+      [
+       "w-en-zp1",
+       "w-en-zp2",
+       "w-en-zp3"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "wahlhilfe": {
+  "titel": "Welche Aufgabe wähle ich?",
+  "punkte": [
+   "Nimm Aufgabentyp 4a, wenn du die Geschichte oder das Gedicht beim ersten Lesen verstehst und dir gleich zwei sprachliche Mittel mit ihrer Wirkung einfallen.",
+   "Nimm Aufgabentyp 2 oder 4b, wenn du lieber sachlich schreibst und gut aus mehreren Texten und Zahlen auswählen kannst.",
+   "Typ 2: Du schreibst einen informierenden Text für Leser, die das Thema nicht kennen. Deine Meinung gehört nicht in den Hauptteil.",
+   "Typ 4b: Du wertest Texte und Zahlen aus, vergleichst sie und nimmst am Ende begründet Stellung.",
+   "Überflieg beide Aufgaben und schreib zu jeder drei Stichworte auf. Wo dir mehr einfällt, bleibst du. Danach nicht mehr wechseln."
+  ]
+ }
 }

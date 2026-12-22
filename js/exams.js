@@ -5,9 +5,13 @@ import { content } from './content.js';
 import { h, pageHead, row, group, fold, empty, toast } from './ui.js';
 import { navigate } from './nav.js';
 import { FAECHER, TRAINING, fachName, profile } from './profile.js';
-import { pickerTopics, examTopics, readiness, resetUnstartedRound, refreshUnlocks } from './learn.js';
+import { pickerTopics, examTopics, readiness, resetUnstartedRound, refreshUnlocks, buildSprint, HARD_DAYS } from './learn.js';
+import { runSession } from './session.js';
 import { workDue, workCard } from './focus.js';
 import { startExam } from './review.js';
+import { zpModule, isZp } from './plan.js';
+import { probeRows } from './probe.js';
+import { spickReady } from './spick.js';
 export const KINDS = [['klassenarbeit', 'Klassenarbeit'], ['test', 'Test'], ['pruefung', 'Prüfung']];
 
 export const newExamId = () => newId();
@@ -46,7 +50,7 @@ export function examList(main = null) {
   const sorted = [...exams()].sort((a, b) => (a.date || '9').localeCompare(b.date || '9'));
   const line = e => row({
     title: e.name, value: dayText(e), onClick: () => navigate('/pruefung/' + e.id),
-    sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit: ${Math.round(readiness(e) * 100)} %` : '', e !== main && workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : ''].filter(Boolean).join(' · '),
+    sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit: ${Math.round(readiness(e) * 100)} %` : '', e !== main && workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : '', e.rev && e.rev.note && daysLeft(e) < 0 ? `Note ${e.rev.note}` : ''].filter(Boolean).join(' · '),
   });
   const past = sorted.filter(e => daysLeft(e) != null && daysLeft(e) < 0);
   const open = sorted.filter(e => !past.includes(e));
@@ -54,6 +58,77 @@ export function examList(main = null) {
   if (open.length) out.push(group('Meine Prüfungen', open.map(line)));
   if (past.length) { const c = h('div', 'rows'); c.append(...past.reverse().map(line)); out.push(fold('Vergangene Prüfungen', c, past.length === 1 ? 'Eine Prüfung' : `${past.length} Prüfungen`)); }
   return out;
+}
+
+// ---------- „Was kam dran?“ nach der Prüfung ----------
+const ASK_DAYS = 21; // so lange fragt die Seite „Prüfungen“ danach
+// Zuletzt geschriebene Prüfung, zu der noch nichts eingetragen ist
+export function askExam() {
+  return exams().filter(e => e.date && !e.rev && daysLeft(e) < 0 && daysLeft(e) >= -ASK_DAYS).sort((a, b) => b.date.localeCompare(a.date))[0] || null;
+}
+export function askCard(back) {
+  const e = askExam();
+  if (!e) return null;
+  const c = h('div', 'card stack-s');
+  c.append(h('h2', null, `Wie lief „${e.name}“?`), h('p', 'muted small', 'Sag kurz, was schwierig war. Lumen übt es dann öfter. Das bleibt auf deinem Gerät.'));
+  const b = h('button', 'btn wide', 'Kurz eintragen'); b.onclick = () => navigate('/pruefung/' + e.id);
+  const no = h('button', 'link', 'Nicht eintragen'); no.setAttribute('aria-label', `Zu ${e.name} nichts eintragen`);
+  no.onclick = () => { e.rev = { day: dayNum(), note: 0, hard: [] }; store.save(); navigate(back, { replace: true }); };
+  const w = h('div', 'center'); w.append(no);
+  c.append(b, w);
+  return c;
+}
+// Formular auf der Seite einer vergangenen Prüfung
+const SHOW = 12;
+function lookBack(e, here) {
+  const r = e.rev || { note: 0, hard: [] }, hard = [...r.hard];
+  let note = r.note;
+  const out = [];
+  const nb = h('div', 'choices note-pick');
+  for (const n of [1, 2, 3, 4, 5, 6]) {
+    const b = h('button', 'choice' + (n === note ? ' sel' : ''), String(n));
+    b.setAttribute('aria-label', 'Note ' + n); b.setAttribute('aria-pressed', String(n === note));
+    b.onclick = () => { note = note === n ? 0 : n; [...nb.children].forEach((x, i) => { x.classList.toggle('sel', i + 1 === note); x.setAttribute('aria-pressed', String(i + 1 === note)); }); };
+    nb.append(b);
+  }
+  const g1 = h('section', 'group'); g1.append(h('h2', 'group-title', 'Note'), h('p', 'muted small', 'Freiwillig. Du kannst sie auch später nachtragen.'), nb);
+  out.push(g1);
+  const topics = examTopics(e);
+  if (topics.length) {
+    const tb = h('div', 'choices');
+    const chip = t => {
+      const b = h('button', 'choice small-choice' + (hard.includes(t.id) ? ' sel' : ''), t.name);
+      b.setAttribute('aria-pressed', String(hard.includes(t.id)));
+      b.onclick = () => { const i = hard.indexOf(t.id); if (i >= 0) hard.splice(i, 1); else hard.push(t.id); b.classList.toggle('sel', i < 0); b.setAttribute('aria-pressed', String(i < 0)); };
+      return b;
+    };
+    const list = [...topics].sort((a, b) => hard.includes(b.id) - hard.includes(a.id)), first = Math.max(SHOW, hard.length);
+    tb.append(...list.slice(0, first).map(chip));
+    if (list.length > first) { const more = h('button', 'link', `Alle ${list.length} Themen zeigen`); more.onclick = () => { more.remove(); tb.append(...list.slice(first).map(chip)); }; tb.append(more); }
+    const g2 = h('section', 'group'); g2.append(h('h2', 'group-title', 'Was war schwierig?'), h('p', 'muted small', 'Diese Themen kommen vier Wochen lang öfter in deine Tagesrunden.'), tb);
+    out.push(g2);
+  }
+  const save = h('button', 'btn wide' + (e.rev ? '' : ' primary'), 'Note und Themen sichern');
+  save.onclick = () => {
+    e.rev = { day: dayNum(), note, hard };
+    changed();
+    toast(!hard.length ? 'Gespeichert.' : hard.length === 1 ? 'Gespeichert. Das Thema kommt jetzt öfter dran.' : `Gespeichert. ${hard.length} Themen kommen jetzt öfter dran.`);
+    navigate(here, { replace: true });
+  };
+  out.push(save);
+  return out;
+}
+function lookBackDone(e, here) {
+  const c = h('div', 'card stack-s'), hard = e.rev.hard.map(id => content.byTopic[id]).filter(Boolean);
+  const left = HARD_DAYS - (dayNum() - e.rev.day);
+  c.append(h('h2', null, e.rev.note ? `Note ${e.rev.note}` : hard.length ? 'Das war schwierig' : 'Geschafft'));
+  if (hard.length) {
+    c.append(h('p', null, hard.map(t => t.name).join(' · ')), h('p', 'muted small', left > 0 ? `Kommt noch ${left === 1 ? 'einen Tag' : `${left} Tage`} lang öfter in deine Tagesrunden.` : 'Die vier Wochen mit mehr Übung sind vorbei.'));
+    const b = h('button', 'btn primary wide', hard.length === 1 ? 'Dieses Thema üben' : 'Diese Themen üben');
+    b.onclick = () => { const items = buildSprint(hard); if (items.length) runSession({ items, pause: { label: e.name }, onEnd: () => navigate(here, { replace: true }) }); else toast('Für diese Themen gibt es noch keine Aufgaben.'); };
+    c.append(b);
+  } else c.append(h('p', 'muted small', 'Du kannst Note und schwierige Themen jederzeit nachtragen.'));
+  return c;
 }
 
 // ---------- Themen-Auswahl (Prüfung und Fokus) ----------
@@ -111,9 +186,17 @@ export function renderExamEdit(view, id) {
     const mock = h('button', 'btn wide', 'Probeprüfung · 12 Aufgaben mit Timer');
     mock.onclick = () => startExam(topics, e.name, here, 12);
     box.append(mock);
+    if (spickReady(e)) box.append(group('', [row({ title: 'Spickzettel', sub: 'Das Wichtigste auf einer Seite', onClick: () => navigate('/spickzettel/' + e.id) })]));
+    // Zentrale Prüfung: auch die Generalprobe mit beiden Teilen
+    const zp = isZp(e) && zpModule();
+    if (zp && zp.probe && zp.probe[e.subject]) box.append(group('', probeRows(zp, e.subject)));
+  }
+  if (!open) {
+    if (!e.rev) box.append(...lookBack(e, here));
+    else box.append(lookBackDone(e, here), fold('Note und schwierige Themen', lookBack(e, here), 'Ändern oder nachtragen'));
   }
   // Ist heute nichts zu üben, ist „Speichern“ der Haupt-Knopf
-  const f = fold('Angaben ändern', examForm(e, false, !(open && workDue(e))), topics.length ? 'Name, Datum, Themen, Sprints' : 'Wähle ein Fach oder Themen, dann kannst du dafür üben');
+  const f = fold('Angaben ändern', examForm(e, false, open && !workDue(e)), topics.length ? 'Name, Datum, Themen, Sprints' : 'Wähle ein Fach oder Themen, dann kannst du dafür üben');
   f.open = open && !topics.length;
   box.append(f);
   view.append(box);
@@ -179,6 +262,7 @@ function examForm(e, isNew, main = true) {
     // Alte Einträge ohne Fach und Themen darf man weiter ändern, dort steht schon ein Hinweis
     if (!subjectId() && !topics.length && (isNew || !bare)) { toast('Wähle ein Fach oder Themen, sonst kann Lumen nicht dafür üben.'); return; }
     Object.assign(e, { name: name.value.trim().slice(0, 80) || 'Prüfung', subject: subjectId(), date: date.value, topics, kind, sprints, lead });
+    if (e.rev && daysLeft(e) >= 0) e.rev = null; // Nachschreibtermin: danach wird neu gefragt
     e.log = e.log || {}; e.final = e.final || ''; e.finalScore = e.finalScore ?? null;
     if (isNew) exams().push(e);
     changed();

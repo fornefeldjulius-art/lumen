@@ -1,7 +1,7 @@
 // Ablauf einer Übungsrunde (Tagesrunde oder freies Üben).
 import { content } from './content.js';
 import { renderers, fmtNumber, numberSolution, numberOk } from './tasks.js';
-import { recordAnswer, refreshUnlocks, isPaperTask, rateLast, GRADE, wantsFree, freeVersion, typoFix, isHard } from './learn.js';
+import { recordAnswer, refreshUnlocks, isPaperTask, rateLast, GRADE, wantsFree, freeVersion, typoFix, isHard, setWhy } from './learn.js';
 import { h, toast, syncInert, moveFocus } from './ui.js';
 import { store, dayNum } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
@@ -116,7 +116,7 @@ function reportPanel(task, onClose) {
   return box;
 }
 
-const fmtTime = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+export const fmtTime = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const NO_RATE = ['digits', 'pattern', 'sequence', 'pairs', 'chain', 'memo'];
 
 // Zeit für den Prüfungsmodus: je nach Stufe und Art der Aufgabe
@@ -134,6 +134,26 @@ export function resumePaused(pz, onEnd) {
   runSession({ items: pz.items, startIdx: pz.idx, pause: { label: pz.label }, resumed: pz, onEnd });
 }
 
+// Alle Aufgaben einer Prüfung mit Haken oder Kreuz, bei Fehlern mit Lösung
+export function evalList(ids, log) {
+  const list = h('div', 'list eval-list');
+  ids.forEach((id, k) => {
+    const t = content.tasks[id]; if (!t) return;
+    const l = log.find(x => x.id === id);
+    const row = h('div', 'eval-item ' + (!l ? 'skip' : l.ok ? 'ok' : 'bad'));
+    row.append(h('span', 'eval-mark', !l ? '–' : l.ok ? '✓' : '✗'));
+    const txt = h('div', 'row-text');
+    txt.append(h('span', 'small', `${k + 1}. ${String(t.q || t.prompt || '').replace(/_{3,}/g, '…').slice(0, 160)}`));
+    if (!l || !l.ok) {
+      const sol = (l && l.solution) || solutionOf(t);
+      if (sol) { txt.append(h('span', 'small sol', 'Lösung: ' + sol)); }
+      if (t.explain) txt.append(h('span', 'muted small', t.explain));
+    }
+    row.append(txt); list.append(row);
+  });
+  return list;
+}
+
 export function runSession({ items, round = null, riddle = null, onEnd, desk = false, rate = true, exam = null, pause = null, startIdx = 0, resumed = null }) {
   const root = document.getElementById('session');
   root.hidden = false;
@@ -143,7 +163,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   root.className = 'session' + (exam ? ' exam' : '');
   document.body.style.overflow = 'hidden';
   if (kidMode()) pause = null; // im Kindermodus gibt es keinen Profil-Tab zum Fortsetzen
-  const pausable = !!(round || pause) && !exam;
+  const pausable = !!((round || pause) && !exam) || !!(exam && exam.teil);
   const top = h('div', 's-top');
   const close = h('button', 's-close' + (pausable ? ' s-pause' : ''), pausable ? 'Pause' : '×');
   close.setAttribute('aria-label', pausable ? 'Pause: später genau hier weitermachen' : 'Schließen');
@@ -164,16 +184,23 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   const riddleGone = !!riddle && !content.tasks[riddle.id];
   if (riddleGone && !riddle.done) { riddle.done = true; riddle.ok = null; if (round) store.save(); }
   const total = items.length + (riddle && !riddleGone ? 1 : 0);
-  const examLog = []; // Prüfungsmodus: Antworten für die Auswertung
+  // Generalprobe (exam.teil): Uhr und Antworten werden gemerkt, man kann unterbrechen, Aufgaben auf später legen und früher abgeben.
+  // Die Auswertung zeigt dann probe.js. exam.teil.save(idx, left, items) speichert den Stand.
+  const teil = exam && exam.teil;
+  const examLog = (exam && exam.log) || []; // Prüfungsmodus: Antworten für die Auswertung
   let evaluated = false; // Auswertung steht schon da (Zeit abgelaufen oder letzte Aufgabe beantwortet)
-  let left = exam ? Math.max(60, exam.secs || examSecs(items)) : 0;
+  let left = exam ? Math.max(teil ? 1 : 60, exam.secs || examSecs(items)) : 0;
+  const keep = () => { if (teil && !evaluated) teil.save(idx, left, items); };
+  const onHide = () => { if (document.hidden) keep(); };
+  if (teil) document.addEventListener('visibilitychange', onHide);
   let tick = null;
   if (exam) {
     timer.textContent = fmtTime(left);
     tick = setInterval(() => {
       if (document.hidden) return;
       left--; timer.textContent = fmtTime(Math.max(0, left));
-      timer.classList.toggle('low', left <= 60);
+      timer.classList.toggle('low', left <= (teil ? 300 : 60));
+      if (teil && left % 15 === 0) keep();
       if (left <= 0) { clearInterval(tick); evaluate(true); }
     }, 1000);
   }
@@ -181,10 +208,11 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   let cleanup = null;
   let aborted = true; // Zurück-Geste oder × gilt als Abbruch (Fortschritt bleibt gespeichert)
   // Prüfung: vor dem Abbrechen nachfragen, solange Antworten verloren gehen würden
-  const mayLeave = () => !exam || evaluated || !examLog.length || confirm('Prüfung abbrechen? Deine Antworten werden dann nicht ausgewertet.');
+  const mayLeave = () => !exam || teil || evaluated || !examLog.length || confirm('Prüfung abbrechen? Deine Antworten werden dann nicht ausgewertet.');
   const ov = overlay(() => {
     if (cleanup) cleanup();
     if (tick) clearInterval(tick);
+    if (teil) { document.removeEventListener('visibilitychange', onHide); if (aborted) { keep(); toast('Unterbrochen. Die Uhr steht, du kannst später weitermachen.'); } }
     root.hidden = true; root.replaceChildren(); root.className = 'session';
     document.body.style.overflow = '';
     syncInert(); focusBack();
@@ -197,7 +225,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
       } else if (resumed) { store.state.paused = others; store.save(); }
     }
     if (round && aborted && idx < items.length) toast(`Pausiert. Mit „${kidMode() ? 'Los geht’s' : 'Weiter lernen'}“ machst du bei derselben Aufgabe weiter.`);
-    onEnd && onEnd({ results, aborted, exam: examLog });
+    onEnd && onEnd({ results, aborted, exam: examLog, left: Math.max(0, left) });
   }, { confirm: mayLeave });
   const finish = (wasAborted) => { aborted = wasAborted; ov.close(); };
   close.onclick = () => { if (mayLeave()) finish(true); };
@@ -221,6 +249,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     if (evaluated) return;
     evaluated = true;
     if (tick) { clearInterval(tick); tick = null; }
+    if (teil) { if (timeUp) toast('Die Zeit für diesen Teil ist um.'); finish(false); return; }
     if (timer) timer.hidden = true;
     if (cleanup) { cleanup(); cleanup = null; }
     clearRate();
@@ -235,22 +264,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     box.append(kv);
     if (timeUp) box.append(h('p', 'muted small', 'Die Zeit ist abgelaufen. Offene Aufgaben zählen als nicht gelöst.'));
     box.append(h('p', 'muted small', pct >= 85 ? 'Sehr stark. So kann die Prüfung kommen.' : pct >= 60 ? 'Gut. Die falschen Aufgaben unten kommen in dein Fehlerheft.' : 'Hier ist noch Luft nach oben. Die falschen Aufgaben kommen in dein Fehlerheft und bald wieder dran.'));
-    const list = h('div', 'list eval-list');
-    items.forEach((it, k) => {
-      const t = content.tasks[it.id]; if (!t) return;
-      const log = examLog.find(x => x.id === it.id);
-      const row = h('div', 'eval-item ' + (!log ? 'skip' : log.ok ? 'ok' : 'bad'));
-      row.append(h('span', 'eval-mark', !log ? '–' : log.ok ? '✓' : '✗'));
-      const txt = h('div', 'row-text');
-      txt.append(h('span', 'small', `${k + 1}. ${String(t.q || t.prompt || '').replace(/_{3,}/g, '…').slice(0, 160)}`));
-      if (!log || !log.ok) {
-        const sol = (log && log.solution) || solutionOf(t);
-        if (sol) { txt.append(h('span', 'small sol', 'Lösung: ' + sol)); }
-        if (t.explain) txt.append(h('span', 'muted small', t.explain));
-      }
-      row.append(txt); list.append(row);
-    });
-    box.append(list);
+    box.append(evalList(items.map(i => i.id), examLog));
     body.append(box);
     btn.textContent = 'Fertig'; btn.disabled = false; btn.style.visibility = 'visible'; btn.style.display = '';
     btn.onclick = () => finish(false);
@@ -371,6 +385,20 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
       };
       tools.append(rep);
     }
+    if (teil) {
+      if (idx < items.length - 1) {
+        const later2 = h('button', 'tool-btn', 'Später beantworten');
+        later2.onclick = () => { if (answered || evaluated) return; answered = true; items.push(...items.splice(idx, 1)); keep(); next(); };
+        tools.prepend(later2);
+      }
+      const give = h('button', 'tool-btn', 'Teil abgeben');
+      give.onclick = () => {
+        const n = items.length - idx;
+        if (evaluated || !confirm(`Diesen Teil jetzt abgeben? ${n === 1 ? 'Eine Aufgabe ist' : `${n} Aufgaben sind`} noch offen.`)) return;
+        answered = true; evaluate(false);
+      };
+      tools.append(give);
+    }
     if (tools.childElementCount) wrap.append(tools);
 
     btn.textContent = 'Prüfen';
@@ -410,6 +438,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
         // Prüfungsmodus: keine Rückmeldung, keine Hilfen, gleich weiter; Auswertung am Ende
         if (exam) {
           examLog.push({ id: task.id, ok, solution: info.solution || '' });
+          keep();
           btn.style.visibility = 'hidden';
           setTimeout(() => { if (ov.open && !evaluated) next(); }, 220);
           return;
@@ -431,12 +460,15 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
           if (rateable && !ok) {
             const note = h('p', 'muted small rate-auto', info.shown ? 'Lösung angesehen: zählt als „Nicht gewusst“ und kommt bald wieder.' : 'Zählt als „Nicht gewusst“ und kommt bald wieder.');
             area.append(note);
+            const why = info.shown ? null : whyBox(task);
+            if (why) area.append(why.el);
             // „Ich habe mich vertippt“: zählt dann als „Mit Mühe“. Nicht bei selbst bewerteten Antworten.
             if (!info.shown && !['short', 'write'].includes(shown.type)) {
               const typo = h('button', 'btn typo', 'Ich habe mich vertippt');
               typo.onclick = () => {
                 if (!typoFix(task.id)) return;
                 res.ok = true;
+                if (why) why.drop();
                 if (round) { round.results = results; store.save(); }
                 note.textContent = 'Vertippt: zählt als „Mit Mühe“. Die Aufgabe kommt trotzdem bald wieder.';
                 const fb = area.querySelector('.feedback'); if (fb) { fb.classList.remove('wrong'); fb.classList.add('right'); const h3 = fb.querySelector('h3'); if (h3) h3.textContent = 'Als richtig gezählt'; }
@@ -460,6 +492,27 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   }
 
   next();
+}
+
+// „Woran lag’s?“: freiwillig, ein Tipp genügt. Das Muster steht im Fehlerheft und im Wochenrückblick.
+function whyBox(task) {
+  const calc = task.type === 'number' || ['ma', 'ph', 'ch'].includes(content.byTopic[task.topic].fach || content.byTopic[task.topic].subject);
+  const el = h('div', 'why-box');
+  el.setAttribute('role', 'group'); el.setAttribute('aria-label', 'Woran lag’s? Freiwillig');
+  const line = h('div', 'choices');
+  let entry = null;
+  const bs = [[1, 'Nicht gewusst'], [2, calc ? 'Verrechnet' : 'Flüchtigkeit'], [3, 'Frage falsch gelesen']].map(([w, l]) => {
+    const b = h('button', 'choice small-choice', l);
+    b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => {
+      entry = setWhy(task.id, w, entry);
+      bs.forEach(x => { const on = x === b && !!entry; x.classList.toggle('sel', on); x.setAttribute('aria-pressed', String(on)); });
+    };
+    return b;
+  });
+  line.append(...bs);
+  el.append(h('p', 'small', 'Woran lag’s?'), line);
+  return { el, drop: () => { if (entry) entry = setWhy(task.id, 0, entry); el.remove(); } };
 }
 
 function feedback(area, task, ok, info, fresh) {

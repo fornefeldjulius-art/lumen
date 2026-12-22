@@ -1,0 +1,229 @@
+{
+ "regeln": {
+  "de-lesen": [
+   "Lies zuerst die Fragen, dann den Text. Markiere beim Lesen die Stellen, die zu einer Frage passen.",
+   "Kreuz nur an, was wirklich im Text steht, nicht was du sonst darüber weißt.",
+   "Bei „Begründe mit dem Text“ gehört eine Zeilenangabe dazu."
+  ],
+  "de-operatoren": [
+   "Beschreiben, zusammenfassen: nur wiedergeben, was da ist. Keine Meinung.",
+   "Untersuchen, analysieren, erläutern: Beobachtung, Beleg und Erklärung.",
+   "Stellung nehmen, sich auseinandersetzen: abwägen und die eigene Meinung begründen."
+  ],
+  "de-schreiben": [
+   "Erst fünf Minuten planen: Stichworte und Reihenfolge der Absätze.",
+   "Einleitung einer Analyse: Textsorte, Titel, Autor (wenn angegeben) und Thema.",
+   "Zitat, Zeile, Wirkung: Alle drei gehören zusammen.",
+   "Am Ende zehn Minuten zum Durchlesen einplanen."
+  ],
+  "de-dassdas": [
+   "Lässt sich „dieses“, „jenes“ oder „welches“ einsetzen, schreibst du „das“. Sonst „dass“.",
+   "„dass“ leitet einen Nebensatz ein, oft nach sagen, denken, hoffen, wissen."
+  ],
+  "de-komma": [
+   "Komma vor Nebensätzen: weil, dass, wenn, ob, obwohl, damit. Das Verb steht dort am Ende.",
+   "Komma vor aber, sondern, denn. Kein Komma vor und oder oder in Aufzählungen.",
+   "Eingeschobene Nebensätze bekommen vorn und hinten ein Komma."
+  ],
+  "de-gross": [
+   "Nach zum, beim, vom, das, etwas, nichts und viel werden Verben und Adjektive großgeschrieben: beim Lesen, etwas Neues.",
+   "Tageszeiten nach heute, morgen, gestern groß: heute Abend. Mit s am Ende klein: abends.",
+   "Höfliche Anrede groß: Sie, Ihnen, Ihr."
+  ],
+  "de-zusammen": [
+   "Verb und Verb meist getrennt: spazieren gehen, lesen lernen.",
+   "Entsteht eine neue Bedeutung, schreibst du zusammen: schwarzfahren, blaumachen.",
+   "Mit „sein“ immer getrennt: da sein, zusammen sein."
+  ],
+  "de-zeiten": [
+   "Inhaltsangabe und Analyse stehen im Präsens.",
+   "Was davor passiert ist, steht dort im Perfekt.",
+   "Erzählung: Präteritum. Was noch früher war: Plusquamperfekt (hatte gesehen, war gegangen)."
+  ],
+  "de-passiv": [
+   "Passiv: Form von „werden“ und Partizip II. Das Haus wird gebaut.",
+   "Aus dem Akkusativobjekt im Aktiv wird das Subjekt im Passiv.",
+   "Zustand mit „sein“: Das Haus ist gebaut."
+  ],
+  "de-konjunktiv": [
+   "Indirekte Rede: Konjunktiv I. Er sagt, er komme später.",
+   "Sieht der Konjunktiv I aus wie der Indikativ, nimm den Konjunktiv II: Sie sagen, sie kämen später.",
+   "Wunsch und Unmögliches: Konjunktiv II (wäre, hätte, würde)."
+  ],
+  "de-satzglieder": [
+   "Umstellprobe: Was sich zusammen verschieben lässt, ist ein Satzglied.",
+   "Subjekt: Wer oder was? Dativobjekt: Wem? Akkusativobjekt: Wen oder was?",
+   "Adverbiale Bestimmung: Wann? Wo? Warum? Wie?"
+  ],
+  "md-inhaltsangabe": [
+   "Präsens, eigene Worte, keine wörtliche Rede, keine Meinung.",
+   "Einleitungssatz: Textsorte, Titel, Autor (wenn angegeben), Thema."
+  ],
+  "md-stellungnahme": [
+   "Argument: Behauptung, Begründung, Beispiel.",
+   "Nenn auch ein Gegenargument und entkräfte es."
+  ],
+  "md-stilmittel": [
+   "Metapher: Bild ohne „wie“. Vergleich: Bild mit „wie“.",
+   "Personifikation: Ding handelt wie ein Mensch. Anapher: gleicher Satzanfang.",
+   "Immer die Wirkung dazuschreiben."
+  ],
+  "md-diagramme": [
+   "Titel, Quelle, Einheit, dann das Auffälligste: höchster und niedrigster Wert, Veränderung.",
+   "Unterschied zwischen zwei Prozentangaben: Prozentpunkte."
+  ],
+  "ma-kopf": [
+   "Punkt vor Strich, Klammern zuerst.",
+   "Minus mal Minus ist Plus, Plus mal Minus ist Minus.",
+   "Überschlag am Ende: Passt die Größenordnung?"
+  ],
+  "msa-brueche": [
+   "Plus und Minus: erst gleichnamig machen.",
+   "Mal: Zähler mal Zähler, Nenner mal Nenner. Geteilt: mit dem Kehrwert malnehmen.",
+   "1/4 = 0,25, 1/5 = 0,2, 1/8 = 0,125, 1/3 ≈ 0,333"
+  ],
+  "ma-prozent": [
+   "Prozentwert W = G · p : 100. Grundwert G = W : p · 100. Prozentsatz p = W : G · 100.",
+   "Plus 19 %: mal 1,19. Minus 20 %: mal 0,8.",
+   "Zinseszins: K · (1 + p : 100)ⁿ"
+  ],
+  "ma-terme": [
+   "(a + b)² = a² + 2ab + b²",
+   "(a − b)² = a² − 2ab + b²",
+   "(a + b)(a − b) = a² − b²",
+   "Minus vor der Klammer dreht alle Vorzeichen in der Klammer um."
+  ],
+  "msa-gleichungen": [
+   "Auf beiden Seiten immer dasselbe rechnen.",
+   "Erst zusammenfassen, dann x auf eine Seite, dann teilen.",
+   "Probe: Lösung in die ursprüngliche Gleichung einsetzen."
+  ],
+  "ma-potenzen": [
+   "aᵐ · aⁿ = aᵐ⁺ⁿ und aᵐ : aⁿ = aᵐ⁻ⁿ",
+   "(aᵐ)ⁿ = aᵐ·ⁿ, a⁰ = 1, a⁻ⁿ = 1 : aⁿ",
+   "3,2 · 10⁴ = 32.000 und 3,2 · 10⁻³ = 0,0032"
+  ],
+  "ma-flaechen": [
+   "Dreieck: A = g · h : 2. Parallelogramm: A = g · h.",
+   "Trapez: A = (a + c) : 2 · h",
+   "Kreis: A = π · r², Umfang u = 2 · π · r. Radius und Durchmesser nicht verwechseln."
+  ],
+  "ma-pythagoras": [
+   "Nur im rechtwinkligen Dreieck: a² + b² = c². c ist die längste Seite, gegenüber vom rechten Winkel.",
+   "Kathete gesucht: a = √(c² − b²)."
+  ],
+  "ma-wahrsch": [
+   "P = günstige : mögliche Ergebnisse. Immer zwischen 0 und 1.",
+   "Mindestens einmal: 1 minus die Wahrscheinlichkeit für keinmal."
+  ],
+  "msa-baumdiagramm": [
+   "Entlang eines Pfades malnehmen, verschiedene Pfade addieren.",
+   "Ohne Zurücklegen ändert sich beim zweiten Zug der Nenner."
+  ],
+  "ma-linear": [
+   "y = m · x + b: m ist die Steigung, b der Schnittpunkt mit der y-Achse.",
+   "m = (y₂ − y₁) : (x₂ − x₁)",
+   "Nullstelle: y = 0 setzen und nach x auflösen."
+  ],
+  "msa-lgs": [
+   "Gleichsetzen, wenn beide nach y aufgelöst sind. Addieren, wenn eine Variable dabei wegfällt.",
+   "Lösung ist der Schnittpunkt (x | y). Probe in beiden Gleichungen."
+  ],
+  "ma-quadratisch": [
+   "pq-Formel für x² + px + q = 0: x = −p/2 ± √((p/2)² − q)",
+   "Vor der pq-Formel durch die Zahl vor x² teilen.",
+   "Scheitelform y = a(x − d)² + e: Scheitelpunkt (d | e)."
+  ],
+  "ma-exponentiell": [
+   "y = Startwert · qⁿ",
+   "Zunahme um p %: q = 1 + p : 100. Abnahme: q = 1 − p : 100.",
+   "Linear: immer plus dieselbe Zahl. Exponentiell: immer mal dieselbe Zahl."
+  ],
+  "msa-koerper": [
+   "Prisma und Zylinder: V = Grundfläche · Höhe. Pyramide und Kegel: davon ein Drittel.",
+   "Zylinder: V = π · r² · h, Mantel M = 2 · π · r · h",
+   "Kugel: V = 4/3 · π · r³",
+   "1 dm³ = 1 Liter = 1.000 cm³"
+  ],
+  "msa-aehnlichkeit": [
+   "Alle Längen mal k, Flächen mal k², Volumen mal k³.",
+   "Strahlensatz: Immer zusammengehörige Strecken ins Verhältnis setzen, vom Schnittpunkt aus."
+  ],
+  "ma-trigo": [
+   "sin α = Gegenkathete : Hypotenuse",
+   "cos α = Ankathete : Hypotenuse",
+   "tan α = Gegenkathete : Ankathete",
+   "Taschenrechner auf DEG stellen. Winkel gesucht: sin⁻¹, cos⁻¹ oder tan⁻¹."
+  ],
+  "ma-statistik": [
+   "Mittelwert: Summe durch Anzahl.",
+   "Median: erst der Größe nach ordnen, dann den mittleren Wert nehmen.",
+   "Spannweite: größter minus kleinster Wert."
+  ],
+  "msa-kontexte": [
+   "Erst alle Teilaufgaben lesen, dann a) anfangen.",
+   "Rechenweg und Einheit aufschreiben, auch wenn das Ergebnis klar ist.",
+   "Hängst du fest, geh zur nächsten Teilaufgabe. Oft brauchst du das Ergebnis davor nicht."
+  ],
+  "en-hoeren": [
+   "Vor dem Hören die Fragen lesen und Schlüsselwörter markieren.",
+   "Beim zweiten Hören nur noch offene Fragen klären.",
+   "Nie etwas frei lassen, im Zweifel raten."
+  ],
+  "en-lesen": [
+   "True or false: Der Beleg muss aus dem Text sein, mit Zeile.",
+   "Unbekannte Wörter aus dem Satz erschließen, nicht daran hängen bleiben."
+  ],
+  "en-schreiben": [
+   "Part 1: Zusammenfassung im Präsens, eigene Worte, keine Meinung.",
+   "Part 2: Aussage, Zitat mit Zeile, Erklärung (This shows that …).",
+   "Linking words: however, therefore, moreover, although, because.",
+   "Am Ende prüfen: he, she, it und das s, Zeitform, Satzbau."
+  ],
+  "en-grammar": [
+   "yesterday, last week, ago: simple past. since, for, already, yet: present perfect.",
+   "If-Satz Typ 1: If it rains, I will stay. Typ 2: If I had time, I would come. Nie will oder would in den If-Teil.",
+   "Adjektiv beschreibt ein Nomen, Adverb (-ly) ein Verb."
+  ],
+  "en-falsefriends": [
+   "become = werden, bekommen = get",
+   "actual = tatsächlich, aktuell = current",
+   "also = auch, also = so",
+   "gift = Geschenk, Gift = poison"
+  ]
+ },
+ "wie": {
+  "msa-prozent": "ma-prozent",
+  "msa-terme": "ma-terme",
+  "msa-potenzen": "ma-potenzen",
+  "msa-kopfrechnen": "ma-kopf",
+  "msa-flaechen": "ma-flaechen",
+  "msa-trigonometrie": "ma-trigo",
+  "msa-pythagoras": "ma-pythagoras",
+  "msa-linear": "ma-linear",
+  "msa-quadratisch": "ma-quadratisch",
+  "msa-exponential": "ma-exponentiell",
+  "msa-wahrscheinlichkeit": "ma-wahrsch",
+  "msa-statistik": "ma-statistik",
+  "md-operatoren": "de-operatoren",
+  "md-lesen-sachtext": "de-lesen",
+  "md-lesen-literatur": "de-lesen",
+  "md-textanalyse": "de-schreiben",
+  "md-informieren": "de-schreiben",
+  "md-eroerterung": "md-stellungnahme",
+  "md-komma": "de-komma",
+  "md-dassdas": "de-dassdas",
+  "md-gross": "de-gross",
+  "md-getrennt": "de-zusammen",
+  "md-satzglieder": "de-satzglieder",
+  "md-zeitformen": "de-zeiten",
+  "md-passiv": "de-passiv",
+  "md-konjunktiv": "de-konjunktiv",
+  "me-listening": "en-hoeren",
+  "me-reading": "en-lesen",
+  "me-writing-texts": "en-schreiben",
+  "me-writing-mail": "en-schreiben",
+  "me-tenses": "en-grammar",
+  "me-if": "en-grammar"
+ }
+}

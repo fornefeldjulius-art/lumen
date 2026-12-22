@@ -26,6 +26,9 @@ export function fresh() {
     review: [],    // Themen aus früheren Klassen, die ich zum Wiederholen auf die Karte geholt habe
     flame: { best: 0, party: '', note: '' }, // Flamme: längste Serie, Tag der letzten Meilenstein-Animation, Tag des letzten Hinweises „erloschen“
     snap: null,    // Album-Stand zu Wochenbeginn (Wochenrückblick)
+    why: [],       // „Woran lag’s?“ nach falschen Antworten: { id, t: Aufgabe, d: Tag, w: 1 nicht gewusst, 2 verrechnet, 3 falsch gelesen }
+    probe: null,   // laufende Generalprobe (probe.js)
+    probes: [],    // fertige Generalproben, neueste zuerst
     plan: null,    // Fahrplan bis zur ZP10: { modul, jahr, since, start, items: [{ w: Montag, f: Fach, t: Thema oder Schreibaufgabe }], log } (fahrplan.js)
   };
 }
@@ -414,6 +417,8 @@ export function sanitizeState(st, strict = false) {
   for (const [k, w] of Object.entries(isObj(st.writing) ? st.writing : {})) {
     if (!idOk(k) || !isObj(w)) continue;
     out.writing[k] = { text: str(w.text, 20000), checks: Array.isArray(w.checks) ? w.checks.slice(0, 30).map(Boolean) : [], done: !!w.done, updated: stamp(w.updated) || null };
+    // dreiteilige Aufgabe: ein Text je Teil und die gewählte Wahlaufgabe (−1 = noch keine)
+    if (Array.isArray(w.parts)) Object.assign(out.writing[k], { parts: w.parts.slice(0, 6).map(x => str(x, 10000)), pick: Number.isInteger(w.pick) && w.pick >= 0 && w.pick < 6 ? w.pick : -1 });
   }
   for (const [k, d] of Object.entries(isObj(st.duels) ? st.duels : {})) {
     if (!idOk(k) || !isObj(d) || !Array.isArray(d.ids)) continue;
@@ -430,6 +435,22 @@ export function sanitizeState(st, strict = false) {
     lead: Math.round(num(e.lead, 0, 365)), // Sprints beginnen erst so viele Tage vorher (0 = sofort)
     log: isObj(e.log) ? Object.fromEntries(Object.entries(e.log).filter(([k]) => dateOk(k)).slice(-120).map(([k, v]) => [k, num(v, 0, 10)])) : {},
     final: dateOk(e.final) ? e.final : '', finalScore: e.finalScore == null ? null : num(e.finalScore, 0, 100),
+    // „Was kam dran?“ nach der Prüfung: Tag der Antwort, Note (0 = keine Angabe), schwierige Themen
+    rev: isObj(e.rev) ? { day: num(e.rev.day), note: Math.round(num(e.rev.note, 0, 6)), hard: Array.isArray(e.rev.hard) ? e.rev.hard.filter(idOk).slice(0, 60) : [] } : null,
+  }));
+  out.why = (Array.isArray(st.why) ? st.why : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.t) && [1, 2, 3].includes(x.w)).slice(-400).map(x => ({ id: x.id, t: x.t, d: num(x.d), w: x.w }));
+  // Generalprobe: laufende (höchstens eine) und fertige
+  const plog = l => (Array.isArray(l) ? l : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 80).map(x => ({ id: x.id, ok: !!x.ok, solution: str(x.solution, 600) }));
+  const pids = l => (Array.isArray(l) ? l : []).filter(idOk).slice(0, 80);
+  const pw = w => (isObj(w) && idOk(w.id) && idOk(w.draft) ? { id: w.id, draft: w.draft, ok: num(w.ok, 0, 40), n: num(w.n, 0, 40), words: num(w.words, 0, 1e5) } : null);
+  const pb = isObj(st.probe) && idOk(st.probe.id) && idOk(st.probe.modul) && idOk(st.probe.fach) ? st.probe : null;
+  out.probe = pb ? {
+    id: pb.id, modul: pb.modul, fach: pb.fach, day: num(pb.day), stage: ['q1', 'pause', 'q2', 'wahl', 'text'].includes(pb.stage) ? pb.stage : 'q1',
+    q1: pids(pb.q1), q2: pids(pb.q2), idx: num(pb.idx, 0, 80), left: num(pb.left, 0, 36000), total: num(pb.total, 0, 36000), used1: num(pb.used1, 0, 36000), log1: plog(pb.log1), log2: plog(pb.log2),
+    wahl: pids(pb.wahl), w: pw(pb.w),
+  } : null;
+  out.probes = (Array.isArray(st.probes) ? st.probes : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.fach)).slice(0, 12).map(x => ({
+    id: x.id, fach: x.fach, day: num(x.day), used1: num(x.used1, 0, 36000), used2: num(x.used2, 0, 36000), q1: pids(x.q1), q2: pids(x.q2), log1: plog(x.log1), log2: plog(x.log2), w: pw(x.w),
   }));
   out.own = sanitizeOwn(st.own);
   out.bonus = isObj(st.bonus) && dateOk(st.bonus.date) ? { date: st.bonus.date } : null;

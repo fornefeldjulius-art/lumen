@@ -330,6 +330,279 @@
    ],
    "answer": 0,
    "explain": "Website posts need a headline that makes people want to read on."
+  },
+  {
+   "id": "ew21",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Maya is very nervous. ___, she sings really well.",
+   "options": [
+    "However",
+    "Therefore",
+    "For example",
+    "Moreover"
+   ],
+   "answer": 0,
+   "explain": "However = jedoch. It connects two things that do not seem to go together."
+  },
+  {
+   "id": "ew22",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "The ferry was late. ___, Liam missed his first lesson.",
+   "options": [
+    "As a result",
+    "However",
+    "On the other hand",
+    "For example"
+   ],
+   "answer": 0,
+   "explain": "As a result = infolgedessen. The second sentence is the result of the first."
+  },
+  {
+   "id": "ew23",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Borrowing things is cheap. ___, it is good for the environment.",
+   "options": [
+    "Moreover",
+    "However",
+    "Although",
+    "Instead"
+   ],
+   "answer": 0,
+   "explain": "Moreover = außerdem. It adds another argument on the same side."
+  },
+  {
+   "id": "ew24",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "___ he is scared, Tom opens the door.",
+   "options": [
+    "Although",
+    "Because",
+    "However",
+    "Therefore"
+   ],
+   "answer": 0,
+   "explain": "Although = obwohl. It starts a subordinate clause. However would need its own sentence."
+  },
+  {
+   "id": "ew25",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "She does not answer ___ she is angry with her mother.",
+   "options": [
+    "because",
+    "although",
+    "so that",
+    "therefore"
+   ],
+   "answer": 0,
+   "explain": "because = weil. It gives the reason."
+  },
+  {
+   "id": "ew26",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "Many people buy a new phone every year ___ repairing the old one.",
+   "options": [
+    "instead of",
+    "because of",
+    "in spite of",
+    "as well"
+   ],
+   "answer": 0,
+   "explain": "instead of + -ing = anstatt etwas zu tun."
+  },
+  {
+   "id": "ew27",
+   "lv": 3,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "___ the bad weather, they enjoy the trip.",
+   "options": [
+    "Despite",
+    "Although",
+    "Because of",
+    "However"
+   ],
+   "answer": 0,
+   "explain": "Despite + noun = trotz. Although needs a whole clause: Although the weather is bad, …"
+  },
+  {
+   "id": "ew28",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Which list only has words that add another argument?",
+   "options": [
+    "moreover, besides, in addition",
+    "however, but, although",
+    "because, since, as",
+    "first, then, finally"
+   ],
+   "answer": 0,
+   "explain": "moreover, besides and in addition all mean “außerdem”."
+  },
+  {
+   "id": "ew29",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "In the story, Daniel ___ fishing with his grandfather every summer.",
+   "options": [
+    "goes",
+    "went",
+    "has gone",
+    "is going"
+   ],
+   "answer": 0,
+   "explain": "When you sum up a story, use the simple present, even if the story itself is told in the past."
+  },
+  {
+   "id": "ew30",
+   "lv": 2,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "At the end of the text, the girl ___ that she was wrong.",
+   "options": [
+    "realises",
+    "realised",
+    "has realised",
+    "realise"
+   ],
+   "answer": 0,
+   "explain": "Summary and analysis: simple present. Remember the -s with he, she, it."
+  },
+  {
+   "id": "ew31",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Which sentence fits a summary?",
+   "options": [
+    "Liam moves to an island because his mother has a new job.",
+    "“You'll love it,” she said for the hundredth time.",
+    "I think Liam is really unfriendly to his mother.",
+    "Liam moved to an island and he hated it so much!!!"
+   ],
+   "answer": 0,
+   "explain": "A summary is in the present tense, in your own words, without quotations and without your opinion."
+  },
+  {
+   "id": "ew32",
+   "lv": 2,
+   "type": "error",
+   "modus": "kopf",
+   "q": "In the first part of the story, Maya is nervous and *wanted* to go home.",
+   "fix": "wants",
+   "explain": "Do not change the tense: is nervous and wants to go home."
+  },
+  {
+   "id": "ew33",
+   "lv": 2,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "What must follow after a quotation in an analysis?",
+   "options": [
+    "an explanation of what it shows",
+    "another quotation",
+    "your opinion about the author",
+    "a summary of the whole text"
+   ],
+   "answer": 0,
+   "explain": "Point, quotation, explanation: “This shows that …” The explanation is what most students forget."
+  },
+  {
+   "id": "ew34",
+   "lv": 2,
+   "type": "order",
+   "modus": "kopf",
+   "q": "Put this part of an analysis into the right order.",
+   "items": [
+    "At the beginning, Maya is extremely nervous.",
+    "Her hands are “so cold that she could hardly hold the sheet of music” (ll. 7–8).",
+    "This shows that she can feel her fear in her whole body."
+   ],
+   "explain": "First the point, then the proof from the text, then the explanation."
+  },
+  {
+   "id": "ew35",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "Which sentence explains the effect of a comparison best?",
+   "options": [
+    "The comparison “like a thread” makes clear how weak her voice is at first.",
+    "There is a comparison in line 29.",
+    "The author uses “like a thread” because it sounds nice.",
+    "Her voice is like a thread and I like that."
+   ],
+   "answer": 0,
+   "explain": "Name the device, quote it and say what it makes clear to the reader."
+  },
+  {
+   "id": "ew36",
+   "lv": 3,
+   "type": "mc",
+   "modus": "kopf",
+   "q": "The task says: “Explain how Liam's feelings change.” What do you have to do?",
+   "options": [
+    "make the change clear and give reasons and details from the text",
+    "write down everything that happens in the story",
+    "say if you would feel the same",
+    "write a different ending"
+   ],
+   "answer": 0,
+   "explain": "explain = make something clear, give details and reasons. Use quotations with the line."
+  },
+  {
+   "id": "ew37",
+   "lv": 1,
+   "type": "gap",
+   "modus": "kopf",
+   "q": "To ___ up, I believe that school should start later.",
+   "options": [
+    "sum",
+    "end",
+    "make",
+    "give"
+   ],
+   "answer": 0,
+   "explain": "To sum up = zusammenfassend. It introduces your conclusion."
+  },
+  {
+   "id": "ew38",
+   "lv": 1,
+   "type": "match",
+   "modus": "kopf",
+   "q": "What do these linking words do?",
+   "pairs": [
+    [
+     "however",
+     "show a contrast"
+    ],
+    [
+     "therefore",
+     "show a result"
+    ],
+    [
+     "in addition",
+     "add a point"
+    ],
+    [
+     "for instance",
+     "give an example"
+    ]
+   ],
+   "explain": "however = jedoch, therefore = deshalb, in addition = außerdem, for instance = zum Beispiel."
   }
  ]
 }

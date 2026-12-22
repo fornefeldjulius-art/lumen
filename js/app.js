@@ -12,6 +12,8 @@ import { renderRepeat } from './repeat.js';
 import { renderFlame } from './flame.js';
 import { renderTrainer, renderModule } from './trainer.js';
 import { renderExamEdit, migrateExamDate } from './exams.js';
+import { renderSpick } from './spick.js';
+import { renderProbe } from './probe.js';
 import { renderPlan } from './fahrplan.js';
 import { renderAlbum } from './album.js';
 import { renderHub, renderSettings, renderAdvanced, renderHelp, applyLook } from './hub.js';
@@ -94,14 +96,14 @@ function watch() {
 
 const TABS = ['heute', 'karte', 'pruefen', 'album', 'profil', 'eltern'];
 // Seiten ohne eigenen Tab: welcher Tab leuchtet
-const TAB_OF = { ergebnis: 'heute', flamme: 'heute', fokus: 'heute', wiederholen: 'karte', pruefung: 'pruefen', modul: 'pruefen', fahrplan: 'pruefen', angaben: 'profil', einstellungen: 'profil', erweitert: 'profil', rueckblick: 'profil', stoff: 'profil', hilfe: 'profil', duell: 'profil', fehler: 'profil', suche: 'profil' };
+const TAB_OF = { ergebnis: 'heute', flamme: 'heute', fokus: 'heute', wiederholen: 'karte', pruefung: 'pruefen', modul: 'pruefen', fahrplan: 'pruefen', generalprobe: 'pruefen', spickzettel: 'pruefen', angaben: 'profil', einstellungen: 'profil', erweitert: 'profil', rueckblick: 'profil', stoff: 'profil', hilfe: 'profil', duell: 'profil', fehler: 'profil', suche: 'profil' };
 // Alte Adressen
 const ALIAS = { zap: 'pruefen', mehr: 'profil' };
 // Alle Seiten: Name in der Adresse (#/name/arg/sub) → zeichnet in view
 const PAGES = {
   heute: a => renderHome(view, a), ergebnis: () => renderResult(view), flamme: () => renderFlame(view), fokus: () => renderFocus(view),
   karte: () => renderMap(view), wiederholen: a => renderRepeat(view, a),
-  pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: a => renderModule(view, a), fahrplan: () => renderPlan(view),
+  pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: a => renderModule(view, a), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => renderProbe(view, a, sub), spickzettel: a => renderSpick(view, a),
   album: () => { renderAlbum(view, { openSheet }); addHelp('album', 1); },
   profil: () => renderHub(view, ui), angaben: () => renderProfile(view), einstellungen: () => renderSettings(view), erweitert: () => renderAdvanced(view),
   rueckblick: () => renderWeek(view), stoff: (a, sub) => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)), fehler: () => renderMistakes(view), suche: a => renderSearch(view, a || ''),

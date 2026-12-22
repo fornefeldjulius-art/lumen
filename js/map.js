@@ -366,7 +366,7 @@ export class BrainMap {
   // nah dran die Hälfte. So kommt man noch an jeden Punkt am Rand. Eine kleinere Karte bleibt ganz im Bild.
   keepInside() {
     const v = this.view, e = this.edge, { top, bottom } = this.area;
-    const part = 0.5 + 0.2 * clamp((1.75 - v.k / this.kFit) / 0.75, 0, 1);
+    const part = 0.5 + 0.25 * clamp((1.75 - v.k / this.kFit) / 0.75, 0, 1);
     const hold = (pos, a, b, from, to) => { // a, b = Rand der Karte ohne Verschiebung, from, to = freie Fläche
       const m = Math.min(b - a, (to - from) * part);
       return clamp(pos, from + m - b, to - m - a);

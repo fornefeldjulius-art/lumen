@@ -19,13 +19,16 @@ export function renderOwn(view) {
   if (own().topics.some(t => t.name === 'Neues Thema' && !t.cards.length)) { own().topics = own().topics.filter(t => t.name !== 'Neues Thema' || t.cards.length); changed(); }
   const topics = own().topics;
   box.append(pageHead('Eigener Stoff', { back: ['/profil', 'Profil'], sub: topics.length ? 'Jedes Thema ist ein Punkt auf deiner Karte und kommt in die Tagesrunde.' : '' }));
-  const scan = h('button', 'btn wide', 'Vokabeln abfotografieren');
-  scan.onclick = () => newTopic(true);
-  if (!topics.length) box.append(empty('Noch nichts angelegt. Leg los, zum Beispiel mit „Latein, Lektion 5“.', 'Neues Thema anlegen', () => newTopic(), true), scan);
+  const scan = h('button', 'btn grow', 'Foto'); scan.setAttribute('aria-label', 'Vokabeln abfotografieren');
+  scan.onclick = () => newTopic('foto');
+  const paste = h('button', 'btn grow', 'Liste'); paste.setAttribute('aria-label', 'Vokabeln als Liste einfügen');
+  paste.onclick = () => newTopic('liste');
+  const quick = h('div', 'row'); quick.append(paste, scan);
+  if (!topics.length) box.append(empty('Noch nichts angelegt. Leg los, zum Beispiel mit „Latein, Lektion 5“.', 'Neues Thema anlegen', () => newTopic(), true), quick);
   else {
     const add = h('button', 'btn primary wide', 'Neues Thema anlegen');
     add.onclick = () => newTopic();
-    const acts = h('div', 'stack-s'); acts.append(add, scan);
+    const acts = h('div', 'stack-s'); acts.append(add, quick);
     box.append(acts);
   }
   const known = new Set(own().subjects.map(s => s.id));
@@ -45,12 +48,12 @@ export function renderOwn(view) {
   view.append(box);
 }
 
-function newTopic(scan = false) {
+function newTopic(mode = '') {
   const t = { id: uid('ot-'), subject: own().subjects[0] ? own().subjects[0].id : '', name: 'Neues Thema', kind: 'vocab', langA: 'Latein', langB: 'Deutsch', created: Date.now(), cards: [] };
   own().topics.push(t);
   infoOpen = t.id;
   changed();
-  navigate('/stoff/' + t.id + (scan ? '/foto' : ''));
+  navigate('/stoff/' + t.id + (mode ? '/' + mode : ''));
 }
 
 // ---------- Thema bearbeiten ----------
@@ -61,6 +64,7 @@ export function renderOwnTopic(view, id, mode) {
   const back = ['/stoff', 'Eigener Stoff'];
   if (!t) { box.append(pageHead('Eigener Stoff', { back }), empty('Dieses Thema gibt es nicht mehr.', 'Zum eigenen Stoff', () => navigate('/stoff'))); view.append(box); return; }
   if (mode === 'foto') return renderScan(view, box, t);
+  if (mode === 'liste') return renderList(view, box, t);
   const head = pageHead(t.name, { back });
   box.append(head);
 
@@ -73,7 +77,10 @@ export function renderOwnTopic(view, id, mode) {
   const share = h('button', 'btn grow', 'Teilen');
   share.setAttribute('aria-label', 'Thema teilen');
   share.onclick = () => exportOwn(t);
-  const two = h('div', 'row'); two.append(scan, share);
+  const paste = h('button', 'btn grow', 'Liste');
+  paste.setAttribute('aria-label', 'Karten als Liste einfügen');
+  paste.onclick = () => navigate('/stoff/' + t.id + '/liste');
+  const two = h('div', 'row'); two.append(paste, scan, share);
   acts.append(play, two);
   const hint = h('p', 'muted small'); acts.append(hint);
   // Knöpfe und Hinweis passen immer zur Zahl der Karten
@@ -182,6 +189,52 @@ function topicInfo(t, head) {
   f.open = infoOpen === t.id;
   f.addEventListener('toggle', () => { if (f.isConnected) infoOpen = f.open ? t.id : ''; });
   return f;
+}
+
+// ---------- Liste einfügen: eine Zeile pro Karte ----------
+// Trennzeichen in dieser Reihenfolge. Es gilt das erste, das in den meisten Zeilen vorkommt, sonst wird jede Zeile für sich geteilt.
+const SEPS = [/\t+/, /\s*(?:=|→|->|=>)\s*/, /\s*;\s*/, /\s*\|\s*/, /\s+[–—-]\s+/, /\s*:\s+/, /\s*,\s*/];
+export const MAX_LIST = 500;
+// Trennzeichen in Anführungszeichen zählen nicht (CSV): dort steht beim Suchen ein Platzhalter gleicher Länge
+const mask = l => l.replace(/"[^"]*"/g, q => '"' + '_'.repeat(q.length - 2) + '"');
+const unquote = s => s.trim().replace(/^"(.*)"$/s, '$1').replace(/""/g, '"').trim();
+// Ergebnis: [[links, rechts, Beispiel]], ohne Trennzeichen bleibt rechts leer
+export function parseList(text) {
+  const lines = String(text).split(/\r?\n/).map(l => l.replace(/^\s*(?:\d{1,3}[.)]|[•*·–-])\s+/, '').replace(/^ +| +$/g, '')).filter(l => l.trim());
+  const cut = (l, re) => { const m = re.exec(mask(l)); return m && m.index > 0 && l.slice(m.index + m[0].length).trim() ? [l.slice(0, m.index), l.slice(m.index + m[0].length)] : null; };
+  const main = SEPS.find(re => lines.filter(l => cut(l, re)).length >= lines.length * 0.6);
+  return lines.map(l => {
+    const re = main && cut(l, main) ? main : SEPS.find(x => cut(l, x));
+    if (!re) return [unquote(l), '', ''];
+    const [a, rest] = cut(l, re);
+    // dritte Spalte (Tabelle, Quizlet, CSV): Beispielsatz
+    const third = re === SEPS[0] || re === SEPS[2] || re === SEPS[3] ? cut(rest, re) : null;
+    return [unquote(a), unquote(third ? third[0] : rest), third ? unquote(third[1]) : ''];
+  }).filter(([a]) => a);
+}
+function renderList(view, box, t) {
+  const ex = t.kind === 'vocab' ? 'Haus = house' : t.kind === 'term' ? 'Osmose = Wasser wandert durch eine Membran' : 'Hauptstadt von Kanada? = Ottawa';
+  box.append(pageHead('Liste einfügen', { back: ['/stoff/' + t.id, t.name], sub: `Eine Zeile pro Karte, zum Beispiel „${ex}“. Auch Strichpunkt, Doppelpunkt, Bindestrich oder eine kopierte Tabelle gehen.` }));
+  const ta = h('textarea', 'answer-area list-area');
+  ta.placeholder = t.kind === 'vocab' ? 'Haus = house\nBaum = tree\nFluss = river' : ex;
+  ta.setAttribute('aria-label', 'Deine Liste'); ta.autocapitalize = 'off'; ta.spellcheck = false;
+  const go = h('button', 'btn primary wide', 'Vorschau'); go.disabled = true;
+  ta.oninput = () => { go.disabled = !ta.value.trim(); if (!table.hidden) { table.hidden = true; go.hidden = false; } };
+  const table = h('div', 'card stack-s'); table.hidden = true;
+  const show = pairs => {
+    const n = pairs.length, list = pairs.slice(0, MAX_LIST);
+    showPairs(table, t, list, n > MAX_LIST ? `Die ersten ${MAX_LIST} von ${n} Zeilen. Füg den Rest danach ein.` : '');
+    if (!n) return;
+    // Haupt-Knopf ist jetzt „Ausgewählte speichern“
+    const swap = h('button', 'btn', 'Seiten tauschen');
+    swap.onclick = () => show(list.map(([a, b, x]) => [b || a, b ? a : '', x]));
+    table.children[0].after(swap);
+    go.hidden = true;
+  };
+  go.onclick = () => { show(parseList(ta.value)); ta.blur(); table.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  box.append(ta, go, table);
+  view.append(box);
+  setTimeout(() => { if (ta.isConnected) ta.focus({ preventScroll: true }); }, 60);
 }
 
 // ---------- Foto: Texterkennung auf dem Gerät ----------
@@ -299,21 +352,28 @@ function renderScan(view, box, t) {
   view.append(box);
 }
 
-export function showPairs(table, t, pairs) {
+// pairs: [[links, rechts, Beispiel]]
+export function showPairs(table, t, pairs, note = '') {
   table.hidden = false;
   table.replaceChildren(h('p', 'eyebrow', `${pairs.length === 1 ? '1 Zeile' : pairs.length + ' Zeilen'} erkannt · prüfen und korrigieren`));
   if (!pairs.length) { table.append(h('p', 'muted', 'Kein Text gefunden.')); return; }
+  if (note) table.append(h('p', 'muted small', note));
   const have = new Set(t.cards.map(c => c.a.toLowerCase()));
-  const rows = pairs.map(([a, b]) => {
+  const skip = pairs.filter(([a, b]) => b && have.has(a.toLowerCase())).length, open = pairs.filter(([, b]) => !b).length;
+  const hints = [skip && (skip === 1 ? 'Eine Karte hast du schon, sie ist nicht angehakt.' : `${skip} Karten hast du schon, sie sind nicht angehakt.`), open && (open === 1 ? 'Bei einer Zeile fehlt die rechte Seite.' : `Bei ${open} Zeilen fehlt die rechte Seite.`)].filter(Boolean);
+  if (hints.length) table.append(h('p', 'small', hints.join(' ')));
+  const rows = pairs.map(([a, b, ex = '']) => {
     const r = h('div', 'card-row');
     const cb = h('input'); cb.type = 'checkbox'; cb.checked = !!(a && b) && !have.has(a.toLowerCase()); cb.className = 'row-check'; cb.setAttribute('aria-label', 'übernehmen');
     if (have.has(a.toLowerCase())) r.title = 'schon vorhanden';
     const ia = h('input', 'cell-in'); ia.value = a; ia.maxLength = 300;
     const ib = h('input', 'cell-in'); ib.value = b; ib.maxLength = 300;
     ib.oninput = ia.oninput = () => { cb.checked = !!(ia.value.trim() && ib.value.trim()); };
-    r.append(cb, ia, ib);
+    const hit = h('label', 'row-hit'); hit.append(cb);
+    r.append(hit, ia, ib);
     table.append(r);
-    return { cb, ia, ib };
+    if (ex) r.append(h('p', 'muted small pair-ex', ex));
+    return { cb, ia, ib, ex };
   });
   const save = h('button', 'btn primary wide', 'Ausgewählte speichern');
   save.onclick = () => {
@@ -321,8 +381,9 @@ export function showPairs(table, t, pairs) {
     for (const r of rows) {
       const a = r.ia.value.trim(), b = r.ib.value.trim();
       if (!r.cb.checked || !a || !b) continue;
-      t.cards.push({ id: uid('c'), a: a.slice(0, 300), b: b.slice(0, 300), ex: '' }); n++;
+      t.cards.push({ id: uid('c'), a: a.slice(0, 300), b: b.slice(0, 300), ex: r.ex.slice(0, 300) }); n++;
     }
+    if (!n) { toast('Hak mindestens eine Zeile an, bei der beide Seiten ausgefüllt sind.'); return; }
     changed();
     toast(`${cardsN(n)} gespeichert.`);
     navigate('/stoff/' + t.id, { replace: true });
