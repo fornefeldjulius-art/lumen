@@ -11,6 +11,7 @@ import { examList, daysLeft, askCard } from './exams.js';
 import { workDue, workCard } from './focus.js';
 import { datesCard, planRow } from './fahrplan.js';
 import { probeRows, runningRow } from './probe.js';
+import { probenBereich } from './gp-start.js';
 import { spickReady } from './spick.js';
 
 const modById = id => content.modules.find(m => m.id === id);
@@ -41,7 +42,7 @@ export function renderTrainer(view) {
   // Am Abend davor (nach dem Abschluss-Test) und am Tag selbst: Spickzettel
   const soon = store.state.exams.filter(e => spickReady(e) && daysLeft(e) <= 1 && !workDue(e));
   if (soon.length) box.append(group('', soon.map(e => row({ title: 'Spickzettel ' + e.name, sub: `${daysLeft(e) ? 'Morgen' : 'Heute'} ist es so weit. Das Wichtigste auf einer Seite`, onClick: () => navigate('/spickzettel/' + e.id) }))));
-  box.append(...[runningRow(), askCard('/pruefen'), dates, plan].filter(Boolean));
+  box.append(...[runningRow(), askCard('/pruefen'), dates, plan, probenBereich()].filter(Boolean));
   if (!store.state.exams.length) box.append(empty('Noch keine Prüfungen.', 'Prüfung eintragen', add, !dates));
   else if (main) box.append(...examList(main), addBtn(false));
   else box.append(addBtn(!dates), ...examList());
@@ -133,7 +134,7 @@ export function renderModule(view, id) {
   if (!m) { box.append(pageHead('Modul', { back }), empty('Dieses Modul gibt es nicht.', 'Zu den Prüfungen', () => navigate('/pruefen'))); view.append(box); return; }
   box.append(pageHead(m.name, { back, sub: [m.region, m.long].filter(Boolean).join(' · ') }));
   if (m.termine) box.append(...[datesCard('/modul/' + m.id, { hidden: true }), planRow()].filter(Boolean));
-  if (m.probe) box.append(group('Generalprobe mit echter Zeit', probeRows(m)));
+  if (m.probe) box.append(group('Generalprobe', probeRows(m)));
   // Haupt-Knopf ist nur der erste Übungs-Knopf der Seite
   let used = false;
   const btnClass = ok => { const c = 'btn wide' + (ok && !used ? ' primary' : ''); if (ok) used = true; return c; };

@@ -1,11 +1,12 @@
 // Gehirn-Karte: Punkte und feine Linien auf Dunkelblau. Die Anordnung füllt die freie Fläche zwischen
 // Kopf und Knopf und hält Platz für die Namen. Verschieben mit einem Finger, Zoomen mit zwei (oder Mausrad),
 // langes Drücken auf zusätzliche Themen.
+import { NS } from './ns.js';
 import { content } from './content.js';
 import { topicStats, subjectStats, isUnlocked, onMap, extraKind } from './learn.js';
 import { dayNum, store } from './store.js';
 
-const LAYOUT_KEY = 'lumen.layout.v3';
+const LAYOUT_KEY = NS + '.layout.v3';
 const BG = '#0F1E3D';
 const FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif';
 const LONG_MS = 550;      // so lange gedrückt halten

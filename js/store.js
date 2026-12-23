@@ -1,8 +1,9 @@
 // Speicherung in IndexedDB (lokal auf dem Gerät) plus Export/Import als Datei.
 // Alte Daten aus localStorage werden beim ersten Start automatisch übernommen.
-const DB_NAME = 'lumen';
+import { NS } from './ns.js';
+const DB_NAME = NS;
 const DB_STORE = 'kv';
-const OLD_KEY = 'lumen.state.v1';
+const OLD_KEY = NS + '.state.v1';
 
 export function fresh() {
   return {
@@ -11,7 +12,7 @@ export function fresh() {
     tasks: {},     // id -> { i: Stufe 0..4, due: Tag, last: Tag, n, c, r: letztes Ergebnis 1/0, g: Album 0..4 }
     topics: {},    // id -> { R: Wert wie beim Schach, last: Tag, n }
     unlocked: [],  // freigeschaltete Unterpunkte
-    days: {},      // "JJJJ-MM-TT" -> Tagesbilanz
+    days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js)
     round: null,   // heutige Tagesrunde
     desk: [],      // Papier-Aufgaben „Für den Schreibtisch“
     settings: { examDate: '', name: '' },
@@ -27,8 +28,9 @@ export function fresh() {
     flame: { best: 0, party: '', note: '' }, // Flamme: längste Serie, Tag der letzten Meilenstein-Animation, Tag des letzten Hinweises „erloschen“
     snap: null,    // Album-Stand zu Wochenbeginn (Wochenrückblick)
     why: [],       // „Woran lag’s?“ nach falschen Antworten: { id, t: Aufgabe, d: Tag, w: 1 nicht gewusst, 2 verrechnet, 3 falsch gelesen }
-    probe: null,   // laufende Generalprobe (probe.js)
-    probes: [],    // fertige Generalproben, neueste zuerst
+    probe: null,   // laufende Übungsprobe aus v25 (probe.js), neue Proben liegen in eigenen Datensätzen (gp-versuch.js)
+    probes: [],    // frühere Übungsproben (bis v25), neueste zuerst
+    nach: [],      // Themen nach einer Generalprobe: { v: Versuch, topics, bis: Tag }, eine Woche lang etwa 30 % der Tagesrunde
     plan: null,    // Fahrplan bis zur ZP10: { modul, jahr, since, start, items: [{ w: Montag, f: Fach, t: Thema oder Schreibaufgabe }], log } (fahrplan.js)
   };
 }
@@ -80,10 +82,11 @@ const idbGet = key => idb('readonly', (os, out) => { const r = os.get(key); r.on
 const parse = raw => { try { return raw == null ? undefined : JSON.parse(raw); } catch { return undefined; } };
 const lsGet = key => { try { return parse(localStorage.getItem(key)); } catch { return undefined; } };
 const lsDrop = key => { try { localStorage.removeItem(key); } catch { /* egal */ } };
-const ersatzGet = key => { const e = lsGet('lumen.ersatz.' + key); return e && 'value' in e ? e : undefined; };
-const ersatzSet = (key, value, base) => localStorage.setItem('lumen.ersatz.' + key, JSON.stringify({ base, value }));
-const ersatzDrop = key => lsDrop('lumen.ersatz.' + key);
-const OLD_KV = 'lumen.kv.'; // Ersatz bis Update 3, ohne Hinweis, ob er neuer ist
+const ERSATZ = NS + '.ersatz.';
+const ersatzGet = key => { const e = lsGet(ERSATZ + key); return e && 'value' in e ? e : undefined; };
+const ersatzSet = (key, value, base) => localStorage.setItem(ERSATZ + key, JSON.stringify({ base, value }));
+const ersatzDrop = key => lsDrop(ERSATZ + key);
+const OLD_KV = NS + '.kv.'; // Ersatz bis Update 3, ohne Hinweis, ob er neuer ist
 
 const readable = new Set(); // Schlüssel, die in dieser Sitzung schon in der Datenbank gelesen oder geschrieben wurden
 export async function kvGet(key) {
@@ -110,11 +113,25 @@ export async function kvSet(key, value) {
   }
 }
 
+// Lesen und Schreiben in einem Vorgang: fn(alter Wert) → neuer Wert (undefined = nichts schreiben)
+export async function kvChange(key, fn) {
+  let neu;
+  if (!ersatzGet(key)) {
+    try {
+      await idb('readwrite', os => { const r = os.get(key); r.onsuccess = () => { neu = fn(r.result); if (neu !== undefined) os.put(neu, key); }; });
+      return neu;
+    } catch (e) { console.warn('Lumen: IndexedDB nicht verfügbar, nutze Ersatz', e); }
+  }
+  neu = fn(await kvGet(key));
+  if (neu !== undefined) await kvSet(key, neu);
+  return neu;
+}
+
 // ---------- Mehrere Profile ----------
 // Jedes Profil hat einen eigenen Speicher. Das erste Profil („p0“) nutzt die alten Schlüssel weiter.
 const META = 'profiles';
 const keyOf = (base, pid) => (pid === 'p0' ? base : base + ':' + pid);
-async function kvDel(key) {
+export async function kvDel(key) {
   ersatzDrop(key); lsDrop(OLD_KV + key);
   try { await idb('readwrite', os => os.delete(key)); } catch (e) { console.warn('Lumen: Löschen fehlgeschlagen', e); }
 }
@@ -156,6 +173,10 @@ function mergeInto(mine, theirs, base = {}) {
     tasks: (m, t) => t.n > m.n, topics: (m, t) => t.n > m.n, writing: (m, t) => (t.updated || 0) > (m.updated || 0),
     days: (m, t) => (t.done === m.done ? t.total > m.total : t.done), duels: (m, t) => !m.b && !!t.b,
   };
+  // Minuten aus Proben gehen nie verloren, egal welche Tagesbilanz gewinnt
+  const extra = {};
+  for (const src of [theirs.days, mine.days]) for (const [d, x] of Object.entries(src)) if (x.extra) extra[d] = { ...extra[d], ...x.extra };
+  const ziel = Object.keys(extra).filter(d => (mine.days[d] || {}).done || (theirs.days[d] || {}).done);
   for (const k of Object.keys(now)) {
     if (now[k] === other[k] || other[k] === base[k]) continue;
     if (now[k] === base[k]) { mine[k] = adopt(mine[k], theirs[k], MAPS.includes(k)); continue; }
@@ -166,6 +187,7 @@ function mergeInto(mine, theirs, base = {}) {
     else if (k === 'plan' && mine.plan && theirs.plan && mine.plan.since === theirs.plan.since) mine.plan.log = { ...theirs.plan.log, ...mine.plan.log };
     else if (k === 'flame') for (const f of ['best', 'party', 'note']) if (theirs.flame[f] > mine.flame[f]) mine.flame[f] = theirs.flame[f];
   }
+  for (const [d, x] of Object.entries(extra)) if (mine.days[d]) { mine.days[d].extra = x; if (ziel.includes(d)) mine.days[d].done = true; }
   return mine;
 }
 const tell = (name, detail) => dispatchEvent(new CustomEvent('lumen-' + name, { detail }));
@@ -309,11 +331,19 @@ export const store = {
     if (pid === this.pid || !this.meta.list.some(x => x.id === pid)) return false;
     this.meta.list = this.meta.list.filter(x => x.id !== pid);
     await this.saveMeta();
-    if (!this.noPersist) { await kvDel(keyOf('state', pid)); await kvDel(keyOf('layout', pid)); }
+    if (!this.noPersist) { 
+      const vs = await kvGet('versuche:' + pid).catch(() => null); // Generalproben dieses Profils
+      for (const v of Array.isArray(vs) ? vs : []) if (isObj(v) && idOk(v.id)) await kvDel(`versuch:${pid}:${v.id}`);
+      await kvDel('versuche:' + pid);
+      const a = await kvGet('probe-aktiv').catch(() => null);
+      if (isObj(a) && a.pid === pid) await kvDel('probe-aktiv');
+      await kvDel(keyOf('state', pid)); await kvDel(keyOf('layout', pid));
+    }
     return true;
   },
-  exportBlob() {
-    const data = { app: 'lumen', kind: 'backup', version: 2, exported: new Date().toISOString(), state: this.state };
+  // versuche: Generalproben dieses Profils (gp-versuch.js), liegen neben dem Stand
+  exportBlob(versuche = []) {
+    const data = { app: 'lumen', kind: 'backup', version: 2, exported: new Date().toISOString(), state: this.state, versuche };
     return new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
   },
   // Prüft die Datei vollständig, bevor etwas übernommen wird. Wirft bei falschem Format.
@@ -323,6 +353,7 @@ export const store = {
     try { data = JSON.parse(text); } catch { throw new Error('Keine gültige Datei'); }
     if (!data || data.app !== 'lumen' || typeof data.state !== 'object' || !data.state) throw new Error('Keine Lumen-Sicherung');
     const st = sanitizeState(data.state, true);
+    this.importVersuche = Array.isArray(data.versuche) ? data.versuche : []; // übernimmt der Aufrufer (gp-versuch.js prüft sie)
     this.state = upgrade(st);
     // die Datei selbst ist ein Backup vom Tag des Exports
     const day = str(data.exported, 40).slice(0, 10);
@@ -384,6 +415,7 @@ export function sanitizeState(st, strict = false) {
     if (!dateOk(k) || !isObj(d)) continue;
     const pct = o => (isObj(o) ? Object.fromEntries(Object.entries(o).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {});
     out.days[k] = { done: !!d.done, total: num(d.total, 0, 500), correct: num(d.correct, 0, 500), secs: num(d.secs, 0, 180), span: num(d.span, 0, 30), minutes: fixMinutes(d), riddle: d.riddle == null ? null : !!d.riddle, kind: str(d.kind, 10), before: pct(d.before), after: pct(d.after), bonus: !!d.bonus };
+    if (isObj(d.extra)) { const x = Object.entries(d.extra).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, 0, 200)]); if (x.length) out.days[k].extra = Object.fromEntries(x); }
   }
   if (isObj(st.round) && dateOk(st.round.date) && Array.isArray(st.round.items)) {
     const r = st.round;
@@ -452,6 +484,7 @@ export function sanitizeState(st, strict = false) {
   out.probes = (Array.isArray(st.probes) ? st.probes : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.fach)).slice(0, 12).map(x => ({
     id: x.id, fach: x.fach, day: num(x.day), used1: num(x.used1, 0, 36000), used2: num(x.used2, 0, 36000), q1: pids(x.q1), q2: pids(x.q2), log1: plog(x.log1), log2: plog(x.log2), w: pw(x.w),
   }));
+  out.nach = (Array.isArray(st.nach) ? st.nach : []).filter(x => isObj(x) && idOk(x.v) && Array.isArray(x.topics)).slice(0, 6).map(x => ({ v: x.v, topics: x.topics.filter(idOk).slice(0, 12), bis: num(x.bis) }));
   out.own = sanitizeOwn(st.own);
   out.bonus = isObj(st.bonus) && dateOk(st.bonus.date) ? { date: st.bonus.date } : null;
   // bis Update 3 gab es nur eine pausierte Übung (Objekt statt Liste, ohne id)
@@ -524,3 +557,7 @@ export function keyToNum(key) {
 export function weekday(n = dayNum()) {
   return new Date(n * 86400000).getUTCDay(); // 0 = Sonntag
 }
+
+// Lernminuten eines Tages: Tagesrunde plus Generalproben und Korrekturen
+export const extraMinutes = d => Object.values((d && d.extra) || {}).reduce((a, b) => a + b, 0);
+export const dayMinutes = d => ((d && d.minutes) || 0) + extraMinutes(d);

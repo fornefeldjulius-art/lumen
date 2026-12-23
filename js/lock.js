@@ -1,13 +1,19 @@
 // Passwortsperre: im Code steht nur der SHA-256-Hash, nie das Passwort.
 const HASH = '1e307a585871347f742ca481da31132b6c43e794515b5411e570c5f57c8d2c76';
 import { kvGet, kvSet } from './store.js';
-const OLD_KEY = 'lumen.unlock';
+import { NS } from './ns.js';
+const OLD_KEY = NS + '.unlock';
 
 // Freischaltung liegt in IndexedDB; ältere Freischaltungen aus localStorage werden übernommen.
 export async function isUnlocked() {
   if ((await kvGet('unlock')) === HASH) return true;
   if (localStorage.getItem(OLD_KEY) === HASH) { await kvSet('unlock', HASH); localStorage.removeItem(OLD_KEY); return true; }
   return false;
+}
+
+// Zweite Kopie der Freischaltung vor einer Generalprobe: Fällt die Datenbank aus, sperrt sich die App nicht mitten in der Prüfung
+export async function keepUnlocked() {
+  try { if ((await kvGet('unlock')) === HASH) localStorage.setItem(OLD_KEY, HASH); } catch { /* geht auch ohne */ }
 }
 
 export async function sha256Hex(text) {

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111">
+<rect width="700" height="420" fill="#fff"/>
+<g stroke="#bbb" stroke-width="1"><path d="M80 340H680M80 280H680M80 220H680M80 160H680M80 100H680"/></g>
+<g text-anchor="end"><text x="68" y="347">0</text><text x="68" y="287">2</text><text x="68" y="227">4</text><text x="68" y="167">6</text><text x="68" y="107">8</text></g>
+<g fill="#666" stroke="#111" stroke-width="2"><rect x="110" y="250" width="70" height="90"/><rect x="225" y="190" width="70" height="150"/><rect x="340" y="100" width="70" height="240"/><rect x="455" y="160" width="70" height="180"/><rect x="570" y="220" width="70" height="120"/></g>
+<g text-anchor="middle"><text x="145" y="372">Mo</text><text x="260" y="372">Di</text><text x="375" y="372">Mi</text><text x="490" y="372">Do</text><text x="605" y="372">Fr</text><text x="380" y="406">Wochentag</text></g>
+<text x="20" y="50">Zahl der Fahrten</text>
+</svg>

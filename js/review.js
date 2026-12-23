@@ -1,5 +1,5 @@
 // Fehlerheft, Suche, Wochenrückblick und kurze Hilfe beim ersten Öffnen.
-import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
+import { store, dayNum, dayKey, keyToNum, weekday, dayMinutes, extraMinutes } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, row, group, toast } from './ui.js';
 import { navigate } from './nav.js';
@@ -158,7 +158,7 @@ export function weekReview(today = dayNum()) {
   const st = store.state;
   const from = today - 6;
   const days = Object.entries(st.days).filter(([k, d]) => d.done && keyToNum(k) >= from);
-  const minutes = days.reduce((a, [, d]) => a + (d.minutes || 0), 0);
+  const minutes = Object.entries(st.days).filter(([k]) => keyToNum(k) >= from).reduce((a, [, d]) => a + (d.done ? dayMinutes(d) : extraMinutes(d)), 0);
   const tasks = Object.values(st.tasks).filter(r => r.last != null && r.last >= from).length;
   const now = albumCounts();
   const was = (st.snap && st.snap.c) || now;
@@ -175,7 +175,7 @@ export function renderWeek(view) {
   box.append(pageHead('Wochenrückblick', { back: ['/profil', 'Profil'], sub: any ? `In den letzten 7 Tagen hast du an ${w.days} ${w.days === 1 ? 'Tag' : 'Tagen'} dein Tagesziel erreicht.` : '' }));
   if (!any) { box.append(emptyRound('In den letzten 7 Tagen war es ruhig. Eine kurze Runde reicht für den Anfang.')); view.append(box); return; }
   const stats = h('div', 'stat-row'); // \u00ad: erlaubte Trennstelle für schmale Handys mit großer Schrift
-  for (const [v, l] of [[w.tasks, w.tasks === 1 ? 'Aufgabe geübt' : 'Auf\u00adgaben geübt'], [w.minutes, w.minutes === 1 ? 'Minute in Tages\u00adrunden' : 'Minuten in Tages\u00adrunden'], [w.burned, 'insge\u00adsamt einge\u00adbrannt']]) { const d = h('div', 'stat'); d.append(h('b', null, String(v)), h('span', null, l)); stats.append(d); }
+  for (const [v, l] of [[w.tasks, w.tasks === 1 ? 'Aufgabe geübt' : 'Auf\u00adgaben geübt'], [w.minutes, w.minutes === 1 ? 'Minute gelernt' : 'Minuten gelernt'], [w.burned, 'insge\u00adsamt einge\u00adbrannt']]) { const d = h('div', 'stat'); d.append(h('b', null, String(v)), h('span', null, l)); stats.append(d); }
   box.append(stats);
   if (w.securedNew) box.append(h('p', 'muted small', w.securedNew === 1 ? 'Eine Aufgabe sitzt seit Montag sicher.' : `${w.securedNew} Aufgaben sitzen seit Montag sicher.`));
   if (w.weak.length) {

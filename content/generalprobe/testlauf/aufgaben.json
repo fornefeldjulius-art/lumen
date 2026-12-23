@@ -1,0 +1,555 @@
+{
+ "format": 1,
+ "id": "testlauf",
+ "abschluss": "",
+ "fach": "testlauf",
+ "nr": 0,
+ "titel": "Testlauf",
+ "pruefung": {
+  "termin": null,
+  "nachtermin": null,
+  "beginn": "09:00",
+  "minuten": {
+   "teil1": 2,
+   "teil2": 3,
+   "auswahl": 0,
+   "bonus": 0
+  },
+  "teil1Ende": "frist",
+  "fristen": {
+   "teil1AbgabeNachStart": 2,
+   "endeNachStart": 5
+  },
+  "nurTeil": {
+   "teil1": 2,
+   "teil2": 3,
+   "teil2EineWahl": 3
+  },
+  "hilfsmittel": {
+   "teil1": [
+    "Stift"
+   ],
+   "teil2": [
+    "Stift",
+    "Taschenrechner"
+   ]
+  },
+  "punkte": {
+   "teil1": 10,
+   "teil2": 9,
+   "inhalt": 6,
+   "darstellung": 10,
+   "gesamt": 35
+  },
+  "bereiche": [
+   {
+    "id": "teil1",
+    "titel": "Kurze Aufgaben",
+    "teil": 1,
+    "punkte": 10
+   },
+   {
+    "id": "teil2",
+    "titel": "Lesen und Rechnen",
+    "teil": 2,
+    "punkte": 9
+   },
+   {
+    "id": "inhalt",
+    "titel": "Schreiben: Inhalt",
+    "teil": 2,
+    "punkte": 6
+   },
+   {
+    "id": "darstellung",
+    "titel": "Schreiben: Darstellung",
+    "teil": 2,
+    "punkte": 10
+   }
+  ],
+  "notenAb": {
+   "1": 30,
+   "2": 25,
+   "3": 21,
+   "4": 16,
+   "5": 6,
+   "6": 0
+  },
+  "hinweisNoten": "Erfundene Notentabelle, nur zum Ausprobieren",
+  "status": {
+   "alles": "erfunden, nur für den Testlauf"
+  }
+ },
+ "ton": {
+  "datei": "ton.mp3"
+ },
+ "materialien": {
+  "t1": {
+   "art": "text",
+   "reiter": "Text",
+   "titel": "Das blaue Rad",
+   "autor": "Lumen",
+   "jahr": "2026",
+   "quelle": "Eigener Text für den Testlauf",
+   "vorspann": "In einer Schule taucht ein Fahrrad auf.",
+   "absaetze": [
+    "Am Montag stand im Keller der Schule ein Fahrrad, das niemandem gehörte. Es war blau, hatte eine rote Klingel und keinen Zettel. Frau Albers aus dem Büro hängte ein Foto an die Tür und wartete.",
+    "Zwei Wochen lang meldete sich niemand. Dann machte Emre einen Vorschlag: Wer spät dran ist, darf das Rad nehmen und stellt es danach wieder in den Keller. Die Regel passte auf eine halbe Seite, und sie funktionierte.",
+    "Im Mai fuhr das blaue Rad jeden Tag. Im Juni fehlte es plötzlich. Am nächsten Morgen stand es wieder da, mit neuen Bremsen und einem Zettel am Lenker: *Danke fürs Leihen.*"
+   ],
+   "worte": [
+    [
+     "Lenker",
+     "Teil des Fahrrads, an dem man sich festhält"
+    ]
+   ],
+   "zeilen": [
+    [
+     0,
+     73,
+     145
+    ],
+    [
+     0,
+     73,
+     143,
+     202
+    ],
+    [
+     0,
+     69,
+     140
+    ]
+   ]
+  },
+  "m1": {
+   "art": "grafik",
+   "reiter": "M1",
+   "titel": "Fahrten in einer Woche",
+   "datei": "material-1.svg",
+   "alt": "Säulendiagramm mit den Fahrten von Montag bis Freitag",
+   "quelle": "Erfundene Zahlen"
+  },
+  "m2": {
+   "art": "tabelle",
+   "reiter": "M2",
+   "titel": "Fahrten im Monat",
+   "kopf": [
+    "Monat",
+    "Fahrten"
+   ],
+   "zeilenDaten": [
+    [
+     "April",
+     "18"
+    ],
+    [
+     "Mai",
+     "42"
+    ],
+    [
+     "Juni",
+     "37"
+    ]
+   ],
+   "quelle": "Erfundene Zahlen"
+  }
+ },
+ "teile": [
+  {
+   "nr": 1,
+   "titel": "Kurze Aufgaben",
+   "hinweis": "Zuerst hörst du eine kurze Aufnahme.",
+   "gruppen": [
+    {
+     "id": "g1",
+     "titel": "Aufgabe 1",
+     "einleitung": "Hör dir die Nachricht an.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "t-1",
+       "nr": "1",
+       "auftrag": "Wann öffnet die Bücherei heute?",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "um 9:00 Uhr"
+        },
+        {
+         "id": "b",
+         "text": "um 9:15 Uhr"
+        },
+        {
+         "id": "c",
+         "text": "um 9:30 Uhr"
+        }
+       ],
+       "eingabe": "app",
+       "auswertung": "automatisch",
+       "themen": [
+        "en-hoeren"
+       ],
+       "schwierigkeit": 1
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "titel": "Aufgabe 2",
+     "einleitung": "Lies den Text „Das blaue Rad“.",
+     "bereich": "teil1",
+     "materialien": [
+      "t1"
+     ],
+     "aufgaben": [
+      {
+       "id": "t-2",
+       "nr": "2a",
+       "auftrag": "Was hat das Rad, als es im Keller gefunden wird? Kreuze zwei Antworten an.",
+       "punkte": 2,
+       "format": "mehrfach",
+       "anzahl": 2,
+       "optionen": [
+        {
+         "id": "a",
+         "text": "eine rote Klingel"
+        },
+        {
+         "id": "b",
+         "text": "neue Bremsen"
+        },
+        {
+         "id": "c",
+         "text": "blaue Farbe"
+        },
+        {
+         "id": "d",
+         "text": "einen Zettel"
+        }
+       ],
+       "eingabe": "app",
+       "auswertung": "automatisch",
+       "themen": [
+        "de-lesen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "t-3",
+       "nr": "2b",
+       "auftrag": "Richtig oder falsch?",
+       "punkte": 2,
+       "format": "richtigfalsch",
+       "aussagen": [
+        {
+         "id": "1",
+         "text": "Emre arbeitet im Büro."
+        },
+        {
+         "id": "2",
+         "text": "Die Regel für das Rad ist kurz."
+        },
+        {
+         "id": "3",
+         "text": "Das Rad bleibt im Juni für immer weg."
+        }
+       ],
+       "eingabe": "app",
+       "auswertung": "automatisch",
+       "themen": [
+        "de-lesen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "t-4",
+       "nr": "2c",
+       "auftrag": "Ordne zu, wer was tut.",
+       "punkte": 2,
+       "format": "zuordnen",
+       "links": [
+        {
+         "id": "1",
+         "text": "Frau Albers"
+        },
+        {
+         "id": "2",
+         "text": "Emre"
+        }
+       ],
+       "rechts": [
+        {
+         "id": "a",
+         "text": "schlägt eine Regel vor"
+        },
+        {
+         "id": "b",
+         "text": "repariert die Klingel"
+        },
+        {
+         "id": "c",
+         "text": "hängt ein Foto auf"
+        }
+       ],
+       "eingabe": "app",
+       "auswertung": "automatisch",
+       "themen": [
+        "de-lesen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "t-5",
+       "nr": "2d",
+       "auftrag": "Bring die Ereignisse in die richtige Reihenfolge.",
+       "punkte": 1,
+       "format": "ordnen",
+       "elemente": [
+        {
+         "id": "a",
+         "text": "Das Rad fehlt."
+        },
+        {
+         "id": "b",
+         "text": "Ein Foto hängt an der Tür."
+        },
+        {
+         "id": "c",
+         "text": "Ein Zettel klebt am Lenker."
+        }
+       ],
+       "eingabe": "app",
+       "auswertung": "automatisch",
+       "themen": [
+        "de-lesen"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "titel": "Aufgabe 3",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "t-6",
+       "nr": "3",
+       "auftrag": "Ein Rad fährt 3 km in 12 Minuten. Gib die Geschwindigkeit in beiden Einheiten an.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "pro Minute",
+         "einheit": "km"
+        },
+        {
+         "id": "y",
+         "label": "pro Stunde",
+         "einheit": "km"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-linear"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Lesen, Rechnen, Schreiben",
+   "hinweis": "Jetzt darfst du den Taschenrechner benutzen.",
+   "gruppen": [
+    {
+     "id": "g4",
+     "titel": "Aufgabe 4",
+     "einleitung": "Nutze den Text, M1 und M2.",
+     "bereich": "teil2",
+     "materialien": [
+      "t1",
+      "m1",
+      "m2"
+     ],
+     "aufgaben": [
+      {
+       "id": "t-7",
+       "nr": "4a",
+       "auftrag": "Setze passende Wörter ein. Zwei Wörter bleiben übrig.",
+       "punkte": 2,
+       "format": "einsetzen",
+       "text": "Wer das Rad {{1}}, muss es danach wieder in den {{2}} stellen.",
+       "woerter": [
+        "Keller",
+        "nimmt",
+        "Garten",
+        "kauft"
+       ],
+       "eingabe": "app",
+       "auswertung": "automatisch",
+       "themen": [
+        "de-lesen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "t-8",
+       "nr": "4b",
+       "auftrag": "Wie gut klappt die Regel? Kreuze an und belege deine Antwort mit einem Zitat.",
+       "punkte": 2,
+       "format": "auswahl",
+       "beleg": true,
+       "optionen": [
+        {
+         "id": "a",
+         "text": "Sie klappt gut."
+        },
+        {
+         "id": "b",
+         "text": "Sie klappt nur im Winter."
+        },
+        {
+         "id": "c",
+         "text": "Sie klappt gar nicht."
+        }
+       ],
+       "eingabe": "app",
+       "auswertung": "selbst",
+       "themen": [
+        "md-lesen-literatur"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "t-9",
+       "nr": "4c",
+       "auftrag": "An welchem Tag gab es die meisten Fahrten? Nutze M1.",
+       "punkte": 1,
+       "format": "kurz",
+       "zeilen": 1,
+       "eingabe": "app",
+       "auswertung": "selbst",
+       "themen": [
+        "md-diagramme"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "t-10",
+       "nr": "4d",
+       "auftrag": "Ergänze die Zahl aus M2.",
+       "punkte": 1,
+       "format": "einsetzen",
+       "text": "Im Juni gab es {{1}} Fahrten.",
+       "eingabe": "app",
+       "auswertung": "selbst",
+       "themen": [
+        "md-diagramme"
+       ],
+       "schwierigkeit": 1
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "titel": "Aufgabe 5",
+     "einleitung": "Ein Fahrrad kostet 240 €. Im Winter wird es um 15 % billiger.",
+     "bereich": "teil2",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "t-11",
+       "nr": "5",
+       "auftrag": "Bestätige durch eine Rechnung, dass das Rad im Winter weniger als 210 € kostet.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Neuer Preis",
+         "einheit": "€"
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-prozent"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "wahl",
+     "titel": "Schreibaufgabe",
+     "hinweis": "Wähle eine Aufgabe und schreib auf Papier.",
+     "wahl": [
+      {
+       "id": "A",
+       "titel": "Wahlaufgabe 1",
+       "einleitung": "Lies den Text „Das blaue Rad“ noch einmal.",
+       "bereich": "inhalt",
+       "materialien": [
+        "t1"
+       ],
+       "aufgaben": [
+        {
+         "id": "t-12",
+         "nr": "6a",
+         "auftrag": "Fasse in etwa drei Sätzen zusammen, was mit dem Rad passiert.",
+         "punkte": 6,
+         "format": "text",
+         "platz": 6,
+         "eingabe": "papier",
+         "auswertung": "selbst",
+         "themen": [
+          "md-inhaltsangabe"
+         ],
+         "schwierigkeit": 2
+        }
+       ]
+      },
+      {
+       "id": "B",
+       "titel": "Wahlaufgabe 2",
+       "einleitung": "Stell dir vor, an deiner Schule gäbe es so ein Rad.",
+       "bereich": "inhalt",
+       "materialien": [
+        "t1",
+        "m1"
+       ],
+       "aufgaben": [
+        {
+         "id": "t-13",
+         "nr": "6b",
+         "auftrag": "Würdest du es benutzen? Schreib etwa drei Sätze mit Meinung, Grund und Bezug zum Text.",
+         "punkte": 6,
+         "format": "text",
+         "platz": 6,
+         "eingabe": "papier",
+         "auswertung": "selbst",
+         "themen": [
+          "md-stellungnahme"
+         ],
+         "schwierigkeit": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

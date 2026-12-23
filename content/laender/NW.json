@@ -32,7 +32,79 @@
    },
    "hinweis": "Der zweite Teil kommt erst nach Abgabe des ersten. Wer den ersten früher abgibt, hat mehr Zeit für den zweiten.",
    "verifiziert": true,
-   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11",
+   "probe": {
+    "pruefungsjahr": 2027,
+    "beginn": "09:00",
+    "termin": "2027-05-11",
+    "nachtermin": "2027-05-25",
+    "minuten": {
+     "teil1": 30,
+     "teil2": 120,
+     "auswahl": 10,
+     "bonus": 10
+    },
+    "teil1Ende": "frist",
+    "fristen": {
+     "teil1AbgabeNachStart": 40,
+     "endeNachStart": 170
+    },
+    "nurTeil": {
+     "teil1": 30,
+     "teil2": 130,
+     "teil2EineWahl": 120
+    },
+    "hilfsmittel": {
+     "teil1": [
+      "Rechtschreibwörterbuch"
+     ],
+     "teil2": [
+      "Rechtschreibwörterbuch"
+     ]
+    },
+    "punkte": {
+     "leseverstehen": 15,
+     "inhalt": 42,
+     "darstellung": 18,
+     "gesamt": 75
+    },
+    "bereiche": [
+     {
+      "id": "leseverstehen",
+      "titel": "Leseverstehen",
+      "teil": 1,
+      "punkte": 15
+     },
+     {
+      "id": "inhalt",
+      "titel": "Schreiben: Inhalt",
+      "teil": 2,
+      "punkte": 42
+     },
+     {
+      "id": "darstellung",
+      "titel": "Schreiben: Darstellung",
+      "teil": 2,
+      "punkte": 18
+     }
+    ],
+    "notenAb": {
+     "1": 65,
+     "2": 55,
+     "3": 44,
+     "4": 34,
+     "5": 14,
+     "6": 0
+    },
+    "hinweisNoten": "Punkte und Noten nach früheren Prüfungen",
+    "status": {
+     "termine": "amtlich 2027",
+     "zeiten": "amtlich 2027",
+     "hilfsmittel": "amtlich 2027",
+     "punkte": "frühere Prüfung 2024",
+     "noten": "frühere Prüfung 2024"
+    }
+   }
   },
   {
    "id": "zp10-msa-mathe",
@@ -62,7 +134,90 @@
    "auswahlzeit": null,
    "hinweis": "Taschenrechner und Formelsammlung gibt es erst für den zweiten Teil.",
    "verifiziert": true,
-   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11",
+   "probe": {
+    "pruefungsjahr": 2027,
+    "beginn": "09:00",
+    "termin": "2027-05-20",
+    "nachtermin": "2027-06-03",
+    "minuten": {
+     "teil1": 30,
+     "teil2": 90,
+     "auswahl": 0,
+     "bonus": 10
+    },
+    "teil1Ende": "frist",
+    "fristen": {
+     "teil1AbgabeNachStart": 40,
+     "endeNachStart": 130
+    },
+    "nurTeil": {
+     "teil1": 30,
+     "teil2": 90,
+     "teil2EineWahl": 90
+    },
+    "hilfsmittel": {
+     "teil1": [
+      "Zirkel",
+      "Geodreieck"
+     ],
+     "teil2": [
+      "Zirkel",
+      "Geodreieck",
+      "Taschenrechner",
+      "Formelsammlung"
+     ]
+    },
+    "punkte": {
+     "teil1": 18,
+     "teil2": 54,
+     "masseinheiten": 3,
+     "darstellung": 6,
+     "gesamt": 81
+    },
+    "bereiche": [
+     {
+      "id": "teil1",
+      "titel": "Teil 1",
+      "teil": 1,
+      "punkte": 18
+     },
+     {
+      "id": "teil2",
+      "titel": "Teil 2",
+      "teil": 2,
+      "punkte": 54
+     },
+     {
+      "id": "masseinheiten",
+      "titel": "Maßeinheiten",
+      "teil": 0,
+      "punkte": 3
+     },
+     {
+      "id": "darstellung",
+      "titel": "Darstellung",
+      "teil": 0,
+      "punkte": 6
+     }
+    ],
+    "notenAb": {
+     "1": 70,
+     "2": 59,
+     "3": 48,
+     "4": 36,
+     "5": 15,
+     "6": 0
+    },
+    "hinweisNoten": "Punkte und Noten nach früheren Prüfungen",
+    "status": {
+     "termine": "amtlich 2027",
+     "zeiten": "amtlich 2027",
+     "hilfsmittel": "amtlich 2027",
+     "punkte": "frühere Prüfung 2025",
+     "noten": "frühere Prüfungen 2017 bis 2019, gleiche Gesamtpunktzahl"
+    }
+   }
   },
   {
    "id": "zp10-msa-englisch",
@@ -94,7 +249,171 @@
     "teil": "zweiter Teil"
    },
    "verifiziert": true,
-   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
+   "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11",
+   "probe": {
+    "pruefungsjahr": 2027,
+    "beginn": "09:00",
+    "termin": "2027-05-13",
+    "nachtermin": "2027-06-01",
+    "minuten": {
+     "teil1": null,
+     "teil1Richtwert": 20,
+     "teil2": 100,
+     "auswahl": 10,
+     "bonus": 10
+    },
+    "teil1Ende": "ton",
+    "fristen": {
+     "endeNachTeil1": 120
+    },
+    "nurTeil": {
+     "teil1": null,
+     "teil2": 120,
+     "teil2EineWahl": 120
+    },
+    "hilfsmittel": {
+     "teil1": [],
+     "teil2": []
+    },
+    "punkte": {
+     "hoerverstehen": 18,
+     "leseverstehen": 18,
+     "wortschatz": 12,
+     "schreibenInhalt": 30,
+     "schreibenSprache": 42,
+     "gesamt": 120
+    },
+    "bereiche": [
+     {
+      "id": "hoerverstehen",
+      "titel": "Hörverstehen",
+      "teil": 1,
+      "punkte": 18
+     },
+     {
+      "id": "leseverstehen",
+      "titel": "Leseverstehen",
+      "teil": 2,
+      "punkte": 18
+     },
+     {
+      "id": "wortschatz",
+      "titel": "Wortschatz",
+      "teil": 2,
+      "punkte": 12
+     },
+     {
+      "id": "schreibenInhalt",
+      "titel": "Schreiben: Inhalt",
+      "teil": 2,
+      "punkte": 30
+     },
+     {
+      "id": "schreibenSprache",
+      "titel": "Schreiben: Sprache",
+      "teil": 2,
+      "punkte": 42
+     }
+    ],
+    "umrechnung": {
+     "hoerverstehen": [
+      [
+       22,
+       18
+      ],
+      [
+       21,
+       17
+      ],
+      [
+       19,
+       16
+      ],
+      [
+       18,
+       15
+      ],
+      [
+       17,
+       14
+      ],
+      [
+       16,
+       13
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       10,
+       8
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "notenAb": {
+     "1": 104,
+     "2": 88,
+     "3": 71,
+     "4": 54,
+     "5": 22,
+     "6": 0
+    },
+    "hinweisNoten": "Punkte je Bereich nach 2027, Noten nach früheren Prüfungen",
+    "status": {
+     "termine": "amtlich 2027",
+     "zeiten": "amtlich 2027",
+     "hilfsmittel": "amtlich 2027",
+     "punkte": "amtlich 2027",
+     "umrechnung": "amtliche Folie 2027, Zahl der Höraufgaben schwankt je Jahr",
+     "schreiben": "Aufteilung 8, 12, 10 aus früheren Prüfungen, schwankt je Jahr",
+     "noten": "frühere Prüfung 2017, passt zur Faustregel"
+    }
+   }
   },
   {
    "id": "zp10-eesa-deutsch",

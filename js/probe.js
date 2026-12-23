@@ -1,4 +1,5 @@
-// Generalprobe (#/generalprobe/de): beide Prüfungsteile nacheinander, jeder mit eigener Uhr und seinen Hilfsmitteln.
+// Übungsprobe aus vorhandenen Aufgaben (#/generalprobe/de), ersetzt durch die echte Generalprobe (gp-start.js), sobald es sie im Fach gibt.
+// Dann bleiben hier nur die alten Ergebnisse. Aufbau: beide Prüfungsteile nacheinander, jeder mit eigener Uhr und seinen Hilfsmitteln.
 // Aufbau und Zeiten stehen im Modul (data/modules/zp10-nrw.json, „probe“). Der Stand liegt in state.probe, man kann jederzeit
 // unterbrechen. Fertige Proben liegen in state.probes.
 import { store, dayNum, dayKey } from './store.js';
@@ -12,6 +13,9 @@ import { canSpeak } from './media.js';
 import { fachName } from './profile.js';
 import { currentPlan, mondayOf } from './plan.js';
 
+// Fächer mit echter Generalprobe (setzt app.js beim Start)
+let neu = new Set();
+export const setNeu = fachs => { neu = new Set(fachs); };
 const moduleFor = fach => content.modules.find(m => m.probe && m.probe[fach]) || null;
 const running = () => store.state.probe;
 const here = fach => '/generalprobe/' + fach;
@@ -25,9 +29,10 @@ const taskOf = id => content.writing.find(w => w.id === id);
 // Zeilen für das Modul und die Seite einer Prüfung. only: nur dieses Fach
 export function probeRows(m, only = '') {
   return Object.keys(m.probe || {}).filter(f => !only || f === only).map(f => {
+    if (neu.has(f)) return row({ title: 'Generalprobe ' + fachName(f), sub: 'Beide Teile mit Uhr, Korrektur und Übungsnote', onClick: () => navigate('/generalprobe') });
     const p = running(), done = (store.state.probes || []).find(x => x.fach === f), n = done && done.q1.length + done.q2.length;
     return row({
-      title: 'Generalprobe ' + fachName(f), onClick: () => navigate(here(f)),
+      title: 'Übungsprobe ' + fachName(f), onClick: () => navigate(here(f)),
       sub: p && p.fach === f ? 'läuft, tippe zum Weitermachen' : done ? `zuletzt am ${dateText(done.day)}: ${okOf(done.log1) + okOf(done.log2)} von ${n} richtig` : `${total(m.probe[f])} Minuten, beide Prüfungsteile`,
     });
   });
@@ -35,7 +40,7 @@ export function probeRows(m, only = '') {
 // Hinweis auf der Seite „Prüfungen“, solange eine Generalprobe läuft
 export function runningRow() {
   const p = running();
-  return p && moduleFor(p.fach) ? group('', [row({ title: `Generalprobe ${fachName(p.fach)} läuft`, sub: 'Mach genau dort weiter, wo du warst', onClick: () => navigate(here(p.fach)) })]) : null;
+  return p && moduleFor(p.fach) ? group('', [row({ title: `Übungsprobe ${fachName(p.fach)} läuft`, sub: 'Mach genau dort weiter, wo du warst', onClick: () => navigate(here(p.fach)) })]) : null;
 }
 
 // ---------- Ablauf ----------
@@ -120,11 +125,20 @@ export function renderProbe(view, fach, id) {
   const m = moduleFor(fach), box = h('div', 'stack fade-in');
   view.append(box);
   if (!m) { box.append(pageHead('Generalprobe', { back: ['/pruefen', 'Prüfungen'] }), empty('Für dieses Fach gibt es keine Generalprobe.', 'Zu den Prüfungen', () => navigate('/pruefen'))); return; }
-  const c = m.probe[fach], back = ['/modul/' + m.id, m.name], title = 'Generalprobe ' + fachName(fach);
+  const c = m.probe[fach], back = ['/modul/' + m.id, m.name], title = 'Übungsprobe ' + fachName(fach);
   if (id) { result(box, m, fach, (store.state.probes || []).find(x => x.id === id)); return; }
   const p = running() && running().fach === fach ? running() : null;
   if (p) { box.append(pageHead(title, { back })); stage(box, m, c, p); return; }
 
+  const old = (store.state.probes || []).filter(x => x.fach === fach);
+  const oldList = () => group('Deine Übungsproben', old.map(x => row({ title: dateText(x.day), sub: resultText(x), onClick: () => navigate(`${here(fach)}/${x.id}`) })));
+  if (neu.has(fach)) {
+    const go2 = h('button', 'btn primary wide', 'Zur Generalprobe');
+    go2.onclick = () => navigate('/generalprobe');
+    box.append(pageHead(title, { back, sub: 'Dafür gibt es jetzt die echte Generalprobe' }), go2);
+    if (old.length) box.append(oldList());
+    return;
+  }
   box.append(pageHead(title, { back, sub: `Beide Teile, zusammen ${total(c)} Minuten` }));
   const card = h('div', 'card stack-s');
   c.teile.forEach(t => card.append(partInfo(t)));
@@ -136,8 +150,7 @@ export function renderProbe(view, fach, id) {
   const b = h('button', 'btn primary wide', 'Teil 1 starten');
   b.onclick = () => begin(m, fach);
   box.append(g, b);
-  const old = (store.state.probes || []).filter(x => x.fach === fach);
-  if (old.length) box.append(group('Deine Generalproben', old.map(x => row({ title: dateText(x.day), sub: resultText(x), onClick: () => navigate(`${here(fach)}/${x.id}`) }))));
+  if (old.length) box.append(oldList());
   box.append(h('p', 'muted small', m.probeQuelle));
 }
 const partInfo = t => {
@@ -195,9 +208,9 @@ function endLink(p) {
 
 // ---------- Auswertung ----------
 function result(box, m, fach, x) {
-  const back = [here(fach), 'Generalprobe'], c = m.probe[fach];
+  const back = [here(fach), 'Übungsprobe'], c = m.probe[fach];
   if (!x) { box.append(pageHead('Auswertung', { back }), empty('Diese Generalprobe gibt es nicht mehr.', 'Zur Generalprobe', () => navigate(here(fach)))); return; }
-  box.append(pageHead('Auswertung', { back, sub: `Generalprobe ${fachName(fach)} · ${dateText(x.day)}` }));
+  box.append(pageHead('Auswertung', { back, sub: `Übungsprobe ${fachName(fach)} · ${dateText(x.day)}` }));
   const wrong = [];
   c.teile.forEach((t, i) => {
     const n = i + 1, ids = x['q' + n], log = x['log' + n], used = x['used' + n];

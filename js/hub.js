@@ -1,4 +1,6 @@
 // Profil-Tab, Einstellungen, Erweitert (Profile auf dem Gerät, Kalender, gemeldete Fehler …) und Hilfe.
+import { NS } from './ns.js';
+import { alleVersuche, uebernehmen, aktiver, ladeVersuch } from './gp-versuch.js';
 import { store, dayNum, dayKey, keyToNum } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, row, group, fold, toast, shareFile } from './ui.js';
@@ -9,6 +11,13 @@ import { mistakes, resetUnstartedRound, kidMode } from './learn.js';
 import { runSession, deskList, pausedSessions, resumePaused, dropPaused } from './session.js';
 
 const st = () => store.state;
+// Solange eine Generalprobe läuft (auch in einem anderen Fenster), bleiben Profile und Fortschritt, wie sie sind
+async function probeLaeuft() {
+  const a = await aktiver();
+  if (!a || !await ladeVersuch(a.id, a.pid)) return false;
+  toast('Gerade läuft eine Generalprobe. Gib sie zuerst ab.');
+  return true;
+}
 const fmtDay = key => new Date(key + 'T12:00:00').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 
 // ---------- Lesbarkeit ----------
@@ -72,11 +81,12 @@ function profilesFold() {
     const name = p.name || (me && st().profile && st().profile.name) || `Profil ${k + 1}`;
     const pick = h('button', 'plain profile-pick');
     pick.append(h('span', 'avatar', name.slice(0, 1).toUpperCase()), h('span', null, name + (me ? ' · aktiv' : '')));
-    pick.onclick = async () => { if (me) return; await store.switchTo(p.id); location.hash = '#/heute'; location.reload(); };
+    pick.onclick = async () => { if (me || await probeLaeuft()) return; await store.switchTo(p.id); location.hash = '#/heute'; location.reload(); };
     it.append(pick);
     if (!me) {
       const del = h('button', 'btn icon-btn', '×'); del.setAttribute('aria-label', name + ' löschen');
       del.onclick = async () => {
+        if (await probeLaeuft()) return;
         if (!confirm(`Profil „${name}“ mit allem Fortschritt löschen? Das lässt sich nicht rückgängig machen.`)) return;
         await store.deleteProfile(p.id); toast('Profil gelöscht.'); navigate('/erweitert', { replace: true });
       };
@@ -87,9 +97,10 @@ function profilesFold() {
   c.append(list);
   const add = h('button', 'btn wide', '+ Neues Profil');
   add.onclick = async () => {
+    if (await probeLaeuft()) return;
     const n = (prompt('Name für das neue Profil') || '').trim().slice(0, 30);
     if (!n) return;
-    try { sessionStorage.setItem('lumen.vorherigesProfil', store.pid); } catch { /* egal */ } // für „Zurück“ auf der ersten Frage
+    try { sessionStorage.setItem(NS + '.vorherigesProfil', store.pid); } catch { /* egal */ } // für „Zurück“ auf der ersten Frage
     try { await store.createProfile(n); } catch (e) { toast(e.message); return; }
     location.hash = '#/einrichtung'; location.reload();
   };
@@ -99,7 +110,7 @@ function profilesFold() {
 
 // ---------- Fortschritt sichern ----------
 export async function exportProgress() {
-  const r = await shareFile(store.exportBlob(), `lumen-fortschritt-${dayKey()}.json`, 'Lumen-Fortschritt');
+  const r = await shareFile(store.exportBlob(await alleVersuche(store.pid)), `lumen-fortschritt-${dayKey()}.json`, 'Lumen-Fortschritt');
   if (r !== 'aborted') { st().settings.lastBackup = dayKey(); store.save(); }
 }
 function backupCard() {
@@ -115,11 +126,13 @@ function backupCard() {
   im.onclick = () => file.click();
   file.onchange = async () => {
     const f = file.files[0]; if (!f) return;
+    if (await probeLaeuft()) { file.value = ''; return; }
     try {
       const text = await f.text();
       if (!confirm('Den Fortschritt dieses Profils durch die Datei ersetzen?')) return;
       store.importText(text);
       await store.flush();
+      await uebernehmen(store.pid, store.importVersuche);
       store.saveLayout({});
       alert('Fortschritt importiert.');
       location.reload();

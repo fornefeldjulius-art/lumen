@@ -1,5 +1,5 @@
 // Startseite, Tagesrunde und Ergebnis des Tages.
-import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
+import { store, dayNum, dayKey, keyToNum, weekday, extraMinutes } from './store.js';
 import { content } from './content.js';
 import { nextExam, daysLeft } from './exams.js';
 import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState } from './learn.js';
@@ -26,10 +26,11 @@ function heute(arg) {
   const st = store.state;
   const day = today0();
   const done = !!(day && day.done);
+  const nurProbe = done && !day.total && !!day.extra; // Tagesziel mit einer Generalprobe erreicht: die Tagesrunde bleibt möglich
   if (arg === 'los') {
     // nach dem schnellen Start: sofort die erste Aufgabe
     history.replaceState(null, '', '#/heute');
-    if (!done) setTimeout(startDaily, 0);
+    if (!done || nurProbe) setTimeout(startDaily, 0);
   }
   const kid = kidMode();
   const round = st.round && st.round.date === key ? st.round : null;
@@ -41,7 +42,8 @@ function heute(arg) {
   const mins = profile().minutes; // immer die gewählte Lernzeit
 
   let title = kid ? 'Los geht’s ▶' : 'Weiter lernen', sub, action = startDaily;
-  if (done && bonusOpen(day)) { sub = 'Bonusrunde · 5 Minuten, freiwillig'; action = startBonus; }
+  if (nurProbe) sub = doneN > 0 ? `Tagesrunde · ${doneN} von ${totalN} geschafft` : 'Tagesrunde · heute freiwillig';
+  else if (done && bonusOpen(day)) { sub = 'Bonusrunde · 5 Minuten, freiwillig'; action = startBonus; }
   else if (done) { title = 'Für heute geschafft'; sub = 'Ergebnis ansehen'; action = () => go('ergebnis'); }
   else if (onlyRiddle) sub = 'Nur noch das Tagesrätsel';
   else if (doneN > 0) sub = `${isWeek ? 'Wochen-Check' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft`;
@@ -166,7 +168,15 @@ function resultView(key, day) {
   const today = keyToNum(key);
   const prev = previousDay(key);
   const box = h('div', 'stack fade-in');
-  const top = pageHead(day.kind === 'week' ? 'Wochen-Check geschafft' : 'Fertig für heute', { sub: `${day.correct} von ${day.total} richtig in etwa ${day.minutes} ${day.minutes === 1 ? 'Minute' : 'Minuten'}.` });
+  const extra = extraMinutes(day), probe = extra ? `${extra} ${extra === 1 ? 'Minute' : 'Minuten'} mit deiner Generalprobe` : '';
+  if (!day.total) { // nur Generalprobe oder Korrektur, keine Tagesrunde
+    const head = pageHead('Fertig für heute', { sub: probe + '.' });
+    const m = h('div', 'done-mark'); m.append(h('span')); head.classList.add('center'); head.prepend(m);
+    const ok = h('button', 'btn primary wide', 'Fertig'); ok.onclick = () => go('heute');
+    box.append(head, ok); view.append(box);
+    return;
+  }
+  const top = pageHead(day.kind === 'week' ? 'Wochen-Check geschafft' : 'Fertig für heute', { sub: `${day.correct} von ${day.total} richtig in etwa ${day.minutes} ${day.minutes === 1 ? 'Minute' : 'Minuten'}.${probe ? ` Dazu ${probe}.` : ''}` });
   top.classList.add('center');
   const mark = h('div', 'done-mark'); mark.append(h('span'));
   top.prepend(mark);

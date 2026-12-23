@@ -1,0 +1,753 @@
+{
+ "format": 1,
+ "id": "testlauf",
+ "loesungen": {
+  "t-1": {
+   "richtig": "c",
+   "warum": {
+    "a": "9 Uhr ist die normale Zeit. Heute gilt sie ausdrücklich nicht.",
+    "b": "Diese Zeit kommt in der Nachricht nicht vor."
+   },
+   "erklaerung": "„Half past nine“ heißt halb zehn, also 9:30 Uhr.",
+   "fertigkeit": "genau"
+  },
+  "t-2": {
+   "richtig": [
+    "a",
+    "c"
+   ],
+   "warum": {
+    "b": "Die neuen Bremsen kommen erst am Ende dazu.",
+    "d": "Am Anfang hatte das Rad ausdrücklich keinen Zettel."
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "Im Text steht: {{Z:t1|Es war blau, hatte eine rote Klingel und keinen Zettel.}}",
+   "fertigkeit": "genau"
+  },
+  "t-3": {
+   "richtig": {
+    "1": false,
+    "2": true,
+    "3": false
+   },
+   "warum": {
+    "1": "Im Büro arbeitet Frau Albers, nicht Emre.",
+    "2": "Die Regel passte auf eine halbe Seite.",
+    "3": "Das Rad stand am nächsten Morgen wieder da."
+   },
+   "stufen": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Alle drei Antworten stehen direkt im Text.",
+   "fertigkeit": "genau"
+  },
+  "t-4": {
+   "richtig": {
+    "1": "c",
+    "2": "a"
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "Frau Albers hängt das Foto auf, Emre hat die Idee mit der Regel.",
+   "fertigkeit": "genau"
+  },
+  "t-5": {
+   "richtig": [
+    "b",
+    "a",
+    "c"
+   ],
+   "erklaerung": "Erst das Foto, dann fehlt das Rad, dann kommt es mit Zettel zurück.",
+   "fertigkeit": "genau"
+  },
+  "t-6": {
+   "felder": {
+    "x": {
+     "wert": 0.25,
+     "von": 0.25,
+     "bis": 0.25,
+     "gleich": [
+      "1/4"
+     ]
+    },
+    "y": {
+     "wert": 15,
+     "von": 15,
+     "bis": 15
+    }
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "3 km : 12 = 0,25 km pro Minute. Mal 60 sind das 15 km pro Stunde.",
+   "fertigkeit": "rechnen"
+  },
+  "t-7": {
+   "richtig": {
+    "1": [
+     "nimmt"
+    ],
+    "2": [
+     "Keller"
+    ]
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "Das ist die Regel von Emre in anderen Worten.",
+   "fertigkeit": "genau"
+  },
+  "t-8": {
+   "richtig": "a",
+   "beleg": [
+    "und sie funktionierte"
+   ],
+   "warum": {
+    "b": "Vom Winter steht nichts im Text.",
+    "c": "Im Text steht das Gegenteil."
+   },
+   "erklaerung": "Der Beleg steht hier: {{Z:t1|und sie funktionierte}}. Kreuz und Beleg müssen beide stimmen.",
+   "fertigkeit": "beleg"
+  },
+  "t-9": {
+   "muster": "Am Mittwoch.",
+   "erklaerung": "Die Säule am Mittwoch ist die höchste.",
+   "fertigkeit": "genau"
+  },
+  "t-10": {
+   "richtig": {
+    "1": [
+     "37",
+     "siebenunddreißig"
+    ]
+   },
+   "erklaerung": "Die Zahl steht in der letzten Zeile von M2.",
+   "fertigkeit": "genau"
+  },
+  "t-11": {
+   "felder": {
+    "x": {
+     "wert": 204,
+     "von": 204,
+     "bis": 204
+    }
+   },
+   "weg": [
+    "15 % von 240 € sind 0,15 · 240 = 36 €.",
+    "240 − 36 = 204 €. Kürzer geht es mit 0,85 · 240 = 204 €.",
+    "204 € sind weniger als 210 €. Die Aussage stimmt."
+   ],
+   "kriterien": [
+    {
+     "id": "t-11-a",
+     "titel": "Ansatz",
+     "frage": "Hast du mit 15 % oder 85 % von 240 € gerechnet?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "0,85 · 240"
+     ],
+     "fertigkeit": "rechnen",
+     "art": "ansatz"
+    },
+    {
+     "id": "t-11-e",
+     "titel": "Ergebnis",
+     "frage": "Kommt 204 € heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "204 €"
+     ],
+     "fertigkeit": "rechnen",
+     "art": "ergebnis"
+    },
+    {
+     "id": "t-11-s",
+     "titel": "Schluss",
+     "frage": "Steht dein Schluss als Satz da?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "204 € sind weniger als 210 €."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Bei „Bestätige“ gehört am Ende immer der Vergleich mit der Behauptung dazu.",
+   "fertigkeit": "rechnen"
+  },
+  "t-12": {
+   "kriterien": [
+    {
+     "id": "t-12-1",
+     "titel": "Fund",
+     "frage": "Steht da, dass in der Schule ein fremdes Fahrrad gefunden wird?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Ort und Fahrrad"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Im Schulkeller steht ein Rad, das keinem gehört."
+     ],
+     "fertigkeit": "inhalt",
+     "absatz": true
+    },
+    {
+     "id": "t-12-2",
+     "titel": "Regel",
+     "frage": "Erklärst du die Regel in eigenen Worten?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "nehmen und zurückstellen"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Alle dürfen es leihen, wenn sie es zurückbringen."
+     ],
+     "fertigkeit": "inhalt",
+     "absatz": true
+    },
+    {
+     "id": "t-12-3",
+     "titel": "Ende",
+     "frage": "Steht da, wie es ausgeht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Rad fehlt und kommt repariert zurück"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Es verschwindet kurz und kommt mit neuen Bremsen zurück."
+     ],
+     "fertigkeit": "inhalt",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Zusammenfassung nennt nur das Wichtigste, in eigenen Worten und im Präsens.",
+   "fertigkeit": "inhalt"
+  },
+  "t-13": {
+   "kriterien": [
+    {
+     "id": "t-13-1",
+     "titel": "Meinung",
+     "frage": "Ist deine Meinung klar?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "eindeutig"
+      ],
+      [
+       1,
+       "nur angedeutet"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Ich würde das Rad benutzen."
+     ],
+     "fertigkeit": "inhalt",
+     "absatz": true
+    },
+    {
+     "id": "t-13-2",
+     "titel": "Grund",
+     "frage": "Nennst du einen Grund und erklärst ihn?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Grund und Erklärung"
+      ],
+      [
+       1,
+       "nur Grund"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "So komme ich pünktlich, auch wenn der Bus ausfällt."
+     ],
+     "fertigkeit": "inhalt",
+     "absatz": true
+    },
+    {
+     "id": "t-13-3",
+     "titel": "Bezug zum Text",
+     "frage": "Beziehst du dich auf eine Stelle im Text?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "passende Stelle"
+      ],
+      [
+       1,
+       "ungenau"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Im Text klappt die Regel auch: {{Z:t1|und sie funktionierte}}."
+     ],
+     "fertigkeit": "beleg",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Meinung, Grund und Textbezug gehören bei einer Stellungnahme immer zusammen.",
+   "fertigkeit": "inhalt"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "aufbau-a",
+   "titel": "Aufbau",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "aufbau-a-1",
+     "titel": "Aufbau",
+     "frage": "Hängen deine Sätze sinnvoll zusammen?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "durchgehend"
+      ],
+      [
+       1,
+       "teilweise"
+      ],
+      [
+       0,
+       "kaum"
+      ]
+     ],
+     "beispiele": [
+      "Zuerst … Danach … Am Ende …"
+     ],
+     "fertigkeit": "aufbau"
+    }
+   ]
+  },
+  {
+   "id": "sprache-a",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "sprache-a-1",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter?",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  },
+  {
+   "id": "aufbau-b",
+   "titel": "Aufbau",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "aufbau-b-1",
+     "titel": "Aufbau",
+     "frage": "Hängen deine Sätze sinnvoll zusammen?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "durchgehend"
+      ],
+      [
+       1,
+       "teilweise"
+      ],
+      [
+       0,
+       "kaum"
+      ]
+     ],
+     "beispiele": [
+      "Zuerst … Danach … Am Ende …"
+     ],
+     "fertigkeit": "aufbau"
+    }
+   ]
+  },
+  {
+   "id": "sprache-b",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "sprache-b-1",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter?",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  }
+ ],
+ "muster": {
+  "A": {
+   "text": "Im Keller einer Schule steht plötzlich ein Fahrrad, das niemandem gehört. Weil sich keiner meldet, schlägt Emre vor, dass alle es leihen dürfen, wenn sie es danach zurückstellen. Einmal verschwindet das Rad, doch am nächsten Morgen ist es wieder da, repariert und mit einem Dankeszettel."
+  },
+  "B": {
+   "text": "Ich würde das Rad auf jeden Fall benutzen. Wenn mein Bus ausfällt, käme ich trotzdem pünktlich zur Schule. Dass so etwas ohne viele Regeln klappen kann, zeigt der Text: {{Z:t1|und sie funktionierte}}."
+  }
+ },
+ "mittel": {
+  "A": {
+   "text": "In der Schule war ein Fahrrad im Keller. Alle durften damit fahren. Dann war es weg.",
+   "kriterien": {
+    "t-12-1": {
+     "punkte": 2,
+     "grund": "Ort und Fahrrad sind genannt."
+    },
+    "t-12-2": {
+     "punkte": 1,
+     "grund": "Das Zurückstellen fehlt."
+    },
+    "t-12-3": {
+     "punkte": 1,
+     "grund": "Dass das Rad zurückkommt, fehlt."
+    }
+   }
+  },
+  "B": {
+   "text": "Ich finde das Rad gut. Man ist schneller da. In dem Text war es auch so ähnlich.",
+   "kriterien": {
+    "t-13-1": {
+     "punkte": 1,
+     "grund": "Ob du es selbst benutzen würdest, bleibt offen."
+    },
+    "t-13-2": {
+     "punkte": 1,
+     "grund": "Der Grund ist da, aber nicht erklärt."
+    },
+    "t-13-3": {
+     "punkte": 1,
+     "grund": "Es gibt einen Bezug, aber keine genaue Stelle."
+    }
+   }
+  }
+ },
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Kurze Antworten",
+   "minuten": 2,
+   "fuer": null,
+   "aufgaben": [
+    "t-8",
+    "t-9",
+    "t-10"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2",
+   "titel": "Rechnung",
+   "minuten": 2,
+   "fuer": null,
+   "aufgaben": [
+    "t-11"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3a",
+   "titel": "Inhalt",
+   "minuten": 3,
+   "fuer": "A",
+   "aufgaben": [
+    "t-12"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4a",
+   "titel": "Aufbau",
+   "minuten": 1,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "aufbau-a-1"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5a",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 2,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s6a",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 2,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "sprache-a-1"
+   ],
+   "art": "sprache2"
+  },
+  {
+   "id": "s3b",
+   "titel": "Inhalt",
+   "minuten": 3,
+   "fuer": "B",
+   "aufgaben": [
+    "t-13"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4b",
+   "titel": "Aufbau",
+   "minuten": 1,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "aufbau-b-1"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5b",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 2,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s6b",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 2,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "sprache-b-1"
+   ],
+   "art": "sprache2"
+  }
+ ],
+ "hoertexte": [
+  {
+   "titel": "Nachricht",
+   "zeilen": [
+    [
+     "Tom",
+     "Hi, it's Tom. The library opens at half past nine today, not at nine. Bring your blue notebook, please. See you there!"
+    ]
+   ],
+   "stellen": {
+    "t-1": "opens at half past nine"
+   }
+  }
+ ]
+}

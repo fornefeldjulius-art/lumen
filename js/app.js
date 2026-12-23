@@ -1,10 +1,10 @@
 // Lumen: Start, Navigation und Bildschirme.
-import { store, dayKey } from './store.js';
+import { store, dayKey, dayNum } from './store.js';
 import { isUnlocked as lockOpen, showLock } from './lock.js';
 import { loadContent, content, syncOwn } from './content.js';
 import { migrateToFsrs, refreshUnlocks, kidMode } from './learn.js';
 import { startRouter, navigate, currentPath, overlayOpen, onOverlaysClosed } from './nav.js';
-import { openSheet, closeSheet, backBar, toast } from './ui.js';
+import { h, openSheet, closeSheet, backBar, toast } from './ui.js';
 import { parseDuel, receiveDuel, renderDuel } from './duel.js';
 import { renderHome, renderResult } from './home.js';
 import { renderMap, destroyMap } from './mapview.js';
@@ -13,10 +13,14 @@ import { renderFlame } from './flame.js';
 import { renderTrainer, renderModule } from './trainer.js';
 import { renderExamEdit, migrateExamDate } from './exams.js';
 import { renderSpick } from './spick.js';
-import { renderProbe } from './probe.js';
+import { renderProbe, setNeu } from './probe.js';
+import { anschluss, renderGeneralprobe } from './gp-start.js';
+import { oeffneLauf } from './gp-lauf.js';
+import { aktiver, ladeVersuch, gebraucht, bereit, offeneArbeit } from './gp-versuch.js';
+import { probenListe, aufraeumen } from './gp-daten.js';
 import { renderPlan } from './fahrplan.js';
 import { renderAlbum } from './album.js';
-import { renderHub, renderSettings, renderAdvanced, renderHelp, applyLook } from './hub.js';
+import { renderHub, renderSettings, renderAdvanced, renderHelp, applyLook, exportProgress } from './hub.js';
 import { renderSetup, renderProfile, needsSetup } from './profile.js';
 import { renderFocus } from './focus.js';
 import { renderMistakes, renderSearch, renderWeek, updateSnap, helpOnce } from './review.js';
@@ -48,6 +52,7 @@ async function start() {
   migrateToFsrs(); // alter Fortschritt → FSRS-Karten (einmalig)
   refreshUnlocks();
   updateSnap();
+  const laeuft = await generalprobe();
   document.getElementById('app').hidden = false;
   tabbar.querySelectorAll('.tab').forEach(b => b.onclick = () => go(b.dataset.tab));
   // Duell-Links (#duell=…) zuerst auswerten, dann normale Seiten (#/heute …)
@@ -60,9 +65,51 @@ async function start() {
   };
   window.addEventListener('hashchange', duelHash);
   watch();
+  if (laeuft) { startRouter(render); laeuft(); return; } // eine laufende Generalprobe geht vor
   if (duelHash()) { startRouter(render); return; }
   if (needsSetup() && !(location.hash || '').startsWith('#/einrichtung')) history.replaceState(null, '', '#/einrichtung');
   startRouter(render);
+}
+
+// ---------- Generalprobe ----------
+const FACH = { deutsch: 'de', mathe: 'ma', englisch: 'en' };
+// Anschlüsse setzen und nachsehen, ob gerade eine Probe läuft. Ergebnis: Funktion, die sie öffnet, oder null
+async function generalprobe() {
+  anschluss({
+    navigate, backup: exportProgress, neuZeichnen: () => render(currentPath() || '/heute'),
+    // „Lösung anzweifeln“: nur die Nummer, nie der Text der Aufgabe
+    melde: id => {
+      const st = store.state; if (!Array.isArray(st.reports)) st.reports = [];
+      if (st.reports.some(r => r.id === id && r.kind === 'Lösung angezweifelt')) return;
+      st.reports.push({ id, topic: 'Generalprobe', q: '', kind: 'Lösung angezweifelt', note: '', day: dayNum() });
+      if (st.reports.length > 200) st.reports.splice(0, st.reports.length - 200);
+      store.save();
+    },
+  });
+  try {
+    const proben = await probenListe();
+    setNeu(proben.map(p => FACH[p.fach]).filter(Boolean));
+    await bereit();
+    setTimeout(putzen, 8000);
+    const a = await aktiver();
+    if (!a) return null;
+    if (a.pid === store.pid) { const v = await ladeVersuch(a.id); return v ? () => oeffneLauf(v) : null; }
+    const p = store.meta.list.find(x => x.id === a.pid);
+    return p ? () => andereProbe(p) : null;
+  } catch (e) { console.warn('Lumen: Generalprobe', e); return null; }
+}
+function andereProbe(p) {
+  const el = h('div', 'stack');
+  const b = h('button', 'btn primary wide', 'Zu diesem Profil wechseln');
+  b.onclick = async () => { await store.switchTo(p.id); location.reload(); };
+  el.append(h('h2', null, 'Hier läuft eine Generalprobe'), h('p', 'muted', `Sie gehört zum Profil ${p.name ? `„${p.name}“` : 'einer anderen Person'}. Die Uhr läuft weiter.`), b);
+  openSheet(el);
+}
+// Alte Proben-Dateien löschen, die kein laufender oder offener Versuch mehr braucht
+async function putzen() {
+  try {
+    await aufraeumen(await gebraucht());
+  } catch (e) { console.warn('Lumen: Aufräumen', e); }
 }
 
 // ---------- Aktuell bleiben ----------
@@ -72,13 +119,14 @@ let drawnDay = '';
 const busy = () => overlayOpen() || !document.getElementById('session').hidden || (currentPath() || '').startsWith('/einrichtung')
   || [...view.querySelectorAll('input, textarea')].some(i => !['checkbox', 'radio', 'file'].includes(i.type) && i.value !== i.defaultValue);
 function checkDay() {
-  if (document.hidden || drawnDay === dayKey() || busy()) return;
+  if (document.hidden || drawnDay === dayKey() || busy() || (currentPath() || '').startsWith('/generalprobe/')) return;
   refreshUnlocks(); updateSnap();
   render(currentPath() || '/heute');
 }
 async function checkFresh() {
   checkDay();
-  if (document.hidden || busy() || !await store.outdated() || busy()) return;
+  // Solange eine Generalprobe läuft oder eine Korrektur offen ist, lädt die App nie von selbst neu
+  if (document.hidden || busy() || offeneArbeit() || !await store.outdated() || busy() || offeneArbeit()) return;
   await store.flushChanged(); // eigene Änderungen kommen dazu, nichts geht verloren
   location.reload();
 }
@@ -87,7 +135,7 @@ function watch() {
   onOverlaysClosed(checkFresh); // war beim Zurückkehren etwas offen, wird es jetzt nachgeholt
   setInterval(checkDay, 60000);
   addEventListener('lumen-abgeglichen', e => {
-    if (e.detail === 'ersetzt' && !overlayOpen()) location.reload(); // der echte Stand ist wieder da
+    if (e.detail === 'ersetzt' && !overlayOpen() && !offeneArbeit()) location.reload(); // der echte Stand ist wieder da
     else syncOwn(store.state.own);
   });
   // Dauerhaften Speicher anfragen, damit der Browser den Fortschritt nicht von selbst löscht
@@ -103,7 +151,7 @@ const ALIAS = { zap: 'pruefen', mehr: 'profil' };
 const PAGES = {
   heute: a => renderHome(view, a), ergebnis: () => renderResult(view), flamme: () => renderFlame(view), fokus: () => renderFocus(view),
   karte: () => renderMap(view), wiederholen: a => renderRepeat(view, a),
-  pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: a => renderModule(view, a), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => renderProbe(view, a, sub), spickzettel: a => renderSpick(view, a),
+  pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: a => renderModule(view, a), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => (['de', 'ma', 'en'].includes(a) ? renderProbe(view, a, sub) : renderGeneralprobe(view, a, sub)), spickzettel: a => renderSpick(view, a),
   album: () => { renderAlbum(view, { openSheet }); addHelp('album', 1); },
   profil: () => renderHub(view, ui), angaben: () => renderProfile(view), einstellungen: () => renderSettings(view), erweitert: () => renderAdvanced(view),
   rueckblick: () => renderWeek(view), stoff: (a, sub) => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)), fehler: () => renderMistakes(view), suche: a => renderSearch(view, a || ''),

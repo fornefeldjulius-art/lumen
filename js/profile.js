@@ -1,4 +1,5 @@
 // Einrichtung beim ersten Start (eine Frage pro Bildschirm) und Profil-Seite.
+import { NS } from './ns.js';
 import { store, dayNum, sanitizeProfile } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
@@ -146,7 +147,7 @@ let editReturn = '/angaben';
 let laterKey = '';
 
 // Entwurf der Einrichtung zwischenspeichern (je Profil), damit Neuladen die Antworten nicht verliert
-const draftKey = () => 'lumen.einrichtung.' + store.pid;
+const draftKey = () => NS + '.einrichtung.' + store.pid;
 function keepDraft() {
   if (!draft || editMode) return;
   try { sessionStorage.setItem(draftKey(), JSON.stringify(draft)); } catch { /* dann eben ohne */ }
@@ -168,7 +169,7 @@ function cancelNewProfile() {
   let busy = false; // ein Doppeltipp darf nicht noch einmal wechseln und löschen
   return async () => {
     if (busy) return; busy = true;
-    let last = null; try { last = sessionStorage.getItem('lumen.vorherigesProfil'); } catch { /* egal */ }
+    let last = null; try { last = sessionStorage.getItem(NS + '.vorherigesProfil'); } catch { /* egal */ }
     const to = (others.find(x => x.id === last) || others[0]).id;
     const unused = old !== 'p0' && !Object.keys(store.state.tasks).length && !Object.keys(store.state.days).length;
     dropDraft(); draft = null;

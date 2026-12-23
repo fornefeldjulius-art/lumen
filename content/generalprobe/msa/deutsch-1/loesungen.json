@@ -1,0 +1,2046 @@
+{
+ "format": 1,
+ "id": "msa-deutsch-1",
+ "loesungen": {
+  "d1-5": {
+   "muster": "Ich stimme Lena nur zum Teil zu. Wer etwas verliert, hat zwar mehrere Wochen Zeit, sich zu melden, und muss sich auch selbst darum kümmern. Aber „selbst schuld“ finde ich zu hart, denn Vergessen ist oft keine Nachlässigkeit. Im Text steht, dass es an der Tür zusammen mit allem liegt, {{Z:t1|was uns gerade beschäftigt}}. Das kann jedem passieren, der beim Aussteigen viel im Kopf hat.",
+   "kriterien": [
+    {
+     "id": "d1-5-1",
+     "titel": "Meinung",
+     "frage": "Ist klar, ob du zustimmst, widersprichst oder nur zum Teil zustimmst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, eindeutig"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Ich stimme Lena zu.",
+      "Ich sehe das anders als Lena.",
+      "Ich stimme Lena nur zum Teil zu."
+     ],
+     "fertigkeit": "stellung"
+    },
+    {
+     "id": "d1-5-2",
+     "titel": "Begründung",
+     "frage": "Nennst du einen Grund, der zu deiner Meinung passt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder der Grund passt nicht zur Meinung"
+      ]
+     ],
+     "beispiele": [
+      "Für Lena: Man hat genug Zeit und kann seine Sachen beschriften.",
+      "Gegen Lena: Niemand vergisst etwas mit Absicht.",
+      "oder ein anderer passender Gedanke"
+     ],
+     "fertigkeit": "stellung"
+    },
+    {
+     "id": "d1-5-3",
+     "titel": "Bezug zum Text",
+     "frage": "Stützt du dich auf eine passende Angabe aus dem Text?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, die Angabe stimmt"
+      ],
+      [
+       0,
+       "nein, oder sie steht so nicht im Text"
+      ]
+     ],
+     "beispiele": [
+      "Für Lena: Die Sachen warten bis zu 90 Tage, und sogar das Geld wird noch drei Jahre lang aufgehoben.",
+      "Für Lena: {{Z:t1|Ein Name und eine Telefonnummer im Innenfutter}} helfen schon.",
+      "Gegen Lena: Wer abgelenkt ist, vergisst laut den Versuchen leichter etwas.",
+      "Gegen Lena: Die Abholung kostet meist eine Gebühr.",
+      "oder eine andere passende Angabe",
+      "Grund und Angabe dürfen im selben Satz stehen."
+     ],
+     "fertigkeit": "stellung"
+    }
+   ],
+   "erklaerung": "Beide Meinungen sind möglich. Punkte gibt es für die klare Meinung, den Grund und die passende Angabe aus dem Text.",
+   "fertigkeit": "stellung"
+  },
+  "d1-1a": {
+   "richtig": "c",
+   "warum": {
+    "a": "Brautkleider kommen nur in der Aufzählung vor. Nach den Besitzern fragt der Text an dieser Stelle nicht.",
+    "b": "Koffer werden aufgezählt, eine Frage stellt der Text dazu nicht.",
+    "d": "Auch Richterroben stehen nur in der Aufzählung. Um das Ziel einer Reise geht es nicht."
+   },
+   "erklaerung": "„Darauf“ bezieht sich auf den Satz direkt davor: {{Z:t1|Man fragt sich, wie jemand ohne seine Zähne aussteigen kann.}} Die Zähne sind das Gebiss.",
+   "fertigkeit": "genau"
+  },
+  "d1-1b": {
+   "richtig": {
+    "1": true,
+    "2": false,
+    "3": false,
+    "4": true
+   },
+   "warum": {
+    "1": "Eine Woche sind sieben Tage: {{Z:t1|dann bleibt es sieben Tage in einer der gut 80 örtlichen Fundstellen}}.",
+    "2": "Es ist umgekehrt: Die Wartezeit endet {{Z:t1|nach höchstens 90 Tagen}}. Länger wartet dort nichts.",
+    "3": "Es sind drei Jahre, nicht zwei: {{Z:t1|Das eingenommene Geld hebt die Bahn drei Jahre lang auf.}}",
+    "4": "Im Schnitt sind es {{Z:t1|sechs von zehn Gegenständen}}. Das ist mehr als die Hälfte."
+   },
+   "stufen": [
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "erklaerung": "Verlass dich nicht auf dein Gefühl, sondern such jede Angabe im Text. Oft entscheidet ein kleines Wort wie „höchstens“.",
+   "fertigkeit": "genau"
+  },
+  "d1-1c": {
+   "richtig": {
+    "1": "c",
+    "2": "d",
+    "3": "a"
+   },
+   "stufen": [
+    [
+     3,
+     1
+    ]
+   ],
+   "erklaerung": "Rund 60 Auktionen gibt es im Jahr, knapp 700 Dinge gehen am Tag verloren, rund 15.000 lagern gleichzeitig in Wuppertal. Zu den Fundstellen gehört die Zahl 80, sie steht nicht zur Wahl.",
+   "fertigkeit": "genau"
+  },
+  "d1-2a": {
+   "richtig": [
+    "c",
+    "b",
+    "a",
+    "d"
+   ],
+   "erklaerung": "Zuerst kommt der Rucksack in die Datenbank, dann wartet er sieben Tage vor Ort. Danach wird er in Wuppertal noch einmal verglichen. Verkauft wird er erst, wenn auch dort die Wartezeit vorbei ist.",
+   "fertigkeit": "genau"
+  },
+  "d1-2b": {
+   "muster": "Ein Schirm ist billig und schnell ersetzt. Deshalb sucht kaum jemand danach, man kauft einfach einen neuen. Wertvolle Dinge wie Laptops werden dagegen sofort gemeldet. Die Quoten hängen also auch davon ab, ob sich die Leute überhaupt melden.",
+   "kriterien": [
+    {
+     "id": "d1-2b-1",
+     "titel": "Satz erklärt",
+     "frage": "Hast du erklärt, dass man einen Schirm lieber ersetzt, als nach ihm zu suchen?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt oder nur abgeschrieben"
+      ]
+     ],
+     "beispiele": [
+      "Einen Schirm kauft man eher neu, weil er wenig kostet.",
+      "Niemand macht sich wegen eines Schirms die Mühe, ihn zu melden.",
+      "Den Schirm abzuholen lohnt sich nicht, ein neuer ist schnell gekauft."
+     ],
+     "fertigkeit": "textstelle"
+    },
+    {
+     "id": "d1-2b-2",
+     "titel": "Bezug zu den Quoten",
+     "frage": "Hast du erklärt, dass die Quote davon abhängt, ob sich die Leute melden, zum Beispiel bei wertvollen Dingen eher als bei billigen?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Darum ist die Quote bei Laptops höher als im Durchschnitt.",
+      "Wertvolles wird gemeldet, Billiges nicht. Das verändert die Quote.",
+      "Viele melden sich gar nicht. Dass manches selten zurückgeht, liegt also nicht am Fundbüro.",
+      "Laptop und Gebühr darfst du nennen, du musst es aber nicht."
+     ],
+     "fertigkeit": "textstelle"
+    }
+   ],
+   "erklaerung": "Der Satz steht direkt nach dem Gegenbeispiel: {{Z:t1|Wer einen Laptop vermisst, meldet sich noch am selben Abend.}} Beide zusammen erklären die verschiedenen Quoten.",
+   "fertigkeit": "textstelle"
+  },
+  "d1-3a": {
+   "richtig": {
+    "1": [
+     "getragen"
+    ],
+    "2": [
+     "Etappen"
+    ],
+    "3": [
+     "Grenze"
+    ]
+   },
+   "stufen": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Die Menschen sollten {{Z:t1|Gegenstände von einem Tisch zum nächsten bringen}}, also hatten sie etwas getragen. „Etappen“ steht für {{Z:t1|Abschnitte}}. Weil hinter der Tür {{Z:t1|ein neues Kapitel}} beginnt, wirkt sie wie eine Grenze.",
+   "fertigkeit": "textstelle"
+  },
+  "d1-3b": {
+   "richtig": "a",
+   "warum": {
+    "b": "Von der Gebühr ist viel früher die Rede. Der letzte Absatz sagt dazu nichts.",
+    "c": "Das Beschriften ist der Rat am Anfang des Absatzes. Der letzte Satz bezieht sich aber auf die Posaune, die liegen geblieben ist.",
+    "d": "Es ist umgekehrt: Diese Person hat nicht an alles gedacht, ihre Posaune blieb im Zug."
+   },
+   "erklaerung": "Der Satz ist ironisch. „Gelungen“ ist der Person, was sonst kaum jemand schafft, nämlich eine Posaune zu übersehen: {{Z:t1|So etwas kann eigentlich niemand übersehen, sollte man meinen.}}",
+   "fertigkeit": "zusammenhang"
+  },
+  "d1-4a": {
+   "richtig": "b",
+   "warum": {
+    "a": "Dreimal 112 sind nur 336. Es wurden aber 640 Sportgeräte gefunden.",
+    "c": "Neunmal 112 sind 1.008. Das ist viel mehr als 640.",
+    "d": "Zwölfmal 112 sind 1.344. Das ist mehr als doppelt so viel wie 640."
+   },
+   "erklaerung": "Die Grafik zeigt 640 Sportgeräte und 112 Musikinstrumente. Sechsmal 112 sind 672, also etwas mehr als 640.",
+   "fertigkeit": "grafik"
+  },
+  "d1-4b": {
+   "richtig": "d",
+   "warum": {
+    "a": "Das klingt logisch, aber der Text schiebt die Versuche dazwischen. Erst danach kommt er auf das Ende der Wartezeit zurück.",
+    "b": "Der Weg der Fundstücke kommt schon vor den Versuchen.",
+    "c": "Der Weg der Fundstücke steht nicht am Ende, sondern vor den beiden anderen Themen."
+   },
+   "erklaerung": "Zuerst heißt es: {{Z:t1|Der Weg eines Fundstücks ist dagegen genau geregelt.}} Dann folgen die Versuche: {{Z:t1|Eine Spur führt zu einer Tür.}} Erst danach {{Z:t1|endet die Wartezeit in Wuppertal}}.",
+   "fertigkeit": "zusammenhang"
+  },
+  "d1-a1": {
+   "kriterien": [
+    {
+     "id": "d1-a1-1",
+     "titel": "Angaben zum Text",
+     "frage": "Nennst du Titel, Autorin, Textsorte und Erscheinungsjahr?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alle vier"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eine"
+      ]
+     ],
+     "beispiele": [
+      "„Kurz gesagt“, Nora Lindtke, Kurzgeschichte, 2023"
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    },
+    {
+     "id": "d1-a1-2",
+     "titel": "Thema",
+     "frage": "Sagst du in einem oder zwei Sätzen, worum es geht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Kern getroffen: Übersetzen und Verschweigen, oder Rücksicht auf die Mutter gegen die eigene Zukunft, oder ein anderes Thema, das zur ganzen Geschichte passt"
+      ],
+      [
+       1,
+       "nur ein Teil davon, zum Beispiel nur das Übersetzen"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Ein Jugendlicher übersetzt für seine Mutter ein Gespräch in der Schule und verschweigt ihr das Wichtigste.",
+      "Es geht darum, dass ein Sohn beim Übersetzen aus Rücksicht nicht ehrlich ist.",
+      "Ein Jugendlicher steht zwischen der Rücksicht auf seine Mutter und seiner eigenen Zukunft."
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die Einleitung nennt die vier Angaben und das Thema. Einzelheiten der Handlung gehören erst in den nächsten Teil.",
+   "fertigkeit": "einleitung"
+  },
+  "d1-a2": {
+   "kriterien": [
+    {
+     "id": "d1-a2-1",
+     "titel": "Ausgangslage",
+     "frage": "Steht da, wer sich wo trifft und dass Milan übersetzt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Gespräch mit dem Lehrer in der Schule und Milan übersetzt für seine Mutter"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Milan und seine Mutter sind zu einem Gespräch mit dem Lehrer in der Schule. Weil sie kaum Deutsch spricht, übersetzt er."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d1-a2-2",
+     "titel": "Verschweigen",
+     "frage": "Steht da, was der Lehrer rät und was Milan daraus macht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Rat (Oberstufe oder Stipendium) und falsche Übersetzung"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Der Lehrer empfiehlt die Oberstufe und ein Stipendium. Milan sagt seiner Mutter aber nur, dass alles gut sei."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d1-a2-3",
+     "titel": "Wendung",
+     "frage": "Steht da, wie die Mutter etwas merkt und was sie dann tut?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "sie erkennt das Wort Stipendium und fragt selbst auf Deutsch nach"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "An einem Wort, das in beiden Sprachen ähnlich klingt, merkt sie, dass etwas fehlt. Sie bittet den Lehrer selbst um eine Wiederholung."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d1-a2-4",
+     "titel": "Schluss",
+     "frage": "Steht da, dass Milan den Umschlag hinlegt und die Mutter alles wissen will?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, beides"
+      ],
+      [
+       0,
+       "nur eins davon oder gar nichts"
+      ]
+     ],
+     "beispiele": [
+      "Milan legt die Unterlagen für eine Ausbildung auf den Tisch, und seine Mutter verlangt die ganze Wahrheit."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d1-a2-5",
+     "titel": "Form",
+     "frage": "Ist die Zusammenfassung im Präsens, mit eigenen Worten und ohne Zitate?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, höchstens ein Ausrutscher (ein Zitat, ein fast abgeschriebener Satz oder ein Satz in der falschen Zeit)"
+      ],
+      [
+       0,
+       "nein, zwei oder mehr Ausrutscher (alle Arten zusammengezählt)"
+      ]
+     ],
+     "beispiele": [
+      "Milan übersetzt … Seine Mutter merkt …"
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Zusammenfassung nennt nur die wichtigsten Schritte der Handlung, im Präsens und mit eigenen Worten. Vergleiche und Deutungen kommen erst später.",
+   "fertigkeit": "zusammenfassen"
+  },
+  "d1-a3": {
+   "kriterien": [
+    {
+     "id": "d1-a3-1",
+     "titel": "Zwei Wege",
+     "frage": "Erklärst du, zwischen welchen beiden Möglichkeiten Milan steht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Ausbildung im Lager und Oberstufe mit Abitur"
+      ],
+      [
+       1,
+       "nur eine davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Einen Ausbildungsplatz hat er schon: {{Z:t2|Ausbildung ab August, tausend Euro im Monat}}. Sein Lehrer traut ihm dagegen das Abitur zu."
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d1-a3-2",
+     "titel": "Geheimnis",
+     "frage": "Zeigst du, dass Milan auch die Ausbildung verheimlicht und das Gespräch darüber aufschiebt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Er nimmt sich vor, es ihr zu sagen, verschiebt es aber sofort wieder: {{Z:t2|Heute Abend würde er es ihr sagen. Morgen. Spätestens am Wochenende.}}"
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d1-a3-3",
+     "titel": "Gründe für das Schweigen",
+     "frage": "Erklärst du mit Hinweisen aus dem Text, warum Milan seiner Mutter nicht die Wahrheit sagt (vor allem: Sie soll nicht noch länger so schwer arbeiten)?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Grund und zwei Hinweise"
+      ],
+      [
+       2,
+       "Grund und ein Hinweis"
+      ],
+      [
+       1,
+       "nur Grund oder nur Hinweise"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Er denkt an ihre Arbeit und den weiten Weg: {{Z:t2|Drei Jahre zwei Busse. Drei Jahre Mehl.}}",
+      "Er weiß, dass das Geld knapp ist, denn ihr Schuh {{Z:t2|war an der Seite geklebt}}.",
+      "Sie kommt {{Z:t2|direkt aus der Backfabrik}}.",
+      "Auch möglich: Er fürchtet, dass sie ihn weiter zur Schule schickt und die Ausbildung nicht mehr unterschreibt.",
+      "oder ein anderer Grund oder Hinweis, der sich am Text zeigen lässt",
+      "Der Grund muss das Schweigen erklären und zum Text passen. Warum Milan die Ausbildung will, zählt nur, wenn du es mit dem Schweigen verbindest.",
+      "Bloße Vermutungen wie „Er hat keine Lust auf Schule“ zählen nicht."
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d1-a3-4",
+     "titel": "Verhalten im Gespräch",
+     "frage": "Zeigst du an zwei Stellen aus dem Text, dass sich Milan unwohl fühlt oder ausweicht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei Stellen"
+      ],
+      [
+       1,
+       "eine Stelle"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Er setzt sich nicht: {{Z:t2|Milan blieb stehen.}}",
+      "Er will das Gespräch beenden: {{Z:t2|Wir müssen los}}.",
+      "Er erfindet eine Ausrede: {{Z:t2|Das ist für andere.}}",
+      "oder eine andere passende Stelle",
+      "Als Stelle zählt ein Zitat oder etwas Genaues, das er sagt oder tut. „Er verhält sich komisch“ ist zu allgemein."
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d1-a3-5",
+     "titel": "Rolle als Übersetzer",
+     "frage": "Sagst du, was das Übersetzen für Milan bedeutet, zum Beispiel dass er bestimmt, was die anderen erfahren?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Weil nur er beide Sprachen gut kann, hängt es von ihm ab, was seine Mutter erfährt.",
+      "Er übersetzt nicht nur, er entscheidet auch.",
+      "Er steht zwischen beiden und trägt eine Verantwortung, die für ihn zu groß ist.",
+      "oder ein anderer passender Gedanke"
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Hier geht es um Milans Lage und seine Gründe. Wichtig ist, dass du aus kleinen Hinweisen im Text schließt, was nicht direkt gesagt wird.",
+   "fertigkeit": "figur"
+  },
+  "d1-a4": {
+   "kriterien": [
+    {
+     "id": "d1-a4-1",
+     "titel": "Mittel genannt",
+     "frage": "Wie viele Mittel nennst du mit dem richtigen Namen?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "vier"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eins"
+      ]
+     ],
+     "beispiele": [
+      "Vergleich, Personifikation, Wiederholung, unvollständige Sätze, wörtliche Rede, Ironie, Gegenstand mit besonderer Bedeutung (Symbol), erlebte Rede, Erzählperspektive",
+      "oder ein anderes Mittel, das wirklich im Text vorkommt. Verschiedene Stellen mit demselben Mittel zählen einzeln.",
+      "Nennst du zwei Mittel zusammen, zählen beide."
+     ],
+     "fertigkeit": "mittel",
+     "absatz": true
+    },
+    {
+     "id": "d1-a4-2",
+     "titel": "Stellen belegt",
+     "frage": "Bei wie vielen Mitteln gibst du eine passende Textstelle an?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "bei vier"
+      ],
+      [
+       1,
+       "bei zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens bei einem"
+      ]
+     ],
+     "beispiele": [
+      "Vergleich: {{Z:t2|wie ein Tablett, das nicht kippen darf}}",
+      "Personifikation: {{Z:t2|Die Uhr sah weg.}}",
+      "Wiederholung: {{Z:t2|Drei Jahre zwei Busse. Drei Jahre Mehl.}}",
+      "Symbol: {{Z:t2|hatte sie die Hände frei}}",
+      "oder eine andere passende Stelle"
+     ],
+     "fertigkeit": "beleg",
+     "absatz": true
+    },
+    {
+     "id": "d1-a4-3",
+     "titel": "Wirkung, erstes Mittel",
+     "frage": "Erklärst du beim ersten Mittel, was es über die Gefühle von Milan oder seiner Mutter zeigt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wirkung erklärt und auf eine Figur bezogen"
+      ],
+      [
+       1,
+       "nur allgemein, zum Beispiel „macht es spannend“"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Der Vergleich mit dem Tablett zeigt, wie angespannt die Mutter ist. Sie will nichts falsch machen.",
+      "oder ein anderer passender Gedanke",
+      "Ein falscher Name für das Mittel kostet nur beim Kriterium „Mittel genannt“ Punkte. Das gilt für alle vier Mittel."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d1-a4-4",
+     "titel": "Wirkung, zweites Mittel",
+     "frage": "Erklärst du beim zweiten Mittel, was es über die Gefühle von Milan oder seiner Mutter zeigt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wirkung erklärt und auf eine Figur bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Die Wiederholung von „Drei Jahre“ klingt wie eine Rechnung, die immer schwerer wird. Man spürt Milans schlechtes Gewissen.",
+      "Die Uhr, die einen Schritt macht, zeigt, wie lang ihm die Stille vorkommt.",
+      "oder ein anderer passender Gedanke"
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d1-a4-5",
+     "titel": "Wirkung, drittes Mittel",
+     "frage": "Erklärst du beim dritten Mittel, was es über die Gefühle von Milan oder seiner Mutter zeigt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wirkung erklärt und auf eine Figur bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Der Vergleich mit der Münze zeigt, dass die Mutter ihrem Sohn nicht mehr ganz glaubt.",
+      "Der knisternde Umschlag steht für Milans Geheimnis. Als er still ist, muss Milan nichts mehr verstecken.",
+      "oder ein anderer passender Gedanke",
+      "Erklärst du zwei Mittel gemeinsam, zählt die Wirkung bei beiden."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d1-a4-6",
+     "titel": "Wirkung, viertes Mittel",
+     "frage": "Erklärst du beim vierten Mittel, was es über die Gefühle von Milan oder seiner Mutter zeigt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wirkung erklärt und auf eine Figur bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Der Vergleich mit dem Sprung vom Beckenrand zeigt, wie viel Mut die Mutter für ihre deutschen Wörter braucht.",
+      "Die kurzen Antworten wie „Mama. Normal.“ zeigen, dass Milan nicht reden will.",
+      "oder ein anderer passender Gedanke",
+      "Erklärst du zwei Mittel gemeinsam, zählt die Wirkung bei beiden."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Ein Mittel nur zu nennen bringt wenig. Die meisten Punkte gibt es dafür, dass du erklärst, was es über die Figuren verrät.",
+   "fertigkeit": "wirkung"
+  },
+  "d1-a5": {
+   "kriterien": [
+    {
+     "id": "d1-a5-1",
+     "titel": "Sicht der Mutter",
+     "frage": "Schreibst du durchgehend als Mutter in der Ich-Form, und klingt es nach Gedanken?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "keins von beiden"
+      ]
+     ],
+     "beispiele": [
+      "Der Tee ist längst kalt. Mein Junge und seine kurzen Sätze.",
+      "oder eine andere passende Form, zum Beispiel ein Tagebucheintrag"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    },
+    {
+     "id": "d1-a5-2",
+     "titel": "Beobachtungen",
+     "frage": "Kommen zwei Dinge vor, die sie im Gespräch wirklich gemerkt haben kann?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eins"
+      ],
+      [
+       0,
+       "keins, oder sie passen nicht zum Text"
+      ]
+     ],
+     "beispiele": [
+      "Der Lehrer hat so lange geredet, und von Milan kam nur ein einziger Satz. (Das ist eine Beobachtung, nicht zwei.)",
+      "Er hat sich nicht hingesetzt.",
+      "Das Wort Stipendium habe ich sofort verstanden.",
+      "oder eine andere passende Beobachtung"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    },
+    {
+     "id": "d1-a5-3",
+     "titel": "Urteil über Milan",
+     "frage": "Wird klar, wie sie über sein Verhalten denkt, und warum?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Haltung und Grund"
+      ],
+      [
+       1,
+       "nur Haltung"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Ich bin verletzt, weil er für mich entschieden hat.",
+      "Böse sein kann ich ihm nicht, denn er wollte mir etwas abnehmen.",
+      "oder eine andere Haltung, die zum Text passt"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    },
+    {
+     "id": "d1-a5-4",
+     "titel": "Wunsch",
+     "frage": "Sagt sie, was sie sich jetzt wünscht, und warum?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wunsch und Grund"
+      ],
+      [
+       1,
+       "nur Wunsch"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Ich will, dass er selbst wählt und nicht wegen meiner Schuhe.",
+      "Ich möchte richtig Deutsch lernen, damit er nicht mehr für mich sprechen muss.",
+      "oder ein anderer passender Wunsch"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Du darfst dir Gedanken ausdenken und auch, was Milan später noch erzählt hat. Alles muss zum Text passen. Als Beobachtung zählt nur, was die Mutter schon beim Gespräch in der Schule merken konnte.",
+   "fertigkeit": "perspektive"
+  },
+  "d1-b1": {
+   "kriterien": [
+    {
+     "id": "d1-b1-1",
+     "titel": "Überschrift",
+     "frage": "Hast du eine Überschrift, die zum Thema passt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Zwei Hände genügen",
+      "Warum wir jetzt Wiederbelebung lernen",
+      "oder eine andere passende Überschrift"
+     ],
+     "fertigkeit": "ueberschrift",
+     "absatz": true
+    },
+    {
+     "id": "d1-b1-2",
+     "titel": "Neugier und Thema",
+     "frage": "Beginnst du mit einer Frage, einer kurzen Szene oder einer überraschenden Angabe, und nennst du das Thema Wiederbelebung?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, beides"
+      ],
+      [
+       0,
+       "nein, etwas fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Was würdest du tun, wenn dein Opa plötzlich umfällt?",
+      "oder ein anderer passender Einstieg"
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    },
+    {
+     "id": "d1-b1-3",
+     "titel": "Anlass",
+     "frage": "Erklärst du die neue Regel in Nordrhein-Westfalen mit mindestens einer genauen Angabe?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Pflicht und mindestens eine genaue Angabe: seit dem Schuljahr 2026/27 (oder „seit diesem Schuljahr“), eine Doppelstunde oder Klasse 7, 8 oder 9"
+      ],
+      [
+       1,
+       "nur, dass es Pflicht ist, oder nur eine genaue Angabe"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Seit diesem Schuljahr müssen alle in Klasse 7, 8 oder 9 eine Doppelstunde lang üben.",
+      "Seit dem Schuljahr 2026/27 ist der Unterricht in Nordrhein-Westfalen Pflicht."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die Regel steht in M5. Die Einleitung sagt, worum es geht und warum der Artikel gerade jetzt erscheint.",
+   "fertigkeit": "einleitung"
+  },
+  "d1-b2": {
+   "kriterien": [
+    {
+     "id": "d1-b2-1",
+     "titel": "Was passiert",
+     "frage": "Erklärst du, was bei einem Herz-Kreislauf-Stillstand passiert?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Herz pumpt nicht mehr, und Gehirn oder Körper bekommen keinen Sauerstoff"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Das Herz pumpt kein Blut mehr. Dadurch fehlt vor allem dem Gehirn der Sauerstoff.",
+      "Das Herz steht still, und der Körper bekommt keinen Sauerstoff mehr."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b2-2",
+     "titel": "Die Zeitlücke",
+     "frage": "Vergleichst du die beiden richtigen Zeitangaben und ziehst einen Schluss daraus?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "beide Zeiten und der Schluss, dass der Rettungsdienst allein zu spät kommt"
+      ],
+      [
+       2,
+       "beide Zeiten ohne Schluss, oder eine Zeit mit Schluss"
+      ],
+      [
+       1,
+       "nur eine Zeit, oder nur der Schluss"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Nach drei bis fünf Minuten nimmt das Gehirn Schaden, der Rettungswagen braucht aber meist acht Minuten oder mehr. Bis dahin müssen andere helfen.",
+      "Eine falsche oder verwechselte Zeit zählt nicht mit. Der Schluss zählt trotzdem."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b2-3",
+     "titel": "Wer daneben steht",
+     "frage": "Sagst du, dass die meisten Fälle zu Hause passieren und deshalb oft Verwandte oder Nachbarn gefragt sind?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Etwa sieben von zehn Fällen passieren zu Hause, also in der eigenen Familie."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b2-4",
+     "titel": "Was Hilfe bringt",
+     "frage": "Erklärst du, was eine schnelle Herzdruckmassage bewirkt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "wie sie wirkt und wie viel sie bringt"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Durch das Drücken fließt weiter Blut. Die Chance zu überleben kann dadurch zwei- bis dreimal so groß werden.",
+      "Rund 10.000 Menschen mehr könnten jedes Jahr gerettet werden."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die Angaben stehen in M1. Entscheidend ist, dass du die beiden Zeiten verbindest und nicht nur aufzählst.",
+   "fertigkeit": "material"
+  },
+  "d1-b3": {
+   "kriterien": [
+    {
+     "id": "d1-b3-1",
+     "titel": "Drei Schritte",
+     "frage": "Nennst du die drei Schritte in der richtigen Reihenfolge?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle drei: prüfen, Notruf, drücken"
+      ],
+      [
+       2,
+       "zwei, oder alle drei in falscher Reihenfolge"
+      ],
+      [
+       1,
+       "einen"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Zuerst schaut man, ob die Person reagiert und atmet. Dann ruft man die 112. Danach beginnt man zu drücken."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b3-2",
+     "titel": "Einzelheiten",
+     "frage": "Wie viele genaue Angaben machst du zu den Schritten?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "drei oder mehr"
+      ],
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eine"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [
+      "laut ansprechen und an den Schultern rütteln",
+      "bei Röcheln trotzdem handeln",
+      "sagen, wo man ist und was passiert ist",
+      "Handy auf laut stellen",
+      "nicht auflegen",
+      "Mitte des Brustkorbs",
+      "mit gestreckten Armen",
+      "fünf bis sechs Zentimeter tief",
+      "100- bis 120-mal in der Minute",
+      "weitermachen, bis der Rettungsdienst übernimmt",
+      "sich abwechseln",
+      "ohne Beatmung weiterdrücken",
+      "oder eine andere richtige Angabe aus M3",
+      "Die Nummer 112 allein zählt hier nicht, sie gehört zum Schritt Notruf."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b3-3",
+     "titel": "Entwicklung",
+     "frage": "Beschreibst du die Entwicklung mit Werten aus M2?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Anstieg mit zwei passenden Werten und Jahren"
+      ],
+      [
+       1,
+       "Anstieg mit nur einem Wert oder ohne Jahr"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "2010 halfen Umstehende nur in 14 Prozent der Fälle, 2024 in 55 Prozent."
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    },
+    {
+     "id": "d1-b3-4",
+     "titel": "Auffälligkeiten",
+     "frage": "Nennst du zwei Dinge, die an den Werten auffallen? Dass der Anteil gestiegen ist, zählt schon beim Kriterium davor.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei Beobachtungen"
+      ],
+      [
+       1,
+       "eine Beobachtung"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [
+      "Der Anteil hat sich fast vervierfacht.",
+      "Am Anfang stieg er schneller als später.",
+      "Der größte Sprung liegt zwischen 2010 und 2013.",
+      "Seit 2022 helfen Umstehende in mehr als der Hälfte der Fälle.",
+      "Noch immer beginnt in fast der Hälfte der Fälle niemand, bevor der Rettungsdienst kommt.",
+      "oder eine andere richtige Beobachtung"
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Hier brauchst du M3 und M2. Bei einer Grafik reicht es nicht, Zahlen aufzuzählen. Achte auch auf die Jahre: Der letzte Abstand beträgt nur zwei Jahre, die anderen je drei.",
+   "fertigkeit": "grafik"
+  },
+  "d1-b4": {
+   "kriterien": [
+    {
+     "id": "d1-b4-1",
+     "titel": "Warum Menschen zögern",
+     "frage": "Nennst du zwei Gründe und eine passende Zahl?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "zwei Gründe und eine richtige Zahl"
+      ],
+      [
+       2,
+       "zwei Gründe, oder ein Grund mit richtiger Zahl"
+      ],
+      [
+       1,
+       "ein Grund oder nur eine richtige Zahl"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Viele haben Angst, etwas falsch zu machen.",
+      "Bei der Hälfte liegt der letzte Kurs mindestens zehn Jahre zurück.",
+      "Nur 39 Prozent trauen sich eine Wiederbelebung zu.",
+      "oder ein anderer Grund oder eine andere Zahl aus den Materialien",
+      "Die Zahl muss stimmen und das Richtige bedeuten. Verdrehst du sie, zählt sie nicht."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b4-2",
+     "titel": "Was Üben verändert",
+     "frage": "Erläuterst du, was sich durch den Unterricht ändert und warum, und nennst du dazu eine Einzelheit aus den Materialien?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle drei: was sich ändert (zum Beispiel weniger Angst), warum (zum Beispiel weil man es schon einmal getan hat), eine passende Einzelheit aus den Materialien"
+      ],
+      [
+       2,
+       "zwei davon"
+      ],
+      [
+       1,
+       "eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "An der Puppe merkt man, wie fest man drücken muss. Wer das einmal gespürt hat, traut sich im Notfall eher, weil er nicht mehr lange überlegen muss.",
+      "Joris hat am Anfang Angst, am Ende wissen seine Hände Bescheid.",
+      "oder ein anderer passender Gedanke",
+      "Prüfe drei Fragen: Was ist nach dem Unterricht anders? Warum hilft Üben dabei? Welche Einzelheit aus den Materialien nennst du dazu?",
+      "„Man übt an der Puppe“ ist nur die Einzelheit. Das Warum fehlt noch, etwa: „Dann muss man im Notfall nicht mehr überlegen.“",
+      "Als Einzelheit reicht zum Beispiel etwas aus dem Kurs in M5 oder aus dem Merkblatt M3, etwa dass die Leitstelle am Telefon hilft."
+     ],
+     "fertigkeit": "verbinden",
+     "absatz": true
+    },
+    {
+     "id": "d1-b4-3",
+     "titel": "Dänemark: Maßnahmen",
+     "frage": "Nennst du, was Dänemark eingeführt hat?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Pflicht in der Schule und Kurs für den Führerschein"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Seit 2005 gehört das Thema dort zur Schule, seit 2006 braucht man einen Kurs für den Führerschein."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d1-b4-4",
+     "titel": "Dänemark: Zahlen",
+     "frage": "Vergleichst du 2001 und 2010 bei der Hilfe und beim Überleben, mit Zahlen oder mit Angaben wie „mehr als doppelt so oft“?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Umstehende halfen 2010 mehr als doppelt so oft wie 2001. Der Anteil der Überlebenden stieg von 3,5 auf 10,8 Prozent."
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    },
+    {
+     "id": "d1-b4-5",
+     "titel": "Zusammenhang",
+     "frage": "Verbindest du Maßnahmen und Zahlen, und bleibst du dabei vorsichtig?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Zusammenhang und Hinweis, dass es noch andere Gründe geben kann"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Wahrscheinlich haben die Kurse dazu beigetragen, allein erklären sie den Anstieg aber nicht. Vermutlich ist auch die Behandlung besser geworden."
+     ],
+     "fertigkeit": "verbinden",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Hier verbindest du vor allem M5 und M4. Der Hinweis auf weitere Gründe steht über der Tabelle.",
+   "fertigkeit": "verbinden"
+  },
+  "d1-b5": {
+   "kriterien": [
+    {
+     "id": "d1-b5-1",
+     "titel": "Schluss gezogen",
+     "frage": "Sagst du klar, dass sich der Unterricht lohnt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Deshalb ist die Doppelstunde gut genutzte Zeit.",
+      "oder ein anderer klarer Schluss"
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d1-b5-2",
+     "titel": "Gründe",
+     "frage": "Wie viele Gründe, die zu den Materialien passen, stehen in Schritt e?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei Gründe, jeder kurz erklärt"
+      ],
+      [
+       1,
+       "nur ein Grund, oder mehrere Gründe ohne Erklärung"
+      ],
+      [
+       0,
+       "kein Grund"
+      ]
+     ],
+     "beispiele": [
+      "Jeder kann in die Lage kommen, weil es meistens zu Hause passiert.",
+      "Wer geübt hat, traut sich eher, und schnelle Hilfe kann die Aussicht zu überleben verdoppeln.",
+      "oder ein anderer Grund, der zu den Materialien passt",
+      "Erklärt ist ein Grund, wenn du auch sagst, warum er für den Unterricht spricht. Ein Halbsatz genügt.",
+      "Es zählt, was in Schritt e steht. Gedanken aus früheren Schritten darfst du dort wieder aufgreifen, auch kurz."
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d1-b5-3",
+     "titel": "Grenzen",
+     "frage": "Erklärst du, welche Grenzen der Unterricht hat, zum Beispiel was eine einzelne Doppelstunde nicht leisten kann?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei Grenzen, oder eine mit Erklärung"
+      ],
+      [
+       1,
+       "eine Grenze, nur genannt"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Nur genannt: „Man vergisst es wieder.“",
+      "Mit Erklärung: „Man vergisst es wieder, weil man es nur einmal geübt hat.“",
+      "Die Eltern werden damit nicht erreicht.",
+      "Eine Grenze zählt auch, wenn sie im selben Satz wie dein Vorschlag steht.",
+      "oder ein anderer passender Gedanke"
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d1-b5-4",
+     "titel": "Vorschlag",
+     "frage": "Machst du einen Vorschlag, wie es weitergehen könnte?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Ein Übungsabend für Eltern",
+      "jedes Jahr eine kurze Wiederholung",
+      "oder ein anderer passender Vorschlag"
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d1-b5-5",
+     "titel": "Schluss an die Leser",
+     "frage": "Sprichst du am Ende die Leserinnen und Leser an?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Jugendliche und Eltern"
+      ],
+      [
+       1,
+       "nur eine Gruppe oder ganz allgemein"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Lasst euch zu Hause von euren Kindern zeigen, wie es geht. Und ihr: Zeigt es ihnen."
+     ],
+     "fertigkeit": "adressat",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Schlussfolgerung ist mehr als eine Wiederholung: Du ziehst aus den Materialien selbst einen Schluss und begründest ihn.",
+   "fertigkeit": "schluss"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "d1-darst-a",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "d1-da-auf",
+     "titel": "Aufbau",
+     "frage": "Ist dein Text klar aufgebaut?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Reihenfolge der Schritte, Absätze und Überleitungen stimmen"
+      ],
+      [
+       2,
+       "eins davon fehlt oder stimmt nur teilweise"
+      ],
+      [
+       1,
+       "zwei davon fehlen"
+      ],
+      [
+       0,
+       "kein Aufbau erkennbar"
+      ]
+     ],
+     "beispiele": [
+      "Neuer Schritt, neuer Absatz. Überleitung: „Milans Gründe erkennt man, wenn …“"
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "d1-da-zit",
+     "titel": "Zitieren",
+     "frage": "Erkennt man deine Belege aus dem Text, also durch Anführungszeichen oder eine Zeilenangabe?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, fast immer (eins von beiden genügt)"
+      ],
+      [
+       0,
+       "nein, oder es gibt keine Belege"
+      ]
+     ],
+     "beispiele": [
+      "Am besten beides: wörtlicher Text in Anführungszeichen, dahinter die Zeile in Klammern"
+     ],
+     "fertigkeit": "zitieren"
+    },
+    {
+     "id": "d1-da-satz",
+     "titel": "Satzbau",
+     "frage": "Sind deine Sätze vollständig und abwechslungsreich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "durchgehend vollständig, mit Haupt- und Nebensätzen und verschiedenen Satzanfängen"
+      ],
+      [
+       2,
+       "meistens"
+      ],
+      [
+       1,
+       "oft gleich gebaut oder mehrere unvollständige Sätze"
+      ],
+      [
+       0,
+       "kaum verständliche Sätze"
+      ]
+     ],
+     "beispiele": [
+      "Weil er sie schonen will, sagt er nichts. Trotzdem merkt sie es.",
+      "In Schritt e sind kurze, unvollständige Sätze erlaubt."
+     ],
+     "fertigkeit": "satzbau"
+    },
+    {
+     "id": "d1-da-aus",
+     "titel": "Ausdruck",
+     "frage": "Benutzt du genaue Wörter, und schreibst du sachlich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "durchgehend genau und sachlich"
+      ],
+      [
+       2,
+       "meistens"
+      ],
+      [
+       1,
+       "oft ungenau oder umgangssprachlich"
+      ],
+      [
+       0,
+       "durchgehend ungenau"
+      ]
+     ],
+     "beispiele": [
+      "„verschweigt“ statt „sagt nicht“, „weicht aus“ statt „labert rum“. In Schritt e darf es persönlicher klingen.",
+      "„Er“ ist ungenau, wenn Milan oder der Lehrer gemeint sein kann. Deine eigene Meinung gehört nicht in die Schritte a bis d."
+     ],
+     "fertigkeit": "ausdruck"
+    }
+   ]
+  },
+  {
+   "id": "d1-sprache-a",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "d1-da-ri",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter? Derselbe Fehler im selben Wort zählt einmal, jedes falsche oder fehlende Komma einmal. Zitate zählen nicht mit. Liegst du genau auf der Grenze, gilt die bessere Stufe.",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [
+      "„Warheit“ steht dreimal falsch da: ein Fehler. Das gilt auch für „das“ statt „dass“.",
+      "Vor „dass“ fehlt das Komma, und „dass“ ist falsch geschrieben: zwei Fehler.",
+      "4 Fehler auf 100 Wörter sind genau die Grenze: Es gilt „bis 4“.",
+      "Die falsche Zeit in der Zusammenfassung zählt schon bei Schritt b, hier nicht noch einmal.",
+      "Indirekte Rede: „Sie sagt, es sei wichtig“ und „Sie sagt, dass es wichtig ist“ sind beide richtig."
+     ],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  },
+  {
+   "id": "d1-darst-b",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "d1-db-adr",
+     "titel": "Leserkreis",
+     "frage": "Passt dein Text zu Jugendlichen ab Klasse 7 und zu Eltern?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "verständlich für beide, Fachwörter erklärt, sachlicher Ton ohne Umgangssprache"
+      ],
+      [
+       1,
+       "teilweise"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„Herz-Kreislauf-Stillstand“ wird beim ersten Mal kurz erklärt."
+     ],
+     "fertigkeit": "adressat"
+    },
+    {
+     "id": "d1-db-auf",
+     "titel": "Aufbau",
+     "frage": "Ist dein Text klar aufgebaut?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Absätze und Überleitungen stimmen"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "keins von beiden"
+      ]
+     ],
+     "beispiele": [
+      "Überleitung: „Doch warum helfen dann nicht alle?“"
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "d1-db-mat",
+     "titel": "Umgang mit den Materialien",
+     "frage": "Nutzt du mindestens vier der fünf Materialien, und stimmen die Angaben, die du daraus übernimmst?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "mindestens vier Materialien genutzt und die Angaben stimmen (ein kleiner Fehler ist erlaubt)"
+      ],
+      [
+       1,
+       "nur eins von beiden"
+      ],
+      [
+       0,
+       "keins von beiden"
+      ]
+     ],
+     "beispiele": [
+      "Zahlen, Jahre und Tatsachen sind richtig übernommen.",
+      "Woher eine Zahl stammt, darfst du sagen, du musst es aber nicht."
+     ],
+     "fertigkeit": "material"
+    },
+    {
+     "id": "d1-db-satz",
+     "titel": "Satzbau",
+     "frage": "Sind deine Sätze vollständig und abwechslungsreich?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "meistens vollständig, mit Nebensätzen und wechselnden Satzanfängen"
+      ],
+      [
+       1,
+       "mehr als die Hälfte gleich gebaut, oder mehrere unvollständige Sätze"
+      ],
+      [
+       0,
+       "kaum verständliche Sätze"
+      ]
+     ],
+     "beispiele": [
+      "Weil das Gehirn Sauerstoff braucht, zählt jede Minute.",
+      "Test: Lies die Anfänge von zehn Sätzen. Beginnen mehr als fünf fast gleich („Dann …“, „Man muss …“, „Das ist …“), gibt es 1 Punkt."
+     ],
+     "fertigkeit": "satzbau"
+    },
+    {
+     "id": "d1-db-eig",
+     "titel": "Eigene Formulierungen",
+     "frage": "Hast du mit eigenen Worten geschrieben?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "durchgehend, höchstens ein Satz oder einzelne Wendungen fast wörtlich übernommen"
+      ],
+      [
+       1,
+       "zwei oder mehr Sätze fast wörtlich übernommen"
+      ],
+      [
+       0,
+       "überwiegend abgeschrieben"
+      ]
+     ],
+     "beispiele": [
+      "Aus „macht keinen Lärm“ wird zum Beispiel: „Man hört es nicht, wenn ein Herz aufhört zu schlagen.“",
+      "Zahlen und Fachwörter darfst du übernehmen."
+     ],
+     "fertigkeit": "eigenworte"
+    }
+   ]
+  },
+  {
+   "id": "d1-sprache-b",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "d1-db-ri",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter? Derselbe Fehler im selben Wort zählt einmal, jedes falsche oder fehlende Komma einmal. Zitate zählen nicht mit. Liegst du genau auf der Grenze, gilt die bessere Stufe.",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [
+      "„Warheit“ steht dreimal falsch da: ein Fehler. Das gilt auch für „das“ statt „dass“.",
+      "Vor „dass“ fehlt das Komma, und „dass“ ist falsch geschrieben: zwei Fehler.",
+      "4 Fehler auf 100 Wörter sind genau die Grenze: Es gilt „bis 4“.",
+      "Indirekte Rede: „Sie sagt, es sei wichtig“ und „Sie sagt, dass es wichtig ist“ sind beide richtig."
+     ],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  }
+ ],
+ "muster": {
+  "A": {
+   "text": "Die Kurzgeschichte „Kurz gesagt“ von Nora Lindtke aus dem Jahr 2023 erzählt von einem Jugendlichen, der in der Schule für seine Mutter übersetzt und ihr dabei das Wichtigste verschweigt. Es geht darum, wie schwer Ehrlichkeit fällt, wenn man jemanden schonen möchte.\n\nMilan und seine Mutter treffen in der Schule seinen Lehrer, Herrn Brandt. Weil die Mutter kaum Deutsch spricht, übersetzt Milan. Der Lehrer lobt ihn und empfiehlt ihm die Oberstufe und ein Stipendium. Milan behauptet seiner Mutter gegenüber jedoch nur, es sei alles in Ordnung. Als Herr Brandt das Stipendium noch einmal erwähnt, erkennt die Mutter das Wort und wird misstrauisch. Milan weicht aus und möchte gehen. Da bittet sie den Lehrer selbst auf Deutsch, alles zu wiederholen, und er erklärt es ihr mit einer Zeichnung. Am Ende legt Milan die Unterlagen für eine Ausbildung auf den Tisch, von denen sie nichts wusste, und sie verlangt, dass er ihr alles erzählt.\n\nMilan steht zwischen zwei Wegen. Mit einer Ausbildung in einem Lager am Hafen könnte er bald Geld verdienen, nämlich {{Z:t2|tausend Euro im Monat}}. Sein Lehrer traut ihm dagegen das Abitur zu. Von beidem weiß seine Mutter nichts. Das Gespräch über die Ausbildung schiebt er in Gedanken immer weiter hinaus: {{Z:t2|Heute Abend würde er es ihr sagen. Morgen. Spätestens am Wochenende.}} Dass er auch den Rat des Lehrers verschweigt, liegt vor allem an seiner Rücksicht auf sie. Er sieht, dass sie nach der Arbeit in der Backfabrik noch {{Z:t2|mit zwei Bussen}} fahren muss und dass ihr Schuh geklebt ist. Drei weitere Schuljahre würden aus seiner Sicht bedeuten, dass sie noch lange so schwer arbeiten muss. Wohl fühlt er sich mit seiner Lüge nicht. Er bleibt stehen, obwohl der Lehrer ihm einen Stuhl anbietet, und drängt später zum Aufbruch: {{Z:t2|Wir müssen los}}. Weil nur er beide Sprachen gut beherrscht, bestimmt er, was die anderen erfahren. Diese Macht belastet ihn.\n\nDie Gefühle der Figuren werden kaum direkt genannt, man erkennt sie an der Sprache. Schon am Anfang hält die Mutter ihre Tasche {{Z:t2|wie ein Tablett, das nicht kippen darf}}. Dieser Vergleich zeigt, wie angespannt sie ist und dass sie in der fremden Umgebung keinen Fehler machen möchte. Nach der Rede des Lehrers folgen unvollständige Sätze mit einer Wiederholung: {{Z:t2|Drei Jahre zwei Busse. Drei Jahre Mehl.}} Das klingt wie eine Rechnung, bei der immer mehr dazukommt. So spürt man Milans schlechtes Gewissen gegenüber seiner Mutter. Als sie selbst Deutsch gesprochen hat, heißt es: {{Z:t2|Die Uhr sah weg.}} Durch die Personifikation wirkt es, als würde nicht einmal mehr die Uhr zu Milan halten. Er hat keine Ausrede mehr und fühlt sich ertappt. Besonders wichtig ist der Umschlag, ein Symbol für sein Geheimnis. Zuerst knistert er bei jeder Bewegung, so als wollte er Milan verraten. Als er auf dem Tisch liegt, heißt es dagegen: {{Z:t2|Jetzt machte es kein Geräusch.}} Das wirkt, als wäre Milan erleichtert, weil er nichts mehr verstecken muss.\n\nDer Tee ist kalt, und ich sitze immer noch hier. „Alles in Ordnung“, hat er gesagt. Der Lehrer redet und redet, und mein Sohn macht daraus drei Wörter! Ich habe doch gesehen, dass er sich nicht hinsetzen wollte. Und dann dieses eine Wort, Stipendium. Dafür brauche ich keinen Übersetzer. Im ersten Moment war ich wütend, weil er über meinen Kopf hinweg entschieden hat, als wäre ich das Kind. Aber böse bleiben kann ich nicht. Er wollte mich schützen, und irgendwer muss ihm beigebracht haben, dass man das so macht. Das war wohl ich. Ich wünsche mir, dass er selbst wählt, die Schule oder das Lager, aber nicht wegen meiner Schuhe. Es ist sein Leben. Und ich melde mich morgen für den Deutschkurs an. Beim nächsten Gespräch soll er nur mein Sohn sein."
+  },
+  "B": {
+   "text": "Zwei Hände genügen: Warum wir jetzt Wiederbelebung lernen\n\nWas würdest du tun, wenn dein Opa beim Mittagessen plötzlich umkippt und nicht mehr atmet? Damit darauf niemand mit „Keine Ahnung“ antworten muss, steht an unserer Schule jetzt Wiederbelebung auf dem Stundenplan. Seit dem Schuljahr 2026/27 ist das in Nordrhein-Westfalen Pflicht: Alle üben in Klasse 7, 8 oder 9 eine Doppelstunde lang.\n\nBei einem Herz-Kreislauf-Stillstand hört das Herz auf zu pumpen. Das Blut fließt nicht mehr, und deshalb fehlt dem Körper Sauerstoff, vor allem dem Gehirn. Bereits nach drei bis fünf Minuten entstehen dort bleibende Schäden. Ein Rettungswagen ist aber im Schnitt erst nach acht Minuten oder noch später da. Selbst die schnellsten Profis kommen also oft zu spät, wenn vorher niemand hilft. Und meistens geht es dabei nicht um Fremde, denn rund sieben von zehn Fällen ereignen sich zu Hause. Dann kommt es auf Angehörige oder Nachbarn an. Wer sofort auf den Brustkorb drückt, hält den Kreislauf in Gang. Die Chance, dass der Mensch überlebt, kann dadurch zwei- bis dreimal so groß werden.\n\nIm Notfall helfen drei Schritte. Zuerst prüft man, ob die Person reagiert und normal atmet. Dann wählt man die 112 und stellt das Handy am besten laut, damit die Leitstelle, also die Notrufzentrale, Anweisungen geben kann. Danach drückt man kräftig auf die Mitte des Brustkorbs, etwa fünf bis sechs Zentimeter tief und ungefähr zweimal pro Sekunde, bis Hilfe eintrifft. Immer mehr Menschen tun das. Laut Reanimationsregister fingen 2010 nur in 14 Prozent der Fälle Umstehende mit der Wiederbelebung an, 2024 waren es 55 Prozent. Das ist fast das Vierfache. Trotzdem beginnt noch immer in beinahe jedem zweiten Fall niemand mit der Hilfe, bevor der Rettungsdienst da ist.\n\nWarum zögern so viele? Der häufigste Grund ist die Angst, etwas falsch zu machen. In einer Umfrage von 2025 trauten sich nur 39 Prozent eine Wiederbelebung zu. Außerdem ist der letzte Kurs bei vielen mindestens zehn Jahre her. Genau hier hilft der Unterricht. An einer Übungspuppe, die bei richtigem Druck klickt, merkt man selbst, wie viel Kraft man braucht. Ein Schüler hatte zuerst Angst, etwas kaputt zu machen. Nach dem Kurs fühlte er sich sicherer. Was man einmal gespürt hat, muss man sich im Notfall nicht erst mühsam überlegen. Dass sich das im ganzen Land auswirken kann, zeigt Dänemark. Dort wurde das Thema 2005 Pflicht in der Schule, und seit 2006 gehört ein Kurs zum Führerschein. Zwischen 2001 und 2010 stieg der Anteil der Fälle, in denen Umstehende halfen, von 21 auf 45 Prozent. Im selben Zeitraum hat sich der Anteil der Betroffenen, die nach 30 Tagen noch lebten, etwa verdreifacht. Die Kurse haben dazu vermutlich beigetragen. Forscherinnen und Forscher nennen aber auch andere Gründe, etwa eine bessere Behandlung.\n\nDie Doppelstunde lohnt sich also. Erstens kann jeder von uns plötzlich gebraucht werden, weil die meisten Notfälle in der eigenen Familie passieren. Zweitens nimmt Üben die Angst, und wer keine Angst hat, fängt schneller an. Neunzig Minuten allein reichen allerdings nicht. Ohne Wiederholung vergisst man vieles wieder, und die Erwachsenen zu Hause haben noch gar nicht geübt. Sinnvoll wäre deshalb eine kurze Auffrischung in jedem Schuljahr, vielleicht sogar ein Übungsabend für Familien. Bis dahin gilt: Liebe Schülerinnen und Schüler, zeigt zu Hause, was ihr gelernt habt. Und liebe Eltern, macht mit. Ein Sofakissen genügt für den Anfang."
+  }
+ },
+ "mittel": {
+  "A": {
+   "text": "In der Kurzgeschichte „Kurz gesagt“ von Nora Lindtke geht es um einen Jungen, der für seine Mutter übersetzen muss.\n\nMilan ist mit seiner Mutter in der Schule. Der Lehrer sagt, dass Milan auf die Oberstufe gehen soll. Milan sagt seiner Mutter, dass alles in Ordnung ist. Dann merkt sie es und fragt den Lehrer. Am Ende legt er den Umschlag hin.\n\nMilan hat ein Geheimnis, weil er eine Ausbildung machen will. Er sagt seiner Mutter nichts, weil sie so viel arbeitet und er sich Sorgen um sie macht. Im Text steht: {{Z:t2|Drei Jahre Mehl.}}\n\nIn der Geschichte gibt es sprachliche Mittel. Ein Vergleich ist {{Z:t2|wie ein Tablett, das nicht kippen darf}}. Das zeigt, dass sie nervös ist. Ein anderer Vergleich ist {{Z:t2|wie eine Münze}}. Das macht den Text spannender. Eine Personifikation ist {{Z:t2|Die Uhr sah weg.}}\n\nIch bin die Mutter von Milan. Heute war ich in der Schule. Milan hat mir nicht alles gesagt. Das fand ich nicht gut. Ich wünsche mir, dass er weiter zur Schule geht.",
+   "kriterien": {
+    "d1-a1-1": {
+     "punkte": 1,
+     "grund": "Titel, Autorin und Textsorte sind da, das Erscheinungsjahr fehlt. Das sind drei von vier Angaben."
+    },
+    "d1-a3-3": {
+     "punkte": 2,
+     "grund": "Der Grund ist genannt und mit einem Hinweis belegt. Für 3 Punkte fehlt ein zweiter Hinweis, zum Beispiel der geklebte Schuh."
+    },
+    "d1-a4-4": {
+     "punkte": 1,
+     "grund": "„Das macht den Text spannender“ passt auf fast jeden Text. Es fehlt, was der Vergleich über die Mutter zeigt."
+    }
+   }
+  },
+  "B": {
+   "text": "Wiederbelebung in der Schule\n\nIn diesem Text geht es um Wiederbelebung. Das ist jetzt Pflicht in Nordrhein-Westfalen.\n\nBei einem Herz-Kreislauf-Stillstand schlägt das Herz nicht mehr. Dann bekommt das Gehirn keinen Sauerstoff. Nach drei bis fünf Minuten sterben dort Zellen ab. Der Rettungsdienst braucht acht Minuten oder länger.\n\nZuerst muss man prüfen, dann rufen und dann drücken. Man drückt fünf bis sechs Zentimeter tief. 2010 waren es 14 Prozent und 2024 waren es 55 Prozent.\n\nViele Menschen haben Angst, etwas falsch zu machen. In der Schule kann man üben. In Dänemark ist Wiederbelebung Pflicht in der Schule. Dort haben 2010 mehr Leute geholfen als 2001.\n\nIch finde den Unterricht gut, weil man damit Leben retten kann. Eine Doppelstunde ist aber zu wenig.",
+   "kriterien": {
+    "d1-b1-3": {
+     "punkte": 1,
+     "grund": "Dass es Pflicht ist, steht da. „Jetzt“ ist aber keine genaue Angabe. Es fehlt zum Beispiel, seit wann die Regel gilt oder wie lange geübt wird."
+    },
+    "d1-b2-2": {
+     "punkte": 2,
+     "grund": "Beide Zeiten sind genannt. Es fehlt der Schluss, dass der Rettungsdienst allein zu spät kommt."
+    },
+    "d1-b5-3": {
+     "punkte": 1,
+     "grund": "„Zu wenig“ nennt eine Grenze, erklärt sie aber nicht. Es fehlt zum Beispiel, dass man ohne Wiederholung vieles vergisst."
+    }
+   }
+  }
+ },
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Kurze Antworten aus Teil 1",
+   "minuten": 6,
+   "fuer": null,
+   "aufgaben": [
+    "d1-2b",
+    "d1-5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2a",
+   "titel": "Schritte a und b",
+   "minuten": 9,
+   "fuer": "A",
+   "aufgaben": [
+    "d1-a1",
+    "d1-a2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3a",
+   "titel": "Schritt c",
+   "minuten": 8,
+   "fuer": "A",
+   "aufgaben": [
+    "d1-a3"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4a",
+   "titel": "Schritt d",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [
+    "d1-a4"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5a",
+   "titel": "Schritt e",
+   "minuten": 7,
+   "fuer": "A",
+   "aufgaben": [
+    "d1-a5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6a",
+   "titel": "Darstellung",
+   "minuten": 8,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "d1-da-auf",
+    "d1-da-zit",
+    "d1-da-satz",
+    "d1-da-aus"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7a",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s8a",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "d1-da-ri"
+   ],
+   "art": "sprache2"
+  },
+  {
+   "id": "s2b",
+   "titel": "Schritte a und b",
+   "minuten": 9,
+   "fuer": "B",
+   "aufgaben": [
+    "d1-b1",
+    "d1-b2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3b",
+   "titel": "Schritt c",
+   "minuten": 8,
+   "fuer": "B",
+   "aufgaben": [
+    "d1-b3"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4b",
+   "titel": "Schritt d",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [
+    "d1-b4"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5b",
+   "titel": "Schritt e",
+   "minuten": 7,
+   "fuer": "B",
+   "aufgaben": [
+    "d1-b5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6b",
+   "titel": "Darstellung",
+   "minuten": 8,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "d1-db-adr",
+    "d1-db-auf",
+    "d1-db-mat",
+    "d1-db-satz",
+    "d1-db-eig"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7b",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s8b",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "d1-db-ri"
+   ],
+   "art": "sprache2"
+  }
+ ]
+}

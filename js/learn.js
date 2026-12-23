@@ -470,10 +470,12 @@ export const inPlan = t => fitsLevel(t) && topicChosen(t);
 
 // Themen, die zusätzlich dazukommen: selbst gewählte Wiederholungen (state.review), Fokus und offene Prüfungen.
 // Ergebnis: Map id → 'review' | 'auto'. Gemerkt, solange sich die Auswahl nicht ändert.
+// Themen der nächsten Schritte nach einer Generalprobe, eine Woche lang
+export const nachTopics = (today = dayNum()) => new Set((S().nach || []).filter(x => x.bis >= today).flatMap(x => x.topics));
 let extraSig = '', extraMap = new Map();
 export function extraTopics() {
   const s = S(), p = s.profile, f = (s.settings || {}).focus, today = dayNum();
-  const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.kidMode, p.subjects].join() : '', (s.review || []).join(),
+  const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.kidMode, p.subjects].join() : '', (s.review || []).join(), (s.nach || []).map(x => [x.bis, x.topics].join()).join(';'),
     f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics, e.rev ? [e.rev.day, e.rev.hard].join() : ''].join()).join(';')].join('|');
   if (sig === extraSig) return extraMap;
   const m = new Map();
@@ -483,7 +485,7 @@ export function extraTopics() {
   };
   if (focusState(today)) auto(f.topics, f.subject);
   for (const e of s.exams || []) if (!e.date || keyToNum(e.date) >= today) auto(e.topics, e.subject);
-  for (const id of hardTopics(today)) if (content.byTopic[id]) m.set(id, 'auto');
+  for (const id of [...hardTopics(today), ...nachTopics(today)]) if (content.byTopic[id]) m.set(id, 'auto');
   for (const id of s.review || []) if (content.byTopic[id]) m.set(id, 'review');
   extraSig = sig; extraMap = m;
   return m;
@@ -565,6 +567,7 @@ export function estimate(task, firstOfText = false) {
 // Tiefen-Aufgabe des Tages: abwechselnd Lesetext mit Fragen oder kleine Schreibaufgabe
 function deepItems(today, used, maxSecs) {
   const relevantTopics = content.topics.filter(t => isUnlocked(t.id) && topicRelevant(t.id) >= 0.5);
+  const nach = nachTopics(today), near = x => nach.has(x.topic); // nach einer Generalprobe zuerst deren Themen
   const reading = () => {
     const byText = {};
     for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text && task.type !== 'write') (byText[task.text] = byText[task.text] || []).push(task);
@@ -575,7 +578,7 @@ function deepItems(today, used, maxSecs) {
     function score(tasks) {
       const last = Math.max(-1, ...tasks.map(x => (S().tasks[x.id] || {}).last ?? -1));
       const due = tasks.filter(x => (S().tasks[x.id] || { due: Infinity }).due <= today).length;
-      return last - due * 5 - (prio(tasks[0].topic) > 1 ? 2 : 0) + Math.random();
+      return last - due * 5 - (prio(tasks[0].topic) > 1 ? 2 : 0) - (tasks.some(near) ? 1e6 : 0) + Math.random();
     }
     const [, tasks] = texts[0];
     let secs = 0; const out = [];
@@ -587,11 +590,14 @@ function deepItems(today, used, maxSecs) {
     const cands = relevantTopics.flatMap(t => content.taskList[t.id].filter(x => x.type === 'write'));
     if (!cands.length) return null;
     cands.sort((a, b) => ((S().tasks[a.id] || {}).last ?? -1) - ((S().tasks[b.id] || {}).last ?? -1) + (Math.random() - 0.5));
-    const lvT = targetLevel(cands[0].topic);
-    const task = cands.slice(0, 6).sort((a, b) => Math.abs(a.lv - lvT) - Math.abs(b.lv - lvT))[0];
+    const mine = cands.filter(near), list = mine.length ? mine : cands;
+    const lvT = targetLevel(list[0].topic);
+    const task = list.slice(0, 6).sort((a, b) => Math.abs(a.lv - lvT) - Math.abs(b.lv - lvT))[0];
     return { tasks: [task], secs: estimate(task), kind: 'write' };
   };
-  const first = today % 2 === 0 ? reading : writing, second = first === reading ? writing : reading;
+  const fits = f => relevantTopics.some(t => nach.has(t.id) && content.taskList[t.id].some(f));
+  const r = fits(x => x.text && x.type !== 'write'), w = !headOnly && fits(x => x.type === 'write');
+  const first = (r !== w ? r : today % 2 === 0) ? reading : writing, second = first === reading ? writing : reading;
   const d = first() || second();
   if (!d) return null;
   d.tasks.forEach(t => used.add(t.id));
@@ -687,6 +693,16 @@ function buildRoundInner({ bonus = false } = {}) {
     if (examTopics.length) {
       const goal = spent + rest * 0.33;
       while (spent < goal && guard++ < 60) add(pickTask(weighted(examTopics, c => 1).id, used), 'exam');
+      guard = 0;
+    }
+  }
+  if (kind === 'day' && !bonus) {
+    // Nach einer Generalprobe: etwa 30 % der ganzen Runde für die Themen der nächsten Schritte
+    const nach = nachTopics(today), own = pool.filter(t => nach.has(t.id));
+    if (own.length) {
+      const goal = budget * 0.3;
+      let got = items.filter(x => nach.has(content.tasks[x.id].topic)).reduce((a, x) => a + estimate(content.tasks[x.id], true), 0) + (deep && nach.has(deep.tasks[0].topic) ? deep.secs : 0);
+      while (got < goal && guard++ < 60) { const was = spent; add(pickTask(weighted(own, c => 1.25 - topicStats(c.id, today).brightness).id, used), 'nach'); got += spent - was; }
       guard = 0;
     }
   }
@@ -1020,6 +1036,8 @@ export function finishDay(round) {
     minutes: activeMinutes(res),
     done: true,
   };
+  const extra = (S().days[round.date] || {}).extra; // Minuten aus einer Generalprobe vom selben Tag
+  if (extra) day.extra = extra;
   S().days[round.date] = day;
   store.save();
   return day;
@@ -1031,7 +1049,7 @@ export function activeMinutes(results) {
 }
 
 export function previousDay(key) {
-  const keys = Object.keys(S().days).filter(k => k < key && S().days[k].done).sort();
+  const keys = Object.keys(S().days).filter(k => k < key && S().days[k].done && S().days[k].total).sort();
   return keys.length ? { key: keys[keys.length - 1], ...S().days[keys[keys.length - 1]] } : null;
 }
 

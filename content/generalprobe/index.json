@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "proben": [
+  {
+   "id": "testlauf",
+   "ordner": "testlauf",
+   "titel": "Testlauf",
+   "abschluss": "",
+   "fach": "testlauf",
+   "nr": 0,
+   "inhalt": "aa2c9d600e",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "material-1.svg",
+    "ton.mp3"
+   ]
+  },
+  {
+   "id": "msa-deutsch-1",
+   "ordner": "msa/deutsch-1",
+   "titel": "Deutsch Probe 1",
+   "abschluss": "MSA",
+   "fach": "deutsch",
+   "nr": 1,
+   "inhalt": "b6bb390db1",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen-a.pdf",
+    "korrekturbogen-b.pdf",
+    "loesungen.json",
+    "material-1.svg",
+    "material-2.svg"
+   ]
+  }
+ ]
+}
