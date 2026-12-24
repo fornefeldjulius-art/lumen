@@ -5,14 +5,20 @@ export const ZEICHEN = 72; // längste Zeile im Heft
 export function klar(roh) {
   let text = '', offen = null;
   const stile = [];
-  for (const teil of String(roh).split(/(\*\*|\*)/)) {
+  // Ein Stern zwischen zwei Zeichen ist ein Malzeichen, zum Beispiel in =B2*C2
+  for (const teil of String(roh).replace(/([\p{L}\d)])\*(?=[\p{L}\d($])/gu, '$1\u0001').split(/(\*\*|\*)/)) {
     if (teil === '**' || teil === '*') {
       const stil = teil === '**' ? 'b' : 'i';
       if (offen && offen.stil === stil) { stile.push({ ...offen, bis: text.length }); offen = null; } else offen = { von: text.length, stil };
-    } else text += teil;
+    } else text += teil.replaceAll('\u0001', '*');
   }
   return { text, stile };
 }
+// Zahl und Einheit, Malpunkt und kurze Rechnungen in Klammern bleiben in einer Zeile. Ohne Lookbehind, das kennt ein älteres iPhone nicht.
+export const zusammen = s => String(s)
+  .replace(/(\d) (?=(?:€|%|°C|ct|mm|cm|dm|km|m|kg|g|t|ml|cl|l|h|min|s|Minuten|Stunden)(?![\p{L}\d]))/gu, '$1\u00a0')
+  .replace(/([\d)²³]|(?:^|[^\p{L}])[a-zπ]) · (?=[\d(√a-zπ])/gu, '$1\u00a0·\u00a0')
+  .replace(/\([^()\n]{1,20}\)/g, k => (/\d/.test(k) && /[=+−·:]/.test(k) ? k.replace(/ /g, '\u00a0') : k));
 // Anfang jeder Zeile als Zeichenstelle. Feste Umbrüche (\n) bleiben, sonst höchstens `breite` Zeichen je Zeile.
 export function umbrechen(roh, breite = ZEICHEN) {
   const { text } = klar(roh), starts = [];

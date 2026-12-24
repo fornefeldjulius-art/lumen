@@ -1,0 +1,1994 @@
+{
+ "format": 1,
+ "id": "msa-mathe-1",
+ "loesungen": {
+  "m1-1a": {
+   "richtig": [
+    "d",
+    "b",
+    "e",
+    "c",
+    "a"
+   ],
+   "stufen": [
+    [
+     5,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Schreib alles als Dezimalzahl: −3/4 = −0,75 und 1/8 = 0,125. Bei negativen Zahlen ist die mit dem größeren Betrag kleiner, also kommt −0,75 vor −0,7. Bei 0,09 stehen 0 Zehntel, deshalb ist sie kleiner als 0,125 und 0,2.",
+   "fertigkeit": "zahlen"
+  },
+  "m1-1b": {
+   "richtig": "b",
+   "warum": {
+    "a": "7² = 49 und 8² = 64. Beide Zahlen sind kleiner als 70, die Wurzel ist also größer als 8. Die Ziffer 7 vorne in 70 hilft hier nicht.",
+    "c": "9² = 81 ist schon größer als 70. Die Wurzel ist also kleiner als 9.",
+    "d": "Hier wurde 70 halbiert. Wurzel ziehen heißt aber: Welche Zahl ergibt mit sich selbst malgenommen 70?"
+   },
+   "erklaerung": "8² = 64 und 9² = 81. Weil 70 zwischen 64 und 81 liegt, liegt √70 zwischen 8 und 9.",
+   "fertigkeit": "zahlen"
+  },
+  "m1-2a": {
+   "felder": {
+    "x": {
+     "wert": 60,
+     "von": 60,
+     "bis": 60
+    }
+   },
+   "erklaerung": "25 % sind ein Viertel. Ein Viertel von 80 € sind 20 €, also bleiben 80 € − 20 € = 60 €. Wer 55 € hat, hat 25 € statt 25 % abgezogen.",
+   "fertigkeit": "prozent"
+  },
+  "m1-2b": {
+   "muster": "Mia hat nicht recht. Die 25 % werden jetzt vom kleineren Angebotspreis berechnet: 25 % von 60 € sind nur 15 €. Der neue Preis ist 60 € + 15 € = 75 €, nicht 80 €.",
+   "kriterien": [
+    {
+     "id": "m1-2b-a",
+     "titel": "Begründung",
+     "frage": "Begründest du mit einer Rechnung (75 €) oder damit, dass sich die 25 % jetzt auf einen kleineren Preis beziehen?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einem falschen Preis aus 2a"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„0,75 · 1,25 ist nicht 1“ zählt.",
+      "„Das ist nicht dasselbe“ ohne Grund reicht nicht."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-2b-s",
+     "titel": "Schluss",
+     "frage": "Sagst du klar, dass Mia nicht recht hat? Ein „Nein“ reicht. Ohne jede Begründung zählt der Punkt nicht.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn die Begründung falsch ist"
+      ],
+      [
+       0,
+       "nein, oder es fehlt jede Begründung"
+      ]
+     ],
+     "beispiele": [
+      "Mia hat nicht recht. (zählt nur mit einer Begründung)",
+      "Nein, der Preis bleibt unter 80 €."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Ein Prozentsatz bezieht sich immer auf den Grundwert. Beim Senken ist das 80 €, beim Erhöhen 60 €. Hast du in 2a einen falschen Preis und rechnest damit richtig weiter, zählt die Begründung trotzdem.",
+   "fertigkeit": "begruenden"
+  },
+  "m1-3a": {
+   "richtig": {
+    "1": "d",
+    "2": "c",
+    "3": "b"
+   },
+   "stufen": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Lies zuerst ab, wo die Gerade die y-Achse schneidet, dann die Steigung. f schneidet bei −2 und steigt um 3 je Schritt, g schneidet bei 3 und fällt um 1, h schneidet bei 1 und steigt um 0,5. In den beiden übrigen Gleichungen sind Steigung und Achsenabschnitt vertauscht.",
+   "fertigkeit": "gerade"
+  },
+  "m1-3b": {
+   "felder": {
+    "x": {
+     "wert": 2.5,
+     "von": 2.5,
+     "bis": 2.5,
+     "gleich": [
+      "(2,5|0)",
+      "(2,5 | 0)"
+     ]
+    }
+   },
+   "erklaerung": "Auf der x-Achse ist y = 0. Aus 4x − 10 = 0 folgt 4x = 10 und x = 2,5. Der Wert −10 ist der Schnitt mit der y-Achse, danach war nicht gefragt.",
+   "fertigkeit": "gerade"
+  },
+  "m1-4a": {
+   "felder": {},
+   "weg": [
+    "c liegt dem rechten Winkel gegenüber, also gilt a² + b² = c².",
+    "8² + b² = 17², also b² = 289 − 64 = 225.",
+    "b = √225 = 15. Die Seite b ist 15 cm lang.",
+    "Anderer Weg: 8² + 15² = 64 + 225 = 289 und 17² = 289. Beides ist gleich, also passt b = 15 cm."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-4a-a",
+     "titel": "Ansatz",
+     "frage": "Benutzt du den Satz des Pythagoras mit 17 cm als längster Seite?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "8² + b² = 17²",
+      "8² + 15² = 17² (als Probe)"
+     ],
+     "fertigkeit": "dreieck",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-4a-r",
+     "titel": "Rechnung und Schluss",
+     "frage": "Rechnest du richtig zu Ende, und steht b = 15 da (oder bei der Probe zweimal derselbe Wert)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„b² = 225 = 15 cm“ zählt hier. Das falsche Gleichheitszeichen gehört zur Darstellung.",
+      "Falscher Ansatz, sonst richtig: „b² = 353“ reicht, denn die Wurzel geht nicht auf."
+     ],
+     "fertigkeit": "dreieck",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Die Seite gegenüber dem rechten Winkel ist die längste. Suchst du eine der kürzeren Seiten, musst du die Quadrate abziehen, nicht addieren.",
+   "fertigkeit": "dreieck"
+  },
+  "m1-4b": {
+   "felder": {
+    "x": {
+     "wert": 60,
+     "von": 60,
+     "bis": 60
+    }
+   },
+   "erklaerung": "Im rechtwinkligen Dreieck sind die beiden kurzen Seiten Grundseite und Höhe: 8 · 15 : 2 = 60. Bei 120 fehlt das Halbieren, bei 68 wurde die lange Seite c benutzt.",
+   "fertigkeit": "dreieck"
+  },
+  "m1-5a": {
+   "felder": {
+    "x": {
+     "wert": 0.6,
+     "von": 0.6,
+     "bis": 0.6,
+     "gleich": [
+      "60 %",
+      "60%",
+      "60 Prozent",
+      "3/5",
+      "30/50",
+      "60"
+     ]
+    }
+   },
+   "erklaerung": "50 − 5 − 15 = 30 Lose sind Nieten. Die Wahrscheinlichkeit ist 30/50 = 3/5 = 0,6 = 60 %. Wer 2/5 hat, hat die Gewinne genommen. Fehlt nur das Zeichen %, zählt die Lösung hier trotzdem. Das gehört zu den Punkten für Maßeinheiten.",
+   "fertigkeit": "zufall"
+  },
+  "m1-5b": {
+   "felder": {
+    "x": {
+     "wert": 10,
+     "von": 10,
+     "bis": 10,
+     "gleich": [
+      "5"
+     ]
+    }
+   },
+   "weg": [
+    "Es gibt 5 + 15 = 20 Gewinne. Sie bleiben alle in der Trommel.",
+    "Bei der Wahrscheinlichkeit 1/2 müssen genauso viele Nieten wie Gewinne drin sein, also 20.",
+    "Vorher sind es 30 Nieten. 30 − 20 = 10 Nieten werden herausgenommen.",
+    "Anderer Weg: 20 Gewinne sind die Hälfte von 40 Losen. 50 − 40 = 10."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-5b-a",
+     "titel": "Ansatz",
+     "frage": "Zeigst du, dass 20 Nieten oder 40 Lose übrig bleiben müssen?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "20 Gewinne, also 20 Nieten",
+      "20/(50 − x) = 1/2"
+     ],
+     "fertigkeit": "zufall",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-5b-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen 10 Nieten heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Nur „10“ ohne Weg zählt hier auch. Dann fehlt der erste Punkt.",
+      "Wer 25 Nieten übrig lässt und 30 − 25 = 5 rechnet, bekommt diesen Punkt, aber nicht den ersten."
+     ],
+     "fertigkeit": "zufall",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Die Zahl der Gewinne bleibt gleich, aber mit jeder Niete wird auch die Gesamtzahl kleiner. Wer 5 hat, wollte 25 Nieten übrig lassen und hat vergessen, dass dann nur noch 45 Lose da sind.",
+   "fertigkeit": "zufall"
+  },
+  "m1-6a": {
+   "richtig": {
+    "1": true,
+    "2": false,
+    "3": true,
+    "4": false
+   },
+   "stufen": [
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "warum": {
+    "1": "Die drei Tage der Brezeln werden einzeln addiert: 24 + 31 + 29 = 84.",
+    "2": "Diese Formel addiert die Spalte B von oben nach unten. Das ist die Summe für Montag, sie gehört in B5.",
+    "3": "Der Doppelpunkt heißt „von B2 bis D2“. Es werden also B2, C2 und D2 addiert.",
+    "4": "Hier fehlt der Dienstag in Zelle C2. Es kommen nur 53 heraus."
+   },
+   "erklaerung": "E2 ist die Summe der Brezeln, also der Zellen B2, C2 und D2. Der Buchstabe nennt die Spalte, die Zahl die Zeile.",
+   "fertigkeit": "tabelle"
+  },
+  "m1-6b": {
+   "felder": {
+    "x": {
+     "wert": 185,
+     "von": 185,
+     "bis": 185
+    }
+   },
+   "erklaerung": "C3 wird um 5 größer. Damit wachsen auch C5, E3 und die Gesamtsumme E5 um 5: 180 + 5 = 185. Wer 194 hat, hat 14 addiert und die alten 9 nicht abgezogen.",
+   "fertigkeit": "tabelle"
+  },
+  "m1-7a": {
+   "felder": {},
+   "weg": [
+    "Radius: r = 3 m : 2 = 1,5 m.",
+    "Zylinder: V = π · r² · h = π · 1,5² · 6 ≈ 42,4 m³.",
+    "Kegel: V = 1/3 · π · r² · h = 1/3 · π · 1,5² · 2 ≈ 4,7 m³.",
+    "Zusammen: 42,4 + 4,7 = 47,1. In das Silo passen also ungefähr 47,1 m³ Futter."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-7a-z",
+     "titel": "Zylinder",
+     "frage": "Berechnest du das Volumen des Zylinders richtig mit dem Radius 1,5 m?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "π · 1,5² · 6 ≈ 42,4",
+      "Beide Körper in einer Rechnung zählen auch: π · 1,5² · 6 + 1/3 · π · 1,5² · 2"
+     ],
+     "fertigkeit": "koerper",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-7a-k",
+     "titel": "Kegel",
+     "frage": "Berechnest du das Volumen des Kegels richtig, also mit dem Faktor 1/3?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "1/3 · π · 1,5² · 2 ≈ 4,7",
+      "Nur „4,7 m³“ ohne Rechnung reicht nicht. Der Wert steht auch in 7c."
+     ],
+     "fertigkeit": "koerper",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-7a-s",
+     "titel": "Schluss",
+     "frage": "Addierst du beide Volumen richtig?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„42,4 + 4,7 = 47,1“ reicht. Du musst nicht dazuschreiben, dass es stimmt.",
+      "Hast du beides in einer Rechnung, reicht das Ergebnis 47,1."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Ein häufiger Fehler ist, den Durchmesser statt des Radius einzusetzen. Dann wird das Volumen viermal so groß. Wer das bei beiden Körpern macht und sonst richtig rechnet, verliert nur den Punkt für den Zylinder. In der ganzen Aufgabe 7 kostet dieser Fehler nur einen Punkt, und zwar dort, wo er zum ersten Mal vorkommt.",
+   "fertigkeit": "koerper"
+  },
+  "m1-7b": {
+   "felder": {
+    "x": {
+     "wert": 31,
+     "von": 30.6,
+     "bis": 31
+    }
+   },
+   "weg": [
+    "47,1 · 650 kg = 30 615 kg.",
+    "1 t = 1000 kg, also sind das 30,615 t.",
+    "Gerundet: In das volle Silo passen etwa 31 t Futter."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-7b-a",
+     "titel": "Ansatz",
+     "frage": "Multiplizierst du das Volumen mit 650 kg (oder 0,65 t)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "47,1 · 650",
+      "47,1 · 0,65"
+     ],
+     "fertigkeit": "koerper",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-7b-e",
+     "titel": "Ergebnis",
+     "frage": "Rechnest du in Tonnen um, und kommen etwa 31 t heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "30,6 t oder 30,615 t ohne das letzte Runden zählt auch.",
+      "Falsch gerundet (30 t) oder nicht umgerechnet (30 615 kg) zählt nicht."
+     ],
+     "fertigkeit": "umrechnen",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Erst das Gewicht in Kilogramm ausrechnen, dann durch 1000 teilen. Gerundet wird erst ganz am Ende. Wer 30,6 t stehen lässt, bekommt den Punkt für das Ergebnis trotzdem. Wer falsch auf 30 t rundet, bekommt ihn nicht.",
+   "fertigkeit": "umrechnen"
+  },
+  "m1-7c": {
+   "felder": {
+    "x": {
+     "wert": 2.2,
+     "von": 2.15,
+     "bis": 2.2,
+     "gleich": [
+      "2,8",
+      "2,8 m",
+      "2,82",
+      "2,82 m",
+      "2,83",
+      "2,83 m"
+     ]
+    }
+   },
+   "weg": [
+    "Im Zylinder stehen 20 − 4,7 = 15,3 m³ Futter.",
+    "V = π · r² · h, also 15,3 = π · 1,5² · h.",
+    "h = 15,3 : (π · 1,5²) ≈ 15,3 : 7,07 ≈ 2,16.",
+    "Das Futter steht im Zylinder etwa 2,2 m hoch."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-7c-a",
+     "titel": "Rest im Zylinder",
+     "frage": "Ziehst du das Futter im Kegel ab?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "20 − 4,7 = 15,3",
+      "Über den leeren Teil geht es auch: 47,1 − 20 = 27,1"
+     ],
+     "fertigkeit": "umkehr",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-7c-r",
+     "titel": "Umstellen",
+     "frage": "Teilst du das Volumen durch die Grundfläche des Zylinders (π · r²)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einem falschen Volumen oder einem falschen Radius"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "15,3 : (π · 1,5²)",
+      "15,3 = 7,07 · h"
+     ],
+     "fertigkeit": "umkehr",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-7c-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen etwa 2,2 m heraus (2,15 bis 2,2)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Kegel vergessen, sonst richtig: 2,8 m zählt. Das kostet nur den ersten Punkt.",
+      "0,5 m (mit 3 m statt 1,5 m) zählt nur, wenn du schon in 7a so gerechnet hast. Ändere dann den Vorschlag der App."
+     ],
+     "fertigkeit": "umkehr",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Hier ist das Volumen bekannt und die Höhe gesucht. Wer den Kegel vergisst, erhält 2,8 m und verliert nur den ersten Punkt. Auch 2,16 m ohne das letzte Runden zählt als Ergebnis.",
+   "fertigkeit": "umkehr"
+  },
+  "m1-7d": {
+   "felder": {},
+   "weg": [
+    "Radius (1,5 m), Höhe des Kegels (2 m) und s bilden ein rechtwinkliges Dreieck. s ist die längste Seite.",
+    "s² = 1,5² + 2² = 2,25 + 4 = 6,25.",
+    "s = √6,25 = 2,5. Die Mantellinie ist also 2,5 m lang."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-7d-a",
+     "titel": "Ansatz",
+     "frage": "Benutzt du den Satz des Pythagoras mit 1,5 m und 2 m?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit 3 m statt 1,5 m, wenn das schon in 7a oder 7c einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "s² = 1,5² + 2²",
+      "2,5² − 2² = 1,5² (als Probe)"
+     ],
+     "fertigkeit": "dreieck",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-7d-r",
+     "titel": "Rechnung und Schluss",
+     "frage": "Rechnest du richtig zu Ende, und steht s = 2,5 da (oder bei der Probe zweimal derselbe Wert)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "s² = 6,25, also s = 2,5 m",
+      "Falscher Ansatz, sonst richtig: Das kostet nur den ersten Punkt."
+     ],
+     "fertigkeit": "dreieck",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Such in Körpern nach rechtwinkligen Dreiecken. Im Kegel steht die Höhe senkrecht auf dem Radius.",
+   "fertigkeit": "dreieck"
+  },
+  "m1-7e": {
+   "felder": {
+    "x": {
+     "wert": 68.3,
+     "von": 68.29,
+     "bis": 68.4,
+     "gleich": [
+      "56,5",
+      "56,5 m²",
+      "56,55",
+      "56,55 m²"
+     ]
+    }
+   },
+   "weg": [
+    "Mantel des Zylinders: M = 2 · π · r · h = 2 · π · 1,5 · 6 ≈ 56,55 m².",
+    "Mantel des Kegels: M = π · r · s = π · 1,5 · 2,5 ≈ 11,78 m².",
+    "Zusammen: 56,55 + 11,78 = 68,33 ≈ 68,3.",
+    "Es werden etwa 68,3 m² gestrichen."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-7e-z",
+     "titel": "Mantel des Zylinders",
+     "frage": "Berechnest du die Mantelfläche des Zylinders richtig?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "2 · π · 1,5 · 6 ≈ 56,5",
+      "π · 3 · 6 ≈ 56,5"
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-7e-k",
+     "titel": "Mantel des Kegels",
+     "frage": "Berechnest du die Mantelfläche des Kegels richtig?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "π · 1,5 · 2,5 ≈ 11,8"
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-7e-e",
+     "titel": "Ergebnis",
+     "frage": "Addierst du richtig, und kommen 68,3 m² oder 68,4 m² heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Deckel mitgerechnet (75,4 m²): Nur dieser Punkt fehlt.",
+      "Kegel vergessen, sonst richtig (56,5 m²): Nur der zweite Punkt fehlt."
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Die Grundfläche des Kegels und der Boden des Zylinders liegen innen aufeinander und zählen nicht. Den Deckel schließt die Aufgabe aus.",
+   "fertigkeit": "oberflaeche"
+  },
+  "m1-7f": {
+   "felder": {},
+   "weg": [
+    "Mit dem Durchmesser verdoppelt sich auch der Radius.",
+    "In beiden Formeln steht r². Aus r² wird (2r)² = 4r².",
+    "Bei gleicher Höhe wird das Volumen von Zylinder und Kegel also viermal so groß, nicht doppelt so groß.",
+    "Der Verkäufer hat nicht recht.",
+    "Anderer Weg mit Zahlen: π · 3² · 6 + 1/3 · π · 3² · 2 ≈ 188,5 m³. Doppelt so viel wären nur 94,2 m³."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-7f-a",
+     "titel": "Radius und Quadrat",
+     "frage": "Nennst du das Quadrat beim Radius oder die viermal so große Grundfläche, oder rechnest du mit dem doppelten Radius (3 m)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„In der Formel steht r²“ reicht.",
+      "Nur „der Radius wird auch doppelt so groß“ reicht nicht."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-7f-r",
+     "titel": "Folge für das Volumen",
+     "frage": "Sagst oder rechnest du, dass viermal so viel hineinpasst, oder jedenfalls mehr als doppelt so viel?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Ein Satz ohne Rechnung reicht: „Es wird mehr als doppelt so viel.“",
+      "Das neue Volumen allein reicht auch: etwa 188,5 m³."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-7f-s",
+     "titel": "Schluss",
+     "frage": "Sagst du klar, dass der Verkäufer nicht recht hat? Ein „Nein“ reicht. Ohne jede Begründung zählt der Punkt nicht.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn die Begründung falsch ist"
+      ],
+      [
+       0,
+       "nein, oder es fehlt jede Begründung"
+      ]
+     ],
+     "beispiele": [
+      "„Nein, es wird viermal so viel“ reicht.",
+      "Hast du den doppelten Radius eingesetzt und dich nur verrechnet, zählt auch ein Urteil, das zu deinem Ergebnis passt."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Verdoppelt sich der Radius, vervierfacht sich die Kreisfläche. Weil alle Höhen gleich bleiben, vervierfacht sich auch das Volumen. Eine Rechnung nur mit dem Zylinder reicht, wenn du sie mit dem doppelten Volumen des ganzen Silos vergleichst.",
+   "fertigkeit": "begruenden"
+  },
+  "m1-8a": {
+   "felder": {
+    "x": {
+     "wert": 0.9,
+     "von": 0.9,
+     "bis": 0.9,
+     "gleich": [
+      "90 cm"
+     ]
+    }
+   },
+   "weg": [
+    "An der Düse ist x = 0.",
+    "f(0) = −0,4 · 0² + 1,6 · 0 + 0,9 = 0,9.",
+    "Die Düse liegt 0,9 m über der Wasserfläche. Man erkennt es an der Zahl ohne x."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8a-e",
+     "titel": "Ergebnis",
+     "frage": "Gibst du 0,9 m an?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "0,9 m",
+      "90 cm"
+     ],
+     "fertigkeit": "parabel",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m1-8a-a",
+     "titel": "Erklärung",
+     "frage": "Erklärst du, dass man für die Düse x = 0 einsetzt oder dass 0,9 die Zahl ohne x ist?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„0,9 ist der Schnitt mit der y-Achse“ zählt auch.",
+      "„Das steht in der Gleichung“ reicht nicht."
+     ],
+     "fertigkeit": "parabel",
+     "art": "antwort"
+    }
+   ],
+   "erklaerung": "Die Zahl ohne x gibt immer den Wert an der Stelle 0 an. Hier ist das die Düse.",
+   "fertigkeit": "parabel"
+  },
+  "m1-8b": {
+   "felder": {
+    "x": {
+     "wert": 1.6,
+     "von": 1.6,
+     "bis": 1.6,
+     "gleich": [
+      "3,66",
+      "3,66 m",
+      "3,658",
+      "3,658 m",
+      "3,7",
+      "3,7 m"
+     ]
+    }
+   },
+   "weg": [
+    "f(3,5) = −0,4 · 3,5² + 1,6 · 3,5 + 0,9.",
+    "= −4,9 + 5,6 + 0,9 = 1,6.",
+    "Der Strahl ist dort 1,6 m hoch. 1,6 m sind mehr als 1,4 m, also geht er über die Säule hinweg."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8b-a",
+     "titel": "Ansatz",
+     "frage": "Setzt du 3,5 für x in die Gleichung ein (oder setzt du f(x) = 1,4)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "f(3,5) = −0,4 · 3,5² + 1,6 · 3,5 + 0,9"
+     ],
+     "fertigkeit": "parabel",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-8b-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen 1,6 m heraus (oder mit f(x) = 1,4 etwa 3,66 m)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "f(3,5) = 1,6"
+     ],
+     "fertigkeit": "parabel",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m1-8b-s",
+     "titel": "Schluss",
+     "frage": "Vergleichst du deine Höhe richtig mit 1,4 m (oder deine Entfernung mit 3,5 m)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einem falschen Wert, wenn der Vergleich dazu passt"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„1,6 > 1,4“ reicht.",
+      "Nur „ja, er geht darüber“ ohne Vergleich reicht nicht."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Zuerst wird nur 3,5 quadriert, erst danach mit −0,4 malgenommen. Mit einem falschen Zwischenwert zählt der Schluss, wenn er zu deinem Wert passt.",
+   "fertigkeit": "parabel"
+  },
+  "m1-8c": {
+   "felder": {},
+   "weg": [
+    "(x − 2)² = x² − 4x + 4 (zweite binomische Formel).",
+    "−0,4 · (x² − 4x + 4) + 2,5 = −0,4x² + 1,6x − 1,6 + 2,5.",
+    "= −0,4x² + 1,6x + 0,9. Das ist die Gleichung vom Anfang.",
+    "Anderer Weg: −0,4 · (x² − 4x) + 0,9 = −0,4 · (x² − 4x + 4 − 4) + 0,9 = −0,4 · (x − 2)² + 1,6 + 0,9 = −0,4 · (x − 2)² + 2,5."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8c-a",
+     "titel": "Klammer",
+     "frage": "Löst du das Quadrat richtig auf, oder ergänzt du es richtig?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "(x − 2)² = x² − 4x + 4",
+      "x² − 4x + 4 − 4"
+     ],
+     "fertigkeit": "umformen",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-8c-r",
+     "titel": "Faktor −0,4",
+     "frage": "Multiplizierst du alle Teile der Klammer mit −0,4 (oder klammerst −0,4 richtig aus)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "−0,4x² + 1,6x − 1,6"
+     ],
+     "fertigkeit": "umformen",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-8c-s",
+     "titel": "Zusammenfassen",
+     "frage": "Fasst du richtig zusammen, bis die andere Gleichung dasteht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Nach einem Fehler, der schon einen Punkt gekostet hat, darf auch etwas anderes herauskommen"
+      ],
+      [
+       0,
+       "nein, oder sie folgt nicht aus deiner Rechnung"
+      ]
+     ],
+     "beispiele": [
+      "−1,6 + 2,5 = 0,9, also dieselbe Gleichung",
+      "Klammer falsch aufgelöst, sonst richtig: Das kostet nur den ersten Punkt."
+     ],
+     "fertigkeit": "umformen",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Am einfachsten startest du bei der Form mit der Klammer und rechnest sie aus. Einzelne Zahlen für x einzusetzen gibt keine Punkte, weil es dann nur für diese Zahlen gezeigt ist.",
+   "fertigkeit": "umformen"
+  },
+  "m1-8d": {
+   "felder": {
+    "x": {
+     "wert": 2,
+     "von": 2,
+     "bis": 2
+    },
+    "y": {
+     "wert": 2.5,
+     "von": 2.5,
+     "bis": 2.5
+    }
+   },
+   "weg": [
+    "Aus f(x) = −0,4 · (x − 2)² + 2,5 liest man den Scheitelpunkt ab: S(2 | 2,5).",
+    "Der Strahl ist 2 m von der Düse entfernt am höchsten. Dort ist er 2,5 m über der Wasserfläche."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8d-e",
+     "titel": "Ergebnis",
+     "frage": "Gibst du den Punkt (2 | 2,5) an? Beide Zahlen müssen stimmen.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "S(2 | 2,5)"
+     ],
+     "fertigkeit": "parabel",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m1-8d-a",
+     "titel": "Bedeutung",
+     "frage": "Erklärst du beide Koordinaten, also Entfernung und Höhe?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn deine Zahlen falsch sind"
+      ],
+      [
+       0,
+       "nein, oder nur eine der beiden"
+      ]
+     ],
+     "beispiele": [
+      "2 m waagerecht von der Düse entfernt, 2,5 m über dem Wasser"
+     ],
+     "fertigkeit": "parabel",
+     "art": "antwort"
+    }
+   ],
+   "erklaerung": "In der Klammer steht x − 2, der Scheitelpunkt liegt aber bei +2. Das Vorzeichen dreht sich um. Die 2,5 bleibt, wie sie ist.",
+   "fertigkeit": "parabel"
+  },
+  "m1-8e": {
+   "felder": {
+    "x": {
+     "wert": 4.5,
+     "von": 4.5,
+     "bis": 4.5
+    }
+   },
+   "weg": [
+    "Auf der Wasserfläche ist die Höhe 0: −0,4x² + 1,6x + 0,9 = 0.",
+    "Durch −0,4 teilen: x² − 4x − 2,25 = 0.",
+    "pq-Formel: x = 2 ± √(4 + 2,25) = 2 ± 2,5. Also x = 4,5 oder x = −0,5.",
+    "−0,5 liegt hinter der Düse und passt nicht. Der Strahl trifft 4,5 m von der Düse entfernt auf das Wasser.",
+    "Anderer Weg: −0,4 · (x − 2)² + 2,5 = 0, also (x − 2)² = 6,25 und x − 2 = ±2,5."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8e-a",
+     "titel": "Ansatz",
+     "frage": "Setzt du die Höhe gleich 0?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "−0,4x² + 1,6x + 0,9 = 0",
+      "−0,4 · (x − 2)² + 2,5 = 0"
+     ],
+     "fertigkeit": "nullstelle",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-8e-r",
+     "titel": "Rechnung",
+     "frage": "Löst du die Gleichung mit einem passenden Verfahren?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn dabei ein Vorzeichen oder eine Zahl falsch ist"
+      ],
+      [
+       0,
+       "nein, zum Beispiel nur die Lösung oder pq-Formel ohne vorher durch −0,4 zu teilen"
+      ]
+     ],
+     "beispiele": [
+      "(x − 2)² = 6,25",
+      "Gezielt Zahlen einsetzen, bis 0 herauskommt, zählt auch."
+     ],
+     "fertigkeit": "nullstelle",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-8e-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen 4,5 m heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "x = 4,5",
+      "Vorzeichenfehler beim Lösen, sonst richtig: Das kostet nur diesen Punkt."
+     ],
+     "fertigkeit": "nullstelle",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m1-8e-s",
+     "titel": "Passende Lösung",
+     "frage": "Begründest du, warum nur eine deiner Lösungen zum Strahl passt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit falschen Lösungen, wenn der Grund dazu passt"
+      ],
+      [
+       0,
+       "nein, oder es fehlt der Grund"
+      ]
+     ],
+     "beispiele": [
+      "−0,5 passt nicht, weil es keine negative Entfernung gibt.",
+      "Zwei positive Lösungen nach einem Fehler: „Bei der kleineren steigt der Strahl noch“ zählt."
+     ],
+     "fertigkeit": "schluss",
+     "art": "antwort"
+    }
+   ],
+   "erklaerung": "Eine quadratische Gleichung hat oft zwei Lösungen. In einer Sachaufgabe prüfst du am Ende, welche davon einen Sinn ergibt. Wer die Lösung mit dem Taschenrechner findet, muss trotzdem Ansatz und Verfahren aufschreiben. Ein falsches Vorzeichen oder eine falsche Zahl kostet nur den Punkt für das Ergebnis.",
+   "fertigkeit": "nullstelle"
+  },
+  "m1-8f": {
+   "felder": {},
+   "weg": [
+    "f(1) = −0,4 + 1,6 + 0,9 = 2,1. Abweichung: 2,1 − 2,05 = 0,05 m = 5 cm.",
+    "f(3) = −3,6 + 4,8 + 0,9 = 2,1. Abweichung: 2,18 − 2,1 = 0,08 m = 8 cm.",
+    "f(4) = −6,4 + 6,4 + 0,9 = 0,9. Abweichung: 0,9 − 0,84 = 0,06 m = 6 cm.",
+    "Alle Abweichungen sind höchstens 10 cm. Das Modell passt also."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8f-r",
+     "titel": "Berechnete Höhen",
+     "frage": "Berechnest du die Höhen für alle drei Stellen richtig?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "2,1 m, 2,1 m und 0,9 m"
+     ],
+     "fertigkeit": "modell",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-8f-v",
+     "titel": "Abweichungen",
+     "frage": "Vergleichst du deine Höhen richtig mit den Messwerten?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, bei allen Höhen, die du berechnet hast (mindestens zwei), auch wenn sie falsch sind"
+      ],
+      [
+       0,
+       "nein, zum Beispiel nur „ungefähr gleich“"
+      ]
+     ],
+     "beispiele": [
+      "5 cm, 8 cm und 6 cm",
+      "Mit dem erlaubten Bereich: 2,05 m liegt zwischen 2,0 m und 2,2 m."
+     ],
+     "fertigkeit": "modell",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-8f-s",
+     "titel": "Urteil",
+     "frage": "Sagst du klar, ob das Modell passt, und beziehst du dich dabei auf die 10 cm?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, und das Urteil passt zu deinem Vergleich"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Alle Abweichungen sind höchstens 10 cm, also passt das Modell.",
+      "5, 8 und 6 cm, alle ≤ 10 cm: passt"
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Bei „Beurteile“ brauchst du immer den Maßstab aus der Aufgabe, hier 10 cm. Eine falsche Höhe kostet nur den ersten Punkt, wenn Vergleich und Urteil dazu passen.",
+   "fertigkeit": "modell"
+  },
+  "m1-8g": {
+   "felder": {
+    "x": {
+     "wert": -3.9,
+     "von": -3.9,
+     "bis": -3.9
+    }
+   },
+   "weg": [
+    "f(6) = −0,4 · 36 + 1,6 · 6 + 0,9 = −14,4 + 9,6 + 0,9 = −3,9.",
+    "Die Höhe wäre negativ, der Strahl wäre also 3,9 m unter der Wasserfläche. Er endet aber schon, wenn er auf das Wasser trifft. Die Gleichung gilt deshalb für x = 6 nicht mehr."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-8g-e",
+     "titel": "Ergebnis",
+     "frage": "Kommt −3,9 heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "f(6) = −3,9"
+     ],
+     "fertigkeit": "parabel",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m1-8g-b",
+     "titel": "Begründung",
+     "frage": "Erklärst du, dass der Strahl nicht unter die Wasserfläche gehen kann oder vorher auf das Wasser trifft?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Eine negative Höhe gibt es hier nicht.",
+      "Der Strahl ist vorher schon auf dem Wasser gelandet."
+     ],
+     "fertigkeit": "modell",
+     "art": "antwort"
+    }
+   ],
+   "erklaerung": "Ein Modell gilt nur in einem bestimmten Bereich, hier von der Düse bis zum Auftreffen auf das Wasser.",
+   "fertigkeit": "modell"
+  },
+  "m1-9a": {
+   "felder": {
+    "g": {
+     "wert": 20,
+     "von": 20,
+     "bis": 20
+    },
+    "w": {
+     "wert": 22,
+     "von": 22,
+     "bis": 22
+    }
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "Grau: 2, 6, 12, dann 4 Reihen mit je 5 Fliesen, also 20. Weiß: 10, 14, 18, es kommen immer 4 dazu, also 22.",
+   "fertigkeit": "muster"
+  },
+  "m1-9b": {
+   "muster": "Die grauen Fliesen bilden ein Rechteck. Es hat so viele Reihen wie die Nummer der Figur, also n. In jeder Reihe liegt eine Fliese mehr, als es Reihen gibt, also n + 1. Zusammen sind das n · (n + 1) graue Fliesen.",
+   "kriterien": [
+    {
+     "id": "m1-9b-r",
+     "titel": "Reihen oder Spalten",
+     "frage": "Erklärst du, dass es n Reihen (oder n + 1 Spalten) mit grauen Fliesen gibt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "„Das Rechteck ist n Fliesen hoch und n + 1 Fliesen breit“ gibt beide Punkte.",
+      "„Länge mal Breite“ ohne n und n + 1 oder nur 1 · 2, 2 · 3, 3 · 4 reicht nicht."
+     ],
+     "fertigkeit": "muster",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-9b-s",
+     "titel": "Fliesen je Reihe oder Spalte",
+     "frage": "Erklärst du, dass in jeder Reihe n + 1 graue Fliesen liegen (oder in jeder Spalte n)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Wer Reihen und Spalten vertauscht, verliert nur den ersten Punkt"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "In jeder Reihe liegt eine Fliese mehr, als es Reihen gibt."
+     ],
+     "fertigkeit": "muster",
+     "art": "antwort"
+    }
+   ],
+   "erklaerung": "Bei „Begründe am Aufbau“ sagst du zu jedem Teil des Terms, wo man ihn im Bild sieht. Nur Zahlen für die Figuren 1 bis 3 einzusetzen, zeigt es nicht für alle Figuren. Dafür gibt es nur den ersten Punkt, und nur wenn Reihen und Spalten dabei benannt sind.",
+   "fertigkeit": "muster"
+  },
+  "m1-9c": {
+   "felder": {},
+   "weg": [
+    "Weiß = alle − grau = (n + 2) · (n + 3) − n · (n + 1).",
+    "Klammern auflösen: n² + 3n + 2n + 6 − (n² + n) = n² + 5n + 6 − n² − n.",
+    "Zusammenfassen: 4n + 6. Es sind also 4n + 6 weiße Fliesen."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-9c-a",
+     "titel": "Ansatz",
+     "frage": "Ziehst du die grauen Fliesen von allen Fliesen ab, oder zählst du den Rand als Term?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "(n + 2) · (n + 3) − n · (n + 1)",
+      "Rückwärts zählt auch: Graue und weiße Fliesen addieren, es müssen alle Fliesen herauskommen."
+     ],
+     "fertigkeit": "umformen",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-9c-r",
+     "titel": "Klammern auflösen",
+     "frage": "Löst du die Klammern der einzelnen Produkte richtig auf?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "n² + 5n + 6 und n² + n",
+      "Ein Vorzeichenfehler beim Abziehen zählt erst beim nächsten Punkt."
+     ],
+     "fertigkeit": "umformen",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-9c-s",
+     "titel": "Zusammenfassen",
+     "frage": "Fasst du mit richtigen Vorzeichen zusammen, bis 4n + 6 dasteht (rückwärts: der Term für alle Fliesen)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Nach einem Fehler, der schon einen Punkt gekostet hat, darf auch etwas anderes herauskommen"
+      ],
+      [
+       0,
+       "nein, oder das Ziel folgt nicht aus deiner Rechnung"
+      ]
+     ],
+     "beispiele": [
+      "n² + 5n + 6 − n² − n = 4n + 6",
+      "Rückwärts: n² + n + 4n + 6 = n² + 5n + 6"
+     ],
+     "fertigkeit": "umformen",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Vor der zweiten Klammer steht ein Minus, deshalb wird aus + n ein − n. Wer den Rand im Bild abzählt und den Term dafür umformt, zum Beispiel 2 · (n + 3) + 2 · n = 4n + 6, bekommt auch alle Punkte.",
+   "fertigkeit": "umformen"
+  },
+  "m1-9d": {
+   "felder": {
+    "x": {
+     "wert": 132,
+     "von": 132,
+     "bis": 132
+    }
+   },
+   "weg": [
+    "4n + 6 = 50, also 4n = 44 und n = 11.",
+    "Es ist die Figur 11. Graue Fliesen: 11 · (11 + 1) = 11 · 12 = 132.",
+    "Man braucht 132 graue Fliesen."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-9d-a",
+     "titel": "Gleichung",
+     "frage": "Setzt du den Term für die weißen Fliesen gleich 50, oder probierst du planvoll?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "4n + 6 = 50",
+      "n = 10 ergibt 46, n = 11 ergibt 50"
+     ],
+     "fertigkeit": "gleichung",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-9d-r",
+     "titel": "Nummer der Figur",
+     "frage": "Kommst du auf n = 11?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "4n = 44, n = 11"
+     ],
+     "fertigkeit": "gleichung",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-9d-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen 132 graue Fliesen heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "11 · 12 = 132",
+      "Wer bei n = 11 aufhört, bekommt diesen Punkt nicht."
+     ],
+     "fertigkeit": "gleichung",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Zuerst suchst du die Nummer der Figur, dann setzt du sie in den anderen Term ein. Mit einem falschen n richtig weitergerechnet, zählt der letzte Schritt trotzdem.",
+   "fertigkeit": "gleichung"
+  },
+  "m1-9e": {
+   "felder": {
+    "x": {
+     "wert": 6,
+     "von": 6,
+     "bis": 6
+    }
+   },
+   "weg": [
+    "Graue Fliesen: n · (n + 1), weiße Fliesen: 4n + 6.",
+    "Figur 5: 5 · 6 = 30 graue und 4 · 5 + 6 = 26 weiße. Das sind nur 4 graue mehr.",
+    "Figur 6: 6 · 7 = 42 graue und 4 · 6 + 6 = 30 weiße. Das sind 12 graue mehr, also mindestens 10.",
+    "In kleineren Figuren ist der Unterschied noch kleiner. Die Figur 6 ist also die erste."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-9e-a",
+     "titel": "Anzahlen der Figur",
+     "frage": "Berechnest du für die Figur, die du nennst, beide Anzahlen richtig (oder stellst du die passende Gleichung auf)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Figur 6: 42 graue und 30 weiße",
+      "n · (n + 1) = 4n + 6 + 10"
+     ],
+     "fertigkeit": "begruenden",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-9e-r",
+     "titel": "Figur davor",
+     "frage": "Zeigst du mit Zahlen, dass die Figur vor deiner Figur noch nicht reicht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einer falschen Bedingung oder einem Fehler, der schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Figur 5: 30 graue und 26 weiße, nur 4 mehr. Oder mit der Gleichung: n ≈ 5,8.",
+      "Nur nach „mehr graue als weiße“ gesucht: Figur 4 mit 20 grauen und 22 weißen zählt."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-9e-e",
+     "titel": "Ergebnis",
+     "frage": "Gibst du Figur 6 an?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Die Figur 6 ist die erste.",
+      "Figur 5 zählt nicht: Dort gibt es mehr graue, aber keine 10 mehr."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Für „die erste“ brauchst du zwei Rechnungen: Bei Figur 6 stimmt es, bei Figur 5 noch nicht. Wer die Gleichung n · (n + 1) = 4n + 6 + 10 löst (n ≈ 5,8) und daraus auf Figur 6 schließt, bekommt auch alle Punkte.",
+   "fertigkeit": "begruenden"
+  },
+  "m1-9f": {
+   "felder": {
+    "x": {
+     "wert": 10,
+     "von": 10,
+     "bis": 10
+    }
+   },
+   "weg": [
+    "(n + 2) · (n + 3) = 156, also n² + 5n + 6 = 156.",
+    "n² + 5n − 150 = 0.",
+    "pq-Formel: n = −2,5 ± √(6,25 + 150) = −2,5 ± 12,5. Also n = 10 oder n = −15.",
+    "Eine Figur mit negativer Nummer gibt es nicht. Es ist die Figur 10.",
+    "Anderer Weg: 156 = 12 · 13. Aus n + 2 = 12 folgt n = 10. Auch planvolles Probieren zählt."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-9f-a",
+     "titel": "Ansatz",
+     "frage": "Setzt du den Term für alle Fliesen gleich 156, oder probierst du planvoll?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "(n + 2) · (n + 3) = 156",
+      "Zwei Nachbarzahlen mit dem Produkt 156"
+     ],
+     "fertigkeit": "gleichung",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-9f-r",
+     "titel": "Lösungsweg",
+     "frage": "Löst du die Gleichung mit einem passenden Weg?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn dabei ein Vorzeichen oder eine Zahl falsch ist"
+      ],
+      [
+       0,
+       "nein, oder es steht nur das Ergebnis da"
+      ]
+     ],
+     "beispiele": [
+      "12 · 13 = 156",
+      "n = 9: 132, n = 10: 156"
+     ],
+     "fertigkeit": "nullstelle",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-9f-e",
+     "titel": "Ergebnis",
+     "frage": "Gibst du Figur 10 an?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "n = 10",
+      "n = 10 und n = −15 ohne Entscheidung reicht nicht."
+     ],
+     "fertigkeit": "gleichung",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Bei solchen Produkten lohnt sich ein Blick auf Nachbarzahlen: √156 ist ungefähr 12,5, also passen 12 und 13. Ein Fehler beim Auflösen der Klammern kostet nur den Punkt für das Ergebnis.",
+   "fertigkeit": "gleichung"
+  },
+  "m1-9g": {
+   "felder": {
+    "x": {
+     "wert": 71.6,
+     "von": 71.4,
+     "bis": 71.6,
+     "gleich": [
+      "0,714",
+      "0,7157",
+      "0,716",
+      "0,7158",
+      "0,71579",
+      "272/380",
+      "68/95",
+      "72,3",
+      "72,3 %",
+      "72,25",
+      "72,25 %",
+      "0,7225",
+      "0,723"
+     ]
+    }
+   },
+   "weg": [
+    "20 − 3 = 17 Fliesen sind heil. Für die erste Fliese gilt: 17/20.",
+    "Danach liegen noch 19 Fliesen im Karton, davon 16 heile. Für die zweite gilt: 16/19.",
+    "17/20 · 16/19 = 272/380 ≈ 0,7158.",
+    "Mit etwa 71,6 % Wahrscheinlichkeit sind beide Fliesen heil.",
+    "Anderer Weg über das Gegenteil: 1 − (3/20 + 17/20 · 3/19) ≈ 0,7158."
+   ],
+   "kriterien": [
+    {
+     "id": "m1-9g-a",
+     "titel": "Erste Fliese",
+     "frage": "Gibst du für die erste Fliese 17/20 an?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "17/20 = 0,85"
+     ],
+     "fertigkeit": "zufall",
+     "art": "ansatz"
+    },
+    {
+     "id": "m1-9g-r",
+     "titel": "Zweite Fliese",
+     "frage": "Nimmst du für die zweite Fliese 16/19 und multiplizierst beide Werte?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "17/20 · 16/19",
+      "Über das Gegenteil: 1 − (3/20 + 17/20 · 3/19)"
+     ],
+     "fertigkeit": "zufall",
+     "art": "rechnung"
+    },
+    {
+     "id": "m1-9g-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen etwa 71,6 % heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein, zum Beispiel mehr als 100 %"
+      ]
+     ],
+     "beispiele": [
+      "71,4 % bis 71,6 % zählt, je nach Rundung. 0,716 zählt auch.",
+      "Mit Zurücklegen gerechnet, sonst richtig: 72,3 % zählt. Es fehlt nur der zweite Punkt."
+     ],
+     "fertigkeit": "zufall",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Ohne Zurücklegen ändern sich bei der zweiten Fliese beide Zahlen im Bruch. Wer 72,3 % hat, hat mit Zurücklegen gerechnet und verliert nur den zweiten Punkt. Wer sich bei den 17 heilen Fliesen verzählt hat und damit richtig weiterrechnet, verliert nur den ersten Punkt.",
+   "fertigkeit": "zufall"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "einheiten",
+   "titel": "Maßeinheiten",
+   "bereich": "masseinheiten",
+   "kriterien": [
+    {
+     "id": "m1-einheiten",
+     "titel": "Maßeinheiten",
+     "frage": "Stehen auf deinem Papier bei allen Ergebnissen die richtigen Einheiten?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "immer, höchstens einmal fehlt eine oder ist falsch"
+      ],
+      [
+       2,
+       "oft, also bei mindestens der Hälfte"
+      ],
+      [
+       1,
+       "selten, also bei weniger als der Hälfte"
+      ],
+      [
+       0,
+       "nie, auch wenn es nur eine Aufgabe war"
+      ]
+     ],
+     "beispiele": [
+      "Es geht um 2, 4, 5a, 7, 8 und 9g. Zähl jede Aufgabe einmal, bei der dein Ergebnis eine Einheit braucht. Ein Bruch in 5a braucht keine.",
+      "Eine im Heft gedruckte Einheit zählt als richtig. In einer Zwischenrechnung darf die Einheit fehlen."
+     ],
+     "fertigkeit": "einheiten"
+    }
+   ]
+  },
+  {
+   "id": "darstellung",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "kriterien": [
+    {
+     "id": "m1-darstellung",
+     "titel": "Darstellung",
+     "frage": "Kann eine fremde Person deine Rechenwege verstehen?",
+     "punkte": 6,
+     "stufen": [
+      [
+       6,
+       "immer, höchstens bei zwei Aufgaben nicht"
+      ],
+      [
+       4,
+       "oft, also bei mindestens der Hälfte"
+      ],
+      [
+       2,
+       "selten, also bei weniger als der Hälfte"
+      ],
+      [
+       0,
+       "nie, auch wenn es nur eine oder zwei Aufgaben waren"
+      ]
+     ],
+     "beispiele": [
+      "Nicht verständlich heißt: Ein Schritt fehlt, ein Gleichheitszeichen ist falsch (20 − 4,7 = 15,3 : 7,07) oder man kann etwas nicht lesen.",
+      "Kein Fehler: fehlender Antwortsatz, „=“ statt „≈“ und alles, was schon einen Punkt gekostet hat. Zähl 4a, 5b, 7, 8 und 9c bis 9g, aber nur, wo ein Rechenweg steht."
+     ],
+     "fertigkeit": "darstellung"
+    }
+   ]
+  }
+ ],
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Teil 1: Rechenwege",
+   "minuten": 5,
+   "fuer": null,
+   "aufgaben": [
+    "m1-2b",
+    "m1-4a",
+    "m1-5b"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2",
+   "titel": "Aufgabe 7",
+   "minuten": 9,
+   "fuer": null,
+   "aufgaben": [
+    "m1-7a",
+    "m1-7b",
+    "m1-7c",
+    "m1-7d",
+    "m1-7e",
+    "m1-7f"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3",
+   "titel": "Aufgabe 8, a bis d",
+   "minuten": 6,
+   "fuer": null,
+   "aufgaben": [
+    "m1-8a",
+    "m1-8b",
+    "m1-8c",
+    "m1-8d"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4",
+   "titel": "Aufgabe 8, e bis g",
+   "minuten": 5,
+   "fuer": null,
+   "aufgaben": [
+    "m1-8e",
+    "m1-8f",
+    "m1-8g"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5",
+   "titel": "Aufgabe 9",
+   "minuten": 9,
+   "fuer": null,
+   "aufgaben": [
+    "m1-9b",
+    "m1-9c",
+    "m1-9d",
+    "m1-9e",
+    "m1-9f",
+    "m1-9g"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6",
+   "titel": "Einheiten und Darstellung",
+   "minuten": 5,
+   "fuer": null,
+   "aufgaben": [],
+   "kriterien": [
+    "m1-einheiten",
+    "m1-darstellung"
+   ],
+   "art": "bewerten"
+  }
+ ]
+}

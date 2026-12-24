@@ -1,0 +1,155 @@
+{
+ "zahlen": {
+  "titel": "Zahlen vergleichen",
+  "themen": [
+   "msa-brueche",
+   "msa-potenzen"
+  ],
+  "erklaerung": "Schreib alle Zahlen als Dezimalzahl mit gleich vielen Nachkommastellen untereinander. Bei negativen Zahlen dreht sich die Reihenfolge um.",
+  "beispiel": "2/5 = 0,40 und 0,35: Also ist 2/5 größer. Aber −0,40 ist kleiner als −0,35."
+ },
+ "prozent": {
+  "titel": "Mit Prozenten rechnen",
+  "themen": [
+   "msa-prozent"
+  ],
+  "erklaerung": "Frag zuerst: Prozent wovon? Das ist der Grundwert. Beim Senken bleibt der Rest bis 100 % übrig, beim Erhöhen kommt etwas zu 100 % dazu.",
+  "beispiel": "10 % weniger als 50 €: 0,9 · 50 € = 45 €."
+ },
+ "gerade": {
+  "titel": "Geraden und ihre Gleichung",
+  "themen": [
+   "msa-linear"
+  ],
+  "erklaerung": "In y = mx + b ist b der Schnitt mit der y-Achse und m die Steigung. Geh vom Schnittpunkt aus einen Schritt nach rechts und lies ab, wie weit es hoch oder runter geht.",
+  "beispiel": "y = 2x + 5 schneidet die y-Achse bei 5 und steigt um 2 je Schritt."
+ },
+ "dreieck": {
+  "titel": "Rechtwinklige Dreiecke",
+  "themen": [
+   "msa-pythagoras"
+  ],
+  "erklaerung": "Such zuerst den rechten Winkel. Die Seite gegenüber ist die längste. Suchst du sie, addierst du die Quadrate. Suchst du eine kurze Seite, ziehst du ab.",
+  "beispiel": "Kurze Seiten 3 cm und 4 cm: √(9 + 16) = 5 cm."
+ },
+ "zufall": {
+  "titel": "Wahrscheinlichkeiten berechnen",
+  "themen": [
+   "msa-wahrscheinlichkeit",
+   "msa-baumdiagramm"
+  ],
+  "erklaerung": "Teile die Zahl der passenden Fälle durch die Zahl aller Fälle. Bei zwei Stufen multiplizierst du am Pfad entlang. Ohne Zurücklegen ist in der zweiten Stufe ein Teil weniger da.",
+  "beispiel": "2 rote von 5 Kugeln, zweimal ziehen ohne Zurücklegen, beide rot: 2/5 · 1/4 = 1/10."
+ },
+ "tabelle": {
+  "titel": "Tabellenkalkulation verstehen",
+  "themen": [],
+  "erklaerung": "Der Buchstabe nennt die Spalte, die Zahl die Zeile. Eine Formel beginnt mit „=“. Der Doppelpunkt heißt „von bis“. Ändert sich eine Zelle, ändert sich alles, was mit ihr rechnet.",
+  "beispiel": "=SUMME(A1:A3) addiert A1, A2 und A3."
+ },
+ "koerper": {
+  "titel": "Volumen berechnen",
+  "themen": [
+   "msa-koerper"
+  ],
+  "erklaerung": "Zerleg den Körper in bekannte Teile. Prüf, ob Radius oder Durchmesser gegeben ist. Bei Pyramide und Kegel ist das Volumen nur ein Drittel von „Grundfläche mal Höhe“.",
+  "beispiel": "Durchmesser 10 cm heißt: Rechne mit r = 5 cm."
+ },
+ "umrechnen": {
+  "titel": "Einheiten umrechnen",
+  "themen": [],
+  "erklaerung": "Überleg zuerst, ob die Zahl größer oder kleiner werden muss. Bei Flächen und Volumen ist der Faktor größer als bei Längen.",
+  "beispiel": "4500 g : 1000 = 4,5 kg. Eine größere Einheit gibt eine kleinere Zahl."
+ },
+ "umkehr": {
+  "titel": "Rückwärts rechnen",
+  "themen": [
+   "msa-gleichungen"
+  ],
+  "erklaerung": "Schreib die Formel hin und setz alles ein, was du kennst. Dann löst du nach der gesuchten Größe auf.",
+  "beispiel": "Ein Quader hat 60 cm³ und eine Grundfläche von 12 cm². Höhe: 60 : 12 = 5 cm."
+ },
+ "oberflaeche": {
+  "titel": "Flächen von Körpern",
+  "themen": [
+   "msa-koerper"
+  ],
+  "erklaerung": "Lies genau, welche Flächen gefragt sind. Schreib sie einzeln auf und addiere am Ende. Flächen, die innen liegen, zählen nicht mit.",
+  "beispiel": "Offene Kiste: ein Boden und vier Seiten, kein Deckel."
+ },
+ "parabel": {
+  "titel": "Mit Parabeln arbeiten",
+  "themen": [
+   "msa-quadratisch"
+  ],
+  "erklaerung": "Einen Punkt berechnest du durch Einsetzen. Zuerst quadrieren, dann malnehmen, dann addieren. Aus der Form mit Klammer liest du den Scheitelpunkt ab.",
+  "beispiel": "y = (x − 3)² + 1 hat den Scheitelpunkt (3 | 1)."
+ },
+ "nullstelle": {
+  "titel": "Quadratische Gleichungen lösen",
+  "themen": [
+   "msa-quadratisch"
+  ],
+  "erklaerung": "Bring alles auf eine Seite und mach die Zahl vor x² zur 1. Dann hilft die pq-Formel. Am Ende prüfst du, welche Lösung zur Situation passt.",
+  "beispiel": "x² − 6x + 5 = 0: x = 3 ± √(9 − 5), also x = 5 oder x = 1."
+ },
+ "modell": {
+  "titel": "Ein Modell beurteilen",
+  "themen": [
+   "msa-kontexte"
+  ],
+  "erklaerung": "Vergleiche berechnete und gemessene Werte und nenne den Maßstab, nach dem du urteilst. Frag auch: In welchem Bereich ergibt das Modell noch einen Sinn?",
+  "beispiel": "Berechnet 20 °C, gemessen 21 °C, erlaubt sind 2 °C Unterschied: Der Wert passt."
+ },
+ "umformen": {
+  "titel": "Terme umformen",
+  "themen": [
+   "msa-terme"
+  ],
+  "erklaerung": "Setz beim Abziehen Klammern. Beim Auflösen dreht sich jedes Vorzeichen in der Klammer um. Schreib jede Umformung in eine neue Zeile, bis genau der verlangte Term dasteht.",
+  "beispiel": "5x + 3 − (2x − 1) = 5x + 3 − 2x + 1 = 3x + 4"
+ },
+ "muster": {
+  "titel": "Muster mit Termen beschreiben",
+  "themen": [
+   "msa-terme"
+  ],
+  "erklaerung": "Zähl die ersten Figuren und schreib eine Tabelle. Such dann im Bild, wo die Nummer n vorkommt: als Reihe, als Spalte oder als Rand.",
+  "beispiel": "3, 5, 7, 9: Es kommen immer 2 dazu, also 2n + 1."
+ },
+ "gleichung": {
+  "titel": "Gleichungen aufstellen und lösen",
+  "themen": [
+   "msa-gleichungen"
+  ],
+  "erklaerung": "Schreib auf, wofür die Variable steht. Setz den Term gleich dem bekannten Wert und löse Schritt für Schritt auf. Lies danach nach, was wirklich gefragt ist.",
+  "beispiel": "3n + 2 = 20, also 3n = 18 und n = 6."
+ },
+ "begruenden": {
+  "titel": "Begründen",
+  "themen": [],
+  "erklaerung": "Nenne eine Rechnung oder einen Zusammenhang und sag, was daraus folgt. Um eine Behauptung zu widerlegen, reicht ein Gegenbeispiel.",
+  "beispiel": "„Jede gerade Zahl ist durch 4 teilbar“ ist falsch, denn 6 ist gerade und nicht durch 4 teilbar."
+ },
+ "schluss": {
+  "titel": "Schluss als Satz",
+  "themen": [],
+  "erklaerung": "Bei „Bestätige“, „Prüfe“ und „Hat … recht?“ vergleichst du am Ende dein Ergebnis mit der Behauptung, in einem ganzen Satz. Dafür gibt es oft einen eigenen Punkt.",
+  "beispiel": "204 € sind weniger als 210 €, also stimmt die Aussage."
+ },
+ "einheiten": {
+  "titel": "An Einheiten denken",
+  "themen": [
+   "msa-flaechen",
+   "msa-koerper"
+  ],
+  "erklaerung": "Schreib hinter jedes Ergebnis die Einheit. Längen haben m oder cm, Flächen m² oder cm², Volumen m³ oder Liter.",
+  "beispiel": "Statt „Fläche = 12“: „Fläche = 12 cm²“"
+ },
+ "darstellung": {
+  "titel": "Rechenwege sauber aufschreiben",
+  "themen": [],
+  "erklaerung": "Schreib Ansatz, Rechnung und Ergebnis in eigene Zeilen und unterstreich das Ergebnis. Auf beiden Seiten von „=“ muss wirklich dasselbe stehen.",
+  "beispiel": "Nicht „5 + 3 = 8 · 2 = 16“, sondern „5 + 3 = 8“ und darunter „8 · 2 = 16“."
+ }
+}

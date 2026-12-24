@@ -5,7 +5,7 @@ import { speichern } from './gp-versuch.js';
 import { schrittGutschreiben, themenNachProbe } from './gp-daten.js';
 import { pruefeAufgabe, ergebnisVorschlag, kriterienVon, wertVon, ergebnis, werZaehlt } from './gp-punkte.js';
 import { sprachPunkte, woerter, fehlerSumme, FEHLERARTEN, textZur, offenText, augenmass, naechsteSchritte, themenFuer } from './gp-auswertung.js';
-import { extern, merk, UMFANG, tag, punkte, minuten, knopf, mitZeilen, teileFuer, aufgabenIn, zuUebertragen, wahlen, istEn, vollbild, nachlesen, aufgabeEl, aufgabeKopf, antwortEl, loesungEl, warumEl, materialEl, textfeld, bogenName, heftKnopf } from './gp-bausteine.js';
+import { extern, merk, UMFANG, tag, punkte, minuten, knopf, mitZeilen, teileFuer, aufgabenIn, zuUebertragen, wahlen, istEn, vollbild, nachlesen, aufgabeEl, aufgabeKopf, antwortEl, loesungEl, warumEl, materialEl, textfeld, bogenName, heftKnopf, vonPunkten } from './gp-bausteine.js';
 import { balken } from './gp-ergebnis.js';
 
 export const PFLICHT = s => s.art !== 'muster';
@@ -88,9 +88,10 @@ export function mehrZeilen(c, fertig = false) {
   const { v, probe, eintrag } = c, bogen = bogenName(v, eintrag), out = [];
   if (fertig) out.push(...c.schritte.filter(s => !PFLICHT(s)).map(s => row({ title: s.titel, sub: 'So kann ein sehr guter Text aussehen', onClick: () => schrittSeite(c, s) })));
   if (alleAufgabenVon(c).some(a => a.auswertung === 'automatisch')) out.push(row({ title: 'Automatisch ausgewertete Aufgaben', sub: 'Deine Antworten, Lösungen und Erklärungen', onClick: () => automatisch(c) }));
-  if (kriterienVon(probe, c.L, v).length) out.push(row({ title: 'Zweite Person bewertet mit', sub: Object.keys(v.punkte.zweite).length ? 'Weitermachen oder Unterschiede ansehen' : 'Danach gibt es eine einzelne Note', onClick: () => zweitePerson(c) }));
+  if (kriterienVon(probe, c.L, v).length) out.push(row({ title: 'Zweite Person bewertet mit', sub: Object.keys(v.punkte.zweite).length ? 'Weitermachen oder Unterschiede ansehen' : 'Das macht die Note genauer', onClick: () => zweitePerson(c) }));
   if (bogen) out.push(row({ title: 'Korrekturbogen als PDF', sub: 'Zum Ausdrucken für die zweite Person', onClick: () => heftKnopf(eintrag, bogen, 'Korrekturbogen').click() }));
   out.push(row({ title: 'Aufgaben und Texte nachlesen', onClick: () => nachlesen(v, probe, eintrag) }));
+  if (fertig && (c.L.hoertexte || []).length) out.push(row({ title: 'Hörtexte nachlesen', onClick: () => vollbild('Hörtexte', { beimSchliessen: c.neu }).zeig(hoertexte(c)) }));
   if (zuUebertragen(v, probe).length) out.push(row({ title: 'Übertragene Antworten ändern', sub: 'Nur für Tippfehler', onClick: () => antwortenAendern(c) }));
   return out;
 }
@@ -121,13 +122,13 @@ function hoerstelle(c, a) {
   return null;
 }
 function hoertexte(c) {
-  return (c.L.hoertexte || []).map(t => { const d = h('div', 'stack-s'); d.lang = 'en'; for (const [wer, text] of t.zeilen) { const p = h('p'); p.append(h('b', null, wer + ': '), text); d.append(p); } return fold(`Hörtext: ${t.titel}`, d); });
+  return (c.L.hoertexte || []).map(t => { const d = h('div', 'stack-s'); d.lang = 'en'; for (const [wer, text] of t.zeilen) { const p = h('p'); p.append(h('b', null, wer + ': '), text.replace(/'/g, '’')); d.append(p); } return fold(`Hörtext: ${t.titel}`, d); });
 }
 function automatisch(c) {
   const seite = vollbild('Automatisch ausgewertet', { beimSchliessen: c.neu });
   seite.zeig([...alleAufgabenVon(c).filter(a => a.auswertung === 'automatisch').map(a => {
     const l = loesung(c, a), ant = c.v.antworten[a.id], r = pruefeAufgabe(a, l, ant), k = h('section', 'card stack-s'), w = warumEl(a, l, c.probe);
-    k.append(aufgabeKopf(a, c.probe), h('p', 'gp-marke ' + (r.punkte === a.punkte ? 'gp-gut' : 'gp-weniger'), `${r.punkte} von ${punkte(a.punkte)}`), antwortEl(a, ant, c.probe, c.v.arbeitsweise === 'druck'), loesungEl(a, l, c.probe));
+    k.append(aufgabeKopf(a, c.probe), h('p', 'gp-marke ' + (r.punkte === a.punkte ? 'gp-gut' : 'gp-weniger'), `${r.punkte} von ${vonPunkten(a.punkte)}`), antwortEl(a, ant, c.probe, c.v.arbeitsweise === 'druck'), loesungEl(a, l, c.probe));
     const s = hoerstelle(c, a); if (s) k.append(s);
     if (w) k.append(fold(a.format === 'richtigfalsch' ? 'Warum?' : 'Warum die anderen nicht passen', w));
     k.append(zweifel(c, a));
@@ -181,19 +182,28 @@ function nachschlagen(c, ids) {
   return [...mids].map(m => { const x = c.probe.materialien[m]; return fold(x.reiter && x.reiter !== 'Text' ? `${x.reiter}: ${x.titel}` : x.titel, materialEl(x, c.eintrag, c.probe), 'Zum Nachlesen'); });
 }
 
+// Schreibt man mehrere einzelne Texte, zum Beispiel in Englisch 5.1 bis 5.3?
+const mehrereTexte = c => alleAufgabenVon(c).filter(a => a.format === 'text').length > 1;
+// Kreuz falsch oder gar nicht gesetzt: Dann hilft auch ein guter Beleg nicht. Auf Papier kann ein leeres Feld auch „nicht übertragen“ heißen.
+function kreuzFehler(c, a, ant) {
+  if (!a.beleg) return '';
+  const w = ant && ant.w, leer = w == null || w === '' || (typeof w === 'object' && !Object.keys(w).length);
+  if (leer) return a.eingabe === 'papier' || c.v.arbeitsweise === 'druck' ? '' : 'Das Kreuz fehlt.';
+  return pruefeAufgabe(a, loesung(c, a), ant).richtig ? '' : 'Das Kreuz stimmt nicht.';
+}
 // Ein Kriterium mit großen Knöpfen je Punktwert. ort: { ich: … } im Versuch
-function kriterium(c, k, wer, nach, { kompakt = false, vorschlag = null } = {}) {
+function kriterium(c, k, wer, nach, { kompakt = false, vorschlag = null, nurNull = false } = {}) {
   const ort = c.v.punkte[wer], d = h('section', 'gp-kriterium'), jetzt = () => ort[k.id] || { p: null };
   const kopf = h('div', 'gp-krit-kopf'); kopf.append(h('h3', null, k.titel), h('span', 'gp-punkte', `bis ${punkte(k.punkte)}`));
   d.append(kopf);
   if (!kompakt) {
     d.append(mitZeilen(k.frage, c.probe));
-    if ((k.beispiele || []).length) { const b = h('div', 'gp-beispiele'); b.append(h('p', 'muted small', 'Hilfe beim Bewerten. Andere passende Ideen zählen auch.'), ...k.beispiele.map(x => mitZeilen(x, c.probe, 'small'))); d.append(b); }
+    if ((k.beispiele || []).length) { const b = h('div', 'gp-beispiele'); b.append(h('p', 'muted small', k.aufgabe ? 'Hilfe beim Bewerten. Andere passende Ideen zählen auch.' : 'Beispiele'), ...k.beispiele.map(x => mitZeilen(x, c.probe, 'small'))); d.append(b); }
   }
   const setz = neu => { const x = { ...jetzt(), ...neu }; if (x.p == null && !x.absatz) delete ort[k.id]; else ort[k.id] = x; sichern(c); zeig(); nach(); };
   const hinweis = h('p', 'small gp-hinweis');
   if (k.absatz) {
-    if (wer === 'ich') d.append(h('p', 'muted small', 'Wo steht das in deinem Text? Ohne Absatz zählen hier 0 Punkte.'));
+    if (wer === 'ich') d.append(h('p', 'muted small', 'Wo steht das in deinem Text? Ohne Absatz zählen hier 0 Punkte.' + (mehrereTexte(c) ? ' Zähl die Absätze in jeder Aufgabe neu.' : '')));
     const l = h('label', 'gp-absatz'), f = textfeld(jetzt().absatz ? String(jetzt().absatz) : '', 'Absatz in deinem Text', x => { const n = parseInt(x, 10); setz({ absatz: n >= 1 && n <= 200 ? n : undefined }); }, { einzeilig: true, max: 3, zahl: true });
     f.inputMode = 'numeric';
     l.append(h('span', null, wer === 'ich' ? 'Absatz in deinem Text' : 'Absatz im Text'), f); d.append(l);
@@ -204,9 +214,10 @@ function kriterium(c, k, wer, nach, { kompakt = false, vorschlag = null } = {}) 
     if (eng) { b.textContent = String(p); b.setAttribute('aria-label', `${punkte(p)}: ${text}`); } else { b.append(h('b', 'gp-stufe', String(p)), h('span', 'gp-opt-text', text)); b.setAttribute('aria-label', `${punkte(p)}: ${text}`); }
     return b;
   });
+  if (nurNull) { kn.forEach((b, i) => { b.disabled = stufen[i][0] > 0; }); if (jetzt().p !== 0) { ort[k.id] = { p: 0 }; sichern(c); } }
   reihe.append(...kn); d.append(reihe);
   const legende = eng ? h('p', 'muted small') : null; if (legende) d.append(legende);
-  if (vorschlag != null) d.append(h('p', 'muted small', `Vorschlag der App nach deinem Ergebnis: ${punkte(vorschlag)}. Du kannst ihn ändern.`));
+  if (vorschlag != null) d.append(h('p', 'muted small', vorschlag > 0 ? `Vorschlag der App nach deinem Ergebnis: ${punkte(vorschlag)}. Du kannst ihn ändern.` : 'Dein Ergebnis passt nicht zur Lösung. Hast du nur mit einem früheren Fehler richtig weitergerechnet? Dann zählen die Punkte trotzdem.'));
   d.append(hinweis);
   const zeig = () => {
     kn.forEach((b, i) => b.setAttribute('aria-pressed', String(jetzt().p === stufen[i][0])));
@@ -219,7 +230,7 @@ function kriterium(c, k, wer, nach, { kompakt = false, vorschlag = null } = {}) 
 }
 // Eine selbst bewertete Aufgabe mit Antwort, Lösung und Kriterien
 function selbstAufgabe(c, a, ks, wer, nach, opt = {}) {
-  const l = loesung(c, a), ant = c.v.antworten[a.id], k = h('section', 'card stack'), eigen = ks.some(x => x.kuenstlich), spaet = h('div', 'stack-s');
+  const l = loesung(c, a), ant = c.v.antworten[a.id], k = h('section', 'card stack'), eigen = ks.some(x => x.kuenstlich), spaet = h('div', 'stack-s'), fehler = kreuzFehler(c, a, ant);
   k.append(aufgabeKopf(a, c.probe));
   if (a.format !== 'text' && !opt.kompakt) {
     k.append(aufgabeInhalt(a, c));
@@ -228,19 +239,21 @@ function selbstAufgabe(c, a, ks, wer, nach, opt = {}) {
   if (!opt.kompakt && (eigen || a.format === 'rechnung' || a.format === 'kurz')) {
     // Kurze Antworten und Rechenwege stehen neben der Lösung
     k.append(loesungEl(a, l, c.probe));
+    const stelle = hoerstelle(c, a); if (stelle) k.append(stelle);
     if (a.beleg) {
-      if (ant && ant.w != null && ant.w !== '') k.append(h('p', 'small', pruefeAufgabe(a, l, ant).richtig ? 'Das Kreuz stimmt. Prüf jetzt noch den Beleg.' : 'Das Kreuz stimmt nicht. Dann gibt es 0 Punkte.'));
+      if (fehler) k.append(h('p', 'small', fehler + ' Dann gibt es 0 Punkte.'));
+      else if (ant && ant.w != null && ant.w !== '') k.append(h('p', 'small', 'Das Kreuz stimmt. Prüf jetzt noch den Beleg.'));
       k.append(h('p', 'muted small', 'Der Beleg ist ein Zitat, auch gekürzt. Eine Zeilenangabe allein gibt 0 Punkte.'));
     }
     if (a.format === 'rechnung') k.append(h('p', 'muted small', 'Andere richtige Wege zählen voll. Rechnest du mit einem falschen Zwischenwert richtig weiter, zählen die weiteren Schritte.'));
-    const w = warumEl(a, l, c.probe); if (w) k.append(fold('Warum die anderen nicht passen', w));
+    const w = warumEl(a, l, c.probe); if (w) k.append(fold(a.format === 'richtigfalsch' ? 'Warum?' : 'Warum die anderen nicht passen', w));
   }
   if (ks.some(x => x.aspekt)) k.append(h('p', 'muted small', 'Volle Punkte gibt es nur, wenn kein verlangter Teil fehlt.'));
   const pruef = () => { const alle = ks.every(x => wertVon(x, c.v, wer).p != null); spaet.hidden = !alle; nach(); };
   for (const x of ks) {
     let vorschlag = null;
-    if (x.art === 'ergebnis' && wer === 'ich') { vorschlag = ergebnisVorschlag(a, l, ant); if (vorschlag != null && !c.v.punkte.ich[x.id]) { c.v.punkte.ich[x.id] = { p: vorschlag }; sichern(c); } }
-    k.append(kriterium(c, x, wer, pruef, { ...opt, vorschlag }));
+    if (x.art === 'ergebnis' && wer === 'ich') { vorschlag = ergebnisVorschlag(a, l, ant); if (vorschlag > 0 && !c.v.punkte.ich[x.id]) { c.v.punkte.ich[x.id] = { p: vorschlag }; sichern(c); } }
+    k.append(kriterium(c, x, wer, pruef, { ...opt, vorschlag, nurNull: !!fehler }));
   }
   // Die Erklärung zu einem Text kommt erst nach der eigenen Bewertung
   if (!eigen && !['rechnung', 'kurz'].includes(a.format) && l.erklaerung && wer === 'ich') { spaet.append(h('p', 'eyebrow', 'Gut zu wissen'), mitZeilen(l.erklaerung, c.probe)); k.append(spaet); }
@@ -269,7 +282,7 @@ function bewertenSchritt(c, s, kann) {
   if (gesamt.length) {
     meine.push(...gesamt);
     const k = h('section', 'card stack');
-    k.append(h('h2', null, 'Für die ganze Arbeit'), h('p', 'muted small', istEn(c.probe) ? 'Das ist ein Übungsraster. Lies deinen ganzen Text und entscheide dann.' : 'Lies deinen ganzen Text und entscheide dann. Dafür brauchst du keinen Absatz.'));
+    k.append(h('h2', null, 'Für die ganze Arbeit'), h('p', 'muted small', istEn(c.probe) ? 'Das ist ein Übungsraster. Lies deinen ganzen Text und entscheide dann.' : c.probe.fach === 'mathe' ? 'Schau alle deine Rechnungen durch und entscheide dann.' : 'Lies deinen ganzen Text und entscheide dann. Dafür brauchst du keinen Absatz.'));
     for (const x of gesamt) k.append(x.art === 'sprachrichtigkeit' ? kriterium(c, x, 'ich', nach, {}) : kriterium(c, x, 'ich', nach));
     out.push(k);
   }

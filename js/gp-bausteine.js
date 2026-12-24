@@ -3,7 +3,7 @@ import { h, syncInert, moveFocus, shareFile, toast } from './ui.js';
 import { overlay, navigate, currentPath } from './nav.js';
 import { NS } from './ns.js';
 import { textStuecke, mitBelegen, dateiUrl, dateiBlob } from './gp-daten.js';
-import { klar } from './gp-text.js';
+import { klar, zusammen } from './gp-text.js';
 
 // Verbindungen nach außen. Der Haupt-Agent setzt sie über anschluss() in gp-start.js.
 export const extern = {
@@ -31,6 +31,7 @@ export const rest = ms => {
   return st ? `${st}:${z(m)}:${z(s % 60)}` : `${m}:${z(s % 60)}`;
 };
 export const punkte = n => (n === 1 ? '1 Punkt' : `${n} Punkte`);
+export const vonPunkten = n => (n === 1 ? '1 Punkt' : `${n} Punkten`); // nach „von“ und „ab“
 export const minuten = n => (n === 1 ? '1 Minute' : `${n} Minuten`);
 export const tag = ms => new Date(ms).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' });
 export const liste = l => (l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' und ' + l[l.length - 1]);
@@ -40,7 +41,7 @@ export const knopf = (text, cls, onClick) => { const b = h('button', cls, text);
 export const absatz = (text, cls = null) => reich(h('p', cls), text);
 // Text mit „**fett**“ und „*kursiv*“ anhängen
 export function reich(el, roh) {
-  const { text, stile } = klar(String(roh == null ? '' : roh).replace(/(\d) (?=[%€])/g, '$1\u00a0')); // Zahl und Zeichen bleiben zusammen
+  const { text, stile } = klar(zusammen(roh == null ? '' : roh));
   let p = 0;
   for (const s of [...stile].sort((a, b) => a.von - b.von)) { el.append(text.slice(p, s.von), h(s.stil, null, text.slice(s.von, s.bis))); p = s.bis; }
   el.append(text.slice(p));
@@ -188,8 +189,14 @@ const wort = en => (en ? { ja: 'true', nein: 'false', beleg: 'Evidence from the 
 
 export function aufgabeKopf(a, probe) {
   const k = h('div', 'gp-kopf');
+  if (istEn(probe)) k.lang = 'en'; // sonst trennt das iPhone englische Wörter falsch
   k.append(h('span', 'gp-nummer', a.nr), reich(h('div', 'gp-auftrag'), a.auftrag), h('span', 'gp-punkte', wort(istEn(probe)).punkt(a.punkte)));
   return k;
+}
+// Was genau aufs Papier gehört, wenn es in der App nichts anzutippen gibt
+function papierHinweis(a, w) {
+  const was = { text: 'deinen Text', auswahl: 'den Buchstaben', mehrfach: 'die Buchstaben', ordnen: 'die Buchstaben in der richtigen Reihenfolge', zuordnen: 'zu jedem Punkt den Buchstaben', richtigfalsch: `zu jeder Aussage „${w.ja}“ oder „${w.nein}“` }[a.format] || 'deine Lösung';
+  return `Schreib ${was}${a.beleg ? ' und den Beleg' : ''} auf Papier.`;
 }
 // Eine Aufgabe. eingabe: Objekt { lies(), schreib(antwort) } oder null (dann steht alles nur zum Lesen da)
 export function aufgabeEl(a, probe, eintrag, eingabe, { hinweis = true } = {}) {
@@ -201,7 +208,7 @@ export function aufgabeEl(a, probe, eintrag, eingabe, { hinweis = true } = {}) {
   if (a.tabelle) d.append(tabelle(a.tabelle));
   const f = eingabe ? felder(a, probe, eingabe) : statisch(a, probe);
   if (f) d.append(f);
-  if (!eingabe && hinweis) { const p = h('p', 'gp-papier', a.format === 'text' ? 'Schreib deinen Text auf Papier.' : 'Schreib deine Lösung auf Papier.'); p.lang = 'de'; d.append(p); }
+  if (!eingabe && hinweis) { const p = h('p', 'gp-papier', papierHinweis(a, wort(istEn(probe)))); p.lang = 'de'; d.append(p); }
   return d;
 }
 // Aufgabe nur zum Lesen: Antworten, Aussagen und Lücken ohne Eingabe
@@ -288,8 +295,8 @@ function felder(a, probe, ein) {
       break;
     }
     case 'ordnen': {
-      const reihe = () => jetzt().w || [], kn = a.elemente.map(x => { const b = knopf('', 'gp-opt', () => { setz({ w: reihe().includes(x.id) ? reihe().filter(i => i !== x.id) : [...reihe(), x.id] }); zeig(); }); b.append(h('span', 'gp-platz'), reich(h('span', 'gp-opt-text'), x.text)); return b; });
-      const zeig = () => kn.forEach((b, i) => { const p = reihe().indexOf(a.elemente[i].id); b.firstChild.textContent = p < 0 ? '' : String(p + 1); b.setAttribute('aria-pressed', String(p >= 0)); b.setAttribute('aria-label', `${a.elemente[i].text}${p < 0 ? '' : `, Platz ${p + 1}`}`); });
+      const reihe = () => jetzt().w || [], kn = a.elemente.map((x, n) => { const b = knopf('', 'gp-opt', () => { setz({ w: reihe().includes(x.id) ? reihe().filter(i => i !== x.id) : [...reihe(), x.id] }); zeig(); }); b.append(h('span', 'gp-platz'), h('b', 'gp-buchstabe', BUCHSTABE(n)), reich(h('span', 'gp-opt-text'), x.text)); return b; });
+      const zeig = () => kn.forEach((b, i) => { const p = reihe().indexOf(a.elemente[i].id); b.firstChild.textContent = p < 0 ? '' : String(p + 1); b.setAttribute('aria-pressed', String(p >= 0)); b.setAttribute('aria-label', `${BUCHSTABE(i)}: ${a.elemente[i].text}${p < 0 ? '' : `, Platz ${p + 1}`}`); });
       const t = h('p', 'muted small', 'Tippe in der richtigen Reihenfolge. Noch mal tippen nimmt die Nummer weg.'); t.lang = 'de';
       zeig(); d.append(...kn, t); break;
     }
@@ -316,6 +323,9 @@ function felder(a, probe, ein) {
 }
 
 // ---------- Antworten und Lösungen als Text (nach der Prüfung) ----------
+// Einheit hinter der Zahl, außer sie ist schon mit eingetippt
+const ohneLuft = s => String(s).replace(/\s/g, '').toLowerCase();
+const mitEinheit = (f, wert = '') => (f.einheit && !ohneLuft(wert).endsWith(ohneLuft(f.einheit)) ? '\u00a0' + f.einheit : '');
 // Zeilen einer Antwort. w: Antwort oder richtige Lösung im gleichen Aufbau
 export function antwortZeilen(a, w, probe) {
   const s = wort(istEn(probe)), opt = (l, id) => { const i = l.findIndex(x => x.id === id); return i < 0 ? '' : `${BUCHSTABE(i)}: ${l[i].text}`; };
@@ -323,10 +333,10 @@ export function antwortZeilen(a, w, probe) {
   switch (a.format) {
     case 'auswahl': return [opt(a.optionen, w)].filter(Boolean);
     case 'mehrfach': return w.map(id => opt(a.optionen, id));
-    case 'richtigfalsch': return a.aussagen.filter(x => x.id in w).map(x => `${x.text} ${w[x.id] ? s.ja : s.nein}`);
+    case 'richtigfalsch': return a.aussagen.filter(x => x.id in w).map(x => `${x.text} → ${w[x.id] ? s.ja : s.nein}`);
     case 'zuordnen': return a.links.filter(x => w[x.id]).map(x => `${x.text} → ${opt(a.rechts, w[x.id])}`);
-    case 'ordnen': return w.map((id, i) => `${i + 1}. ${(a.elemente.find(x => x.id === id) || {}).text || ''}`);
-    case 'zahl': case 'rechnung': return (a.felder || []).filter(f => w[f.id]).map(f => `${f.label}: ${w[f.id]}${f.einheit ? ' ' + f.einheit : ''}`);
+    case 'ordnen': return w.map((id, i) => `${i + 1}. ${opt(a.elemente, id)}`);
+    case 'zahl': case 'rechnung': return (a.felder || []).filter(f => w[f.id]).map(f => `${f.label}: ${w[f.id]}${mitEinheit(f, w[f.id])}`);
     case 'einsetzen': return Object.keys(w).filter(k => w[k] && w[k].length).map(k => `(${k}) ${[].concat(w[k]).join(' oder ')}`);
     default: return [];
   }
@@ -336,14 +346,14 @@ export function antwortEl(a, ant, probe, druck = false) {
   d.append(h('p', 'eyebrow', 'Deine Antwort'));
   z.forEach(x => d.append(h('p', 'gp-antwort', x)));
   if (ant && ant.beleg) d.append(h('p', 'gp-antwort', `Beleg: ${ant.beleg}`));
-  if (!z.length && !(ant && ant.beleg)) d.append(h('p', 'muted', a.eingabe === 'papier' || (druck && (a.format === 'kurz' || a.beleg)) ? 'Steht auf deinem Papier.' : 'Keine Antwort.'));
+  if (!z.length && !(ant && ant.beleg)) d.append(h('p', 'muted', a.eingabe === 'papier' || (druck && (a.format === 'kurz' || a.beleg)) ? ((a.felder || []).length ? 'Kein Ergebnis eingetragen. Schau auf dein Papier.' : 'Steht auf deinem Papier.') : 'Keine Antwort.'));
   return d;
 }
 const komma = n => String(n).replace('.', ',');
 export function loesungEl(a, l, probe) {
   const d = h('div', 'gp-loesung');
   d.append(h('p', 'eyebrow', 'Lösung'));
-  if (a.format === 'zahl') for (const f of a.felder) { const x = l.felder[f.id]; d.append(h('p', 'strong', `${f.label}: ${komma(x.wert)}${f.einheit ? ' ' + f.einheit : ''}${x.von !== x.bis ? ` (erlaubt ${komma(x.von)} bis ${komma(x.bis)})` : ''}`)); }
+  if (a.format === 'zahl') for (const f of a.felder) { const x = l.felder[f.id]; d.append(h('p', 'strong', `${f.label}: ${komma(x.wert)}${mitEinheit(f)}${x.von !== x.bis ? ` (erlaubt ${komma(x.von)} bis ${komma(x.bis)})` : ''}`)); }
   else if (a.format === 'rechnung') { const o = h('ol', 'gp-weg'); for (const s of l.weg || []) o.append(reich(h('li'), mitBelegen(s, probe))); d.append(o); }
   else if (a.format === 'kurz') { if (l.muster) d.append(mitZeilen(l.muster, probe, 'strong')); }
   else antwortZeilen(a, l.richtig, probe).forEach(x => d.append(h('p', 'strong', x)));
@@ -355,10 +365,10 @@ export function loesungEl(a, l, probe) {
 export function warumEl(a, l, probe) {
   const paare = Object.entries(l.warum || {});
   if (!paare.length) return null;
-  const u = h('ul', 'gp-liste');
+  const u = h('ul', 'gp-liste'), einzig = !a.optionen && (a.aussagen || []).length === 1;
   for (const [id, text] of paare) {
     const i = (a.optionen || a.aussagen || []).findIndex(x => x.id === id), li = h('li');
-    li.append(h('b', null, i < 0 ? id : a.optionen ? BUCHSTABE(i) : String(i + 1)), reich(h('span'), mitBelegen(text, probe)));
+    li.append(...(einzig ? [] : [h('b', null, i < 0 ? id : a.optionen ? BUCHSTABE(i) : String(i + 1))]), reich(h('span'), mitBelegen(text, probe)));
     u.append(li);
   }
   return u;
@@ -415,6 +425,6 @@ export function nachlesen(v, probe, eintrag) {
 export function gruppenKopf(g) {
   const k = h('div', 'gp-gruppe-kopf');
   k.append(h('h3', null, g.titel));
-  if (g.einleitung) k.append(absatz(g.einleitung));
+  if (g.einleitung) k.append(absatz(g.einleitung, 'gp-einleitung'));
   return k;
 }

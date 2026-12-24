@@ -66,7 +66,9 @@ export async function oeffneLauf(v) {
         .catch(() => { res(false); if (!zu && P) { anhalten(); anderswo(); } });
     });
     if (nehmen) return einmal({ steal: true });
-    return einmal({ ifAvailable: true }).then(ok => ok || new Promise(r => setTimeout(r, 400)).then(() => einmal({ ifAvailable: true })));
+    // Ein gerade geschlossenes Fenster gibt die Sperre manchmal erst nach ein, zwei Sekunden frei. So lange noch mal fragen.
+    const versuch = n => einmal({ ifAvailable: true }).then(ok => ok || (n <= 0 || zu ? false : new Promise(r => setTimeout(r, 300)).then(() => versuch(n - 1))));
+    return versuch(10);
   }
   function anderswo() {
     voll('Die Probe läuft in einem anderen Fenster.', knopf('Hier weitermachen', 'btn primary wide', async () => {
@@ -312,7 +314,7 @@ export async function oeffneLauf(v) {
     if (v.pause) return;
     if (v.stand === 'teil1') {
       frage('Teil 1 abgeben?', v.umfang === 'komplett' ? 'Danach kommst du nicht mehr zurück. Die übrige Zeit bekommst du für Teil 2.' : 'Danach ist die Probe zu Ende.', 'Teil 1 abgeben', () => { if (U.teil1Abgeben(v, P, jetzt())) { klang(); sichern(); wechsel(); } });
-    } else frage('Prüfung abgeben?', 'Danach kannst du nichts mehr ändern.', 'Prüfung abgeben', () => { if (U.pruefungAbgeben(v, P, jetzt())) { klang(); sichern(); wechsel(); } });
+    } else frage('Prüfung abgeben?', (probe.teile.some(t => t.gruppen.some(g => g.wahl && !v.nurWahl && !v.wahl[g.id])) ? 'Du hast noch keine Schreibaufgabe gewählt. ' : '') + 'Danach kannst du nichts mehr ändern.', 'Prüfung abgeben', () => { if (U.pruefungAbgeben(v, P, jetzt())) { klang(); sichern(); wechsel(); } });
   }
   function abbrechen1() {
     if (dlg) dlg.zu();
@@ -441,7 +443,7 @@ export async function oeffneLauf(v) {
       const fehler = tonStand === 'fehler';
       pauseEl.tonKnopf.disabled = tonStand === 'laedt' || !tonStand;
       setz(pauseEl.tonKnopf, fehler ? 'Aufnahme noch mal laden' : 'Aufnahme fortsetzen');
-      setz(pauseEl.tonText, fehler ? 'Die Aufnahme lädt nicht. Prüf deine Verbindung.' : tonStand === 'bereit' ? tonText || 'Sie läuft an derselben Stelle weiter.' : 'Die Aufnahme lädt …');
+      setz(pauseEl.tonText, fehler ? 'Die Aufnahme lädt nicht. Prüf deine Verbindung.' : tonStand === 'bereit' ? tonText || 'Die Aufnahme läuft an derselben Stelle weiter.' : 'Die Aufnahme lädt …');
     }
     if (!tonKarte) return;
     const t = v.ton || {}, laeuft = t.gestartet && t.fertig == null, art = t.fertig != null ? 'fertig' : laeuft ? 'laeuft' : tonStand;

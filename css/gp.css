@@ -60,7 +60,7 @@
 .gp-einheit { color: var(--muted); }
 .gp-woerter { border: 1px solid var(--line); border-radius: var(--r-s); padding: var(--s3); background: var(--card); overflow-wrap: anywhere; }
 .gp-luecken { line-height: 2; }
-.gp-felder .gp-luecken { line-height: 3.4; margin-top: var(--s2); }
+.gp-felder .gp-luecken { line-height: 2.9; margin-top: var(--s2); }
 .gp-feld-luecke { width: auto; max-width: 100%; min-width: 112px; display: inline-block; vertical-align: middle; margin: 0 var(--s1); }
 input.gp-feld-luecke { width: 144px; }
 .gp-luecke { display: inline-block; min-width: 72px; border-bottom: 1px solid var(--text); font-size: var(--t-xs); color: var(--muted); line-height: 1.2; }
@@ -88,6 +88,7 @@ input.gp-feld-luecke { width: 144px; }
 .gp-tab th, .gp-tab td { -webkit-hyphens: auto; hyphens: auto; }
 @media (max-width: 480px) { .gp-tab th, .gp-tab td { padding: var(--s2); } }
 .gp-am-ende { visibility: hidden; }
+.gp-einleitung { white-space: pre-line; }
 
 /* ---------- Laufende Prüfung ---------- */
 .gp-session *, .gp-session *::before, .gp-session *::after { animation: none !important; transition: none !important; }

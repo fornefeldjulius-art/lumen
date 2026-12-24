@@ -163,8 +163,8 @@ export function note(punkte, notenAb) {
 }
 // Der bessere Wert kommt aus den Punkten. Für den schlechteren gehen 10 Prozent der selbst vergebenen ab, aufgerundet.
 export function spanne(gesamt, selbst, notenAb) {
-  const von = note(gesamt, notenAb), bis = note(Math.max(0, gesamt - Math.ceil(Math.max(0, selbst) / 10)), notenAb);
-  return { von, bis, text: von === bis ? String(von) : `${von} bis ${bis}` };
+  const mitAbzug = Math.max(0, gesamt - Math.ceil(Math.max(0, selbst) / 10)), von = note(gesamt, notenAb), bis = note(mitAbzug, notenAb);
+  return { von, bis, mitAbzug, text: von === bis ? String(von) : `${von} bis ${bis}` };
 }
 // Tabelle [[ab, Punkte], …] absteigend: Der erste Eintrag, dessen Grenze erreicht ist, gilt.
 export function umrechnen(be, tabelle) { const z = tabelle.find(x => be >= x[0]); return z ? z[1] : 0; }

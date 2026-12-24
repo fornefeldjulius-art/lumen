@@ -39,6 +39,46 @@
     "material-1.svg",
     "material-2.svg"
    ]
+  },
+  {
+   "id": "msa-englisch-1",
+   "ordner": "msa/englisch-1",
+   "titel": "Englisch Probe 1",
+   "abschluss": "MSA",
+   "fach": "englisch",
+   "nr": 1,
+   "inhalt": "d846183fe6",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "ton.mp3"
+   ]
+  },
+  {
+   "id": "msa-mathe-1",
+   "ordner": "msa/mathe-1",
+   "titel": "Mathe Probe 1",
+   "abschluss": "MSA",
+   "fach": "mathe",
+   "nr": 1,
+   "inhalt": "f4f6e7e072",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "material-1.svg",
+    "material-2.svg",
+    "material-3.svg",
+    "material-4.svg",
+    "material-5.svg"
+   ]
   }
  ]
 }

@@ -3,7 +3,7 @@ import { h, group, fold, toast } from './ui.js';
 import { ergebnis, mitZweifel, werZaehlt, wertVon, kriterienVon, pruefeAufgabe } from './gp-punkte.js';
 import { naechsteSchritte } from './gp-auswertung.js';
 import { speichern } from './gp-versuch.js';
-import { extern, punkte, knopf, mitZeilen, teileFuer, aufgabenIn, vollbild, liste } from './gp-bausteine.js';
+import { extern, punkte, vonPunkten, knopf, mitZeilen, teileFuer, aufgabenIn, vollbild, liste } from './gp-bausteine.js';
 import { kopfzeile, mehrZeilen, schritteNachher, ohneSchritte, kriteriumLose } from './gp-korrektur.js';
 
 // Punkte je Bereich als einfache Balken. In Englisch rechnet eine Tabelle das Hören um, das steht darunter.
@@ -47,7 +47,7 @@ export function renderErgebnis(box, c) {
   }
   if (v.zweifel.length) {
     const z = mitZweifel(v, probe, L, P, { wer, stand: 'fertig' }), nr = aufgabenIn(teileFuer(v, probe, true), v).filter(a => v.zweifel.includes(a.id)).map(a => a.nr);
-    if (nr.length) k.append(h('p', 'gp-kasten', z.gesamt === r.gesamt ? `Angezweifelt: ${liste(nr)}. Das zählt schon mit voller Punktzahl.` : `Mit voller Punktzahl für ${nr.length === 1 ? 'Aufgabe' : 'die Aufgaben'} ${liste(nr)}: ${z.spanne ? `Note ${z.spanne.text}, ` : ''}${z.gesamt} von ${z.max} Punkten.`));
+    if (nr.length) k.append(h('p', 'gp-kasten', z.gesamt === r.gesamt ? `Angezweifelt: ${liste(nr)}. Auch mit voller Punktzahl bleibt es bei ${vonPunkten(r.gesamt)}.` : `Mit voller Punktzahl für ${nr.length === 1 ? 'Aufgabe' : 'die Aufgaben'} ${liste(nr)}: ${z.spanne ? `Note ${z.spanne.text}, ` : ''}${z.gesamt} von ${z.max} Punkten.`));
   }
   box.append(k);
 
@@ -61,6 +61,12 @@ export function renderErgebnis(box, c) {
   if (!eintrag.geprueft && eintrag.fach !== 'testlauf') text.append(h('p', 'muted small', 'Noch nicht von einem Menschen geprüft.'));
   if (eintrag.fach === 'testlauf') text.append(h('p', 'muted small', 'Der Testlauf zählt nicht für Flamme, Lernzeit und Auswertung.'));
   box.append(text);
+
+  if (r.spanne) {
+    const g = h('ul', 'gp-liste');
+    for (let n = 1; n < 6; n++) { const li = h('li'); li.append(h('b', null, String(n)), h('span', null, `ab ${vonPunkten(P.notenAb[n])}`)); g.append(li); }
+    box.append(fold('Notengrenzen', [g, r.spanne.von !== r.spanne.bis ? h('p', 'muted small', `Mit dem Abzug sind es ${punkte(r.spanne.mitAbzug)}.`) : null]));
+  }
 
   const s = h('section', 'card stack-s'); s.append(h('h2', null, 'Punkte je Bereich'), balken(r.bereiche, c, r)); box.append(s);
 
@@ -88,7 +94,7 @@ function schrittKarte(c, x, i) {
   const k = h('section', 'card stack-s'), stand = x.max ? `${x.titel}: ${x.punkte} von ${punkte(x.max)}.` : `${x.titel}.`;
   k.append(h('h3', null, x.art === 'absatz' ? `${x.titel}.` : stand));
   if (x.art === 'absatz') {
-    k.append(h('p', null, `${x.kriterium.titel}: ${x.punkte} von ${punkte(x.max)}${x.absatz ? `, Absatz ${x.absatz}` : ''}.`));
+    k.append(h('p', null, `${x.kriterium.titel}: ${x.punkte} von ${vonPunkten(x.max)}${x.absatz ? `, ${stelleVon(c, x)}` : ''}.`));
     k.append(knopf('Absatz neu schreiben', 'btn wide', () => absatzNeu(c, x)));
   } else if (x.art === 'karte') {
     const b = knopf('Üben, höchstens 15 Minuten', 'btn wide' + (i === 0 ? ' primary' : ''), () => ueben(c, x));
@@ -111,16 +117,21 @@ async function ueben(c, x) {
     runSession({ items, pause: { label: x.titel }, onEnd: () => extern.neuZeichnen() });
   } catch (e) { console.warn('Lumen: Übung', e); toast('Die Übung lädt gerade nicht.'); }
 }
+// „Aufgabe 5.2, Absatz 1“, wenn es mehrere Texte gibt
+function stelleVon(c, x) {
+  const l = aufgabenIn(teileFuer(c.v, c.probe, true), c.v).filter(a => a.format === 'text'), a = l.find(y => y.id === x.kriterium.aufgabe);
+  return (l.length > 1 && a ? `Aufgabe ${a.nr}, ` : '') + `Absatz ${x.absatz}`;
+}
 // Alten und neuen Absatz mit demselben Kriterium bewerten. Die Probe selbst ändert sich dadurch nicht.
 function absatzNeu(c, x) {
   const seite = vollbild('Einen Absatz neu schreiben'), k = x.kriterium, neu = { v: { punkte: { ich: {} } }, probe: c.probe };
   const kopf = h('section', 'card stack-s'), wertung = h('section', 'card stack'), vergleich = h('p', 'gp-kasten'); vergleich.hidden = true;
   kopf.append(h('h2', null, k.titel), mitZeilen(k.frage, c.probe), ...erklaerung(c, x));
-  wertung.append(h('p', 'strong', `Alter Absatz: ${x.punkte} von ${punkte(x.max)}`), kriteriumLose(neu, { ...k, titel: 'Dein neuer Absatz' }, () => {
+  wertung.append(h('p', 'strong', `Alter Absatz: ${x.punkte} von ${vonPunkten(x.max)}`), kriteriumLose(neu, { ...k, titel: 'Dein neuer Absatz' }, () => {
     const p = neu.v.punkte.ich[k.id].p, d = p - x.punkte;
     vergleich.textContent = d > 0 ? `Vorher ${x.punkte}, jetzt ${p}. Das ist besser.` : d === 0 ? `Vorher ${x.punkte}, jetzt ${p}. Schau dir das Beispiel an und versuch es noch mal.` : `Vorher ${x.punkte}, jetzt ${p}. Vergleich beide Absätze Satz für Satz.`;
     vergleich.hidden = false; fertig.disabled = false;
   }), vergleich);
   const fertig = knopf('Fertig', 'btn primary wide', () => seite.zu()); fertig.disabled = true;
-  seite.zeig([h('p', null, `${x.absatz ? `Lies Absatz ${x.absatz} in deinem Text.` : 'Such in deinem Text die Stelle, zu der das passt.'} Schreib nur diesen Absatz mit der Hand neu. Danach bewertest du alt und neu.`), kopf, wertung], [fertig]);
+  seite.zeig([h('p', null, `${x.absatz ? `Lies ${stelleVon(c, x)} in deinem Text.` : 'Such in deinem Text die Stelle, zu der das passt.'} Schreib nur diesen Absatz mit der Hand neu. Danach bewertest du alt und neu.`), kopf, wertung], [fertig]);
 }

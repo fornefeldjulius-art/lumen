@@ -1,0 +1,1765 @@
+{
+ "format": 1,
+ "id": "msa-englisch-1",
+ "loesungen": {
+  "e1-1a": {
+   "richtig": "c",
+   "warum": {
+    "a": "Dieser Tag wäre frei gewesen, aber da ist Adam in Wales.",
+    "b": "Diesen Tag nennt Ruby zuerst, aber da ist der Markt schon voll."
+   },
+   "erklaerung": "Ruby nennt drei Sonntage. Einer ist voll, an einem hat Adam keine Zeit. Der dritte bleibt übrig, und den hat Ruby genommen.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-1b": {
+   "muster": "£11 (eleven pounds)",
+   "erklaerung": "Ein Tisch kostet normalerweise 22 Pfund. Weil beide unter 18 sind, zahlen sie nur die Hälfte. Die Zahl 11 reicht, auch ohne Pfund. 22 ist der normale Preis und zählt nicht. „Half“ allein zählt auch nicht, denn gefragt ist der Preis.",
+   "fertigkeit": "hoeren-zahlen"
+  },
+  "e1-1c": {
+   "richtig": "a",
+   "warum": {
+    "b": "Den Sonnenschirm müssen sie nicht bezahlen, denn Adams Vater hat einen.",
+    "c": "Adam sagt, dass sie keine Stühle brauchen."
+   },
+   "erklaerung": "Alle drei Dinge kosten extra. Nur eine Tischdecke fehlt ihnen wirklich, denn auf Rubys Decke sind Weihnachtsbäume.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-1d": {
+   "richtig": "b",
+   "warum": {
+    "a": "Sie riechen ein bisschen, aber das stört nicht. Adam sagt, dass Hunde das mögen.",
+    "c": "Schnell schlecht werden die Kekse mit Karotten. Die backen sie trotzdem, nur eben erst am Abend vorher."
+   },
+   "erklaerung": "„Fall to pieces“ heißt auseinanderfallen. Das ist Adam beim Einpacken mit den meisten Käsekeksen passiert.",
+   "fertigkeit": "hoeren-sinn"
+  },
+  "e1-1e": {
+   "richtig": {
+    "1": [
+     "8",
+     "eight"
+    ],
+    "2": [
+     "2.50",
+     "2,50",
+     "2.5",
+     "2,5",
+     "£2.50",
+     "two pounds fifty",
+     "two fifty",
+     "two and a half"
+    ]
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "Zuerst fällt die Zahl zehn, aber sie einigen sich auf acht. Beim Preis schlägt Adam drei Pfund vor, Ruby will weniger. Jede richtige Zahl gibt 1 Punkt.",
+   "fertigkeit": "hoeren-zahlen"
+  },
+  "e1-1f": {
+   "richtig": {
+    "1": "a",
+    "2": "d",
+    "3": "e"
+   },
+   "stufen": [
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "Zuerst will Ruby backen, aber ihre Mutter braucht die Küche. Deshalb macht Adam das. Die Etiketten („labels“) schreibt weder Adam noch Ruby, weil man ihre Schrift nicht lesen kann, sondern Rubys Opa. Adams Bruder könnte fahren, aber das will Ruby nicht. Ihre Mutter bringt alles mit ihrem Transporter („van“) hin. Jede richtige Zuordnung gibt 1 Punkt.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-1g": {
+   "muster": "(at) quarter past seven / 7:15",
+   "erklaerung": "Ruby sagt zuerst halb acht und verbessert sich dann, weil ihre Mutter zum Einladen so lange braucht. Auch 7.15, 7:15 am, „quarter past 7“ oder „seven fifteen“ zählt. 7:30, 7:45, 8:00 und 9:00 zählen nicht, „quarter to seven“ auch nicht.",
+   "fertigkeit": "hoeren-zahlen"
+  },
+  "e1-1h": {
+   "richtig": "a",
+   "warum": {
+    "b": "Die Konzertkarte will sich Ruby kaufen, nicht Adam.",
+    "c": "Die Kopfhörer wollte Adam früher haben. Als Ruby danach fragt, sagt er: „Not any more.“"
+   },
+   "erklaerung": "Adam hat seinen Plan geändert. Sein altes Fahrradschloss ist kaputt, deshalb braucht er ein neues.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-2a": {
+   "richtig": {
+    "1": [
+     "Thursday",
+     "Thursdays"
+    ]
+   },
+   "erklaerung": "Früher war es der Montag, aber da hat sie jetzt Basketball. Ein kleiner Schreibfehler ist in Ordnung, wenn man den Tag sicher erkennt. „Thuesday“ zählt nicht, das könnte auch Dienstag heißen.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-2b": {
+   "richtig": "b",
+   "warum": {
+    "a": "Das denken viele. Hannah sagt dazu klar: “Nope!”",
+    "c": "Das Schwimmbad kommt vor, aber dort war kein Platz mehr frei. Sie hatte dort nie einen Job."
+   },
+   "erklaerung": "In ihrer Klasse mussten alle dreißig Stunden freiwillig arbeiten, egal wo. Es war also eine Aufgabe für die Schule.",
+   "fertigkeit": "hoeren-sinn"
+  },
+  "e1-2c": {
+   "muster": "(She) washed / cleaned towels.",
+   "erklaerung": "Wichtig sind Waschen und Handtücher, die Form ist egal: „wash towels“, „washing towels“. Auch „(do the) laundry“ oder „do the washing“ zählt. Käfige putzen und Fisch schneiden zählt nicht, das kam erst danach. „Wash clothes“ zählt nicht, denn es waren Handtücher. Nur „towels“, nur „washing“ oder nur „cleaning“ reicht nicht.",
+   "fertigkeit": "hoeren-notiz"
+  },
+  "e1-2d": {
+   "muster": "six weeks",
+   "erklaerung": "Zahl und Einheit müssen stimmen. „6 weeks“ zählt auch. Nur „6“ oder „six months“ zählt nicht.",
+   "fertigkeit": "hoeren-zahlen"
+  },
+  "e1-2e": {
+   "muster": "(They must not) talk / speak.",
+   "erklaerung": "Auch „talk to the animals“, „say anything“, „use their voices“, „say hello“ oder „say their names“ zählt, denn das gehört alles zum Sprechen. „Talk loudly“, „be loud“ oder „make noise“ zählt nicht, denn das hieße, dass leises Reden erlaubt ist. Sie sollen aber gar nicht reden. „Give them names“ zählt nicht, das ist etwas anderes.",
+   "fertigkeit": "hoeren-notiz"
+  },
+  "e1-2f": {
+   "richtig": "c",
+   "warum": {
+    "a": "Das ist auch ein Grund, und Hannah dachte zuerst, es sei der wichtigste. Aber danach nennt sie einen, der noch wichtiger ist: “there’s an even bigger reason”.",
+    "b": "Das glauben Hannahs Freunde. Manche Tiere beißen wirklich, aber dafür tragen die Helfer dicke Handschuhe."
+   },
+   "erklaerung": "Hannah nennt drei mögliche Gründe. Der wichtigste kommt zuletzt: Tiere, die dauernd Angst haben, werden nicht gesund.",
+   "fertigkeit": "hoeren-sinn"
+  },
+  "e1-2g": {
+   "richtig": "a",
+   "warum": {
+    "b": "Seine Augen waren fast zu, aber sie waren gesund.",
+    "c": "Ein gebrochenes Bein haben zuerst alle vermutet. Seine Beine waren aber in Ordnung."
+   },
+   "erklaerung": "Die Tierärztin hat nachgesehen und einen Angelhaken gefunden. „Tongue“ ist die Zunge, und die gehört zum Mund.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-2h": {
+   "muster": "(He was) sleeping. / He was asleep.",
+   "erklaerung": "Erst zwanzig Minuten später stand er auf. „Sleep“ oder „he slept“ zählt auch. „Walked to the water“ zählt nicht, das kam erst danach. Nur „nothing“ reicht nicht.",
+   "fertigkeit": "hoeren-notiz"
+  },
+  "e1-2i": {
+   "richtig": "b",
+   "warum": {
+    "a": "Das haben sie am selben Abend versucht, aber die Mutter ist nicht gekommen.",
+    "c": "In Hannahs Station ist für Rehe kein Platz."
+   },
+   "erklaerung": "Der erste Plan hat nicht geklappt, und bleiben konnte das Tier auch nicht. Am Ende hat sich eine andere Station darum gekümmert.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-2j": {
+   "richtig": {
+    "1": [
+     "0168",
+     "01 68",
+     "0 1 6 8"
+    ]
+   },
+   "erklaerung": "Alle vier Ziffern müssen in der richtigen Reihenfolge stehen. Bei „zero“ schreibst du eine 0.",
+   "fertigkeit": "hoeren-zahlen"
+  },
+  "e1-2k": {
+   "richtig": "c",
+   "warum": {
+    "a": "Der Fahrer hat nur den Otter gefunden. Als Gast wird er nicht genannt.",
+    "b": "Mit ihr wollte Hannah eigentlich reden, aber sie ist nächste Woche im Urlaub."
+   },
+   "erklaerung": "Eigentlich wollte Hannah mit der Tierärztin reden. Weil die im Urlaub ist, kommt der 81 Jahre alte Mann, der die Käfige baut.",
+   "fertigkeit": "hoeren-detail"
+  },
+  "e1-3a": {
+   "richtig": {
+    "1": false
+   },
+   "beleg": [
+    "Most of them had already played another instrument for years before they joined",
+    "Most of them had already played another instrument for years",
+    "had already played another instrument for years",
+    "Most of them had already played another instrument"
+   ],
+   "warum": {
+    "1": "Es ist andersherum. Die meisten hatten vorher schon jahrelang ein anderes Instrument gespielt."
+   },
+   "erklaerung": "Wer schon jahrelang ein Instrument gespielt hat, hat Erfahrung mit Musik. Dass sie jetzt auf Farbeimern oder Rohren spielen, ändert daran nichts. „For years“ darf im Beleg fehlen.",
+   "fertigkeit": "lesen-beleg"
+  },
+  "e1-3b": {
+   "richtig": "c",
+   "beleg": [
+    "they wanted to be sure that he was serious, because he had given up karate after only three weeks",
+    "they wanted to be sure that he was serious",
+    "he had given up karate after only three weeks"
+   ],
+   "warum": {
+    "a": "Das Geld war da: {{Z:t1|his parents had the money}}.",
+    "b": "In der Musikschule war sofort Platz: {{Z:t1|There was a free place at the music school}}."
+   },
+   "erklaerung": "„Serious“ heißt hier: Er meint es ernst. Mit Karate hatte er nach drei Wochen wieder aufgehört. Die Eltern hatten also Angst, dass es mit der Geige genauso geht. Alles steht in einem Satz, und jede Hälfte davon reicht als Beleg.",
+   "fertigkeit": "lesen-beleg"
+  },
+  "e1-3c": {
+   "richtig": {
+    "1": true
+   },
+   "beleg": [
+    "the music sounded best down there",
+    "the music sounded best"
+   ],
+   "warum": {
+    "1": "Morag Lennox hat andere Räume ausprobiert, aber unten im Becken klang es am besten."
+   },
+   "erklaerung": "Viele Besucher denken, es gehe um schöne Fotos. Nach „In fact“ kommt der echte Grund: der Klang. Nur die Räume aufzuzählen, die sie vorher ausprobiert hat, reicht als Beleg nicht.",
+   "fertigkeit": "lesen-beleg"
+  },
+  "e1-3d": {
+   "muster": "the strings",
+   "erklaerung": "Im Text steht: {{Z:t1|Only one thing is never second-hand: the strings.}} Was nie gebraucht ist, wird immer neu gekauft. Das Wort „strings“ reicht, auch „string“ oder ein kleiner Schreibfehler ist in Ordnung. Andere Teile zählen nicht.",
+   "fertigkeit": "lesen-genau"
+  },
+  "e1-3e": {
+   "richtig": {
+    "1": true
+   },
+   "beleg": [
+    "since last autumn, the city has paid him for two evenings a week",
+    "since last autumn, the city has paid him",
+    "the city has paid him for two evenings a week",
+    "the city has paid him"
+   ],
+   "warum": {
+    "1": "Früher gab es nur Tee und Kekse. Seit letztem Herbst bezahlt ihn die Stadt."
+   },
+   "erklaerung": "Achte auf die Zeit: {{Z:t1|they paid me in tea and biscuits}} war früher. Danach steht, dass sich das geändert hat. Der Satz mit dem Tee zählt deshalb nicht als Beleg, „That has changed“ allein auch nicht.",
+   "fertigkeit": "lesen-genau"
+  },
+  "e1-3f": {
+   "richtig": "a",
+   "beleg": [
+    "all visitors have to carry chairs and instruments back to the changing rooms when the music is over",
+    "all visitors have to carry chairs and instruments back to the changing rooms",
+    "have to carry chairs and instruments back",
+    "carry chairs and instruments back to the changing rooms"
+   ],
+   "warum": {
+    "b": "Das war nur am Anfang so. Seit jemand eine Badewanne dagelassen hat, ist damit Schluss.",
+    "c": "Reservieren muss niemand: {{Z:t1|nobody has to book}}. Auf der Website gibt es nur Baupläne."
+   },
+   "erklaerung": "„At first“ zeigt, was früher galt, „these days“ zeigt, was heute gilt. Heute räumen alle Besucher nach dem Konzert mit auf.",
+   "fertigkeit": "lesen-beleg"
+  },
+  "e1-3g": {
+   "richtig": "b",
+   "beleg": [
+    "the company wanted to make everything out of new plastic",
+    "wanted to make everything out of new plastic",
+    "make everything out of new plastic"
+   ],
+   "warum": {
+    "a": "Das Gegenteil steht da: {{Z:t1|We liked the idea that anyone could have one}}.",
+    "c": "Am Geld lag es nicht: {{Z:t1|The money would have paid the heating bill for years.}}"
+   },
+   "erklaerung": "Amina nennt nach „But“ den Grund: Die Firma wollte neues Plastik benutzen. Die Instrumente des Orchesters sind aber fast ganz aus Sachen, die andere weggeworfen haben.",
+   "fertigkeit": "lesen-beleg"
+  },
+  "e1-3h": {
+   "richtig": {
+    "1": false
+   },
+   "beleg": [
+    "With this one, I’m nervous every time I start a song",
+    "I’m nervous every time I start a song",
+    "I’m nervous every time"
+   ],
+   "warum": {
+    "1": "Es ist andersherum. Beim Cello des Orchesters ist er jedes Mal nervös."
+   },
+   "erklaerung": "„Relaxed“ ist das Gegenteil von „nervous“. „This one“ ist das Cello, an dem er gerade die Schraube dreht, also das vom Orchester. {{Z:t1|That one always sounds the same}} zählt nicht, denn da geht es um den Klang und um das andere Cello.",
+   "fertigkeit": "lesen-schluss"
+  },
+  "e1-3i": {
+   "richtig": {
+    "1": "e",
+    "2": "c",
+    "3": "d",
+    "4": "a"
+   },
+   "erklaerung": "In Callums Cello steckt ein Holzlöffel, und der kommt aus der Küche. Morag Lennox baut zwar Instrumente, kann aber selbst keinen Ton spielen. Peter Shaw ging nur mit, weil seine Frau nicht allein gehen wollte („keep someone company“ heißt jemandem Gesellschaft leisten). Aminas Rohre gehörten zu einem alten Krankenhaus. Aussage B passt zu einem Reporter, und der steht nicht in der Liste.",
+   "fertigkeit": "lesen-schluss"
+  },
+  "e1-4a": {
+   "richtig": {
+    "1": [
+     "moved"
+    ],
+    "2": [
+     "room"
+    ],
+    "3": [
+     "rent"
+    ],
+    "4": [
+     "include"
+    ],
+    "5": [
+     "sign"
+    ]
+   },
+   "stufen": [
+    [
+     5,
+     5
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "„Move out“ heißt ausziehen, „rent“ ist die Miete, „include“ heißt enthalten, und einen Vertrag unterschreibt man: „sign a contract“. „Lend“ (verleihen) und „neighbour“ bleiben übrig. Jedes richtige Wort gibt 1 Punkt.",
+   "fertigkeit": "wort-thema"
+  },
+  "e1-4b": {
+   "richtig": "c",
+   "warum": {
+    "a": "„Get up“ heißt aufstehen.",
+    "b": "„Get over“ heißt über etwas hinwegkommen, zum Beispiel über eine Krankheit."
+   },
+   "erklaerung": "„Get on well with somebody“ heißt: sich gut mit jemandem verstehen.",
+   "fertigkeit": "wort-phrasal"
+  },
+  "e1-4c": {
+   "richtig": "b",
+   "warum": {
+    "a": "„Household“ sind alle Menschen, die zusammen in einer Wohnung leben.",
+    "c": "„Homework“ sind Hausaufgaben für die Schule."
+   },
+   "erklaerung": "„Housework“ ist die Arbeit im Haushalt, also Putzen, Müll und Wäsche.",
+   "fertigkeit": "wort-thema"
+  },
+  "e1-4d": {
+   "richtig": "a",
+   "warum": {
+    "b": "„Make up“ heißt sich etwas ausdenken oder sich wieder vertragen.",
+    "c": "„Look up“ heißt etwas nachschlagen."
+   },
+   "erklaerung": "„Tidy up“ heißt aufräumen. Priya macht das nach jedem Kochen, deshalb sieht die Küche danach wieder ordentlich aus.",
+   "fertigkeit": "wort-phrasal"
+  },
+  "e1-4e": {
+   "richtig": "b",
+   "warum": {
+    "a": "„Annoyed“ ist die Person, die sich ärgert. Hier geht es aber um die Sache, die nervt: den kaputten Aufzug.",
+    "c": "„Annoy“ ist das Verb. Nach „It’s really“ steht hier ein Adjektiv."
+   },
+   "erklaerung": "Dinge, die nerven, sind „annoying“. Wer genervt ist, ist „annoyed“.",
+   "fertigkeit": "wort-thema"
+  },
+  "e1-4f": {
+   "richtig": {
+    "1": [
+     "agreed"
+    ],
+    "2": [
+     "privacy"
+    ],
+    "3": [
+     "miss"
+    ]
+   },
+   "stufen": [
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "„Agree on something“ heißt sich auf etwas einigen, hier in der Vergangenheit. „Privacy“ heißt Privatsphäre. „Miss somebody“ heißt jemanden vermissen. Jedes richtige Wort gibt 1 Punkt. Ein falscher Buchstabe ist in Ordnung, wenn man das Wort sicher erkennt. „Agree“ ohne -d zählt nicht, weil der Satz in der Vergangenheit steht.",
+   "fertigkeit": "wort-abruf"
+  },
+  "e1-5-1": {
+   "kriterien": [
+    {
+     "id": "e1-51-1",
+     "titel": "Grund für das gemeinsame Zimmer",
+     "frage": "Steht da, warum die Oma nicht mehr zu Hause wohnen kann und welches Zimmer sie jetzt hat? Nur „a fall“ ist noch kein Grund.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Grund und Zimmer"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Gran can’t climb the stairs at home, so she sleeps in Sam’s room now."
+     ],
+     "absatz": true,
+     "aspekt": true,
+     "fertigkeit": "aspekte"
+    },
+    {
+     "id": "e1-51-2",
+     "titel": "Aufteilung des Zimmers",
+     "frage": "Steht da, was das Zimmer teilt und was in jeder Hälfte ist?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Klebeband und je eine Sache aus beiden Hälften"
+      ],
+      [
+       1,
+       "nur das Band oder nur die Hälften, oder eine Hälfte fehlt"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "A yellow line divides the room. The desk is on Erin’s side, the door is on Sam’s."
+     ],
+     "absatz": true,
+     "aspekt": true,
+     "fertigkeit": "aspekte"
+    },
+    {
+     "id": "e1-51-3",
+     "titel": "Zwei Regeln im Zimmer",
+     "frage": "Nennst du zwei genaue Regeln aus der Geschichte, die in diesem Zimmer gelten?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei oder mehr, in ganzen Sätzen"
+      ],
+      [
+       1,
+       "eine, oder nur Stichworte wie „No friends“"
+      ],
+      [
+       0,
+       "keine, oder nur „There are many rules“"
+      ]
+     ],
+     "beispiele": [
+      "Shoes aren’t allowed on the carpet, and Sam can’t phone anyone after ten."
+     ],
+     "absatz": true,
+     "aspekt": true,
+     "fertigkeit": "aspekte"
+    },
+    {
+     "id": "e1-51-4",
+     "titel": "Erins Plan und ihr Problem",
+     "frage": "Steht in 5.1, was Erin vorhat und was ihr dafür fehlt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "ausziehen und zu wenig Geld"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "keins davon, zum Beispiel nur ihre Arbeit"
+      ]
+     ],
+     "beispiele": [
+      "She would like to live on her own, but rooms are too expensive for her."
+     ],
+     "absatz": true,
+     "aspekt": true,
+     "fertigkeit": "aspekte"
+    }
+   ],
+   "erklaerung": "In dieser Aufgabe beschreibst du nur, was die Aufgabe verlangt. Fehlt einer der vier Punkte ganz, gibt es nicht die volle Punktzahl. Deine Meinung und das Gespräch in der Nacht gehören hier nicht hin.",
+   "fertigkeit": "aspekte"
+  },
+  "e1-5-2": {
+   "kriterien": [
+    {
+     "id": "e1-52-1",
+     "titel": "Anfang: Einzelheiten",
+     "frage": "Hast du vom Anfang zwei Einzelheiten ausgewählt, als Zitat oder mit eigenen Worten? Klebeband-Szene und erste Woche zählen beide.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eine, oder mehr als drei Handlungen ohne Erklärung nacherzählt"
+      ],
+      [
+       0,
+       "keine, oder nur allgemein"
+      ]
+     ],
+     "beispiele": [
+      "{{Z:t2|You knock.}}",
+      "{{Z:t2|the two of them mostly spoke in lists}}"
+     ],
+     "absatz": true,
+     "fertigkeit": "textdetails"
+    },
+    {
+     "id": "e1-52-2",
+     "titel": "Anfang: Bedeutung",
+     "frage": "Erklärst du zu zwei Einzelheiten, was sie über Erin und Sam zusammen zeigen, zum Beispiel Vertrauen oder Abstand?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zu beiden"
+      ],
+      [
+       1,
+       "zu einer, oder nur ein Gefühl genannt wie „She is angry with him“"
+      ],
+      [
+       0,
+       "nur nacherzählt, oder nur „good“, „better“, „nice“, „friends“"
+      ]
+     ],
+     "beispiele": [
+      "This shows that Erin treats him like a visitor."
+     ],
+     "absatz": true,
+     "fertigkeit": "deuten"
+    },
+    {
+     "id": "e1-52-3",
+     "titel": "Donnerstagnacht: Einzelheiten",
+     "frage": "Hast du aus dem Gespräch in der Nacht zwei Einzelheiten ausgewählt, als Zitat oder mit eigenen Worten?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei, ohne langes Nacherzählen"
+      ],
+      [
+       1,
+       "eine, oder drei Sätze und mehr am Stück erzählen nur nach"
+      ],
+      [
+       0,
+       "keine, oder nur allgemein"
+      ]
+     ],
+     "beispiele": [
+      "{{Z:t2|He sat down next to her}}",
+      "{{Z:t2|But she drew the chair.}}"
+     ],
+     "absatz": true,
+     "fertigkeit": "textdetails"
+    },
+    {
+     "id": "e1-52-4",
+     "titel": "Donnerstagnacht: Bedeutung",
+     "frage": "Erklärst du zu zwei Einzelheiten, was sie über Erin und Sam zusammen zeigen, zum Beispiel Vertrauen oder Abstand?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zu beiden"
+      ],
+      [
+       1,
+       "zu einer, oder nur ein Gefühl genannt wie „She is angry with him“"
+      ],
+      [
+       0,
+       "nur nacherzählt, oder nur „good“, „better“, „nice“, „friends“"
+      ]
+     ],
+     "beispiele": [
+      "He wants to stay part of her life when she has moved."
+     ],
+     "absatz": true,
+     "fertigkeit": "deuten"
+    },
+    {
+     "id": "e1-52-5",
+     "titel": "Ende: Einzelheiten",
+     "frage": "Hast du vom Ende zwei Einzelheiten ausgewählt? Das lose Band und dass Sam es so lässt sind zusammen eine. Schlafengehen allein zählt nicht.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei, ohne langes Nacherzählen"
+      ],
+      [
+       1,
+       "eine, oder drei Sätze und mehr am Stück erzählen nur nach"
+      ],
+      [
+       0,
+       "keine, oder nur allgemein"
+      ]
+     ],
+     "beispiele": [
+      "{{Z:t2|One end of it had come off the carpet.}}"
+     ],
+     "absatz": true,
+     "fertigkeit": "textdetails"
+    },
+    {
+     "id": "e1-52-6",
+     "titel": "Ende: Bedeutung",
+     "frage": "Erklärst du zu zwei Einzelheiten, was sie über Erin und Sam zusammen zeigen, zum Beispiel Vertrauen oder Abstand?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zu beiden"
+      ],
+      [
+       1,
+       "zu einer, oder nur ein Gefühl genannt wie „She is angry with him“"
+      ],
+      [
+       0,
+       "nur nacherzählt, oder nur „good“, „better“, „nice“, „friends“"
+      ]
+     ],
+     "beispiele": [
+      "They have forgotten the rules because they enjoyed talking."
+     ],
+     "absatz": true,
+     "fertigkeit": "deuten"
+    }
+   ],
+   "erklaerung": "Bei „Explain“ reicht Nacherzählen nicht. Zu jeder Einzelheit gehört ein Satz, der sagt, was sie zeigt. Die Linie auf dem Teppich hilft dir dabei: Am Anfang ist sie eine Grenze, am Ende achtet keiner mehr darauf.",
+   "fertigkeit": "deuten"
+  },
+  "e1-5-3a": {
+   "kriterien": [
+    {
+     "id": "e1-53a-1",
+     "titel": "Meinung am Anfang",
+     "frage": "Sagst du im ersten Absatz klar, ob du zustimmst, zum Teil zustimmst oder nicht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "klar im ersten Absatz"
+      ],
+      [
+       1,
+       "erst später oder unklar"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "In my view, this is only half true."
+     ],
+     "absatz": true,
+     "fertigkeit": "meinung"
+    },
+    {
+     "id": "e1-53a-2",
+     "titel": "Erster Grund",
+     "frage": "Je 1 Punkt: dein erster Grund. Warum das Wohnen mit flatmates dadurch leichter oder schwerer wird. Ein Beispiel, in dem jemand etwas tut oder erlebt.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle drei"
+      ],
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eins"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Kein Beispiel: You must clean the kitchen.",
+      "Beispiel: My sister never cleaned up, so we made a list."
+     ],
+     "absatz": true,
+     "fertigkeit": "gruende"
+    },
+    {
+     "id": "e1-53a-3",
+     "titel": "Zweiter Grund",
+     "frage": "Je 1 Punkt wie beim ersten: ein neuer Grund, Erklärung, Beispiel. Eine Regel allein ist kein Beispiel, auch nicht aus der Geschichte.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle drei"
+      ],
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eins"
+      ],
+      [
+       0,
+       "fehlt oder ist derselbe Grund"
+      ]
+     ],
+     "beispiele": [
+      "Erklärung: You can’t choose your sister, but you can choose people who live like you."
+     ],
+     "absatz": true,
+     "fertigkeit": "gruende"
+    },
+    {
+     "id": "e1-53a-4",
+     "titel": "Fazit",
+     "frage": "Fasst dein Schluss deine Meinung und deine Gründe zusammen? Andere Worte oder eine Andeutung reichen.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Meinung und beide Gründe"
+      ],
+      [
+       1,
+       "Meinung, aber höchstens ein Grund"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "All in all, you learn to share, but strangers have other habits. So I only agree in part."
+     ],
+     "absatz": true,
+     "fertigkeit": "fazit"
+    }
+   ],
+   "erklaerung": "Zustimmen, Widersprechen und beides zusammen ist erlaubt. Es zählt nur, ob deine Gründe erklärt sind und zu deiner Meinung passen. Du darfst Ideen aus der Geschichte nehmen, musst es aber nicht.",
+   "fertigkeit": "gruende"
+  },
+  "e1-5-3b": {
+   "kriterien": [
+    {
+     "id": "e1-53b-1",
+     "titel": "Die Nacht davor",
+     "frage": "Schreibst du etwas Genaues über die Nacht davor und was Sam darüber denkt oder fühlt? „Good“ oder „nice“ allein ist kein Gefühl.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt, oder nur „Last night was nice“"
+      ]
+     ],
+     "beispiele": [
+      "I was shocked when I saw the empty jar."
+     ],
+     "absatz": true,
+     "fertigkeit": "perspektive"
+    },
+    {
+     "id": "e1-53b-2",
+     "titel": "Gefühle früher und heute",
+     "frage": "Je 1 Punkt: Sams Gefühl am Anfang. Sein Gefühl jetzt. Was passiert ist oder was er jetzt weiß, sodass sich das geändert hat.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle drei"
+      ],
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eins"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Kein Warum: You are nicer than I thought.",
+      "Warum: You told me about your problem."
+     ],
+     "absatz": true,
+     "fertigkeit": "perspektive"
+    },
+    {
+     "id": "e1-53b-3",
+     "titel": "Vorschlag",
+     "frage": "Je 1 Punkt: ein genauer Vorschlag. Wie er abläuft: Wer macht was? (Ein Preis reicht nicht.) Warum er beiden hilft, nicht nur Sam. Nur dein erster Vorschlag zählt.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle drei"
+      ],
+      [
+       2,
+       "zwei"
+      ],
+      [
+       1,
+       "eins"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Wie: I’ll put up a shelf, and you can choose your half.",
+      "Warum: Then you find your things, and I have more space."
+     ],
+     "absatz": true,
+     "fertigkeit": "vorschlag"
+    },
+    {
+     "id": "e1-53b-4",
+     "titel": "Erins Plan am Schluss",
+     "frage": "Geht es am Schluss um Erins Plan, mit etwas Genauem wie Kaution, Stuhl oder Besuch? Was bei der Nacht davor zählte, zählt nicht noch einmal.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Plan und etwas Genaues"
+      ],
+      [
+       1,
+       "nur der Plan, wie „I hope you get your room“"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "One day the jar will be full again, and I’ll help you carry the boxes."
+     ],
+     "absatz": true,
+     "fertigkeit": "perspektive"
+    }
+   ],
+   "erklaerung": "Du schreibst als Sam an seine Schwester, also mit „I“ und „you“. Alles muss zur Geschichte passen. Geh die vier Punkte der Aufgabe der Reihe nach durch.",
+   "fertigkeit": "perspektive"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "e1-ges-text",
+   "titel": "Übungsraster: Textgestaltung",
+   "bereich": "schreibenSprache",
+   "kriterien": [
+    {
+     "id": "e1-s-1",
+     "titel": "Verständlich für andere",
+     "frage": "Was stimmt? 1. In 5.1 steht, dass Erin und Sam Geschwister sind. 2. Bei „he“, „she“, „they“ und „it“ ist immer klar, wer oder was gemeint ist. Eine unklare Stelle ist erlaubt.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "eins davon"
+      ],
+      [
+       0,
+       "nichts davon"
+      ]
+     ],
+     "beispiele": [
+      "Unklar: He goes to her because she is in his room."
+     ],
+     "fertigkeit": "verstaendlich"
+    },
+    {
+     "id": "e1-s-2",
+     "titel": "Flüssig verbunden",
+     "frage": "Verbindest du deine Sätze mit Wörtern wie „so“, „also“, „however“, „for example“ oder „the first reason“? Zeitangaben am Satzanfang zählen mit, „and“, „but“ und „because“ nicht.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "in jeder Aufgabe zwei verschiedene"
+      ],
+      [
+       1,
+       "in einer oder zwei Aufgaben"
+      ],
+      [
+       0,
+       "in keiner Aufgabe"
+      ]
+     ],
+     "beispiele": [],
+     "fertigkeit": "verbinden"
+    },
+    {
+     "id": "e1-s-3",
+     "titel": "Absätze und Reihenfolge",
+     "frage": "Hat jeder Gedanke seinen Absatz, und steht jeder Absatz an der richtigen Stelle?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "in allen Texten"
+      ],
+      [
+       1,
+       "eine Stelle passt nicht"
+      ],
+      [
+       0,
+       "mehrere Stellen passen nicht, oder keine Absätze"
+      ]
+     ],
+     "beispiele": [
+      "Falsche Stelle: ein Gegengedanke direkt vor dem Schluss. Er zählt nur hier, nicht beim Fazit."
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "e1-s-4",
+     "titel": "Ohne Wiederholungen",
+     "frage": "Ist jeder Satz neu und beim Thema? Kleine Zusätze, Persönliches in 5.3b, Nacherzählen in 5.2 und der Schluss sind hier erlaubt.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "ja, alle"
+      ],
+      [
+       1,
+       "ein oder zwei Sätze nicht"
+      ],
+      [
+       0,
+       "mehr Sätze nicht"
+      ]
+     ],
+     "beispiele": [
+      "Doppelt: She is tired. She needs more sleep."
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "e1-s-5",
+     "titel": "Textform in 5.1 und 5.2",
+     "frage": "Was stimmt? 1. 5.1 steht in der Gegenwart. 2. 5.2 steht in der Gegenwart. 3. Beide sind ohne eigene Meinung („I think this shows“ ist erlaubt). Früheres darf Vergangenheit sein, ein Ausrutscher zählt nicht.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alle drei"
+      ],
+      [
+       1,
+       "zwei"
+      ],
+      [
+       0,
+       "höchstens eins"
+      ]
+     ],
+     "beispiele": [
+      "Eigene Meinung: I would never share my room."
+     ],
+     "fertigkeit": "textformat"
+    },
+    {
+     "id": "e1-s-6",
+     "titel": "Textform in 5.3",
+     "frage": "Stimmt die Form? 5.3a: Einleitung (ein Satz reicht), Hauptteil, Schluss. 5.3b: Anrede, „I“ für Sam und „you“ für Erin, Gruß oder Name.",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alle drei"
+      ],
+      [
+       1,
+       "zwei"
+      ],
+      [
+       0,
+       "höchstens eins"
+      ]
+     ],
+     "beispiele": [],
+     "fertigkeit": "textformat"
+    }
+   ]
+  },
+  {
+   "id": "e1-ges-ausdruck",
+   "titel": "Übungsraster: Ausdruck",
+   "bereich": "schreibenSprache",
+   "kriterien": [
+    {
+     "id": "e1-s-7",
+     "titel": "Eigene Worte",
+     "frage": "Wie viele Sätze in 5.1 und 5.2 sind abgeschrieben, also mit sechs Wörtern hintereinander wie im Text? Zitate und Listen von Dingen oder Regeln zählen nicht.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "höchstens einer"
+      ],
+      [
+       2,
+       "zwei oder drei"
+      ],
+      [
+       1,
+       "mehr"
+      ],
+      [
+       0,
+       "jeder dritte oder mehr"
+      ]
+     ],
+     "beispiele": [],
+     "fertigkeit": "eigenworte"
+    },
+    {
+     "id": "e1-s-8",
+     "titel": "Wendungen zum Erklären und Meinen",
+     "frage": "Wie viele verschiedene Wendungen zum Erklären, Meinen oder Vorschlagen benutzt du? „This/that/it shows“ ist eine. „I think/hope/find/agree“, „we can“ und „I have an idea“ sind zusammen eine.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "vier oder mehr"
+      ],
+      [
+       2,
+       "drei"
+      ],
+      [
+       1,
+       "eine oder zwei"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [
+      "This suggests that …, In my view, …, What if we …?"
+     ],
+     "fertigkeit": "redemittel"
+    },
+    {
+     "id": "e1-s-9",
+     "titel": "Genaue und verschiedene Wörter",
+     "frage": "Wie viele genaue Wörter für Gefühle und Verhalten benutzt du, auch aus der Geschichte? Einfache wie „good“, „nice“, „happy“, „sad“, „angry“, „tired“ und „quiet“ zählen nicht.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "sechs oder mehr"
+      ],
+      [
+       2,
+       "vier oder fünf"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eins"
+      ]
+     ],
+     "beispiele": [
+      "disappointed, jealous, polite, ignore, support"
+     ],
+     "fertigkeit": "wortwahl"
+    },
+    {
+     "id": "e1-s-10",
+     "titel": "Wörter zum Thema Wohnen und Zusammenleben",
+     "frage": "Wie viele Wörter zum Zusammenleben benutzt du, die nicht in der Geschichte oder in Aufgabe 5 stehen? Räume, Möbel und Gefühle zählen nicht.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "sechs oder mehr"
+      ],
+      [
+       2,
+       "drei bis fünf"
+      ],
+      [
+       1,
+       "eins oder zwei"
+      ],
+      [
+       0,
+       "keins"
+      ]
+     ],
+     "beispiele": [
+      "rent, tidy up, argue, privacy, compromise"
+     ],
+     "fertigkeit": "themenwoerter"
+    },
+    {
+     "id": "e1-s-11",
+     "titel": "Satzbau",
+     "frage": "Welche Nebensätze benutzt du richtig? Einfach: „because“, „when“, „if“, „that“, „where“. Schwerer: „although“, „while“, „so that“ und „who“ oder „which“ nach einem Nomen.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "fünf Arten oder mehr, davon zwei schwerere"
+      ],
+      [
+       2,
+       "mehrere Arten, davon eine schwerere"
+      ],
+      [
+       1,
+       "nur einfache"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [],
+     "fertigkeit": "satzbau"
+    }
+   ]
+  },
+  {
+   "id": "e1-ges-richtig",
+   "titel": "Übungsraster: Sprachliche Richtigkeit",
+   "bereich": "schreibenSprache",
+   "kriterien": [
+    {
+     "id": "e1-s-12",
+     "titel": "Zeiten und Verben",
+     "frage": "Stimmen die Verben, auch mit „since“ und „for“? Gegenwart oder Vergangenheit in 5.1 und 5.2 zählt nur bei der Textform.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alles stimmt bis auf ein, zwei Ausrutscher"
+      ],
+      [
+       2,
+       "einzelne Fehler, keine Art dreimal"
+      ],
+      [
+       1,
+       "eine Art oder mehrere dreimal und öfter"
+      ],
+      [
+       0,
+       "fast jeder Satz hat so einen Fehler"
+      ]
+     ],
+     "beispiele": [
+      "Fehlerarten: he want, she has took"
+     ],
+     "fertigkeit": "zeiten"
+    },
+    {
+     "id": "e1-s-13",
+     "titel": "Übrige Grammatik",
+     "frage": "Stimmt die übrige Grammatik: Satzstellung, Mehrzahl, „a“, „an“ und „the“, Wörter auf -ly?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alles stimmt bis auf ein, zwei Ausrutscher"
+      ],
+      [
+       2,
+       "einzelne Fehler, keine Art dreimal"
+      ],
+      [
+       1,
+       "eine Art oder mehrere dreimal und öfter"
+      ],
+      [
+       0,
+       "fast jeder Satz hat so einen Fehler"
+      ]
+     ],
+     "beispiele": [
+      "Fehlerarten: a old bed, today have we time"
+     ],
+     "fertigkeit": "grammatik"
+    },
+    {
+     "id": "e1-s-14",
+     "titel": "Das richtige Wort",
+     "frage": "Bedeuten deine Nomen, Verben und Adjektive, was du sagen willst? Wörter wie „in“ oder „from“ zählen erst danach.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alle, und sie klingen englisch"
+      ],
+      [
+       2,
+       "ein oder zwei sind ungenau oder wörtlich übersetzt"
+      ],
+      [
+       1,
+       "mehrere sind falsch, aber man versteht alles"
+      ],
+      [
+       0,
+       "manche Sätze versteht nur, wer Deutsch kann"
+      ]
+     ],
+     "beispiele": [
+      "Falsch: I make my homework. My chef is nice."
+     ],
+     "fertigkeit": "wortgebrauch"
+    },
+    {
+     "id": "e1-s-15",
+     "titel": "Feste Verbindungen",
+     "frage": "Stimmen die kleinen Wörter „in“, „at“, „on“, „to“, „of“, „from“ und „with“?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alles stimmt bis auf ein, zwei Ausrutscher"
+      ],
+      [
+       2,
+       "mehr Fehler, aber einfache Angaben wie „in the room“ oder „on Monday“ höchstens zweimal falsch"
+      ],
+      [
+       1,
+       "einfache Angaben dreimal oder öfter falsch"
+      ],
+      [
+       0,
+       "fast nichts stimmt"
+      ]
+     ],
+     "beispiele": [
+      "Falsch: the bike from Tom, angry on her"
+     ],
+     "fertigkeit": "praepositionen"
+    },
+    {
+     "id": "e1-s-16",
+     "titel": "Rechtschreibung",
+     "frage": "Stimmen Buchstaben, große Anfangsbuchstaben und Apostrophe? Dasselbe Wort zählt einmal.",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "alles stimmt bis auf ein, zwei Ausrutscher"
+      ],
+      [
+       2,
+       "einzelne Fehler, jedes Wort ist sofort klar"
+      ],
+      [
+       1,
+       "Fehler in jeder Aufgabe, auch bei leichten Wörtern"
+      ],
+      [
+       0,
+       "manche Wörter erkennt man nicht"
+      ]
+     ],
+     "beispiele": [
+      "Falsch: i dont know, freind"
+     ],
+     "fertigkeit": "rechtschreibung"
+    }
+   ]
+  }
+ ],
+ "muster": {
+  "A": {
+   "text": "**5.1**\nThe story “The Yellow Line” by Hazel Whitcombe is about a brother and a sister who have to share a room. After a fall, their grandmother can’t live in her own house any more, so she gets Sam’s room. Erin divides hers with tape: she keeps the window and the desk, while Sam only has the door and a noisy radiator. He has to knock and isn’t allowed to invite friends. Erin dreams of moving out, but she can’t afford the deposit.\n\n**5.2**\nIn the first week, they behave like strangers. Erin puts a crumb back on his side {{Z:t2|without a word}}, which shows that she wants to protect her space. Sam secretly puts his foot over the line because he finds her rules unfair.\nOn Thursday night, this changes. Erin tells him about her money problems, so she starts to trust him. Sam has {{Z:t2|a lot of funny things ready}}, but he doesn’t make a joke. It becomes clear that he takes her seriously.\nAt the end, Sam realises that he has been on her side {{Z:t2|the whole time}}. Neither of them has noticed, so the border isn’t important any more. He also leaves the loose tape as it is. This means that he doesn’t want anything between them again.\n\n**5.3a**\nI don’t really agree with this statement.\nFirst of all, your family forgives you more quickly than other people do. You can argue with your sister and laugh with her ten minutes later. If I don’t tidy up, for example, mine shouts at me, but a flatmate might be angry for weeks.\nSecondly, flatmates don’t only share a room. They also share the rent, so everybody has a problem when somebody can’t pay. My cousin once had to pay for two people because his flatmate had lost her job.\nTo sum up, sharing a room is good practice, but flatmates don’t forgive you so easily, and there is the rent to pay. So living with them isn’t always easy."
+  },
+  "B": {
+   "text": "**5.1**\nThe story “The Yellow Line” by Hazel Whitcombe is about a brother and a sister who have to share a room. After a fall, their grandmother can’t live in her own house any more, so she gets Sam’s room. Erin divides hers with tape: she keeps the window and the desk, while Sam only has the door and a noisy radiator. He has to knock and isn’t allowed to invite friends. Erin dreams of moving out, but she can’t afford the deposit.\n\n**5.2**\nIn the first week, they behave like strangers. Erin puts a crumb back on his side {{Z:t2|without a word}}, which shows that she wants to protect her space. Sam secretly puts his foot over the line because he finds her rules unfair.\nOn Thursday night, this changes. Erin tells him about her money problems, so she starts to trust him. Sam has {{Z:t2|a lot of funny things ready}}, but he doesn’t make a joke. It becomes clear that he takes her seriously.\nAt the end, Sam realises that he has been on her side {{Z:t2|the whole time}}. Neither of them has noticed, so the border isn’t important any more. He also leaves the loose tape as it is. This means that he doesn’t want anything between them again.\n\n**5.3b**\nHi Erin,\nI hope your shift isn’t too hard after such a short night. I keep thinking about your drawing of the new room.\nAt first, I was really angry because nobody had asked me. Now I actually like sharing with you, because I finally understand how hard you work for your own place.\nI’ve got an idea. Why don’t we make a plan every Sunday? You tell me when you have to get up early, and on those evenings I’ll use headphones and turn off the light at ten. Then you can sleep, and I’ll know when a friend can come round.\nDon’t give up saving! You’ll get that room, and I’ll bring my own chair.\nSam"
+  }
+ },
+ "mittel": {
+  "A": {
+   "text": "**5.1**\nThe story is about Sam and Erin. They share a room because Gran had a fall and now she lives in Sam’s room. There is a yellow tape on the carpet. Erin has the window and the desk and Sam has the door. Sam must knock and he can’t bring friends. Erin wants to have her own flat.\n\n**5.2**\nIn the first week they don’t like each other. Erin puts a crumb back on Sam’s side and Sam puts his foot over the line. This shows that they are angry.\nOn Thursday Erin counts her money. She is sad because she can’t pay the deposit. Sam asks her where she would put the bed. He is nice to her.\nAt the end the tape is loose. This shows that the line is not so important any more.\n\n**5.3a**\nI agree with the statement. When you share a room with your brother, you learn to talk about problems, because you can’t go away. My brother and I always talk when he takes my things.\nAnother reason is that you learn to be quiet.\nSo I think it is easy to live with flatmates.",
+   "kriterien": {
+    "e1-51-4": {
+     "punkte": 1,
+     "grund": "Der Plan steht da, eine eigene Wohnung. Dass Erin das Geld dafür fehlt, sagt der Text in 5.1 nicht. Das steht erst in 5.2 und zählt hier nicht."
+    },
+    "e1-52-1": {
+     "punkte": 2,
+     "grund": "Der Krümel und der Fuß über der Linie sind zwei genaue Einzelheiten. Was sie bedeuten, zählt erst beim nächsten Kriterium."
+    },
+    "e1-53a-3": {
+     "punkte": 1,
+     "grund": "Der zweite Grund ist nur genannt: „you learn to be quiet“. Erklärung und Beispiel fehlen."
+    }
+   }
+  },
+  "B": {
+   "text": "**5.1**\nThe story is about Sam and Erin. They share a room because Gran had a fall and now she lives in Sam’s room. There is a yellow tape on the carpet. Erin has the window and the desk and Sam has the door. Sam must knock and he can’t bring friends. Erin wants to have her own flat.\n\n**5.2**\nIn the first week they don’t like each other. Erin puts a crumb back on Sam’s side and Sam puts his foot over the line. This shows that they are angry.\nOn Thursday Erin counts her money. She is sad because she can’t pay the deposit. Sam asks her where she would put the bed. He is nice to her.\nAt the end the tape is loose. This shows that the line is not so important any more.\n\n**5.3b**\nHi Erin,\nit was good to talk to you last night about your money. At first I was angry because I lost my room. Now it is OK for me because I know you better.\nMaybe we can make a plan for the room.\nI hope that you find a flat soon.\nBye, Sam",
+   "kriterien": {
+    "e1-51-4": {
+     "punkte": 1,
+     "grund": "Der Plan steht da, eine eigene Wohnung. Dass Erin das Geld dafür fehlt, sagt der Text in 5.1 nicht. Das steht erst in 5.2 und zählt hier nicht."
+    },
+    "e1-52-1": {
+     "punkte": 2,
+     "grund": "Der Krümel und der Fuß über der Linie sind zwei genaue Einzelheiten. Was sie bedeuten, zählt erst beim nächsten Kriterium."
+    },
+    "e1-53b-3": {
+     "punkte": 1,
+     "grund": "Der Vorschlag ist nur genannt: „make a plan for the room“. Wie das geht und warum es hilft, fehlt."
+    }
+   }
+  }
+ },
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Hören: kurze Antworten",
+   "minuten": 5,
+   "fuer": null,
+   "aufgaben": [
+    "e1-1b",
+    "e1-1e",
+    "e1-1g",
+    "e1-2a",
+    "e1-2c",
+    "e1-2d",
+    "e1-2e",
+    "e1-2h",
+    "e1-2j"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2",
+   "titel": "Lesen mit Beleg und Wortschatz",
+   "minuten": 8,
+   "fuer": null,
+   "aufgaben": [
+    "e1-3a",
+    "e1-3b",
+    "e1-3c",
+    "e1-3d",
+    "e1-3e",
+    "e1-3f",
+    "e1-3g",
+    "e1-3h",
+    "e1-4f"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3",
+   "titel": "Schreiben: Aufgabe 5.1",
+   "minuten": 5,
+   "fuer": null,
+   "aufgaben": [
+    "e1-5-1"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4",
+   "titel": "Schreiben: Aufgabe 5.2",
+   "minuten": 9,
+   "fuer": null,
+   "aufgaben": [
+    "e1-5-2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5a",
+   "titel": "Schreiben: Aufgabe 5.3a",
+   "minuten": 6,
+   "fuer": "A",
+   "aufgaben": [
+    "e1-5-3a"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5b",
+   "titel": "Schreiben: Aufgabe 5.3b",
+   "minuten": 6,
+   "fuer": "B",
+   "aufgaben": [
+    "e1-5-3b"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6",
+   "titel": "Sprache: Textgestaltung",
+   "minuten": 7,
+   "fuer": null,
+   "aufgaben": [],
+   "kriterien": [
+    "e1-s-1",
+    "e1-s-2",
+    "e1-s-3",
+    "e1-s-4",
+    "e1-s-5",
+    "e1-s-6"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7",
+   "titel": "Sprache: Ausdruck",
+   "minuten": 8,
+   "fuer": null,
+   "aufgaben": [],
+   "kriterien": [
+    "e1-s-7",
+    "e1-s-8",
+    "e1-s-9",
+    "e1-s-10",
+    "e1-s-11"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s8",
+   "titel": "Sprache: Richtigkeit",
+   "minuten": 10,
+   "fuer": null,
+   "aufgaben": [],
+   "kriterien": [
+    "e1-s-12",
+    "e1-s-13",
+    "e1-s-14",
+    "e1-s-15",
+    "e1-s-16"
+   ],
+   "art": "bewerten"
+  }
+ ],
+ "hoertexte": [
+  {
+   "titel": "Task 1",
+   "zeilen": [
+    [
+     "Ruby",
+     "Adam, hi! I've just had an email from the market."
+    ],
+    [
+     "Adam",
+     "And? Did we get a stall?"
+    ],
+    [
+     "Ruby",
+     "We did! But, um, not on the thirteenth of June. That Sunday's full. We could choose between the sixth and the twentieth."
+    ],
+    [
+     "Adam",
+     "Oh, I'm in Wales on the sixth. It's my gran's birthday."
+    ],
+    [
+     "Ruby",
+     "I know. That's why I took the twentieth."
+    ],
+    [
+     "Adam",
+     "Perfect. And what does it cost?"
+    ],
+    [
+     "Ruby",
+     "Well, normally a table's twenty-two pounds. But we're both under eighteen, so we only pay half."
+    ],
+    [
+     "Adam",
+     "Eleven pounds? That's not bad."
+    ],
+    [
+     "Ruby",
+     "Right. They've got chairs, sunshades and tablecloths too, but those cost extra."
+    ],
+    [
+     "Adam",
+     "We don't need chairs. And my dad's got a sunshade."
+    ],
+    [
+     "Ruby",
+     "OK. But let's get one of their tablecloths. Ours has got Christmas trees on it."
+    ],
+    [
+     "Adam",
+     "Good point. Now, the dog biscuits. Which ones are we making?"
+    ],
+    [
+     "Ruby",
+     "I'd like to do carrot ones and cheese ones."
+    ],
+    [
+     "Adam",
+     "Carrot, yes. They go green after a few days, so we'll bake them the night before. But not cheese. Most of mine fell to pieces when I put them in a bag."
+    ],
+    [
+     "Ruby",
+     "Really? I thought you'd say they smell."
+    ],
+    [
+     "Adam",
+     "Well, a bit. But dogs like that."
+    ],
+    [
+     "Ruby",
+     "OK, carrot and peanut butter, then."
+    ],
+    [
+     "Adam",
+     "And how many go in a bag? Ten?"
+    ],
+    [
+     "Ruby",
+     "No, ten's a lot. Our neighbour's dog ate ten and was sick on the sofa. Let's say eight."
+    ],
+    [
+     "Adam",
+     "OK, eight. And three pounds a bag?"
+    ],
+    [
+     "Ruby",
+     "Let's make it two pounds fifty. Then people might buy two."
+    ],
+    [
+     "Adam",
+     "Good idea. And who does what?"
+    ],
+    [
+     "Ruby",
+     "Well, I can do the baking. We've got a really big oven."
+    ],
+    [
+     "Adam",
+     "But didn't you say your mum's making a wedding cake that weekend?"
+    ],
+    [
+     "Ruby",
+     "Oh no, you're right. She needs the whole kitchen. Could you do it, then?"
+    ],
+    [
+     "Adam",
+     "Sure. But then you do the labels for the bags. Nobody can read my handwriting."
+    ],
+    [
+     "Ruby",
+     "Mine's even worse! But my grandad writes beautifully, and he really wants to help. He can do them."
+    ],
+    [
+     "Adam",
+     "Great. And how do we get everything there? My brother's just passed his driving test."
+    ],
+    [
+     "Ruby",
+     "Your brother? No, thanks! My mum's got a van for her cakes, and she's already said yes."
+    ],
+    [
+     "Adam",
+     "Even better. What does she want for it?"
+    ],
+    [
+     "Ruby",
+     "Nothing. She's just happy that we won't be in her kitchen."
+    ],
+    [
+     "Adam",
+     "Ha! OK, so when do we start?"
+    ],
+    [
+     "Ruby",
+     "The market opens at nine, and we have to be there at eight. So let's meet at my house at half past seven. Oh, wait. Mum always needs ages to load the van. Quarter past seven."
+    ],
+    [
+     "Adam",
+     "Quarter past seven. On a Sunday. Wow."
+    ],
+    [
+     "Ruby",
+     "Come on, think of the money! Half for the dogs' home, and half for us. I'm getting a concert ticket. And you want some new headphones, right?"
+    ],
+    [
+     "Adam",
+     "Not any more. My bike lock broke last week, so I'm buying a new one."
+    ],
+    [
+     "Ruby",
+     "That's so boring!"
+    ],
+    [
+     "Adam",
+     "I know. And after the market, I'm going straight back to bed!"
+    ]
+   ],
+   "stellen": {
+    "e1-1a": "That's why I took the twentieth.",
+    "e1-1b": "normally a table's twenty-two pounds. But we're both under eighteen, so we only pay half. Eleven pounds?",
+    "e1-1c": "But let's get one of their tablecloths.",
+    "e1-1d": "Most of mine fell to pieces when I put them in a bag.",
+    "e1-1e": "Let's say eight. OK, eight. And three pounds a bag? Let's make it two pounds fifty.",
+    "e1-1f": "Could you do it, then? Sure. But then you do the labels for the bags. Nobody can read my handwriting. Mine's even worse! But my grandad writes beautifully, and he really wants to help. He can do them. Great. And how do we get everything there? My brother's just passed his driving test. Your brother? No, thanks! My mum's got a van for her cakes, and she's already said yes.",
+    "e1-1g": "So let's meet at my house at half past seven. Oh, wait. Mum always needs ages to load the van. Quarter past seven.",
+    "e1-1h": "My bike lock broke last week, so I'm buying a new one."
+   }
+  },
+  {
+   "titel": "Task 2",
+   "zeilen": [
+    [
+     "Hannah",
+     "Hi everyone, and welcome back to my podcast! I'm Hannah from the west coast of Canada, and I help out at a wildlife centre. That's a place for sick or injured wild animals."
+    ],
+    [
+     "Hannah",
+     "I used to go there every Monday, but now I have basketball on Mondays, so I go on Thursdays."
+    ],
+    [
+     "Hannah",
+     "So how did I start? People always think I want to be a vet. Nope! Everybody in my class had to do thirty hours of volunteer work. I wanted to do mine at the swimming pool, but all the spots there were taken. And two years later, I'm still with the animals!"
+    ],
+    [
+     "Hannah",
+     "If you think I just play with baby animals, sorry! On my first day, I washed towels. Forty-three towels."
+    ],
+    [
+     "Hannah",
+     "Then I learned how to clean cages and cut up fish. But it was six weeks before I was allowed to feed an animal. It was an old owl. He just looked at me."
+    ],
+    [
+     "Hannah",
+     "There's one rule that surprised me. When we're close to the animals, we don't talk. No names, no hellos, nothing. That's hard for someone with a podcast!"
+    ],
+    [
+     "Hannah",
+     "So why do we do it? My friends think it's because scared animals bite. Some do, but we wear thick gloves. I thought it was because they shouldn't get used to us. And yes, that's part of it. But there's an even bigger reason. When they hear a voice, they get scared and stop eating. And an animal that's scared all the time doesn't get better."
+    ],
+    [
+     "Hannah",
+     "My favourite patient was a young otter. A truck driver found him next to a highway. His eyes were almost closed, and he wasn't moving, so we all thought he had a broken leg. But his legs were fine, and so were his eyes. Then our vet looked into his mouth. There was a fish hook in his tongue!"
+    ],
+    [
+     "Hannah",
+     "A month later, we drove him to a river and opened the box. And guess what? He was asleep! Twenty minutes later, he got up and walked down to the water."
+    ],
+    [
+     "Hannah",
+     "One more thing. Last May, a family brought us a baby deer. But it didn't need any help! Its mom was looking for food. That evening, we took it back to the same place, but she never came. And we don't have room for deer, so another centre had to take it. So if you're worried about a baby animal, don't pick it up. Just give us a call."
+    ],
+    [
+     "Hannah",
+     "Our number's on the website, but grab a pen. It's two five zero, five five five, zero one six eight."
+    ],
+    [
+     "Hannah",
+     "Next week, I wanted to talk to our vet, but she'll be on vacation. So I've invited the man who builds all our cages. He's eighty-one and full of stories. Bye!"
+    ]
+   ],
+   "stellen": {
+    "e1-2a": "now I have basketball on Mondays, so I go on Thursdays",
+    "e1-2b": "Everybody in my class had to do thirty hours of volunteer work",
+    "e1-2c": "On my first day, I washed towels.",
+    "e1-2d": "it was six weeks before I was allowed to feed an animal.",
+    "e1-2e": "When we're close to the animals, we don't talk.",
+    "e1-2f": "When they hear a voice, they get scared and stop eating. And an animal that's scared all the time doesn't get better.",
+    "e1-2g": "There was a fish hook in his tongue!",
+    "e1-2h": "He was asleep!",
+    "e1-2i": "she never came. And we don't have room for deer, so another centre had to take it.",
+    "e1-2j": "zero one six eight",
+    "e1-2k": "I've invited the man who builds all our cages"
+   }
+  }
+ ]
+}

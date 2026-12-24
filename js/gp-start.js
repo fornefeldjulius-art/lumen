@@ -10,7 +10,7 @@ import { neuerVersuch, ladeVersuch, liste as versuche, speichern, aktiver, setze
 import { probenListe, probe as eintragVon, profile as pruefungen, profilFuer, eintragFuer, ladeAufgaben, ladeLoesungen, hilfen, cacheFuellen, cacheBereit } from './gp-daten.js';
 import { schritteFuer, offenText } from './gp-auswertung.js';
 import { tonTest, tonFreigeben, bildschirmAn, bildschirmAus } from './gp-ton.js';
-import { extern, merk, FACHNAME, FACHFOLGE, UMFANG, uhr, tag, minuten, liste, knopf, wahlen, teileFuer, hoertZu, heftKnopf } from './gp-bausteine.js';
+import { extern, merk, FACHNAME, FACHFOLGE, UMFANG, uhr, tag, minuten, liste, knopf, wahlen, teileFuer, hoertZu, heftKnopf, punkte as punkteText } from './gp-bausteine.js';
 import { oeffneLauf, nachDemEnde, aufnahmeUrl, SPERRE_AUS } from './gp-lauf.js';
 import { renderUebertragen, renderKorrektur, PFLICHT } from './gp-korrektur.js';
 import { renderErgebnis } from './gp-ergebnis.js';
@@ -56,7 +56,9 @@ const standText = x => ({ teil1: 'Läuft gerade. Tippe zum Weitermachen', teil2:
 function probenZeile(e, l) {
   const x = l.letzte[e.id], zu = gesperrt(e);
   const sub = zu ? 'In der Testversion gesperrt' : x ? [x.stand === 'fertig' && x.umfang !== 'komplett' ? `${UMFANG[x.umfang]} fertig` : standText(x), x.start ? tag(x.start) : ''].filter(Boolean).join(' · ') : e.fach === 'testlauf' ? '5 Minuten zum Ausprobieren. Zählt nicht' : l.plan[e.id] ? terminText(l.plan[e.id]) : 'Noch nicht geschrieben';
-  const ziel = x && !['fertig', 'abgebrochen'].includes(x.stand) ? VERSUCH + x.id : START + e.id;
+  // Eine fertige komplette Probe öffnet ihr Ergebnis, dort geht es auch zu „Noch einmal schreiben“
+  const ergebnis = x && x.stand === 'fertig' && x.umfang === 'komplett' && e.fach !== 'testlauf';
+  const ziel = x && (ergebnis || !['fertig', 'abgebrochen'].includes(x.stand)) ? VERSUCH + x.id : START + e.id;
   return row({ title: e.titel, sub, onClick: () => (zu ? toast('In der Testversion lässt sich nur der Testlauf starten.') : extern.navigate(ziel)) });
 }
 // Offene Korrekturen: „Deutsch: noch 3 Schritte, etwa 25 Minuten.“
@@ -328,7 +330,7 @@ function technikSchritt(c) {
   // Bildschirm und Gerät
   const an = h('p', 'small', 'Der Bildschirm wird geprüft …');
   bildschirmAn().then(r => { if (lebt()) an.textContent = r.ok ? 'Der Bildschirm bleibt während der Probe an.' : 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS; else bildschirmAus(); });
-  out.push(karte('Handy', an, haken(['Ladekabel steckt', 'Handy auf „Nicht stören“']), h('p', 'muted small', 'In der echten Prüfung ist dein Handy verboten. Heute ist es nur Uhr und Prüfungsheft.')));
+  out.push(karte('Handy', an, haken(['Ladekabel steckt', 'Handy auf „Nicht stören“']), h('p', 'muted small', 'In der echten Prüfung ist dein Handy verboten. Heute ist es nur Uhr und Prüfungsheft' + (mitTon ? ' und spielt die Aufnahme ab.' : '.'))));
   // Speicher
   const fest = h('p', 'small'); fest.hidden = true;
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().then(ok => { store.persisted = ok; if (!ok) { fest.textContent = 'Der Browser sagt nicht fest zu, dass er deine Daten behält. Ein Backup schützt dich.'; fest.hidden = false; } }).catch(() => {}); } catch { /* geht auch ohne */ }
@@ -340,6 +342,7 @@ function technikSchritt(c) {
     out.push(k);
   }
   out.push(fest);
+  if (mitTon && P.umrechnung) for (const b of P.bereiche.filter(x => P.umrechnung[x.id])) out.push(h('p', 'small', `${b.titel} zählt am Ende höchstens ${punkteText(b.punkte)}. Die Punkte an den Aufgaben werden dafür mit der amtlichen Tabelle umgerechnet.`));
   if (P.teil1Ende === 'ton' && mitTon) out.push(h('p', 'small', 'Nach dem Start tippst du auf „Aufnahme starten“. Erst dann läuft die Zeit.'));
   else out.push(h('p', 'small', `Die Uhr läuft ab dem Tipp auf „Jetzt starten“. Sie läuft weiter, auch wenn du die App schließt.`));
   out.push(weiterReihe(c, start));

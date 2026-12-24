@@ -1,0 +1,901 @@
+{
+ "format": 1,
+ "id": "msa-mathe-1",
+ "abschluss": "MSA",
+ "fach": "mathe",
+ "nr": 1,
+ "titel": "Mathe Probe 1",
+ "materialien": {
+  "s1": {
+   "art": "grafik",
+   "reiter": "Skizze 7",
+   "titel": "Das Futtersilo",
+   "datei": "material-3.svg",
+   "alt": "Skizze eines Silos aus einem Zylinder mit Deckel und einem nach unten zeigenden Kegel. Beschriftet sind 3 m Durchmesser, 6 m Höhe des Zylinders, 2 m Höhe des Kegels und die Mantellinie s",
+   "quelle": "Eigene Skizze"
+  },
+  "s2": {
+   "art": "grafik",
+   "reiter": "Skizze 8",
+   "titel": "Der Wasserstrahl",
+   "datei": "material-4.svg",
+   "alt": "Skizze eines Wasserstrahls, der an einer Düse über der Wasserfläche beginnt, im Bogen steigt und auf das Wasser fällt. Eine Achse zeigt die Entfernung, die andere die Höhe",
+   "quelle": "Eigene Skizze"
+  },
+  "s3": {
+   "art": "grafik",
+   "reiter": "Muster 9",
+   "titel": "Das Fliesenmuster",
+   "datei": "material-5.svg",
+   "alt": "Drei Figuren aus quadratischen Fliesen nebeneinander. Innen liegt ein graues Rechteck, außen ein weißer Rand. Die Figuren werden größer",
+   "quelle": "Eigene Zeichnung"
+  }
+ },
+ "teile": [
+  {
+   "nr": 1,
+   "titel": "Kurze Aufgaben",
+   "hinweis": "Ohne Taschenrechner und ohne Formelsammlung. Die Aufgaben hängen nicht zusammen.",
+   "gruppen": [
+    {
+     "id": "g1",
+     "titel": "Aufgabe 1",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m1-1a",
+       "nr": "1a",
+       "auftrag": "Ordne die fünf Zahlen der Größe nach. Beginne mit der kleinsten Zahl.",
+       "punkte": 2,
+       "format": "ordnen",
+       "elemente": [
+        {
+         "id": "a",
+         "text": "0,2"
+        },
+        {
+         "id": "b",
+         "text": "−0,7"
+        },
+        {
+         "id": "c",
+         "text": "1/8"
+        },
+        {
+         "id": "d",
+         "text": "−3/4"
+        },
+        {
+         "id": "e",
+         "text": "0,09"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-brueche"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-1b",
+       "nr": "1b",
+       "auftrag": "Zwischen welchen beiden Zahlen liegt √70? Kreuze an.",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "zwischen 7 und 8"
+        },
+        {
+         "id": "b",
+         "text": "zwischen 8 und 9"
+        },
+        {
+         "id": "c",
+         "text": "zwischen 9 und 10"
+        },
+        {
+         "id": "d",
+         "text": "zwischen 34 und 36"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-potenzen"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "titel": "Aufgabe 2",
+     "einleitung": "Kopfhörer kosten 80 €. Im Angebot sind sie 25 % billiger.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m1-2a",
+       "nr": "2a",
+       "auftrag": "Gib den Angebotspreis an.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Angebotspreis",
+         "einheit": "€"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-prozent"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-2b",
+       "nr": "2b",
+       "auftrag": "Nach dem Angebot wird der Angebotspreis um 25 % erhöht. Mia behauptet: „Dann kosten die Kopfhörer wieder 80 €.“ Hat Mia recht? Begründe deine Antwort.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-prozent"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "titel": "Aufgabe 3",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m1-3a",
+       "nr": "3a",
+       "auftrag": "Das Bild zeigt die Geraden f, g und h. Ordne jeder Geraden die passende Gleichung zu. Zwei Gleichungen bleiben übrig.",
+       "punkte": 2,
+       "format": "zuordnen",
+       "links": [
+        {
+         "id": "1",
+         "text": "Gerade f"
+        },
+        {
+         "id": "2",
+         "text": "Gerade g"
+        },
+        {
+         "id": "3",
+         "text": "Gerade h"
+        }
+       ],
+       "rechts": [
+        {
+         "id": "a",
+         "text": "y = −2x + 3"
+        },
+        {
+         "id": "b",
+         "text": "y = 0,5x + 1"
+        },
+        {
+         "id": "c",
+         "text": "y = −x + 3"
+        },
+        {
+         "id": "d",
+         "text": "y = 3x − 2"
+        },
+        {
+         "id": "e",
+         "text": "y = x + 0,5"
+        }
+       ],
+       "grafik": "material-1.svg",
+       "alt": "Koordinatensystem mit Gitter und drei Geraden, die mit f, g und h beschriftet sind",
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-linear"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-3b",
+       "nr": "3b",
+       "auftrag": "Eine andere Gerade hat die Gleichung y = 4x − 10. Gib an, an welcher Stelle x sie die x-Achse schneidet.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Stelle x",
+         "einheit": ""
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-linear",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "titel": "Aufgabe 4",
+     "einleitung": "Das Bild zeigt ein rechtwinkliges Dreieck. Die Skizze ist nicht maßstabsgetreu.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m1-4a",
+       "nr": "4a",
+       "auftrag": "Bestätige durch eine Rechnung, dass die Seite b genau 15 cm lang ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "grafik": "material-2.svg",
+       "alt": "Rechtwinkliges Dreieck, die drei Seiten sind mit a, b und c beschriftet. Der rechte Winkel liegt zwischen a und b. a ist 8 cm und c ist 17 cm lang",
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-pythagoras"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-4b",
+       "nr": "4b",
+       "auftrag": "Berechne den Flächeninhalt des Dreiecks. Rechne mit b = 15 cm.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Flächeninhalt",
+         "einheit": "cm²"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-flaechen"
+       ],
+       "schwierigkeit": 1
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "titel": "Aufgabe 5",
+     "einleitung": "In einer Lostrommel liegen 50 Lose: 5 Hauptgewinne und 15 Kleingewinne. Alle anderen Lose sind Nieten.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m1-5a",
+       "nr": "5a",
+       "auftrag": "Jemand zieht zufällig ein Los. Gib die Wahrscheinlichkeit für eine Niete an. Du darfst sie als Bruch, als Dezimalzahl oder mit dem Zeichen % schreiben.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wahrscheinlichkeit",
+         "einheit": ""
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-5b",
+       "nr": "5b",
+       "auftrag": "Aus der vollen Trommel werden so viele Nieten herausgenommen, dass die Wahrscheinlichkeit für einen Gewinn (Hauptgewinn oder Kleingewinn) genau 1/2 beträgt. Bestimme, wie viele Nieten herausgenommen werden. Notiere deinen Lösungsweg.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Zahl der Nieten",
+         "einheit": ""
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "titel": "Aufgabe 6",
+     "einleitung": "Eine Klasse wertet ihren Pausenverkauf mit einer Tabellenkalkulation aus. Die Zahlen geben an, wie viele Stück verkauft wurden. Alle Summen in Spalte E und in Zeile 5 werden mit Formeln berechnet.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m1-6a",
+       "nr": "6a",
+       "auftrag": "Welche Formeln berechnen den Wert in Zelle E2? Kreuze bei jeder Formel an: „richtig“, wenn sie passt, „falsch“, wenn sie nicht passt.",
+       "punkte": 2,
+       "format": "richtigfalsch",
+       "aussagen": [
+        {
+         "id": "1",
+         "text": "=B2+C2+D2"
+        },
+        {
+         "id": "2",
+         "text": "=SUMME(B2:B4)"
+        },
+        {
+         "id": "3",
+         "text": "=SUMME(B2:D2)"
+        },
+        {
+         "id": "4",
+         "text": "=B2+D2"
+        }
+       ],
+       "tabelle": {
+        "kopf": [
+         "",
+         "A",
+         "B",
+         "C",
+         "D",
+         "E"
+        ],
+        "zeilenDaten": [
+         [
+          "1",
+          "Ware",
+          "Mo",
+          "Di",
+          "Mi",
+          "Summe"
+         ],
+         [
+          "2",
+          "Brezeln",
+          "24",
+          "31",
+          "29",
+          "84"
+         ],
+         [
+          "3",
+          "Äpfel",
+          "12",
+          "9",
+          "15",
+          "36"
+         ],
+         [
+          "4",
+          "Kakao",
+          "18",
+          "20",
+          "22",
+          "60"
+         ],
+         [
+          "5",
+          "Summe",
+          "54",
+          "60",
+          "66",
+          "180"
+         ]
+        ]
+       },
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-statistik"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-6b",
+       "nr": "6b",
+       "auftrag": "Der Wert in Zelle C3 war falsch und wird von 9 auf 14 geändert. Gib den neuen Wert in Zelle E5 an.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Neuer Wert in E5",
+         "einheit": ""
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-statistik"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Aufgaben mit Kontext",
+   "hinweis": "Jetzt darfst du Taschenrechner und Formelsammlung benutzen. Schreib deine Rechenwege auf. Du kannst jede Teilaufgabe lösen, auch wenn dir die davor fehlt. Steht in einer Aufgabe nichts zum Runden, geht das Ergebnis genau auf.",
+   "gruppen": [
+    {
+     "id": "g7",
+     "titel": "Aufgabe 7",
+     "bereich": "teil2",
+     "materialien": [
+      "s1"
+     ],
+     "einleitung": "Auf einem Bauernhof steht ein Futtersilo aus Blech. Es besteht aus einem Zylinder und darunter einem Kegel, aus dem das Futter herausläuft. Der Durchmesser beträgt 3 m. Der Zylinder ist 6 m hoch, der Kegel ist 2 m hoch. Die Dicke des Blechs musst du nicht beachten.",
+     "aufgaben": [
+      {
+       "id": "m1-7a",
+       "nr": "7a",
+       "auftrag": "Bestätige durch eine Rechnung, dass ungefähr 47,1 m³ Futter in das Silo passen.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-7b",
+       "nr": "7b",
+       "auftrag": "1 m³ dieses Futters wiegt 650 kg. Berechne, wie viele Tonnen Futter in das volle Silo passen. Rechne mit 47,1 m³ und runde auf ganze Tonnen.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Futter im vollen Silo",
+         "einheit": "t"
+        }
+       ],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-7c",
+       "nr": "7c",
+       "auftrag": "Im Silo sind noch 20 m³ Futter. Der Kegel ist ganz gefüllt, er fasst ungefähr 4,7 m³. Der Rest des Futters steht im Zylinder und ist oben eben. Berechne, wie hoch das Futter im Zylinder steht. Runde auf eine Stelle nach dem Komma.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Höhe im Zylinder",
+         "einheit": "m"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-7d",
+       "nr": "7d",
+       "auftrag": "Die schräge Seitenlinie s des Kegels heißt Mantellinie. Bestätige durch eine Rechnung, dass die Mantellinie genau 2,5 m lang ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-pythagoras"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-7e",
+       "nr": "7e",
+       "auftrag": "Das Silo wird außen neu gestrichen. Gestrichen werden die Mantelfläche des Zylinders und die Mantelfläche des Kegels, aber nicht der Deckel. Berechne die gestrichene Fläche. Rechne mit s = 2,5 m und runde auf eine Stelle nach dem Komma.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Gestrichene Fläche",
+         "einheit": "m²"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper",
+        "msa-flaechen"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-7f",
+       "nr": "7f",
+       "auftrag": "Der Hof möchte ein zweites Silo mit doppeltem Durchmesser kaufen. Alle Höhen bleiben gleich. Der Verkäufer sagt: „Dann passt doppelt so viel Futter hinein.“ Hat der Verkäufer recht? Begründe deine Antwort.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper",
+        "msa-terme"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g8",
+     "titel": "Aufgabe 8",
+     "bereich": "teil2",
+     "materialien": [
+      "s2"
+     ],
+     "einleitung": "In einem Park spritzt ein Springbrunnen Wasser schräg nach oben. Die Form des Wasserstrahls wird mit dieser Gleichung beschrieben:\n**f(x) = −0,4x² + 1,6x + 0,9**\nDabei ist x die waagerechte Entfernung von der Düse in Metern und f(x) die Höhe über der Wasserfläche in Metern.",
+     "aufgaben": [
+      {
+       "id": "m1-8a",
+       "nr": "8a",
+       "auftrag": "Gib an, wie hoch die Düse über der Wasserfläche liegt. Erkläre, woran du das in der Gleichung erkennst.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Höhe der Düse",
+         "einheit": "m"
+        }
+       ],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-8b",
+       "nr": "8b",
+       "auftrag": "Im Becken steht eine schmale Säule. Sie ist waagerecht 3,5 m von der Düse entfernt und ragt 1,4 m aus dem Wasser. Prüfe durch eine Rechnung, ob der Strahl über die Säule hinweggeht.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Höhe des Strahls bei der Säule",
+         "einheit": "m"
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-8c",
+       "nr": "8c",
+       "auftrag": "Zeige durch Umformen, dass man die Gleichung auch so schreiben kann:\n**f(x) = −0,4 · (x − 2)² + 2,5**",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch",
+        "msa-terme"
+       ],
+       "schwierigkeit": 3
+      },
+      {
+       "id": "m1-8d",
+       "nr": "8d",
+       "auftrag": "Lies aus der Gleichung in 8c den höchsten Punkt des Wasserstrahls ab. Gib beide Koordinaten an und erkläre, was sie für den Strahl bedeuten.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "x-Koordinate",
+         "einheit": ""
+        },
+        {
+         "id": "y",
+         "label": "y-Koordinate",
+         "einheit": ""
+        }
+       ],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-8e",
+       "nr": "8e",
+       "auftrag": "Berechne, in welcher waagerechten Entfernung von der Düse der Strahl auf die Wasserfläche trifft. Begründe auch, warum nur eine Lösung deiner Gleichung passt.",
+       "punkte": 4,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Entfernung",
+         "einheit": "m"
+        }
+       ],
+       "platz": 8,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-8f",
+       "nr": "8f",
+       "auftrag": "An einem windstillen Tag misst eine Gruppe die Höhe des Strahls an drei Stellen. Die Gleichung ist ein Modell für den Strahl. Das Modell gilt als passend, wenn jeder Messwert höchstens 10 cm vom berechneten Wert abweicht. Beurteile mit einer Rechnung, ob das Modell passt.",
+       "punkte": 3,
+       "format": "rechnung",
+       "tabelle": {
+        "kopf": [
+         "Entfernung von der Düse",
+         "1 m",
+         "3 m",
+         "4 m"
+        ],
+        "zeilenDaten": [
+         [
+          "gemessene Höhe",
+          "2,05 m",
+          "2,18 m",
+          "0,84 m"
+         ]
+        ]
+       },
+       "felder": [],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch",
+        "msa-statistik"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-8g",
+       "nr": "8g",
+       "auftrag": "Berechne f(6). Begründe, warum dieser Wert nicht zum Wasserstrahl passt.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "f(6)",
+         "einheit": ""
+        }
+       ],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g9",
+     "titel": "Aufgabe 9",
+     "bereich": "teil2",
+     "materialien": [
+      "s3"
+     ],
+     "einleitung": "Ein Betrieb legt in Räumen ein Muster aus quadratischen Fliesen. Graue Fliesen bilden ein Rechteck. Weiße Fliesen liegen als Rand einmal rundherum. Die Abbildung zeigt die Figuren 1 bis 3. Das Muster wird nach derselben Regel fortgesetzt, n ist die Nummer der Figur.",
+     "aufgaben": [
+      {
+       "id": "m1-9a",
+       "nr": "9a",
+       "auftrag": "Gib an, aus wie vielen grauen und aus wie vielen weißen Fliesen die Figur 4 besteht.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "g",
+         "label": "Graue Fliesen",
+         "einheit": ""
+        },
+        {
+         "id": "w",
+         "label": "Weiße Fliesen",
+         "einheit": ""
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-terme"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m1-9b",
+       "nr": "9b",
+       "auftrag": "Begründe am Aufbau des Musters, warum zur Figur n genau n · (n + 1) graue Fliesen gehören.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-terme"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-9c",
+       "nr": "9c",
+       "auftrag": "Die Figur n besteht insgesamt aus (n + 2) · (n + 3) Fliesen. Davon sind n · (n + 1) grau. Zeige durch Umformen, dass 4n + 6 Fliesen weiß sind.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-terme"
+       ],
+       "schwierigkeit": 3
+      },
+      {
+       "id": "m1-9d",
+       "nr": "9d",
+       "auftrag": "Für einen Raum wird eine Figur mit genau 50 weißen Fliesen gelegt. Berechne, wie viele graue Fliesen man dafür braucht. Nutze 4n + 6 für die weißen und n · (n + 1) für die grauen Fliesen.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Graue Fliesen",
+         "einheit": ""
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-gleichungen",
+        "msa-terme"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-9e",
+       "nr": "9e",
+       "auftrag": "In Figur 1 gibt es weniger graue als weiße Fliesen. Das ändert sich, wenn die Figuren größer werden. Bestimme die erste Figur, in der es mindestens 10 graue Fliesen mehr gibt als weiße. Begründe deine Antwort mit einer Rechnung.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Nummer der Figur",
+         "einheit": ""
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-terme"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m1-9f",
+       "nr": "9f",
+       "auftrag": "Die Figur n besteht insgesamt aus (n + 2) · (n + 3) Fliesen. Für einen anderen Raum werden insgesamt genau 156 Fliesen gebraucht. Bestimme durch eine Rechnung, welche Figur gelegt wird.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Nummer der Figur",
+         "einheit": ""
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 3
+      },
+      {
+       "id": "m1-9g",
+       "nr": "9g",
+       "auftrag": "In einem Karton liegen 20 graue Fliesen. Bei 3 davon ist eine Ecke abgebrochen. Jemand nimmt nacheinander zufällig zwei Fliesen heraus und legt keine zurück. Berechne die Wahrscheinlichkeit, dass beide Fliesen heil sind. Gib das Ergebnis in Prozent an und runde auf eine Stelle nach dem Komma.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wahrscheinlichkeit",
+         "einheit": "%"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-baumdiagramm",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

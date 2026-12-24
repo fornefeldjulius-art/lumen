@@ -71,6 +71,8 @@ const unterHaelfte = s => s.max > 0 && s.punkte * 2 < s.max;
 // Vorn stehen Fertigkeiten unter der Hälfte der Punkte, dann zählt, wie viele Punkte fehlen
 const reihenfolge = (a, b) => unterHaelfte(b) - unterHaelfte(a) || (b.max - b.punkte) - (a.max - a.punkte) || a.punkte / (a.max || 1) - b.punkte / (b.max || 1);
 
+// Geübt wird genau diese Fertigkeit. Nennt die Hilfe eine leere Liste, passt keine Übung und es bleibt bei der Erklärung. Die Themen der ganzen Aufgabe zählen nur ohne Hilfe.
+const eigene = (hilfe, sonst) => einmalig(hilfe.themen || sonst || []);
 export function naechsteSchritte(v, probe, loesungen, P, hilfen = {}) {
   const wer = werZaehlt(v, probe, loesungen), ks = kriterienVon(probe, loesungen, v), topf = new Map(), h = f => hilfen[f] || {};
   const dazu = (f, titel, punkte, max, themen, mehr = {}) => {
@@ -92,7 +94,7 @@ export function naechsteSchritte(v, probe, loesungen, P, hilfen = {}) {
       dazu(k.fertigkeit + ':' + art, '', p, k.punkte, FEHLERARTEN[art].themen, { ...FEHLERARTEN[art], fertigkeit: k.fertigkeit, fehlerart: art, fehler });
     } else dazu(k.fertigkeit || k.id, k.titel, p, k.punkte, k.themen);
   }
-  const alle = [...topf.values()].map(s => ({ ...s, themen: einmalig([...(s.fehlerart ? [] : h(s.fertigkeit).themen || []), ...s.themen]) })).sort(reihenfolge);
+  const alle = [...topf.values()].map(s => ({ ...s, themen: s.fehlerart ? s.themen : eigene(h(s.fertigkeit), s.themen) })).sort(reihenfolge);
 
   const absatz = ['mathe'].includes(probe.fach) ? null : absatzSchritt(bewertet, v, h);
   const n = absatz ? 2 : 3, fehlt = s => s.punkte < s.max;
@@ -113,7 +115,7 @@ function absatzSchritt(bewertet, v, h) {
   if (!x) return null;
   const hf = h(x.k.fertigkeit);
   return {
-    fertigkeit: x.k.fertigkeit || x.k.id, titel: 'Schreib diesen einen Absatz neu', punkte: x.punkte, max: x.max, themen: einmalig([...(hf.themen || []), ...x.k.themen]),
+    fertigkeit: x.k.fertigkeit || x.k.id, titel: 'Schreib diesen einen Absatz neu', punkte: x.punkte, max: x.max, themen: eigene(hf, x.k.themen),
     erklaerung: hf.erklaerung || x.k.frage || '', beispiel: hf.beispiel || (x.k.beispiele || [])[0] || '', kriterium: x.k, absatz: nr(x.k), art: 'absatz',
   };
 }
