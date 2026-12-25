@@ -3,7 +3,7 @@ import { h, syncInert, moveFocus, shareFile, toast } from './ui.js';
 import { overlay, navigate, currentPath } from './nav.js';
 import { NS } from './ns.js';
 import { textStuecke, mitBelegen, dateiUrl, dateiBlob } from './gp-daten.js';
-import { klar, zusammen } from './gp-text.js';
+import { klar, zusammen, innen } from './gp-text.js';
 
 // Verbindungen nach außen. Der Haupt-Agent setzt sie über anschluss() in gp-start.js.
 export const extern = {
@@ -40,11 +40,14 @@ export const istEn = probe => probe.fach === 'englisch';
 export const knopf = (text, cls, onClick) => { const b = h('button', cls, text); b.type = 'button'; b.onclick = onClick; return b; };
 export const absatz = (text, cls = null) => reich(h('p', cls), text);
 // Text mit „**fett**“ und „*kursiv*“ anhängen
+// Kleine hochgestellte Buchstaben wie in 2ⁿ sind am Handy kaum zu lesen: als echtes Hochzeichen setzen
+const HOCHBUCHSTABEN = { ⁿ: 'n', ˣ: 'x', ᵗ: 't', ʸ: 'y', ᵃ: 'a', ᵏ: 'k' };
+const hochgestellt = t => t.split(/([ⁿˣᵗʸᵃᵏ])/).filter(Boolean).map(x => (HOCHBUCHSTABEN[x] ? h('sup', null, HOCHBUCHSTABEN[x]) : x));
 export function reich(el, roh) {
   const { text, stile } = klar(zusammen(roh == null ? '' : roh));
   let p = 0;
-  for (const s of [...stile].sort((a, b) => a.von - b.von)) { el.append(text.slice(p, s.von), h(s.stil, null, text.slice(s.von, s.bis))); p = s.bis; }
-  el.append(text.slice(p));
+  for (const s of [...stile].sort((a, b) => a.von - b.von)) { el.append(...hochgestellt(text.slice(p, s.von)), h(s.stil, null, text.slice(s.von, s.bis))); p = s.bis; }
+  el.append(...hochgestellt(text.slice(p)));
   return el;
 }
 export const mitZeilen = (text, probe, cls = null) => absatz(mitBelegen(text, probe), cls);
@@ -125,11 +128,12 @@ export function tabelle(t) {
 export function textMitZeilen(material) {
   const box = h('div', 'gp-text'), marken = [];
   for (const stuecke of textStuecke(material)) {
-    const p = h('p');
-    for (const s of stuecke) {
-      if (s.neu) p.append(h('br'));
+    const p = h('p'), verse = stuecke.some(s => s.neu); // feste Zeilen, zum Beispiel im Gedicht
+    let ziel = p;
+    for (const [i, s] of stuecke.entries()) {
+      if (verse && (!i || s.neu)) { ziel = h('span', 'gp-vers'); p.append(ziel); }
       const knoten = document.createTextNode(s.text);
-      if (s.stil) { const e = h(s.stil); e.append(knoten); p.append(e); } else p.append(knoten);
+      if (s.stil) { const e = h(s.stil); e.append(knoten); ziel.append(e); } else ziel.append(knoten);
       if (s.zeile && s.zeile % 5 === 0 && s.text) marken.push({ knoten, nr: h('span', 'gp-nr', String(s.zeile)), strich: h('span', 'gp-strich') });
     }
     box.append(p);
@@ -159,7 +163,7 @@ export function materialEl(m, eintrag, probe) {
   if (m.vorspann) s.append(absatz(m.vorspann, 'gp-vorspann'));
   if (m.art === 'text') {
     s.append(textMitZeilen(m));
-    if (!en) s.append(h('p', 'muted small', 'Die Zahlen am Rand sind Zeilennummern. Ein Strich im Text zeigt, wo diese Zeile beginnt.'));
+    if (!en) s.append(h('p', 'muted small', 'Die Zahlen am Rand sind Zeilennummern.' + ((m.absaetze || []).every(x => x.includes('\n')) ? '' : ' Ein Strich im Text zeigt, wo diese Zeile beginnt.')));
     if ((m.worte || []).length) {
       const d = h('dl', 'gp-worte');
       for (const [w, e] of m.worte) d.append(h('dt', null, w), h('dd', null, e));
@@ -272,7 +276,7 @@ function felder(a, probe, ein) {
       d.append(...kn); beleg(); break;
     }
     case 'mehrfach': {
-      const stand = h('p', 'muted small'), gewaehlt = () => jetzt().w || [], zaehl = () => { stand.textContent = `${gewaehlt().length} von ${a.anzahl} angekreuzt`; }; stand.lang = 'de';
+      const stand = h('p', 'muted small'), gewaehlt = () => jetzt().w || [], zaehl = () => { stand.textContent = `${gewaehlt().length} von ${a.anzahl} angekreuzt${gewaehlt().length > a.anzahl ? '. Zu viele Kreuze geben 0 Punkte.' : ''}`; }; stand.lang = 'de';
       d.append(...a.optionen.map((o, i) => { const b = kreuz(o.text, BUCHSTABE(i), gewaehlt().includes(o.id)); b.onclick = () => { const an = !gewaehlt().includes(o.id); setz({ w: an ? [...gewaehlt(), o.id] : gewaehlt().filter(x => x !== o.id) }); b.setAttribute('aria-pressed', String(an)); zaehl(); }; return b; }), stand);
       zaehl(); break;
     }
@@ -282,7 +286,7 @@ function felder(a, probe, ein) {
           const b = knopf(x ? w.ja : w.nein, 'gp-taste', () => { const alt = jetzt().w || {}, neu = { ...alt }; if (alt[s.id] === x) delete neu[s.id]; else neu[s.id] = x; setz({ w: neu }); zeig(); });
           b.setAttribute('aria-label', `${s.text} ${x ? w.ja : w.nein}`); return b;
         }), zeig = () => kn.forEach((b, i) => b.setAttribute('aria-pressed', String((jetzt().w || {})[s.id] === !i)));
-        const paar = h('div', 'gp-rf-tasten'); paar.append(...kn); z.append(reich(h('span'), s.text), paar); zeig(); d.append(z);
+        const paar = h('div', 'gp-rf-tasten'); paar.append(...kn); z.append(reich(h('span'), (a.aussagen.length > 1 ? `${a.aussagen.indexOf(s) + 1}. ` : '') + s.text), paar); zeig(); d.append(z);
       }
       beleg(); break;
     case 'zuordnen': {
@@ -325,7 +329,7 @@ function felder(a, probe, ein) {
 // ---------- Antworten und Lösungen als Text (nach der Prüfung) ----------
 // Einheit hinter der Zahl, außer sie ist schon mit eingetippt
 const ohneLuft = s => String(s).replace(/\s/g, '').toLowerCase();
-const mitEinheit = (f, wert = '') => (f.einheit && !ohneLuft(wert).endsWith(ohneLuft(f.einheit)) ? '\u00a0' + f.einheit : '');
+const mitEinheit = (f, wert = '') => (f.einheit && !/[a-zäöü%€°²³]\s*$/i.test(wert) ? (f.einheit === '°' ? '' : '\u00a0') + f.einheit : '');
 // Zeilen einer Antwort. w: Antwort oder richtige Lösung im gleichen Aufbau
 export function antwortZeilen(a, w, probe) {
   const s = wort(istEn(probe)), opt = (l, id) => { const i = l.findIndex(x => x.id === id); return i < 0 ? '' : `${BUCHSTABE(i)}: ${l[i].text}`; };
@@ -333,7 +337,7 @@ export function antwortZeilen(a, w, probe) {
   switch (a.format) {
     case 'auswahl': return [opt(a.optionen, w)].filter(Boolean);
     case 'mehrfach': return w.map(id => opt(a.optionen, id));
-    case 'richtigfalsch': return a.aussagen.filter(x => x.id in w).map(x => `${x.text} → ${w[x.id] ? s.ja : s.nein}`);
+    case 'richtigfalsch': return a.aussagen.map((x, i) => [x, a.aussagen.length > 1 ? `${i + 1}. ` : '']).filter(([x]) => x.id in w).map(([x, nr]) => `${nr}${x.text} → ${w[x.id] ? s.ja : s.nein}`);
     case 'zuordnen': return a.links.filter(x => w[x.id]).map(x => `${x.text} → ${opt(a.rechts, w[x.id])}`);
     case 'ordnen': return w.map((id, i) => `${i + 1}. ${opt(a.elemente, id)}`);
     case 'zahl': case 'rechnung': return (a.felder || []).filter(f => w[f.id]).map(f => `${f.label}: ${w[f.id]}${mitEinheit(f, w[f.id])}`);
@@ -349,11 +353,13 @@ export function antwortEl(a, ant, probe, druck = false) {
   if (!z.length && !(ant && ant.beleg)) d.append(h('p', 'muted', a.eingabe === 'papier' || (druck && (a.format === 'kurz' || a.beleg)) ? ((a.felder || []).length ? 'Kein Ergebnis eingetragen. Schau auf dein Papier.' : 'Steht auf deinem Papier.') : 'Keine Antwort.'));
   return d;
 }
-const komma = n => String(n).replace('.', ',');
+const komma = (n, einheit = '') => (einheit === '€' && !Number.isInteger(n) ? n.toFixed(2) : String(n)).replace('.', ',').replace('-', '−');
+// Ein Bruch als Lösung steht vor der Dezimalzahl
+const bruchVon = x => { const b = (x.gleich || []).find(g => /^\d+\/\d+$/.test(g)); return b && !Number.isInteger(x.wert) ? `${b}, das sind etwa ` : ''; };
 export function loesungEl(a, l, probe) {
   const d = h('div', 'gp-loesung');
   d.append(h('p', 'eyebrow', 'Lösung'));
-  if (a.format === 'zahl') for (const f of a.felder) { const x = l.felder[f.id]; d.append(h('p', 'strong', `${f.label}: ${komma(x.wert)}${mitEinheit(f)}${x.von !== x.bis ? ` (erlaubt ${komma(x.von)} bis ${komma(x.bis)})` : ''}`)); }
+  if (a.format === 'zahl') for (const f of a.felder) { const x = l.felder[f.id]; d.append(h('p', 'strong', `${f.label}: ${bruchVon(x)}${komma(x.wert, f.einheit)}${mitEinheit(f)}${x.von !== x.bis ? ` (erlaubt ${komma(x.von)} bis ${komma(x.bis)})` : ''}`)); }
   else if (a.format === 'rechnung') { const o = h('ol', 'gp-weg'); for (const s of l.weg || []) o.append(reich(h('li'), mitBelegen(s, probe))); d.append(o); }
   else if (a.format === 'kurz') { if (l.muster) d.append(mitZeilen(l.muster, probe, 'strong')); }
   else antwortZeilen(a, l.richtig, probe).forEach(x => d.append(h('p', 'strong', x)));
@@ -376,7 +382,7 @@ export function warumEl(a, l, probe) {
 // Wörtlicher Beleg ohne Material-Angabe: im passenden Text suchen
 export function mitZitat(zitat, probe) {
   for (const [mid, m] of Object.entries(probe.materialien || {})) if (m.art === 'text') { const t = mitBelegen(`{{Z:${mid}|${zitat}}}`, probe); if (t.endsWith(')')) return t; }
-  return istEn(probe) ? `“${zitat}”` : `„${zitat}“`;
+  return istEn(probe) ? `“${innen(zitat, true)}”` : `„${innen(zitat, false)}“`;
 }
 
 // ---------- Vollbild-Seite (für Korrektur, zweite Person, Nachlesen) ----------

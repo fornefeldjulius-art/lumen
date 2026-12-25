@@ -239,7 +239,7 @@ function umfangSchritt(c) {
   };
   const ton = P.teil1Ende === 'ton' ? 'etwa ' : '';
   const g = auswahl([
-    ['komplett', 'Komplett', `${ton}${minuten(dauer('komplett'))}, beide Teile. Am Ende steht eine Übungsnote.`],
+    ['komplett', 'Komplett', `${ton}${minuten(dauer('komplett'))}, beide Teile${P.minuten.bonus ? `, die ${P.minuten.bonus} Bonusminuten sind schon dabei` : ''}. Am Ende steht eine Übungsnote.`],
     ['teil1', 'Nur Teil 1', `${ton}${minuten(dauer('teil1'))}. Punkte und Prozent, keine Note.`],
     ['teil2', 'Nur Teil 2', `${minuten(dauer('teil2'))}. Punkte und Prozent, keine Note.`],
   ], vor.umfang, u => { vor.umfang = u; zeig(); });

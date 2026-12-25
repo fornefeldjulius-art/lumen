@@ -151,5 +151,75 @@
   "themen": [],
   "erklaerung": "Schreib Ansatz, Rechnung und Ergebnis in eigene Zeilen und unterstreich das Ergebnis. Auf beiden Seiten von „=“ muss wirklich dasselbe stehen.",
   "beispiel": "Nicht „5 + 3 = 8 · 2 = 16“, sondern „5 + 3 = 8“ und darunter „8 · 2 = 16“."
+ },
+ "zehnerpotenz": {
+  "titel": "Zahlen mit Zehnerpotenzen",
+  "themen": [
+   "msa-potenzen"
+  ],
+  "erklaerung": "Der Exponent sagt, um wie viele Stellen das Komma wandert. Bei einem positiven Exponenten wird die Zahl größer, bei einem negativen kleiner.",
+  "beispiel": "7,2 · 10³ = 7200 und 7,2 · 10⁻³ = 0,0072"
+ },
+ "lgs": {
+  "titel": "Gleichungssysteme lösen",
+  "themen": [
+   "msa-lgs"
+  ],
+  "erklaerung": "Schreib auf, wofür x und y stehen, und stell für jede Angabe eine Gleichung auf. Dann sorgst du dafür, dass eine Unbekannte wegfällt. Im Bild ist die Lösung der Schnittpunkt der Geraden.",
+  "beispiel": "x + y = 7 und x − y = 1: Addieren ergibt 2x = 8, also x = 4 und y = 3."
+ },
+ "kreis": {
+  "titel": "Mit Kreisen rechnen",
+  "themen": [
+   "msa-flaechen"
+  ],
+  "erklaerung": "Prüf zuerst, ob Radius oder Durchmesser gegeben ist. Der Flächeninhalt ist π · r², der Umfang ist 2 · π · r. Bei zusammengesetzten Flächen addierst du oder ziehst ab.",
+  "beispiel": "Radius 7 cm: A = 49 · π cm², U = 14 · π cm."
+ },
+ "mittelwert": {
+  "titel": "Median und Mittelwert",
+  "themen": [
+   "msa-statistik"
+  ],
+  "erklaerung": "Für den Median sortierst du die Werte und nimmst den in der Mitte. Für den Mittelwert addierst du alle Werte und teilst durch die Anzahl.",
+  "beispiel": "9, 2, 4: sortiert 2, 4, 9. Median 4, Mittelwert 15 : 3 = 5."
+ },
+ "winkel": {
+  "titel": "Winkel mit sin, cos und tan",
+  "themen": [
+   "msa-trigonometrie"
+  ],
+  "erklaerung": "Such den rechten Winkel und den gesuchten Winkel. Benenne dann die Seiten: Hypotenuse, Gegenkathete, Ankathete. Der Taschenrechner muss auf Grad (DEG) stehen.",
+  "beispiel": "Gegenkathete 4 cm, Ankathete 4 cm: tan(α) = 1, also α = 45°."
+ },
+ "wachstum": {
+  "titel": "Exponentiell wachsen und abnehmen",
+  "themen": [
+   "msa-exponential"
+  ],
+  "erklaerung": "Der Anfangswert wird in jedem Schritt mit demselben Faktor malgenommen. Nimmt etwas um 20 % ab, bleiben 80 %, der Faktor ist also 0,8. Der Exponent zählt die Schritte.",
+  "beispiel": "500 € wachsen jedes Jahr um 3 %: Nach 2 Jahren sind es 500 · 1,03² € = 530,45 €."
+ },
+ "ueberschlag": {
+  "titel": "Überschlagen",
+  "themen": [],
+  "erklaerung": "Runde jede Zahl so, dass du im Kopf rechnen kannst. Beim Teilen machst du zuerst beide Zahlen gleich oft 10-mal so groß, bis die hintere Zahl kein Komma mehr hat. Überleg dann, ob dein Ergebnis zu groß oder zu klein ist.",
+  "beispiel": "78,3 : 0,39 ≈ 80 : 0,4 = 800 : 4 = 200."
+ },
+ "massstab": {
+  "titel": "Mit dem Maßstab rechnen",
+  "themen": [
+   "msa-aehnlichkeit"
+  ],
+  "erklaerung": "1 : 500 heißt: 1 cm im Plan sind 500 cm in Wirklichkeit. Nimm die Länge im Plan mal die zweite Zahl. Rechne erst danach in m oder km um.",
+  "beispiel": "Plan 1 : 500, Strecke 6 cm: 6 · 500 cm = 3000 cm = 30 m."
+ },
+ "aehnlichkeit": {
+  "titel": "Ähnliche Dreiecke",
+  "themen": [
+   "msa-aehnlichkeit"
+  ],
+  "erklaerung": "Bei ähnlichen Dreiecken sind alle Seiten mit demselben Faktor vergrößert. Such zwei Seiten, die zusammengehören, und teile sie. Geh bei beiden Seiten vom selben Eckpunkt aus.",
+  "beispiel": "Seiten 4 cm und 6 cm, die Seite zu 4 cm ist 12 cm lang: Faktor 3, also gehört zu 6 cm die Länge 18 cm."
  }
 }

@@ -4,7 +4,7 @@
 const ROOT = new URL(self.registration.scope).pathname;
 const seg = ROOT.split('/')[1] || '';
 const NS = /^lumen-[a-z0-9]{1,20}$/.test(seg) ? seg : 'lumen';
-const CACHE = NS + '-v27';
+const CACHE = NS + '-v28';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/map.css', 'css/flame.css', 'css/gp.css',
   'js/app.js', 'js/store.js', 'js/lock.js', 'js/content.js', 'js/learn.js', 'js/map.js', 'js/tasks.js', 'js/session.js', 'js/media.js', 'js/album.js', 'js/write.js', 'js/probe.js', 'js/ns.js', 'js/gp-text.js', 'js/gp-daten.js', 'js/gp-uhr.js', 'js/gp-versuch.js', 'js/gp-punkte.js', 'js/gp-auswertung.js', 'js/gp-ton.js', 'js/gp-start.js', 'js/gp-lauf.js', 'js/gp-korrektur.js', 'js/gp-ergebnis.js', 'js/gp-bausteine.js', 'js/spick.js', 'js/duel.js', 'js/nav.js', 'js/ui.js', 'js/profile.js', 'js/modus.js', 'js/fsrs.js', 'js/focus.js', 'js/review.js', 'js/hub.js', 'vendor/ts-fsrs/ts-fsrs.umd.js', 'js/own.js', 'js/exams.js', 'js/trainer.js', 'js/fahrplan.js', 'js/plan.js', 'js/packs.js', 'js/kids.js', 'js/home.js', 'js/mapview.js', 'js/repeat.js', 'js/flame.js',

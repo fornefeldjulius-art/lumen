@@ -3,6 +3,7 @@
 import { h, pageHead, row, group, fold, toast } from './ui.js';
 import { speichern } from './gp-versuch.js';
 import { schrittGutschreiben, themenNachProbe } from './gp-daten.js';
+import { innen } from './gp-text.js';
 import { pruefeAufgabe, ergebnisVorschlag, kriterienVon, wertVon, ergebnis, werZaehlt } from './gp-punkte.js';
 import { sprachPunkte, woerter, fehlerSumme, FEHLERARTEN, textZur, offenText, augenmass, naechsteSchritte, themenFuer } from './gp-auswertung.js';
 import { extern, merk, UMFANG, tag, punkte, minuten, knopf, mitZeilen, teileFuer, aufgabenIn, zuUebertragen, wahlen, istEn, vollbild, nachlesen, aufgabeEl, aufgabeKopf, antwortEl, loesungEl, warumEl, materialEl, textfeld, bogenName, heftKnopf, vonPunkten } from './gp-bausteine.js';
@@ -17,7 +18,7 @@ const loesung = (c, a) => c.L.loesungen[a.id] || {};
 export function renderUebertragen(box, c) {
   const { v, probe, eintrag } = c, gruppen = wahlen(teileFuer(v, probe)), l = zuUebertragen(v, probe);
   box.append(pageHead(l.length ? 'Antworten übertragen' : 'Eine Frage noch', { back: ['/pruefen', 'Prüfungen'], sub: eintrag.titel }));
-  if (l.length) box.append(h('p', null, 'Trag ein, was auf deinem Papier steht. Lange Texte und kurze Antworten brauchst du nicht abzutippen.'));
+  if (l.length) box.append(h('p', null, 'Trag ein, was auf deinem Papier steht. Ganze Sätze und lange Texte brauchst du nicht abzutippen.'));
   const fertig = knopf(l.length ? 'Übertragung fertig' : 'Weiter', 'btn primary wide', async () => {
     fertig.disabled = true;
     v.stand = 'korrektur';
@@ -45,8 +46,28 @@ function eingaben(c, l, nachAenderung) {
     return k;
   });
 }
+// Nach einer Änderung passen gemerkte Vorschläge nicht mehr: neu rechnen. In einem fertigen Schritt zählt sonst weiter der alte Punkt.
+function vorschlaegeNeu(c, alt) {
+  const ort = c.v.punkte.ich, geaendert = [];
+  for (const a of alleAufgabenVon(c)) {
+    const vorher = alt[a.id], jetzt = c.v.antworten[a.id];
+    if (JSON.stringify(vorher || null) === JSON.stringify(jetzt || null)) continue;
+    const l = loesung(c, a), schritt = c.schritte.find(s => (s.aufgaben || []).includes(a.id)), fertig = !!(schritt && schritt.fertig);
+    const weg = id => { if (fertig) ort[id] = { ...ort[id], p: 0 }; else delete ort[id]; geaendert.push(a.nr); };
+    for (const k of kriterienVon(c.probe, c.L, c.v).filter(x => x.aufgabe === a.id)) {
+      if (!ort[k.id] || ort[k.id].p == null) continue;
+      if (k.art === 'ergebnis') {
+        const war = ergebnisVorschlag(a, l, vorher), ist = ergebnisVorschlag(a, l, jetzt);
+        if (war === ist || ort[k.id].p !== (war || 0)) continue; // selbst anders bewertet
+        if (ist > 0) { ort[k.id] = { p: ist }; geaendert.push(a.nr); } else weg(k.id);
+      } else if (ort[k.id].p > 0 && kreuzFehler(c, a, jetzt)) weg(k.id);
+    }
+  }
+  if (geaendert.length) toast(`Prüf die Punkte noch einmal: Aufgabe ${[...new Set(geaendert)].join(', ')}.`);
+}
 function antwortenAendern(c) {
-  const seite = vollbild('Antworten ändern', { beimSchliessen: () => { notiz(c); sichern(c).then(c.neu); } });
+  const alt = JSON.parse(JSON.stringify(c.v.antworten));
+  const seite = vollbild('Antworten ändern', { beimSchliessen: () => { vorschlaegeNeu(c, alt); notiz(c); sichern(c).then(c.neu); } });
   seite.zeig([h('p', null, 'Nur für Tippfehler beim Übertragen. An der Probe steht danach „nachträglich geändert“.'),
     ...eingaben(c, zuUebertragen(c.v, c.probe).filter(a => alleAufgabenVon(c).includes(a) || a.format !== 'text'), () => { if (!c.v.vermerke.includes('nachträglich geändert')) c.v.vermerke.push('nachträglich geändert'); })],
   [knopf('Fertig', 'btn primary wide', () => seite.zu())]);
@@ -118,7 +139,7 @@ function zweifel(c, a) {
 
 // ---------- Automatisch ausgewertete Aufgaben ----------
 function hoerstelle(c, a) {
-  for (const t of c.L.hoertexte || []) if (t.stellen && t.stellen[a.id]) { const p = h('p', 'small', `Im Hörtext: “${t.stellen[a.id]}”`); return p; }
+  for (const t of c.L.hoertexte || []) if (t.stellen && t.stellen[a.id]) { const p = h('p', 'small', `Im Hörtext: “${innen(t.stellen[a.id], true).replace(/'/g, '’')}”`); return p; }
   return null;
 }
 function hoertexte(c) {
@@ -128,12 +149,12 @@ function automatisch(c) {
   const seite = vollbild('Automatisch ausgewertet', { beimSchliessen: c.neu });
   seite.zeig([...alleAufgabenVon(c).filter(a => a.auswertung === 'automatisch').map(a => {
     const l = loesung(c, a), ant = c.v.antworten[a.id], r = pruefeAufgabe(a, l, ant), k = h('section', 'card stack-s'), w = warumEl(a, l, c.probe);
-    k.append(aufgabeKopf(a, c.probe), h('p', 'gp-marke ' + (r.punkte === a.punkte ? 'gp-gut' : 'gp-weniger'), `${r.punkte} von ${vonPunkten(a.punkte)}`), antwortEl(a, ant, c.probe, c.v.arbeitsweise === 'druck'), loesungEl(a, l, c.probe));
+    k.append(aufgabeKopf(a, c.probe), aufgabeInhalt(a, c), h('p', 'gp-marke ' + (r.punkte === a.punkte ? 'gp-gut' : 'gp-weniger'), `${r.punkte} von ${vonPunkten(a.punkte)}`), antwortEl(a, ant, c.probe, c.v.arbeitsweise === 'druck'), loesungEl(a, l, c.probe));
     const s = hoerstelle(c, a); if (s) k.append(s);
     if (w) k.append(fold(a.format === 'richtigfalsch' ? 'Warum?' : 'Warum die anderen nicht passen', w));
     k.append(zweifel(c, a));
     return k;
-  }), ...hoertexte(c)]);
+  }), ...(c.v.stand === 'fertig' ? hoertexte(c) : [])]);
 }
 
 // ---------- Ein Schritt ----------
@@ -183,12 +204,14 @@ function nachschlagen(c, ids) {
 }
 
 // Schreibt man mehrere einzelne Texte, zum Beispiel in Englisch 5.1 bis 5.3?
-const mehrereTexte = c => alleAufgabenVon(c).filter(a => a.format === 'text').length > 1;
+const mehrereTexte = c => istEn(c.probe) && alleAufgabenVon(c).filter(a => a.format === 'text').length > 1;
 // Kreuz falsch oder gar nicht gesetzt: Dann hilft auch ein guter Beleg nicht. Auf Papier kann ein leeres Feld auch „nicht übertragen“ heißen.
 function kreuzFehler(c, a, ant) {
+  const w = ant && ant.w, papier = a.eingabe === 'papier' || c.v.arbeitsweise === 'druck', leer = w == null || w === '' || (typeof w === 'object' && !Object.values(w).some(x => x != null && String(x).trim() !== ''));
+  if (a.format === 'kurz' || a.format === 'einsetzen') return papier || (ant && String(ant.t || '').trim()) || !leer ? '' : 'Du hast nichts geschrieben.';
   if (!a.beleg) return '';
-  const w = ant && ant.w, leer = w == null || w === '' || (typeof w === 'object' && !Object.keys(w).length);
-  if (leer) return a.eingabe === 'papier' || c.v.arbeitsweise === 'druck' ? '' : 'Das Kreuz fehlt.';
+  if (leer) return papier ? '' : 'Das Kreuz fehlt.';
+  if (!papier && !String(ant.beleg || '').trim()) return 'Der Beleg fehlt.';
   return pruefeAufgabe(a, loesung(c, a), ant).richtig ? '' : 'Das Kreuz stimmt nicht.';
 }
 // Ein Kriterium mit großen Knöpfen je Punktwert. ort: { ich: … } im Versuch
@@ -234,15 +257,15 @@ function selbstAufgabe(c, a, ks, wer, nach, opt = {}) {
   k.append(aufgabeKopf(a, c.probe));
   if (a.format !== 'text' && !opt.kompakt) {
     k.append(aufgabeInhalt(a, c));
-    k.append(antwortEl(a, ant, c.probe, c.v.arbeitsweise === 'druck'));
+    const ihre = antwortEl(a, ant, c.probe, c.v.arbeitsweise === 'druck'); if (wer !== 'ich') ihre.querySelector('.eyebrow').textContent = 'Antwort'; k.append(ihre);
   }
   if (!opt.kompakt && (eigen || a.format === 'rechnung' || a.format === 'kurz')) {
     // Kurze Antworten und Rechenwege stehen neben der Lösung
     k.append(loesungEl(a, l, c.probe));
     const stelle = hoerstelle(c, a); if (stelle) k.append(stelle);
+    if (fehler) k.append(h('p', 'small', fehler + ' Dann gibt es 0 Punkte.'));
     if (a.beleg) {
-      if (fehler) k.append(h('p', 'small', fehler + ' Dann gibt es 0 Punkte.'));
-      else if (ant && ant.w != null && ant.w !== '') k.append(h('p', 'small', 'Das Kreuz stimmt. Prüf jetzt noch den Beleg.'));
+      if (!fehler && ant && ant.w != null && ant.w !== '') k.append(h('p', 'small', 'Das Kreuz stimmt. Prüf jetzt noch den Beleg.'));
       k.append(h('p', 'muted small', 'Der Beleg ist ein Zitat, auch gekürzt. Eine Zeilenangabe allein gibt 0 Punkte.'));
     }
     if (a.format === 'rechnung') k.append(h('p', 'muted small', 'Andere richtige Wege zählen voll. Rechnest du mit einem falschen Zwischenwert richtig weiter, zählen die weiteren Schritte.'));
@@ -332,7 +355,7 @@ function zaehler(name, wert, aendern) {
 }
 function spracheSchritt(c, s, kann) {
   const sp = c.v.sprache, out = [], zwei = s.art === 'sprache2';
-  if (!zwei) out.push(h('p', null, 'Das geht am besten morgen, mit frischem Blick. Geh deinen Text zweimal durch und achte jedes Mal nur auf eine Sache.'));
+  if (!zwei) out.push(h('p', null, 'Das geht am besten morgen, mit frischem Blick. Geh deinen Text zweimal durch und achte jedes Mal nur auf das, was im Durchgang steht.'));
   else out.push(h('p', null, 'Noch zwei Durchgänge. Achte wieder jedes Mal nur auf eine Sache.'));
   DURCHGANG[s.art].forEach((arten, i) => {
     const k = h('section', 'card stack-s'); k.append(h('h2', null, NAMEN[s.art][i]));

@@ -138,6 +138,8 @@ export function tafel(v, P, jetzt) {
   if (v.fristen.ende != null) return { teil1Bis: v.stand === 'teil1' && v.fristen.teil1 != null ? v.fristen.teil1 + plus : null, ende: v.fristen.ende + plus, etwa: false };
   if (v.abgaben.ende != null) return { teil1Bis: null, ende: v.abgaben.ende, etwa: false };
   const danach = v.umfang === 'komplett' ? P.fristen.endeNachTeil1 * MIN : 0; // ab dem Ende der Aufnahme
+  // Läuft die Aufnahme schon, ist ihre echte Länge bekannt
+  if (v.ton && v.ton.dauer > 0) return { teil1Bis: null, ende: jetzt + Math.max(0, v.ton.dauer - (v.ton.stelle || 0)) * 1000 + danach, etwa: true };
   return { teil1Bis: null, ende: Math.max(v.start + pausenMs(v) + plus + richtwert(P) * MIN, jetzt) + danach, etwa: true };
 }
 

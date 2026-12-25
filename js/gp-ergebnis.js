@@ -18,7 +18,7 @@ export function balken(bereiche, c, r) {
     if ((c.P.umrechnung || {})[b.id] && !offen) { const n = richtigeIn(c, b.id); z.append(h('p', 'muted small', `${n.da} von ${n.alle} richtig, das sind ${punkte(b.punkte)}.`)); }
     d.append(z);
   }
-  if (r && r.offen.length && r.automatisch === 0 && !bereiche.some(b => !b.offen)) d.append(h('p', 'muted small', 'Hier bewertest du alles selbst.'));
+  if (r && r.offen.length && !aufgabenIn(teileFuer(c.v, c.probe, true), c.v).some(a => a.auswertung === 'automatisch') && !bereiche.some(b => !b.offen)) d.append(h('p', 'muted small', 'Hier bewertest du alles selbst.'));
   return d;
 }
 // Richtige Einheiten vor der Umrechnung
@@ -91,7 +91,7 @@ function werteVergleich(c) {
 
 // ---------- Drei nächste Schritte ----------
 function schrittKarte(c, x, i) {
-  const k = h('section', 'card stack-s'), stand = x.max ? `${x.titel}: ${x.punkte} von ${punkte(x.max)}.` : `${x.titel}.`;
+  const k = h('section', 'card stack-s'), stand = x.max ? `${x.titel}: ${x.punkte} von ${vonPunkten(x.max)}.` : `${x.titel}.`;
   k.append(h('h3', null, x.art === 'absatz' ? `${x.titel}.` : stand));
   if (x.art === 'absatz') {
     k.append(h('p', null, `${x.kriterium.titel}: ${x.punkte} von ${vonPunkten(x.max)}${x.absatz ? `, ${stelleVon(c, x)}` : ''}.`));
@@ -120,7 +120,7 @@ async function ueben(c, x) {
 // „Aufgabe 5.2, Absatz 1“, wenn es mehrere Texte gibt
 function stelleVon(c, x) {
   const l = aufgabenIn(teileFuer(c.v, c.probe, true), c.v).filter(a => a.format === 'text'), a = l.find(y => y.id === x.kriterium.aufgabe);
-  return (l.length > 1 && a ? `Aufgabe ${a.nr}, ` : '') + `Absatz ${x.absatz}`;
+  return (c.probe.fach === 'englisch' && l.length > 1 && a ? `Aufgabe ${a.nr}, ` : '') + `Absatz ${x.absatz}`;
 }
 // Alten und neuen Absatz mit demselben Kriterium bewerten. Die Probe selbst ändert sich dadurch nicht.
 function absatzNeu(c, x) {

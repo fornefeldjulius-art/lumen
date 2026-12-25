@@ -10,7 +10,7 @@ const LEER = /[\s\u00a0\u2000-\u200b\u202f\u205f\u2060\ufeff]+/g;
 const BRUCH = /[¼-¾⅐-⅞]/g; // ein Zeichen wie ½
 const HOCH = '⁰¹²³⁴⁵⁶⁷⁸⁹';
 // Einheiten, die hinter einer Zahl stehen dürfen. Ob sie passen, zählt nicht hier, sondern bei den Punkten für Maßeinheiten.
-const WORT = '(?:mm|cm|dm|m|km|ha|a|ml|cl|dl|l|hl|mg|g|kg|t|s|sek|sekunden?|min|minuten?|h|std|stunden?|d|tage?n?|wochen?|monate?n?|jahre?n?|€|eur|euros?|ct|cents?|%|prozent|°c?|grad|v|a|w|kw|kwh|j|kj|n|meter|zentimeter|kilometer|liter|gramm|kilogramm|tonnen?|stück|mal)';
+const WORT = '(?:mm|cm|dm|m|km|ha|a|qmm|qcm|qdm|qm|qkm|ccm|cbm|ml|cl|dl|l|hl|mg|g|kg|t|s|sek|sekunden?|min|minuten?|h|std|stunden?|d|tage?n?|wochen?|monate?n?|jahre?n?|€|eur|euros?|ct|cents?|%|prozent|°c?|grad|v|a|w|kw|kwh|j|kj|n|meter|zentimeter|kilometer|liter|gramm|kilogramm|tonnen?|stück|mal)';
 const EINHEIT = new RegExp(`^${WORT}(?:\\^?[23²³])?(?:(?:/|pro|je)${WORT}(?:\\^?[23²³])?)?$`);
 
 function normal(s) {
@@ -40,7 +40,7 @@ export function zahlOk(eingabe, feld) {
   if (Array.isArray(feld.gleich) && feld.gleich.some(g => eng(g) && eng(g) === eng(s))) return true;
   s = s.replace(/^[a-z] ?= ?/, '').replace(/^(?:≈|~|=|ca\.?|etwa|rund|ungefähr) ?/, '').replace(/^€ ?/, '');
   const vor = /^[+-]/.test(s) ? s[0] : '';
-  s = s.slice(vor.length).trim();
+  s = s.slice(vor.length).trim().replace(/^(\d+) ?: ?(\d+)$/, '$1/$2'); // „5 : 6“ ist auch ein Bruch
   // Zahl und Einheit trennen: längster Anfang, der eine Zahl ist und dessen Rest nichts oder eine Einheit ist
   const eigene = normal(feld.einheit).replace(/ /g, ''), von = Number(feld.von ?? feld.wert), bis = Number(feld.bis ?? feld.wert);
   if (!Number.isFinite(von) || !Number.isFinite(bis)) return false;

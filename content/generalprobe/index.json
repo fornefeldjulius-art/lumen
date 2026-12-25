@@ -41,6 +41,45 @@
    ]
   },
   {
+   "id": "msa-deutsch-2",
+   "ordner": "msa/deutsch-2",
+   "titel": "Deutsch Probe 2",
+   "abschluss": "MSA",
+   "fach": "deutsch",
+   "nr": 2,
+   "inhalt": "8b674e956f",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen-a.pdf",
+    "korrekturbogen-b.pdf",
+    "loesungen.json",
+    "material-1.svg"
+   ]
+  },
+  {
+   "id": "msa-deutsch-3",
+   "ordner": "msa/deutsch-3",
+   "titel": "Deutsch Probe 3",
+   "abschluss": "MSA",
+   "fach": "deutsch",
+   "nr": 3,
+   "inhalt": "25c8a969bd",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen-a.pdf",
+    "korrekturbogen-b.pdf",
+    "loesungen.json",
+    "material-1.svg",
+    "material-2.svg"
+   ]
+  },
+  {
    "id": "msa-englisch-1",
    "ordner": "msa/englisch-1",
    "titel": "Englisch Probe 1",
@@ -59,6 +98,42 @@
    ]
   },
   {
+   "id": "msa-englisch-2",
+   "ordner": "msa/englisch-2",
+   "titel": "Englisch Probe 2",
+   "abschluss": "MSA",
+   "fach": "englisch",
+   "nr": 2,
+   "inhalt": "cd5e0cce86",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "ton.mp3"
+   ]
+  },
+  {
+   "id": "msa-englisch-3",
+   "ordner": "msa/englisch-3",
+   "titel": "Englisch Probe 3",
+   "abschluss": "MSA",
+   "fach": "englisch",
+   "nr": 3,
+   "inhalt": "d8652d2a2a",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "ton.mp3"
+   ]
+  },
+  {
    "id": "msa-mathe-1",
    "ordner": "msa/mathe-1",
    "titel": "Mathe Probe 1",
@@ -66,6 +141,51 @@
    "fach": "mathe",
    "nr": 1,
    "inhalt": "f4f6e7e072",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "material-1.svg",
+    "material-2.svg",
+    "material-3.svg",
+    "material-4.svg",
+    "material-5.svg"
+   ]
+  },
+  {
+   "id": "msa-mathe-2",
+   "ordner": "msa/mathe-2",
+   "titel": "Mathe Probe 2",
+   "abschluss": "MSA",
+   "fach": "mathe",
+   "nr": 2,
+   "inhalt": "cf00421c9f",
+   "geprueft": false,
+   "dateien": [
+    "aufgaben.json",
+    "heft-teil-1.pdf",
+    "heft-teil-2.pdf",
+    "korrekturbogen.pdf",
+    "loesungen.json",
+    "material-1.svg",
+    "material-2.svg",
+    "material-3.svg",
+    "material-4.svg",
+    "material-5.svg",
+    "material-6.svg"
+   ]
+  },
+  {
+   "id": "msa-mathe-3",
+   "ordner": "msa/mathe-3",
+   "titel": "Mathe Probe 3",
+   "abschluss": "MSA",
+   "fach": "mathe",
+   "nr": 3,
+   "inhalt": "28ca596ab9",
    "geprueft": false,
    "dateien": [
     "aufgaben.json",

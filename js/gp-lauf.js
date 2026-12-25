@@ -97,7 +97,7 @@ export async function oeffneLauf(v) {
     zeichne();
     takter = setInterval(takt, 1000);
     if (hoertZu(v, probe)) tonVorbereiten();
-    const dunkel = () => { if (!zu) melden('bildschirm', 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS); };
+    const dunkel = () => { if (zu || merk('schirm') === v.id) return; merk('schirm', v.id); melden('bildschirm', 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS); };
     const an = await bildschirmAn(dunkel);
     if (!an.ok) dunkel();
   }

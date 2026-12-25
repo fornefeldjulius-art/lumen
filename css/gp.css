@@ -43,6 +43,9 @@
 .gp-felder > .muted.small { margin-top: var(--s2); }
 .gp-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
 .gp-liste li { display: grid; grid-template-columns: var(--s5) minmax(0, 1fr); gap: var(--s2); overflow-wrap: anywhere; }
+.gp-liste li > :only-child { grid-column: 1 / -1; } /* ohne Nummer davor */
+.gp-vers { display: block; padding-left: 1.5em; text-indent: -1.5em; } /* Fortsetzung einer langen Verszeile ist eingerückt */
+.gp-kriterium button:disabled { opacity: .4; }
 .gp-zwei { display: grid; gap: var(--s4); }
 .gp-rf { display: grid; gap: var(--s2); padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
 .gp-rf:first-child { padding-top: 0; }
@@ -81,7 +84,7 @@ input.gp-feld-luecke { width: 144px; }
 .gp-gross .gp-img { width: 760px; max-width: none; }
 .gp-bild-knopf { padding-left: 0; font-size: var(--t-s); }
 .gp-fehlt { border: 1px dashed var(--muted); border-radius: var(--r-s); padding: var(--s4); justify-items: start; }
-.gp-tab-rahmen { overflow-x: auto; }
+.gp-tab-rahmen { overflow-x: auto; padding-right: 1px; }
 .gp-tab { border-collapse: collapse; min-width: 100%; font-size: var(--t-s); font-variant-numeric: tabular-nums; }
 .gp-tab th, .gp-tab td { border: 1px solid var(--line); padding: var(--s2) var(--s3); text-align: left; vertical-align: top; }
 .gp-tab th { background: var(--bg); }

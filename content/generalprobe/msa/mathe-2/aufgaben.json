@@ -1,0 +1,933 @@
+{
+ "format": 1,
+ "id": "msa-mathe-2",
+ "abschluss": "MSA",
+ "fach": "mathe",
+ "nr": 2,
+ "titel": "Mathe Probe 2",
+ "materialien": {
+  "s1": {
+   "art": "grafik",
+   "reiter": "Skizze 7",
+   "titel": "Das Dach des Zelts",
+   "datei": "material-4.svg",
+   "alt": "Schrägbild eines Dachs in Form einer Pyramide mit quadratischer Grundfläche auf Pfosten. Beschriftet sind 6 m Seitenlänge, 2,5 m Höhe, die Höhe k einer Seitenfläche, der Winkel α zwischen k und der Grundfläche und die Kante e",
+   "quelle": "Eigene Skizze"
+  },
+  "s2": {
+   "art": "grafik",
+   "reiter": "Bild 8",
+   "titel": "Zwei Modelle für den Abbau",
+   "datei": "material-5.svg",
+   "alt": "Koordinatensystem für die ersten 8 Stunden mit dem Koffein in mg. Modell K ist eine fallende Kurve, Modell L eine fallende Gerade. Beide beginnen bei 160",
+   "quelle": "Eigene Zeichnung"
+  },
+  "s3": {
+   "art": "grafik",
+   "reiter": "Baum 9",
+   "titel": "Baumdiagramm zu den zwei Prüfungen",
+   "datei": "material-6.svg",
+   "alt": "Baumdiagramm mit zwei Stufen. Erste Stufe Schale: in Ordnung mit A, Fehler mit 5 %. Zweite Stufe Verschluss, bei beiden Ästen gleich: in Ordnung mit B, Fehler mit 2 %",
+   "quelle": "Eigene Zeichnung"
+  }
+ },
+ "teile": [
+  {
+   "nr": 1,
+   "titel": "Kurze Aufgaben",
+   "hinweis": "Ohne Taschenrechner und ohne Formelsammlung. Die Aufgaben hängen nicht zusammen.",
+   "gruppen": [
+    {
+     "id": "g1",
+     "titel": "Aufgabe 1",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m2-1a",
+       "nr": "1a",
+       "auftrag": "Ordne jeder Zahl die passende Schreibweise mit Zehnerpotenz zu. Zwei Schreibweisen bleiben übrig.",
+       "punkte": 2,
+       "format": "zuordnen",
+       "links": [
+        {
+         "id": "1",
+         "text": "0,0045"
+        },
+        {
+         "id": "2",
+         "text": "45 000"
+        },
+        {
+         "id": "3",
+         "text": "0,045"
+        }
+       ],
+       "rechts": [
+        {
+         "id": "a",
+         "text": "4,5 · 10⁴"
+        },
+        {
+         "id": "b",
+         "text": "4,5 · 10⁻²"
+        },
+        {
+         "id": "c",
+         "text": "4,5 · 10³"
+        },
+        {
+         "id": "d",
+         "text": "4,5 · 10⁻³"
+        },
+        {
+         "id": "e",
+         "text": "4,5 · 10⁻⁴"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-potenzen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-1b",
+       "nr": "1b",
+       "auftrag": "Ein Blatt Papier ist etwa 0,1 mm dick. Wie hoch wäre ein Stapel aus 5 Millionen Blättern? Kreuze an.",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "50 m"
+        },
+        {
+         "id": "b",
+         "text": "500 m"
+        },
+        {
+         "id": "c",
+         "text": "5 km"
+        },
+        {
+         "id": "d",
+         "text": "500 km"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-potenzen",
+        "msa-brueche"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "titel": "Aufgabe 2",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m2-2a",
+       "nr": "2a",
+       "auftrag": "Welcher Term ist gleich (2x − 3)²? Kreuze an.",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "4x² − 9"
+        },
+        {
+         "id": "b",
+         "text": "4x² − 12x − 9"
+        },
+        {
+         "id": "c",
+         "text": "4x² − 12x + 9"
+        },
+        {
+         "id": "d",
+         "text": "4x² − 6x + 9"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-terme"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-2b",
+       "nr": "2b",
+       "auftrag": "Vereinfache den Term so weit wie möglich. Notiere deinen Lösungsweg.\n**(x + 5)² − x · (x + 4)**",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-terme"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "titel": "Aufgabe 3",
+     "einleitung": "Die Kreisdiagramme zeigen, welche Tiere in zwei Tierheimen leben. Im Tierheim Nord sind es 40 Tiere, im Tierheim Süd 120 Tiere.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m2-3a",
+       "nr": "3a",
+       "auftrag": "Kreuze bei jeder Aussage an, ob sie richtig oder falsch ist.",
+       "punkte": 2,
+       "format": "richtigfalsch",
+       "aussagen": [
+        {
+         "id": "1",
+         "text": "In Nord leben 20 Katzen."
+        },
+        {
+         "id": "2",
+         "text": "In Süd leben weniger Katzen als in Nord."
+        },
+        {
+         "id": "3",
+         "text": "In Süd leben 15 Hunde mehr als in Nord."
+        },
+        {
+         "id": "4",
+         "text": "In Süd leben 30 Kleintiere."
+        }
+       ],
+       "grafik": "material-1.svg",
+       "alt": "Zwei Kreisdiagramme mit den Anteilen von Katzen, Hunden und Kleintieren. Tierheim Nord mit 40 Tieren: 50 %, 30 % und 20 %. Tierheim Süd mit 120 Tieren: 30 %, 45 % und 25 %",
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-prozent",
+        "msa-statistik"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-3b",
+       "nr": "3b",
+       "auftrag": "Auch für das Tierheim West soll ein Kreisdiagramm gezeichnet werden. 15 % der Tiere dort sind Vögel. Berechne, wie groß der Winkel für die Vögel sein muss.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Winkel für die Vögel",
+         "einheit": "°"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-prozent",
+        "msa-statistik"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "titel": "Aufgabe 4",
+     "einleitung": "Das Bild zeigt einen grauen Ring. Der äußere Kreis hat den Durchmesser 10 cm. Der Ring ist überall 2 cm breit.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m2-4a",
+       "nr": "4a",
+       "auftrag": "Welcher Term gibt den Flächeninhalt eines Kreises mit dem Durchmesser 10 cm an? Kreuze an.",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "25 · π cm²"
+        },
+        {
+         "id": "b",
+         "text": "100 · π cm²"
+        },
+        {
+         "id": "c",
+         "text": "10 · π cm²"
+        },
+        {
+         "id": "d",
+         "text": "5 · π cm²"
+        }
+       ],
+       "grafik": "material-2.svg",
+       "alt": "Grauer Ring zwischen zwei Kreisen mit demselben Mittelpunkt M. Der äußere Durchmesser ist mit 10 cm beschriftet, die Breite des Rings mit 2 cm",
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-flaechen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-4b",
+       "nr": "4b",
+       "auftrag": "Bestimme den Flächeninhalt des grauen Rings als Vielfaches von π. Notiere deinen Lösungsweg.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Flächeninhalt des Rings",
+         "einheit": "· π cm²"
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-flaechen"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "titel": "Aufgabe 5",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m2-5a",
+       "nr": "5a",
+       "auftrag": "Zu einem linearen Gleichungssystem gehören die beiden Geraden g und h. Lies die Lösung des Gleichungssystems aus dem Bild ab.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "x",
+         "einheit": ""
+        },
+        {
+         "id": "y",
+         "label": "y",
+         "einheit": ""
+        }
+       ],
+       "grafik": "material-3.svg",
+       "alt": "Koordinatensystem mit Gitter und zwei Geraden g und h, die sich schneiden",
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-lgs",
+        "msa-linear"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-5b",
+       "nr": "5b",
+       "auftrag": "Im Kino zahlen 1 Erwachsener und 3 Kinder zusammen 35 €. 2 Erwachsene und 1 Kind zahlen zusammen 30 €. Bestimme, was eine Karte für Erwachsene und was eine Karte für Kinder kostet. Notiere deinen Lösungsweg.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "e",
+         "label": "Karte für Erwachsene",
+         "einheit": "€"
+        },
+        {
+         "id": "k",
+         "label": "Karte für Kinder",
+         "einheit": "€"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-lgs",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "titel": "Aufgabe 6",
+     "einleitung": "Tim macht im Sportunterricht fünf Weitsprünge.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m2-6a",
+       "nr": "6a",
+       "auftrag": "Bestimme den Median der fünf Weiten.",
+       "punkte": 1,
+       "format": "zahl",
+       "tabelle": {
+        "kopf": [
+         "Sprung",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ],
+        "zeilenDaten": [
+         [
+          "Weite",
+          "4,10 m",
+          "3,60 m",
+          "4,30 m",
+          "3,70 m",
+          "3,80 m"
+         ]
+        ]
+       },
+       "felder": [
+        {
+         "id": "x",
+         "label": "Median",
+         "einheit": "m"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-statistik"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-6b",
+       "nr": "6b",
+       "auftrag": "Beim Messen ist ein Fehler passiert: Der weiteste Sprung war in Wahrheit 4,80 m weit. Tim behauptet: „Dann werden Median und Mittelwert größer.“ Hat Tim recht? Begründe deine Antwort.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-statistik"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Aufgaben mit Kontext",
+   "hinweis": "Jetzt darfst du Taschenrechner und Formelsammlung benutzen. Schreib deine Rechenwege auf. Du kannst jede Teilaufgabe lösen, auch wenn dir die davor fehlt. Steht in einer Aufgabe nichts zum Runden, geht das Ergebnis genau auf.",
+   "gruppen": [
+    {
+     "id": "g7",
+     "titel": "Aufgabe 7",
+     "einleitung": "Auf einem Campingplatz steht ein großes Zelt als Treffpunkt. Das Dach hat die Form einer Pyramide. Die Grundfläche ist ein Quadrat mit 6 m langen Seiten. Das Dach ist 2,5 m hoch, die Spitze liegt genau über der Mitte. Die Pfosten unter dem Dach gehören nicht zur Pyramide.",
+     "bereich": "teil2",
+     "materialien": [
+      "s1"
+     ],
+     "aufgaben": [
+      {
+       "id": "m2-7a",
+       "nr": "7a",
+       "auftrag": "In jeder Seitenfläche des Dachs steht die Höhe k senkrecht auf der Grundseite. Bestätige durch eine Rechnung, dass k ungefähr 3,9 m lang ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-pythagoras",
+        "msa-koerper"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-7b",
+       "nr": "7b",
+       "auftrag": "Nur die vier Seitenflächen des Dachs werden mit Stoff bespannt. Für Nähte und Reste braucht man zusätzlich 10 % der Dachfläche. Berechne, wie viele Quadratmeter Stoff man insgesamt braucht. Rechne mit k = 3,9 m und runde erst am Ende auf eine Stelle nach dem Komma.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Stoff insgesamt",
+         "einheit": "m²"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-flaechen",
+        "msa-koerper",
+        "msa-prozent"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-7c",
+       "nr": "7c",
+       "auftrag": "Unter dem Dach sammelt sich warme Luft, bis die ganze Pyramide damit gefüllt ist. Ein Lüfter bläst in jeder Minute 4 m³ Luft hinaus. Berechne zuerst das Volumen der Pyramide und dann, wie viele Minuten der Lüfter für diese Luftmenge braucht.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Zeit",
+         "einheit": "min"
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-7d",
+       "nr": "7d",
+       "auftrag": "Der Hersteller schreibt vor: Jede Seitenfläche muss mindestens 35° geneigt sein, damit Regen gut abläuft. In der Skizze ist das der Winkel α. Prüfe durch eine Rechnung, ob er groß genug ist. Runde den Winkel auf ganze Grad.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Winkel α",
+         "einheit": "°"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-trigonometrie"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-7e",
+       "nr": "7e",
+       "auftrag": "Von jeder der vier Ecken führt eine Stange e zur Spitze des Dachs. Berechne, wie viele Meter Stange man für alle vier zusammen braucht. Rechne mit k = 3,9 m und runde erst am Ende auf eine Stelle nach dem Komma.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Alle vier Stangen zusammen",
+         "einheit": "m"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-pythagoras",
+        "msa-koerper"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-7f",
+       "nr": "7f",
+       "auftrag": "Das Dach eines anderen Zelts hat auch eine quadratische Grundfläche mit 6 m langen Seiten, es ist aber höher. Seine vier dreieckigen Seitenflächen sind zusammen genau 60 m² groß. Berechne, wie hoch dieses Dach ist.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Höhe des Dachs",
+         "einheit": "m"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-gleichungen",
+        "msa-pythagoras",
+        "msa-koerper"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g8",
+     "titel": "Aufgabe 8",
+     "einleitung": "Frau Kaya trinkt um 14 Uhr einen großen Becher Kaffee. In diesem Modell sind sofort danach 160 mg (Milligramm) Koffein in ihrem Körper. In jeder Stunde werden 13 % des Koffeins abgebaut, das noch da ist. Das Modell hat die Gleichung:\n**K(t) = 160 · 0,87ᵗ**\nDabei ist t die Zeit in Stunden nach 14 Uhr und K(t) die Koffeinmenge in mg. Wie schnell der Abbau wirklich geht, ist von Mensch zu Mensch verschieden.",
+     "bereich": "teil2",
+     "materialien": [
+      "s2"
+     ],
+     "aufgaben": [
+      {
+       "id": "m2-8a",
+       "nr": "8a",
+       "auftrag": "Berechne, wie viel Koffein nach einer Stunde und nach zwei Stunden noch im Körper ist. Runde auf eine Stelle nach dem Komma.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "a",
+         "label": "Nach 1 Stunde",
+         "einheit": "mg"
+        },
+        {
+         "id": "b",
+         "label": "Nach 2 Stunden",
+         "einheit": "mg"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-exponential",
+        "msa-prozent"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-8b",
+       "nr": "8b",
+       "auftrag": "Bei einer anderen Person gilt nach einer kleinen Tasse Kaffee die Gleichung **P(t) = 90 · 0,85ᵗ**. Auch hier ist t die Zeit in Stunden und P(t) die Koffeinmenge in mg. Erkläre, was die Zahlen 90 und 0,85 für das Koffein im Körper dieser Person bedeuten.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-8c",
+       "nr": "8c",
+       "auftrag": "Für einen Kollegen mit 100 mg Koffein rechnet Frau Kaya mit einer Tabellenkalkulation. Bei ihm werden wie bei Frau Kaya in jeder Stunde 13 % abgebaut. Welche Formeln berechnen den Wert in Zelle B4? Kreuze bei jeder Formel an: „richtig“, wenn sie passt, „falsch“, wenn sie nicht passt.",
+       "punkte": 2,
+       "format": "richtigfalsch",
+       "aussagen": [
+        {
+         "id": "1",
+         "text": "=B3*0,13"
+        },
+        {
+         "id": "2",
+         "text": "=B3*0,87"
+        },
+        {
+         "id": "3",
+         "text": "=B3-13"
+        },
+        {
+         "id": "4",
+         "text": "=B2*0,87*0,87"
+        }
+       ],
+       "tabelle": {
+        "kopf": [
+         "",
+         "A",
+         "B"
+        ],
+        "zeilenDaten": [
+         [
+          "1",
+          "Zeit in Stunden",
+          "Koffein in mg"
+         ],
+         [
+          "2",
+          "0",
+          "100"
+         ],
+         [
+          "3",
+          "1",
+          "87"
+         ],
+         [
+          "4",
+          "2",
+          "75,69"
+         ]
+        ]
+       },
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-exponential",
+        "msa-statistik"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-8d",
+       "nr": "8d",
+       "auftrag": "Bestätige durch eine Rechnung, dass bei Frau Kaya nach 5 Stunden ungefähr die Hälfte des Koffeins abgebaut ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-8e",
+       "nr": "8e",
+       "auftrag": "Frau Kaya möchte erst schlafen gehen, wenn weniger als 50 mg Koffein in ihrem Körper sind. Bestimme, um wie viel Uhr das zum ersten Mal zu einer vollen Stunde so ist. Begründe mit einer Rechnung, auch für die Stunde davor.",
+       "punkte": 4,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Uhrzeit",
+         "einheit": "Uhr"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-8f",
+       "nr": "8f",
+       "auftrag": "Im Modell K von Frau Kaya halbiert sich die Koffeinmenge ungefähr alle 5 Stunden. Bei Herrn Kaya geht der Abbau genauso schnell. Er hat nur um 12 Uhr Kaffee getrunken. Um 22 Uhr sind noch 45 mg Koffein in seinem Körper. Berechne mit der Halbierung, wie viel Koffein um 12 Uhr in seinem Körper war.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Koffein um 12 Uhr",
+         "einheit": "mg"
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-8g",
+       "nr": "8g",
+       "auftrag": "Jana beschreibt den Abbau bei Frau Kaya einfacher mit einer Geraden: **L(t) = 160 − 16t**. Das Bild zeigt die Modelle K und L für die ersten 8 Stunden. Berechne mit beiden Modellen die Koffeinmenge nach 12 Stunden und runde auf ganze Milligramm. Beurteile damit, welches Modell für 12 Stunden besser passt.",
+       "punkte": 4,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "k",
+         "label": "Modell K nach 12 Stunden",
+         "einheit": "mg"
+        },
+        {
+         "id": "l",
+         "label": "Modell L nach 12 Stunden",
+         "einheit": "mg"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential",
+        "msa-linear",
+        "msa-kontexte"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g9",
+     "titel": "Aufgabe 9",
+     "einleitung": "Eine Firma prüft neue Fahrradhelme. Bei jedem Helm wird zuerst die Schale und danach der Verschluss geprüft. 5 % der Schalen und 2 % der Verschlüsse haben einen Fehler. Die Fehler kommen unabhängig voneinander vor. Das Baumdiagramm zeigt die beiden Prüfungen.",
+     "bereich": "teil2",
+     "materialien": [
+      "s3"
+     ],
+     "aufgaben": [
+      {
+       "id": "m2-9a",
+       "nr": "9a",
+       "auftrag": "Im Baumdiagramm fehlen die Wahrscheinlichkeiten A und B. Gib beide an.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "a",
+         "label": "A",
+         "einheit": "%"
+        },
+        {
+         "id": "b",
+         "label": "B",
+         "einheit": "%"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-baumdiagramm"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-9b",
+       "nr": "9b",
+       "auftrag": "Bestätige durch eine Rechnung, dass 93,1 % der Helme keinen Fehler haben.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-baumdiagramm",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-9c",
+       "nr": "9c",
+       "auftrag": "Berechne die Wahrscheinlichkeit, dass ein Helm genau einen Fehler hat. Gib sie in Prozent an.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Genau ein Fehler",
+         "einheit": "%"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-baumdiagramm",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-9d",
+       "nr": "9d",
+       "auftrag": "An einem Tag werden 2000 Helme geprüft. Im Schnitt haben 93,1 % der Helme keinen Fehler. Berechne, wie viele Helme mit mindestens einem Fehler man an diesem Tag erwartet.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Helme mit Fehler",
+         "einheit": ""
+        }
+       ],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-wahrscheinlichkeit",
+        "msa-prozent"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m2-9e",
+       "nr": "9e",
+       "auftrag": "In einem zweiten Werk werden jeden Tag 3000 Helme geprüft. Im Schnitt haben 210 davon einen Fehler. Die Reparatur kostet 8 € für jeden fehlerhaften Helm. Mit einer neuen Maschine wären nur noch 2 % der 3000 Helme fehlerhaft. Die Miete für die Maschine beträgt 900 € am Tag. Beurteile mit einer Rechnung, ob sich die Maschine lohnt.",
+       "punkte": 4,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 8,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-prozent",
+        "msa-kontexte"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m2-9f",
+       "nr": "9f",
+       "auftrag": "Eine andere Firma prüft an jedem Helm zwei gleiche Riemen. Jeder Riemen hat mit der Wahrscheinlichkeit p einen Fehler, unabhängig vom anderen. Die Wahrscheinlichkeit für mindestens einen Fehler ist 1 − (1 − p)². Zeige durch Umformen, dass man dafür auch **2p − p²** schreiben kann.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-terme",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 3
+      },
+      {
+       "id": "m2-9g",
+       "nr": "9g",
+       "auftrag": "Bei 94,09 % der Helme aus 9f sind beide Riemen in Ordnung. Berechne die Wahrscheinlichkeit p, dass ein einzelner Riemen einen Fehler hat. Gib sie in Prozent an.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wahrscheinlichkeit p",
+         "einheit": "%"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-quadratisch",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

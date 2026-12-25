@@ -17,6 +17,7 @@ export function klar(roh) {
 // Zahl und Einheit, Malpunkt und kurze Rechnungen in Klammern bleiben in einer Zeile. Ohne Lookbehind, das kennt ein älteres iPhone nicht.
 export const zusammen = s => String(s)
   .replace(/(\d) (?=(?:€|%|°C|ct|mm|cm|dm|km|m|kg|g|t|ml|cl|l|h|min|s|Minuten|Stunden)(?![\p{L}\d]))/gu, '$1\u00a0')
+  .replace(/\((Z|ll?)\. (?=\d)/g, '($1.\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) ([:|]) (?=[−\d])/g, '$1\u00a0$2\u00a0') // 12 000, 1 : 50, (3 | 4)
   .replace(/([\d)²³]|(?:^|[^\p{L}])[a-zπ]) · (?=[\d(√a-zπ])/gu, '$1\u00a0·\u00a0')
   .replace(/\([^()\n]{1,20}\)/g, k => (/\d/.test(k) && /[=+−·:]/.test(k) ? k.replace(/ /g, '\u00a0') : k));
 // Anfang jeder Zeile als Zeichenstelle. Feste Umbrüche (\n) bleiben, sonst höchstens `breite` Zeichen je Zeile.
@@ -57,6 +58,8 @@ export function zeilen(material) {
   return out;
 }
 
+// Anführungszeichen in einem Zitat werden zu einfachen, damit Anfang und Ende klar bleiben
+export const innen = (zitat, en) => (en ? String(zitat).replace(/“/g, '‘').replace(/”/g, '’') : String(zitat).replace(/„/g, '‚').replace(/“/g, '‘'));
 const glatt = s => String(s).replace(/\s+/g, ' ').trim();
 // Zeilen eines wörtlichen Zitats → [erste, letzte] oder null. „…“ oder „[…]“ steht für eine Auslassung.
 export function zitatZeilen(material, zitat) {
@@ -85,8 +88,8 @@ export function mitBelegen(text, probe) {
   return String(text).replace(BELEG, (_, mid, zitat) => {
     const m = probe.materialien[mid], z = m && zitatZeilen(m, zitat);
     const wo = !z ? '' : en ? (z[0] === z[1] ? ` (l. ${z[0]})` : ` (ll. ${z[0]}–${z[1]})`) : (z[0] === z[1] ? ` (Z. ${z[0]})` : ` (Z. ${z[0]}–${z[1]})`);
-    return (en ? `“${zitat}”` : `„${zitat}“`) + wo;
-  });
+    return (en ? `“${innen(zitat, en)}”` : `„${innen(zitat, en)}“`) + wo;
+  }).replace(/([.!?…][’‘]?[“”] \((?:Z|ll?)\. [^)]*\))(?=\s+\p{Lu})/gu, '$1.'); // nach der Fundstelle endet der Satz
 }
 // Alle Aufgaben einer Probe mit ihrem Platz: [{ aufgabe, gruppe, teil, fuer: ''|'A'|'B', wahl: Gruppen-id }]
 export function alleAufgaben(probe) {

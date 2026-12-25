@@ -1,0 +1,1954 @@
+{
+ "format": 1,
+ "id": "msa-deutsch-3",
+ "loesungen": {
+  "d3-1a": {
+   "richtig": "b",
+   "warum": {
+    "a": "Das steht im zweiten Absatz: Viele Bäume wuchsen kaum, und schon im Frühsommer hingen {{Z:t1|trockene Blätter an den Zweigen}}.",
+    "c": "Das steht im dritten Absatz: Der Regen läuft {{Z:t1|in offenen Rinnen quer über den Gehweg zu den Bäumen}}.",
+    "d": "Das steht im dritten Absatz: {{Z:t1|sogar Autos dürfen darüberrollen}}."
+   },
+   "erklaerung": "Im Text steht nur, dass sich die Stockholmer für Steine entschieden. Wer auf die Idee kam oder woher sie stammt, sagt er nicht. Bei solchen Fragen suchst du zu jeder Antwort eine Stelle, übrig bleibt die Lösung.",
+   "fertigkeit": "genau"
+  },
+  "d3-1b": {
+   "richtig": {
+    "1": true,
+    "2": false,
+    "3": false,
+    "4": true
+   },
+   "warum": {
+    "1": "Zum Umbau gehörten nicht nur Grünflächen: {{Z:t1|Rund 5.000 Kilometer neue Kanäle wurden gebaut}}.",
+    "2": "Es ging viel schneller. Die Kronen wuchsen {{Z:t1|schon im ersten Jahr nach dem Umbau deutlich stärker}}.",
+    "3": "Trocken war der Boden dort nicht: {{Z:t1|an Wasser fehlte es in den untersuchten Fällen gar nicht}}.",
+    "4": "Zum Streusalz stellt der Text nur eine Frage und gibt keine Antwort. Davor steht: {{Z:t1|Offen ist noch manches.}}"
+   },
+   "stufen": [
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "erklaerung": "Such jede Angabe im Text. Eine Aussage kann ganz normal klingen und trotzdem falsch sein. Eine Frage im Text ist noch keine Behauptung.",
+   "fertigkeit": "genau"
+  },
+  "d3-1c": {
+   "richtig": [
+    "d",
+    "b",
+    "a",
+    "c"
+   ],
+   "erklaerung": "Im dritten Absatz helfen ausgerechnet Steine den Bäumen. Im vierten Absatz suchen die Wurzeln gar nicht nach Wasser im Rohr. Im fünften Absatz darf Wasser auf der Straße stehen. Im sechsten Absatz streitet man über das Programm in Zhengzhou.",
+   "fertigkeit": "zusammenhang"
+  },
+  "d3-2a": {
+   "richtig": {
+    "1": false
+   },
+   "warum": {
+    "1": "Die Aussage ist falsch. Die Lösung wurde {{Z:t1|2010 auf einer Tagung in Deutschland vorgestellt}}. Der Wolkenbruch in Kopenhagen kam erst danach, {{Z:t1|Am 2. Juli 2011}}."
+   },
+   "beleg": [
+    "2010 auf einer Tagung in Deutschland vorgestellt",
+    "Als die Stockholmer Lösung 2010 auf einer Tagung in Deutschland vorgestellt wurde",
+    "Am 2. Juli 2011 fielen dort in zwei Stunden fast 150 Millimeter Regen",
+    "Am 2. Juli 2011"
+   ],
+   "erklaerung": "Hier musst du zwei Jahreszahlen vergleichen, 2010 und 2011. Beide Stellen zählen als Beleg, jede auch einzeln, die Jahreszahl muss aber dabei sein. Eine Zeilenzahl allein zählt nicht.",
+   "fertigkeit": "genau"
+  },
+  "d3-2b": {
+   "muster": "Mit dem Schwamm ist eine umgebaute Stadt gemeint. Sie kann viel Regen aufnehmen, aber nicht unbegrenzt. In Zhengzhou fiel in wenigen Tagen so viel Regen wie sonst in einem Jahr. Das war trotz des Umbaus zu viel, und die Stadt wurde überflutet.",
+   "kriterien": [
+    {
+     "id": "d3-2b-1",
+     "titel": "Bild erklärt",
+     "frage": "Hast du erklärt, dass auch eine umgebaute Stadt nur eine begrenzte Menge Regen aufnehmen kann?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt oder nur abgeschrieben"
+      ]
+     ],
+     "beispiele": [
+      "Eine Schwammstadt hilft, aber nicht gegen jede Menge Regen.",
+      "Zählt nicht: „Ein Schwamm ist irgendwann voll.“ Es fehlt die Stadt."
+     ],
+     "fertigkeit": "textstelle"
+    },
+    {
+     "id": "d3-2b-2",
+     "titel": "Bezug zu Zhengzhou",
+     "frage": "Hast du gesagt, dass es in Zhengzhou trotz des Umbaus zu viel Regen war?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Die Stadt wurde überflutet, obwohl sie umgebaut war.",
+      "Zählt nicht: „Dort gab es eine Überschwemmung.“ Es fehlt der Umbau oder die Regenmenge.",
+      "„Die Stadt hat zu wenig gebaut“ zählt nur zusammen mit dem vielen Regen."
+     ],
+     "fertigkeit": "textstelle"
+    }
+   ],
+   "erklaerung": "Der Satz steht direkt nach dem Streit über Zhengzhou. Er sagt: Die Idee kann gut sein und trotzdem eine Grenze haben. Davor steht, wie viel es geregnet hat: {{Z:t1|etwa so viel Regen wie sonst in einem ganzen Jahr}}.",
+   "fertigkeit": "textstelle"
+  },
+  "d3-3a": {
+   "richtig": {
+    "1": [
+     "Wasser"
+    ],
+    "2": [
+     "lockeren"
+    ],
+    "3": [
+     "zufällig"
+    ]
+   },
+   "stufen": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Zuerst dachte man, {{Z:t1|die Wurzel wächst dem Wasser entgegen}}. Lockerer Boden ist der, der {{Z:t1|am wenigsten Widerstand leistet}}. „Feuchten“ passt nicht, denn an Wasser fehlte es nirgends. „Zufällig“ steht für {{Z:t1|ohne es gesucht zu haben}}.",
+   "fertigkeit": "textstelle"
+  },
+  "d3-3b": {
+   "richtig": "d",
+   "warum": {
+    "a": "Aufgefüllt wird nichts. Es kommt {{Z:t1|nur ein wenig Erde}} dazwischen.",
+    "b": "Gepflastert wird wirklich, aber davon ist erst nach den Lücken die Rede. „Trotzdem“ greift auf, was davor steht.",
+    "c": "Zwei Schichten gibt es, aber sie sind selbst die Steine mit den Lücken. Sie liegen nicht darauf."
+   },
+   "erklaerung": "Die Stelle steht im dritten Absatz. „Trotzdem“ verbindet einen Satz mit dem Satz davor: {{Z:t1|Dann rüttelt eine Maschine alles so fest, dass nichts mehr wackelt.}} Man würde erwarten, dass danach kein Platz mehr ist. Er bleibt aber.",
+   "fertigkeit": "textstelle"
+  },
+  "d3-4a": {
+   "richtig": "c",
+   "warum": {
+    "a": "Im Wald versickern 70 Liter, in der Innenstadt 80. Der Wald liegt also nicht vorn, sondern knapp dahinter.",
+    "b": "Im Wald verdunsten 570 Liter. Die Hälfte wären 285, in der Innenstadt sind es aber nur 160.",
+    "d": "Es ist umgekehrt: 80 Liter versickern, 390 Liter laufen in den Kanal."
+   },
+   "erklaerung": "Vergleiche die grauen Balken: 70 Liter im Wald und 80 Liter in der Innenstadt. Das überrascht, weil im Wald gar nichts in den Kanal läuft. Dort verdunstet aber der größte Teil des Regens.",
+   "fertigkeit": "grafik"
+  },
+  "d3-4b": {
+   "richtig": "a",
+   "warum": {
+    "b": "„Es“ wäre das Wasser auf der Straße. Darum geht es im fünften Absatz, bei Kopenhagen.",
+    "c": "Der Satz passt zum sechsten Absatz, denn in Zhengzhou reichte der Umbau nicht aus.",
+    "d": "Der Satz passt zum siebten Absatz. Dort weiß man noch nicht, wie viel Regen dem Kanal erspart bleibt."
+   },
+   "erklaerung": "Der vierte Absatz endet damit, dass man Wurzeln lenken kann: {{Z:t1|Wer Wurzeln unter der Straße Platz schafft, kann sie also lenken.}} „Sie“ meint also die Wurzeln, und der neue Satz führt den Gedanken weiter.",
+   "fertigkeit": "zusammenhang"
+  },
+  "d3-5": {
+   "muster": "Ich stimme Jette nur zum Teil zu. Der Umbau macht wirklich viel Mühe, denn man muss dafür Gehwege aufreißen und zwei Schichten Steine einbauen. Dass er zu wenig bringt, finde ich aber nicht. In Stockholm sind die Kronen der Kirschbäume schon im ersten Jahr nach dem Umbau deutlich stärker gewachsen. Wenn Bäume dadurch gesund bleiben, lohnt sich die Arbeit.",
+   "kriterien": [
+    {
+     "id": "d3-5-1",
+     "titel": "Meinung",
+     "frage": "Ist klar, ob du zustimmst, widersprichst oder nur zum Teil zustimmst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, eindeutig"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Ich sehe das anders als Jette.",
+      "Ich stimme Jette nur zum Teil zu."
+     ],
+     "fertigkeit": "stellung"
+    },
+    {
+     "id": "d3-5-2",
+     "titel": "Begründung",
+     "frage": "Nennst du einen Grund, der zu deiner Meinung passt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder der Grund passt nicht zur Meinung"
+      ]
+     ],
+     "beispiele": [
+      "Für Jette: Das Geld fehlt dann an anderen Stellen.",
+      "Gegen Jette: Ohne gesunde Bäume werden Städte im Sommer noch heißer.",
+      "oder ein anderer passender Gedanke"
+     ],
+     "fertigkeit": "stellung"
+    },
+    {
+     "id": "d3-5-3",
+     "titel": "Bezug zum Text",
+     "frage": "Stützt du dich auf eine passende Angabe aus dem Text?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, die Angabe stimmt"
+      ],
+      [
+       0,
+       "nein, oder sie steht so nicht im Text"
+      ]
+     ],
+     "beispiele": [
+      "Für Jette: Zhengzhou wurde trotz des Umbaus überflutet.",
+      "Gegen Jette: Auf umgebauten Plätzen in Kopenhagen kann sich das Wasser sammeln.",
+      "Zählt nicht: „Das steht auch so im Text.“",
+      "oder anderes Passendes",
+      "Grund und Angabe dürfen im selben Satz stehen."
+     ],
+     "fertigkeit": "stellung"
+    }
+   ],
+   "erklaerung": "Du kannst zustimmen, widersprechen oder nur zum Teil zustimmen. Punkte gibt es für die klare Meinung, den Grund und die passende Angabe aus dem Text.",
+   "fertigkeit": "stellung"
+  },
+  "d3-a1": {
+   "kriterien": [
+    {
+     "id": "d3-a1-1",
+     "titel": "Angaben zum Text",
+     "frage": "Nennst du Titel, Autorin, Textsorte und Erscheinungsjahr?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alle vier"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eine"
+      ]
+     ],
+     "beispiele": [
+      "„Zweiundsiebzig Stufen“, Jorid Halbach, Auszug aus einem Jugendroman, 2022",
+      "Auch „Roman“ zählt, „Text“ nicht."
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    },
+    {
+     "id": "d3-a1-2",
+     "titel": "Thema",
+     "frage": "Sagst du in einem oder zwei Sätzen, worum es geht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Auszug der Schwester und was er mit Bela macht (etwa versteckte Trauer)"
+      ],
+      [
+       1,
+       "nur ein Teil, zum Beispiel nur der Umzug"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Ein Junge verbirgt, wie schwer ihm der Abschied von seiner Schwester fällt.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die Einleitung nennt die vier Angaben und das Thema. „Es geht um einen Umzug“ ist noch kein Thema, denn es fehlt, was der Umzug für die Geschwister bedeutet.",
+   "fertigkeit": "einleitung"
+  },
+  "d3-a2": {
+   "kriterien": [
+    {
+     "id": "d3-a2-1",
+     "titel": "Ausgangslage",
+     "frage": "Steht da, dass Rike auszieht und dass Bela ihre Kisten nach unten trägt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Rike zieht zum Studieren weg, und Bela bringt ihre Sachen zum Transporter.",
+      "Der Auszug darf in der Einleitung stehen."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d3-a2-2",
+     "titel": "Die Geschwister",
+     "frage": "Steht da, wie sich Rike um Bela kümmert und welche Zeichen die beiden früher hatten?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Sie hat für ihn vorgekocht. Früher verständigten sie sich nachts durch Klopfen an die Wand.",
+      "„Es ist noch Suppe da“ allein zeigt nicht, dass sie für ihn sorgt."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d3-a2-3",
+     "titel": "Die Kiste",
+     "frage": "Steht da, dass Bela eine Kiste im Keller versteckt und dass Rike das Fehlen bemerkt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Heimlich bringt er eine Kiste in den Keller. Beim Zählen merkt Rike, dass sie fehlt."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d3-a2-4",
+     "titel": "Schluss",
+     "frage": "Steht da, dass Bela das leere Zimmer nicht nimmt und an die Wand klopft?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, beides"
+      ],
+      [
+       0,
+       "nur eins davon oder gar nichts"
+      ]
+     ],
+     "beispiele": [
+      "Er lässt das Zimmer leer und klopft an die Wand, bekommt aber keine Antwort.",
+      "„Er macht die Tür zu“ reicht dafür nicht."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d3-a2-5",
+     "titel": "Form",
+     "frage": "Ist die Zusammenfassung im Präsens, mit eigenen Worten und ohne Zitate?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, höchstens ein Ausrutscher"
+      ],
+      [
+       0,
+       "nein, zwei oder mehr Ausrutscher"
+      ]
+     ],
+     "beispiele": [
+      "Ausrutscher: Zitat, fast abgeschriebener Satz (auch mit „dass“) oder falsche Zeit, alle zusammengezählt",
+      "Für die Zeit davor ist die Vergangenheit erlaubt."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Zusammenfassung nennt nur die wichtigsten Schritte, im Präsens und mit eigenen Worten. Der Blick zurück auf die Klopfzeichen gehört dazu, weil man den Schluss sonst nicht versteht.",
+   "fertigkeit": "zusammenfassen"
+  },
+  "d3-a3": {
+   "kriterien": [
+    {
+     "id": "d3-a3-1",
+     "titel": "Belas Satz über das Zimmer",
+     "frage": "Zeigst du an einer Textstelle, dass Bela mit seinem Gerede vom Zimmer etwas überspielt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "überspielt erkannt, und eine Stelle zeigt es"
+      ],
+      [
+       1,
+       "nur, was er sagt, oder nur behauptet, dass er in Wirklichkeit traurig ist"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Es klingt eingeübt: {{Z:t2|Er konnte den Satz inzwischen auswendig.}}",
+      "Auch eine genau nacherzählte Stelle zählt."
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d3-a3-2",
+     "titel": "Die versteckte Kiste",
+     "frage": "Erklärst du mit einer Textstelle, was Bela mit der Kiste macht und warum?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Verstecken, Stelle und ein Grund, der die Kiste erklärt"
+      ],
+      [
+       2,
+       "Verstecken und Grund, aber ohne Stelle oder nur allgemein"
+      ],
+      [
+       1,
+       "nur das Verstecken, auch mit Stelle"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Er stellt sie {{Z:t2|hinter die Winterreifen}}, damit Rike noch einmal kommen muss.",
+      "Auch: Er will etwas von ihr behalten.",
+      "Allgemein: „Er will nicht, dass sie geht.“"
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d3-a3-3",
+     "titel": "Was Rike ihm bedeutet",
+     "frage": "Erklärst du mit Hinweisen aus dem Text, was Rike für Bela ist?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Bedeutung und zwei Hinweise"
+      ],
+      [
+       2,
+       "Bedeutung und ein Hinweis"
+      ],
+      [
+       1,
+       "nur behauptet, zum Beispiel „sie ist ihm wichtig“, oder nur Hinweise"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Bedeutung: Sie war fast wie eine Mutter für ihn.",
+      "Hinweise: Klopfzeichen, Taschenlampe, {{Z:t2|Suppe für drei Tage}} oder anderes Passendes"
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    },
+    {
+     "id": "d3-a3-4",
+     "titel": "Nach der Abfahrt",
+     "frage": "Deutest du, was Bela nach der Abfahrt tut?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Verhalten und Deutung"
+      ],
+      [
+       1,
+       "nur allgemein, zum Beispiel „er ist traurig“"
+      ],
+      [
+       0,
+       "fehlt oder nur erzählt, was er tut"
+      ]
+     ],
+     "beispiele": [
+      "Er schließt die Tür des Zimmers, denn eigentlich wollte er es nie haben.",
+      "oder anderes Passendes",
+      "Nur Erzähltes zählt nicht."
+     ],
+     "fertigkeit": "figur",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Wichtig ist der Unterschied zwischen dem, was Bela sagt, und dem, was er tut. Das Gefühl steht nirgends, du erschließt es aus Einzelheiten.",
+   "fertigkeit": "figur"
+  },
+  "d3-a4": {
+   "kriterien": [
+    {
+     "id": "d3-a4-1",
+     "titel": "Mittel genannt",
+     "frage": "Wie viele Mittel nennst du mit dem richtigen Namen?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "vier"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eins"
+      ]
+     ],
+     "beispiele": [
+      "Vergleich, Personifikation, Wiederholung, kurze Sätze, wörtliche Rede, Symbol, Leitmotiv oder anderes Passendes",
+      "Hier zählt nur der Name, auch ohne Stelle.",
+      "Dasselbe Mittel zählt an jeder Stelle neu, zwei zusammen genannte zählen beide."
+     ],
+     "fertigkeit": "mittel",
+     "absatz": true
+    },
+    {
+     "id": "d3-a4-2",
+     "titel": "Stellen belegt",
+     "frage": "Bei wie vielen Mitteln gibst du eine passende Textstelle im Wortlaut an?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "bei vier"
+      ],
+      [
+       1,
+       "bei zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens bei einem"
+      ]
+     ],
+     "beispiele": [
+      "Vergleich: {{Z:t2|als schliefe jemand darin}}",
+      "Personifikation: {{Z:t2|Es schrie.}}",
+      "oder eine andere Stelle, auch eine aus Schritt c",
+      "Umschrieben zählt hier nicht."
+     ],
+     "fertigkeit": "beleg",
+     "absatz": true
+    },
+    {
+     "id": "d3-a4-3",
+     "titel": "Wirkung, erstes Mittel",
+     "frage": "Erklärst du beim ersten Mittel, was es über Bela oder die Geschwister zeigt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf Bela oder die Geschwister bezogen"
+      ],
+      [
+       1,
+       "nur allgemein, zum Beispiel „macht es spannend“ oder „klingt traurig“"
+      ],
+      [
+       0,
+       "fehlt oder nur erzählt, was passiert"
+      ]
+     ],
+     "beispiele": [
+      "Der Vergleich mit einem Schlafenden zeigt, wie viel ihm die Kiste bedeutet.",
+      "oder anderes Passendes",
+      "Für alle vier: Ein falscher Name kostet nur bei „Mittel genannt“ Punkte. Bei mehr als vier zählen die besten."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d3-a4-4",
+     "titel": "Wirkung, zweites Mittel",
+     "frage": "Erklärst du die Wirkung beim zweiten Mittel?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf Bela oder die Geschwister bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "„Er zählte nicht“ ist auffallend kurz und klingt so leer, wie Bela sich fühlt.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d3-a4-5",
+     "titel": "Wirkung, drittes Mittel",
+     "frage": "Erklärst du die Wirkung beim dritten Mittel?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf Bela oder die Geschwister bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Das Klebeband schreit, was die Geschwister nicht sagen."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d3-a4-6",
+     "titel": "Wirkung, viertes Mittel",
+     "frage": "Erklärst du die Wirkung beim vierten Mittel?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf Bela oder die Geschwister bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "„Die Wand blieb eine Wand“ klingt endgültig: Niemand antwortet mehr.",
+      "oder anderes Passendes",
+      "Eine gemeinsame Erklärung für zwei Mittel zählt bei beiden."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Ein Mittel nur zu nennen bringt wenig. Die meisten Punkte gibt es dafür, dass du erklärst, was es über Bela oder über die Geschwister verrät.",
+   "fertigkeit": "wirkung"
+  },
+  "d3-a5": {
+   "kriterien": [
+    {
+     "id": "d3-a5-1",
+     "titel": "Brief aus Rikes Sicht",
+     "frage": "Schreibst du als Rike an Bela, mit Anrede und Gruß, und merkt man, wie vertraut die beiden sind?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alles"
+      ],
+      [
+       1,
+       "eins davon fehlt"
+      ],
+      [
+       0,
+       "mehr fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Vertraut wirkt ein gemeinsames Geheimnis: „Klopfen höre ich von hier leider nicht.“"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    },
+    {
+     "id": "d3-a5-2",
+     "titel": "Beobachtungen",
+     "frage": "Kommen zwei Dinge vor, die sie an diesem Tag bemerkt haben kann, und was sie daraus schließt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei Dinge und ein Schluss, und alles kann sie wissen"
+      ],
+      [
+       1,
+       "nur eins, zwei ohne Schluss, oder etwas dabei, das sie nicht wissen kann"
+      ],
+      [
+       0,
+       "keins"
+      ]
+     ],
+     "beispiele": [
+      "Eine Kiste fehlte, und du hattest eine Spinnwebe am Ärmel. Du warst also im Keller.",
+      "Nicht wissen kann sie das genaue Versteck und das Klopfen."
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    },
+    {
+     "id": "d3-a5-3",
+     "titel": "Urteil über Bela",
+     "frage": "Wird klar, wie sie über sein Verhalten denkt, und warum?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Haltung und Grund"
+      ],
+      [
+       1,
+       "nur die Haltung"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Böse bin ich dir nicht, denn ich hätte auch etwas versteckt.",
+      "Nur Haltung: „Ich fand das nicht schlimm.“"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    },
+    {
+     "id": "d3-a5-4",
+     "titel": "Wunsch",
+     "frage": "Sagt sie, was sie sich für die nächste Zeit wünscht, und warum?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wunsch und Grund"
+      ],
+      [
+       1,
+       "nur der Wunsch"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Nimm das Zimmer ruhig, damit es nicht leer steht.",
+      "oder anderes Passendes mit Grund"
+     ],
+     "fertigkeit": "perspektive",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Rike ahnt, was mit der Kiste passiert ist, denn sie hat die Spinnwebe gesehen. Was Bela nach der Abfahrt tut, kann sie nicht wissen. Neue Einzelheiten darfst du dir ausdenken, wenn sie zum Text passen.",
+   "fertigkeit": "perspektive"
+  },
+  "d3-b1": {
+   "kriterien": [
+    {
+     "id": "d3-b1-1",
+     "titel": "Überschrift",
+     "frage": "Hast du eine Überschrift, die zum Thema passt und mehr sagt als das Stichwort?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder nur „FSJ und FÖJ“"
+      ]
+     ],
+     "beispiele": [
+      "Kein verlorenes Jahr",
+      "Trag Absatz 1 ein."
+     ],
+     "fertigkeit": "ueberschrift",
+     "absatz": true
+    },
+    {
+     "id": "d3-b1-2",
+     "titel": "Neugier und Thema",
+     "frage": "Beginnst du mit einer Frage, einer Szene oder einer überraschenden Angabe, und nennst du das Thema?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, beides"
+      ],
+      [
+       0,
+       "nein, etwas fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Und was machst du nach dem Sommer?",
+      "„In diesem Text geht es um …“ macht nicht neugierig."
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    },
+    {
+     "id": "d3-b1-3",
+     "titel": "Erklärung",
+     "frage": "Erklärst du, was ein Freiwilligendienst ist?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Mitarbeit für begrenzte Zeit und für andere Menschen oder die Umwelt"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Man arbeitet etwa ein Jahr in einer sozialen Einrichtung mit.",
+      "Nur 1 Punkt: „Man hilft freiwillig.“"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die Erklärung steht in M1. In der Einleitung reicht ein Satz dazu, Einzelheiten wie Alter und Geld kommen erst in Schritt b.",
+   "fertigkeit": "einleitung"
+  },
+  "d3-b2": {
+   "kriterien": [
+    {
+     "id": "d3-b2-1",
+     "titel": "Bedingungen",
+     "frage": "Nennst du beide Bedingungen: Schulpflicht erfüllt und jünger als 27?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beide"
+      ],
+      [
+       1,
+       "nur eine"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Man muss die Pflichtschuljahre hinter sich haben und jünger als 27 sein."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d3-b2-2",
+     "titel": "Dauer",
+     "frage": "Nennst du eine richtige Angabe zur Dauer?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "meist zwölf Monate",
+      "zwischen einem halben und eineinhalb Jahren"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d3-b2-3",
+     "titel": "Was man bekommt",
+     "frage": "Nennst du das Taschengeld mit einem eingeordneten Betrag und zwei weitere Dinge?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Betrag, als üblich oder Höchstgrenze bezeichnet, und zwei weitere Dinge"
+      ],
+      [
+       2,
+       "eins davon fehlt"
+      ],
+      [
+       1,
+       "weniger, aber etwas Richtiges"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "oft 300 bis 400 Euro, höchstens 676 Euro",
+      "Weitere: Versicherung, Kindergeld, Seminare, Zeugnis",
+      "„Man verdient 676 Euro“ zählt nicht als Betrag."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d3-b2-4",
+     "titel": "FSJ und FÖJ",
+     "frage": "Nennst du zwei Unterschiede zwischen FSJ und FÖJ?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei, jeweils mit einer Angabe zu beiden Diensten"
+      ],
+      [
+       1,
+       "nur einen, oder zu einem Dienst fehlt die Angabe"
+      ],
+      [
+       0,
+       "keinen"
+      ]
+     ],
+     "beispiele": [
+      "Im FSJ hilft man etwa in einer Kita, im FÖJ bei einem Umweltverband.",
+      "Im FSJ sind weit mehr Freiwillige als im FÖJ."
+     ],
+     "fertigkeit": "vergleichen",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die meisten Angaben stehen in M1, die Unterschiede in M2. Beim Taschengeld ist wichtig, dass 676 Euro nur die Höchstgrenze sind.",
+   "fertigkeit": "material"
+  },
+  "d3-b3": {
+   "kriterien": [
+    {
+     "id": "d3-b3-1",
+     "titel": "Aufgaben",
+     "frage": "Wie viele Aufgaben aus dem Alltag nennst du?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei oder mehr"
+      ],
+      [
+       1,
+       "eine"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [
+      "Frühstück verteilen, Molche zählen",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d3-b3-2",
+     "titel": "Zwei Seiten",
+     "frage": "Erklärst du an Beispielen eine schöne und eine schwierige Seite?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "beide, jeweils mit Beispiel und warum es schön oder schwierig ist"
+      ],
+      [
+       2,
+       "beide, aber nur eine erklärt"
+      ],
+      [
+       1,
+       "nur eine, oder beide mit Beispiel, aber keine erklärt"
+      ],
+      [
+       0,
+       "keine, oder nur behauptet"
+      ]
+     ],
+     "beispiele": [
+      "Schwierig: Das Bett einer Patientin war plötzlich leer. So etwas muss man erst verkraften.",
+      "Zählt nicht: „Es ist nicht immer schön.“"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d3-b3-3",
+     "titel": "Werte aus M4",
+     "frage": "Vergleichst du zwei Gruppen mit richtigen Werten, und wird klar, wonach gefragt wurde?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Frage klar, zwei Gruppen genannt, zu jeder ein richtiger Wert"
+      ],
+      [
+       2,
+       "Gruppen und Werte stimmen, aber die Frage bleibt unklar"
+      ],
+      [
+       1,
+       "Werte ohne Gruppen, oder nur eine Gruppe"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Ohne Berufsvorstellung änderten 42 Prozent ihre Pläne, bei genauer Vorstellung 21 Prozent."
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    },
+    {
+     "id": "d3-b3-4",
+     "titel": "Auffälligkeit",
+     "frage": "Sagst du, was an den Werten auffällt und was das bedeutet?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Beobachtung und Bedeutung"
+      ],
+      [
+       1,
+       "nur die Beobachtung"
+      ],
+      [
+       0,
+       "fehlt, oder nur Werte aufgezählt"
+      ]
+     ],
+     "beispiele": [
+      "Ohne feste Pläne ändert sich doppelt so oft etwas. Wer noch sucht, bekommt also eher neue Ideen.",
+      "oder anderes Passendes",
+      "„Bei den einen sind es mehr“ reicht nicht als Beobachtung."
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Hier brauchst du M3 und M4. Bei der Grafik musst du sagen, welche Gruppe gemeint ist. „42 Prozent sagten ja“ allein versteht niemand.",
+   "fertigkeit": "grafik"
+  },
+  "d3-b4": {
+   "kriterien": [
+    {
+     "id": "d3-b4-1",
+     "titel": "Was dafür spricht",
+     "frage": "Erklärst du zwei Gründe dafür, die zu den Materialien passen?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "zwei Gründe, beide erklärt"
+      ],
+      [
+       2,
+       "zwei Gründe, nur einer erklärt"
+      ],
+      [
+       1,
+       "nur ein Grund, oder Gründe nur genannt"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Erklärt (mit Grund oder Folge): „Man lernt einen Beruf kennen und merkt, ob er passt.“",
+      "Nur genannt: „Man sammelt Erfahrung“ oder eine bloße Zahl",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "verbinden",
+     "absatz": true
+    },
+    {
+     "id": "d3-b4-2",
+     "titel": "Was dagegen spricht",
+     "frage": "Erklärst du zwei Gründe dagegen, die zu den Materialien passen?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "zwei Gründe, beide erklärt"
+      ],
+      [
+       2,
+       "zwei Gründe, nur einer erklärt"
+      ],
+      [
+       1,
+       "nur ein Grund, oder Gründe nur genannt"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Erklärt: „Vom Taschengeld kann man keine Wohnung bezahlen.“",
+      "Nur genannt: „wenig Geld“, auch mit Betrag",
+      "Angaben aus Schritt b zählen auch hier.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "verbinden",
+     "absatz": true
+    },
+    {
+     "id": "d3-b4-3",
+     "titel": "Früher aufhören",
+     "frage": "Nennst du den Anteil und den häufigsten Grund, und ordnest du das ein?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Anteil, häufigster Grund und Einordnung"
+      ],
+      [
+       2,
+       "zwei davon"
+      ],
+      [
+       1,
+       "eins davon, oder nur ein anderer Grund"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Etwa jeder Zehnte hört auf, meistens weil sich etwas anderes ergibt.",
+      "Einordnung, gestützt auf Anteil oder Grund: Oft ist der Anlass erfreulich.",
+      "„Neun von zehn halten durch“ zählt auch als Anteil."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d3-b4-4",
+     "titel": "Tabelle eingeordnet",
+     "frage": "Erklärst du die letzte Zeile von M2, und sagst du, wie zuverlässig sie ist?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "was sie sagt, was an der Umfrage zu beachten ist und was das für die Zahl heißt"
+      ],
+      [
+       2,
+       "zwei davon"
+      ],
+      [
+       1,
+       "eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Drei von vier im FSJ half der Dienst. Wer abbrach, fehlt aber. Mit ihnen wäre der Wert vielleicht niedriger.",
+      "Zu beachten ist auch, dass die Umfrage von 2014 ist."
+     ],
+     "fertigkeit": "verbinden",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Hier verbindest du M2, M3 und M5. Zahlen helfen nur, wenn du sagst, was sie bedeuten, von wann sie sind und wer befragt wurde.",
+   "fertigkeit": "verbinden"
+  },
+  "d3-b5": {
+   "kriterien": [
+    {
+     "id": "d3-b5-1",
+     "titel": "Für wen es passt",
+     "frage": "Begründest du mit den Materialien, für wen sich ein Dienst eignet?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Gruppe und Begründung mit den Materialien"
+      ],
+      [
+       1,
+       "nur die Gruppe, oder ohne Bezug zu den Materialien"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Für alle ohne Berufswunsch, denn sie ändern laut M4 am häufigsten ihre Pläne.",
+      "Früheres darfst du aufgreifen."
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d3-b5-2",
+     "titel": "Für wen eher nicht",
+     "frage": "Begründest du mit den Materialien, für wen er sich eher nicht eignet?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Gruppe und Begründung mit den Materialien"
+      ],
+      [
+       1,
+       "nur die Gruppe, oder ohne Bezug zu den Materialien"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Wer eine Wohnung bezahlen muss, kommt mit dem Taschengeld nicht aus."
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d3-b5-3",
+     "titel": "Nächster Schritt",
+     "frage": "Schlägst du einen nächsten Schritt vor, und nennst du eine genaue Zeitangabe?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Vorschlag und genaue Zeitangabe"
+      ],
+      [
+       1,
+       "nur der Vorschlag, oder die Zeit bleibt ungenau"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Bewirb dich sechs bis zehn Monate vor dem Start.",
+      "Ungenau: „früh“ oder „bald“"
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d3-b5-4",
+     "titel": "Ergebnis",
+     "frage": "Fasst ein Satz dein Ergebnis zusammen?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Es ist also kein verlorenes Jahr, aber auch nicht für alle das Richtige.",
+      "„Das ist eine gute Sache“ reicht nicht."
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    },
+    {
+     "id": "d3-b5-5",
+     "titel": "Anrede",
+     "frage": "Sprichst du am Ende die Leserinnen und Leser direkt an?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Traut euch und fragt nach!"
+     ],
+     "fertigkeit": "adressat",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Schlussfolgerung ist mehr als eine Wiederholung: Du ziehst aus den Materialien selbst einen Schluss und begründest ihn. Fristen und Zeiten stehen in M5.",
+   "fertigkeit": "schluss"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "d3-darst-a",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "d3-da-auf",
+     "titel": "Aufbau",
+     "frage": "Ist dein Text klar aufgebaut?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Reihenfolge der Schritte, Absätze und Überleitungen stimmen"
+      ],
+      [
+       2,
+       "eins davon fehlt oder stimmt nur teilweise"
+      ],
+      [
+       1,
+       "zwei davon fehlen"
+      ],
+      [
+       0,
+       "kein Aufbau erkennbar"
+      ]
+     ],
+     "beispiele": [
+      "Überleitung: „Dass Bela etwas verbirgt, zeigt sich, als …“"
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "d3-da-zit",
+     "titel": "Zitieren",
+     "frage": "Erkennt man deine wörtlichen Belege an Anführungszeichen oder einer Zeilenangabe?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, fast immer"
+      ],
+      [
+       0,
+       "nein, oder es gibt keine Belege"
+      ]
+     ],
+     "beispiele": [
+      "Am besten beides: „…“ und dahinter die Zeile. Fehlende Zeichen kosten nur hier."
+     ],
+     "fertigkeit": "zitieren"
+    },
+    {
+     "id": "d3-da-satz",
+     "titel": "Satzbau",
+     "frage": "Sind deine Sätze vollständig und abwechslungsreich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "durchgehend vollständig, mit Nebensätzen und wechselnden Anfängen"
+      ],
+      [
+       2,
+       "meistens, stellenweise eintönig"
+      ],
+      [
+       1,
+       "mehr als die Hälfte gleich gebaut oder mit „und“ gereiht, oder mehrere unvollständige Sätze"
+      ],
+      [
+       0,
+       "kaum verständliche Sätze"
+      ]
+     ],
+     "beispiele": [
+      "Obwohl er vom Zimmer spricht, zieht er nicht ein.",
+      "Im Brief sind kurze, unvollständige Sätze erlaubt."
+     ],
+     "fertigkeit": "satzbau"
+    },
+    {
+     "id": "d3-da-aus",
+     "titel": "Ausdruck",
+     "frage": "Schreibst du genau und sachlich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "höchstens 2 Ausrutscher auf 500 Wörter"
+      ],
+      [
+       2,
+       "höchstens 5 auf 500 Wörter"
+      ],
+      [
+       1,
+       "mehr, oft ungenau oder umgangssprachlich"
+      ],
+      [
+       0,
+       "durchgehend ungenau"
+      ]
+     ],
+     "beispiele": [
+      "„überspielt“ statt „tut so“",
+      "Auch ein unklares „er“ und deine Meinung vor Schritt e sind Ausrutscher.",
+      "Der Brief darf persönlich klingen."
+     ],
+     "fertigkeit": "ausdruck"
+    }
+   ]
+  },
+  {
+   "id": "d3-sprache-a",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "d3-da-ri",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter? Es zählen Rechtschreibung, Grammatik und jedes falsche oder fehlende Satzzeichen. Derselbe Fehler im selben Wort zählt einmal. Zitate und ihre Wörter zählen nicht mit. Genau auf der Grenze gilt die bessere Stufe.",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [
+      "„Warheit“ steht dreimal falsch da: ein Fehler. Ebenso „das“ statt „dass“.",
+      "Vor „dass“ fehlt das Komma, und „dass“ ist falsch: zwei Fehler.",
+      "Zählt woanders: fehlende Anführungszeichen, unvollständige Sätze, falsche Zeit in Schritt b"
+     ],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  },
+  {
+   "id": "d3-darst-b",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "d3-db-auf",
+     "titel": "Aufbau",
+     "frage": "Ist dein Text klar aufgebaut?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Reihenfolge der Schritte, Absätze und Überleitungen stimmen"
+      ],
+      [
+       2,
+       "eins davon fehlt oder stimmt nur teilweise"
+      ],
+      [
+       1,
+       "zwei davon fehlen"
+      ],
+      [
+       0,
+       "kein Aufbau erkennbar"
+      ]
+     ],
+     "beispiele": [
+      "Überleitung: „So viel zum Alltag. Aber lohnt sich das auch?“"
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "d3-db-eig",
+     "titel": "Eigene Worte",
+     "frage": "Hast du mit eigenen Worten geschrieben?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, höchstens ein Satz ist fast wörtlich übernommen"
+      ],
+      [
+       0,
+       "nein, zwei oder mehr Sätze sind fast abgeschrieben"
+      ]
+     ],
+     "beispiele": [
+      "Aus „Reich wird man nicht“ wird: „Viel Geld gibt es nicht.“",
+      "Zahlen, Fristen und Fachwörter darfst du übernehmen."
+     ],
+     "fertigkeit": "eigenworte"
+    },
+    {
+     "id": "d3-db-satz",
+     "titel": "Satzbau",
+     "frage": "Sind deine Sätze vollständig und abwechslungsreich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "durchgehend vollständig, mit Nebensätzen und wechselnden Anfängen"
+      ],
+      [
+       2,
+       "meistens, stellenweise eintönig"
+      ],
+      [
+       1,
+       "mehr als die Hälfte gleich gebaut oder mit „und“ gereiht, oder mehrere unvollständige Sätze"
+      ],
+      [
+       0,
+       "kaum verständliche Sätze"
+      ]
+     ],
+     "beispiele": [
+      "Weil das Taschengeld klein ist, wohnen viele weiter zu Hause."
+     ],
+     "fertigkeit": "satzbau"
+    },
+    {
+     "id": "d3-db-aus",
+     "titel": "Ausdruck",
+     "frage": "Schreibst du genau und sachlich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "höchstens 2 Ausrutscher auf 500 Wörter"
+      ],
+      [
+       2,
+       "höchstens 5 auf 500 Wörter"
+      ],
+      [
+       1,
+       "mehr, oft ungenau oder umgangssprachlich"
+      ],
+      [
+       0,
+       "durchgehend ungenau"
+      ]
+     ],
+     "beispiele": [
+      "„sich bewerben“ statt „da was klarmachen“",
+      "Auch unerklärte Abkürzungen und deine Meinung in den Schritten a bis c sind Ausrutscher."
+     ],
+     "fertigkeit": "ausdruck"
+    }
+   ]
+  },
+  {
+   "id": "d3-sprache-b",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "d3-db-ri",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter? Es zählen Rechtschreibung, Grammatik und jedes falsche oder fehlende Satzzeichen. Derselbe Fehler im selben Wort zählt einmal. Zitate und ihre Wörter zählen nicht mit. Genau auf der Grenze gilt die bessere Stufe.",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [
+      "„Warheit“ steht dreimal falsch da: ein Fehler. Ebenso „das“ statt „dass“.",
+      "Vor „dass“ fehlt das Komma, und „dass“ ist falsch: zwei Fehler.",
+      "Zählt woanders: fehlende Anführungszeichen, unvollständige Sätze",
+      "„es sei wichtig“ und „dass es wichtig ist“ sind beide richtig."
+     ],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  }
+ ],
+ "muster": {
+  "A": {
+   "text": "Der Auszug aus dem Jugendroman „Zweiundsiebzig Stufen“ von Jorid Halbach, erschienen 2022, handelt von einem Jungen, dessen große Schwester auszieht. Es geht darum, wie schwer ein Abschied fällt, wenn man nicht zugeben kann, dass er wehtut.\n\nRike zieht zum Studieren in eine andere Stadt, und ihr vierzehnjähriger Bruder Bela trägt ihre Kisten vom vierten Stock zum Transporter. Allen erzählt er, dass er sich auf ihr Zimmer freut. Rike kümmert sich bis zuletzt um ihn: Sie hat vorgekocht und erinnert ihn an alles Mögliche. Früher haben sich die beiden nachts durch Klopfen an die gemeinsame Wand verständigt, und wenn er nicht schlafen konnte, kam sie zu ihm. Eine der Kisten bringt Bela heimlich in den Keller. Beim Zählen merkt Rike, dass sie fehlt. Sie verrät ihn nicht, sondern sagt, dass sie dann wohl noch einmal kommen muss. Nach der Abfahrt ist Bela allein. Er zieht nicht in das leere Zimmer, sondern klopft an die Wand, bekommt aber keine Antwort.\n\nNach außen gibt sich Bela gelassen. Er redet nur von dem Zimmer mit Balkon, sogar mit einem Fremden im Bus. Dass das nicht echt ist, verrät der Satz {{Z:t2|Er konnte den Satz inzwischen auswendig.}} Er hat sich also eine Antwort zurechtgelegt, damit niemand nach seinen Gefühlen fragt. Was er wirklich fühlt, zeigt sein Umgang mit der Kiste. Er stellt sie im Keller {{Z:t2|hinter die Winterreifen}}, weil er hofft, dass Rike deshalb zurückkommt. Außerdem liegt darin die gelbe Taschenlampe, mit der sie ihm früher die Angst genommen hat. Rike ist für ihn mehr als eine Schwester. Weil der Vater nachts oft arbeitete, {{Z:t2|gab es in der Wohnung nur sie beide}}, und sie hat für ihn gesorgt. Noch am letzten Tag denkt sie an die {{Z:t2|Suppe für drei Tage}} und an seinen Zettel für den Wandertag. Als sie weg ist, macht er die Tür zu ihrem Zimmer von außen zu. Das zeigt, dass er das Zimmer gar nicht haben will. Er will, dass sie wieder darin wohnt.\n\nAusgesprochen wird das alles nicht, die Sprache deutet es an. Als Bela die Kiste abstellt, geschieht das {{Z:t2|so vorsichtig, als schliefe jemand darin}}. Durch den Vergleich wirkt die Kiste fast lebendig, als würde er ein Stück von seiner Schwester in Sicherheit bringen. Beim Packen heißt es vom Klebeband: {{Z:t2|Es schrie.}} Diese Personifikation steht direkt nach dem kurzen Streit der beiden. Das Klebeband ist laut, die Geschwister sind stumm, und so spürt man, dass auch sie am liebsten schreien würden. Auffällig ist auch das Zählen als Leitmotiv. Am Anfang kennt Bela jede Stufe, und das gibt ihm Halt. Nach der Abfahrt steht da nur: {{Z:t2|Er zählte nicht.}} Der Satz ist so kurz, dass man merkt, wie leer sich Bela fühlt. Ganz am Ende klopft er dreimal, das alte Zeichen für „Kannst du auch nicht schlafen?“. Die Antwort lautet: {{Z:t2|Die Wand blieb eine Wand.}} Die Wiederholung des Wortes „Wand“ macht klar, dass dahinter niemand mehr ist. Aus einer Verbindung zwischen den Geschwistern ist eine gewöhnliche Mauer geworden.\n\nHallo Bela,\nmein neues Zimmer riecht nach Farbe, und nebenan übt jemand Trompete. Schlecht. Ich sitze zwischen elf Kisten. Elf! Du hast dich noch nie verzählt, das weißt du genau. Und im Treppenhaus hängen keine Spinnweben, im Keller schon. Mir war also klar, wo du warst. Ich habe nichts weiter gesagt, weil Papa schon gehupt hat und weil ich sonst geheult hätte. Böse bin ich dir nicht. Eigentlich war es das Netteste, was heute jemand gemacht hat, denn da wusste ich, dass ich dir fehlen werde. Lass die Kiste ruhig stehen, ich hole sie in drei Wochen selbst. Bis dahin wünsche ich mir zwei Sachen. Nimm mein Zimmer, damit abends Licht darin brennt, wenn Papa arbeitet. Und wenn du nicht schlafen kannst, dann ruf an. Klopfen höre ich von hier aus leider nicht.\nDeine Rike"
+  },
+  "B": {
+   "text": "Ein Jahr anpacken: FSJ und FÖJ nach der Zehn\n\nUnd was machst du nach dem Sommer? Wer auf diese Frage noch keine Antwort hat, ist nicht allein. Vielleicht passt dann ein Freiwilligendienst. Dabei arbeitet man ungefähr ein Jahr lang in einer Einrichtung mit, die anderen Menschen oder der Umwelt hilft.\n\nMitmachen dürfen alle, die ihre Pflichtschuljahre geschafft haben, in Nordrhein-Westfalen sind das meistens zehn, und die noch nicht 27 sind. Auf die Noten kommt es nicht an. Üblich sind zwölf Monate, möglich ist alles zwischen einem halben und eineinhalb Jahren. Bezahlt wird man nicht wie in einem Beruf, sondern mit einem Taschengeld. Oft sind es 300 bis 400 Euro im Monat, mehr als 676 Euro dürfen es 2026 nicht sein. Dazu ist man versichert, und die Eltern bekommen weiter Kindergeld. In Seminaren trifft man außerdem andere Freiwillige. Im Freiwilligen Sozialen Jahr, kurz FSJ, hilft man zum Beispiel in einer Kita oder im Krankenhaus. Das Freiwillige Ökologische Jahr, kurz FÖJ, führt eher auf einen Bauernhof oder in ein Tierheim. Es ist viel kleiner: Ende 2022 gab es bundesweit rund 3.200 Freiwillige im FÖJ, im FSJ waren es fast 47.000.\n\nWie so ein Tag aussieht, zeigt Tarek, der sein FSJ im Krankenhaus macht. Schon kurz nach sechs ist er auf der Station, verteilt Frühstück, schiebt Betten und hilft einem Patienten beim Rasieren. Schwer war für ihn der Morgen, an dem das Bett einer Patientin plötzlich leer war, denn auf so etwas ist man mit siebzehn nicht vorbereitet. Geholfen hat ihm, dass er darüber reden konnte. Nele zählt im FÖJ Molche und trägt die Ergebnisse in Tabellen ein. Schön ist, dass man sich dabei Neues zutraut: Sie hat gelernt, mit einer Motorsäge zu arbeiten und vor einer Schulklasse zu sprechen. Verändert so ein Jahr auch die Pläne für den Beruf? Dafür wurden Freiwillige 2012 am Anfang und 2014 noch einmal befragt. Von denen, die vorher keine Vorstellung von ihrem Beruf hatten, sagten 42 Prozent Ja. Bei denen, die schon genau Bescheid wussten, waren es nur 21 Prozent, also halb so viele. Auffällig ist auch, dass von ihnen mehr als die Hälfte bei ihrem Plan geblieben ist. Am meisten verändert so ein Jahr also bei denen, die noch suchen.\n\nFür einen Freiwilligendienst direkt nach der zehnten Klasse spricht, dass man einen Beruf von innen kennenlernt. Manchmal merkt man dabei, was man nicht will. Tarek wird kein Pfleger, dafür interessiert er sich jetzt für Medizintechnik. Außerdem ist man in dem Alter keine Ausnahme, denn etwa ein Viertel der Freiwilligen im FSJ ist jünger als 18. Dagegen spricht das Geld. 2014 war ein Viertel der Befragten mit dem Taschengeld unzufrieden, und ohne ein Zimmer bei den Eltern wird es eng. Wer ein Jahr einschiebt, ist auch mit der Ausbildung ein Jahr später fertig. Ungefähr jeder Zehnte hört früher auf. Das klingt schlimmer, als es ist: Mehr als die Hälfte von ihnen hatte etwas anderes gefunden, zum Beispiel einen Ausbildungsplatz. Etwa ein Viertel ging aber wegen der Vorgesetzten oder Kollegen. Ein anderes Ergebnis klingt sehr gut: 76 Prozent aus dem FSJ und 67 Prozent aus dem FÖJ sagten, dass ihnen der Dienst bei der Berufswahl geholfen hat. Hier muss man allerdings vorsichtig sein. Die Umfrage ist von 2014, und wer abgebrochen hat, wurde nicht mitgezählt. Mit diesen Leuten wäre das Ergebnis vielleicht schlechter.\n\nWas folgt daraus? Ein Freiwilligendienst eignet sich vor allem für Leute, die noch nicht wissen, was sie werden wollen, weil sich gerade bei ihnen die Pläne am häufigsten ändern. Weniger gut passt er für alle, die schon einen Ausbildungsplatz haben oder von ihrem Geld eine Wohnung bezahlen müssen, denn dafür reicht das Taschengeld nicht. Wer Interesse hat, sollte sich sechs bis zehn Monate vor dem Start bewerben und die Einrichtung vorher besuchen. Für ein FÖJ in Westfalen-Lippe kann man sich ab dem 1. Februar 2027 bewerben, und die Plätze sind knapp. Kurz gesagt: Es ist kein verlorenes Jahr, aber man sollte es sich gut aussuchen. Also schaut euch um, fragt nach, und wenn euch etwas gefällt, dann traut euch!"
+  }
+ },
+ "mittel": {
+  "A": {
+   "text": "In dem Text „Zweiundsiebzig Stufen“ von Jorid Halbach aus dem Jahr 2022 geht es um einen Umzug.\n\nRike zieht aus und Bela trägt die Kisten runter. Rike sagt ihm, dass Suppe im Kühlschrank ist. Dann bringt er eine Kiste in den Keller. Rike zählt die Kisten und eine fehlt. Danach fährt sie weg und Bela geht in sein Zimmer.\n\nBela sagt, dass er das Zimmer von Rike bekommt. Er versteckt eine Kiste im Keller, weil er nicht will, dass Rike weggeht. Rike ist ihm wichtig, weil sie sich immer um ihn gekümmert hat. Sie hat ihm zum Beispiel Suppe gekocht. Am Ende ist er traurig.\n\nIn dem Text gibt es sprachliche Mittel. Ein Vergleich ist {{Z:t2|wie ein abgebrochener Zahn}}. Dadurch kann man sich das gut vorstellen. Ein anderer Vergleich ist {{Z:t2|als schliefe jemand darin}}. Das zeigt, dass ihm die Kiste wichtig ist. Eine Personifikation ist {{Z:t2|Es schrie.}}\n\nLieber Bela, ich bin jetzt in meinem neuen Zimmer. Heute hat eine Kiste gefehlt. Ich fand das nicht schlimm. Ich wünsche mir, dass du mich bald besuchst. Deine Rike",
+   "kriterien": {
+    "d3-a1-1": {
+     "punkte": 1,
+     "grund": "Titel, Autorin und Jahr sind da. Es fehlt die Textsorte, denn „Text“ zählt nicht. Das sind drei von vier Angaben."
+    },
+    "d3-a3-3": {
+     "punkte": 2,
+     "grund": "Sie hat sich immer um ihn gekümmert, das erklärt ihre Bedeutung. Dazu kommt die Suppe als Hinweis. Für 3 Punkte fehlt ein zweiter Hinweis, zum Beispiel die Klopfzeichen."
+    },
+    "d3-a4-3": {
+     "punkte": 1,
+     "grund": "„Dadurch kann man sich das gut vorstellen“ passt auf fast jeden Vergleich. Es fehlt, was die Stelle über Bela zeigt."
+    }
+   }
+  },
+  "B": {
+   "text": "FSJ und FÖJ: Was ist das?\n\nIn diesem Text geht es um den Freiwilligendienst. Da kann man nach der Schule anderen helfen.\n\nMan muss die Schulpflicht erfüllt haben und unter 27 sein. Der Dienst dauert meistens zwölf Monate. Man bekommt ein Taschengeld und am Ende ein Zeugnis. Das FSJ macht man im Krankenhaus und das FÖJ auf dem Bauernhof.\n\nTarek macht ein FSJ. Er verteilt Frühstück und schiebt Betten. Beim FÖJ zählt man zum Beispiel Molche. Es ist nicht immer schön, weil eine Patientin nicht mehr da war. In der Grafik sieht man, dass 42 Prozent ihre Pläne geändert haben. Bei anderen waren es nur 21 Prozent, also die Hälfte.\n\nGut ist, dass man etwas über Berufe lernt und merkt, was einem gefällt. Schlecht ist, dass man nur wenig Geld bekommt. Manche hören auch früher auf, weil sie einen Ausbildungsplatz bekommen. In der Tabelle steht, dass es 76 Prozent geholfen hat.\n\nIch finde, dass ein FSJ gut für Leute ist, die noch nicht wissen, was sie werden wollen. Man sollte sich früh bewerben.",
+   "kriterien": {
+    "d3-b2-3": {
+     "punkte": 1,
+     "grund": "Taschengeld und Zeugnis sind genannt. Es fehlen der Betrag und eine weitere Angabe, zum Beispiel das Kindergeld."
+    },
+    "d3-b3-3": {
+     "punkte": 1,
+     "grund": "42 und 21 Prozent stimmen, und man versteht, dass es um geänderte Pläne geht. Welche Gruppen das sind, steht aber nicht da. Ohne Gruppen gibt es nur 1 Punkt."
+    },
+    "d3-b4-4": {
+     "punkte": 1,
+     "grund": "Was die Zeile sagt, steht da. Es fehlt, dass Abbrecher nicht mitgezählt wurden und dass die Zahl deshalb zu gut sein kann."
+    }
+   }
+  }
+ },
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Kurze Antworten aus Teil 1",
+   "minuten": 7,
+   "fuer": null,
+   "aufgaben": [
+    "d3-2a",
+    "d3-2b",
+    "d3-5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2a",
+   "titel": "Schritte a und b",
+   "minuten": 9,
+   "fuer": "A",
+   "aufgaben": [
+    "d3-a1",
+    "d3-a2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3a",
+   "titel": "Schritt c",
+   "minuten": 8,
+   "fuer": "A",
+   "aufgaben": [
+    "d3-a3"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4a",
+   "titel": "Schritt d",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [
+    "d3-a4"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5a",
+   "titel": "Schritt e",
+   "minuten": 7,
+   "fuer": "A",
+   "aufgaben": [
+    "d3-a5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6a",
+   "titel": "Darstellung",
+   "minuten": 8,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "d3-da-auf",
+    "d3-da-zit",
+    "d3-da-satz",
+    "d3-da-aus"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7a",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s8a",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "d3-da-ri"
+   ],
+   "art": "sprache2"
+  },
+  {
+   "id": "s2b",
+   "titel": "Schritte a und b",
+   "minuten": 9,
+   "fuer": "B",
+   "aufgaben": [
+    "d3-b1",
+    "d3-b2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3b",
+   "titel": "Schritt c",
+   "minuten": 8,
+   "fuer": "B",
+   "aufgaben": [
+    "d3-b3"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4b",
+   "titel": "Schritt d",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [
+    "d3-b4"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5b",
+   "titel": "Schritt e",
+   "minuten": 7,
+   "fuer": "B",
+   "aufgaben": [
+    "d3-b5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6b",
+   "titel": "Darstellung",
+   "minuten": 8,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "d3-db-auf",
+    "d3-db-eig",
+    "d3-db-satz",
+    "d3-db-aus"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7b",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s8b",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "d3-db-ri"
+   ],
+   "art": "sprache2"
+  }
+ ]
+}

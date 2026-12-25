@@ -1,0 +1,939 @@
+{
+ "format": 1,
+ "id": "msa-mathe-3",
+ "abschluss": "MSA",
+ "fach": "mathe",
+ "nr": 3,
+ "titel": "Mathe Probe 3",
+ "materialien": {
+  "s1": {
+   "art": "grafik",
+   "reiter": "Skizze 7",
+   "titel": "Das Schwimmbecken",
+   "datei": "material-4.svg",
+   "alt": "Schrägbild eines Beckens, das oben offen ist. Die vordere Seitenwand ist ein graues Trapez. Beschriftet sind 8,4 m Länge, 4 m Breite, 1,1 m Tiefe links, 2,4 m Tiefe rechts und die schräge untere Kante b",
+   "quelle": "Eigene Skizze"
+  },
+  "s2": {
+   "art": "tabelle",
+   "reiter": "Preise 8",
+   "titel": "Preise der beiden Apps",
+   "kopf": [
+    "",
+    "App A",
+    "App B"
+   ],
+   "zeilenDaten": [
+    [
+     "Grundpreis",
+     "3,00 €",
+     "5,00 €"
+    ],
+    [
+     "Preis für jeden Kilometer",
+     "2,20 €",
+     "1,80 €"
+    ]
+   ],
+   "quelle": "Eigene, erfundene Zahlen"
+  },
+  "s3": {
+   "art": "tabelle",
+   "reiter": "Tabelle 9",
+   "titel": "Die 280 Personen der Aktion",
+   "kopf": [
+    "",
+    "Rhesus-positiv",
+    "Rhesus-negativ",
+    "zusammen"
+   ],
+   "zeilenDaten": [
+    [
+     "Blutgruppe 0",
+     "u",
+     "18",
+     "120"
+    ],
+    [
+     "andere Blutgruppe",
+     "v",
+     "w",
+     "x"
+    ],
+    [
+     "zusammen",
+     "y",
+     "38",
+     "280"
+    ]
+   ],
+   "quelle": "Eigene, erfundene Zahlen"
+  },
+  "s4": {
+   "art": "grafik",
+   "reiter": "Bild 9",
+   "titel": "Blutgruppen in Deutschland",
+   "datei": "material-5.svg",
+   "alt": "Säulendiagramm mit den Anteilen der Blutgruppen in Deutschland. Rhesus-positiv: A 37 %, 0 35 %, B 9 %, AB 4 %. Rhesus-negativ: A 6 %, 0 6 %, B 2 %, AB 1 %",
+   "quelle": "Zusammengestellt nach Onmeda (2025), Wikipedia und Statista (Zahlen für 2020), gerundet"
+  }
+ },
+ "teile": [
+  {
+   "nr": 1,
+   "titel": "Kurze Aufgaben",
+   "hinweis": "Ohne Taschenrechner und ohne Formelsammlung. Die Aufgaben hängen nicht zusammen.",
+   "gruppen": [
+    {
+     "id": "g1",
+     "titel": "Aufgabe 1",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m3-1a",
+       "nr": "1a",
+       "auftrag": "Entscheide mit einem Überschlag: Welches Ergebnis ist richtig? Kreuze an.\n**617,4 : 0,21 =**",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "29,4"
+        },
+        {
+         "id": "b",
+         "text": "294"
+        },
+        {
+         "id": "c",
+         "text": "2940"
+        },
+        {
+         "id": "d",
+         "text": "29 400"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-kopfrechnen",
+        "msa-brueche"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-1b",
+       "nr": "1b",
+       "auftrag": "Tarek kauft für ein Frühstück in der Klasse ein: 19 Brötchen für je 0,48 €, 4 Packungen Käse für je 2,95 € und 3 Gläser Marmelade für je 1,89 €. Zeige mit einem Überschlag, dass 30 € reichen. Erkläre auch, warum dein Überschlag dafür sicher genug ist.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-kopfrechnen"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "titel": "Aufgabe 2",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m3-2a",
+       "nr": "2a",
+       "auftrag": "Emre legt 1200 € für ein Jahr an. Er bekommt dafür 2,5 % Zinsen. Berechne die Zinsen.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Zinsen",
+         "einheit": "€"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-prozent",
+        "msa-kopfrechnen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-2b",
+       "nr": "2b",
+       "auftrag": "Ida zahlt einmal Geld auf ein Konto ein. Dort bekommt sie 2 % Zinsen im Jahr. Nach genau einem Jahr sind mit den Zinsen 816 € auf dem Konto. Bestimme, wie viel Geld Ida eingezahlt hat. Notiere deinen Lösungsweg.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Eingezahltes Geld",
+         "einheit": "€"
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-prozent",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "titel": "Aufgabe 3",
+     "einleitung": "Das Bild zeigt die Parabel p. Sie ist eine verschobene Normalparabel.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m3-3a",
+       "nr": "3a",
+       "auftrag": "Welche Gleichung gehört zur Parabel p? Kreuze an.",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "y = (x + 3)² − 4"
+        },
+        {
+         "id": "b",
+         "text": "y = (x − 3)² + 4"
+        },
+        {
+         "id": "c",
+         "text": "y = (x − 4)² − 3"
+        },
+        {
+         "id": "d",
+         "text": "y = (x − 3)² − 4"
+        }
+       ],
+       "grafik": "material-1.svg",
+       "alt": "Koordinatensystem mit Gitter und einer nach oben geöffneten Parabel, die mit p beschriftet ist. Der tiefste Punkt ist mit S markiert",
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-quadratisch"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-3b",
+       "nr": "3b",
+       "auftrag": "Die Parabel p wird verschoben. Danach hat sie die Gleichung **y = (x + 1)² + 2**. Fülle die Lücken. Nimm dafür Zahlen und Wörter aus der Liste.",
+       "punkte": 2,
+       "format": "einsetzen",
+       "text": "Die Parabel p wird waagerecht um {{1}} Einheiten nach {{2}} und senkrecht um {{3}} Einheiten nach {{4}} verschoben.",
+       "woerter": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "links",
+        "oben",
+        "rechts",
+        "unten"
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-quadratisch"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "titel": "Aufgabe 4",
+     "einleitung": "",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m3-4a",
+       "nr": "4a",
+       "auftrag": "Auf einer Wanderkarte im Maßstab 1 : 25 000 ist eine gerade Strecke 8 cm lang. Gib an, wie viele Kilometer das in Wirklichkeit sind.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wirkliche Länge",
+         "einheit": "km"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-aehnlichkeit"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-4b",
+       "nr": "4b",
+       "auftrag": "Ein Stab steht im Schatten eines Baums. Die Schatten von Stab und Baum enden im selben Punkt P. Das Bild zeigt alle Maße. Bestimme die Höhe h des Baums. Notiere deinen Lösungsweg.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Höhe des Baums",
+         "einheit": "m"
+        }
+       ],
+       "platz": 6,
+       "grafik": "material-2.svg",
+       "alt": "Ein gerader Lichtstrahl geht von der Spitze des Baums über die Spitze des Stabs zum Punkt P am Boden. Der Stab ist 1,5 m hoch und steht 2 m von P entfernt. Vom Stab bis zum Baum sind es 10 m. Die Höhe des Baums ist mit h beschriftet",
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-aehnlichkeit"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "titel": "Aufgabe 5",
+     "einleitung": "Das Bild zeigt das Netz eines Spielwürfels. Jede seiner Seiten ist rot oder blau. Alle Seiten sind gleich wahrscheinlich.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m3-5a",
+       "nr": "5a",
+       "auftrag": "Der Würfel wird einmal geworfen. Gib die Wahrscheinlichkeit an, dass eine blaue Seite oben liegt. Du darfst sie als Bruch, als Dezimalzahl oder mit dem Zeichen % schreiben.",
+       "punkte": 1,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wahrscheinlichkeit",
+         "einheit": ""
+        }
+       ],
+       "grafik": "material-3.svg",
+       "alt": "Würfelnetz aus sechs Quadraten. Jedes Quadrat ist mit rot oder blau beschriftet, die blauen sind schraffiert",
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-5b",
+       "nr": "5b",
+       "auftrag": "Der Würfel wird zweimal geworfen. Nora behauptet: „Zweimal Rot ist doppelt so wahrscheinlich wie zweimal Blau.“ Hat Nora recht? Begründe deine Antwort mit einer Rechnung.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-baumdiagramm",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "titel": "Aufgabe 6",
+     "einleitung": "Familie Berger berechnet mit einer Tabellenkalkulation, was der Strom für vier Geräte kostet. Alle Kosten in Spalte C werden mit Formeln berechnet. Die Tabelle gehört zu beiden Teilaufgaben.",
+     "bereich": "teil1",
+     "materialien": [],
+     "aufgaben": [
+      {
+       "id": "m3-6a",
+       "nr": "6a",
+       "auftrag": "Welche Formel berechnet den Wert in Zelle C3? Kreuze an.",
+       "punkte": 1,
+       "format": "auswahl",
+       "optionen": [
+        {
+         "id": "a",
+         "text": "=B3*B1"
+        },
+        {
+         "id": "b",
+         "text": "=B3+B1"
+        },
+        {
+         "id": "c",
+         "text": "=B3*C3"
+        },
+        {
+         "id": "d",
+         "text": "=B3/B1"
+        }
+       ],
+       "tabelle": {
+        "kopf": [
+         "",
+         "A",
+         "B",
+         "C"
+        ],
+        "zeilenDaten": [
+         [
+          "1",
+          "Preis für 1 kWh in €",
+          "0,30",
+          ""
+         ],
+         [
+          "2",
+          "Gerät",
+          "Strom je Woche in kWh",
+          "Kosten je Woche in €"
+         ],
+         [
+          "3",
+          "Kühlschrank",
+          "5",
+          "1,50"
+         ],
+         [
+          "4",
+          "Herd",
+          "9",
+          "2,70"
+         ],
+         [
+          "5",
+          "Waschmaschine",
+          "4",
+          "1,20"
+         ],
+         [
+          "6",
+          "Wäschetrockner",
+          "12",
+          "3,60"
+         ],
+         [
+          "7",
+          "Kosten zusammen",
+          "",
+          "9,00"
+         ]
+        ]
+       },
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-statistik",
+        "msa-terme"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-6b",
+       "nr": "6b",
+       "auftrag": "Familie Berger trocknet jetzt mehr Wäsche auf der Leine. Deshalb wird in Zelle B6 ein kleinerer Wert eingegeben. Die anderen Werte in Spalte B bleiben gleich. In Zelle C7 steht danach 7,50. Bestimme den neuen Wert in Zelle B6. Notiere deinen Lösungsweg.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Neuer Wert in B6",
+         "einheit": ""
+        }
+       ],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-statistik",
+        "msa-kopfrechnen"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Aufgaben mit Kontext",
+   "hinweis": "Jetzt darfst du Taschenrechner und Formelsammlung benutzen. Schreib deine Rechenwege auf. Du kannst jede Teilaufgabe lösen, auch wenn dir die davor fehlt. Steht in einer Aufgabe nichts zum Runden, geht das Ergebnis genau auf.",
+   "gruppen": [
+    {
+     "id": "g7",
+     "titel": "Aufgabe 7",
+     "einleitung": "Ein Hotel hat im Garten ein Schwimmbecken. Der Boden fällt gleichmäßig ab. Deshalb hat das Becken von der Seite gesehen die Form eines Trapezes. Es ist 8,4 m lang und überall 4 m breit. Am flachen Ende ist es 1,1 m tief, am tiefen Ende 2,4 m.",
+     "bereich": "teil2",
+     "materialien": [
+      "s1"
+     ],
+     "aufgaben": [
+      {
+       "id": "m3-7a",
+       "nr": "7a",
+       "auftrag": "Die vordere Seitenwand ist in der Skizze grau. Bestätige durch eine Rechnung, dass sie genau 14,7 m² groß ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-flaechen"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-7b",
+       "nr": "7b",
+       "auftrag": "Auf einem Schild am Becken steht: „Hier passen 60 000 Liter Wasser hinein.“ In Wirklichkeit sind es weniger. Berechne, wie viele Liter weniger in das volle Becken passen. Rechne mit 14,7 m² für die Seitenwand.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Unterschied",
+         "einheit": "Liter"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-7c",
+       "nr": "7c",
+       "auftrag": "Die untere Kante der Seitenwand ist in der Skizze mit b beschriftet. Bestätige durch eine Rechnung, dass b genau 8,5 m lang ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-pythagoras"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-7d",
+       "nr": "7d",
+       "auftrag": "Der Boden und alle vier Wände werden mit Folie ausgekleidet. Berechne, wie viele Quadratmeter das zusammen sind. Rechne mit b = 8,5 m und mit 14,7 m² für jede der beiden Seitenwände.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Folie",
+         "einheit": "m²"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-flaechen",
+        "msa-koerper"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-7e",
+       "nr": "7e",
+       "auftrag": "Vor dem Winter werden aus dem vollen Becken 16,8 m³ Wasser abgepumpt. Berechne, wie tief das Wasser danach am flachen Ende noch ist.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wassertiefe am flachen Ende",
+         "einheit": "m"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-7f",
+       "nr": "7f",
+       "auftrag": "Für Kinder plant das Hotel ein zweites Becken. Es ist genauso lang und genauso breit, aber an jeder Stelle nur halb so tief. Die Planerin sagt: „Dafür brauchen wir halb so viel Wasser und auch halb so viel Folie.“ Beurteile beide Teile der Aussage. Begründe jedes Urteil mit einer Rechnung oder mit Worten.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 8,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-koerper",
+        "msa-flaechen"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g8",
+     "titel": "Aufgabe 8",
+     "einleitung": "In einer Stadt kann man Taxis über zwei Apps bestellen. Bei beiden Apps zahlt man einen Grundpreis und dazu einen festen Preis für jeden Kilometer. Auch Teile eines Kilometers werden genau abgerechnet. Die Preise stehen in der Tabelle.",
+     "bereich": "teil2",
+     "materialien": [
+      "s2"
+     ],
+     "aufgaben": [
+      {
+       "id": "m3-8a",
+       "nr": "8a",
+       "auftrag": "Berechne für beide Apps, was eine Fahrt von 8 km kostet.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "a",
+         "label": "App A",
+         "einheit": "€"
+        },
+        {
+         "id": "b",
+         "label": "App B",
+         "einheit": "€"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-linear"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-8b",
+       "nr": "8b",
+       "auftrag": "Stelle für jede App eine Gleichung auf, mit der man den Preis y in Euro für eine Fahrt von x Kilometern berechnen kann.",
+       "punkte": 2,
+       "format": "kurz",
+       "zeilen": 3,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-linear",
+        "msa-terme"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-8c",
+       "nr": "8c",
+       "auftrag": "Zeichne für beide Apps die Graphen von 0 km bis 10 km in ein gemeinsames Koordinatensystem. Nimm auf der x-Achse 1 cm für 1 km und auf der y-Achse 1 cm für 2 €. Beschrifte beide Achsen.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 16,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-linear"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-8d",
+       "nr": "8d",
+       "auftrag": "Berechne, bei welcher Strecke beide Apps gleich viel kosten. Gib auch den Preis für diese Strecke an.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Strecke",
+         "einheit": "km"
+        },
+        {
+         "id": "y",
+         "label": "Preis",
+         "einheit": "€"
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-lgs",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-8e",
+       "nr": "8e",
+       "auftrag": "Frau Demir möchte für eine Fahrt höchstens 30 € ausgeben. Bestimme durch eine Rechnung, mit welcher App sie weiter kommt und wie viele ganze Kilometer sie damit höchstens fahren kann. Nenne in deiner Antwort auch die App.",
+       "punkte": 4,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Ganze Kilometer",
+         "einheit": "km"
+        }
+       ],
+       "platz": 8,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-gleichungen",
+        "msa-linear"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-8f",
+       "nr": "8f",
+       "auftrag": "App A gibt allen unter 18 Jahren 10 % Rabatt auf den ganzen Preis der Fahrt. Zeige durch Umformen, dass man den Preis mit Rabatt so berechnen kann:\n**y = 1,98x + 2,7**",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 5,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-terme",
+        "msa-prozent"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-8g",
+       "nr": "8g",
+       "auftrag": "Mia ist 16 Jahre alt. Bei App A gilt für sie y = 1,98x + 2,7, bei App B bekommt sie keinen Rabatt. Sie behauptet: „Für mich ist App A bei jeder Strecke günstiger als App B.“ Beurteile Mias Behauptung mit einer Rechnung. Wenn du dabei runden musst, runde auf eine Stelle nach dem Komma.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-linear",
+        "msa-gleichungen"
+       ],
+       "schwierigkeit": 3
+      }
+     ]
+    },
+    {
+     "id": "g9",
+     "titel": "Aufgabe 9",
+     "einleitung": "Bei einer Aktion spenden 280 Personen Blut. Jeder Mensch hat eine Blutgruppe (0, A, B oder AB) und ist entweder Rhesus-positiv oder Rhesus-negativ. Die Tabelle zeigt, wie sich die 280 Personen verteilen. Das Diagramm zeigt die Anteile in ganz Deutschland.",
+     "bereich": "teil2",
+     "materialien": [
+      "s3",
+      "s4"
+     ],
+     "aufgaben": [
+      {
+       "id": "m3-9a",
+       "nr": "9a",
+       "auftrag": "In der Tabelle fehlen fünf Zahlen. Gib an, welche Zahlen für u, v, w, x und y in die Tabelle gehören.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "u",
+         "label": "u",
+         "einheit": ""
+        },
+        {
+         "id": "v",
+         "label": "v",
+         "einheit": ""
+        },
+        {
+         "id": "w",
+         "label": "w",
+         "einheit": ""
+        },
+        {
+         "id": "x",
+         "label": "x",
+         "einheit": ""
+        },
+        {
+         "id": "y",
+         "label": "y",
+         "einheit": ""
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-statistik",
+        "msa-wahrscheinlichkeit"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-9b",
+       "nr": "9b",
+       "auftrag": "Bestimme beide Wahrscheinlichkeiten mit der Tabelle. Gib sie in Prozent an und runde auf eine Stelle nach dem Komma.\n**P:** Eine der 280 Personen wird zufällig ausgewählt. Sie hat Blutgruppe 0 und ist Rhesus-negativ.\n**Q:** Eine der Rhesus-negativen Personen wird zufällig ausgewählt. Sie hat Blutgruppe 0.",
+       "punkte": 2,
+       "format": "zahl",
+       "felder": [
+        {
+         "id": "p",
+         "label": "P",
+         "einheit": "%"
+        },
+        {
+         "id": "q",
+         "label": "Q",
+         "einheit": "%"
+        }
+       ],
+       "eingabe": "papier",
+       "auswertung": "automatisch",
+       "themen": [
+        "msa-wahrscheinlichkeit",
+        "msa-prozent"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-9c",
+       "nr": "9c",
+       "auftrag": "Noah schaut in die Tabelle und sagt: „In der Gruppe mit Blutgruppe 0 sind weniger Personen Rhesus-negativ als in der anderen Gruppe. Also ist Rhesus-negativ bei Blutgruppe 0 seltener.“ Berechne für beide Gruppen den Anteil der Rhesus-negativen in Prozent. Beurteile damit, ob Noahs Schluss richtig ist.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "a",
+         "label": "Anteil bei Blutgruppe 0",
+         "einheit": "%"
+        },
+        {
+         "id": "b",
+         "label": "Anteil bei den anderen",
+         "einheit": "%"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-prozent",
+        "msa-statistik"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-9d",
+       "nr": "9d",
+       "auftrag": "Lies aus dem Diagramm ab, wie viel Prozent der Menschen in Deutschland die Blutgruppe AB haben, egal ob Rhesus-positiv oder Rhesus-negativ. Dann werden 20 Menschen aus Deutschland zufällig ausgewählt. Berechne die Wahrscheinlichkeit, dass mindestens einer von ihnen Blutgruppe AB hat. Runde auf ganze Prozent.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wahrscheinlichkeit",
+         "einheit": "%"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-wahrscheinlichkeit",
+        "msa-baumdiagramm"
+       ],
+       "schwierigkeit": 3
+      },
+      {
+       "id": "m3-9e",
+       "nr": "9e",
+       "auftrag": "Ein Blutspendedienst zählt für seine Region, wie viele verschiedene Personen im Jahr Blut gespendet haben. 2025 waren es 5000 Personen, 2026 waren es 5200. Bestätige durch eine Rechnung, dass die Zahl um 4 % gestiegen ist.",
+       "punkte": 2,
+       "format": "rechnung",
+       "felder": [],
+       "platz": 4,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-prozent",
+        "msa-exponential"
+       ],
+       "schwierigkeit": 1
+      },
+      {
+       "id": "m3-9f",
+       "nr": "9f",
+       "auftrag": "Die Zahl N der Personen soll von 2026 an jedes Jahr um 4 % wachsen. 2026 waren es 5200 Personen. Stelle dafür eine Gleichung für N(t) auf. Dabei ist t die Zahl der Jahre nach 2026. Berechne damit, wie viele Personen es im Jahr 2031 sind. Runde auf ganze Personen.",
+       "punkte": 3,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Personen im Jahr 2031",
+         "einheit": ""
+        }
+       ],
+       "platz": 6,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential"
+       ],
+       "schwierigkeit": 2
+      },
+      {
+       "id": "m3-9g",
+       "nr": "9g",
+       "auftrag": "Die Leiterin sagt: „Bei 4 % Wachstum im Jahr sind es nach 10 Jahren 40 % mehr Personen.“ Prüfe die Aussage durch eine Rechnung. Gib an, um wie viel Prozent die Zahl in 10 Jahren wirklich wächst, und erkläre den Unterschied. Runde auf ganze Prozent.",
+       "punkte": 4,
+       "format": "rechnung",
+       "felder": [
+        {
+         "id": "x",
+         "label": "Wachstum in 10 Jahren",
+         "einheit": "%"
+        }
+       ],
+       "platz": 7,
+       "eingabe": "papier",
+       "auswertung": "selbst",
+       "themen": [
+        "msa-exponential",
+        "msa-prozent"
+       ],
+       "schwierigkeit": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

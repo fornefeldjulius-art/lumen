@@ -1,0 +1,1983 @@
+{
+ "format": 1,
+ "id": "msa-deutsch-2",
+ "loesungen": {
+  "d2-1a": {
+   "richtig": "b",
+   "warum": {
+    "a": "Um Autotüren geht es im ersten Absatz. Dort wird an ihrem Klang gearbeitet, Rennies kommt nicht vor.",
+    "c": "Mit Waschmaschinen beschäftigt sich im dritten Absatz ein anderer Forscher, Ercan Altinsoy aus Dresden.",
+    "d": "Die Chipstüte ist ein Beispiel aus den USA. Mit Rennies hat sie nichts zu tun."
+   },
+   "erklaerung": "Im vierten Absatz steht: {{Z:t1|Also spielte er Testpersonen Rasierapparate und Staubsauger vor}}. Der Staubsauger steht hier nicht zur Wahl.",
+   "fertigkeit": "genau"
+  },
+  "d2-1b": {
+   "richtig": {
+    "1": "d",
+    "2": "a",
+    "3": "c"
+   },
+   "stufen": [
+    [
+     3,
+     1
+    ]
+   ],
+   "erklaerung": "Im 2. Absatz sollen alle Knöpfe und Hebel gleich klicken. Im 4. Absatz stört am Staubsauger nicht so sehr, {{Z:t1|wie laut er ist}}, sondern das hohe Kreischen. Im 6. Absatz bekommt der Versuch mit den Chips einen Preis. Zurückgenommen wird die neue Tüte, aber erst im 7. Absatz, und der steht nicht zur Wahl.",
+   "fertigkeit": "zusammenhang"
+  },
+  "d2-1c": {
+   "richtig": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": false
+   },
+   "warum": {
+    "1": "Schlecht war nur das laute Geräusch. Über die neue Tüte steht im Text: {{Z:t1|Die neue war gut für die Umwelt}}.",
+    "2": "Der Musikdesigner äußerte sich {{Z:t1|schon 2014}}. Pflicht ist der Ton erst {{Z:t1|seit Juli 2021}}.",
+    "3": "Der letzte Absatz schlägt eine Probe vor, und dazu gehört auch: {{Z:t1|mit der Tüte rascheln}}.",
+    "4": "Tief und satt klingt eine gute Autotür. Die Knöpfe und Hebel sollen anders klicken, nämlich {{Z:t1|hell und metallisch}}."
+   },
+   "stufen": [
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "erklaerung": "Such jede Angabe im Text. Eine Aussage kann normal klingen und trotzdem falsch sein, eine andere klingt seltsam und stimmt.",
+   "fertigkeit": "genau"
+  },
+  "d2-2a": {
+   "richtig": [
+    "b",
+    "e"
+   ],
+   "warum": {
+    "a": "Der Text sagt nur, dass hohe Töne die Kundschaft besonders stören. Einen Grund nennt er nicht.",
+    "c": "Fachleute haben {{Z:t1|am Klang vorhandener Motoren gefeilt}}. Wie er sich verändert hat, steht nicht da.",
+    "d": "Tests kommen im Text nicht als Vergleich vor. Er zeigt nur, dass sich viele nach dem Klang richten."
+   },
+   "stufen": [
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Durch den Klick weiß man Bescheid, {{Z:t1|und der Blick kann auf der Straße bleiben}}. Das Kreischen wird {{Z:t1|mit einem umgebauten Gehäuse}} geringer. Den Punkt gibt es nur für beide Kreuze.",
+   "fertigkeit": "genau"
+  },
+  "d2-2b": {
+   "richtig": {
+    "1": [
+     "Ausdrücke"
+    ],
+    "2": [
+     "Gegensätze"
+    ],
+    "3": [
+     "Firmen"
+    ]
+   },
+   "stufen": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "„Ausdrücke“ steht für {{Z:t1|klare Begriffe}}. Die {{Z:t1|Wortpaare wie „kraftvoll“ und „schwach“}} sind Gegensätze. Mit den Firmen sind die {{Z:t1|Hersteller, die ihre Kundschaft befragen wollen}}, gemeint. Die Kunden werden befragt, sie planen die Umfrage nicht.",
+   "fertigkeit": "textstelle"
+  },
+  "d2-3a": {
+   "richtig": {
+    "1": true
+   },
+   "warum": {
+    "1": "Die Aussage ist richtig. Es sind {{Z:t1|30 bis 40}}, also weniger als 50."
+   },
+   "beleg": [
+    "30 bis 40",
+    "von denen in einem teuren Wagen 30 bis 40 stecken"
+   ],
+   "erklaerung": "Entscheidend ist die Angabe „30 bis 40“. Sie muss im Beleg stehen, der Rest des Satzes darf fehlen. Eine Zeilenzahl allein zählt nicht.",
+   "fertigkeit": "genau"
+  },
+  "d2-3b": {
+   "muster": "Beim Essen entscheidet nicht nur der Geschmack, sondern auch das, was man hört. Das sieht man daran, dass die Testpersonen die Chips für frischer hielten, wenn das Knuspern über die Kopfhörer lauter war. Dabei waren die Chips fast gleich.",
+   "kriterien": [
+    {
+     "id": "d2-3b-1",
+     "titel": "Satz erklärt",
+     "frage": "Hast du erklärt, dass beim Essen auch das Hören das Urteil über das Essen beeinflusst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt oder nur abgeschrieben"
+      ]
+     ],
+     "beispiele": [
+      "Wie etwas schmeckt, hängt auch vom Geräusch ab.",
+      "Die Leute urteilen beim Essen nicht nur mit dem Mund.",
+      "Zählt nicht: „Man hört beim Essen etwas.“ Es fehlt, dass sich dadurch das Urteil ändert."
+     ],
+     "fertigkeit": "textstelle"
+    },
+    {
+     "id": "d2-3b-2",
+     "titel": "Ergebnis genannt",
+     "frage": "Nennst du das Ergebnis: Bei lauterem Geräusch oder stärkeren hohen Tönen wirkten die Chips frischer oder knuspriger?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, Geräusch und Wirkung"
+      ],
+      [
+       0,
+       "eins davon fehlt"
+      ]
+     ],
+     "beispiele": [
+      "War das Knuspern lauter, fanden die Leute die Chips knuspriger.",
+      "Dass die Chips fast gleich waren, darfst du nennen, du musst es aber nicht.",
+      "Zählt nicht: „Sie trugen Kopfhörer.“ Das ist nur der Ablauf."
+     ],
+     "fertigkeit": "textstelle"
+    }
+   ],
+   "erklaerung": "Der Satz fasst das Ergebnis in ein Bild: Das Ohr „redet mit“, es bestimmt also das Urteil. Direkt davor steht, wann die Chips {{Z:t1|als knuspriger und frischer}} galten.",
+   "fertigkeit": "textstelle"
+  },
+  "d2-4a": {
+   "richtig": "c",
+   "warum": {
+    "a": "Der erste Absatz endet mit dem Klang von Autotüren. Der ist für Leute wichtig, die ein Auto kaufen, nicht für fast jeden.",
+    "b": "Am Ende des dritten Absatzes geht es um das Klopfen an Waschmaschinen, also um einen Einkauf im Laden.",
+    "d": "Am Ende des siebten Absatzes stört eine laute Tüte beim Essen und Filmschauen. Das passiert meist zu Hause."
+   },
+   "erklaerung": "„Es“ meint, wie {{Z:t1|unsere Straßen einmal klingen}}. Das hört jeder, der draußen unterwegs ist. Der Satz passt auch zur Kritik davor: {{Z:t1|Eine große Diskussion darüber gebe es nicht}}, obwohl es fast alle angeht.",
+   "fertigkeit": "zusammenhang"
+  },
+  "d2-4b": {
+   "richtig": "a",
+   "warum": {
+    "b": "Der Versuch mit den Chips kommt nicht am Anfang, sondern erst nach den beiden anderen Themen.",
+    "c": "Geklopft wird schon im dritten Absatz, also vor den stillen Autos und vor den Chips.",
+    "d": "Die stillen Autos stehen nicht am Ende. Der Text schiebt sie vor den Versuch mit den Chips."
+   },
+   "erklaerung": "Dritter Absatz: {{Z:t1|Viele pochen gegen das Gehäuse einer Waschmaschine}}. Fünfter Absatz: Elektroautos müssen {{Z:t1|einen künstlichen Ton abgeben}}. Sechster Absatz: {{Z:t1|Über Kopfhörer hörten sie ihr eigenes Knuspern}}.",
+   "fertigkeit": "zusammenhang"
+  },
+  "d2-5": {
+   "muster": "Ich stimme Emre nur zum Teil zu. Wenn eine Autotür absichtlich so gebaut wird, dass sie teuer klingt, kann das Kunden schon täuschen. Betrug ist es für mich aber nicht, weil viele Geräusche einen echten Nutzen haben. Im Text steht zum Beispiel, dass der Klick eines Schalters etwas meldet und man deshalb nicht von der Straße wegsehen muss. Das macht das Fahren sicherer.",
+   "kriterien": [
+    {
+     "id": "d2-5-1",
+     "titel": "Meinung",
+     "frage": "Ist klar, ob du zustimmst, widersprichst oder nur zum Teil zustimmst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, eindeutig"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Ich stimme Emre zu.",
+      "Ich sehe das anders als Emre.",
+      "Ich stimme Emre nur zum Teil zu."
+     ],
+     "fertigkeit": "stellung"
+    },
+    {
+     "id": "d2-5-2",
+     "titel": "Begründung",
+     "frage": "Nennst du einen Grund, der zu deiner Meinung passt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder der Grund passt nicht zur Meinung"
+      ]
+     ],
+     "beispiele": [
+      "Für Emre: Man bezahlt für ein Gefühl, nicht für bessere Ware.",
+      "Gegen Emre: Ein angenehmes Geräusch ist auch ein Vorteil.",
+      "oder ein anderer passender Gedanke"
+     ],
+     "fertigkeit": "stellung"
+    },
+    {
+     "id": "d2-5-3",
+     "titel": "Bezug zum Text",
+     "frage": "Stützt du dich auf eine passende Angabe aus dem Text?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, die Angabe stimmt"
+      ],
+      [
+       0,
+       "nein, oder sie steht so nicht im Text"
+      ]
+     ],
+     "beispiele": [
+      "Für Emre: Im Labor wird dafür gesorgt, dass eine Autotür nach guter Qualität klingt.",
+      "Für Emre: Die Chips waren fast gleich und wirkten trotzdem frischer.",
+      "Gegen Emre: Der Ton der Elektroautos schützt blinde Menschen.",
+      "Zählt nicht: „Das steht auch so im Text.“ Es fehlt, was genau dort steht.",
+      "oder eine andere passende Angabe",
+      "Grund und Angabe dürfen im selben Satz stehen."
+     ],
+     "fertigkeit": "stellung"
+    }
+   ],
+   "erklaerung": "Du kannst zustimmen, widersprechen oder nur zum Teil zustimmen. Punkte gibt es für die klare Meinung, den Grund und die passende Angabe aus dem Text.",
+   "fertigkeit": "stellung"
+  },
+  "d2-a1": {
+   "kriterien": [
+    {
+     "id": "d2-a1-1",
+     "titel": "Angaben zum Text",
+     "frage": "Nennst du Titel, Autor, Textsorte und Erscheinungsjahr?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alle vier"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eine"
+      ]
+     ],
+     "beispiele": [
+      "„Auf der Straßenbahn“, Gerrit Engelke, Gedicht, 1921"
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a1-2",
+     "titel": "Thema",
+     "frage": "Sagst du in einem oder zwei Sätzen, worum es geht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Fahrt und was sie mit dem lyrischen Ich macht (etwa Begeisterung oder Rausch)"
+      ],
+      [
+       1,
+       "nur ein Teil, zum Beispiel nur die Fahrt"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Das lyrische Ich lässt sich vom Tempo einer Straßenbahn mitreißen.",
+      "oder ein anderes Thema, das zum ganzen Gedicht passt"
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Die Einleitung nennt die vier Angaben und das Thema. „Es geht um eine Straßenbahn“ ist noch kein Thema, denn es fehlt, was die Fahrt auslöst.",
+   "fertigkeit": "einleitung"
+  },
+  "d2-a2": {
+   "kriterien": [
+    {
+     "id": "d2-a2-1",
+     "titel": "Beginn der Fahrt",
+     "frage": "Steht da, dass das lyrische Ich in einer Straßenbahn fährt und dass sie schneller wird?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Das lyrische Ich sitzt in einer Straßenbahn, die nach einer Kurve beschleunigt.",
+      "Das Mitfahren darf auch in der Einleitung oder erst beim Aussteigen stehen."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d2-a2-2",
+     "titel": "Unterwegs",
+     "frage": "Steht da, dass der Wagen laut ist oder Funken sprüht und dass draußen die Stadt vorbeizieht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Unter dem Boden lärmen die Motoren. Draußen ziehen Geschäfte und Menschen vorbei."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d2-a2-3",
+     "titel": "Höhepunkt",
+     "frage": "Steht da, dass sich das Ich mitreißen lässt und dass der ganze Wagen zu singen scheint?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Das Ich wird von der Bewegung erfasst. Schließlich scheint der ganze Wagen zu singen.",
+      "„Der Boden bebt“ allein sagt noch nichts über das Ich."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d2-a2-4",
+     "titel": "Schluss",
+     "frage": "Steht da, dass das Ich nach dem Klingeln aussteigt und die Bahn weiterfährt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, beides"
+      ],
+      [
+       0,
+       "nur eins davon oder gar nichts"
+      ]
+     ],
+     "beispiele": [
+      "Als es klingelt, steigt das Ich aus, und die Bahn fährt ohne es weiter."
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    },
+    {
+     "id": "d2-a2-5",
+     "titel": "Form",
+     "frage": "Ist die Zusammenfassung im Präsens, mit eigenen Worten und ohne Zitate?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, höchstens ein Ausrutscher"
+      ],
+      [
+       0,
+       "nein, zwei oder mehr Ausrutscher"
+      ]
+     ],
+     "beispiele": [
+      "Ausrutscher: Zitat, fast abgeschriebener Vers oder Satz in falscher Zeit, alle zusammengezählt"
+     ],
+     "fertigkeit": "zusammenfassen",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Zusammenfassung folgt dem Verlauf der Fahrt, im Präsens und mit eigenen Worten. Deutungen und Mittel kommen erst später.",
+   "fertigkeit": "zusammenfassen"
+  },
+  "d2-a3": {
+   "kriterien": [
+    {
+     "id": "d2-a3-1",
+     "titel": "Sinne",
+     "frage": "Zeigst du an je einer Textstelle, was das Ich mit zwei verschiedenen Sinnen wahrnimmt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei Sinne, jeder mit Stelle"
+      ],
+      [
+       1,
+       "ein Sinn mit Stelle, oder zwei ohne Stelle"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Hören: {{Z:t2|Die Motore unterm Boden rattern}}",
+      "Spüren: {{Z:t2|walzt und wiegt der Wagenboden}}",
+      "oder eine andere Stelle"
+     ],
+     "fertigkeit": "sprecher",
+     "absatz": true
+    },
+    {
+     "id": "d2-a3-2",
+     "titel": "Tempo",
+     "frage": "Erklärst du mit einer Textstelle, wie das Tempo auf das Ich wirkt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Wirkung und eine Stelle, die diese Wirkung zeigt"
+      ],
+      [
+       1,
+       "nur eins davon, oder die Stelle zeigt nur, wie schnell die Bahn ist"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Das Ich sieht nur noch einzelne Bilder: {{Z:t2|Bild an Bild}}",
+      "Es ist begeistert: {{Z:t2|Voller Strom!}}"
+     ],
+     "fertigkeit": "sprecher",
+     "absatz": true
+    },
+    {
+     "id": "d2-a3-3",
+     "titel": "Einswerden mit dem Wagen",
+     "frage": "Erläuterst du mit Textstellen, wie das Ich vom Beobachter zu einem Teil der Bewegung wird?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Veränderung von vorher zu nachher und zwei Stellen"
+      ],
+      [
+       2,
+       "Veränderung oder Mitgerissensein mit einer Stelle"
+      ],
+      [
+       1,
+       "nur behauptet, zum Beispiel „es ist begeistert“"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Zuerst beschreibt es nur den Wagen, dann heißt es: {{Z:t2|Meine Sinne walzen, wiegen mit!}}",
+      "Später {{Z:t2|singt mit meinen Sinnen}} der ganze Wagen."
+     ],
+     "fertigkeit": "sprecher",
+     "absatz": true
+    },
+    {
+     "id": "d2-a3-4",
+     "titel": "Das Ende",
+     "frage": "Erklärst du mit einer Textstelle, wie die Stimmung nach dem Klingeln umschlägt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Umschlag und Stelle"
+      ],
+      [
+       1,
+       "Umschlag ohne Stelle"
+      ],
+      [
+       0,
+       "fehlt oder nur erzählt, was passiert, auch mit Zitat"
+      ]
+     ],
+     "beispiele": [
+      "Der Rausch ist sofort vorbei: {{Z:t2|Der Stromgesang ist aus}}",
+      "Zählt hier nicht: „Es klingelt, und das Ich steigt aus.“"
+     ],
+     "fertigkeit": "sprecher",
+     "absatz": true
+    },
+    {
+     "id": "d2-a3-5",
+     "titel": "Letzter Vers",
+     "frage": "Deutest du, was es bedeutet, dass der Wagen weiterfährt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, sinngemäß"
+      ],
+      [
+       0,
+       "fehlt, nur wiedergegeben oder nur praktisch erklärt"
+      ]
+     ],
+     "beispiele": [
+      "Der Wagen braucht das Ich nicht.",
+      "Zählt nicht: Die Bahn hat einen Fahrplan.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "sprecher",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Hier geht es um das Erleben und seine Entwicklung: erst beobachten, dann mitgerissen werden, am Ende abrupt aufwachen. Jede Aussage braucht eine Stelle.",
+   "fertigkeit": "sprecher"
+  },
+  "d2-a4": {
+   "kriterien": [
+    {
+     "id": "d2-a4-1",
+     "titel": "Mittel genannt",
+     "frage": "Wie viele Mittel nennst du mit dem richtigen Namen?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "vier"
+      ],
+      [
+       1,
+       "zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens eins"
+      ]
+     ],
+     "beispiele": [
+      "Lautmalerei, Wiederholung, Aufzählung, Personifikation, Ausruf, Wortneuschöpfung, Reim, kurzer Vers oder anderes Passendes",
+      "Hier zählt nur der Name, auch ohne Stelle.",
+      "Satzzeichen zählen nur mit Aufgabe, etwa „Pause durch Gedankenstrich“.",
+      "Dasselbe Mittel zählt an jeder Stelle neu, zwei zusammen genannte zählen beide."
+     ],
+     "fertigkeit": "mittel",
+     "absatz": true
+    },
+    {
+     "id": "d2-a4-2",
+     "titel": "Stellen belegt",
+     "frage": "Bei wie vielen Mitteln gibst du eine passende Textstelle an?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "bei vier"
+      ],
+      [
+       1,
+       "bei zwei oder drei"
+      ],
+      [
+       0,
+       "höchstens bei einem"
+      ]
+     ],
+     "beispiele": [
+      "Lautmalerei: {{Z:t2|rattern}}",
+      "Neues Wort: {{Z:t2|sausebraust}}",
+      "oder eine andere Stelle",
+      "Der Name ist hier egal."
+     ],
+     "fertigkeit": "beleg",
+     "absatz": true
+    },
+    {
+     "id": "d2-a4-3",
+     "titel": "Wirkung, erstes Mittel",
+     "frage": "Erklärst du beim ersten Mittel, was es über die Fahrt oder das lyrische Ich zeigt?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf die Fahrt oder das Ich bezogen"
+      ],
+      [
+       1,
+       "nur allgemein, zum Beispiel „macht es spannend“"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Bei „rattern“ und „knattern“ hört man den Lärm der Bahn mit.",
+      "oder anderes Passendes",
+      "Für alle vier: Ein falscher Name kostet nur bei „Mittel genannt“ Punkte. Bei mehr als vier zählen die besten."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a4-4",
+     "titel": "Wirkung, zweites Mittel",
+     "frage": "Erklärst du die Wirkung beim zweiten Mittel?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf die Fahrt oder das Ich bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Die Aufzählung ohne Verb wirkt gehetzt, so schnell fliegen die Bilder vorbei.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a4-5",
+     "titel": "Wirkung, drittes Mittel",
+     "frage": "Erklärst du die Wirkung beim dritten Mittel?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf die Fahrt oder das Ich bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Der doppelte Ausruf „Voller Strom!“ klingt wie ein Jubel.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a4-6",
+     "titel": "Wirkung, viertes Mittel",
+     "frage": "Erklärst du die Wirkung beim vierten Mittel?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "erklärt und auf die Fahrt oder das Ich bezogen"
+      ],
+      [
+       1,
+       "nur allgemein"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Die kurzen Verse am Ende bremsen, so wie die Bahn anhält.",
+      "oder anderes Passendes",
+      "Eine gemeinsame Erklärung für zwei Mittel zählt bei beiden."
+     ],
+     "fertigkeit": "wirkung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Ein Mittel nur zu nennen bringt wenig. Die meisten Punkte gibt es dafür, dass du erklärst, was man dadurch hört, sieht oder über das Ich erfährt.",
+   "fertigkeit": "wirkung"
+  },
+  "d2-a5": {
+   "kriterien": [
+    {
+     "id": "d2-a5-1",
+     "titel": "Meinung",
+     "frage": "Ist klar, ob du zustimmst, widersprichst oder nur zum Teil zustimmst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, eindeutig"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Samira hat nur zum Teil recht.",
+      "Schwankst du etwas, gilt dein Schluss."
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a5-2",
+     "titel": "Erster Grund",
+     "frage": "Nennst du einen Grund für deine Meinung und dazu eine passende Stelle aus dem Gedicht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Grund und passende Stelle"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Dagegen: Der Rausch ist noch derselbe: {{Z:t2|Voller Strom!}}",
+      "Als Stelle zählt auch ein genauer Hinweis, etwa auf die Klingel."
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a5-3",
+     "titel": "Zweiter Grund",
+     "frage": "Nennst du einen zweiten Grund und dazu eine passende Stelle aus dem Gedicht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Grund und passende Stelle"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Dafür: Auf der Straße gibt es keine Pferde mehr: {{Z:t2|Pferdetritt}}",
+      "Dieselbe Stelle darf noch einmal vorkommen."
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-a5-4",
+     "titel": "Vergleich mit heute",
+     "frage": "Vergleichst du die Fahrt im Gedicht mit einem Beispiel von heute?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Beispiel, und du sagst, was man dabei ähnlich oder anders erlebt"
+      ],
+      [
+       1,
+       "nur ein Beispiel, oder nur, dass es heute andere Fahrzeuge gibt"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Im Bus schauen heute fast alle aufs Handy, das Ich im Gedicht nimmt dagegen jedes Geräusch wahr.",
+      "Der Vergleich darf auch in einem deiner Gründe stehen."
+     ],
+     "fertigkeit": "vergleichen",
+     "absatz": true
+    },
+    {
+     "id": "d2-a5-5",
+     "titel": "Ergebnis",
+     "frage": "Endet dein Text mit einem Satz, der deine Meinung zusammenfasst oder einschränkt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Das Fahrzeug ist also alt, das Gefühl nicht."
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Zustimmung und Ablehnung sind beide möglich. Es zählt, dass du deine Gründe am Gedicht zeigst und das Heute wirklich vergleichst.",
+   "fertigkeit": "stellung"
+  },
+  "d2-b1": {
+   "kriterien": [
+    {
+     "id": "d2-b1-1",
+     "titel": "Thema",
+     "frage": "Benennst du die Streitfrage, um die es in allen drei Materialien geht?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Soll privates Feuerwerk an Silvester verboten werden?"
+      ],
+      [
+       1,
+       "nur ungenau, zum Beispiel „Feuerwerk“"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "„Soll der Verkauf verboten werden?“ zählt genauso."
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    },
+    {
+     "id": "d2-b1-2",
+     "titel": "Materialien vorgestellt",
+     "frage": "Stellst du alle drei Materialien vor: Art und Titel, bei M2 und M3 auch den Namen?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alle drei, höchstens eine Angabe fehlt"
+      ],
+      [
+       1,
+       "zwei oder mehr Angaben fehlen"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "M2: Kommentar von Ronja Weidlich, „Zuschauen darf nicht gefährlich sein“",
+      "Als Art zählen auch „Grafik“ und „Text“."
+     ],
+     "fertigkeit": "einleitung",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Alle Angaben stehen über und unter den Materialien. Das Thema ist die Streitfrage, nicht nur das Stichwort Feuerwerk.",
+   "fertigkeit": "einleitung"
+  },
+  "d2-b2": {
+   "kriterien": [
+    {
+     "id": "d2-b2-1",
+     "titel": "Umfrage",
+     "frage": "Nennst du mit Zahlen, wie viele für und wie viele gegen ein Verbot sind?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "beides mit Zahlen, dazu zusammengerechnet oder eingeordnet"
+      ],
+      [
+       2,
+       "beides mit Zahlen, nur aufgezählt"
+      ],
+      [
+       1,
+       "nur eins davon oder ohne Zahlen"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Zusammen sind 69 Prozent für ein Verbot, fast sieben von zehn. 24 Prozent lehnen es ab.",
+      "Dass es um ein Verbot geht, darf auch anderswo im Text stehen."
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    },
+    {
+     "id": "d2-b2-2",
+     "titel": "Augenverletzungen",
+     "frage": "Beschreibst du die Entwicklung mit Zahlen und ordnest du sie ein?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Anstieg und Rückgang mit Zahlen, dazu eine Einordnung"
+      ],
+      [
+       2,
+       "Anstieg und Rückgang mit Zahlen"
+      ],
+      [
+       1,
+       "nur eins davon, ohne Zahlen, oder Zahlen nur aufgezählt"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Die Zahl stieg von rund 500 auf 905 und sank auf 775. Einordnung: Das ist noch deutlich mehr als früher."
+     ],
+     "fertigkeit": "grafik",
+     "absatz": true
+    },
+    {
+     "id": "d2-b2-3",
+     "titel": "Regeln",
+     "frage": "Wie viele Regeln gibst du richtig wieder?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "zwei oder mehr"
+      ],
+      [
+       1,
+       "eine"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [
+      "nur am 31. Dezember und 1. Januar",
+      "erst ab 18 Jahren",
+      "nicht neben Krankenhäusern oder Kirchen",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Eine Grafik fasst man zusammen, indem man Zahlen verbindet: 47 und 22 Prozent ergeben 69 Prozent. Bei den Verletzungen zählt der ganze Verlauf, nicht nur der höchste Wert.",
+   "fertigkeit": "grafik"
+  },
+  "d2-b3": {
+   "kriterien": [
+    {
+     "id": "d2-b3-1",
+     "titel": "Meinung in M2",
+     "frage": "Sagst du, dass die Autorin für ein Verbot ist?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Ronja Weidlich möchte, dass Feuerwerk nicht mehr an Privatleute verkauft wird."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d2-b3-2",
+     "titel": "Argumente in M2",
+     "frage": "Wie viele Argumente aus M2 gibst du richtig wieder?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "drei erklärt, also mit Grund oder Folge"
+      ],
+      [
+       2,
+       "zwei erklärt, oder eins erklärt und zwei genannt"
+      ],
+      [
+       1,
+       "eins erklärt, oder zwei und mehr nur genannt"
+      ],
+      [
+       0,
+       "höchstens eins, nur genannt"
+      ]
+     ],
+     "beispiele": [
+      "Erklärt: „Viele Verletzte hatten nichts gezündet, sie konnten sich also nicht entscheiden.“",
+      "Nur genannt: „Tiere“ oder eine bloße Zahl",
+      "Auch: gekaufte Ware verletzt, schlechte Luft, Profis als Ersatz"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d2-b3-3",
+     "titel": "Meinung in M3",
+     "frage": "Sagst du, dass der Autor gegen ein Verbot ist?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Henrik Osterloh lehnt ein Verbot ab."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d2-b3-4",
+     "titel": "Argumente in M3",
+     "frage": "Wie viele Argumente aus M3 gibst du richtig wieder?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "drei erklärt, also mit Grund oder Folge"
+      ],
+      [
+       2,
+       "zwei erklärt, oder eins erklärt und zwei genannt"
+      ],
+      [
+       1,
+       "eins erklärt, oder zwei und mehr nur genannt"
+      ],
+      [
+       0,
+       "höchstens eins, nur genannt"
+      ]
+     ],
+     "beispiele": [
+      "Erklärt: „Es würde mehr geschmuggelt, und diese Ware ist nicht geprüft.“",
+      "Nur genannt: „Tradition“ oder eine bloße Zahl",
+      "Auch: Gemeinschaft, Einzelne sind schuld, wenig Feinstaub, bestehende Regeln nutzen"
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    },
+    {
+     "id": "d2-b3-5",
+     "titel": "Wiedergabe",
+     "frage": "Gibst du fremde Meinungen erkennbar wieder, mit eigenen Worten und ohne deine Meinung?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "alles, höchstens einzelne Sätze ohne Kennzeichnung"
+      ],
+      [
+       1,
+       "eins davon fehlt, oder es gibt mehrere Lücken"
+      ],
+      [
+       0,
+       "mindestens zwei fehlen ganz"
+      ]
+     ],
+     "beispiele": [
+      "„Die Autorin meint, …“, „Er sagt, ein Verbot sei falsch.“",
+      "Zitate sind erlaubt."
+     ],
+     "fertigkeit": "material",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Erst M2 vollständig, dann M3 vollständig. Ein Stichwort reicht nicht, man muss verstehen, warum es für oder gegen das Verbot spricht.",
+   "fertigkeit": "material"
+  },
+  "d2-b4": {
+   "kriterien": [
+    {
+     "id": "d2-b4-1",
+     "titel": "Schuld",
+     "frage": "Vergleichst du, wen oder was die beiden für die Verletzungen verantwortlich machen?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "beide Ansichten, und worin sie sich unterscheiden oder einig sind"
+      ],
+      [
+       2,
+       "beide Ansichten, nur nebeneinander"
+      ],
+      [
+       1,
+       "nur eine Ansicht"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Für Weidlich ist das Feuerwerk selbst gefährlich, Osterloh gibt dagegen Einzelnen die Schuld.",
+      "Beide erwähnen Alkohol.",
+      "„Das ist ein Unterschied“ allein sagt nicht, worin.",
+      "Für alle drei Punkte: Ein Vergleich in Schritt c zählt mit."
+     ],
+     "fertigkeit": "vergleichen",
+     "absatz": true
+    },
+    {
+     "id": "d2-b4-2",
+     "titel": "Wirkung eines Verbots",
+     "frage": "Vergleichst du, was ein Verbot nach Ansicht der beiden bewirken würde?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "beide Ansichten, und worin sie sich unterscheiden oder einig sind"
+      ],
+      [
+       2,
+       "beide Ansichten, nur nebeneinander"
+      ],
+      [
+       1,
+       "nur eine Ansicht"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Sie erwartet weniger Verletzte, er dagegen mehr Gefahr durch geschmuggelte Ware."
+     ],
+     "fertigkeit": "vergleichen",
+     "absatz": true
+    },
+    {
+     "id": "d2-b4-3",
+     "titel": "Lösung",
+     "frage": "Vergleichst du, welche Lösungen die beiden vorschlagen?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "beide Ansichten, und worin sie sich unterscheiden oder einig sind"
+      ],
+      [
+       2,
+       "beide Ansichten, nur nebeneinander"
+      ],
+      [
+       1,
+       "nur eine Ansicht"
+      ],
+      [
+       0,
+       "fehlt oder falsch"
+      ]
+     ],
+     "beispiele": [
+      "Weidlich will Feuerwerk von Profis, Osterloh strengere Kontrollen. Beide möchten also weiter Feuerwerk.",
+      "„Er will das nicht“ ist noch keine Lösung.",
+      "Ist eine Ansicht teilweise falsch oder erfunden: höchstens 2"
+     ],
+     "fertigkeit": "vergleichen",
+     "absatz": true
+    },
+    {
+     "id": "d2-b4-4",
+     "titel": "Belege",
+     "frage": "Wie viele passende Textstellen belegen deinen Vergleich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "mindestens vier, davon zwei aus jedem Text"
+      ],
+      [
+       2,
+       "zwei oder drei aus beiden Texten, oder mehr, aber aus einem nur eine"
+      ],
+      [
+       1,
+       "eine, oder alle nur aus einem Text"
+      ],
+      [
+       0,
+       "keine"
+      ]
+     ],
+     "beispiele": [
+      "M2: {{Z:b2|Auch geprüfte Ware brennt}}",
+      "M3: {{Z:b3|Schuld ist aber nicht die Rakete}}",
+      "Es zählen Zitate und Stellen mit Zeilenangabe."
+     ],
+     "fertigkeit": "beleg",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Vergleichen heißt mehr als zwei Inhaltsangaben. Wörter wie „dagegen“, „während“ oder „beide“ zeigen, dass du die Texte wirklich nebeneinanderhältst.",
+   "fertigkeit": "vergleichen"
+  },
+  "d2-b5": {
+   "kriterien": [
+    {
+     "id": "d2-b5-1",
+     "titel": "Meinung",
+     "frage": "Ist klar, ob du zustimmst, widersprichst oder nur zum Teil zustimmst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, eindeutig"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Jonas hat nur zum Teil recht."
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-b5-2",
+     "titel": "Erster Grund",
+     "frage": "Nennst du einen Grund für deine Meinung und dazu eine passende Angabe aus den Materialien?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Grund und passende Angabe"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Dafür: Die meisten verletzen niemanden, obwohl rund 12,7 Millionen Menschen Feuerwerk kaufen.",
+      "Die Angabe muss stimmen, ein Zitat ist unnötig."
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-b5-3",
+     "titel": "Zweiter Grund",
+     "frage": "Nennst du einen zweiten Grund und dazu eine passende Angabe aus den Materialien?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Grund und passende Angabe"
+      ],
+      [
+       1,
+       "nur eins davon"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Dagegen: Ungerechter ist es für die Verletzten. Rund 40 Prozent davon waren minderjährig.",
+      "oder anderes Passendes"
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-b5-4",
+     "titel": "Gegenseite",
+     "frage": "Nennst du ein Argument der Gegenseite und antwortest du darauf?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "Argument und Antwort"
+      ],
+      [
+       1,
+       "nur das Argument"
+      ],
+      [
+       0,
+       "fehlt"
+      ]
+     ],
+     "beispiele": [
+      "Zwar gibt es dann vielleicht mehr Schmuggel, aber den kann der Zoll bekämpfen.",
+      "Antworten heißt: widerlegen, abschwächen oder teils zustimmen.",
+      "Es darf nicht schon einer deiner Gründe sein."
+     ],
+     "fertigkeit": "stellung",
+     "absatz": true
+    },
+    {
+     "id": "d2-b5-5",
+     "titel": "Ergebnis",
+     "frage": "Endet dein Text mit einem Satz, der deine Meinung zusammenfasst oder einen Vorschlag macht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Deshalb wäre ein Verbot nur fair, wenn es überall ein gemeinsames Feuerwerk gibt."
+     ],
+     "fertigkeit": "schluss",
+     "absatz": true
+    }
+   ],
+   "erklaerung": "Zustimmung und Ablehnung sind beide möglich. Gute Texte wiederholen nicht nur einen Kommentar, sondern wägen beide Seiten ab.",
+   "fertigkeit": "stellung"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "d2-darst-a",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "d2-da-auf",
+     "titel": "Aufbau",
+     "frage": "Ist dein Text klar aufgebaut?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Reihenfolge der Schritte, Absätze und Überleitungen stimmen"
+      ],
+      [
+       2,
+       "eins davon fehlt oder stimmt nur teilweise"
+      ],
+      [
+       1,
+       "zwei davon fehlen"
+      ],
+      [
+       0,
+       "kein Aufbau erkennbar"
+      ]
+     ],
+     "beispiele": [
+      "Überleitung: „Doch dann verändert sich die Stimmung.“"
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "d2-da-zit",
+     "titel": "Zitieren",
+     "frage": "Erkennt man deine Belege an Anführungszeichen oder einer Zeilenangabe?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, fast immer"
+      ],
+      [
+       0,
+       "nein, oder es gibt keine Belege"
+      ]
+     ],
+     "beispiele": [
+      "Am besten beides: „…“ und dahinter die Zeile"
+     ],
+     "fertigkeit": "zitieren"
+    },
+    {
+     "id": "d2-da-satz",
+     "titel": "Satzbau",
+     "frage": "Sind deine Sätze vollständig und abwechslungsreich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "durchgehend vollständig, mit Nebensätzen und wechselnden Anfängen"
+      ],
+      [
+       2,
+       "meistens, stellenweise eintönig"
+      ],
+      [
+       1,
+       "mehr als die Hälfte gleich gebaut oder mit „und“ gereiht, oder mehrere unvollständige Sätze"
+      ],
+      [
+       0,
+       "kaum verständliche Sätze"
+      ]
+     ],
+     "beispiele": [
+      "Während die Bahn beschleunigt, wird auch das Ich unruhiger."
+     ],
+     "fertigkeit": "satzbau"
+    },
+    {
+     "id": "d2-da-aus",
+     "titel": "Ausdruck",
+     "frage": "Schreibst du genau und sachlich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "höchstens 2 Ausrutscher auf 500 Wörter"
+      ],
+      [
+       2,
+       "höchstens 5 auf 500 Wörter"
+      ],
+      [
+       1,
+       "mehr, oft ungenau oder umgangssprachlich"
+      ],
+      [
+       0,
+       "durchgehend ungenau"
+      ]
+     ],
+     "beispiele": [
+      "„begeistert“ statt „voll geflasht“",
+      "Auch ein unklares „er“ und deine Meinung vor Schritt e sind Ausrutscher."
+     ],
+     "fertigkeit": "ausdruck"
+    }
+   ]
+  },
+  {
+   "id": "d2-sprache-a",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "A",
+   "kriterien": [
+    {
+     "id": "d2-da-ri",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter? Es zählen Rechtschreibung, Grammatik und jedes falsche oder fehlende Satzzeichen. Derselbe Fehler im selben Wort zählt einmal. Zitate und ihre Wörter zählen nicht mit. Genau auf der Grenze gilt die bessere Stufe.",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [
+      "„Warheit“ steht dreimal falsch da: ein Fehler. Ebenso „das“ statt „dass“.",
+      "Vor „dass“ fehlt das Komma, und „dass“ ist falsch: zwei Fehler.",
+      "Zählt woanders: fehlende Anführungszeichen, unvollständige Sätze, falsche Zeit in Schritt b"
+     ],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  },
+  {
+   "id": "d2-darst-b",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "d2-db-auf",
+     "titel": "Aufbau",
+     "frage": "Ist dein Text klar aufgebaut?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "Reihenfolge der Schritte, Absätze und Überleitungen stimmen"
+      ],
+      [
+       2,
+       "eins davon fehlt oder stimmt nur teilweise"
+      ],
+      [
+       1,
+       "zwei davon fehlen"
+      ],
+      [
+       0,
+       "kein Aufbau erkennbar"
+      ]
+     ],
+     "beispiele": [
+      "Überleitung: „Ganz anders sieht das der Autor von M3.“"
+     ],
+     "fertigkeit": "aufbau"
+    },
+    {
+     "id": "d2-db-zit",
+     "titel": "Zitieren",
+     "frage": "Erkennt man deine Belege an Anführungszeichen oder einer Zeilenangabe?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, fast immer"
+      ],
+      [
+       0,
+       "nein, oder es gibt keine Belege"
+      ]
+     ],
+     "beispiele": [
+      "Am besten beides: „…“ und dahinter Material und Zeile"
+     ],
+     "fertigkeit": "zitieren"
+    },
+    {
+     "id": "d2-db-satz",
+     "titel": "Satzbau",
+     "frage": "Sind deine Sätze vollständig und abwechslungsreich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "durchgehend vollständig, mit Nebensätzen und wechselnden Anfängen"
+      ],
+      [
+       2,
+       "meistens, stellenweise eintönig"
+      ],
+      [
+       1,
+       "mehr als die Hälfte gleich gebaut oder mit „und“ gereiht, oder mehrere unvollständige Sätze"
+      ],
+      [
+       0,
+       "kaum verständliche Sätze"
+      ]
+     ],
+     "beispiele": [
+      "Während sie ein Verbot fordert, setzt er auf Kontrollen."
+     ],
+     "fertigkeit": "satzbau"
+    },
+    {
+     "id": "d2-db-aus",
+     "titel": "Ausdruck",
+     "frage": "Schreibst du genau und sachlich?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "höchstens 2 Ausrutscher auf 500 Wörter"
+      ],
+      [
+       2,
+       "höchstens 5 auf 500 Wörter"
+      ],
+      [
+       1,
+       "mehr, oft ungenau oder umgangssprachlich"
+      ],
+      [
+       0,
+       "durchgehend ungenau"
+      ]
+     ],
+     "beispiele": [
+      "„fordert“ statt „will halt“",
+      "Auch ein unklares „er“ oder „sie“ und deine Meinung in Schritt b oder d sind Ausrutscher."
+     ],
+     "fertigkeit": "ausdruck"
+    }
+   ]
+  },
+  {
+   "id": "d2-sprache-b",
+   "titel": "Sprachrichtigkeit",
+   "bereich": "darstellung",
+   "fuer": "B",
+   "kriterien": [
+    {
+     "id": "d2-db-ri",
+     "titel": "Sprachrichtigkeit",
+     "frage": "Wie viele Fehler sind es auf 100 Wörter? Es zählen Rechtschreibung, Grammatik und jedes falsche oder fehlende Satzzeichen. Derselbe Fehler im selben Wort zählt einmal. Zitate und ihre Wörter zählen nicht mit. Genau auf der Grenze gilt die bessere Stufe.",
+     "punkte": 8,
+     "stufen": [
+      [
+       8,
+       "bis 1 Fehler"
+      ],
+      [
+       7,
+       "bis 2"
+      ],
+      [
+       6,
+       "bis 3"
+      ],
+      [
+       5,
+       "bis 4"
+      ],
+      [
+       4,
+       "bis 5"
+      ],
+      [
+       3,
+       "bis 6"
+      ],
+      [
+       2,
+       "bis 8"
+      ],
+      [
+       1,
+       "bis 10"
+      ],
+      [
+       0,
+       "mehr"
+      ]
+     ],
+     "beispiele": [
+      "„Warheit“ steht dreimal falsch da: ein Fehler. Ebenso „das“ statt „dass“.",
+      "Vor „dass“ fehlt das Komma, und „dass“ ist falsch: zwei Fehler.",
+      "Zählt woanders: fehlende Anführungszeichen, unvollständige Sätze",
+      "„es sei wichtig“ und „dass es wichtig ist“ sind beide richtig."
+     ],
+     "fertigkeit": "rechtschreibung",
+     "art": "sprachrichtigkeit"
+    }
+   ]
+  }
+ ],
+ "muster": {
+  "A": {
+   "text": "Das Gedicht „Auf der Straßenbahn“ von Gerrit Engelke erschien 1921. Es handelt von einer Fahrt durch die Großstadt, bei der sich das lyrische Ich so vom Tempo und von der Technik mitreißen lässt, dass es sich fast wie ein Teil des Wagens fühlt.\n\nDas lyrische Ich fährt in einer elektrischen Straßenbahn. Nach einer Kurve liegt die Strecke frei vor dem Wagen, und er beschleunigt. Die Motoren machen Lärm, an der Stromleitung sprühen Funken. Draußen zieht die Stadt mit ihren Geschäften und Menschen vorbei. Die Bewegung überträgt sich immer mehr auf das Ich, bis es ihm vorkommt, als würde der ganze Wagen mit allen Fahrgästen singen. Mitten in dieser Begeisterung ertönt die Klingel. Das Ich steigt aus, und die Bahn fährt ohne es weiter.\n\nDas Ich erlebt die Fahrt mit mehreren Sinnen. Es hört, wie die Motoren {{Z:t2|unterm Boden rattern}}, und es spürt, wie der Boden {{Z:t2|walzt und wiegt}}. Beim Sehen kommt es dagegen kaum noch mit. Es nimmt nur einzelne Eindrücke wahr, {{Z:t2|Bild an Bild}}, weil die Bahn so schnell ist. Das Tempo macht ihm aber keine Angst, sondern begeistert es. In den ersten beiden Strophen beschreibt es noch von außen, was der Wagen tut, ein „ich“ oder „mein“ kommt dort gar nicht vor. Das ändert sich in der dritten Strophe: {{Z:t2|Meine Sinne walzen, wiegen mit!}} Jetzt bewegt sich das Ich wie die Maschine. Kurz darauf gibt es gar keine Grenze mehr, denn der Wagen {{Z:t2|singt mit meinen Sinnen}}. Umso härter ist das Ende. Mit der Klingel ist der Rausch sofort vorbei, und das Ich stellt nüchtern fest: {{Z:t2|Der Stromgesang ist aus}}. Dass der Wagen im letzten Vers einfach weiterfährt, zeigt, dass er das Ich nicht braucht. Es gehörte nur für ein paar Minuten dazu.\n\nDass man die Fahrt beim Lesen fast miterlebt, liegt an der Sprache. Mit Lautmalereien wie {{Z:t2|rattern}} und {{Z:t2|knattern}} ahmt der Dichter die Geräusche der Bahn nach. Man hört, wie laut und kräftig die Maschine arbeitet. In der dritten Strophe folgt eine Aufzählung ohne Verb: {{Z:t2|Ladenschild, Pferdetritt, Menschenschritt}}. Die Wörter jagen einander, so wie die Bilder am Fenster vorbeifliegen, und für einen ganzen Satz bleibt keine Zeit. Der wiederholte Ausruf {{Z:t2|Voller Strom! Voller Strom!}} klingt wie ein Jubelschrei. Er passt zum Antrieb der Bahn, aber auch zum Ich, das selbst unter Spannung steht. Auf dem Höhepunkt reichen die normalen Wörter offenbar nicht mehr aus, und es entsteht eine Wortneuschöpfung: {{Z:t2|sausebraust}}. Sie verbindet Sausen und Brausen und zeigt, wie überwältigend das Geräusch für das Ich geworden ist.\n\nSamira meint, aus dem Gedicht erfahre man nicht, wie es sich heute anfühlt, unterwegs zu sein. Da stimme ich ihr nur zum Teil zu. Recht hat sie damit, dass die Welt vor dem Fenster eine andere ist. Pferde wie in {{Z:t2|Pferdetritt}} hört man in der Stadt kaum noch, und über eine elektrische Bahn staunt niemand mehr. Das Gefühl dahinter kenne ich aber genau. Wenn das Ich {{Z:t2|Voller Strom!}} ruft, denke ich an den Start im Flugzeug, wenn man in den Sitz gedrückt wird und der ganze Boden zittert. Ein Unterschied bleibt trotzdem. Im Bus haben heute fast alle Kopfhörer auf und schauen auf ihr Handy. Das Ich im Gedicht achtet dagegen auf jedes Geräusch. Das Fahrzeug im Gedicht ist also alt, die Freude an der Geschwindigkeit ist es nicht. Vielleicht zeigt uns der Text sogar, was wir verpassen, wenn wir nur auf den Bildschirm sehen."
+  },
+  "B": {
+   "text": "In den drei Materialien geht es um die Streitfrage, ob privates Feuerwerk an Silvester verboten werden soll. M1 ist eine Infografik mit dem Titel „Privates Feuerwerk an Silvester: Umfrage, Verletzungen, Regeln“. M2 und M3 sind Kommentare aus dem Jahr 2026. Ronja Weidlich hat „Zuschauen darf nicht gefährlich sein“ geschrieben, Henrik Osterloh „Bestraft die Richtigen!“.\n\nDie Infografik zeigt zuerst das Ergebnis einer Umfrage. 47 Prozent der Befragten sind voll und ganz für ein bundesweites Verbot, 22 Prozent eher. Zusammen sind das 69 Prozent, also fast sieben von zehn. 24 Prozent lehnen ein Verbot ab. Der zweite Teil gibt an, wie viele Menschen sich durch Feuerwerk an den Augen verletzten. Vor der Pandemie waren es rund 500 je Jahreswechsel, 2024/25 dann 905. Ein Jahr später sank die Zahl auf 775, sie liegt damit aber immer noch deutlich über früher. Außerdem nennt M1 Regeln: Privatleute dürfen nur am 31. Dezember und am 1. Januar zünden, und sie müssen volljährig sein.\n\nRonja Weidlich spricht sich für ein Verbot aus. Ihrer Ansicht nach trifft es zu viele Menschen, die selbst gar nichts gezündet haben und sich deshalb nicht für das Risiko entscheiden konnten. Sie weist auch darauf hin, dass ein großer Teil der Verletzungen durch normal gekauftes Feuerwerk entstanden sei und nicht durch verbotene Böller. Außerdem litten Haustiere und Wildtiere unter dem Lärm, weil sie in Panik gerieten. Henrik Osterloh lehnt ein Verbot dagegen ab. Er beschreibt, dass das Feuerwerk in seinem Dorf die Nachbarn zusammenbringe und es dort kein anderes gebe. Er befürchtet zudem, dass manche dann geschmuggelte Raketen kaufen würden, die niemand geprüft habe. Auch das Argument mit der Luft überzeugt ihn nicht, da Feuerwerk nur etwa ein Prozent des Feinstaubs im Jahr verursache.\n\nVergleicht man die beiden Kommentare, fällt zuerst auf, dass sie die Schuld verschieden verteilen. Für Weidlich ist das Feuerwerk selbst das Problem: {{Z:b2|Auch geprüfte Ware brennt}}. Osterloh sieht das genau andersherum: {{Z:b3|Schuld ist aber nicht die Rakete}}, sondern ein Einzelner, der leichtsinnig damit umgeht. Einig sind sie sich nur darin, dass es zu viele Verletzte gibt. Auch bei der Wirkung eines Verbots widersprechen sie sich. Die Autorin erwartet mehr Sicherheit: {{Z:b2|Was nicht im Laden liegt, fliegt auch niemandem ins Gesicht.}} Der Autor rechnet dagegen damit, dass die Nacht wegen der geschmuggelten Ware {{Z:b3|gefährlicher und nicht sicherer}} wird. Bei den Lösungen gibt es dafür eine Gemeinsamkeit. Beide wollen Silvester nicht ganz ohne Feuerwerk feiern. Während Weidlich ein gemeinsames Feuerwerk möchte, {{Z:b2|gezündet von Profis}}, will Osterloh das private behalten und verlangt {{Z:b3|harte Strafen für Schmuggler}} und mehr Kontrollen.\n\nJonas findet, ein Verbot wäre ungerecht gegenüber allen, die vorsichtig sind. Ich kann ihn verstehen, stimme ihm aber nur zum Teil zu. Es stimmt, dass sehr viele auf etwas verzichten müssten, obwohl sie nichts falsch gemacht haben. Allein zum Jahreswechsel 2024/25 kauften rund 12,7 Millionen Menschen Feuerwerk, und nur ein kleiner Teil davon verletzt jemanden. Trotzdem finde ich etwas anderes noch ungerechter: Rund 40 Prozent der Verletzten waren minderjährig, und viele hatten nur zugeschaut. Wer ein Auge verliert, hat sein Leben lang damit zu tun. Wer auf seine Rakete verzichtet, ärgert sich einen Abend lang. Gegen ein Verbot spricht zwar, dass manche dann geschmuggelte Böller kaufen könnten. Darauf könnte man aber mit mehr Kontrollen antworten, und kleine Kinder kämen an solche Ware nicht so leicht heran wie an die Tüte aus dem Supermarkt. Für mich wäre ein Verbot deshalb gerecht, wenn jede Gemeinde dafür ein eigenes Feuerwerk anbietet. Auch ein Dorf darf dabei nicht vergessen werden."
+  }
+ },
+ "mittel": {
+  "A": {
+   "text": "In dem Gedicht „Auf der Straßenbahn“ von Gerrit Engelke geht es um eine Fahrt mit der Straßenbahn.\n\nEine Straßenbahn fährt durch eine Kurve und wird schneller. Die Motoren sind laut, und es gibt Funken. Draußen sieht man Laternen und Schilder. Dann klingelt es, und das Ich steigt aus. Die Bahn fährt weiter.\n\nDas lyrische Ich hört und spürt viel. Es findet die Fahrt gut. Das merkt man an der Stelle {{Z:t2|Meine Sinne walzen, wiegen mit!}} Es fühlt sich mitgerissen. Am Ende ist die Fahrt vorbei.\n\nEs gibt mehrere sprachliche Mittel. Eine Lautmalerei ist {{Z:t2|rattern}}. Dadurch hört man, wie laut die Bahn ist. Eine Wiederholung ist {{Z:t2|Voller Strom! Voller Strom!}} Das macht das Gedicht interessanter. Eine Aufzählung ist {{Z:t2|Laternen, Frauenmoden}}.\n\nIch finde, dass Samira recht hat. Heute gibt es keine Pferde mehr auf der Straße. Außerdem fahren heute viele mit dem Auto oder mit dem Bus. Deshalb ist das Gedicht veraltet.",
+   "kriterien": {
+    "d2-a1-1": {
+     "punkte": 1,
+     "grund": "Titel, Autor und Textsorte sind da, das Erscheinungsjahr fehlt. Das sind drei von vier Angaben."
+    },
+    "d2-a3-3": {
+     "punkte": 2,
+     "grund": "Das Mitgerissensein ist genannt und belegt. Für 3 Punkte fehlt, dass das Ich am Anfang nur beobachtet, und eine zweite Stelle."
+    },
+    "d2-a4-4": {
+     "punkte": 1,
+     "grund": "„Das macht das Gedicht interessanter“ passt auf fast jeden Text. Es fehlt, was der wiederholte Ausruf über das Ich zeigt."
+    }
+   }
+  },
+  "B": {
+   "text": "In den Materialien geht es um Feuerwerk. M1 ist eine Grafik, M2 ist von Ronja Weidlich und M3 ist von Henrik Osterloh.\n\nIn M1 sieht man eine Umfrage. 47 Prozent sind voll und ganz für ein Verbot und 22 Prozent eher. 24 Prozent sind dagegen. Vor der Pandemie gab es rund 500 Augenverletzungen, 2024/25 waren es 905. Man darf erst ab 18 Jahren Feuerwerk zünden.\n\nRonja Weidlich ist für ein Verbot. Sie sagt, dass viele Menschen verletzt werden, die nur zuschauen. Sie nennt auch die Tiere und den Feinstaub. Henrik Osterloh ist gegen ein Verbot. Er sagt, dass dann mehr geschmuggelt wird und dass es im Dorf eine schöne Tradition ist.\n\nRonja Weidlich sagt, dass das Feuerwerk schuld ist. Henrik Osterloh sagt, dass betrunkene Menschen schuld sind. Im Text steht: {{Z:b3|Schuld ist aber nicht die Rakete}}. Sie will ein Feuerwerk von der Stadt. Er will das nicht.\n\nIch stimme Jonas zu. Die meisten Leute passen auf und müssten trotzdem verzichten. Das ist unfair.",
+   "kriterien": {
+    "d2-b1-1": {
+     "punkte": 1,
+     "grund": "„Feuerwerk“ ist nur das Stichwort. Es fehlt die Streitfrage, ob privates Feuerwerk verboten werden soll."
+    },
+    "d2-b2-1": {
+     "punkte": 2,
+     "grund": "Alle Zahlen stimmen, sie sind aber nur aufgezählt. Für 3 Punkte fehlt zum Beispiel, dass zusammen 69 Prozent dafür sind."
+    },
+    "d2-b4-1": {
+     "punkte": 2,
+     "grund": "Beide Ansichten zur Schuld stehen da, aber nur nebeneinander. Es fehlt ein ausdrücklicher Vergleich, etwa mit „dagegen“ oder „beide“."
+    }
+   }
+  }
+ },
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Kurze Antworten aus Teil 1",
+   "minuten": 7,
+   "fuer": null,
+   "aufgaben": [
+    "d2-3a",
+    "d2-3b",
+    "d2-5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2a",
+   "titel": "Schritte a und b",
+   "minuten": 9,
+   "fuer": "A",
+   "aufgaben": [
+    "d2-a1",
+    "d2-a2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3a",
+   "titel": "Schritt c",
+   "minuten": 8,
+   "fuer": "A",
+   "aufgaben": [
+    "d2-a3"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4a",
+   "titel": "Schritt d",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [
+    "d2-a4"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5a",
+   "titel": "Schritt e",
+   "minuten": 7,
+   "fuer": "A",
+   "aufgaben": [
+    "d2-a5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6a",
+   "titel": "Darstellung",
+   "minuten": 8,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "d2-da-auf",
+    "d2-da-zit",
+    "d2-da-satz",
+    "d2-da-aus"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7a",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s8a",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 10,
+   "fuer": "A",
+   "aufgaben": [],
+   "kriterien": [
+    "d2-da-ri"
+   ],
+   "art": "sprache2"
+  },
+  {
+   "id": "s2b",
+   "titel": "Schritte a und b",
+   "minuten": 9,
+   "fuer": "B",
+   "aufgaben": [
+    "d2-b1",
+    "d2-b2"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3b",
+   "titel": "Schritt c",
+   "minuten": 8,
+   "fuer": "B",
+   "aufgaben": [
+    "d2-b3"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4b",
+   "titel": "Schritt d",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [
+    "d2-b4"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5b",
+   "titel": "Schritt e",
+   "minuten": 7,
+   "fuer": "B",
+   "aufgaben": [
+    "d2-b5"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6b",
+   "titel": "Darstellung",
+   "minuten": 8,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "d2-db-auf",
+    "d2-db-zit",
+    "d2-db-satz",
+    "d2-db-aus"
+   ],
+   "art": "bewerten"
+  },
+  {
+   "id": "s7b",
+   "titel": "Rechtschreibung, Durchgang 1 und 2",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [],
+   "art": "sprache1"
+  },
+  {
+   "id": "s8b",
+   "titel": "Rechtschreibung, Durchgang 3 und 4",
+   "minuten": 10,
+   "fuer": "B",
+   "aufgaben": [],
+   "kriterien": [
+    "d2-db-ri"
+   ],
+   "art": "sprache2"
+  }
+ ]
+}

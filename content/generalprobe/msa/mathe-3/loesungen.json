@@ -1,0 +1,2048 @@
+{
+ "format": 1,
+ "id": "msa-mathe-3",
+ "loesungen": {
+  "m3-1a": {
+   "richtig": "c",
+   "warum": {
+    "a": "Das ist das Ergebnis von 617,4 : 21. Hier wurde 0,21 wie 21 gelesen.",
+    "b": "Beim Verschieben des Kommas wurde aus 617,4 die Zahl 6174, aus 0,21 aber 21. Das Komma muss bei beiden Zahlen um gleich viele Stellen wandern.",
+    "d": "Hier ist eine Null zu viel. Probe: 30 000 · 0,2 = 6000, das ist etwa zehnmal so groß wie 617,4."
+   },
+   "erklaerung": "Überschlag: 600 : 0,2 = 6000 : 2 = 3000. Dazu passt nur 2940. Teilt man durch eine Zahl zwischen 0 und 1, wird das Ergebnis größer als die Zahl am Anfang.",
+   "fertigkeit": "ueberschlag"
+  },
+  "m3-1b": {
+   "muster": "20 · 0,50 € + 4 · 3 € + 3 · 2 € = 10 € + 12 € + 6 € = 28 €. Ich habe alle Zahlen aufgerundet. In Wirklichkeit kostet es also weniger als 28 €, die 30 € reichen sicher.",
+   "kriterien": [
+    {
+     "id": "m3-1b-a",
+     "titel": "Überschlag",
+     "frage": "Rechnest du mit gerundeten Zahlen, und kommen etwa 28 € heraus (27 € bis 29 €)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder du hast nur genau gerechnet"
+      ]
+     ],
+     "beispiele": [
+      "10 € + 12 € + 6 € = 28 €",
+      "19 · 0,50 € = 9,50 €, zusammen 27,50 €, zählt auch."
+     ],
+     "fertigkeit": "ueberschlag",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-1b-s",
+     "titel": "Sicherheit",
+     "frage": "Erklärst du, dass du aufgerundet hast und der echte Betrag deshalb kleiner ist, oder rechnest du genau nach?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einem Rechenfehler im Überschlag"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Alles ist aufgerundet, also kostet es in Wirklichkeit weniger.",
+      "Nur „28 € sind weniger als 30 €“ reicht hier nicht.",
+      "Genau gerechnet zählt auch: 26,59 € sind weniger als 30 €."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Willst du sicher sein, dass das Geld reicht, rundest du alle Preise auf. Wer abrundet, könnte zu wenig Geld dabeihaben. Genau gerechnet sind es 9,12 € + 11,80 € + 5,67 € = 26,59 €.",
+   "fertigkeit": "ueberschlag"
+  },
+  "m3-2a": {
+   "felder": {
+    "x": {
+     "wert": 30,
+     "von": 30,
+     "bis": 30
+    }
+   },
+   "erklaerung": "10 % von 1200 € sind 120 €. 2,5 % sind ein Viertel davon, also 30 €. Wer 300 € hat, hat mit 25 % gerechnet. 1230 € ist das Geld mit den Zinsen, danach war nicht gefragt.",
+   "fertigkeit": "prozent"
+  },
+  "m3-2b": {
+   "felder": {
+    "x": {
+     "wert": 800,
+     "von": 800,
+     "bis": 800
+    }
+   },
+   "weg": [
+    "Am Ende sind 100 % + 2 % = 102 % des eingezahlten Geldes auf dem Konto.",
+    "102 % sind 816 €, also ist 1 % so viel wie 816 € : 102 = 8 €.",
+    "100 % sind 100 · 8 € = 800 €. Ida hat 800 € eingezahlt.",
+    "Anderer Weg mit Probe: 2 % von 800 € sind 16 € und 800 € + 16 € = 816 €."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-2b-a",
+     "titel": "Ansatz",
+     "frage": "Setzt du 816 € mit 102 % gleich, oder prüfst du einen Betrag, indem du 2 % davon dazurechnest?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "102 % sind 816 €",
+      "1,02 · x = 816",
+      "2 % von 816 € abziehen zählt nicht. Die Zinsen gibt es auf das eingezahlte Geld."
+     ],
+     "fertigkeit": "prozent",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-2b-e",
+     "titel": "Ergebnis",
+     "frage": "Kommen 800 € heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Nur „800 €“ ohne Weg zählt hier auch. Dann fehlt der erste Punkt.",
+      "816 € − 16,32 € = 799,68 € ist richtig weitergerechnet und zählt hier. Ändere dann den Vorschlag der App."
+     ],
+     "fertigkeit": "prozent",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Die 2 % beziehen sich auf das Geld am Anfang, nicht auf die 816 €. Deshalb entsprechen 816 € schon 102 %.",
+   "fertigkeit": "prozent"
+  },
+  "m3-3a": {
+   "richtig": "d",
+   "warum": {
+    "a": "Diese Parabel hat den Scheitelpunkt (−3 | −4). Bei + 3 in der Klammer geht es nach links.",
+    "b": "Diese Parabel hat den Scheitelpunkt (3 | 4). Sie liegt ganz über der x-Achse.",
+    "c": "Hier sind die beiden Koordinaten vertauscht. Der Scheitelpunkt wäre (4 | −3)."
+   },
+   "erklaerung": "Der Scheitelpunkt S liegt bei (3 | −4). In der Klammer steht die x-Koordinate mit umgekehrtem Vorzeichen, dahinter die y-Koordinate: y = (x − 3)² − 4.",
+   "fertigkeit": "parabel"
+  },
+  "m3-3b": {
+   "richtig": {
+    "1": [
+     "4"
+    ],
+    "2": [
+     "links"
+    ],
+    "3": [
+     "6"
+    ],
+    "4": [
+     "oben"
+    ]
+   },
+   "stufen": [
+    [
+     4,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "erklaerung": "Der neue Scheitelpunkt ist (−1 | 2), der alte ist (3 | −4). Von 3 bis −1 sind es 4 Einheiten nach links, von −4 bis 2 sind es 6 Einheiten nach oben. Wer nur die Zahlen 3 und 1 oder 4 und 2 abzieht, übersieht die Vorzeichen.",
+   "fertigkeit": "parabel"
+  },
+  "m3-4a": {
+   "felder": {
+    "x": {
+     "wert": 2,
+     "von": 2,
+     "bis": 2,
+     "gleich": [
+      "2000 m",
+      "2 000 m",
+      "200 000 cm",
+      "200000 cm"
+     ]
+    }
+   },
+   "erklaerung": "1 cm auf der Karte sind 25 000 cm = 250 m. Dann sind 8 cm genau 8 · 250 m = 2000 m = 2 km. Wer 20 km oder 200 km hat, hat sich beim Umrechnen um eine oder zwei Stellen vertan.",
+   "fertigkeit": "massstab"
+  },
+  "m3-4b": {
+   "felder": {
+    "x": {
+     "wert": 9,
+     "von": 9,
+     "bis": 9,
+     "gleich": [
+      "7,5",
+      "7,5 m"
+     ]
+    }
+   },
+   "weg": [
+    "Das kleine Dreieck mit dem Stab und das große Dreieck mit dem Baum sind ähnlich.",
+    "Von P bis zum Baum sind es 2 m + 10 m = 12 m. Das ist 6-mal so lang wie 2 m, denn 12 : 2 = 6.",
+    "Also ist auch der Baum 6-mal so hoch wie der Stab: 6 · 1,5 m = 9 m.",
+    "Anderer Weg: Im kleinen Dreieck gilt 1,5 : 2 = 0,75. Auf 12 m sind das 0,75 · 12 = 9."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-4b-a",
+     "titel": "Langer Schatten",
+     "frage": "Rechnest du für den Baum mit 12 m, also mit der ganzen Länge bis P?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "2 + 10 = 12",
+      "Faktor 6",
+      "Faktor 5, also 10 : 2, zählt nicht."
+     ],
+     "fertigkeit": "aehnlichkeit",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-4b-e",
+     "titel": "Ergebnis",
+     "frage": "Rechnest du mit dem Verhältnis der Längen weiter, und kommen 9 m heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "6 · 1,5 = 9 oder 0,75 · 12 = 9",
+      "Mit 10 m statt 12 m richtig weitergerechnet zählt auch: 5 · 1,5 = 7,5.",
+      "1,5 + 10 = 11,5 zählt nicht. Man muss malnehmen, nicht addieren."
+     ],
+     "fertigkeit": "aehnlichkeit",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Beide Dreiecke haben die Spitze P. Deshalb zählt beim Baum die ganze Strecke bis P und nicht nur der Abstand zum Stab. Wer 7,5 m hat, hat das übersehen und verliert nur den ersten Punkt.",
+   "fertigkeit": "aehnlichkeit"
+  },
+  "m3-5a": {
+   "felder": {
+    "x": {
+     "wert": 0.3333,
+     "von": 0.33,
+     "bis": 0.334,
+     "gleich": [
+      "1/3",
+      "2/6",
+      "33 %",
+      "33,3 %",
+      "33,33 %",
+      "33 1/3 %",
+      "33",
+      "33,3",
+      "33,33",
+      "33,333 %",
+      "33,333",
+      "1 von 3",
+      "2 von 6",
+      "33%",
+      "33,3%",
+      "33,33%",
+      "33,333%",
+      "33 1/3%",
+      "33 Prozent",
+      "33,3 Prozent"
+     ]
+    }
+   },
+   "erklaerung": "2 von 6 Seiten sind blau: 2/6 = 1/3, das sind etwa 33 %. Wer 1/2 hat, hat die blauen Seiten mit den 4 roten verglichen statt mit allen 6. Fehlt nur das Zeichen %, zählt die Lösung hier trotzdem. Das gehört zu den Punkten für Maßeinheiten.",
+   "fertigkeit": "zufall"
+  },
+  "m3-5b": {
+   "muster": "Zweimal Rot: 2/3 · 2/3 = 4/9. Zweimal Blau: 1/3 · 1/3 = 1/9. Nora hat nicht recht. Zweimal Rot ist viermal so wahrscheinlich wie zweimal Blau.",
+   "kriterien": [
+    {
+     "id": "m3-5b-a",
+     "titel": "Rechnung",
+     "frage": "Berechnest du beide Wahrscheinlichkeiten richtig, indem du am Pfad entlang multiplizierst?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einer falschen Wahrscheinlichkeit aus 5a"
+      ],
+      [
+       0,
+       "nein, oder nur eine von beiden richtig"
+      ]
+     ],
+     "beispiele": [
+      "4/9 und 1/9",
+      "16/36 und 4/36",
+      "2/3 + 2/3 zählt nicht."
+     ],
+     "fertigkeit": "zufall",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-5b-s",
+     "titel": "Schluss",
+     "frage": "Sagst du klar, ob Nora recht hat, und passt das zu deinen Werten oder deinem Grund? Ohne jede Begründung zählt der Punkt nicht.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn deine Werte oder dein Grund falsch sind"
+      ],
+      [
+       0,
+       "nein, oder es fehlt jede Begründung"
+      ]
+     ],
+     "beispiele": [
+      "Nein, es ist viermal so wahrscheinlich.",
+      "Nein, denn 4/9 ist nicht das Doppelte von 1/9.",
+      "„Ja, denn es gibt doppelt so viele rote Seiten“ zählt hier. Es fehlt nur der erste Punkt."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Bei einem Wurf ist Rot doppelt so wahrscheinlich wie Blau. Bei zwei Würfen wird zweimal multipliziert, deshalb ist es das Vierfache. Hast du in 5a einen falschen Wert und rechnest damit richtig weiter, zählt das hier trotzdem.",
+   "fertigkeit": "zufall"
+  },
+  "m3-6a": {
+   "richtig": "a",
+   "warum": {
+    "b": "Hier wird addiert statt malgenommen. Das ergibt 5,30.",
+    "c": "Die Formel benutzt die Zelle C3, die sie selbst berechnen soll. Der Preis aus B1 fehlt.",
+    "d": "Hier wird durch den Preis geteilt. Das ergibt etwa 16,67."
+   },
+   "erklaerung": "Kosten sind Strommenge mal Preis: 5 · 0,30 = 1,50. Die Strommenge steht in B3, der Preis in B1.",
+   "fertigkeit": "tabelle"
+  },
+  "m3-6b": {
+   "felder": {
+    "x": {
+     "wert": 7,
+     "von": 7,
+     "bis": 7,
+     "gleich": [
+      "7 kWh"
+     ]
+    }
+   },
+   "weg": [
+    "In C7 stehen 9,00 − 7,50 = 1,50 weniger als vorher. Der Trockner kostet also 1,50 € weniger.",
+    "1 kWh kostet 0,30 €. 1,50 : 0,30 = 5, also sind es 5 kWh weniger.",
+    "12 − 5 = 7. In B6 steht jetzt 7.",
+    "Anderer Weg: 7,50 : 0,30 = 25, also zusammen 25 kWh. Die drei anderen Geräte brauchen 5 + 9 + 4 = 18, und 25 − 18 = 7."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-6b-a",
+     "titel": "Ansatz",
+     "frage": "Rechnest du vom neuen Wert 7,50 aus richtig rückwärts?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, mindestens einen passenden Schritt"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "9 − 7,50 = 1,50",
+      "7,50 : 0,30 = 25",
+      "7,50 − 1,50 − 2,70 − 1,20 = 2,10"
+     ],
+     "fertigkeit": "umkehr",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-6b-e",
+     "titel": "Ergebnis",
+     "frage": "Rechnest du mit 0,30 in kWh um, und kommen 7 heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "1,50 : 0,30 = 5 und 12 − 5 = 7",
+      "Nur „7“ ohne Weg zählt hier auch. Dann fehlt der erste Punkt.",
+      "12 − 1,50 = 10,50 zählt nicht. Hier sind kWh und Euro vermischt."
+     ],
+     "fertigkeit": "tabelle",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "C7 ist die Summe der vier Kosten. Sinkt sie, liegt das nur am Trockner. Aus den Kosten wird wieder Strom, wenn du durch den Preis in B1 teilst.",
+   "fertigkeit": "tabelle"
+  },
+  "m3-7a": {
+   "felder": {},
+   "weg": [
+    "Die Seitenwand ist ein Trapez. Die beiden parallelen Seiten sind die Tiefen 1,1 m und 2,4 m, ihr Abstand ist 8,4 m.",
+    "A = (1,1 + 2,4) : 2 · 8,4 = 1,75 · 8,4 = 14,7.",
+    "Die Seitenwand ist also 14,7 m² groß.",
+    "Anderer Weg: Rechteck 8,4 · 1,1 = 9,24 und Dreieck 8,4 · 1,3 : 2 = 5,46, zusammen 9,24 + 5,46 = 14,7."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-7a-a",
+     "titel": "Ansatz",
+     "frage": "Benutzt du die Formel für das Trapez, oder zerlegst du es richtig in Rechteck und Dreieck?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "(1,1 + 2,4) : 2 · 8,4",
+      "Rechteck mit 1,1 m und Dreieck mit 1,3 m Höhe"
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-7a-r",
+     "titel": "Rechnung und Schluss",
+     "frage": "Rechnest du richtig zu Ende, und steht 14,7 da?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein, oder 14,7 folgt nicht aus deiner Rechnung"
+      ]
+     ],
+     "beispiele": [
+      "1,75 · 8,4 = 14,7",
+      "Falscher Ansatz, sonst richtig: Das kostet nur den ersten Punkt."
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Beim Trapez nimmst du den Mittelwert der beiden parallelen Seiten und multiplizierst ihn mit ihrem Abstand. Parallel sind hier die beiden senkrechten Kanten.",
+   "fertigkeit": "oberflaeche"
+  },
+  "m3-7b": {
+   "felder": {
+    "x": {
+     "wert": 1200,
+     "von": 1200,
+     "bis": 1200,
+     "gleich": [
+      "1200 Liter",
+      "1200 l",
+      "1,2 m³"
+     ]
+    }
+   },
+   "weg": [
+    "Volumen: V = 14,7 · 4 = 58,8, also 58,8 m³.",
+    "1 m³ sind 1000 Liter, also passen 58 800 Liter in das Becken.",
+    "60 000 − 58 800 = 1200. Es passen 1200 Liter weniger hinein.",
+    "Anderer Weg: 60 000 Liter sind 60 m³, und 60 − 58,8 = 1,2. 1,2 m³ sind 1200 Liter."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-7b-a",
+     "titel": "Volumen",
+     "frage": "Berechnest du das Volumen des Beckens richtig mit Seitenwand mal Breite?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "14,7 · 4 = 58,8"
+     ],
+     "fertigkeit": "koerper",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-7b-r",
+     "titel": "Liter",
+     "frage": "Rechnest du dein Volumen richtig in Liter um (oder die 60 000 Liter in m³)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "58,8 m³ = 58 800 Liter",
+      "60 000 Liter = 60 m³"
+     ],
+     "fertigkeit": "umrechnen",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-7b-e",
+     "titel": "Ergebnis",
+     "frage": "Vergleichst du mit den 60 000 Litern, und kommen 1200 Liter heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "60 000 − 58 800 = 1200",
+      "Nur 58 800 Liter ohne Unterschied reicht nicht.",
+      "Mit 5880 Litern richtig weitergerechnet: 54 120 zählt hier. Ändere dann den Vorschlag der App."
+     ],
+     "fertigkeit": "koerper",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Das Becken ist ein Prisma, das auf der Seite liegt. Die Seitenwand ist die Grundfläche, die Breite ist die Höhe des Prismas. 1 m³ hat 1000 Liter und nicht 100.",
+   "fertigkeit": "koerper"
+  },
+  "m3-7c": {
+   "felder": {},
+   "weg": [
+    "Der Boden fällt um 2,4 m − 1,1 m = 1,3 m ab.",
+    "Die Länge 8,4 m, der Unterschied 1,3 m und b bilden ein rechtwinkliges Dreieck. b ist die längste Seite.",
+    "b² = 8,4² + 1,3² = 70,56 + 1,69 = 72,25.",
+    "b = √72,25 = 8,5. Die Kante ist also 8,5 m lang."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-7c-a",
+     "titel": "Ansatz",
+     "frage": "Benutzt du den Satz des Pythagoras mit 8,4 m und 1,3 m?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "b² = 8,4² + 1,3²",
+      "8,5² − 8,4² = 1,3² (als Probe)",
+      "Mit 2,4 m statt 1,3 m fehlt dieser Punkt."
+     ],
+     "fertigkeit": "dreieck",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-7c-r",
+     "titel": "Rechnung und Schluss",
+     "frage": "Rechnest du richtig zu Ende, und steht b = 8,5 da (oder bei der Probe zweimal derselbe Wert)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein, oder du schreibst 8,5 hin, obwohl bei dir etwas anderes herauskommt"
+      ]
+     ],
+     "beispiele": [
+      "b² = 72,25, also b = 8,5 m",
+      "Mit 2,4 m weitergerechnet: b ≈ 8,7 m reicht hier."
+     ],
+     "fertigkeit": "dreieck",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Zeichne eine waagerechte Linie auf der Höhe des flachen Bodens. Darunter liegt das rechtwinklige Dreieck mit den kurzen Seiten 8,4 m und 1,3 m.",
+   "fertigkeit": "dreieck"
+  },
+  "m3-7d": {
+   "felder": {
+    "x": {
+     "wert": 77.4,
+     "von": 77.4,
+     "bis": 77.4,
+     "gleich": [
+      "62,7",
+      "62,7 m²",
+      "63,4",
+      "63,4 m²"
+     ]
+    }
+   },
+   "weg": [
+    "Boden: 8,5 · 4 = 34, also 34 m².",
+    "Beide Seitenwände: 2 · 14,7 = 29,4, also 29,4 m².",
+    "Wand am flachen Ende: 1,1 · 4 = 4,4. Wand am tiefen Ende: 2,4 · 4 = 9,6. Das sind 4,4 m² und 9,6 m².",
+    "Zusammen: 34 + 29,4 + 4,4 + 9,6 = 77,4. Es sind 77,4 m² Folie."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-7d-a",
+     "titel": "Boden",
+     "frage": "Berechnest du den schrägen Boden mit 8,5 m mal 4 m?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "8,5 · 4 = 34",
+      "8,4 · 4 = 33,6 zählt nicht, denn der Boden ist schräg."
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-7d-r",
+     "titel": "Vier Wände",
+     "frage": "Berechnest du alle vier Wände richtig?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder es fehlt eine Wand"
+      ]
+     ],
+     "beispiele": [
+      "29,4 m², 4,4 m² und 9,6 m²",
+      "29,4 + 14 = 43,4"
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-7d-e",
+     "titel": "Ergebnis",
+     "frage": "Addierst du richtig, und kommen 77,4 m² heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Eine Seitenwand vergessen, sonst richtig (62,7 m²): Nur der zweite Punkt fehlt.",
+      "Mit 8,4 m beim Boden, sonst richtig (77 m²): Nur der erste Punkt fehlt. Ändere dann den Vorschlag der App."
+     ],
+     "fertigkeit": "oberflaeche",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Schreib alle Flächen einzeln auf: ein Boden, zwei gleiche Seitenwände und zwei verschiedene Wände an den Enden. Oben ist das Becken offen, dort kommt keine Folie hin.",
+   "fertigkeit": "oberflaeche"
+  },
+  "m3-7e": {
+   "felder": {
+    "x": {
+     "wert": 0.6,
+     "von": 0.6,
+     "bis": 0.6,
+     "gleich": [
+      "60 cm"
+     ]
+    }
+   },
+   "weg": [
+    "Das abgepumpte Wasser hat die Form eines Quaders. Er ist 8,4 m lang und 4 m breit.",
+    "Wasserfläche: 8,4 · 4 = 33,6, also 33,6 m².",
+    "Das Wasser sinkt um 16,8 : 33,6 = 0,5, also um 0,5 m.",
+    "Am flachen Ende bleiben 1,1 − 0,5 = 0,6. Das Wasser ist dort noch 0,6 m tief.",
+    "Anderer Weg: Es bleiben 58,8 − 16,8 = 42, also 42 m³. Die Seitenfläche des Wassers ist 42 : 4 = 10,5, die mittlere Tiefe 10,5 : 8,4 = 1,25. Vorher war sie 1,75 m, das Wasser ist also um 0,5 m gesunken."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-7e-a",
+     "titel": "Wasserfläche",
+     "frage": "Rechnest du mit der Wasserfläche 8,4 m mal 4 m, oder mit dem Wasser, das übrig bleibt?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "8,4 · 4 = 33,6",
+      "16,8 = 8,4 · 4 · h",
+      "58,8 − 16,8 = 42",
+      "60 − 16,8 = 43,2 zählt nicht, das ist die falsche Angabe vom Schild aus 7b. Danach zählt richtiges Weiterrechnen."
+     ],
+     "fertigkeit": "umkehr",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-7e-r",
+     "titel": "Absinken",
+     "frage": "Berechnest du, um wie viel das Wasser sinkt, oder die neue mittlere Tiefe?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "16,8 : 33,6 = 0,5",
+      "Über das restliche Wasser: 42 : 33,6 = 1,25"
+     ],
+     "fertigkeit": "umkehr",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-7e-e",
+     "titel": "Ergebnis",
+     "frage": "Kommst du von dort richtig auf die Tiefe am flachen Ende, also auf 0,6 m?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "1,1 − 0,5 = 0,6 (oder 60 cm)",
+      "Mit der mittleren Tiefe: 1,25 − 0,65 = 0,6. Dabei ist 0,65 die Hälfte von 1,3.",
+      "Wer bei 0,5 m oder 1,25 m aufhört, bekommt diesen Punkt nicht."
+     ],
+     "fertigkeit": "umkehr",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Das Wasser sinkt überall gleich viel, die Oberfläche bleibt waagerecht. Solange auch am flachen Ende noch Wasser steht, fehlt oben ein Quader. Die Schräge spielt dafür keine Rolle.",
+   "fertigkeit": "umkehr"
+  },
+  "m3-7f": {
+   "felder": {},
+   "weg": [
+    "Wasser: Beide Tiefen werden halbiert, also ist auch die Seitenwand nur halb so groß. Das Volumen ist Seitenwand mal Breite und halbiert sich mit: 58,8 : 2 = 29,4, also 29,4 m³. Dieser Teil stimmt.",
+    "Folie: Die vier Wände werden halb so groß. Der Boden bleibt aber fast gleich groß, weil Länge und Breite gleich bleiben. Man braucht deshalb mehr als die Hälfte. Dieser Teil stimmt nicht.",
+    "Mit Zahlen: Wände 43,4 : 2 = 21,7, Boden etwa 8,4 · 4 = 33,6. Zusammen sind das etwa 55,3 m², die Hälfte von 77,4 m² wären nur 38,7 m²."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-7f-a",
+     "titel": "Wasser",
+     "frage": "Begründest du, dass sich das Volumen halbiert?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, oder es fehlt der Grund"
+      ]
+     ],
+     "beispiele": [
+      "„Halbe Tiefe, gleiche Länge und Breite, also halbes Volumen“ reicht.",
+      "(0,55 + 1,2) : 2 · 8,4 · 4 = 29,4",
+      "„Alles ist nur halb so groß“ zählt nicht. Es muss dastehen, dass nur die Tiefe halb so groß ist."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-7f-r",
+     "titel": "Folie",
+     "frage": "Begründest du, dass der Boden fast gleich groß bleibt, oder rechnest du die neue Fläche aus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn du dich dabei nur verrechnest"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Nur die Wände werden kleiner, der Boden nicht.",
+      "Etwa 55 m² sind mehr als 38,7 m²."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-7f-s",
+     "titel": "Urteil",
+     "frage": "Beurteilst du beide Teile einzeln: Das Wasser stimmt, die Folie stimmt nicht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, oder beide Urteile passen zu Werten, die du falsch berechnet hast"
+      ],
+      [
+       0,
+       "nein, oder es fehlt ein Urteil"
+      ]
+     ],
+     "beispiele": [
+      "Wasser ja, Folie nein, weil der Boden gleich bleibt.",
+      "„Wasser stimmt, Folie nicht“ zählt hier auch ohne Grund. Nur „Nein“ zählt nicht.",
+      "„Beides stimmt“ ohne Rechnung zählt nicht."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Beim Volumen ist die Tiefe ein Faktor, deshalb halbiert es sich mit. Bei der Folie steckt die Tiefe nur in den Wänden. Genau gerechnet wird der Boden ein wenig kleiner, weil er weniger schräg ist. Das ändert am Urteil nichts.",
+   "fertigkeit": "begruenden"
+  },
+  "m3-8a": {
+   "felder": {
+    "a": {
+     "wert": 20.6,
+     "von": 20.6,
+     "bis": 20.6
+    },
+    "b": {
+     "wert": 19.4,
+     "von": 19.4,
+     "bis": 19.4
+    }
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "App A: 8 · 2,20 € + 3 € = 20,60 €. App B: 8 · 1,80 € + 5 € = 19,40 €. Der Grundpreis kommt nur einmal dazu, nicht für jeden Kilometer.",
+   "fertigkeit": "gerade"
+  },
+  "m3-8b": {
+   "muster": "App A: y = 2,2x + 3. App B: y = 1,8x + 5.",
+   "kriterien": [
+    {
+     "id": "m3-8b-a",
+     "titel": "App A",
+     "frage": "Steht für App A y = 2,2x + 3 da?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch in anderer Reihenfolge oder ohne „y =“"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "3 + 2,20 · x",
+      "y = 3x + 2,2 zählt nicht."
+     ],
+     "fertigkeit": "gerade",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-8b-b",
+     "titel": "App B",
+     "frage": "Steht für App B y = 1,8x + 5 da?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Wer in beiden Gleichungen Grundpreis und Preis je Kilometer vertauscht, verliert nur den ersten Punkt"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "5 + 1,80 · x",
+      "Bei beiden vertauscht: y = 5x + 1,8 zählt hier."
+     ],
+     "fertigkeit": "gerade",
+     "art": "rechnung"
+    }
+   ],
+   "erklaerung": "Der Preis für jeden Kilometer wird mit x malgenommen, er ist die Steigung. Der Grundpreis fällt auch bei 0 km an und steht deshalb ohne x.",
+   "fertigkeit": "gerade"
+  },
+  "m3-8c": {
+   "felder": {},
+   "weg": [
+    "x-Achse: Strecke in km von 0 bis 10. y-Achse: Preis in € von 0 bis mindestens 26. Das sind 10 cm und 13 cm.",
+    "App A ist eine Gerade durch (0 | 3) und (10 | 25). Zur Kontrolle: Sie geht auch durch (5 | 14).",
+    "App B ist eine Gerade durch (0 | 5) und (10 | 23). Zur Kontrolle: Sie geht auch durch (5 | 14).",
+    "Auf dem Papier liegt (0 | 3) also 1,5 cm und (10 | 25) genau 12,5 cm über der x-Achse, (0 | 5) liegt 2,5 cm und (10 | 23) genau 11,5 cm darüber."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-8c-k",
+     "titel": "Koordinatensystem",
+     "frage": "Sind beide Achsen beschriftet, und stimmt die Einteilung (1 cm für 1 km, 1 cm für 2 €)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Beschriftung: „km“ und „€“ oder „x“ und „y“",
+      "Bei 10 km endet die x-Achse 10 cm rechts, 20 € stehen 10 cm hoch. Eine andere, gleichmäßige Einteilung kostet nur diesen Punkt."
+     ],
+     "fertigkeit": "gerade",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-8c-a",
+     "titel": "App A",
+     "frage": "Geht deine Gerade für App A durch (0 | 3) und (10 | 25), also bei 0 km 1,5 cm und bei 10 km 12,5 cm hoch? 2 mm Abweichung sind erlaubt.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, oder sie passt genau zu deiner falschen Gleichung aus 8b"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Bei einer anderen Einteilung schaust du nur auf die Werte an den Achsen.",
+      "Nur einzelne Punkte ohne Linie reichen nicht."
+     ],
+     "fertigkeit": "gerade",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-8c-b",
+     "titel": "App B",
+     "frage": "Geht deine Gerade für App B durch (0 | 5) und (10 | 23), also bei 0 km 2,5 cm und bei 10 km 11,5 cm hoch? 2 mm Abweichung sind erlaubt.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, oder sie passt genau zu deiner falschen Gleichung aus 8b"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Wer die Geraden nicht mit A und B beschriftet, verliert keinen Punkt.",
+      "Für beide Geraden gilt: Ohne Lineal gezeichnet kostet hier nichts, das gehört zur Darstellung."
+     ],
+     "fertigkeit": "gerade",
+     "art": "rechnung"
+    }
+   ],
+   "erklaerung": "Für eine Gerade reichen zwei Punkte, die weit auseinanderliegen. Beide Graphen beginnen beim Grundpreis auf der y-Achse und nicht im Punkt (0 | 0).",
+   "fertigkeit": "gerade"
+  },
+  "m3-8d": {
+   "felder": {
+    "x": {
+     "wert": 5,
+     "von": 5,
+     "bis": 5
+    },
+    "y": {
+     "wert": 14,
+     "von": 14,
+     "bis": 14
+    }
+   },
+   "weg": [
+    "Beide Preise gleichsetzen: 2,2x + 3 = 1,8x + 5.",
+    "0,4x + 3 = 5, also 0,4x = 2 und x = 5.",
+    "Einsetzen: 2,2 · 5 + 3 = 14. Probe mit App B: 1,8 · 5 + 5 = 14.",
+    "Bei 5 km kosten beide Apps 14 €.",
+    "Anderer Weg: App A ist beim Grundpreis 2 € günstiger, kostet aber 0,40 € mehr je Kilometer. 2 : 0,4 = 5."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-8d-a",
+     "titel": "Ansatz",
+     "frage": "Setzt du beide Preise gleich, oder vergleichst du die Unterschiede bei Grundpreis und Kilometerpreis?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "2,2x + 3 = 1,8x + 5",
+      "Planvolles Probieren zählt: Du berechnest beide Preise für mehrere Strecken.",
+      "Nur aus der Zeichnung abgelesen zählt hier nicht, beim nächsten Kriterium schon."
+     ],
+     "fertigkeit": "lgs",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-8d-e",
+     "titel": "Strecke und Preis",
+     "frage": "Kommen 5 km und 14 € heraus?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beides. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       1,
+       "nur eins von beiden"
+      ],
+      [
+       0,
+       "nichts davon"
+      ]
+     ],
+     "beispiele": [
+      "x = 5 und y = 14",
+      "Mit einer falschen Gleichung aus 8b richtig weitergerechnet zählt auch. Ändere dann den Vorschlag der App."
+     ],
+     "fertigkeit": "lgs",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Am Schnittpunkt der beiden Geraden sind Strecke und Preis gleich. Bei kürzeren Fahrten ist App A günstiger, bei längeren App B.",
+   "fertigkeit": "lgs"
+  },
+  "m3-8e": {
+   "felder": {
+    "x": {
+     "wert": 13,
+     "von": 13,
+     "bis": 13
+    }
+   },
+   "weg": [
+    "App A: 30 − 3 = 27 und 27 : 2,2 ≈ 12,27. Das sind 12 ganze Kilometer.",
+    "App B: 30 − 5 = 25 und 25 : 1,8 ≈ 13,89. Das sind 13 ganze Kilometer.",
+    "Frau Demir kommt mit App B weiter. Sie kann höchstens 13 ganze Kilometer fahren.",
+    "Probe: 13 km kosten mit App B 1,8 · 13 + 5 = 28,40 €. 14 km kosten 1,8 · 14 + 5 = 30,20 €, das ist zu viel."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-8e-a",
+     "titel": "Ansatz",
+     "frage": "Ziehst du den Grundpreis von 30 € ab und teilst durch den Preis je Kilometer (oder setzt du Kilometer ein und näherst dich 30 €)?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, mindestens bei einer App"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "2,2x + 3 = 30",
+      "(30 − 5) : 1,8",
+      "30 : 1,8 zählt nicht, da fehlt der Grundpreis."
+     ],
+     "fertigkeit": "gleichung",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-8e-r",
+     "titel": "Beide Apps",
+     "frage": "Berechnest du die Strecke für App B richtig, und zeigst du richtig, dass App A nicht so weit reicht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein, oder es fehlt eine der beiden Apps"
+      ]
+     ],
+     "beispiele": [
+      "12,27 und 13,89, auch nur 12 und 13",
+      "Auch das zählt für App A: 13 km kosten dort 31,60 €. Oder: Ab 5 km ist App B günstiger."
+     ],
+     "fertigkeit": "gleichung",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-8e-e",
+     "titel": "Ganze Kilometer",
+     "frage": "Rundest du ab, und kommen 13 km heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "13,89, also 13 ganze Kilometer",
+      "14 km zählt nicht, das kostet mehr als 30 €."
+     ],
+     "fertigkeit": "gleichung",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m3-8e-s",
+     "titel": "Wahl der App",
+     "frage": "Nennst du App B, und steht dabei oder in deiner Rechnung ein Grund?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, oder deine Wahl passt zu deinen falschen Werten"
+      ],
+      [
+       0,
+       "nein, oder es steht gar kein Grund da"
+      ]
+     ],
+     "beispiele": [
+      "Mit App B sind es 13 km, mit App A nur 12 km.",
+      "App B, weil dort der Kilometer weniger kostet."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Zuerst geht der Grundpreis weg, dann verteilst du den Rest auf die Kilometer. Bei „höchstens“ musst du abrunden, auch wenn hinter dem Komma eine 8 steht.",
+   "fertigkeit": "gleichung"
+  },
+  "m3-8f": {
+   "felder": {},
+   "weg": [
+    "Ohne Rabatt kostet die Fahrt 2,2x + 3.",
+    "Bei 10 % Rabatt bleiben 90 % übrig, also y = 0,9 · (2,2x + 3).",
+    "Klammer auflösen: 0,9 · 2,2x + 0,9 · 3 = 1,98x + 2,7.",
+    "Anderer Weg: 2,2x + 3 − (0,22x + 0,3) = 1,98x + 2,7."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-8f-a",
+     "titel": "Ansatz",
+     "frage": "Nimmst du den ganzen Preis mal 0,9, oder ziehst du 10 % vom ganzen Preis ab?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit deiner falschen Gleichung aus 8b"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "0,9 · (2,2x + 3)",
+      "2,2x + 3 − 0,1 · (2,2x + 3)",
+      "Nur 0,9 · 2,2x + 3 zählt nicht."
+     ],
+     "fertigkeit": "umformen",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-8f-s",
+     "titel": "Umformen",
+     "frage": "Multiplizierst du beide Teile richtig aus, bis das Ergebnis dasteht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Nach einem Fehler, der schon einen Punkt gekostet hat, darf auch etwas anderes herauskommen"
+      ],
+      [
+       0,
+       "nein, oder das Ziel folgt nicht aus deiner Rechnung"
+      ]
+     ],
+     "beispiele": [
+      "0,9 · 2,2 = 1,98 und 0,9 · 3 = 2,7",
+      "Einzelne Zahlen für x einzusetzen reicht nicht."
+     ],
+     "fertigkeit": "umformen",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Der Rabatt gilt auf den ganzen Preis. Deshalb steht die Klammer um beide Teile, und der Grundpreis sinkt auch.",
+   "fertigkeit": "umformen"
+  },
+  "m3-8g": {
+   "felder": {},
+   "weg": [
+    "Ein Gegenbeispiel reicht. Bei einer langen Fahrt von 20 km kostet App A 1,98 · 20 + 2,7 = 42,30 €.",
+    "App B kostet für 20 km 1,8 · 20 + 5 = 41,00 €. Das ist weniger.",
+    "Mias Behauptung stimmt nicht. Bei langen Fahrten ist App B günstiger.",
+    "Anderer Weg: 1,98x + 2,7 = 1,8x + 5, also 0,18x = 2,3 und x ≈ 12,8. Bis etwa 12,8 km ist App A günstiger, danach App B."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-8g-a",
+     "titel": "Ansatz",
+     "frage": "Prüfst du eine Strecke ab 13 km, setzt du beide Preise gleich, oder vergleichst du die Preise je Kilometer?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein, zum Beispiel nur kurze Strecken"
+      ]
+     ],
+     "beispiele": [
+      "1,98x + 2,7 = 1,8x + 5",
+      "1,98 ist mehr als 1,80"
+     ],
+     "fertigkeit": "begruenden",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-8g-r",
+     "titel": "Rechnung",
+     "frage": "Zeigst du richtig, dass App B ab einer bestimmten Strecke günstiger ist?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "20 km: 42,30 € und 41,00 €",
+      "x ≈ 12,8 (auch 12,78 oder 13)",
+      "Ohne Rechenbeispiel zählt: „A kostet je Kilometer mehr, also holt B den höheren Grundpreis irgendwann auf.“"
+     ],
+     "fertigkeit": "gerade",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-8g-s",
+     "titel": "Urteil",
+     "frage": "Sagst du klar, ob die Behauptung stimmt, und passt das zu deiner Rechnung? Ohne jede Begründung zählt der Punkt nicht.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch wenn du nur kurze Strecken geprüft hast"
+      ],
+      [
+       0,
+       "nein, oder es fehlt jede Begründung"
+      ]
+     ],
+     "beispiele": [
+      "Nein, bei 20 km ist App B günstiger.",
+      "Nur 10 km geprüft (22,50 € und 23,00 €) und „stimmt“ gesagt: Dieser Punkt zählt, die beiden anderen nicht."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Eine Behauptung über „jede Strecke“ ist schon mit einem Gegenbeispiel widerlegt. App A hat trotz Rabatt den höheren Preis je Kilometer. Deshalb wird sie bei langen Fahrten teurer.",
+   "fertigkeit": "begruenden"
+  },
+  "m3-9a": {
+   "felder": {
+    "u": {
+     "wert": 102,
+     "von": 102,
+     "bis": 102
+    },
+    "v": {
+     "wert": 140,
+     "von": 140,
+     "bis": 140
+    },
+    "w": {
+     "wert": 20,
+     "von": 20,
+     "bis": 20
+    },
+    "x": {
+     "wert": 160,
+     "von": 160,
+     "bis": 160
+    },
+    "y": {
+     "wert": 242,
+     "von": 242,
+     "bis": 242
+    }
+   },
+   "stufen": [
+    [
+     5,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "erklaerung": "In jeder Zeile und jeder Spalte ergeben die ersten beiden Zahlen zusammen die letzte: u = 120 − 18 = 102, w = 38 − 18 = 20, x = 280 − 120 = 160, y = 280 − 38 = 242 und v = 160 − 20 = 140. Probe: 102 + 140 = 242.",
+   "fertigkeit": "zufall"
+  },
+  "m3-9b": {
+   "felder": {
+    "p": {
+     "wert": 6.4,
+     "von": 6.4,
+     "bis": 6.43,
+     "gleich": [
+      "0,064",
+      "0,0643",
+      "18/280",
+      "9/140"
+     ]
+    },
+    "q": {
+     "wert": 47.4,
+     "von": 47.36,
+     "bis": 47.4,
+     "gleich": [
+      "0,474",
+      "0,4737",
+      "18/38",
+      "9/19"
+     ]
+    }
+   },
+   "stufen": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "erklaerung": "P: 18 von 280 Personen, also 18 : 280 ≈ 0,064 = 6,4 %. Q: Hier wird nur unter den 38 Rhesus-negativen Personen ausgewählt, also 18 : 38 ≈ 0,474 = 47,4 %. Wer bei Q 42,9 % hat, hat 120 von 280 gerechnet. Überleg immer zuerst, aus welcher Gruppe ausgewählt wird.",
+   "fertigkeit": "zufall"
+  },
+  "m3-9c": {
+   "felder": {
+    "a": {
+     "wert": 15,
+     "von": 15,
+     "bis": 15,
+     "gleich": [
+      "0,15",
+      "18/120",
+      "3/20"
+     ]
+    },
+    "b": {
+     "wert": 12.5,
+     "von": 12.5,
+     "bis": 12.5,
+     "gleich": [
+      "0,125",
+      "20/160",
+      "1/8"
+     ]
+    }
+   },
+   "weg": [
+    "Blutgruppe 0: 18 von 120 Personen sind Rhesus-negativ. 18 : 120 = 0,15 = 15 %.",
+    "Andere Blutgruppen: 280 − 120 = 160 Personen, davon sind 38 − 18 = 20 Rhesus-negativ. 20 : 160 = 0,125 = 12,5 %.",
+    "15 % sind mehr als 12,5 %. Noahs Schluss ist falsch: Rhesus-negativ ist bei Blutgruppe 0 sogar häufiger. Es sind nur weniger Personen, weil die Gruppe kleiner ist."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-9c-e",
+     "titel": "Beide Anteile",
+     "frage": "Berechnest du beide Anteile richtig?",
+     "punkte": 2,
+     "stufen": [
+      [
+       2,
+       "beide, auch mit falschen Zahlen aus 9a richtig weitergerechnet"
+      ],
+      [
+       1,
+       "einen"
+      ],
+      [
+       0,
+       "keinen"
+      ]
+     ],
+     "beispiele": [
+      "18 : 120 und 20 : 160",
+      "18 : 280 und 20 : 280 zählt nicht. Hier geht es um den Anteil in jeder Gruppe.",
+      "Mit einer falschen Zahl aus 9a richtig weitergerechnet zählt auch. Ändere dann den Vorschlag der App."
+     ],
+     "fertigkeit": "prozent",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m3-9c-s",
+     "titel": "Urteil",
+     "frage": "Vergleichst du deine beiden Anteile und sagst klar, ob Noahs Schluss richtig ist?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit falschen Anteilen, wenn das Urteil dazu passt"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "15 % sind mehr als 12,5 %, also ist sein Schluss falsch.",
+      "Nur „nein“ ohne Vergleich reicht nicht."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Verschieden große Gruppen vergleichst du mit Anteilen und nicht mit Anzahlen. 18 ist weniger als 20, aber 18 von 120 ist ein größerer Anteil als 20 von 160.",
+   "fertigkeit": "prozent"
+  },
+  "m3-9d": {
+   "felder": {
+    "x": {
+     "wert": 64,
+     "von": 64,
+     "bis": 64.2,
+     "gleich": [
+      "0,64",
+      "0,641",
+      "0,642",
+      "0,6415",
+      "56",
+      "56 %",
+      "55,8",
+      "55,8 %",
+      "0,56",
+      "0,558"
+     ]
+    }
+   },
+   "weg": [
+    "Blutgruppe AB: 4 % + 1 % = 5 %. Eine Person hat also mit 95 % eine andere Blutgruppe.",
+    "Keine der 20 Personen hat AB: 0,95²⁰ ≈ 0,358.",
+    "Mindestens eine hat AB: 1 − 0,358 = 0,642.",
+    "Die Wahrscheinlichkeit beträgt etwa 64 %."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-9d-a",
+     "titel": "Ablesen",
+     "frage": "Addierst du die beiden Werte für AB zu 5 %?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "4 % + 1 % = 5 %",
+      "Eine andere Blutgruppe haben 95 %."
+     ],
+     "fertigkeit": "zufall",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-9d-r",
+     "titel": "Gegenteil",
+     "frage": "Berechnest du zuerst, dass keiner der 20 Menschen Blutgruppe AB hat?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "0,95²⁰ ≈ 0,358",
+      "20 · 5 % = 100 % zählt nicht. Es kann auch sein, dass niemand AB hat."
+     ],
+     "fertigkeit": "zufall",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-9d-e",
+     "titel": "Ergebnis",
+     "frage": "Ziehst du das von 1 (oder 100 %) ab, und kommen etwa 64 % heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "64 % bis 64,2 % zählt, je nach Rundung.",
+      "Nur mit den 4 % gerechnet, sonst richtig: Etwa 56 % zählt. Es fehlt nur der erste Punkt."
+     ],
+     "fertigkeit": "zufall",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Bei „mindestens eine“ hilft das Gegenteil: keine einzige. Das ist nur ein Pfad mit 20 gleichen Stufen. Wer 36 % hat, hat das Abziehen von 100 % vergessen.",
+   "fertigkeit": "zufall"
+  },
+  "m3-9e": {
+   "felder": {},
+   "weg": [
+    "Es sind 5200 − 5000 = 200 Personen mehr.",
+    "200 : 5000 = 0,04 = 4 %. Die Zahl ist also um 4 % gestiegen.",
+    "Anderer Weg: 5000 · 1,04 = 5200."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-9e-a",
+     "titel": "Ansatz",
+     "frage": "Vergleichst du mit den 5000 Personen aus dem Jahr davor?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "200 von 5000",
+      "5200 : 5000",
+      "200 : 5200 zählt nicht."
+     ],
+     "fertigkeit": "prozent",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-9e-r",
+     "titel": "Rechnung und Schluss",
+     "frage": "Rechnest du richtig, bis 4 % (oder 5200 Personen) dasteht?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein, oder das Ziel folgt nicht aus deiner Rechnung"
+      ]
+     ],
+     "beispiele": [
+      "200 : 5000 = 0,04 = 4 %",
+      "5200 : 5000 = 1,04",
+      "1 % sind 50 Personen, 4 % sind 200 Personen."
+     ],
+     "fertigkeit": "prozent",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Bei einer Veränderung ist der alte Wert der Grundwert, hier also die 5000 Personen von 2025.",
+   "fertigkeit": "prozent"
+  },
+  "m3-9f": {
+   "felder": {
+    "x": {
+     "wert": 6327,
+     "von": 6326,
+     "bis": 6329,
+     "gleich": [
+      "6083",
+      "6240"
+     ]
+    }
+   },
+   "weg": [
+    "Bei 4 % Wachstum wird jedes Jahr mit 1 + 0,04 = 1,04 malgenommen.",
+    "Gleichung: N(t) = 5200 · 1,04ᵗ.",
+    "Von 2026 bis 2031 sind es 5 Jahre, also t = 5.",
+    "5200 · 1,04⁵ ≈ 6327. Im Jahr 2031 sind es etwa 6327 Personen."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-9f-a",
+     "titel": "Faktor",
+     "frage": "Rechnest du mit dem Faktor 1,04?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "1 + 0,04 = 1,04",
+      "0,04 oder 1,4 zählt nicht."
+     ],
+     "fertigkeit": "wachstum",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-9f-r",
+     "titel": "Gleichung",
+     "frage": "Steht eine Gleichung mit dem Anfangswert 5200 und mit t im Exponenten da?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einem falschen Faktor"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "N(t) = 5200 · 1,04ᵗ",
+      "N(t) = 5200 + 208 · t zählt nicht."
+     ],
+     "fertigkeit": "wachstum",
+     "art": "rechnung"
+    },
+    {
+     "id": "m3-9f-e",
+     "titel": "Ergebnis",
+     "frage": "Setzt du t = 5 ein, und kommen etwa 6327 Personen heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "6326 bis 6329 zählt, je nach Rundung. Mit 1,22 sind es 6344, das ist zu früh gerundet und zählt nicht.",
+      "Richtig weitergerechnet zählt: 6083 (Anfangswert 5000) oder 6240 (jedes Jahr 208 mehr). Die Fehler haben schon Punkte gekostet."
+     ],
+     "fertigkeit": "wachstum",
+     "art": "ergebnis"
+    }
+   ],
+   "erklaerung": "Es wächst immer um 4 % vom Wert des Vorjahrs, deshalb wird jedes Jahr mit 1,04 malgenommen. Wer mit 208 Personen in jedem Jahr rechnet, kommt nur auf 6240.",
+   "fertigkeit": "wachstum"
+  },
+  "m3-9g": {
+   "felder": {
+    "x": {
+     "wert": 48,
+     "von": 48,
+     "bis": 48.1
+    }
+   },
+   "weg": [
+    "Faktor für 10 Jahre: 1,04¹⁰ ≈ 1,48.",
+    "Aus 100 % werden also etwa 148 %. Die Zahl wächst um etwa 48 %.",
+    "Die Aussage stimmt nicht, 48 % sind mehr als 40 %.",
+    "Der Unterschied kommt daher, dass die 4 % jedes Jahr von einer größeren Zahl berechnet werden. Das Wachstum wächst also mit.",
+    "Anderer Weg mit Personen: 5200 · 1,04¹⁰ ≈ 7697. 40 % mehr als 5200 wären nur 7280."
+   ],
+   "kriterien": [
+    {
+     "id": "m3-9g-a",
+     "titel": "Zehn Jahre",
+     "frage": "Rechnest du mit 1,04 hoch 10, oder zehnmal nacheinander mal 1,04?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja, auch mit einem falschen Faktor aus 9f"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "1,04¹⁰ ≈ 1,48",
+      "5200 · 1,04¹⁰"
+     ],
+     "fertigkeit": "wachstum",
+     "art": "ansatz"
+    },
+    {
+     "id": "m3-9g-e",
+     "titel": "Prozent",
+     "frage": "Kommen etwa 48 % heraus?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja. Auch richtig weitergerechnet zählt, wenn der Fehler davor schon einen Punkt gekostet hat"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "1,48, also 48 % mehr",
+      "148 % zählt nicht. Das ist der neue Wert und nicht das Wachstum."
+     ],
+     "fertigkeit": "prozent",
+     "art": "ergebnis"
+    },
+    {
+     "id": "m3-9g-b",
+     "titel": "Erklärung",
+     "frage": "Erklärst du, dass sich die 4 % jedes Jahr auf eine größere Zahl beziehen?",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Im zweiten Jahr sind 4 % schon mehr Personen als im ersten.",
+      "„Weil es exponentiell ist“ oder „weil es jedes Jahr mehr wird“ reicht nicht. Es fehlt, wovon die 4 % berechnet werden."
+     ],
+     "fertigkeit": "begruenden",
+     "art": "antwort"
+    },
+    {
+     "id": "m3-9g-s",
+     "titel": "Schluss",
+     "frage": "Sagst du klar, ob die Aussage stimmt, und passt das zu deiner Rechnung? Ohne Rechnung und ohne Grund zählt der Punkt nicht.",
+     "punkte": 1,
+     "stufen": [
+      [
+       1,
+       "ja"
+      ],
+      [
+       0,
+       "nein"
+      ]
+     ],
+     "beispiele": [
+      "Nein, es sind 48 % und nicht 40 %."
+     ],
+     "fertigkeit": "schluss",
+     "art": "schluss"
+    }
+   ],
+   "erklaerung": "Wer 10 · 4 % = 40 % rechnet, tut so, als kämen jedes Jahr gleich viele Personen dazu. Es kommen aber jedes Jahr mehr dazu, weil die Zahl davor schon größer ist.",
+   "fertigkeit": "wachstum"
+  }
+ },
+ "gesamt": [
+  {
+   "id": "einheiten",
+   "titel": "Maßeinheiten",
+   "bereich": "masseinheiten",
+   "kriterien": [
+    {
+     "id": "m3-einheiten",
+     "titel": "Maßeinheiten",
+     "frage": "Stehen bei allen Ergebnissen die richtigen Einheiten?",
+     "punkte": 3,
+     "stufen": [
+      [
+       3,
+       "immer, höchstens einmal fehlt eine oder ist falsch"
+      ],
+      [
+       2,
+       "oft, also bei mindestens der Hälfte"
+      ],
+      [
+       1,
+       "selten, also bei weniger als der Hälfte"
+      ],
+      [
+       0,
+       "nie. Das geht vor, auch wenn es nur eine Aufgabe war"
+      ]
+     ],
+     "beispiele": [
+      "Es geht um 1b, 2, 4, 5a, 7a bis 7e, 8a, 8d, 8e, 9b bis 9e und 9g. Zähl jede Teilaufgabe einmal, aber nur, wenn ein Ergebnis dasteht. Bei zwei Ergebnissen müssen beide Einheiten stimmen. Ein Bruch oder eine Dezimalzahl in 5a und 9 braucht keine.",
+      "Eine im Heft gedruckte Einheit zählt als richtig. Auf einem eigenen Blatt musst du sie selbst schreiben. In einer Zwischenrechnung darf sie fehlen."
+     ],
+     "fertigkeit": "einheiten"
+    }
+   ]
+  },
+  {
+   "id": "darstellung",
+   "titel": "Darstellung",
+   "bereich": "darstellung",
+   "kriterien": [
+    {
+     "id": "m3-darstellung",
+     "titel": "Darstellung",
+     "frage": "Kann eine fremde Person deine Rechenwege verstehen?",
+     "punkte": 6,
+     "stufen": [
+      [
+       6,
+       "immer, höchstens bei zwei Aufgaben nicht"
+      ],
+      [
+       4,
+       "oft, also bei mindestens der Hälfte"
+      ],
+      [
+       2,
+       "selten, also bei weniger als der Hälfte"
+      ],
+      [
+       0,
+       "nie. Das geht vor, auch wenn es nur eine oder zwei Aufgaben waren"
+      ]
+     ],
+     "beispiele": [
+      "Nicht verständlich heißt: Man kann einen Schritt nicht nachvollziehen, ein Gleichheitszeichen ist falsch (30 − 3 = 27 : 2,2), man kann etwas nicht lesen, oder die Zeichnung in 8c ist ohne Lineal gemacht.",
+      "Knapp ist erlaubt. Ein abgebrochener Weg zählt als verständlich, wenn er bis dahin klar ist.",
+      "Kein Fehler: fehlender Antwortsatz, „=“ statt „≈“ und alles, was schon einen Punkt gekostet hat. Zähl 2b, 4b, 6b, 7, 8c bis 8g und 9c bis 9g, aber nur, wo ein Rechenweg oder eine Zeichnung steht."
+     ],
+     "fertigkeit": "darstellung"
+    }
+   ]
+  }
+ ],
+ "schritte": [
+  {
+   "id": "s1",
+   "titel": "Teil 1: Rechenwege",
+   "minuten": 6,
+   "fuer": null,
+   "aufgaben": [
+    "m3-1b",
+    "m3-2b",
+    "m3-4b",
+    "m3-5b",
+    "m3-6b"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s2",
+   "titel": "Aufgabe 7",
+   "minuten": 9,
+   "fuer": null,
+   "aufgaben": [
+    "m3-7a",
+    "m3-7b",
+    "m3-7c",
+    "m3-7d",
+    "m3-7e",
+    "m3-7f"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s3",
+   "titel": "Aufgabe 8, b bis d",
+   "minuten": 6,
+   "fuer": null,
+   "aufgaben": [
+    "m3-8b",
+    "m3-8c",
+    "m3-8d"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s4",
+   "titel": "Aufgabe 8, e bis g",
+   "minuten": 6,
+   "fuer": null,
+   "aufgaben": [
+    "m3-8e",
+    "m3-8f",
+    "m3-8g"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s5",
+   "titel": "Aufgabe 9",
+   "minuten": 9,
+   "fuer": null,
+   "aufgaben": [
+    "m3-9c",
+    "m3-9d",
+    "m3-9e",
+    "m3-9f",
+    "m3-9g"
+   ],
+   "kriterien": [],
+   "art": "bewerten"
+  },
+  {
+   "id": "s6",
+   "titel": "Einheiten und Darstellung",
+   "minuten": 5,
+   "fuer": null,
+   "aufgaben": [],
+   "kriterien": [
+    "m3-einheiten",
+    "m3-darstellung"
+   ],
+   "art": "bewerten"
+  }
+ ]
+}
