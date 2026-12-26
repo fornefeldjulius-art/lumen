@@ -13,6 +13,7 @@ const LONG_MS = 550;      // so lange gedrückt halten
 const SLOP = 10;          // so weit darf der Finger dabei wackeln
 const FAR_FROM = 45;      // ab so vielen Themen zeigt die Karte von weitem nur die Fächer
 const LINE_W = 108;       // breiteste Zeile eines Themen-Namens
+const NAH_DUNKEL = 0.42;  // Leo-Muster: so viel dunkler, sobald die Themen zu sehen sind
 const PAD = { x: 46, top: 24, bottom: 40 }; // Platz um einen Punkt am Rand, damit auch sein Name zu lesen ist
 export const LIT_AT = 0.4; // ab hier „leuchtet“ ein Thema (gleiche Schwelle wie UNLOCK_AT in learn.js)
 
@@ -23,7 +24,7 @@ export function mapSubjects() {
 }
 
 export class BrainMap {
-  // opts: onTap(knoten), onLong(knoten), onView(), area() → { top, bottom } freier Bereich in Pixeln
+  // opts: onTap(knoten), onLong(knoten), onView(), area() → { top, bottom } freier Bereich in Pixeln, rand() → [Unterkante Kopf, Oberkante Fuß]
   constructor(canvas, opts = {}) {
     this.c = canvas;
     this.ctx = canvas.getContext('2d');
@@ -198,7 +199,8 @@ export class BrainMap {
     const { ctx, dpr, f } = this;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.globalAlpha = 1;
-    ctx.fillStyle = f.grund; ctx.fillRect(0, 0, this.w, this.h);
+    if (f.muster) ctx.clearRect(0, 0, this.w, this.h);
+    else { ctx.fillStyle = f.grund; ctx.fillRect(0, 0, this.w, this.h); }
     const tv = this.topicVis();
     for (const n of this.nodes) { const p = this.screen(n); n.sx = p.x; n.sy = p.y; n.sr = this.radius(n); }
 
@@ -245,6 +247,22 @@ export class BrainMap {
     }
     this.drawLabels(tv);
     ctx.globalAlpha = 1;
+    if (f.muster) this.freistellen(tv);
+  }
+
+  // Leo und Leo Pink: Hinter der Karte liegt das Muster (css/design.css). Beim Hineinzoomen wird es dunkler, damit die vielen
+  // Punkte und Namen gut zu sehen sind. Unter Kopf und Fußleiste laufen verschobene Punkte weich aus.
+  freistellen(tv) {
+    const { ctx, w, h, f } = this, [kopf, fuss] = this.opts.rand ? this.opts.rand() : [0, h];
+    const weg = (y, bis, klar, leer) => {
+      const g = ctx.createLinearGradient(0, klar, 0, leer);
+      g.addColorStop(0, '#0000'); g.addColorStop(1, '#000');
+      ctx.fillStyle = g; ctx.fillRect(0, y, w, bis - y);
+    };
+    ctx.globalCompositeOperation = 'destination-out';
+    weg(0, kopf + 8, kopf + 8, kopf - 8); weg(fuss - 8, h, fuss - 8, fuss + 4);
+    ctx.globalCompositeOperation = 'source-over';
+    this.c.style.backgroundColor = f.grund + Math.round(NAH_DUNKEL * tv * 255).toString(16).padStart(2, '0');
   }
 
   // Namen: erst die Fächer, dann zusätzliche und helle Themen. Was andere Namen oder Punkte verdecken würde, bleibt weg.
@@ -277,11 +295,14 @@ export class BrainMap {
       }
       placed.push(box);
       ctx.globalAlpha = (sub ? 1 : tv) * this.born(n);
-      ctx.font = n.font; ctx.strokeStyle = f.grund; ctx.lineWidth = 4;
+      const klein = `${12 * this.fs}px ${FONT}`;
+      ctx.strokeStyle = f.grund; ctx.lineWidth = 4;
+      if (count && f.muster) { ctx.font = klein; ctx.strokeText(count, n.sx, y0 + hgt); } // auf dem Muster braucht auch die kleine Zeile einen Rand
+      ctx.font = n.font;
       n.lines.forEach((l, i) => ctx.strokeText(l, n.sx, y0 + i * n.lh));
       ctx.fillStyle = sub ? f.text : f.text2;
       n.lines.forEach((l, i) => ctx.fillText(l, n.sx, y0 + i * n.lh));
-      if (count) { ctx.font = `${12 * this.fs}px ${FONT}`; ctx.fillStyle = f.text3; ctx.fillText(count, n.sx, y0 + hgt); }
+      if (count) { ctx.font = klein; ctx.fillStyle = f.muster ? f.text2 : f.text3; ctx.fillText(count, n.sx, y0 + hgt); }
     }
   }
 

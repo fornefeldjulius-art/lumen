@@ -89,6 +89,12 @@ html[data-design] .map-head { color: var(--k-text); }
 html[data-design] :is(.map-head p, .map-legend) { color: var(--k-text3); }
 html[data-design] .map-head::before { background: linear-gradient(to top, transparent, var(--k-grund) var(--s4)); }
 html[data-design] .map-foot::before { background: linear-gradient(to bottom, transparent, var(--k-grund) var(--s3)); }
+/* „Leo Pink“ und „Leo“: Das Muster liegt auch hinter der Karte, überall dunkler (--s), hinter Kopf und Fußleiste noch mehr (--r). Beim Hineinzoomen dunkelt js/map.js weiter ab. */
+html[data-design^=leo] { --k-muster: 1; }
+html[data-design] .map-wrap.muster { --s: color-mix(in srgb, var(--k-grund) 38%, transparent); --r: color-mix(in srgb, var(--k-grund) 71%, transparent); overflow: hidden; background: linear-gradient(var(--s), var(--s)), var(--leo) top center / max(330px, var(--kachel)) var(--stoff-tief); }
+html[data-design] .map-wrap.muster .map-head::before { bottom: -36px; background: linear-gradient(to top, transparent, var(--r) 48px); }
+html[data-design] .map-wrap.muster .map-foot::before { top: -36px; left: -50vw; right: -50vw; background: linear-gradient(to bottom, transparent, var(--r) 48px); }
+html[data-design] .map-wrap.muster .map-empty .card { background: var(--k-grund); }
 html[data-design] .map-fit { color: var(--k-text2); }
 html[data-design] .map-legend .lg-glow { background: rgb(var(--k-licht)); box-shadow: 0 0 8px rgb(var(--k-licht)); }
 html[data-design] .map-legend .lg-grey { background: rgb(var(--k-grau)); }
@@ -147,4 +153,4 @@ html[data-design] .acard.g4 .at { color: #7A5B08; }
 html.dark [data-design=blau] { --stoff: #22325A; --bg: #0B1630; --knall: #6EA8FF; }
 
 /* Mehr Kontrast gewünscht: Farben ja, Muster nein */
-@media (prefers-contrast: more) { html[data-design] { --leo: none; } }
+@media (prefers-contrast: more) { html[data-design] { --leo: none; --k-muster: initial; } }

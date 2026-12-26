@@ -3,6 +3,7 @@ import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
 import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, inPlan, topicRec, kidMode } from './learn.js';
 import { BrainMap, mapSubjects, markIcon, LIT_AT } from './map.js';
+import { farben } from './farben.js';
 import { runSession } from './session.js';
 import { startExam, helpOnce } from './review.js';
 import { navigate, currentPath } from './nav.js';
@@ -14,7 +15,7 @@ export function destroyMap() { if (activeMap) { activeMap.destroy(); activeMap =
 
 // ---------- Karte ----------
 function karte() {
-  const wrap = h('div', 'map-wrap fade-in');
+  const wrap = h('div', 'map-wrap fade-in' + (farben().muster ? ' muster' : '')); // Leo und Leo Pink: Muster hinter der Karte (css/design.css)
   const head = h('div', 'map-head');
   const sub = h('p');
   head.append(h('h1', null, 'Karte'), sub);
@@ -70,6 +71,7 @@ function karte() {
         if (tip) tip.style.setProperty('--tip-room', Math.max(150, Math.round((a.bottom - a.top) * 0.7)) + 'px');
         return a;
       },
+      rand: () => { const y = cv.getBoundingClientRect().top; return [head.getBoundingClientRect().bottom - y, foot.getBoundingClientRect().top - y]; },
       onTap: n => (n.kind === 'subject' && activeMap.topicVis() < 0.5 ? activeMap.zoomTo(n) : nodeSheet(n.id)),
       onLong: n => extraSheet(n.id),
       onView: () => { if (activeMap) { fit.hidden = activeMap.isFit(); title(); } },
