@@ -1,0 +1,150 @@
+/* Designs „Leo Pink“, „Pink“ und „Leo“. Alles hier gilt nur, wenn <html> data-design trägt. Ohne data-design bleibt Lumen blau. */
+
+/* ---------- 1. Farben ---------- */
+[data-design=leopink], [data-design=pink] {
+  --stoff: #FFC2DA; --stoff-tief: #7A1848; --schleier: transparent; --leo: url("../icons/leo-pink.svg");
+  --bg: #FFF5F9; --card: #FFFFFF; --line: #F5D0DF; --muted: #84506A; --text: #360A22; --ink: #360A22;
+  --link: #BC1A5C; --knall: #D3226B; --auf-knall: #FFFFFF; --glow: #FF5C9E; --licht: 255,92,158; --navy: #360A22; --auf-navy: #FFEAF2;
+  --ok: #1A7150; --ok-bg: #E2F5EB; --bad: #A03E0E; --bad-bg: #FDEADB; --wahl: #FFE2ED;
+  --stufe1: #D9C3CD; --stufe2: #F6A3C6; --stufe3: #C2286C; --stufe4: #E0A92E;
+  --fl1: #FFB3D1; --fl2: #FF6FA9; --fl3: #F23D86; --fl4: #D81F6C; --fl5: #A31252; --fl6: #FFC6DC; --fl7: #FFF3F8;
+  --k-grund: #35091F; --k-licht: 255,105,168; --k-matt: 150,58,100; --k-mitte: 255,179,209; --k-leer: #59203F; --k-rand: 232,176,202;
+  --k-grau: 168,140,154; --k-grau1: 110,84,97; --k-grau2: 182,158,170; --k-faellig: 255,221,235;
+  --k-text: #FFEAF2; --k-text2: #F2C6D9; --k-text3: #D9A6BE; --k-marke: #FFB3D1; --k-fahne: #FFDDEB; --k-markengrund: #571A3A;
+}
+[data-design=pink] { --leo: none; --stoff: #FF9DC6; }
+[data-design=leo] {
+  --stoff: #F0C078; --stoff-tief: #7A4A18; --schleier: transparent; --leo: url("../icons/leo-natur.svg");
+  --bg: #FFFBF4; --card: #FFFFFF; --line: #EBDCC3; --muted: #71583B; --text: #2A180A; --ink: #2A180A;
+  --link: #8A4F0E; --knall: #3A2211; --auf-knall: #FFFFFF; --glow: #E59A2C; --licht: 229,154,44; --navy: #2A180A; --auf-navy: #FBF1E2;
+  --ok: #1A7150; --ok-bg: #E2F5EB; --bad: #AF2A1B; --bad-bg: #FCE8E3; --wahl: #FBEBCF;
+  --stufe1: #D8CCBC; --stufe2: #E5B877; --stufe3: #8A4F0E; --stufe4: #E0A92E;
+  --fl1: #FFD79A; --fl2: #FFB03F; --fl3: #F58A1F; --fl4: #D9650F; --fl5: #A2430B; --fl6: #FFE0AC; --fl7: #FFF8EA;
+  --k-grund: #22140A; --k-licht: 245,172,72; --k-matt: 132,88,36; --k-mitte: 255,212,140; --k-leer: #4A3420; --k-rand: 222,196,160;
+  --k-grau: 160,146,128; --k-grau1: 98,86,72; --k-grau2: 172,160,144; --k-faellig: 255,236,204;
+  --k-text: #FBF1E2; --k-text2: #E6D0B2; --k-text3: #CBB08F; --k-marke: #FFD08A; --k-fahne: #FFECCC; --k-markengrund: #4B3115;
+}
+html.dark[data-design=leopink], html.dark[data-design=pink], html.dark [data-design=leopink], html.dark [data-design=pink] {
+  --stoff: #7A1848; --schleier: rgba(26,4,16,.1);
+  --bg: #240716; --card: #360E24; --line: #5C2341; --muted: #D3A0B8; --text: #FFEAF2; --ink: #FFEAF2;
+  --link: #FF8DBB; --knall: #FF77AE; --auf-knall: #2A0818; --glow: #FF77AE; --licht: 255,119,174; --navy: #4A1432;
+  --ok: #7BDDB0; --ok-bg: #143A2C; --bad: #FFB389; --bad-bg: #4A2312; --wahl: #521A37;
+}
+html.dark[data-design=leo], html.dark [data-design=leo] {
+  --stoff: #7A4A18; --schleier: rgba(18,9,2,.12);
+  --bg: #180E06; --card: #281A0E; --line: #4B3520; --muted: #CBB08F; --text: #FBF1E2; --ink: #FBF1E2;
+  --link: #F2B45C; --knall: #F0A63F; --auf-knall: #241304; --glow: #F0A63F; --licht: 240,166,63; --navy: #43301C;
+  --ok: #7BDDB0; --ok-bg: #143A2C; --bad: #FF9E8C; --bad-bg: #4A1A14; --wahl: #4A3115;
+}
+
+/* ---------- 2. Oben ein Streifen mit Muster, darunter der Inhalt auf ruhiger Fläche ---------- */
+html[data-design] { --band: clamp(26px, 11vh - 30px, 76px); --kachel: 240px; --s-stoff: linear-gradient(var(--schleier), var(--schleier)), var(--leo); }
+html[data-design] body, html[data-design] .lock { background: var(--s-stoff) top center / var(--kachel) var(--stoff); }
+html[data-design] #app { display: flow-root; }
+html[data-design] .view:not(.full) { margin-top: calc(var(--band) + var(--safe-t)); min-height: calc(100vh - var(--band) - var(--safe-t)); padding-top: var(--s6); background: var(--bg); border-radius: 28px 28px 0 0; }
+html[data-design] .lock { grid-template-columns: minmax(0, 360px); justify-content: center; }
+html[data-design] .lock-box input { width: 100%; min-width: 0; }
+html[data-design] .lock-box { background: var(--card); border-radius: 28px; padding: var(--s7) var(--s6); max-width: 360px; }
+/* am PC ist links und rechts viel Muster zu sehen: größere Flecken wirken ruhiger */
+@media (min-width: 700px) {
+  html[data-design] { --kachel: 400px; }
+  html[data-design] .view:not(.full) { max-width: 640px; padding-inline: 40px; }
+}
+/* kleine Handys: schmaler Streifen, damit die Startseite ohne Scrollen passt */
+@media (max-height: 660px) {
+  html[data-design] { --band: 20px; }
+  html[data-design] .view:not(.full) { padding-top: var(--s4); }
+}
+
+/* ---------- 3. Bausteine, die im blauen Lumen feste Farben haben ---------- */
+html[data-design] .btn.primary { background: var(--knall); border-color: var(--knall); color: var(--auf-knall); }
+html[data-design] .go-btn span { opacity: 1; }
+html[data-design] :is(.opt, .chip, .choice).sel:not(.right, .wrong) { border-color: var(--knall); box-shadow: 0 0 0 3px rgba(var(--licht), .25); }
+html[data-design] .lock-box input:focus, html[data-design] .answer-input:focus, html[data-design] .answer-area:focus { border-color: var(--knall); box-shadow: 0 0 0 4px rgba(var(--licht), .22); }
+html[data-design] :is(.opt.sel:not(.right, .wrong), .chip.sel:not(.right, .wrong), .choice.sel:not(.right, .wrong), .help-tip, .tip-box, .free-note, .card-cell.face:not(.okc), .rep-chip[aria-pressed=true], .rep-item[aria-checked=true], .gp-opt[aria-pressed=true], .gp-taste[aria-pressed=true], .gp-kasten, .gp-hinweis, .gp-ton) { background: var(--wahl); }
+html[data-design] .gp-uhr .gp-ton { background: color-mix(in srgb, var(--white) 10%, transparent); }
+html[data-design] :is(.text-tog, .riddle-badge, .chip .pair-n, .order-item .n, .transcript summary, .icon-btn.plus) { color: var(--link); }
+html[data-design] :is(.card.navy, .audio-card) { color: var(--auf-navy); }
+html[data-design] :is(.audio-card .eyebrow, .audio-card .muted, .duel-p span, .duel-p .small, .duel-vs) { color: var(--k-text3); }
+html[data-design] .duel-p.win b { color: var(--glow); text-shadow: 0 0 18px rgba(var(--licht), .6); }
+html[data-design] .audio-card .btn.primary { background: var(--glow); border-color: var(--glow); color: var(--k-grund); }
+html[data-design] .toast { background: var(--navy); color: var(--auf-navy); }
+html[data-design] .profile-row.me .avatar { background: var(--knall); color: var(--auf-knall); }
+html.dark[data-design] .cell.pick { background: var(--auf-navy); border-color: var(--auf-navy); }
+html[data-design] .seg-btn.on, html[data-design] .rep-foot .btn { box-shadow: 0 1px 5px rgba(var(--licht), .28); }
+html[data-design] .lock-mark span, html[data-design] .done-mark span, html[data-design] .riddle-badge::before { box-shadow: 0 0 20px 7px rgba(var(--licht), .5); }
+/* Fortschritt in der Übung: der Balken füllt sich mit Leo */
+html[data-design^=leo] .s-top .bar { height: 14px; }
+html[data-design^=leo] .s-top .bar > i { background: var(--leo) left center / 78px var(--stoff); box-shadow: inset -4px 0 0 var(--knall); }
+/* aktive Seite und „Fertig für heute“: eine Pfote statt des Punkts */
+html[data-design] .tab.active .tab-dot { box-shadow: 0 0 8px 2px rgba(var(--licht), .6); }
+html[data-design^=leo] .tab-dot { width: 18px; height: 18px; margin: -6px 0; border-radius: 0; }
+html[data-design^=leo] .done-mark span { width: 40px; height: 40px; border-radius: 0; animation: none; }
+html[data-design^=leo] :is(.tab.active .tab-dot, .done-mark span) { box-shadow: none; -webkit-mask: url("../icons/leo-pfote.svg") center / contain no-repeat; mask: url("../icons/leo-pfote.svg") center / contain no-repeat; }
+html[data-design^=leo] .tab.active .tab-dot { background: var(--knall); }
+
+/* ---------- 4. Karte ---------- */
+html[data-design] .map-wrap { background: var(--k-grund); }
+html[data-design] .map-head { color: var(--k-text); }
+html[data-design] :is(.map-head p, .map-legend) { color: var(--k-text3); }
+html[data-design] .map-head::before { background: linear-gradient(to top, transparent, var(--k-grund) var(--s4)); }
+html[data-design] .map-foot::before { background: linear-gradient(to bottom, transparent, var(--k-grund) var(--s3)); }
+html[data-design] .map-fit { color: var(--k-text2); }
+html[data-design] .map-legend .lg-glow { background: rgb(var(--k-licht)); box-shadow: 0 0 8px rgb(var(--k-licht)); }
+html[data-design] .map-legend .lg-grey { background: rgb(var(--k-grau)); }
+html[data-design] .map-legend .lg-due { border-color: rgb(var(--k-faellig)); }
+html[data-design] .map-wrap .btn.primary { background: rgb(var(--k-licht)); border-color: rgb(var(--k-licht)); color: var(--k-grund); }
+html[data-design] .map-empty .card { color: var(--k-text); }
+html[data-design] .tabbar.on-dark { background: color-mix(in srgb, var(--k-grund) 90%, transparent); }
+html[data-design] .tabbar.on-dark .tab { color: var(--k-text3); }
+html[data-design] .tabbar.on-dark .tab.active { color: var(--k-text); }
+html[data-design] .tabbar.on-dark .tab.active .tab-dot { background: rgb(var(--k-licht)); }
+
+/* ---------- 5. Flamme ---------- */
+html[data-design] :is(.fl-left, .fl-right) stop { stop-color: var(--fl3); }
+html[data-design] :is(.fl-left, .fl-right) stop:nth-of-type(-n+2) { stop-color: var(--fl2); }
+html[data-design] .fl-body stop:nth-of-type(1) { stop-color: var(--fl1); }
+html[data-design] .fl-body stop:nth-of-type(2) { stop-color: var(--fl2); }
+html[data-design] .fl-body stop:nth-of-type(3) { stop-color: var(--fl3); }
+html[data-design] .fl-body stop:nth-of-type(4) { stop-color: var(--fl4); }
+html[data-design] .fl-body stop:nth-of-type(5) { stop-color: var(--fl5); }
+html[data-design] .fl-inner stop { stop-color: var(--fl6); }
+html[data-design] .fl-core stop { stop-color: var(--fl7); }
+html[data-design] .fl-glow { background: radial-gradient(circle, rgba(var(--licht), .75) 0%, rgba(var(--licht), .44) 18%, rgba(var(--licht), .2) 34%, rgba(var(--licht), .07) 48%, rgba(var(--licht), .018) 59%, rgba(var(--licht), 0) 70%); }
+html[data-design] .cal-dot.done { box-shadow: 0 0 8px 1px rgba(var(--licht), .5); }
+html[data-design] .cal-legend .cal-dot { box-shadow: none; }
+html[data-design] .badge:not(.next) { box-shadow: inset 0 0 10px rgba(var(--licht), .28); }
+
+/* ---------- 6. Belohnungen ---------- */
+html[data-design] .flame-party { color: var(--k-text); background: radial-gradient(circle at 50% 42%, var(--k-leer) 0%, var(--k-grund) 55%); }
+html[data-design] .flame-party::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--leo) center / var(--kachel) var(--stoff-tief); -webkit-mask: radial-gradient(ellipse 85% 62% at 50% 46%, transparent 45%, #000 135%); mask: radial-gradient(ellipse 85% 62% at 50% 46%, transparent 45%, #000 135%); }
+html[data-design] .fp-text { color: var(--k-text2); }
+html[data-design] .fp-ring { background: radial-gradient(circle, rgba(var(--licht), 0) 38%, rgba(var(--licht), .16) 52%, rgba(var(--licht), .48) 61%, rgba(var(--licht), .16) 66%, rgba(var(--licht), 0) 70%); }
+html[data-design] .fp-spark { background: var(--fl7); box-shadow: 0 0 8px 2px rgba(var(--licht), .7); }
+html[data-design] .tier::before, html[data-design] .level-bar .l1 { background: var(--stufe1); }
+html[data-design] .tier.t2::before, html[data-design] .level-bar .l2 { background: var(--stufe2); }
+html[data-design] .tier.t3::before, html[data-design] .level-bar .l3 { background: var(--stufe3); }
+html[data-design] .tier.t4::before, html[data-design] .level-bar .l4 { background: var(--stufe4); }
+html[data-design] .acard.g1 { border-color: var(--stufe1); }
+html[data-design] .acard.g1 .at { color: var(--muted); }
+html[data-design] .acard.g2 { background: var(--wahl); border-color: var(--stufe2); color: var(--text); }
+html[data-design] .acard.g2 .at { color: var(--link); }
+html[data-design] .acard.g3 { background: var(--k-grund); border-color: var(--k-grund); color: var(--k-text); }
+html[data-design] .acard.g3 .at { color: var(--k-marke); }
+/* höchste Stufe: Gold, oben ein Streifen mit Muster wie auf den Seiten */
+html[data-design] .acard.g4 { position: relative; overflow: hidden; isolation: isolate; padding-top: calc(var(--s3) + 18px); border-color: #D9B856; color: #3B2F0B; background: var(--leo) center top / 96px repeat-x, linear-gradient(var(--stoff) 48px, #F1DC9A 48px); }
+html[data-design] .acard.g4::before { content: ""; position: absolute; z-index: -1; inset: 18px 0 0; border-radius: 12px 12px 0 0; background: linear-gradient(145deg, #FFF8E1, #F1DC9A); }
+html[data-design] .acard.g4 .at { color: #7A5B08; }
+
+/* ---------- 7. Auswahl in den Einstellungen ---------- */
+.design-wahl { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
+.design-knopf { display: grid; gap: var(--s2); padding: var(--s2) var(--s2) var(--s3); border: 2px solid var(--line); border-radius: var(--r-l); background: var(--card); color: var(--text); font-size: var(--t-s); font-weight: 600; cursor: pointer; }
+.design-knopf[aria-checked=true] { border-color: var(--link); }
+.design-bild { display: block; height: 84px; border-radius: var(--r-s); overflow: hidden; padding-top: 26px; background: var(--leo, none) center / 120px var(--stoff); }
+.design-bild i { display: block; height: 100%; margin: 0 var(--s3); padding: 14px var(--s3); border-radius: 12px 12px 0 0; background: var(--bg); }
+.design-bild i::before { content: ""; display: block; height: 18px; border-radius: 6px; background: var(--knall); }
+[data-design=blau] { --leo: none; --stoff: #C9D9F5; --bg: #F5F7FA; --knall: #0F1E3D; }
+html.dark [data-design=blau] { --stoff: #22325A; --bg: #0B1630; --knall: #6EA8FF; }
+
+/* Mehr Kontrast gewünscht: Farben ja, Muster nein */
+@media (prefers-contrast: more) { html[data-design] { --leo: none; } }

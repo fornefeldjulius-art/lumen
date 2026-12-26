@@ -22,6 +22,16 @@ const fmtDay = key => new Date(key + 'T12:00:00').toLocaleDateString('de-DE', { 
 
 // ---------- Lesbarkeit ----------
 // Schriftgröße in drei Stufen, Darstellung Automatisch (System, abends dunkel), Hell oder Dunkel.
+// Designs: Kennung (steht als data-design am <html>) und Name. Blau ist das ursprüngliche Lumen und setzt nichts.
+const DESIGNS = [['leopink', 'Leo Pink'], ['pink', 'Pink'], ['leo', 'Leo'], ['blau', 'Blau']];
+const START_DESIGN = 'blau'; // sehen alle, die noch nichts gewählt haben
+function design() {
+  const s = (st() && st().settings) || {}, ok = d => DESIGNS.some(x => x[0] === d);
+  let zuletzt = '';
+  // zuletzt auf diesem Gerät gewählt: gilt schon, bevor das Profil geladen ist
+  try { if (ok(s.design)) localStorage.setItem(NS + '.design', s.design); zuletzt = localStorage.getItem(NS + '.design'); } catch { /* geht auch ohne */ }
+  return ok(s.design) ? s.design : ok(zuletzt) ? zuletzt : START_DESIGN;
+}
 export function applyLook() {
   const s = (st() && st().settings) || {};
   const root = document.documentElement;
@@ -29,10 +39,12 @@ export function applyLook() {
   const hr = new Date().getHours();
   const dark = s.theme === 'dark' || (s.theme !== 'light' && (sys || hr >= 20 || hr < 6));
   root.classList.toggle('dark', dark);
+  const d = design();
+  if (d === 'blau') delete root.dataset.design; else root.dataset.design = d;
   root.classList.toggle('fs-s', s.fontSize === 's');
   root.classList.toggle('fs-l', s.fontSize === 'l');
   const meta = document.querySelector('meta[name=theme-color]');
-  if (meta) meta.setAttribute('content', dark ? '#0B1630' : '#F5F7FA');
+  if (meta) meta.setAttribute('content', d !== 'blau' ? getComputedStyle(root).getPropertyValue('--stoff').trim() : dark ? '#0B1630' : '#F5F7FA');
 }
 
 function seg(label, opts, cur, onPick) {
@@ -48,6 +60,25 @@ function seg(label, opts, cur, onPick) {
   }
   wrap.append(g);
   return wrap;
+}
+
+// Vier Designs als kleine Bilder. Jede Kachel trägt ihr data-design und zeigt darum ihre eigenen Farben.
+function designCard() {
+  const c = h('div', 'card stack'), g = h('div', 'design-wahl');
+  g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', 'Design');
+  for (const [id, name] of DESIGNS) {
+    const b = h('button', 'design-knopf'), bild = h('span', 'design-bild');
+    bild.dataset.design = id; bild.append(h('i'));
+    b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(design() === id));
+    b.append(bild, name);
+    b.onclick = () => {
+      st().settings.design = id; store.save(); applyLook();
+      for (const x of g.children) x.setAttribute('aria-checked', String(x === b));
+    };
+    g.append(b);
+  }
+  c.append(h('h2', null, 'Design'), g);
+  return c;
 }
 
 function lookCard() {
@@ -292,7 +323,7 @@ function pausedRow(pz, again) {
 export function renderSettings(view) {
   openFolds.clear();
   const box = h('div', 'stack fade-in');
-  box.append(pageHead('Einstellungen', { back: ['/profil', 'Profil'] }), lookCard(), timeCard(), backupCard(),
+  box.append(pageHead('Einstellungen', { back: ['/profil', 'Profil'] }), designCard(), lookCard(), timeCard(), backupCard(),
     group('', [row({ title: 'Erweitert', sub: 'Profile, Kalender, gemeldete Fehler', onClick: () => navigate('/erweitert') })]));
   view.append(box);
 }

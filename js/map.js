@@ -5,15 +5,14 @@ import { NS } from './ns.js';
 import { content } from './content.js';
 import { topicStats, subjectStats, isUnlocked, onMap, extraKind } from './learn.js';
 import { dayNum, store } from './store.js';
+import { farben, rgb } from './farben.js';
 
 const LAYOUT_KEY = NS + '.layout.v3';
-const BG = '#0F1E3D';
 const FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif';
 const LONG_MS = 550;      // so lange gedrückt halten
 const SLOP = 10;          // so weit darf der Finger dabei wackeln
 const FAR_FROM = 45;      // ab so vielen Themen zeigt die Karte von weitem nur die Fächer
 const LINE_W = 108;       // breiteste Zeile eines Themen-Namens
-const MARK = '#A9C9FF';
 const PAD = { x: 46, top: 24, bottom: 40 }; // Platz um einen Punkt am Rand, damit auch sein Name zu lesen ist
 export const LIT_AT = 0.4; // ab hier „leuchtet“ ein Thema (gleiche Schwelle wie UNLOCK_AT in learn.js)
 
@@ -30,6 +29,7 @@ export class BrainMap {
     this.ctx = canvas.getContext('2d');
     this.opts = opts;
     this.view = { x: 0, y: 0, k: 1 };
+    this.f = farben();
     this.pointers = new Map();
     this.raf = 0;
     this.still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -195,10 +195,10 @@ export class BrainMap {
 
   // ---------- Zeichnen (alles in Bildschirm-Pixeln, bleibt darum immer scharf) ----------
   draw() {
-    const { ctx, dpr } = this;
+    const { ctx, dpr, f } = this;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.globalAlpha = 1;
-    ctx.fillStyle = BG; ctx.fillRect(0, 0, this.w, this.h);
+    ctx.fillStyle = f.grund; ctx.fillRect(0, 0, this.w, this.h);
     const tv = this.topicVis();
     for (const n of this.nodes) { const p = this.screen(n); n.sx = p.x; n.sy = p.y; n.sr = this.radius(n); }
 
@@ -207,41 +207,41 @@ export class BrainMap {
       const vis = (l.b.kind === 'topic' ? tv : 1) * Math.min(this.born(l.a), this.born(l.b));
       if (vis < 0.02) continue;
       const b = Math.sqrt(Math.min(l.a.b || 0, l.b.b || 0));
-      ctx.strokeStyle = `rgba(110,168,255,${(0.2 + 0.35 * b) * vis})`;
+      ctx.strokeStyle = `rgba(${f.licht},${(0.2 + 0.35 * b) * vis})`;
       ctx.beginPath(); ctx.moveTo(l.a.sx, l.a.sy); ctx.lineTo(l.b.sx, l.b.sy); ctx.stroke();
     }
 
     for (const n of this.nodes) {
       ctx.globalAlpha = n.kind === 'topic' ? tv : 1;
       if (ctx.globalAlpha < 0.02) continue;
-      if (n.kind === 'hub') { ctx.fillStyle = 'rgba(169,201,255,.45)'; circle(ctx, n.sx, n.sy, n.r); continue; }
+      if (n.kind === 'hub') { ctx.fillStyle = `rgba(${f.mitte},.45)`; circle(ctx, n.sx, n.sy, n.r); continue; }
       const { sx: x, sy: y, sr: r } = n;
       const b = Math.sqrt(n.b || 0); // fürs Auge: schon kleine Fortschritte sichtbar
       if (b > 0.02) {
         const gr = r * (2 + 1.9 * b);
         const g = ctx.createRadialGradient(x, y, r * 0.4, x, y, gr);
-        const col = n.faded ? '138,148,166' : '110,168,255';
+        const col = n.faded ? f.grau : f.licht;
         g.addColorStop(0, `rgba(${col},${(n.faded ? 0.25 : 0.55) * b})`);
         g.addColorStop(1, `rgba(${col},0)`);
         ctx.fillStyle = g; circle(ctx, x, y, gr);
       }
       if (n.fresh || b < 0.02) {
-        ctx.fillStyle = '#26375B'; circle(ctx, x, y, r);
-        ctx.strokeStyle = 'rgba(169,180,200,.7)'; ctx.lineWidth = 1.2; ring(ctx, x, y, r);
+        ctx.fillStyle = f.leer; circle(ctx, x, y, r);
+        ctx.strokeStyle = `rgba(${f.rand},.7)`; ctx.lineWidth = 1.2; ring(ctx, x, y, r);
       } else if (n.faded) {
-        ctx.fillStyle = mix([72, 84, 108], [150, 160, 178], b); circle(ctx, x, y, r);
+        ctx.fillStyle = mix(rgb(f.grau1), rgb(f.grau2), b); circle(ctx, x, y, r);
       } else {
-        ctx.fillStyle = mix([62, 94, 148], [110, 168, 255], Math.min(1, b * 1.4)); circle(ctx, x, y, r);
+        ctx.fillStyle = mix(rgb(f.matt), rgb(f.licht), Math.min(1, b * 1.4)); circle(ctx, x, y, r);
         if (b > 0.5) { ctx.fillStyle = `rgba(255,255,255,${(b - 0.5) * 1.4})`; circle(ctx, x, y, r * 0.5); }
       }
       // fällig: feiner gestrichelter Ring
       if (n.due > 0 && n.kind === 'topic') {
-        ctx.strokeStyle = 'rgba(201,211,230,.9)'; ctx.lineWidth = 1.3;
+        ctx.strokeStyle = `rgba(${f.faellig},.9)`; ctx.lineWidth = 1.3;
         ctx.setLineDash([3, 3]); ring(ctx, x, y, r + 4.5); ctx.setLineDash([]);
       }
       // Zeichen für Wiederholung oder Prüfung am Rand; von weitem trägt es das Fach
       const show = n.kind === 'topic' ? 1 : this.far ? 1 - tv : 0;
-      if (n.extra && show > 0.02) { ctx.globalAlpha *= show; drawMark(ctx, n.extra, x + r * 0.75 + 4, y - r * 0.75 - 4, 7.5); }
+      if (n.extra && show > 0.02) { ctx.globalAlpha *= show; drawMark(ctx, n.extra, x + r * 0.75 + 4, y - r * 0.75 - 4, 7.5, f); }
     }
     this.drawLabels(tv);
     ctx.globalAlpha = 1;
@@ -249,7 +249,7 @@ export class BrainMap {
 
   // Namen: erst die Fächer, dann zusätzliche und helle Themen. Was andere Namen oder Punkte verdecken würde, bleibt weg.
   drawLabels(tv) {
-    const { ctx } = this;
+    const { ctx, f } = this;
     ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.lineJoin = 'round';
     const vis = this.nodes.filter(n => n.kind !== 'hub' && (n.kind === 'subject' || tv > 0.5));
     const rank = n => (n.kind === 'subject' ? 10 : 0) + (n.extra ? 3 : 0) + (n.due ? 1 : 0) + (n.b || 0);
@@ -277,11 +277,11 @@ export class BrainMap {
       }
       placed.push(box);
       ctx.globalAlpha = (sub ? 1 : tv) * this.born(n);
-      ctx.font = n.font; ctx.strokeStyle = BG; ctx.lineWidth = 4;
+      ctx.font = n.font; ctx.strokeStyle = f.grund; ctx.lineWidth = 4;
       n.lines.forEach((l, i) => ctx.strokeText(l, n.sx, y0 + i * n.lh));
-      ctx.fillStyle = sub ? '#E9EEF7' : '#B9C4D8';
+      ctx.fillStyle = sub ? f.text : f.text2;
       n.lines.forEach((l, i) => ctx.fillText(l, n.sx, y0 + i * n.lh));
-      if (count) { ctx.font = `${12 * this.fs}px ${FONT}`; ctx.fillStyle = '#9AA5B8'; ctx.fillText(count, n.sx, y0 + hgt); }
+      if (count) { ctx.font = `${12 * this.fs}px ${FONT}`; ctx.fillStyle = f.text3; ctx.fillText(count, n.sx, y0 + hgt); }
     }
   }
 
@@ -586,12 +586,12 @@ function wrap(ctx, text, max) {
 
 // ---------- Zeichen ----------
 // 'review' = kreisförmiger Pfeil, 'auto' = kleine Fahne (aus Fokus oder Prüfung). s = Radius des runden Untergrunds
-export function drawMark(ctx, kind, x, y, s) {
+export function drawMark(ctx, kind, x, y, s, f = farben()) {
   ctx.save();
   ctx.translate(x, y);
-  ctx.fillStyle = '#1B2D55'; circle(ctx, 0, 0, s);
-  ctx.strokeStyle = 'rgba(169,201,255,.45)'; ctx.lineWidth = s * 0.12; ring(ctx, 0, 0, s);
-  ctx.strokeStyle = ctx.fillStyle = kind === 'review' ? MARK : '#D5DCE8';
+  ctx.fillStyle = f.markengrund; circle(ctx, 0, 0, s);
+  ctx.strokeStyle = `rgba(${f.mitte},.45)`; ctx.lineWidth = s * 0.12; ring(ctx, 0, 0, s);
+  ctx.strokeStyle = ctx.fillStyle = kind === 'review' ? f.marke : f.fahne;
   ctx.lineWidth = s * 0.2; ctx.lineCap = ctx.lineJoin = 'round';
   if (kind === 'review') {
     const r = s * 0.5, end = -0.5;

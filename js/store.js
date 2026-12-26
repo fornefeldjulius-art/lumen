@@ -433,6 +433,7 @@ export function sanitizeState(st, strict = false) {
   // Lesbarkeit, Hilfe-Hinweise, Backup, Kalender
   out.settings.fontSize = ['s', 'm', 'l'].includes(s.fontSize) ? s.fontSize : 'm';
   out.settings.theme = ['auto', 'light', 'dark'].includes(s.theme) ? s.theme : 'auto';
+  out.settings.design = ['leopink', 'pink', 'leo', 'blau'].includes(s.design) ? s.design : ''; // leer: noch nicht gewählt
   out.settings.help = Array.isArray(s.help) ? s.help.filter(idOk).slice(0, 30) : [];
   out.settings.zpOff = num(s.zpOff, 0, 2100); // Jahr, für das der ZP10-Vorschlag ausgeblendet ist
   out.settings.lastBackup = dateOk(s.lastBackup) ? s.lastBackup : '';

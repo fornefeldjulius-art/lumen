@@ -114,6 +114,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
   `node tools/ui-teil2.mjs` (Karte), `node tools/ui-teil3.mjs` (Flamme), `node tools/ui-fixes.mjs <Teil>` (behobene Fehler).
   Weitere Testseiten: `tools/maptest.html`, `tools/flametest.html`.
 - Meilensteine der Flamme ändern: Konstante `MEILENSTEINE` oben in `js/flame.js`.
+- Die Designs (Leo Pink, Pink, Leo, Blau) stehen in `css/design.css`. Die Farben der Karte stehen in `js/farben.js`, für die drei neuen Designs
+  als `--k-…`-Werte in `css/design.css`.
 
 
 ## Kopf oder Papier
