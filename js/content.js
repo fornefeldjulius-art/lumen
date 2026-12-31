@@ -139,7 +139,7 @@ export function syncOwn(own) {
     delete content.taskList[t.id]; delete content.byTopic[t.id];
   }
   content.topics = content.topics.filter(t => !t.own);
-  if (!content.bySubject.own) { const s = { id: 'own', name: 'Eigene Fächer', priority: 1 }; content.subjects.push(s); content.bySubject.own = s; }
+  if (!content.bySubject.own) { const s = { id: 'own', name: 'Eigene Fächer' }; content.subjects.push(s); content.bySubject.own = s; }
   for (const t of own.topics) {
     const subj = own.subjects.find(s => s.id === t.subject);
     const topic = { id: t.id, subject: 'own', name: subj ? `${subj.name} · ${t.name}` : t.name, requires: [], own: true, grades: [5, 13], schools: ['all'], skills: [], level: 1, fach: subj ? subj.name : '' };

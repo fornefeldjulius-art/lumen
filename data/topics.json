@@ -3,58 +3,47 @@
  "subjects": [
   {
    "id": "de",
-   "name": "Deutsch",
-   "priority": 2
+   "name": "Deutsch"
   },
   {
    "id": "ma",
-   "name": "Mathe",
-   "priority": 1
+   "name": "Mathe"
   },
   {
    "id": "en",
-   "name": "Englisch",
-   "priority": 1
+   "name": "Englisch"
   },
   {
    "id": "nw",
-   "name": "Naturwissenschaften",
-   "priority": 1
+   "name": "Naturwissenschaften"
   },
   {
    "id": "ges",
-   "name": "Gesellschaft",
-   "priority": 1
+   "name": "Gesellschaft"
   },
   {
    "id": "wi",
-   "name": "Wirtschaft",
-   "priority": 1
+   "name": "Wirtschaft"
   },
   {
    "id": "lo",
-   "name": "Logik",
-   "priority": 1
+   "name": "Logik"
   },
   {
    "id": "ge",
-   "name": "Gedächtnis",
-   "priority": 1
+   "name": "Gedächtnis"
   },
   {
    "id": "aw",
-   "name": "Allgemeinwissen",
-   "priority": 1
+   "name": "Allgemeinwissen"
   },
   {
    "id": "stu",
-   "name": "Studium",
-   "priority": 1
+   "name": "Studium"
   },
   {
    "id": "own",
-   "name": "Eigene Fächer",
-   "priority": 1
+   "name": "Eigene Fächer"
   }
  ],
  "topics": [

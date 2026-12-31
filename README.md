@@ -126,6 +126,7 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Starten: `python -m http.server 8780` im Ordner, dann http://localhost:8780 (auf localhost ist der
   Service Worker aus, außer mit `?sw`).
 - `python tools/gen_content.py` (Teil 1) und `python tools/gen_math2.py` (Teil 2) erzeugen die Mathe-, Zahlenreihen- und Gedächtnis-Aufgaben (Lösungen werden gerechnet).
+- Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
   Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` testet zusätzlich die Eingabe des Codes und ist freiwillig).

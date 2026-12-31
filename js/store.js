@@ -12,7 +12,7 @@ export function fresh() {
     tasks: {},     // id -> { i: Stufe 0..4, due: Tag, last: Tag, n, c, r: letztes Ergebnis 1/0, g: Album 0..4 }
     topics: {},    // id -> { R: Wert wie beim Schach, last: Tag, n }
     unlocked: [],  // freigeschaltete Unterpunkte
-    days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js)
+    days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js), konto: Lernzeit je Fach zu viel oder zu wenig (learn.js)
     round: null,   // heutige Tagesrunde
     desk: [],      // Papier-Aufgaben „Für den Schreibtisch“
     settings: { examDate: '', name: '', termineAus: [] },
@@ -417,6 +417,7 @@ export function sanitizeState(st, strict = false) {
     const pct = o => (isObj(o) ? Object.fromEntries(Object.entries(o).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {});
     out.days[k] = { done: !!d.done, total: num(d.total, 0, 500), correct: num(d.correct, 0, 500), secs: num(d.secs, 0, 180), span: num(d.span, 0, 30), minutes: fixMinutes(d), riddle: d.riddle == null ? null : !!d.riddle, kind: str(d.kind, 10), before: pct(d.before), after: pct(d.after), bonus: !!d.bonus };
     if (isObj(d.extra)) { const x = Object.entries(d.extra).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, 0, 200)]); if (x.length) out.days[k].extra = Object.fromEntries(x); }
+    if (isObj(d.konto)) out.days[k].konto = Object.fromEntries(Object.entries(d.konto).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, -3600, 3600)]));
   }
   const runde = r => (isObj(r) && dateOk(r.date) && Array.isArray(r.items) ? {
     date: r.date, kind: str(r.kind, 10) || 'day', idx: num(r.idx, 0, 500), started: stamp(r.started), minutes: num(r.minutes, 0, 120),
