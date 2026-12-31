@@ -8,6 +8,7 @@ import { runSession } from './session.js';
 import { FAECHER, TRAINING, fachName, profile } from './profile.js';
 import { focusState, subjectTopics, examTopics, readiness, resetUnstartedRound, refreshUnlocks, buildSprint, buildCheck, buildOverallCheck } from './learn.js';
 import { daysLeft, topicPicker, dayText } from './exams.js';
+import { auswahlZu } from './plan.js';
 
 const S = () => store.state;
 const subjName = s => (FAECHER.some(f => f[0] === s) || TRAINING.some(f => f[0] === s) ? fachName(s) : s);
@@ -147,14 +148,14 @@ export function workDue(e) {
   if (!topics.length) return null;
   if (d === 1) {
     if (e.final === key) return null;
-    return { label: 'Abschluss-Test starten', start: after => runCheck(buildCheck(topics, 20, 'final'), 'Abschluss-Test', after, score => { e.final = key; e.finalScore = score; store.save(); after(); }) };
+    return { label: 'Abschluss-Test starten', start: after => runCheck(buildCheck(topics, 20, 'final', auswahlZu(e)), 'Abschluss-Test', after, score => { e.final = key; e.finalScore = score; store.save(); after(); }) };
   }
   const done = (e.log || {})[key] || 0;
   if (done >= e.sprints) return null;
   return {
     label: `Sprint ${done + 1} von ${e.sprints} starten · 5 Min.`,
     start: after => {
-      const items = buildSprint(topics);
+      const items = buildSprint(topics, 300, 'sprint', auswahlZu(e));
       if (!items.length) { toast('Für diese Themen gibt es noch keine Aufgaben.'); return; }
       runSession({ items, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log = e.log || {}; e.log[key] = (e.log[key] || 0) + 1; store.save(); } after(); } });
     },
@@ -171,11 +172,16 @@ function workNote(e) {
   if (e.sprints && ((e.log || {})[key] || 0) >= e.sprints) return e.sprints === 1 ? 'Der Sprint für heute ist geschafft.' : e.sprints === 2 ? 'Beide Sprints für heute sind geschafft.' : `Alle ${e.sprints} Sprints für heute sind geschafft.`;
   return '';
 }
-// Karte mit „Bereit“-Balken und dem Knopf für heute. name: Name der Prüfung mit anzeigen
+// Karte mit „Bereit“-Balken und dem Knopf für heute. name: Name der Prüfung mit anzeigen, antippen öffnet ihre Seite
 export function workCard(e, after, { name = true } = {}) {
   const ready = Math.round(readiness(e) * 100);
   const c = h('div', 'card work-card');
-  if (name) { const top = h('div', 'spread'); top.append(h('h3', null, e.name), h('span', 'pill', dayText(e))); c.append(top); }
+  if (name) {
+    const top = h('button', 'pick spread work-name');
+    top.append(h('span', 'row-title grow', e.name), h('span', 'pill', dayText(e)), h('span', 'row-arrow', '›'));
+    top.onclick = () => navigate('/pruefung/' + e.id);
+    c.append(top);
+  }
   const bar = h('div', 'bar'); const fill = h('i'); fill.style.width = ready + '%'; bar.append(fill);
   bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `Bereit: ${ready} %`);
   c.append(h('p', 'muted small', `Bereit: ${ready} %`), bar);

@@ -1640,7 +1640,7 @@
      "frage": "Wie groß ist der Flächeninhalt des Parallelogramms, das von (3 | 0 | 0) und (0 | 4 | 0) aufgespannt wird?",
      "toleranz": 0.01,
      "loesung": 12,
-     "erklaerung": "A = |a × b| = |(0 | 0 | 12)| = 12.",
+     "erklaerung": "Die Vektoren stehen senkrecht aufeinander: A = 3 · 4 = 12. Mit dem Kreuzprodukt: |a × b| = |(0 | 0 | 12)| = 12.",
      "tags": [
       "flaeche"
      ]
@@ -1654,7 +1654,7 @@
      "frage": "Wie groß ist der Flächeninhalt des Parallelogramms, das von (2 | 0 | 0) und (1 | 3 | 0) aufgespannt wird?",
      "toleranz": 0.01,
      "loesung": 6,
-     "erklaerung": "A = |a × b| = |(0 | 0 | 6)| = 6.",
+     "erklaerung": "Grundseite 2, Höhe 3: A = 2 · 3 = 6. Mit dem Kreuzprodukt: |a × b| = |(0 | 0 | 6)| = 6.",
      "tags": [
       "flaeche"
      ]
@@ -1668,7 +1668,7 @@
      "frage": "Wie groß ist der Flächeninhalt des Parallelogramms, das von (1 | 2 | 2) und (2 | 1 | −2) aufgespannt wird?",
      "toleranz": 0.01,
      "loesung": 9,
-     "erklaerung": "A = |a × b| = |(−6 | 6 | −3)| = 9.",
+     "erklaerung": "Das Skalarprodukt ist 0, und beide Vektoren sind 3 lang: A = 3 · 3 = 9. Mit dem Kreuzprodukt: |a × b| = |(−6 | 6 | −3)| = 9.",
      "tags": [
       "flaeche"
      ]
@@ -1681,7 +1681,7 @@
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist der Flächeninhalt des Dreiecks A(0 | 0 | 0), B(4 | 0 | 0), C(0 | 3 | 0)?",
      "loesung": 6,
-     "erklaerung": "A = ½ · |AB × AC| = ½ · |(0 | 0 | 12)| = 6."
+     "erklaerung": "Bei A ist ein rechter Winkel: A = ½ · 4 · 3 = 6. Mit dem Kreuzprodukt: ½ · |AB × AC| = ½ · |(0 | 0 | 12)| = 6."
     },
     {
      "id": "agkr-013",
@@ -1691,7 +1691,7 @@
      "hilfsmittel": "ohne",
      "frage": "Wie groß ist das Volumen des Spats aus (2 | 0 | 0), (0 | 3 | 0) und (0 | 0 | 4)?",
      "loesung": 24,
-     "erklaerung": "V = |(a × b) · c| = |(0 | 0 | 6) · (0 | 0 | 4)| = 24."
+     "erklaerung": "Alle drei Vektoren stehen senkrecht aufeinander, es ist ein Quader: V = 2 · 3 · 4 = 24. Mit dem Kreuzprodukt: |(a × b) · c| = |(0 | 0 | 6) · (0 | 0 | 4)| = 24."
     },
     {
      "id": "agkr-014",

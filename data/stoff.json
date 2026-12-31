@@ -1,0 +1,489 @@
+{
+ "hinweis": "Welche Themen und Aufgaben in einer Prüfung nicht drankommen. „abschluss“ gilt für alle Länder, die Datei eines Landes (content/laender) kann ergänzen (ohne) oder etwas zurückholen (dazu). Einträge mit „+“ sind Merkmale. Aufbau: content/FORMAT.md",
+ "quellen": {
+  "kmk-ma": {
+   "titel": "KMK, Bildungsstandards Mathematik für den Ersten und den Mittleren Schulabschluss",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Mathe.pdf",
+   "stand": "23.06.2022",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-de": {
+   "titel": "KMK, Bildungsstandards Deutsch für den Ersten und den Mittleren Schulabschluss",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Deutsch.pdf",
+   "stand": "23.06.2022",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-en": {
+   "titel": "KMK, Bildungsstandards erste Fremdsprache für den Ersten und den Mittleren Schulabschluss",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2023/2023_06_22-Bista-ESA-MSA-ErsteFremdsprache.pdf",
+   "stand": "22.06.2023",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-abi-ma": {
+   "titel": "KMK, Bildungsstandards Mathematik für die Allgemeine Hochschulreife",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Mathe-Abi.pdf",
+   "stand": "18.10.2012",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-abi-de": {
+   "titel": "KMK, Bildungsstandards Deutsch für die Allgemeine Hochschulreife",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Deutsch-Abi.pdf",
+   "stand": "18.10.2012",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-abi-en": {
+   "titel": "KMK, Bildungsstandards fortgeführte Fremdsprache für die Allgemeine Hochschulreife",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Fortgef-FS-Abi.pdf",
+   "stand": "18.10.2012",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-abi-bio": {
+   "titel": "KMK, Bildungsstandards Biologie für die Allgemeine Hochschulreife",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2020/2020_06_18-BildungsstandardsAHR_Biologie.pdf",
+   "stand": "18.06.2020",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-abi-ch": {
+   "titel": "KMK, Bildungsstandards Chemie für die Allgemeine Hochschulreife",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2020/2020_06_18-BildungsstandardsAHR_Chemie.pdf",
+   "stand": "18.06.2020",
+   "geprueft": "2026-12-30"
+  },
+  "kmk-abi-ph": {
+   "titel": "KMK, Bildungsstandards Physik für die Allgemeine Hochschulreife",
+   "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2020/2020_06_18-BildungsstandardsAHR_Physik.pdf",
+   "stand": "18.06.2020",
+   "geprueft": "2026-12-30"
+  }
+ },
+ "merkmale": {
+  "kegelkugel": { "name": "Kegel und Kugel", "aufgaben": ["mf17", "mkp-012", "mkp-013", "mkp-014", "mkp-015"] },
+  "kugel": { "name": "Kugel", "aufgaben": ["mkp-014", "mkp-015"] },
+  "kegel": { "name": "Kegel", "aufgaben": ["mf17", "mkp-012", "mkp-013", "mkt-013"] },
+  "kosinustangens": {
+   "name": "Kosinus und Tangens",
+   "aufgaben": [
+    "mr02",
+    "mr03",
+    "mr07",
+    "mr08",
+    "mr09",
+    "mr10",
+    "mr11",
+    "mr12",
+    "mr17",
+    "mr18",
+    "mr19",
+    "mr20",
+    "mtr-004",
+    "mtr-005",
+    "mtr-006",
+    "mtr-007",
+    "mtr-008",
+    "mtr-009",
+    "mtr-012",
+    "mtr-014",
+    "mtr-015",
+    "mtr-016",
+    "mtr-017",
+    "mtr-018",
+    "mtr-019",
+    "mtr-020"
+   ]
+  },
+  "lgs": { "name": "Gleichungssysteme", "aufgaben": ["mt19", "mt20"] },
+  "binom": {
+   "name": "binomische Formeln",
+   "aufgaben": ["mt14", "mt15", "mte-006", "mte-007", "mte-008", "mte-009", "mte-010", "mte-011", "mte-012", "mte-013", "mte-016"]
+  },
+  "boxplot": { "name": "Boxplot", "aufgaben": ["ms16", "mst-016"] },
+  "median": { "name": "Median", "aufgaben": ["ms04", "ms05", "ms17", "mst-002", "mst-005", "mst-008", "mst-010", "mst-013", "mst-015", "mst-021"] },
+  "mehrstufig": { "name": "mehrstufige Zufallsexperimente", "aufgaben": ["mz06", "mz07", "mz10", "mz13", "mz14", "mz15", "mz16"] },
+  "dreistufig": { "name": "Zufallsexperimente mit drei Stufen", "aufgaben": ["mbd-007", "mbd-020"] },
+  "pfadregel": {
+   "name": "Pfadregeln",
+   "aufgaben": [
+    "mz10",
+    "mz13",
+    "mbd-001",
+    "mbd-002",
+    "mbd-003",
+    "mbd-004",
+    "mbd-005",
+    "mbd-006",
+    "mbd-011",
+    "mbd-012",
+    "mbd-013",
+    "mbd-014",
+    "mbd-015",
+    "mbd-016",
+    "mbd-018",
+    "mbd-019"
+   ]
+  },
+  "parabel": {
+   "name": "quadratische Funktionen und Parabeln",
+   "aufgaben": [
+    "mq01",
+    "mq02",
+    "mq03",
+    "mq04",
+    "mq05",
+    "mq06",
+    "mq14",
+    "mq15",
+    "mq16",
+    "mq17",
+    "mq18",
+    "mq19",
+    "mq20",
+    "mqu-001",
+    "mqu-002",
+    "mqu-003",
+    "mqu-004",
+    "mqu-010",
+    "mqu-011",
+    "mqu-012",
+    "mqu-013",
+    "mqu-014",
+    "mqu-018",
+    "mqu-019",
+    "mqu-020",
+    "mkt-006",
+    "mkt-007",
+    "mkt-008",
+    "mkt-009",
+    "mkt-010"
+   ]
+  },
+  "quadratgleichung": {
+   "name": "quadratische Gleichungen",
+   "aufgaben": [
+    "mq07",
+    "mq08",
+    "mq09",
+    "mq10",
+    "mq11",
+    "mq12",
+    "mq13",
+    "mq17",
+    "mq18",
+    "mq19",
+    "mqu-005",
+    "mqu-006",
+    "mqu-007",
+    "mqu-008",
+    "mqu-009",
+    "mqu-010",
+    "mqu-011",
+    "mqu-012",
+    "mqu-015",
+    "mqu-016",
+    "mqu-017",
+    "mkt-009",
+    "mkt-010"
+   ]
+  },
+  "scheitelform": {
+   "name": "Scheitelpunktform",
+   "aufgaben": ["mq01", "mq02", "mq03", "mq04", "mq19", "mq20", "mqu-001", "mqu-002", "mqu-003", "mqu-004", "mqu-018"]
+  },
+  "wachstumskontext": { "name": "Kontextaufgaben mit exponentiellem Wachstum", "aufgaben": ["mkt-016", "mkt-017", "mkt-018", "mkt-019", "mkt-020"] },
+  "potenzgesetze": { "name": "Potenzgesetze", "aufgaben": ["mw07", "mw08", "mw15", "mw19", "mpo-015", "mpo-016"] },
+  "hochpotenz": {
+   "name": "Hochzahlen über 3, negative Hochzahlen und Zehnerpotenzen",
+   "aufgaben": [
+    "mw01",
+    "mw03",
+    "mw09",
+    "mw10",
+    "mw11",
+    "mw12",
+    "mw13",
+    "mw15",
+    "mw16",
+    "mw17",
+    "mw18",
+    "mw19",
+    "mw20",
+    "mw21",
+    "mpo-001",
+    "mpo-002",
+    "mpo-003",
+    "mpo-011",
+    "mpo-012",
+    "mpo-013",
+    "mpo-014",
+    "mpo-017",
+    "mpo-018",
+    "mpo-019",
+    "mpo-020"
+   ]
+  },
+  "pyramide": { "name": "Pyramide", "aufgaben": ["mf16", "mkp-010", "mkp-011"] },
+  "spannweite": { "name": "Spannweite", "aufgaben": ["ms06", "ms20", "mst-003", "mst-006", "mst-011", "mst-014"] },
+  "modalwert": { "name": "Modalwert", "aufgaben": ["ms07"] },
+  "massstab": { "name": "Maßstab", "aufgaben": ["mae-004", "mae-005", "mae-006", "mae-010", "mae-016", "mae-018", "mae-019"] },
+  "aehnlichkeit": {
+   "name": "Ähnlichkeit und Strahlensatz",
+   "aufgaben": [
+    "mae-001",
+    "mae-002",
+    "mae-003",
+    "mae-007",
+    "mae-008",
+    "mae-009",
+    "mae-011",
+    "mae-012",
+    "mae-013",
+    "mae-014",
+    "mae-015",
+    "mae-017",
+    "mae-020"
+   ]
+  },
+  "zweigeraden": { "name": "Schnittpunkt zweier Geraden", "aufgaben": ["ml15", "ml16", "ml17"] },
+  "geradepunkte": {
+   "name": "Gerade durch zwei Punkte",
+   "aufgaben": ["ml04", "ml05", "ml06", "mli-002", "mli-003", "mli-004", "mli-005", "mli-006", "mli-007", "mli-008"]
+  },
+  "geradengleichung": {
+   "name": "Funktionsgleichung y = mx + b",
+   "aufgaben": [
+    "ml01",
+    "ml02",
+    "ml03",
+    "ml07",
+    "ml08",
+    "ml09",
+    "ml10",
+    "ml11",
+    "ml12",
+    "ml19",
+    "ml20",
+    "mli-009",
+    "mli-010",
+    "mli-011",
+    "mli-012",
+    "mli-013",
+    "mli-014",
+    "mli-015",
+    "mli-017",
+    "mli-019"
+   ]
+  },
+  "kontextmsa": {
+   "name": "Kontextaufgaben mit Parabel, Kegel, Wachstum, Winkeln oder mehrstufigem Zufall",
+   "aufgaben": [
+    "mkt-006",
+    "mkt-007",
+    "mkt-008",
+    "mkt-009",
+    "mkt-010",
+    "mkt-013",
+    "mkt-016",
+    "mkt-017",
+    "mkt-018",
+    "mkt-019",
+    "mkt-020",
+    "mkt-023",
+    "mkt-027",
+    "mkt-028"
+   ]
+  },
+  "if3": { "name": "If-Sätze Typ III", "aufgaben": ["meif-003", "meif-008", "meif-010", "meif-013", "meif-016", "meif-020"] },
+  "if2": { "name": "If-Sätze Typ II", "aufgaben": ["meif-002", "meif-005", "meif-006", "meif-009", "meif-014", "meif-018"] },
+  "whose": {
+   "name": "Relativsätze mit whose und nicht notwendige Relativsätze",
+   "aufgaben": ["merc-003", "merc-007", "merc-008", "merc-009", "merc-012", "merc-015", "merc-017", "merc-020"]
+  },
+  "vorvergangenheit": { "name": "Past perfect und past progressive", "aufgaben": ["metn-005", "metn-006", "metn-010", "metn-020"] },
+  "pastperfect": { "name": "Past perfect und present perfect progressive", "aufgaben": ["metn-006", "metn-011", "metn-020"] },
+  "expofunktion": {
+   "name": "Exponentialfunktion als Gleichung",
+   "aufgaben": ["me14", "me15", "me16", "mex-001", "mex-002", "mex-003", "mex-004", "mex-016"]
+  },
+  "abstandgerade": { "name": "Abstand von Geraden im Raum", "aufgaben": ["agab-011", "agab-013", "agab-016"] },
+  "abstandebene": {
+   "name": "Abstand von beliebigen Ebenen",
+   "aufgaben": [
+    "agab-001",
+    "agab-002",
+    "agab-003",
+    "agab-004",
+    "agab-005",
+    "agab-010",
+    "agab-012",
+    "agab-014",
+    "agab-015",
+    "agab-016",
+    "agab-017",
+    "agab-018",
+    "agab-019",
+    "agab-020"
+   ]
+  },
+  "geradeebene": {
+   "name": "Lage von Gerade und Ebene",
+   "aufgaben": ["agla-006", "agla-007", "agla-008", "agla-009", "agla-014", "agla-015", "agla-016", "agla-017"]
+  },
+  "zweiebenen": { "name": "Lage zweier Ebenen", "aufgaben": ["agla-010", "agla-011", "agla-018", "agla-019"] },
+  "ebenenwinkel": { "name": "Winkel zwischen zwei Ebenen", "aufgaben": ["agwi-006", "agwi-007", "agwi-020"] },
+  "winkelebene": { "name": "Winkel zwischen Gerade und Ebene", "aufgaben": ["agwi-008", "agwi-009", "agwi-010", "agwi-012", "agwi-023"] },
+  "ebenenform": {
+   "name": "Ebenen in Koordinatenform",
+   "aufgaben": [
+    "ageb-001",
+    "ageb-002",
+    "ageb-003",
+    "ageb-004",
+    "ageb-005",
+    "ageb-006",
+    "ageb-007",
+    "ageb-008",
+    "ageb-009",
+    "ageb-010",
+    "ageb-011",
+    "ageb-012",
+    "ageb-013",
+    "ageb-014",
+    "ageb-016",
+    "ageb-017",
+    "ageb-018",
+    "ageb-019",
+    "ageb-020"
+   ]
+  },
+  "kettenregel": { "name": "Kettenregel", "aufgaben": ["anab-010", "anab-011", "anab-016"] },
+  "lnfunktion": { "name": "ln-Funktion ableiten und als Stammfunktion", "aufgaben": ["anab-014", "anin-012", "anin-019"] },
+  "kreuzprodukt": {
+   "name": "Kreuzprodukt",
+   "aufgaben": [
+    "agkr-001",
+    "agkr-002",
+    "agkr-003",
+    "agkr-004",
+    "agkr-005",
+    "agkr-006",
+    "agkr-007",
+    "agkr-008",
+    "agkr-014",
+    "agkr-015",
+    "agkr-016",
+    "agkr-017",
+    "agkr-018",
+    "agkr-019"
+   ]
+  },
+  "gebrochenquadrat": {
+   "name": "gebrochen-rationale Funktionen mit x²",
+   "aufgaben": ["angr-013", "angr-014", "angr-015", "angr-016", "angr-019", "angr-020"]
+  },
+  "hypothese": { "name": "Hypothesentests", "aufgaben": ["ast15", "ast16"] },
+  "hardy": { "name": "Hardy-Weinberg-Gleichgewicht", "aufgaben": ["abev-001", "abev-002", "abev-003", "abev-019"] },
+  "bio-ea": {
+   "name": "Inhalte nur auf erhöhtem Niveau (Gärung, Gentechnik, Verrechnung an Synapsen, Populationswachstum, Evolution des Menschen)",
+   "aufgaben": ["abst-009", "abst-010", "abge-021", "abne-009", "abne-010", "abne-016", "abne-018", "aboe-010", "aboe-012", "aboe-018", "abev-014"]
+  },
+  "pcr": { "name": "PCR", "aufgaben": ["abge-007", "abge-008", "abge-009", "abge-022"] },
+  "puffer": { "name": "Puffersysteme", "aufgaben": ["acsb-013"] },
+  "galvanisch": {
+   "name": "galvanische Zellen, Akkus und Korrosionsschutz",
+   "aufgaben": ["acre-008", "acre-009", "acre-010", "acre-012", "acre-013", "acre-015", "acre-016", "acre-017", "acre-018"]
+  },
+  "mwg": { "name": "Massenwirkungsgesetz mit ungleicher Teilchenzahl", "aufgaben": ["acgg-001", "acgg-002", "acgg-003", "acgg-015"] },
+  "gleichgewichtskonstante": { "name": "Gleichgewichtskonstante berechnen", "aufgaben": ["acgg-001", "acgg-002", "acgg-003"] },
+  "akku": { "name": "Akkus und Brennstoffzellen", "aufgaben": ["acre-017", "acre-018"] },
+  "uebergang": {
+   "name": "Übergangsprozesse",
+   "aufgaben": ["agma-005", "agma-006", "agma-007", "agma-008", "agma-009", "agma-010", "agma-011", "agma-012", "agma-013", "agma-018", "agma-019"]
+  },
+  "fixvektor": { "name": "stabile Verteilung (Fixvektor)", "aufgaben": ["agma-006", "agma-008", "agma-010", "agma-013"] },
+  "bewegung": {
+   "name": "gleichmäßig beschleunigte Bewegung, newtonsche Gesetze und Kreisbewegung",
+   "aufgaben": [
+    "apme-001",
+    "apme-002",
+    "apme-003",
+    "apme-004",
+    "apme-005",
+    "apme-006",
+    "apme-010",
+    "apme-011",
+    "apme-012",
+    "apme-016",
+    "apme-018",
+    "apme-019",
+    "apme-020"
+   ]
+  },
+  "gravitation": { "name": "Gravitationsfeld", "aufgaben": ["apfe-015"] },
+  "doppler": { "name": "Doppler-Effekt", "aufgaben": ["apwe-016"] },
+  "crispr": { "name": "CRISPR/Cas", "aufgaben": ["abge-021"] },
+  "kernphysik": {
+   "name": "Kernphysik",
+   "aufgaben": [
+    "apke-004",
+    "apke-005",
+    "apke-006",
+    "apke-007",
+    "apke-008",
+    "apke-009",
+    "apke-010",
+    "apke-011",
+    "apke-013",
+    "apke-014",
+    "apke-015",
+    "apke-016",
+    "apke-017",
+    "apke-018",
+    "apke-019",
+    "apke-020"
+   ]
+  },
+  "kernenergie": { "name": "Massendefekt, Kernspaltung und Kernfusion", "aufgaben": ["apke-011", "apke-013", "apke-015", "apke-016", "apke-017"] },
+  "coulomb": { "name": "Coulomb-Gesetz", "aufgaben": ["apfe-006", "apfe-007", "apfe-008"] },
+  "unbestimmtheit": { "name": "Unbestimmtheitsrelation", "aufgaben": ["apqu-011"] },
+  "resonanz": { "name": "Resonanz", "aufgaben": ["apwe-018"] }
+ },
+ "abschluss": {
+  "ESA": {
+   "ma": {
+    "ohne": [
+     "ma-trigo",
+     "ma-quadratisch",
+     "ma-exponentiell",
+     "msa-lgs",
+     "+lgs",
+     "msa-baumdiagramm",
+     "+kegelkugel",
+     "+binom",
+     "+boxplot",
+     "+mehrstufig",
+     "+potenzgesetze",
+     "+zweigeraden",
+     "+kontextmsa"
+    ],
+    "quelle": "kmk-ma"
+   },
+   "de": { "quelle": "kmk-de" },
+   "en": { "quelle": "kmk-en" }
+  },
+  "MSA": { "ma": { "quelle": "kmk-ma" }, "de": { "quelle": "kmk-de" }, "en": { "quelle": "kmk-en" } },
+  "Abitur": {
+   "ma": {
+    "gA": ["ag-abstaende", "st-normalverteilung", "st-hypothesentest", "+hypothese", "+kettenregel", "+lnfunktion", "+geradeebene", "+zweiebenen"],
+    "quelle": "kmk-abi-ma"
+   },
+   "de": { "quelle": "kmk-abi-de" },
+   "en": { "quelle": "kmk-abi-en" },
+   "bio": { "ohne": ["+hardy"], "gA": ["+bio-ea", "+pcr"], "quelle": "kmk-abi-bio" },
+   "ch": { "gA": ["+puffer"], "quelle": "kmk-abi-ch" },
+   "ph": {
+    "ohne": ["aphy-mechanik", "+kernphysik", "+gravitation", "+doppler"],
+    "gA": ["+coulomb", "+unbestimmtheit", "+resonanz"],
+    "quelle": "kmk-abi-ph"
+   }
+  }
+ }
+}

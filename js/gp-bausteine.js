@@ -328,7 +328,6 @@ function felder(a, probe, ein) {
 
 // ---------- Antworten und Lösungen als Text (nach der Prüfung) ----------
 // Einheit hinter der Zahl, außer sie ist schon mit eingetippt
-const ohneLuft = s => String(s).replace(/\s/g, '').toLowerCase();
 const mitEinheit = (f, wert = '') => (f.einheit && !/[a-zäöü%€°²³]\s*$/i.test(wert) ? (f.einheit === '°' ? '' : '\u00a0') + f.einheit : '');
 // Zeilen einer Antwort. w: Antwort oder richtige Lösung im gleichen Aufbau
 export function antwortZeilen(a, w, probe) {

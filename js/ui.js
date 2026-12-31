@@ -41,13 +41,14 @@ export function closeSheet(after) {
   if (sheetOv && sheetOv.open) sheetOv.close(after);
   else { document.getElementById('sheet-wrap').hidden = true; syncInert(); after && after(); }
 }
-export function sheetOpen() { return !!(sheetOv && sheetOv.open); }
 
 // ---------- Hinweis (blockiert keine Klicks) ----------
 export function toast(msg) {
+  let box = document.querySelector('.toasts'); // kommen mehrere kurz nacheinander, stehen sie übereinander statt aufeinander
+  if (!box) document.body.append(box = h('div', 'toasts'));
   const t = h('div', 'toast', msg);
-  document.body.append(t);
-  setTimeout(() => t.remove(), 2600);
+  box.append(t);
+  setTimeout(() => t.remove(), Math.max(2600, msg.length * 60)); // lange Sätze bleiben länger stehen
 }
 
 // ---------- Zurück-Leiste oben links ----------

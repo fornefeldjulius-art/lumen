@@ -1,7 +1,7 @@
 // Seite „Karte“: Gehirn-Karte mit Themen-Blatt.
 import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
-import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, inPlan, topicRec, kidMode } from './learn.js';
+import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, inPlan, kidMode } from './learn.js';
 import { BrainMap, mapSubjects, markIcon, LIT_AT } from './map.js';
 import { farben } from './farben.js';
 import { runSession } from './session.js';
@@ -137,8 +137,8 @@ function nodeSheet(id) {
   const note = kind === 'auto' ? autoText(t) : s.faded ? 'Verblasst gerade. Eine kurze Wiederholung bringt den Punkt zurück.' : t.special === 'riddle' ? 'Jeden Tag kommt ein neues Rätsel in der Tagesrunde.' : '';
   if (note) head.append(h('p', 'muted', note));
   const kv = h('div', 'kv');
-  kv.append(kvItem(Math.round(s.brightness * 100) + ' %', 'Stand'), kvItem(String(topicRec(id).R), 'Wert'),
-    kvItem(s.last == null ? 'noch nie' : relDay(s.last), 'zuletzt geübt'), kvItem(String(s.due), s.due === 1 ? 'Aufgabe fällig' : 'Aufgaben fällig'));
+  kv.append(kvItem(Math.round(s.brightness * 100) + ' %', 'Stand'), kvItem(s.last == null ? 'noch nie' : relDay(s.last), 'zuletzt geübt'),
+    kvItem(String(s.due), s.due === 1 ? 'Aufgabe fällig' : 'Aufgaben fällig'));
   const count = (content.taskList[id] || []).length;
   const b = h('button', 'btn primary wide', count > 1 ? `Üben · ${Math.min(5, count)} Aufgaben` : 'Üben');
   b.disabled = !count;

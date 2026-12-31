@@ -15,21 +15,22 @@ export function fresh() {
     days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js)
     round: null,   // heutige Tagesrunde
     desk: [],      // Papier-Aufgaben „Für den Schreibtisch“
-    settings: { examDate: '', name: '' },
+    settings: { examDate: '', name: '', termineAus: [] },
     writing: {},   // Schreibaufgaben: id -> { text, checks, done, updated }
     duels: {},     // Duelle: id -> { ids, a, b, role }
     profile: null, // Einrichtung: Name, Bundesland, Schulform, Klasse, Fächer, Schwierigkeiten …
     exams: [],     // Meine Prüfungen: { id, name, subject, date, topics }
+    ablage: [],    // Termine zentraler Prüfungen, die gerade nicht zum Profil passen (andere Klasse, anderes Bundesland), kommen von selbst zurück (plan.js)
     own: { subjects: [], topics: [] }, // Eigener Stoff
-    bonus: null,   // { date } freiwillige Bonusrunde
+    bonus: null,   // freiwillige Bonusrunde von heute, aufgebaut wie round
     paused: [],    // pausierte Übungen, neueste zuerst: { id, label, items, idx, day }
     reports: [],   // gemeldete Fehler in Aufgaben
     review: [],    // Themen aus früheren Klassen, die ich zum Wiederholen auf die Karte geholt habe
     flame: { best: 0, party: '', note: '' }, // Flamme: längste Serie, Tag der letzten Meilenstein-Animation, Tag des letzten Hinweises „erloschen“
     snap: null,    // Album-Stand zu Wochenbeginn (Wochenrückblick)
     why: [],       // „Woran lag’s?“ nach falschen Antworten: { id, t: Aufgabe, d: Tag, w: 1 nicht gewusst, 2 verrechnet, 3 falsch gelesen }
-    probe: null,   // laufende Übungsprobe aus v25 (probe.js), neue Proben liegen in eigenen Datensätzen (gp-versuch.js)
-    probes: [],    // frühere Übungsproben (bis v25), neueste zuerst
+    probe: null,   // laufende Übungsprobe (probe.js). Echte Generalproben liegen in eigenen Datensätzen (gp-versuch.js)
+    probes: [],    // fertige Übungsproben, neueste zuerst
     nach: [],      // Themen nach einer Generalprobe: { v: Versuch, topics, bis: Tag }, eine Woche lang etwa 30 % der Tagesrunde
     plan: null,    // Fahrplan bis zur ZP10: { modul, jahr, since, start, items: [{ w: Montag, f: Fach, t: Thema oder Schreibaufgabe }], log } (fahrplan.js)
   };
@@ -417,16 +418,15 @@ export function sanitizeState(st, strict = false) {
     out.days[k] = { done: !!d.done, total: num(d.total, 0, 500), correct: num(d.correct, 0, 500), secs: num(d.secs, 0, 180), span: num(d.span, 0, 30), minutes: fixMinutes(d), riddle: d.riddle == null ? null : !!d.riddle, kind: str(d.kind, 10), before: pct(d.before), after: pct(d.after), bonus: !!d.bonus };
     if (isObj(d.extra)) { const x = Object.entries(d.extra).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, 0, 200)]); if (x.length) out.days[k].extra = Object.fromEntries(x); }
   }
-  if (isObj(st.round) && dateOk(st.round.date) && Array.isArray(st.round.items)) {
-    const r = st.round;
-    out.round = {
-      date: r.date, kind: str(r.kind, 10) || 'day', idx: num(r.idx, 0, 500), started: stamp(r.started), minutes: num(r.minutes, 0, 120),
-      items: r.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
-      results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
-      riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok } : null,
-      before: isObj(r.before) ? Object.fromEntries(Object.entries(r.before).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {},
-    };
-  }
+  const runde = r => (isObj(r) && dateOk(r.date) && Array.isArray(r.items) ? {
+    date: r.date, kind: str(r.kind, 10) || 'day', idx: num(r.idx, 0, 500), started: stamp(r.started), minutes: num(r.minutes, 0, 120),
+    items: r.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
+    results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
+    riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok } : null,
+    before: isObj(r.before) ? Object.fromEntries(Object.entries(r.before).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {},
+  } : null);
+  out.round = runde(st.round);
+  out.bonus = runde(st.bonus);
   const s = isObj(st.settings) ? st.settings : {};
   out.desk = Array.isArray(st.desk) ? [...new Set(st.desk.filter(idOk))].slice(0, 300) : [];
   out.settings = { examDate: dateOk(s.examDate) ? s.examDate : '', name: str(s.name, 20), place: s.place === 'unterwegs' ? 'unterwegs' : 'schreibtisch' };
@@ -435,7 +435,8 @@ export function sanitizeState(st, strict = false) {
   out.settings.theme = ['auto', 'light', 'dark'].includes(s.theme) ? s.theme : 'auto';
   out.settings.design = ['leopink', 'pink', 'leo', 'blau'].includes(s.design) ? s.design : ''; // leer: noch nicht gewählt
   out.settings.help = Array.isArray(s.help) ? s.help.filter(idOk).slice(0, 30) : [];
-  out.settings.zpOff = num(s.zpOff, 0, 2100); // Jahr, für das der ZP10-Vorschlag ausgeblendet ist
+  // „Nicht mehr zeigen“ bei den amtlichen Terminen: Prüfung und Jahr, z. B. „bw-rsa:2027“. Bis v31 stand unter zpOff nur das Jahr der ZP10.
+  out.settings.termineAus = (Array.isArray(s.termineAus) ? s.termineAus : num(s.zpOff, 0, 2100) ? ['zp10-nrw:' + num(s.zpOff, 0, 2100)] : []).filter(x => typeof x === 'string' && /^[\w-]{1,40}:\d{4}$/.test(x)).slice(-20);
   out.settings.lastBackup = dateOk(s.lastBackup) ? s.lastBackup : '';
   out.settings.backupSnooze = dateOk(s.backupSnooze) ? s.backupSnooze : '';
   out.settings.calTime = typeof s.calTime === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(s.calTime) ? s.calTime : '17:00';
@@ -460,9 +461,11 @@ export function sanitizeState(st, strict = false) {
     out.duels[k] = { id: k, ids: d.ids.filter(idOk).slice(0, 12), a: pl(d.a), b: pl(d.b), role: ['a', 'b', 'x'].includes(d.role) ? d.role : 'x', created: stamp(d.created) };
   }
   out.profile = sanitizeProfile(st.profile);
-  out.exams = (Array.isArray(st.exams) ? st.exams : []).filter(isObj).slice(0, 100).map(e => ({
+  const pruefungen = list => (Array.isArray(list) ? list : []).filter(isObj).slice(0, 100).map(e => ({
     id: idOk(e.id) ? e.id : 'p' + Math.random().toString(36).slice(2, 9), name: str(e.name, 80) || 'Prüfung', subject: str(e.subject, 40),
     date: dateOk(e.date) ? e.date : '', topics: Array.isArray(e.topics) ? e.topics.filter(idOk).slice(0, 100) : [],
+    // Amtlicher Termin, den Lumen eingetragen hat: Prüfung/Fach, z. B. „nw-abitur/gesch@eA“ (plan.js). Selbst eingetragene haben keinen.
+    ...(typeof e.amt === 'string' && /^[\w-]{1,40}\/[\w-]{1,12}(@\w{1,4})?$/.test(e.amt) ? { amt: e.amt } : {}),
     // Arbeits-Modus: Art, Sprints pro Tag (0 = aus), erledigte Sprints je Tag, Abschluss-Test erledigt am
     kind: ['pruefung', 'klassenarbeit', 'test'].includes(e.kind) ? e.kind : 'pruefung', sprints: num(e.sprints, 0, 5),
     lead: Math.round(num(e.lead, 0, 365)), // Sprints beginnen erst so viele Tage vorher (0 = sofort)
@@ -471,23 +474,24 @@ export function sanitizeState(st, strict = false) {
     // „Was kam dran?“ nach der Prüfung: Tag der Antwort, Note (0 = keine Angabe), schwierige Themen
     rev: isObj(e.rev) ? { day: num(e.rev.day), note: Math.round(num(e.rev.note, 0, 6)), hard: Array.isArray(e.rev.hard) ? e.rev.hard.filter(idOk).slice(0, 60) : [] } : null,
   }));
+  out.exams = pruefungen(st.exams);
+  out.ablage = pruefungen(st.ablage);
   out.why = (Array.isArray(st.why) ? st.why : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.t) && [1, 2, 3].includes(x.w)).slice(-400).map(x => ({ id: x.id, t: x.t, d: num(x.d), w: x.w }));
-  // Generalprobe: laufende (höchstens eine) und fertige
+  // Übungsprobe: laufende (höchstens eine) und fertige. Je Prüfungsteil: Aufgaben (q1 …), Antworten (log1 …) und gebrauchte Zeit (used1 …)
   const plog = l => (Array.isArray(l) ? l : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 80).map(x => ({ id: x.id, ok: !!x.ok, solution: str(x.solution, 600) }));
   const pids = l => (Array.isArray(l) ? l : []).filter(idOk).slice(0, 80);
   const pw = w => (isObj(w) && idOk(w.id) && idOk(w.draft) ? { id: w.id, draft: w.draft, ok: num(w.ok, 0, 40), n: num(w.n, 0, 40), words: num(w.words, 0, 1e5) } : null);
+  const teile = x => Object.assign({}, ...[1, 2, 3, 4, 5, 6].filter(n => n < 3 || Array.isArray(x['q' + n])).map(n => ({ ['q' + n]: pids(x['q' + n]), ['log' + n]: plog(x['log' + n]), ['used' + n]: num(x['used' + n], 0, 36000) })));
+  // Bis v31 gab es sie nur für die ZP10, ohne Angabe von Modul (fertige) und Teil (laufende)
+  const kopf = x => ({ id: x.id, modul: idOk(x.modul) ? x.modul : 'zp10-nrw', fach: x.fach, niveau: str(x.niveau, 4), jahr: num(x.jahr, 0, 2100), day: num(x.day) });
   const pb = isObj(st.probe) && idOk(st.probe.id) && idOk(st.probe.modul) && idOk(st.probe.fach) ? st.probe : null;
-  out.probe = pb ? {
-    id: pb.id, modul: pb.modul, fach: pb.fach, day: num(pb.day), stage: ['q1', 'pause', 'q2', 'wahl', 'text'].includes(pb.stage) ? pb.stage : 'q1',
-    q1: pids(pb.q1), q2: pids(pb.q2), idx: num(pb.idx, 0, 80), left: num(pb.left, 0, 36000), total: num(pb.total, 0, 36000), used1: num(pb.used1, 0, 36000), log1: plog(pb.log1), log2: plog(pb.log2),
-    wahl: pids(pb.wahl), w: pw(pb.w),
-  } : null;
-  out.probes = (Array.isArray(st.probes) ? st.probes : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.fach)).slice(0, 12).map(x => ({
-    id: x.id, fach: x.fach, day: num(x.day), used1: num(x.used1, 0, 36000), used2: num(x.used2, 0, 36000), q1: pids(x.q1), q2: pids(x.q2), log1: plog(x.log1), log2: plog(x.log2), w: pw(x.w),
-  }));
+  if (pb) {
+    const stage = /^(q[1-6]|pause|wahl|text)$/.test(pb.stage) ? pb.stage : 'q1', teil = num(pb.teil, 0, 6);
+    out.probe = { ...kopf(pb), stage, teil: teil || (stage === 'q1' ? 1 : 2), ...teile(pb), idx: num(pb.idx, 0, 80), left: num(pb.left, 0, 36000), total: teil || stage !== 'q1' ? num(pb.total, 0, 36000) : 0, wahl: pids(pb.wahl), w: pw(pb.w) };
+  } else out.probe = null;
+  out.probes = (Array.isArray(st.probes) ? st.probes : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.fach)).slice(0, 12).map(x => ({ ...kopf(x), ...teile(x), w: pw(x.w) }));
   out.nach = (Array.isArray(st.nach) ? st.nach : []).filter(x => isObj(x) && idOk(x.v) && Array.isArray(x.topics)).slice(0, 6).map(x => ({ v: x.v, topics: x.topics.filter(idOk).slice(0, 12), bis: num(x.bis) }));
   out.own = sanitizeOwn(st.own);
-  out.bonus = isObj(st.bonus) && dateOk(st.bonus.date) ? { date: st.bonus.date } : null;
   // bis Update 3 gab es nur eine pausierte Übung (Objekt statt Liste, ohne id)
   out.paused = (Array.isArray(st.paused) ? st.paused : [st.paused]).filter(pz => isObj(pz) && Array.isArray(pz.items)).slice(0, 8).map((pz, i) => ({
     id: idOk(pz.id) ? pz.id : 'z' + num(pz.day) + i,
@@ -518,12 +522,16 @@ export function sanitizeProfile(p) {
   return {
     name: str(p.name, 30), land: str(p.land, 40), school: str(p.school, 30), grade: num(p.grade, 1, 13) || 9,
     subjects: p.v >= 2 || !p.onboarded ? list(p.subjects) : [...new Set([...list(p.subjects), 'lo', 'ge', 'aw'])], custom: list(p.custom, 20), examTypes: list(p.examTypes, 10), difficulties: diff,
-    minutes: [5, 10, 20, 30].includes(p.minutes) ? p.minutes : 20, modules: list(p.modules, 20), focus: list(p.focus, 20, 80), kidMode: p.kidMode !== false, readAloud: !!p.readAloud,
+    minutes: [5, 10, 20, 30].includes(p.minutes) ? p.minutes : 20, modules: list(p.modules, 40), focus: list(p.focus, 20, 80), kidMode: p.kidMode !== false, readAloud: !!p.readAloud,
     stage: ['grundschule', 'sek1', 'oberstufe', 'studium', 'beruf'].includes(p.stage) ? p.stage : (num(p.grade, 1, 13) <= 4 ? 'grundschule' : num(p.grade, 1, 13) >= 11 ? 'oberstufe' : 'sek1'),
     studyField: str(p.studyField, 60), semester: num(p.semester, 1, 20) || 1,
     // Version 2: Logik, Gedächtnis, Allgemeinwissen sind wählbar. Wer schon eingerichtet war, behält sie.
-    v: 2, g8: !!p.g8, track: ['berufsschule', 'berufsfachschule', 'hhs', 'fos', 'bg', 'sonstiger'].includes(p.track) ? p.track : '',
+    // Version 3: Das Bundesland ist wirklich gewählt oder leer, Ziele und Module richten sich danach (migrateProfile in profile.js).
+    v: p.v >= 3 ? 3 : 2, g8: !!p.g8, track: ['berufsschule', 'berufsfachschule', 'hhs', 'fos', 'bg', 'sonstiger'].includes(p.track) ? p.track : '',
     onboarded: !!p.onboarded, placed: !!p.placed,
+    // Niveau je Fach (eA: Leistungskurs oder erweitert, gA: Grundkurs oder grundlegend, siehe niveauKey) und Module, die Lumen schon einmal vorgeschlagen hat (null: noch nie gemerkt)
+    niveau: Object.fromEntries(Object.entries(isObj(p.niveau) ? p.niveau : {}).filter(([k, v]) => idOk(k) && ['eA', 'gA'].includes(v)).slice(0, 24)),
+    gesehen: Array.isArray(p.gesehen) ? list(p.gesehen, 80) : null,
     // Fragen, die nach dem schnellen Start später einzeln kommen
     later: list(p.later, 10, 20).filter(k => ['minutes', 'exams', 'difficulties', 'name', 'land'].includes(k)), laterDay: num(p.laterDay),
   };

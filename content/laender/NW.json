@@ -1,7 +1,642 @@
 {
  "land": "NW",
  "name": "Nordrhein-Westfalen",
+ "quellen": {
+  "zp10-27": {
+   "titel": "Schulministerium NRW, Zentrale Prüfungen am Ende der Klasse 10, Prüfungstermine (BASS 12-65 Nr. 8)",
+   "url": "https://bass.schule.nrw/6658.htm",
+   "stand": "Erlass vom 04.05.2025",
+   "geprueft": "2026-12-30"
+  },
+  "zp10-28": {
+   "titel": "Schulministerium NRW, Prüfungstermine 2028 für die Zentralen Prüfungen 10",
+   "url": "https://bass.schule.nrw/20287.htm",
+   "stand": "Erlass vom 08.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "zp10-vfg": {
+   "titel": "QUA-LiS NRW, Zentrale Prüfungen 10, Verfügung für das Schuljahr 2026/2027, S. 10 bis 13",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/zp10-verfuegung_2026_as.pdf",
+   "stand": "30.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "zp10-ma": {
+   "titel": "Kernlehrplan Mathematik für die Hauptschule in NRW (gilt nach den Vorgaben für 2027)",
+   "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/mathe_hs_klp_0.pdf",
+   "stand": "2011",
+   "geprueft": "2026-12-30"
+  },
+  "zp10-de": {
+   "titel": "QUA-LiS NRW, Vorgaben Deutsch für die ZP10 2027, Erweiterter Erster Schulabschluss",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/vorgaben_d27_eesa.pdf",
+   "stand": "19.05.2025",
+   "geprueft": "2026-12-30"
+  },
+  "zp10-en": {
+   "titel": "QUA-LiS NRW, Vorgaben Englisch für die ZP10 2027, Erweiterter Erster Schulabschluss",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/vorgaben_e27_eesa.pdf",
+   "stand": "12.06.2025",
+   "geprueft": "2026-12-30"
+  },
+  "g8": {
+   "titel": "Schulministerium NRW, Häufig gestellte Fragen zur gymnasialen Oberstufe",
+   "url": "https://www.schulministerium.nrw/haeufig-gestellte-fragen-zur-gymnasialen-oberstufe",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Schulministerium NRW, Termine der zentralen Abiturprüfungen 2027 (BASS 12-65 Nr. 2)",
+   "url": "https://bass.schule.nrw/20189.htm",
+   "stand": "Erlass vom 30.05.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Schulministerium NRW, Termine der zentralen Abiturprüfungen 2028",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/zentralabitur-gost/termine/2028",
+   "stand": "Erlass vom 16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abi-de": {
+   "titel": "QUA-LiS NRW, Vorgaben für die Abiturprüfung 2028 in Deutsch, in diesen Punkten gleich wie 2027",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/deutsch_2028_gg.pdf",
+   "stand": "15.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-ma": {
+   "titel": "QUA-LiS NRW, Vorgaben für die Abiturprüfung 2028 in Mathematik, in diesen Punkten gleich wie 2027",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/mathematik_2028_gg.pdf",
+   "stand": "15.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-en": {
+   "titel": "QUA-LiS NRW, Vorgaben für die Abiturprüfung 2028 in Englisch, in diesen Punkten gleich wie 2027",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/englisch_2028_gg.pdf",
+   "stand": "15.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-bio": {
+   "titel": "QUA-LiS NRW, Vorgaben für die Abiturprüfung 2028 in Biologie, in diesen Punkten gleich wie 2027",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/biologie_2028_gg.pdf",
+   "stand": "15.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-ch": {
+   "titel": "QUA-LiS NRW, Vorgaben für die Abiturprüfung 2028 in Chemie, in diesen Punkten gleich wie 2027",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/chemie_2028_gg.pdf",
+   "stand": "15.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-ph": {
+   "titel": "QUA-LiS NRW, Vorgaben für die Abiturprüfung 2028 in Physik, in diesen Punkten gleich wie 2027",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/physik_2028_gg.pdf",
+   "stand": "15.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "klp-ma": {
+   "titel": "Kernlehrplan Mathematik für die Sekundarstufe II in NRW, Gymnasium und Gesamtschule",
+   "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/gost_klp_m_2023_06_07.pdf",
+   "stand": "08.06.2023",
+   "geprueft": "2026-12-30"
+  },
+  "bg-27": {
+   "titel": "Schulministerium NRW, Termine der zentralen Abiturprüfungen 2027 im Beruflichen Gymnasium",
+   "url": "https://bass.schule.nrw/20147.htm",
+   "stand": "Erlass vom 23.03.2025",
+   "geprueft": "2026-12-30"
+  },
+  "bg-28": {
+   "titel": "Standardsicherung NRW, Termine zum Zentralabitur am Beruflichen Gymnasium 2028",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/zentralabitur-berufliches-gymnasium/termine/termine-zum-zentralabitur-am-beruflichen-gymnasium-2028",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "bg-vfg": {
+   "titel": "QUA-LiS NRW, Verfügung zur Abiturprüfung 2027 am Beruflichen Gymnasium (Teil A)",
+   "url": "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/abiturrahmenvorgaben_2027_bk_a.pdf",
+   "stand": "10.09.2026",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
+  {
+   "id": "zp10-nrw",
+   "ziel": "ZP10",
+   "name": "ZP10",
+   "lang": "ZP10, Mittlerer Schulabschluss",
+   "amtlich": "Zentrale Prüfungen 10, Mittlerer Schulabschluss",
+   "kurz": "ZP10",
+   "bis": "zur ZP10",
+   "abschluss": "MSA",
+   "alteNamen": ["\\bZP\\s?10\\b", "\\bZAP\\b", "zentrale pr"],
+   "modul": "zp10-nrw",
+   "generalprobe": true,
+   "zusatz": ["msa-mathe", "msa-deutsch", "msa-englisch"],
+   "fuer": [
+    { "schulen": ["Hauptschule", "Realschule", "Sekundarschule", "Gesamtschule", "Sonstige"], "klassen": [10], "ueblich": true },
+    { "schulen": ["Gymnasium"], "g8": false, "klassen": [10], "ueblich": true }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "zp10-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-11", "nach": "2027-05-25" },
+      { "fach": "en", "datum": "2027-05-13", "nach": "2027-06-01" },
+      { "fach": "ma", "datum": "2027-05-20", "nach": "2027-06-03" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "zp10-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-17", "nach": "2028-05-30" },
+      { "fach": "en", "datum": "2028-05-19", "nach": "2028-06-02" },
+      { "fach": "ma", "datum": "2028-05-24", "nach": "2028-06-08" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "zp10-vfg",
+     "hinweis": "Teil 1: Leseverstehen. Teil 2: Du wählst eine von zwei Schreibaufgaben. Dazu kommen 10 Minuten Bonuszeit und 10 Minuten zum Auswählen.",
+     "restzeit": true,
+     "teile": [
+      { "name": "Erster Prüfungsteil", "min": 30, "hilfen": "Rechtschreibwörterbuch", "art": ["lesen"] },
+      { "name": "Zweiter Prüfungsteil", "min": 120, "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"], "dazu": 20 }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "zp10-vfg",
+     "hinweis": "Teil 1: kurze Basisaufgaben. Teil 2: längere Aufgaben mit einem Thema. Dazu kommen 10 Minuten Bonuszeit.",
+     "restzeit": true,
+     "teile": [
+      { "name": "Erster Prüfungsteil", "min": 30, "ohne": true, "hilfen": "nur Zirkel und Geodreieck", "art": ["ohne"] },
+      { "name": "Zweiter Prüfungsteil", "min": 90, "hilfen": "Taschenrechner, Formelsammlung, Zirkel und Geodreieck", "art": ["mit"], "dazu": 10 }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "zp10-vfg",
+     "hinweis": "Teil 1: Hörverstehen. Teil 2: Leseverstehen, Wortschatz und Schreiben. Dazu kommen 10 Minuten Bonuszeit und 10 Minuten zum Auswählen.",
+     "zweimal": true,
+     "teile": [
+      { "name": "Erster Prüfungsteil", "min": 20, "ca": true, "hilfen": "keine Wörterbücher", "art": ["hoeren"] },
+      { "name": "Zweiter Prüfungsteil", "min": 100, "hilfen": "keine Wörterbücher", "art": ["lesen", "wortschatz", "schreiben"], "dazu": 20 }
+     ]
+    }
+   },
+   "stoff": {}
+  },
+  {
+   "id": "zp10-eesa-nrw",
+   "name": "ZP10, Erweiterter Erster Schulabschluss",
+   "amtlich": "Zentrale Prüfungen 10, Erweiterter Erster Schulabschluss",
+   "kurz": "ZP10",
+   "bis": "zur ZP10",
+   "abschluss": "ESA",
+   "fuer": [{ "schulen": ["Hauptschule", "Sekundarschule", "Gesamtschule", "Sonstige"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "zp10-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-11", "nach": "2027-05-25" },
+      { "fach": "en", "datum": "2027-05-13", "nach": "2027-06-01" },
+      { "fach": "ma", "datum": "2027-05-20", "nach": "2027-06-03" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "zp10-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-17", "nach": "2028-05-30" },
+      { "fach": "en", "datum": "2028-05-19", "nach": "2028-06-02" },
+      { "fach": "ma", "datum": "2028-05-24", "nach": "2028-06-08" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "zp10-vfg",
+     "hinweis": "Teil 1: Leseverstehen. Teil 2: Du wählst eine von zwei Schreibaufgaben. Dazu kommen 10 Minuten Bonuszeit und 10 Minuten zum Auswählen.",
+     "restzeit": true,
+     "teile": [
+      { "name": "Erster Prüfungsteil", "min": 30, "hilfen": "Rechtschreibwörterbuch", "art": ["lesen"] },
+      { "name": "Zweiter Prüfungsteil", "min": 95, "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"], "dazu": 20 }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "zp10-vfg",
+     "hinweis": "Teil 1: kurze Basisaufgaben. Teil 2: längere Aufgaben mit einem Thema. Dazu kommen 10 Minuten Bonuszeit.",
+     "restzeit": true,
+     "teile": [
+      { "name": "Erster Prüfungsteil", "min": 30, "ohne": true, "hilfen": "nur Zirkel und Geodreieck", "art": ["ohne"] },
+      { "name": "Zweiter Prüfungsteil", "min": 60, "hilfen": "Taschenrechner, Formelsammlung, Zirkel und Geodreieck", "art": ["mit"], "dazu": 10 }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "zp10-vfg",
+     "hinweis": "Teil 1: Hörverstehen. Teil 2: Leseverstehen, Wortschatz und Schreiben. Dazu kommen 10 Minuten Bonuszeit.",
+     "zweimal": true,
+     "teile": [
+      { "name": "Erster Prüfungsteil", "min": 20, "ca": true, "hilfen": "keine Wörterbücher", "art": ["hoeren"] },
+      { "name": "Zweiter Prüfungsteil", "min": 70, "hilfen": "keine Wörterbücher", "art": ["lesen", "wortschatz", "schreiben"], "dazu": 10 }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "dazu": ["+kegelkugel"], "ohne": ["msa-aehnlichkeit"], "quelle": "zp10-ma" },
+    "de": { "schreiben": ["informieren"], "quelle": "zp10-de" },
+    "en": { "ohne": ["me-mediation"], "schreiben": ["email", "article"], "quelle": "zp10-en" }
+   }
+  },
+  {
+   "id": "nw-abitur",
+   "ziel": "Abitur",
+   "name": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "fuer": [{ "schulen": ["Gymnasium", "Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "quelle": "g8",
+   "hinweis": "Schriftlich schreibst du beide Leistungskurse und dein drittes Abiturfach.",
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "eA", "datum": "2027-04-13", "nach": "2027-05-12" },
+      { "fach": "erd", "niveau": "eA", "datum": "2027-04-13", "nach": "2027-05-12" },
+      { "fach": "pol", "name": "Sozialwissenschaften", "niveau": "eA", "datum": "2027-04-13", "nach": "2027-05-12" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-11" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-19", "nach": "2027-05-13" },
+      { "fach": "erd", "niveau": "gA", "datum": "2027-04-19", "nach": "2027-05-13" },
+      { "fach": "pol", "name": "Sozialwissenschaften", "niveau": "gA", "datum": "2027-04-19", "nach": "2027-05-13" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-11" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-11" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-19" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-20" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-24" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-16" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-18" },
+      { "fach": "gesch", "niveau": "eA", "datum": "2028-05-02", "nach": "2028-05-19" },
+      { "fach": "erd", "niveau": "eA", "datum": "2028-05-02", "nach": "2028-05-19" },
+      { "fach": "pol", "name": "Sozialwissenschaften", "niveau": "eA", "datum": "2028-05-02", "nach": "2028-05-19" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-05-22" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-05-24" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-05-24" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-05-24" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2028-05-12", "nach": "2028-05-29" },
+      { "fach": "erd", "niveau": "gA", "datum": "2028-05-12", "nach": "2028-05-29" },
+      { "fach": "pol", "name": "Sozialwissenschaften", "niveau": "gA", "datum": "2028-05-12", "nach": "2028-05-29" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-de",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, unkommentierte Ausgaben der Lektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, unkommentierte Ausgaben der Lektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-ma",
+     "hinweis": "Teil 1: Pflichtaufgaben und zwei von sechs Wahlaufgaben. Teil 2: je eine Aufgabe aus Analysis, Vektorieller Geometrie und Stochastik. Wie lange Teil 1 höchstens dauern darf, steht nicht in den Vorgaben.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Erster Prüfungsteil", "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Zweiter Prüfungsteil",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Erster Prüfungsteil", "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Zweiter Prüfungsteil",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-en",
+     "hinweis": "Jeden Hörtext hörst du zweimal. Die Sprachmittlung dauert höchstens 60 Minuten.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        {
+         "name": "Sprachmittlung und Schreiben mit Leseverstehen",
+         "min": 285,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        {
+         "name": "Sprachmittlung und Schreiben mit Leseverstehen",
+         "min": 255,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-bio",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Bei Aufgaben mit Experiment gibt es mehr Zeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-ch",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Bei Aufgaben mit Experiment gibt es mehr Zeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-ph",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Bei Aufgaben mit Experiment gibt es mehr Zeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["st-hypothesentest", "+hypothese", "ag-matrizen", "+kreuzprodukt", "an-gebrochen-rational"],
+     "gewichte": { "anteile": { "Analysis": 3, "Stochastik": 2, "Analytische Geometrie und Lineare Algebra": 2 }, "quelle": "abi-ma" },
+     "gA": {
+      "dazu": ["+geradeebene"],
+      "ohne": ["st-normalverteilung", "ag-abstaende"],
+      "gewichte": { "anteile": { "Analysis": 1, "Stochastik": 1, "Analytische Geometrie und Lineare Algebra": 1 }, "quelle": "abi-ma" }
+     },
+     "quelle": ["abi-ma", "klp-ma"]
+    },
+    "ph": { "dazu": ["+kernphysik"], "quelle": "abi-ph" }
+   }
+  },
+  {
+   "id": "nw-abitur-bg",
+   "ziel": "Abitur",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "quelle": "bg-27",
+   "hinweis": "Der Tag hängt nicht vom Fach ab, sondern davon, ob es dein erster oder zweiter Leistungskurs oder dein drittes Prüfungsfach ist.",
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "bg-27",
+     "termine": [
+      { "fach": "profil", "name": "Profil bildender Leistungskurs", "datum": "2027-04-13", "nach": "2027-05-20" },
+      { "fach": "en", "name": "Leistungskurs Englisch", "niveau": "eA", "datum": "2027-04-16", "nach": "2027-05-25" },
+      { "fach": "lk", "name": "Weiterer Leistungskurs", "datum": "2027-04-20", "nach": "2027-06-01" },
+      { "fach": "gk", "name": "Drittes Prüfungsfach (Grundkurs)", "datum": "2027-04-27", "nach": "2027-06-04" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "bg-28",
+     "termine": [
+      { "fach": "profil", "name": "Profil bildender Leistungskurs", "datum": "2028-04-27", "nach": "2028-06-02" },
+      { "fach": "en", "name": "Leistungskurs Englisch", "niveau": "eA", "datum": "2028-05-04", "nach": "2028-06-08" },
+      { "fach": "lk", "name": "Weiterer Leistungskurs", "datum": "2028-05-11", "nach": "2028-06-13" },
+      { "fach": "gk", "name": "Drittes Prüfungsfach (Grundkurs)", "datum": "2028-05-17", "nach": "2028-06-20" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "bg-vfg",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        { "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, unkommentierte Textausgabe", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Eine von vier Aufgaben", "min": 255, "hilfen": "Rechtschreibwörterbuch, unkommentierte Textausgabe", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "bg-vfg",
+     "hinweis": "Teil A: Pflichtaufgaben und zwei von vier Wahlaufgaben. Wer Teil A abgibt, bekommt die Hilfsmittel für Teil B.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Aufgabenteil A", "ohne": true, "hilfen": "keine", "art": ["ohne"] },
+        { "name": "Aufgabenteil B", "hilfen": "die Mathe-Software (MMS) aus dem Unterricht", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Aufgabenteil A", "ohne": true, "hilfen": "keine", "art": ["ohne"] },
+        { "name": "Aufgabenteil B", "hilfen": "die Mathe-Software (MMS) aus dem Unterricht", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "bg-vfg",
+     "hinweis": "Teil A: Hörverstehen (30 Minuten) und Sprachmittlung (60 Minuten). Teil B: eine von zwei Schreibaufgaben mit Leseverstehen.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        { "name": "Prüfungsteil A", "min": 90, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren", "sprachmittlung"] },
+        { "name": "Prüfungsteil B", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Prüfungsteil A", "min": 90, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren", "sprachmittlung"] },
+        { "name": "Prüfungsteil B", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": "bg-vfg",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [{ "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "stehen in den Vorgaben zu deinem Bildungsgang", "art": ["mit"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "stehen in den Vorgaben zu deinem Bildungsgang", "art": ["mit"] }]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": "bg-vfg",
+     "hinweis": "Zentral geprüft wird Chemie nur als weiterer Leistungskurs. Du bearbeitest drei von vier Aufgaben.",
+     "gesamt": 300,
+     "teile": [{ "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "stehen in den Vorgaben zu deinem Bildungsgang", "art": ["mit"] }]
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": "bg-vfg",
+     "hinweis": "Zentral geprüft wird Physik nur als weiterer Leistungskurs. Du bearbeitest drei von vier Aufgaben.",
+     "gesamt": 300,
+     "teile": [{ "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "stehen in den Vorgaben zu deinem Bildungsgang", "art": ["mit"] }]
+    }
+   },
+   "stoff": {}
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "g8": true,
+   "klassen": [9, 10],
+   "satz": "Mit G8 schreibst du in Klasse 10 keine ZP10. Den Mittleren Schulabschluss bekommst du am Ende der Einführungsphase, also nach Klasse 10.",
+   "quelle": "g8"
+  }
+ ],
+ "generalprobe": [
   {
    "id": "zp10-msa-deutsch",
    "name": "ZP10 Deutsch · Mittlerer Schulabschluss",
@@ -9,27 +644,11 @@
    "fach": "deutsch",
    "jahr": 2026,
    "teile": [
-    {
-     "name": "Erster Prüfungsteil",
-     "minuten": 30,
-     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
-     "formate": []
-    },
-    {
-     "name": "Zweiter Prüfungsteil",
-     "minuten": 120,
-     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
-     "formate": []
-    }
+    { "name": "Erster Prüfungsteil", "minuten": 30, "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung", "formate": [] },
+    { "name": "Zweiter Prüfungsteil", "minuten": 120, "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung", "formate": [] }
    ],
-   "bonuszeit": {
-    "minuten": 10,
-    "teil": "erster oder zweiter Teil, auch aufgeteilt"
-   },
-   "auswahlzeit": {
-    "minuten": 10,
-    "teil": "zweiter Teil"
-   },
+   "bonuszeit": { "minuten": 10, "teil": "erster oder zweiter Teil, auch aufgeteilt" },
+   "auswahlzeit": { "minuten": 10, "teil": "zweiter Teil" },
    "hinweis": "Der zweite Teil kommt erst nach Abgabe des ersten. Wer den ersten früher abgibt, hat mehr Zeit für den zweiten.",
    "verifiziert": true,
    "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11",
@@ -38,64 +657,18 @@
     "beginn": "09:00",
     "termin": "2027-05-11",
     "nachtermin": "2027-05-25",
-    "minuten": {
-     "teil1": 30,
-     "teil2": 120,
-     "auswahl": 10,
-     "bonus": 10
-    },
+    "minuten": { "teil1": 30, "teil2": 120, "auswahl": 10, "bonus": 10 },
     "teil1Ende": "frist",
-    "fristen": {
-     "teil1AbgabeNachStart": 40,
-     "endeNachStart": 170
-    },
-    "nurTeil": {
-     "teil1": 30,
-     "teil2": 130,
-     "teil2EineWahl": 120
-    },
-    "hilfsmittel": {
-     "teil1": [
-      "Rechtschreibwörterbuch"
-     ],
-     "teil2": [
-      "Rechtschreibwörterbuch"
-     ]
-    },
-    "punkte": {
-     "leseverstehen": 15,
-     "inhalt": 42,
-     "darstellung": 18,
-     "gesamt": 75
-    },
+    "fristen": { "teil1AbgabeNachStart": 40, "endeNachStart": 170 },
+    "nurTeil": { "teil1": 30, "teil2": 130, "teil2EineWahl": 120 },
+    "hilfsmittel": { "teil1": ["Rechtschreibwörterbuch"], "teil2": ["Rechtschreibwörterbuch"] },
+    "punkte": { "leseverstehen": 15, "inhalt": 42, "darstellung": 18, "gesamt": 75 },
     "bereiche": [
-     {
-      "id": "leseverstehen",
-      "titel": "Leseverstehen",
-      "teil": 1,
-      "punkte": 15
-     },
-     {
-      "id": "inhalt",
-      "titel": "Schreiben: Inhalt",
-      "teil": 2,
-      "punkte": 42
-     },
-     {
-      "id": "darstellung",
-      "titel": "Schreiben: Darstellung",
-      "teil": 2,
-      "punkte": 18
-     }
+     { "id": "leseverstehen", "titel": "Leseverstehen", "teil": 1, "punkte": 15 },
+     { "id": "inhalt", "titel": "Schreiben: Inhalt", "teil": 2, "punkte": 42 },
+     { "id": "darstellung", "titel": "Schreiben: Darstellung", "teil": 2, "punkte": 18 }
     ],
-    "notenAb": {
-     "1": 65,
-     "2": 55,
-     "3": 44,
-     "4": 34,
-     "5": 14,
-     "6": 0
-    },
+    "notenAb": { "1": 65, "2": 55, "3": 44, "4": 34, "5": 14, "6": 0 },
     "hinweisNoten": "Punkte und Noten nach früheren Prüfungen",
     "status": {
      "termine": "amtlich 2027",
@@ -113,24 +686,10 @@
    "fach": "mathe",
    "jahr": 2026,
    "teile": [
-    {
-     "name": "Erster Prüfungsteil",
-     "minuten": 30,
-     "hilfsmittel": "nur Zirkel und Geodreieck",
-     "formate": [],
-     "ohne_hilfsmittel": true
-    },
-    {
-     "name": "Zweiter Prüfungsteil",
-     "minuten": 90,
-     "hilfsmittel": "Zirkel, Geodreieck, Formelsammlung, Taschenrechner",
-     "formate": []
-    }
+    { "name": "Erster Prüfungsteil", "minuten": 30, "hilfsmittel": "nur Zirkel und Geodreieck", "formate": [], "ohne_hilfsmittel": true },
+    { "name": "Zweiter Prüfungsteil", "minuten": 90, "hilfsmittel": "Zirkel, Geodreieck, Formelsammlung, Taschenrechner", "formate": [] }
    ],
-   "bonuszeit": {
-    "minuten": 10,
-    "teil": "erster oder zweiter Teil, auch aufgeteilt"
-   },
+   "bonuszeit": { "minuten": 10, "teil": "erster oder zweiter Teil, auch aufgeteilt" },
    "auswahlzeit": null,
    "hinweis": "Taschenrechner und Formelsammlung gibt es erst für den zweiten Teil.",
    "verifiziert": true,
@@ -140,75 +699,19 @@
     "beginn": "09:00",
     "termin": "2027-05-20",
     "nachtermin": "2027-06-03",
-    "minuten": {
-     "teil1": 30,
-     "teil2": 90,
-     "auswahl": 0,
-     "bonus": 10
-    },
+    "minuten": { "teil1": 30, "teil2": 90, "auswahl": 0, "bonus": 10 },
     "teil1Ende": "frist",
-    "fristen": {
-     "teil1AbgabeNachStart": 40,
-     "endeNachStart": 130
-    },
-    "nurTeil": {
-     "teil1": 30,
-     "teil2": 90,
-     "teil2EineWahl": 90
-    },
-    "hilfsmittel": {
-     "teil1": [
-      "Zirkel",
-      "Geodreieck"
-     ],
-     "teil2": [
-      "Zirkel",
-      "Geodreieck",
-      "Taschenrechner",
-      "Formelsammlung"
-     ]
-    },
-    "punkte": {
-     "teil1": 18,
-     "teil2": 54,
-     "masseinheiten": 3,
-     "darstellung": 6,
-     "gesamt": 81
-    },
+    "fristen": { "teil1AbgabeNachStart": 40, "endeNachStart": 130 },
+    "nurTeil": { "teil1": 30, "teil2": 90, "teil2EineWahl": 90 },
+    "hilfsmittel": { "teil1": ["Zirkel", "Geodreieck"], "teil2": ["Zirkel", "Geodreieck", "Taschenrechner", "Formelsammlung"] },
+    "punkte": { "teil1": 18, "teil2": 54, "masseinheiten": 3, "darstellung": 6, "gesamt": 81 },
     "bereiche": [
-     {
-      "id": "teil1",
-      "titel": "Teil 1",
-      "teil": 1,
-      "punkte": 18
-     },
-     {
-      "id": "teil2",
-      "titel": "Teil 2",
-      "teil": 2,
-      "punkte": 54
-     },
-     {
-      "id": "masseinheiten",
-      "titel": "Maßeinheiten",
-      "teil": 0,
-      "punkte": 3
-     },
-     {
-      "id": "darstellung",
-      "titel": "Darstellung",
-      "teil": 0,
-      "punkte": 6
-     }
+     { "id": "teil1", "titel": "Teil 1", "teil": 1, "punkte": 18 },
+     { "id": "teil2", "titel": "Teil 2", "teil": 2, "punkte": 54 },
+     { "id": "masseinheiten", "titel": "Maßeinheiten", "teil": 0, "punkte": 3 },
+     { "id": "darstellung", "titel": "Darstellung", "teil": 0, "punkte": 6 }
     ],
-    "notenAb": {
-     "1": 70,
-     "2": 59,
-     "3": 48,
-     "4": 36,
-     "5": 15,
-     "6": 0
-    },
+    "notenAb": { "1": 70, "2": 59, "3": 48, "4": 36, "5": 15, "6": 0 },
     "hinweisNoten": "Punkte und Noten nach früheren Prüfungen",
     "status": {
      "termine": "amtlich 2027",
@@ -226,28 +729,11 @@
    "fach": "englisch",
    "jahr": 2026,
    "teile": [
-    {
-     "name": "Erster Prüfungsteil",
-     "minuten": 20,
-     "ca": true,
-     "hilfsmittel": "keine Wörterbücher",
-     "formate": []
-    },
-    {
-     "name": "Zweiter Prüfungsteil",
-     "minuten": 100,
-     "hilfsmittel": "keine Wörterbücher",
-     "formate": []
-    }
+    { "name": "Erster Prüfungsteil", "minuten": 20, "ca": true, "hilfsmittel": "keine Wörterbücher", "formate": [] },
+    { "name": "Zweiter Prüfungsteil", "minuten": 100, "hilfsmittel": "keine Wörterbücher", "formate": [] }
    ],
-   "bonuszeit": {
-    "minuten": 10,
-    "teil": "nur zweiter Teil"
-   },
-   "auswahlzeit": {
-    "minuten": 10,
-    "teil": "zweiter Teil"
-   },
+   "bonuszeit": { "minuten": 10, "teil": "nur zweiter Teil" },
+   "auswahlzeit": { "minuten": 10, "teil": "zweiter Teil" },
    "verifiziert": true,
    "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11",
    "probe": {
@@ -255,154 +741,43 @@
     "beginn": "09:00",
     "termin": "2027-05-13",
     "nachtermin": "2027-06-01",
-    "minuten": {
-     "teil1": null,
-     "teil1Richtwert": 20,
-     "teil2": 100,
-     "auswahl": 10,
-     "bonus": 10
-    },
+    "minuten": { "teil1": null, "teil1Richtwert": 20, "teil2": 100, "auswahl": 10, "bonus": 10 },
     "teil1Ende": "ton",
-    "fristen": {
-     "endeNachTeil1": 120
-    },
-    "nurTeil": {
-     "teil1": null,
-     "teil2": 120,
-     "teil2EineWahl": 120
-    },
-    "hilfsmittel": {
-     "teil1": [],
-     "teil2": []
-    },
-    "punkte": {
-     "hoerverstehen": 18,
-     "leseverstehen": 18,
-     "wortschatz": 12,
-     "schreibenInhalt": 30,
-     "schreibenSprache": 42,
-     "gesamt": 120
-    },
+    "fristen": { "endeNachTeil1": 120 },
+    "nurTeil": { "teil1": null, "teil2": 120, "teil2EineWahl": 120 },
+    "hilfsmittel": { "teil1": [], "teil2": [] },
+    "punkte": { "hoerverstehen": 18, "leseverstehen": 18, "wortschatz": 12, "schreibenInhalt": 30, "schreibenSprache": 42, "gesamt": 120 },
     "bereiche": [
-     {
-      "id": "hoerverstehen",
-      "titel": "Hörverstehen",
-      "teil": 1,
-      "punkte": 18
-     },
-     {
-      "id": "leseverstehen",
-      "titel": "Leseverstehen",
-      "teil": 2,
-      "punkte": 18
-     },
-     {
-      "id": "wortschatz",
-      "titel": "Wortschatz",
-      "teil": 2,
-      "punkte": 12
-     },
-     {
-      "id": "schreibenInhalt",
-      "titel": "Schreiben: Inhalt",
-      "teil": 2,
-      "punkte": 30
-     },
-     {
-      "id": "schreibenSprache",
-      "titel": "Schreiben: Sprache",
-      "teil": 2,
-      "punkte": 42
-     }
+     { "id": "hoerverstehen", "titel": "Hörverstehen", "teil": 1, "punkte": 18 },
+     { "id": "leseverstehen", "titel": "Leseverstehen", "teil": 2, "punkte": 18 },
+     { "id": "wortschatz", "titel": "Wortschatz", "teil": 2, "punkte": 12 },
+     { "id": "schreibenInhalt", "titel": "Schreiben: Inhalt", "teil": 2, "punkte": 30 },
+     { "id": "schreibenSprache", "titel": "Schreiben: Sprache", "teil": 2, "punkte": 42 }
     ],
     "umrechnung": {
      "hoerverstehen": [
-      [
-       22,
-       18
-      ],
-      [
-       21,
-       17
-      ],
-      [
-       19,
-       16
-      ],
-      [
-       18,
-       15
-      ],
-      [
-       17,
-       14
-      ],
-      [
-       16,
-       13
-      ],
-      [
-       15,
-       12
-      ],
-      [
-       13,
-       11
-      ],
-      [
-       12,
-       10
-      ],
-      [
-       11,
-       9
-      ],
-      [
-       10,
-       8
-      ],
-      [
-       9,
-       7
-      ],
-      [
-       7,
-       6
-      ],
-      [
-       6,
-       5
-      ],
-      [
-       4,
-       4
-      ],
-      [
-       3,
-       3
-      ],
-      [
-       2,
-       2
-      ],
-      [
-       1,
-       1
-      ],
-      [
-       0,
-       0
-      ]
+      [22, 18],
+      [21, 17],
+      [19, 16],
+      [18, 15],
+      [17, 14],
+      [16, 13],
+      [15, 12],
+      [13, 11],
+      [12, 10],
+      [11, 9],
+      [10, 8],
+      [9, 7],
+      [7, 6],
+      [6, 5],
+      [4, 4],
+      [3, 3],
+      [2, 2],
+      [1, 1],
+      [0, 0]
      ]
     },
-    "notenAb": {
-     "1": 104,
-     "2": 88,
-     "3": 71,
-     "4": 54,
-     "5": 22,
-     "6": 0
-    },
+    "notenAb": { "1": 104, "2": 88, "3": 71, "4": 54, "5": 22, "6": 0 },
     "hinweisNoten": "Punkte je Bereich nach 2027, Noten nach früheren Prüfungen",
     "status": {
      "termine": "amtlich 2027",
@@ -422,27 +797,11 @@
    "fach": "deutsch",
    "jahr": 2026,
    "teile": [
-    {
-     "name": "Erster Prüfungsteil",
-     "minuten": 30,
-     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
-     "formate": []
-    },
-    {
-     "name": "Zweiter Prüfungsteil",
-     "minuten": 95,
-     "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung",
-     "formate": []
-    }
+    { "name": "Erster Prüfungsteil", "minuten": 30, "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung", "formate": [] },
+    { "name": "Zweiter Prüfungsteil", "minuten": 95, "hilfsmittel": "Wörterbuch zur deutschen Rechtschreibung", "formate": [] }
    ],
-   "bonuszeit": {
-    "minuten": 10,
-    "teil": "erster oder zweiter Teil, auch aufgeteilt"
-   },
-   "auswahlzeit": {
-    "minuten": 10,
-    "teil": "zweiter Teil"
-   },
+   "bonuszeit": { "minuten": 10, "teil": "erster oder zweiter Teil, auch aufgeteilt" },
+   "auswahlzeit": { "minuten": 10, "teil": "zweiter Teil" },
    "hinweis": "Der zweite Teil kommt erst nach Abgabe des ersten. Wer den ersten früher abgibt, hat mehr Zeit für den zweiten.",
    "verifiziert": true,
    "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
@@ -454,24 +813,10 @@
    "fach": "mathe",
    "jahr": 2026,
    "teile": [
-    {
-     "name": "Erster Prüfungsteil",
-     "minuten": 30,
-     "hilfsmittel": "nur Zirkel und Geodreieck",
-     "formate": [],
-     "ohne_hilfsmittel": true
-    },
-    {
-     "name": "Zweiter Prüfungsteil",
-     "minuten": 60,
-     "hilfsmittel": "Zirkel, Geodreieck, Formelsammlung, Taschenrechner",
-     "formate": []
-    }
+    { "name": "Erster Prüfungsteil", "minuten": 30, "hilfsmittel": "nur Zirkel und Geodreieck", "formate": [], "ohne_hilfsmittel": true },
+    { "name": "Zweiter Prüfungsteil", "minuten": 60, "hilfsmittel": "Zirkel, Geodreieck, Formelsammlung, Taschenrechner", "formate": [] }
    ],
-   "bonuszeit": {
-    "minuten": 10,
-    "teil": "erster oder zweiter Teil, auch aufgeteilt"
-   },
+   "bonuszeit": { "minuten": 10, "teil": "erster oder zweiter Teil, auch aufgeteilt" },
    "auswahlzeit": null,
    "hinweis": "Taschenrechner und Formelsammlung gibt es erst für den zweiten Teil.",
    "verifiziert": true,
@@ -484,36 +829,13 @@
    "fach": "englisch",
    "jahr": 2026,
    "teile": [
-    {
-     "name": "Erster Prüfungsteil",
-     "minuten": 20,
-     "ca": true,
-     "hilfsmittel": "keine Wörterbücher",
-     "formate": []
-    },
-    {
-     "name": "Zweiter Prüfungsteil",
-     "minuten": 70,
-     "hilfsmittel": "keine Wörterbücher",
-     "formate": []
-    }
+    { "name": "Erster Prüfungsteil", "minuten": 20, "ca": true, "hilfsmittel": "keine Wörterbücher", "formate": [] },
+    { "name": "Zweiter Prüfungsteil", "minuten": 70, "hilfsmittel": "keine Wörterbücher", "formate": [] }
    ],
-   "bonuszeit": {
-    "minuten": 10,
-    "teil": "nur zweiter Teil"
-   },
+   "bonuszeit": { "minuten": 10, "teil": "nur zweiter Teil" },
    "auswahlzeit": null,
    "verifiziert": true,
    "quelle": "Schulministerium NRW, Folien „Durchführung Zentrale Prüfungen 2026“ (standardsicherung.schulministerium.nrw.de), S. 5, 6, 8–11"
-  },
-  {
-   "id": "abitur",
-   "name": "Abitur",
-   "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
   }
  ]
 }

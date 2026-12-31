@@ -43,7 +43,7 @@ function heute(arg) {
 
   let title = kid ? 'Los geht’s ▶' : 'Weiter lernen', sub, action = startDaily;
   if (nurProbe) sub = doneN > 0 ? `Tagesrunde · ${doneN} von ${totalN} geschafft` : 'Tagesrunde · heute freiwillig';
-  else if (done && bonusOpen(day)) { sub = 'Bonusrunde · 5 Minuten, freiwillig'; action = startBonus; }
+  else if (done && !day.bonus) { sub = bonusText(); action = startBonus; }
   else if (done) { title = 'Für heute geschafft'; sub = 'Ergebnis ansehen'; action = () => go('ergebnis'); }
   else if (onlyRiddle) sub = 'Nur noch das Tagesrätsel';
   else if (doneN > 0) sub = `${isWeek ? 'Wochen-Check' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft`;
@@ -146,18 +146,23 @@ function noTasks() {
 }
 
 // ---------- Bonusrunde (einmal am Tag, freiwillig) ----------
-const bonusOpen = day => !day.bonus && !(store.state.bonus && store.state.bonus.date === dayKey());
+// state.bonus merkt sich die Runde wie state.round. Nach einer Pause geht es bei derselben Aufgabe weiter.
+const bonusHeute = () => { const b = store.state.bonus; return b && b.date === dayKey() ? b : null; };
+function bonusText() {
+  const b = bonusHeute();
+  return b && b.idx ? `Bonusrunde · ${b.idx} von ${b.items.length} geschafft` : 'Bonusrunde · 5 Minuten, freiwillig';
+}
 function startBonus() {
   // App über Nacht offen: Der Tag hat gewechselt, heute kommt zuerst die Tagesrunde
-  const key = dayKey();
   if (!(today0() && today0().done)) return startDaily();
-  const r = buildRound({ bonus: true });
+  let r = bonusHeute();
+  if (r) adaptRound(r); else r = buildRound({ bonus: true });
+  if (!r.items.length) { store.state.bonus = null; store.save(); noTasks(); return; }
   runSession({
-    items: r.items,
-    onEnd: ({ results } = {}) => {
-      const day = store.state.days[key]; // Tag, an dem die Runde begonnen hat
-      if (!results || !results.length) store.state.bonus = null; // nur kurz geöffnet: bleibt offen
-      else if (day) day.bonus = true;
+    items: r.items, round: r,
+    onEnd: () => {
+      const day = store.state.days[r.date]; // Tag, an dem die Runde begonnen hat
+      if (r.idx >= r.items.length) { store.state.bonus = null; if (day) day.bonus = true; }
       store.save(); go('heute');
     },
   });
@@ -219,8 +224,8 @@ function resultView(key, day) {
   const ok = h('button', 'btn primary wide', 'Fertig');
   ok.onclick = () => go('heute');
   box.append(ok);
-  if (bonusOpen(day)) {
-    const bo = h('button', 'link', 'Bonusrunde · 5 Minuten, freiwillig');
+  if (!day.bonus) {
+    const bo = h('button', 'link', bonusText());
     bo.onclick = startBonus;
     const w = h('div', 'center'); w.append(bo); box.append(w);
   }
@@ -245,7 +250,7 @@ function laterCard(key) {
   const c = h('div', 'card stack-s');
   const row = h('div', 'row');
   const b = h('button', 'btn small-btn', 'Beantworten'); b.onclick = () => askLater(key);
-  const no = h('button', 'link', 'Später'); no.onclick = () => { postponeLater(dayNum()); c.remove(); };
+  const no = h('button', 'link', 'Später'); no.onclick = () => { postponeLater(dayNum(), key); c.remove(); };
   row.append(b, no);
   c.append(h('p', 'eyebrow', 'Kurze Frage'), h('h3', null, LATER_TITLES[key]), row);
   return c;

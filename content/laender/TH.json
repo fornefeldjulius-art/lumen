@@ -1,24 +1,618 @@
 {
  "land": "TH",
  "name": "Thüringen",
+ "quellen": {
+  "portal": {
+   "titel": "Thüringer Schulportal, Biologie, Links zu Prüfungsterminen und Hinweisen 2026/27",
+   "url": "https://www.schulportal-thueringen.de/mint_unterricht/biologie",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "schulo": {
+   "titel": "Thüringer Schulordnung, §§ 62 bis 68",
+   "url": "https://schulportal-thueringen.de/services/resources/download/public/1671629/thueringer_schulordnung.pdf",
+   "stand": "Fassung von 2021, gilt für die Prüfungen 2027 und 2028 weiter",
+   "geprueft": "2026-12-30"
+  },
+  "gvbl": {
+   "titel": "Gesetz- und Verordnungsblatt Thüringen Nr. 10/2024, Änderung der Schulordnungen",
+   "url": "https://parldok.thueringer-landtag.de/ParlDok/dokument/99106/gesetz_und_verordnungsblatt_nr_10_2024.pdf",
+   "stand": "31.07.2024",
+   "geprueft": "2026-12-30"
+  },
+  "petition": {
+   "titel": "Thüringer Landtag, Abschlussbericht zur Petition über die Besondere Leistungsfeststellung",
+   "url": "https://petitionen.thueringer-landtag.de/petition/abschaffung-der-besonderen-leistungsfeststellung-blf-an-thueringer-gymnasien/updates",
+   "stand": "01.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma-rs": {
+   "titel": "Thüringer Schulportal, Mathematik, Informationen zu Prüfungen an der Regelschule",
+   "url": "https://www.schulportal-thueringen.de/mint_unterricht/mathematik/informationen_pruefungen_regelschule",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "ma-gy": {
+   "titel": "Thüringer Schulportal, Mathematik, Informationen zu Prüfungen am Gymnasium",
+   "url": "https://www.schulportal-thueringen.de/mint_unterricht/mathematik/informationen_pruefungen_gymnasium",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "ma-q": {
+   "titel": "Thüringer Schulportal, Orientierungsaufgaben Mathematik zum Qualifizierenden Hauptschulabschluss ab 2027",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/69077?dateiname=QHSA_Orientierungsaufgaben_ab+2027.pdf",
+   "stand": "Datei vom 26.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma-r": {
+   "titel": "Thüringer Schulportal, Orientierungsaufgaben Mathematik zum Realschulabschluss ab 2027",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/69080?dateiname=RSA_Orientierungsaufgaben_ab+2027.pdf",
+   "stand": "Datei vom 26.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma-b": {
+   "titel": "Thüringer Schulportal, Orientierungsaufgaben Mathematik zur Besonderen Leistungsfeststellung ab 2027, Teil B",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/69074?dateiname=BLF_Orientierungsaufgaben_ab+2027_Teil+B.pdf",
+   "stand": "Datei vom 23.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "de-q": {
+   "titel": "Thüringer Schulportal, Handreichung Deutsch zum Qualifizierenden Hauptschulabschluss",
+   "url": "https://www.schulportal-thueringen.de/get-data/ad781b92-cc85-1441-93cf-b7a0eeb2c3de/Handreichung_QHSA_Deutsch_2020.pdf",
+   "stand": "April 2019",
+   "geprueft": "2026-12-30"
+  },
+  "de-r": {
+   "titel": "Thüringer Schulportal, Handreichung Deutsch zum Realschulabschluss",
+   "url": "https://www.schulportal-thueringen.de/get-data/99ef9930-b790-b142-bd5e-37ca67e44ed5/Handreichung_RSA_Deutsch_2019_Stand%20April_2018.pdf",
+   "stand": "April 2018",
+   "geprueft": "2026-12-30"
+  },
+  "de-b": {
+   "titel": "Thüringer Schulportal, Handreichung Deutsch zur Besonderen Leistungsfeststellung",
+   "url": "https://www.schulportal-thueringen.de/get-data/2409ef7b-a93d-d249-bf8f-431692713fb4/Handreichung_BLF_Deutsch_2019.pdf",
+   "stand": "Datei vom 23.04.2018",
+   "geprueft": "2026-12-30"
+  },
+  "de-abi": {
+   "titel": "Thüringer Schulportal, Handreichung Deutsch zum Abitur ab 2023",
+   "url": "https://www.schulportal-thueringen.de/get-data/6cffd7c5-6821-324a-a303-482abf99d4b1/Handreichung_Abitur_Deutsch_Juli_2022.pdf",
+   "stand": "Juli 2022",
+   "geprueft": "2026-12-30"
+  },
+  "ph-b": {
+   "titel": "Thüringer Schulportal, Schwerpunkte der Besonderen Leistungsfeststellung Physik 2027",
+   "url": "https://www.schulportal-thueringen.de/get-data/7f810d7b-cef0-4670-b984-cb2e71e734fe/BLF_Physik_Schwerpunkte.pdf",
+   "stand": "Datei vom 14.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fs-b": {
+   "titel": "Thüringer Schulportal, Besondere Leistungsfeststellung in den modernen Fremdsprachen",
+   "url": "https://www.schulportal-thueringen.de/get-data/372967b2-a88a-3542-b36d-c2cf80f1153a/2022-05-23%20BLF%20Grundlage_BLF.pdf",
+   "stand": "Mai 2022",
+   "geprueft": "2026-12-30"
+  },
+  "festleg": {
+   "titel": "Bildungsministerium Thüringen, Festlegungen zu den Abiturprüfungen",
+   "url": "https://www.schulportal-thueringen.de/get-data/a1495a19-7c26-c34d-baa5-aad49deee481/1034136_20250818_124534_Anlage_3_2025_07_25_Festlegungen_zu_den_Abiturpruefungen.pdf",
+   "stand": "25.07.2025",
+   "geprueft": "2026-12-30"
+  },
+  "ph-abi": {
+   "titel": "Thüringer Schulportal, Fachberatung Physik, Hinweise zum Abitur 2027",
+   "url": "https://www.schulportal-thueringen.de/get-data/04979933-4be4-425c-b200-54dad9a9a09a/Abitur_Physik_Hinweise.pdf",
+   "stand": "23.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-rs": {
+   "titel": "Lehrplan Thüringen, Mathematik für den Haupt- und Realschulabschluss",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/19979?dateiname=lp_rs_mathematik_endfassung_280812.pdf",
+   "stand": "2011, Datei vom 29.08.2012",
+   "geprueft": "2026-12-30"
+  },
+  "lp-gy": {
+   "titel": "Lehrplan Thüringen, Mathematik am Gymnasium",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/19980?dateiname=lp_gy_mathematik_10.04.2019_TSP.pdf",
+   "stand": "2018, Datei vom 10.04.2019",
+   "geprueft": "2026-12-30"
+  },
+  "lp-gy26": {
+   "titel": "Lehrplan Thüringen, Mathematik am Gymnasium, Erprobungsfassung",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/68204?dateiname=LP_Mathematik_GY_Erprobung_2026-08-25.pdf",
+   "stand": "25.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-bio26": {
+   "titel": "Lehrplan Thüringen, Biologie am Gymnasium, Erprobungsfassung",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/68285?dateiname=LP_Biologie_GY_Erprobung_2026-08-13.pdf",
+   "stand": "13.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ph26": {
+   "titel": "Lehrplan Thüringen, Physik am Gymnasium, Erprobungsfassung",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/68201?dateiname=LP_Physik_GY_Erprobung_2026-08-13.pdf",
+   "stand": "13.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-bio24": {
+   "titel": "Lehrplan Thüringen, Biologie bis zum Abitur",
+   "url": "https://www.schulportal-thueringen.de/tip/resources/medien/63705?dateiname=Biologie_Lehrplan_AHR_2024-11-13.pdf",
+   "stand": "13.11.2024",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Realschulabschluss",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "th-qhs",
+   "name": "Qualifizierender Hauptschulabschluss",
+   "lang": "Qualifizierender Hauptschulabschluss nach Klasse 9",
+   "amtlich": "Abschlussprüfung zum Qualifizierenden Hauptschulabschluss",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Qualifizierenden Hauptschulabschluss",
+   "abschluss": "ESA",
+   "quelle": ["schulo", "portal"],
+   "hinweis": "Die Prüfung ist freiwillig. Den Hauptschulabschluss bekommst du auch ohne sie, wenn du am Ende von Klasse 9 versetzt wirst. Zu Deutsch und Mathe kommen eine praktische Prüfung (Wirtschaft-Recht-Technik oder dein Wahlpflichtfach) und eine mündliche in einem Fach, das du wählst. Die amtlichen Termine für 2027 sind im Thüringer Schulportal verlinkt.",
+   "fuer": [{ "schulen": ["Regelschule", "Gemeinschaftsschule", "Gesamtschule", "Sonstige"], "klassen": [9] }],
+   "jahre": {},
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "de-q"],
+     "hinweis": "Es ist kein Aufsatz. Du bekommst mehrere Aufgaben zu Texten, zur Sprache und zum Schreiben. Beim Schreiben wählst du eine von zwei.",
+     "gesamt": 150,
+     "teile": [
+      {
+       "name": "Texte verstehen, Schreiben, Sprache",
+       "min": 150,
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["sachtext", "literatur", "sprache", "schreiben"]
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "ma-rs", "ma-q"],
+     "hinweis": "Los geht es um 8 Uhr mit 20 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit. Dann kommen ein Arbeitsblatt mit Pflichtaufgaben (10 Punkte) und vier von sechs Wahlaufgaben (je 10 Punkte).",
+     "gesamt": 120,
+     "teile": [
+      {
+       "name": "Arbeitsblatt und Wahlaufgaben",
+       "min": 120,
+       "hilfen": "Formelsammlung aus dem Unterricht, Zeichengeräte, Taschenrechner (nicht programmierbar, nicht grafikfähig)",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "dazu": ["+kegelkugel", "+zweigeraden"], "ohne": ["+geradengleichung", "+geradepunkte"], "quelle": "lp-rs" },
+    "de": { "schreiben": ["stellungnahme", "informieren"], "quelle": "de-q" }
+   }
   },
   {
-   "id": "abitur",
+   "id": "th-rsa",
+   "name": "Realschulabschluss",
+   "lang": "Realschulabschluss nach Klasse 10",
+   "amtlich": "Abschlussprüfung zum Erwerb des Realschulabschlusses",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Realschulabschluss",
+   "abschluss": "MSA",
+   "quelle": ["schulo", "gvbl", "portal"],
+   "hinweis": "Dazu kommt eine mündliche Prüfung in einem Fach, das du wählst, etwa 15 Minuten. Weitere mündliche Prüfungen sind freiwillig. In jedem Prüfungsfach zählt die Prüfung so viel wie deine Note aus dem Schuljahr. Die amtlichen Termine für 2027 sind im Thüringer Schulportal verlinkt.",
+   "fuer": [
+    { "schulen": ["Regelschule", "Sonstige"], "klassen": [10], "ueblich": [10] },
+    { "schulen": ["Gemeinschaftsschule", "Gesamtschule"], "klassen": [10] }
+   ],
+   "jahre": {},
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "de-r"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: einen literarischen Text interpretieren, zu einem Sachtext erörtern, frei erörtern oder gestaltend schreiben.",
+     "gesamt": 210,
+     "teile": [
+      {
+       "name": "Eine von vier Aufgaben",
+       "min": 210,
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "die Erörterung zu einem Sachtext und das gestaltende Schreiben"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "ma-rs", "ma-r"],
+     "hinweis": "Los geht es um 8 Uhr mit 30 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit. Dann kommen ein Arbeitsblatt mit Pflichtaufgaben (10 Punkte) und fünf von sieben Wahlaufgaben (je 10 Punkte).",
+     "gesamt": 180,
+     "teile": [
+      {
+       "name": "Arbeitsblatt und Wahlaufgaben",
+       "min": 180,
+       "hilfen": "Formelsammlung aus dem Unterricht, Zeichengeräte, Taschenrechner (nicht programmierbar, nicht grafikfähig)",
+       "art": ["mit"],
+       "fehlt": "Sinussatz, Kosinussatz und Sinusfunktion"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "gvbl"],
+     "hinweis": "Ein Teil ist Hörverstehen. Wie die anderen Teile aussehen, steht hier noch nicht, das sagt dir deine Schule. Dazu kommt ein Gespräch auf Englisch, zu zweit 30 Minuten, zu dritt 45. Es zählt ein Viertel der Prüfung.",
+     "teile": [{ "name": "Eine Prüfung am Stück", "min": 150, "hilfen": "stehen hier noch nicht" }]
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+dreistufig", "+binom", "+potenzgesetze", "+boxplot"], "quelle": "lp-rs" },
+    "de": { "schreiben": ["analyse", "stellungnahme"], "quelle": "de-r" }
+   }
+  },
+  {
+   "id": "th-blf",
+   "name": "Besondere Leistungsfeststellung",
+   "lang": "Besondere Leistungsfeststellung in Klasse 10",
+   "amtlich": "Besondere Leistungsfeststellung",
+   "kurz": "Leistungsfeststellung",
+   "bis": "zur Besonderen Leistungsfeststellung",
+   "abschluss": "MSA",
+   "quelle": ["schulo", "gvbl", "petition", "portal"],
+   "hinweis": "Deutsch und Mathe kommen vom Land, die anderen Aufgaben stellt deine Schule. Deine Zeugnisnote ist in diesen Fächern halb die Note aus dem Schuljahr, halb die Leistungsfeststellung. Klassenarbeiten schreibst du darin im zweiten Halbjahr nicht mehr. Für die Versetzung sollen schon 2027 nur noch die Zeugnisnoten zählen. Das ist geplant, aber noch nicht in Kraft. Die amtlichen Termine für 2027 sind im Thüringer Schulportal verlinkt.",
+   "fuer": [{ "schulen": ["Gymnasium"], "klassen": [10], "ueblich": true }, { "schulen": ["Gemeinschaftsschule", "Gesamtschule"], "klassen": [10] }],
+   "jahre": {},
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "de-b"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: einen literarischen Text interpretieren, einen Sachtext analysieren, zu einem Sachtext erörtern oder gestaltend schreiben.",
+     "gesamt": 210,
+     "teile": [
+      {
+       "name": "Eine von vier Aufgaben",
+       "min": 210,
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "die Arbeit mit Sachtexten und das gestaltende Schreiben"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "ma-gy", "ma-b"],
+     "hinweis": "Los geht es um 8 Uhr mit 30 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit. Teil A: vier von sechs Aufgaben (je 5 Punkte). Teil B: vier von sechs Aufgaben (je 10 Punkte). Die Hilfsmittel bekommst du erst, wenn du Teil A abgegeben hast.",
+     "gesamt": 180,
+     "teile": [
+      { "name": "Teil A", "ohne": true, "hilfen": "nur Zeichengeräte", "art": ["ohne"] },
+      {
+       "name": "Teil B",
+       "hilfen": "Taschenrechner, CAS und Formelsammlung oder Tafelwerk aus dem Unterricht",
+       "art": ["mit"],
+       "fehlt": "Sinus- und Kosinussatz, Sinusfunktion, Vierfeldertafel und Bernoulli-Ketten"
+      }
+     ]
+    },
+    "en": {
+     "quelle": ["schulo", "fs-b"],
+     "satz": "Eine moderne Fremdsprache wird mündlich geprüft: Interview, Präsentation und Gespräch. Zu zweit dauert das 20 bis 30 Minuten, zu dritt 30 bis 40. Latein schreibst du, 120 Minuten."
+    },
+    "nawi": {
+     "name": "Naturwissenschaft",
+     "gilt": [2027, 2028],
+     "quelle": ["schulo", "gvbl", "ph-b"],
+     "hinweis": "Du wählst Physik und Astronomie, Chemie oder Biologie. Den Antrag stellst du in den ersten zwei Wochen nach den Halbjahresferien. Die Schwerpunkte für Physik nennen als Prüfungstag den 31. Mai 2027.",
+     "teile": [{ "name": "Eine Prüfung am Stück", "min": 120, "hilfen": "sagt dir deine Schule" }]
+    }
+   },
+   "stoff": { "ma": { "ohne": ["+boxplot"], "quelle": "lp-gy" }, "de": { "schreiben": ["analyse"], "quelle": "de-b" } }
+  },
+  {
+   "id": "th-abitur",
    "name": "Abitur",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "jahre": {},
+   "quelle": ["gvbl", "portal"],
+   "hinweis": "Schriftlich schreibst du deine drei Fächer auf erhöhtem Niveau, eins davon ist Deutsch oder Mathe. Dazu kommen zwei mündliche Prüfungen. Die amtlichen Termine für 2027 sind im Thüringer Schulportal verlinkt.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gemeinschaftsschule", "Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "de-abi", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Einlesen ist dabei. Pflichtlektüren gibt es nicht. Themenfeld 2027: „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“. 2028: „Literatur um 1800“, vor allem die Romantik.",
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Deutsch keine schriftliche Prüfung." }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg", "ma-gy"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs zur Wahl. Wann du ihn abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel für Teil B: je eine Aufgabe zu Analysis, Geometrie und Stochastik. Ein Tafelwerk ist nicht mehr erlaubt.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Mathe-Software (CAS/MMS), Dokument mit mathematischen Formeln oder Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Mathe keine schriftliche Prüfung." }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Themen 2027 und 2028: „The individual and society“, „Politics, culture and society – between tradition and change“ (USA und Vereinigtes Königreich) und „Science and technology“.",
+       "teile": [
+        { "name": "Teil A: Hörverstehen", "min": 30, "hilfen": "stehen hier noch nicht", "art": ["hoeren"] },
+        { "name": "Teil B und C: Schreiben und Sprachmittlung", "min": 285, "hilfen": "stehen hier noch nicht", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Englisch keine schriftliche Prüfung." }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Eine der vier hat einen praktischen Teil.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner oder Mathe-Software (CAS/MMS), aber keine Formelsammlung",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Biologie keine schriftliche Prüfung." }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Eine der vier hat einen praktischen Teil.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Chemie keine schriftliche Prüfung." }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg", "ph-abi"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Eine der vier hat einen praktischen Teil.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Physik keine schriftliche Prüfung." }
+     }
+    },
+    "gesch": {
+     "name": "Geschichte",
+     "gilt": [2027, 2028],
+     "quelle": "gvbl",
+     "niveaus": {
+      "eA": { "teile": [{ "name": "Eine Prüfung am Stück", "min": 270, "hilfen": "stehen hier noch nicht" }] },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Geschichte keine schriftliche Prüfung." }
+     }
+    },
+    "erd": {
+     "name": "Geografie",
+     "gilt": [2027, 2028],
+     "quelle": "gvbl",
+     "niveaus": {
+      "eA": { "teile": [{ "name": "Eine Prüfung am Stück", "min": 270, "hilfen": "stehen hier noch nicht" }] },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Geografie keine schriftliche Prüfung." }
+     }
+    },
+    "pol": {
+     "name": "Sozialkunde",
+     "gilt": [2027, 2028],
+     "quelle": "gvbl",
+     "niveaus": {
+      "eA": { "teile": [{ "name": "Eine Prüfung am Stück", "min": 270, "hilfen": "stehen hier noch nicht" }] },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Sozialkunde keine schriftliche Prüfung." }
+     }
+    },
+    "wi": {
+     "name": "Wirtschaft und Recht",
+     "gilt": [2027, 2028],
+     "quelle": "gvbl",
+     "niveaus": {
+      "eA": { "teile": [{ "name": "Eine Prüfung am Stück", "min": 270, "hilfen": "stehen hier noch nicht" }] },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Wirtschaft und Recht keine schriftliche Prüfung." }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational", "st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "festleg" },
+     "quelle": "lp-gy26"
+    },
+    "bio": { "ohne": ["+crispr"], "quelle": "lp-bio26" },
+    "ph": { "dazu": ["+kernphysik", "+doppler", "+gravitation"], "quelle": ["ph-abi", "lp-ph26"] }
+   }
+  },
+  {
+   "id": "th-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "jahre": {},
+   "quelle": ["gvbl", "portal"],
+   "hinweis": "Schriftlich schreibst du deine drei Fächer auf erhöhtem Niveau: das Fach deiner Fachrichtung, Deutsch oder Mathe und ein drittes. Dazu kommen zwei mündliche Prüfungen. Die amtlichen Termine für 2027 sind im Thüringer Schulportal verlinkt.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "de-abi", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Einlesen ist dabei. Pflichtlektüren gibt es nicht. Themenfeld 2027: „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“. 2028: „Literatur um 1800“, vor allem die Romantik.",
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Deutsch keine schriftliche Prüfung." }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg", "ma-gy"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs zur Wahl. Wann du ihn abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel für Teil B: je eine Aufgabe zu Analysis, Geometrie und Stochastik. Ein Tafelwerk ist nicht mehr erlaubt.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Mathe-Software (CAS/MMS), Dokument mit mathematischen Formeln oder Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Mathe keine schriftliche Prüfung." }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Themen 2027 und 2028: „The individual and society“, „Politics, culture and society – between tradition and change“ (USA und Vereinigtes Königreich) und „Science and technology“.",
+       "teile": [
+        { "name": "Teil A: Hörverstehen", "min": 30, "hilfen": "stehen hier noch nicht", "art": ["hoeren"] },
+        { "name": "Teil B und C: Schreiben und Sprachmittlung", "min": 285, "hilfen": "stehen hier noch nicht", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Englisch keine schriftliche Prüfung." }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Eine der vier hat einen praktischen Teil.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner oder Mathe-Software (CAS/MMS), aber keine Formelsammlung",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Biologie keine schriftliche Prüfung." }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Eine der vier hat einen praktischen Teil.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Chemie keine schriftliche Prüfung." }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["gvbl", "festleg"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Eine der vier hat einen praktischen Teil.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner oder Mathe-Software (CAS/MMS), Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": { "satz": "Auf grundlegendem Niveau gibt es in Physik keine schriftliche Prüfung." }
+     }
+    },
+    "profil": {
+     "name": "Fach deiner Fachrichtung",
+     "gilt": [2027, 2028],
+     "quelle": "gvbl",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Das ist Technik, Wirtschaft oder Gesundheit und Soziales. In Gestaltungs- und Medientechnik hast du 330 Minuten.",
+       "teile": [{ "name": "Eine Prüfung am Stück", "min": 270, "hilfen": "stehen hier noch nicht" }]
+      },
+      "gA": { "satz": "Das Fach deiner Fachrichtung hast du immer auf erhöhtem Niveau." }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "festleg" },
+     "quelle": "festleg"
+    },
+    "bio": { "ohne": ["+crispr"], "quelle": "lp-bio24" }
+   }
   }
- ]
+ ],
+ "keine": []
 }

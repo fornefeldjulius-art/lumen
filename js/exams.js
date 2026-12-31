@@ -9,7 +9,7 @@ import { pickerTopics, examTopics, readiness, resetUnstartedRound, refreshUnlock
 import { runSession } from './session.js';
 import { workDue, workCard } from './focus.js';
 import { startExam } from './review.js';
-import { zpModule, isZp } from './plan.js';
+import { auswahlZu, terminVon, zielModul } from './plan.js';
 import { probeRows } from './probe.js';
 import { spickReady } from './spick.js';
 export const KINDS = [['klassenarbeit', 'Klassenarbeit'], ['test', 'Test'], ['pruefung', 'Prüfung']];
@@ -45,17 +45,17 @@ const kindName = e => (KINDS.find(k => k[0] === e.kind) || KINDS[2])[1];
 function formatDate(d) { return new Date(d + 'T12:00:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'long' }); }
 
 // ---------- Liste ----------
-// main: Prüfung, deren Knopf schon oben auf der Seite steht
+// main: Prüfung, die schon oben auf der Seite steht. Sie kommt hier nicht noch einmal vor.
 export function examList(main = null) {
-  const sorted = [...exams()].sort((a, b) => (a.date || '9').localeCompare(b.date || '9'));
+  const sorted = exams().filter(e => e !== main).sort((a, b) => (a.date || '9').localeCompare(b.date || '9'));
   const line = e => row({
     title: e.name, value: dayText(e), onClick: () => navigate('/pruefung/' + e.id),
-    sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit: ${Math.round(readiness(e) * 100)} %` : '', e !== main && workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : '', e.rev && e.rev.note && daysLeft(e) < 0 ? `Note ${e.rev.note}` : ''].filter(Boolean).join(' · '),
+    sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit: ${Math.round(readiness(e) * 100)} %` : '', workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : '', e.rev && e.rev.note && daysLeft(e) < 0 ? `Note ${e.rev.note}` : ''].filter(Boolean).join(' · '),
   });
   const past = sorted.filter(e => daysLeft(e) != null && daysLeft(e) < 0);
   const open = sorted.filter(e => !past.includes(e));
   const out = [];
-  if (open.length) out.push(group('Meine Prüfungen', open.map(line)));
+  if (open.length) out.push(group(main ? 'Weitere Prüfungen' : 'Meine Prüfungen', open.map(line)));
   if (past.length) { const c = h('div', 'rows'); c.append(...past.reverse().map(line)); out.push(fold('Vergangene Prüfungen', c, past.length === 1 ? 'Eine Prüfung' : `${past.length} Prüfungen`)); }
   return out;
 }
@@ -134,7 +134,8 @@ function lookBackDone(e, here) {
 // ---------- Themen-Auswahl (Prüfung und Fokus) ----------
 // chosen: Liste von Themen-IDs, wird direkt geändert. Zuerst der jetzige Stoff, darunter Themen aus früheren Klassen.
 const FIRST = 10;
-export function topicPicker(subject, chosen) {
+// leer: Zusatz, wenn es zum Fach nichts zu wählen gibt
+export function topicPicker(subject, chosen, leer = '') {
   const { now, earlier } = pickerTopics(subject);
   const known = new Set([...now, ...earlier].map(t => t.id));
   // schon gewählte Themen, die in keiner Liste mehr stehen, bleiben sichtbar
@@ -146,10 +147,11 @@ export function topicPicker(subject, chosen) {
     return b;
   };
   const g = h('section', 'group');
-  g.append(h('h2', 'group-title', 'Themen'), h('p', 'muted small', subject ? 'Ohne Auswahl zählt das ganze Fach.' : 'Wähle ein Fach oder einzelne Themen.'));
   const wrap = h('div', 'choices');
   const sel = t => chosen.includes(t.id);
   const all = [...rest, ...now.filter(sel), ...now.filter(t => !sel(t))];
+  g.append(h('h2', 'group-title', 'Themen'), h('p', 'muted small', !subject ? 'Wähle ein Fach oder einzelne Themen.' : all.length ? 'Ohne Auswahl zählt das ganze Fach.'
+    : 'Für dieses Fach gibt es in deinem Stoff noch keine Aufgaben. ' + (earlier.length ? 'Du kannst Themen aus früheren Klassen wählen.' : leer)));
   const first = Math.max(FIRST, rest.length + now.filter(sel).length);
   wrap.append(...all.slice(0, first).map(chip));
   if (all.length > first) {
@@ -157,7 +159,6 @@ export function topicPicker(subject, chosen) {
     more.onclick = () => { more.remove(); wrap.append(...all.slice(first).map(chip)); };
     wrap.append(more);
   }
-  if (!all.length) wrap.append(h('p', 'muted small', 'Für dieses Fach gibt es in deiner Klasse noch keine Themen.'));
   g.append(wrap);
   if (earlier.length) {
     const w = h('div', 'choices'); w.append(...earlier.map(chip));
@@ -183,20 +184,20 @@ export function renderExamEdit(view, id) {
   const open = !(daysLeft(e) < 0);
   if (open && topics.length) {
     if (e.date) box.append(workCard(e, () => navigate(here, { replace: true }), { name: false }));
-    const mock = h('button', 'btn wide', 'Probeprüfung · 12 Aufgaben mit Timer');
-    mock.onclick = () => startExam(topics, e.name, here, 12);
+    const mock = h('button', 'btn wide', 'Prüfungsmodus · 12 Aufgaben mit Timer');
+    mock.onclick = () => startExam(topics, e.name, here, 12, null, auswahlZu(e));
     box.append(mock);
     if (spickReady(e)) box.append(group('', [row({ title: 'Spickzettel', sub: 'Das Wichtigste auf einer Seite', onClick: () => navigate('/spickzettel/' + e.id) })]));
-    // Zentrale Prüfung: auch die Generalprobe mit beiden Teilen
-    const zp = isZp(e) && zpModule();
-    if (zp && zp.probe && zp.probe[e.subject]) box.append(group('', probeRows(zp, e.subject)));
+    // Zentrale Prüfung: auch die Übungsprobe mit allen Teilen, in NRW die echte Generalprobe
+    const a = terminVon(e), z = a && zielModul(), rows = z && z.id === a.m.id && z.klasse === profile().grade ? probeRows(z, [a.fach]) : [];
+    if (rows.length) box.append(group('', rows));
   }
   if (!open) {
     if (!e.rev) box.append(...lookBack(e, here));
     else box.append(lookBackDone(e, here), fold('Note und schwierige Themen', lookBack(e, here), 'Ändern oder nachtragen'));
   }
   // Ist heute nichts zu üben, ist „Speichern“ der Haupt-Knopf
-  const f = fold('Angaben ändern', examForm(e, false, open && !workDue(e)), topics.length ? 'Name, Datum, Themen, Sprints' : 'Wähle ein Fach oder Themen, dann kannst du dafür üben');
+  const f = fold('Angaben ändern', examForm(e, false, open && !workDue(e)), topics.length ? 'Name, Datum, Themen, Sprints' : e.subject ? 'Für dieses Fach gibt es in deinem Stoff noch keine Aufgaben' : 'Wähle ein Fach oder Themen, dann kannst du dafür üben');
   f.open = open && !topics.length;
   box.append(f);
   view.append(box);
@@ -227,7 +228,7 @@ function examForm(e, isNew, main = true) {
 
   const topicsBox = h('div');
   const chosen = [...e.topics];
-  const drawTopics = () => topicsBox.replaceChildren(topicPicker(subjectId(), chosen));
+  const drawTopics = () => topicsBox.replaceChildren(topicPicker(subjectId(), chosen, 'Lumen zählt dann nur die Tage bis zum Termin.'));
   subj.onchange = () => { if (subjectId() === shown) return; shown = subjectId(); chosen.length = 0; drawTopics(); };
   drawTopics();
   out.push(topicsBox);
@@ -241,7 +242,7 @@ function examForm(e, isNew, main = true) {
   }
   const spWrap = h('section', 'group');
   spWrap.append(h('h2', 'group-title', 'Sprints pro Tag'), h('p', 'muted small', 'Je 5 Minuten aus diesen Themen. Am Tag davor kommt ein Abschluss-Test.'), sp);
-  // Bei weit entfernten Prüfungen beginnen die Sprints erst später (von der ZP10-Eintragung gesetzt)
+  // Bei weit entfernten Prüfungen beginnen die Sprints erst später (beim Eintragen amtlicher Termine gesetzt)
   let lead = e.lead || 0;
   if (lead) {
     const lc = h('div', 'choices');
@@ -280,4 +281,4 @@ function examForm(e, isNew, main = true) {
 // Karte und heutige Runde richten sich sofort nach den Prüfungen
 export function changed() { resetUnstartedRound(); refreshUnlocks(); store.save(); }
 
-function field(text, el, tag = 'label') { const w = h(tag, 'field'); w.append(h('span', 'group-title', text), el); return w; }
+export function field(text, el, tag = 'label') { const w = h(tag, 'field'); w.append(h('span', 'group-title', text), el); return w; }

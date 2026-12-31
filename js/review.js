@@ -1,5 +1,5 @@
 // Fehlerheft, Suche, Wochenrückblick und kurze Hilfe beim ersten Öffnen.
-import { store, dayNum, dayKey, keyToNum, weekday, dayMinutes, extraMinutes } from './store.js';
+import { store, dayNum, keyToNum, weekday, dayMinutes, extraMinutes } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, row, group, toast } from './ui.js';
 import { navigate } from './nav.js';
@@ -63,10 +63,9 @@ const plain = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u0
 let index = null;
 function buildIndex() {
   const topics = content.topics.filter(t => !t.special && onMap(t) && (content.taskList[t.id] || []).length);
-  const ok = new Set(topics.map(t => t.id));
   index = {
     topics: topics.map(t => ({ t, key: plain(t.name + ' ' + (content.bySubject[t.subject] || {}).name) })),
-    tasks: Object.values(content.tasks).filter(t => ok.has(t.topic) && !t.text && !t.listen && t.type !== 'write').map(t => ({ t, key: plain(qText(t) + ' ' + (t.options ? t.options.join(' ') : '')) })),
+    tasks: topics.flatMap(t => content.taskList[t.id]).filter(t => !t.text && !t.listen && t.type !== 'write').map(t => ({ t, key: plain(qText(t) + ' ' + (t.options ? t.options.join(' ') : '')) })),
   };
 }
 
@@ -75,7 +74,7 @@ export function renderSearch(view, q0 = '') {
   const box = h('div', 'stack fade-in');
   box.append(pageHead('Suche', { back: ['/profil', 'Profil'] }));
   const inp = h('input', 'answer-input');
-  inp.type = 'search'; inp.placeholder = 'Thema oder Aufgabe, z. B. Brüche'; inp.value = q0; inp.maxLength = 60;
+  inp.type = 'search'; inp.placeholder = 'z. B. Brüche'; inp.value = q0; inp.maxLength = 60;
   inp.setAttribute('aria-label', 'Suchen'); inp.autocomplete = 'off'; inp.spellcheck = false;
   const res = h('div', 'stack');
   box.append(inp, res);
@@ -85,7 +84,7 @@ export function renderSearch(view, q0 = '') {
     res.replaceChildren();
     const words = plain(inp.value).split(/\s+/).filter(w => w.length >= 2);
     history.replaceState(null, '', '#' + back());
-    if (!words.length) { res.append(h('p', 'muted small', 'Gesucht wird in allen Themen und Aufgaben auf deiner Karte.')); return; }
+    if (!words.length) { res.append(h('p', 'muted small', 'Gesucht wird in allen Themen und Aufgaben aus deinem Stoff.')); return; }
     const hit = k => words.every(w => k.includes(w));
     const ts = index.topics.filter(x => hit(x.key)).map(x => x.t)
       .sort((a, b) => (topicChosen(b) - topicChosen(a)) || a.name.localeCompare(b.name)).slice(0, 12);
@@ -102,7 +101,7 @@ export function renderSearch(view, q0 = '') {
         const line = h('div', 'list-item');
         const left = h('div', 'row-text');
         const st = topicStats(t.id);
-        left.append(h('span', null, t.name), h('span', 'muted small', `${content.bySubject[t.subject].name} · ${Math.round(st.brightness * 100)} %${isUnlocked(t.id) ? '' : ' · noch nicht auf der Karte'}`));
+        left.append(h('span', null, t.name), h('span', 'muted small', `${content.bySubject[t.subject].name} · ${Math.round(st.brightness * 100)} %`));
         const acts = h('div', 'row tight');
         const learn = h('button', 'btn small-btn', 'Üben');
         learn.onclick = () => { const items = refreshSet(t.id, 5); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate(back()) }); };
@@ -140,8 +139,8 @@ export function renderSearch(view, q0 = '') {
 // ---------- Prüfungsmodus ----------
 // Mit Timer, ohne Tipps und Erklärungen, Auswertung am Ende.
 // onDone: nur wenn die Prüfung bis zum Ende geschrieben wurde
-export function startExam(topics, title, back, n = 10, onDone = null) {
-  const items = buildCheck(topics, n, 'exam');
+export function startExam(topics, title, back, n = 10, onDone = null, auswahl = {}) {
+  const items = buildCheck(topics, n, 'exam', auswahl);
   if (!items.length) { toast('Für diese Auswahl gibt es noch keine Aufgaben.'); return; }
   runSession({ items, exam: { secs: examSecs(items), title: 'Prüfungsmodus · ' + title }, rate: false, onEnd: ({ results, aborted } = {}) => { if (onDone && !aborted && results && results.length) onDone(results); navigate(back); } });
 }
@@ -194,7 +193,7 @@ export function renderWeek(view) {
 const HELP = {
   karte: 'Jeder Punkt ist ein Thema. Je heller er leuchtet, desto sicherer weißt du es morgen noch. Du siehst nur deinen eigenen Stoff. Themen aus früheren Klassen holst du mit „Themen zum Wiederholen hinzufügen“ dazu.',
   album: 'Hier siehst du, wie fest jede Aufgabe sitzt: Gelernt, Gefestigt (30 Tage), Sicher (90 Tage) und Eingebrannt (180 Tage, frei eingetippt).',
-  pruefen: 'Trag deine Prüfungen mit Datum ein. Lumen zählt die Tage und übt die Themen in den letzten zwei Wochen verstärkt.',
+  pruefen: 'Trag deine Prüfungen mit Datum ein. Bis dahin übst du ihre Themen jeden Tag in kurzen Sprints. In den letzten zwei Wochen kommen sie auch in der Tagesrunde öfter dran.',
   arbeit: 'Bis zum Termin übst du jeden Tag in kurzen Sprints von 5 Minuten. „Bereit“ zeigt, wie sicher du die Themen kannst. Am Tag davor kommt ein Abschluss-Test.',
 };
 export function helpOnce(key, floating = false) {
@@ -214,4 +213,3 @@ function rel(n) {
   const d = dayNum() - n;
   return d <= 0 ? 'heute' : d === 1 ? 'gestern' : `vor ${d} Tagen`;
 }
-export { rel as relDayText, dayKey };

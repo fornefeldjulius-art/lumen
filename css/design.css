@@ -154,3 +154,25 @@ html.dark [data-design=blau] { --stoff: #22325A; --bg: #0B1630; --knall: #6EA8FF
 
 /* Mehr Kontrast gewünscht: Farben ja, Muster nein */
 @media (prefers-contrast: more) { html[data-design] { --leo: none; --k-muster: initial; } }
+
+/* ---------- 8. Korrekturen ---------- */
+/* Meilenstein: In der Mitte liegt kein Muster unter dem Text */
+html[data-design] .flame-party::before { -webkit-mask: radial-gradient(ellipse 100% 62% at 50% 52%, transparent 62%, #000 118%); mask: radial-gradient(ellipse 100% 62% at 50% 52%, transparent 62%, #000 118%); }
+/* Meldungen im Dunkeln */
+html.dark[data-design] .toast { background: var(--text); color: var(--bg); }
+/* „Richtig oder falsch“: kein blauer Ring um die gewählte Antwort */
+html[data-design] :is(.opt, .chip, .choice).sel:is(.right, .wrong) { box-shadow: none; }
+/* „Fertig für heute“ in Pink: Schein in der Farbe des Designs */
+@keyframes atmen-design { 50% { box-shadow: 0 0 30px 12px rgba(var(--licht), .35); } }
+html[data-design=pink] .done-mark span { animation-name: atmen-design; }
+/* Uhr-Ansicht der Generalprobe: Kasten und Knopf im Hellen */
+html[data-design] .gp-uhr .gp-ton.gp-ton { background: color-mix(in srgb, var(--white) 10%, transparent); }
+html[data-design] .gp-uhr .btn.primary { background: var(--glow); border-color: var(--glow); color: var(--k-grund); }
+/* Duell: kleine Texte */
+html[data-design] :is(.duel-p span, .duel-p .small) { color: var(--k-text2); }
+/* Warnrand bei einer ungültigen Zahl, auch mit Fokus */
+html[data-design] .answer-input.wrong:focus { border-color: var(--bad); }
+/* Abdunkelung hinter Blättern */
+html[data-design] .sheet-bg { background: color-mix(in srgb, var(--k-grund) 35%, transparent); }
+/* „Mehr Kontrast“: Übungsbalken in Leo und Leo Pink */
+@media (prefers-contrast: more) { html[data-design^=leo] .s-top .bar > i { background: var(--knall); } }

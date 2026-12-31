@@ -3,6 +3,7 @@
  "name": "Mathe Mittlerer Schulabschluss",
  "long": "Bundesweit nach den KMK-Bildungsstandards (2022), alle fünf Leitideen",
  "region": "alle Bundesländer",
+ "baukasten": "mittel",
  "suggest": {
   "examTypes": [
    "ZP10",
@@ -15,16 +16,9 @@
  },
  "modi": [
   {
-   "label": "Prüfung üben · gewichtet nach Leitideen",
+   "label": "Gemischt üben · alle Leitideen",
    "n": 10,
-   "gewichte": {
-    "Funktionaler Zusammenhang": 31,
-    "Zahl": 23,
-    "Messen": 21,
-    "Raum und Form": 13,
-    "Daten und Zufall": 12
-   },
-   "note": "Mischung ungefähr wie in Abschlussprüfungen vieler Länder: 31 % Funktionaler Zusammenhang, 23 % Zahl, 21 % Messen, 13 % Raum und Form, 12 % Daten und Zufall."
+   "note": "Aufgaben reihum aus allen fünf Leitideen."
   },
   {
    "label": "Teil ohne Hilfsmittel üben",
@@ -39,28 +33,31 @@
    "note": "Brüche, Prozent und Zinsen, Terme, Potenzen und Wurzeln, Kopfrechnen.",
    "topics": [
     "msa-brueche",
-    "msa-prozent",
-    "msa-terme",
-    "msa-potenzen",
-    "msa-kopfrechnen"
-   ]
+    "ma-prozent",
+    "ma-terme",
+    "ma-potenzen",
+    "ma-kopf"
+   ],
+   "fach": "ma"
   },
   {
    "title": "Messen",
    "note": "Flächen, Körper, Einheiten, Trigonometrie.",
    "topics": [
-    "msa-flaechen",
+    "ma-flaechen",
     "msa-koerper",
-    "msa-trigonometrie"
-   ]
+    "ma-trigo"
+   ],
+   "fach": "ma"
   },
   {
    "title": "Raum und Form",
    "note": "Satz des Pythagoras, Ähnlichkeit, Strahlensätze, Maßstab.",
    "topics": [
-    "msa-pythagoras",
+    "ma-pythagoras",
     "msa-aehnlichkeit"
-   ]
+   ],
+   "fach": "ma"
   },
   {
    "title": "Funktionaler Zusammenhang",
@@ -68,19 +65,35 @@
    "topics": [
     "msa-gleichungen",
     "msa-lgs",
-    "msa-linear",
-    "msa-quadratisch",
-    "msa-exponential"
-   ]
+    "ma-linear",
+    "ma-quadratisch",
+    "ma-exponentiell"
+   ],
+   "fach": "ma"
   },
   {
    "title": "Daten und Zufall",
    "note": "Wahrscheinlichkeit, Baumdiagramme, Statistik und Diagramme.",
    "topics": [
-    "msa-wahrscheinlichkeit",
+    "ma-wahrsch",
     "msa-baumdiagramm",
-    "msa-statistik"
-   ]
+    "ma-statistik"
+   ],
+   "fach": "ma"
   }
- ]
+ ],
+ "dazu": [
+  {
+   "title": "Aufgaben mit Kontext",
+   "topics": [
+    "msa-kontexte"
+   ],
+   "fach": "ma"
+  }
+ ],
+ "arten": {
+  "kontext": [
+   "msa-kontexte"
+  ]
+ }
 }

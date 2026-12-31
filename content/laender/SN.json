@@ -1,24 +1,682 @@
 {
  "land": "SN",
  "name": "Sachsen",
+ "quellen": {
+  "termine": {
+   "titel": "Kultusministerium Sachsen, VwV Bedarf und Schuljahresablauf 2026/2027",
+   "url": "https://www.revosax.sachsen.de/vorschrift_gesamt/21547/49831.pdf",
+   "stand": "Fassung vom 08.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "sch-os": {
+   "titel": "Schulordnung Ober- und Abendoberschulen Sachsen, §§ 36, 46 und 47",
+   "url": "https://www.revosax.sachsen.de/vorschrift_gesamt/12053/49900.pdf",
+   "stand": "Fassung vom 01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "vwv-ab": {
+   "titel": "Kultusministerium Sachsen, VwV Abschlussprüfung Haupt- und Realschulabschluss",
+   "url": "https://www.revosax.sachsen.de/vorschrift_gesamt/17821/45742.pdf",
+   "stand": "Fassung vom 01.09.2023",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ma": {
+   "titel": "Lehrplan Oberschule Sachsen, Mathematik",
+   "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/67/LBki8uwfGrSWPImJne29",
+   "stand": "Ausgabe 2019, Datei vom 12.09.2025",
+   "geprueft": "2026-12-30"
+  },
+  "lp-en": {
+   "titel": "Lehrplan Oberschule Sachsen, Englisch",
+   "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/103/lNNc0Vwg9JUV4ALU7N9q",
+   "stand": "Ausgabe 2019, Datei vom 30.07.2024",
+   "geprueft": "2026-12-30"
+  },
+  "vwv-blf": {
+   "titel": "Kultusministerium Sachsen, VwV BEL 2026/2027 zur besonderen Leistungsfeststellung",
+   "url": "https://www.revosax.sachsen.de/vorschrift/21573-VwV-BEL-2026-2027",
+   "stand": "17.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-gy": {
+   "titel": "Lehrplan Gymnasium Sachsen, Mathematik",
+   "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/461/SPos4aG4oIhjKYDcHVW8",
+   "stand": "Ausgabe 2019, Datei vom 12.09.2025",
+   "geprueft": "2026-12-30"
+  },
+  "sogya": {
+   "titel": "Schulordnung Gymnasien Abiturprüfung Sachsen, Abiturprüfungsfächer",
+   "url": "https://www.revosax.sachsen.de/vorschrift/20003",
+   "stand": "Fassung vom 15.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Kultusministerium Sachsen, VwV Abiturprüfung 2027",
+   "url": "https://www.revosax.sachsen.de/vorschrift_gesamt/21215/48147.pdf",
+   "stand": "06.05.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Kultusministerium Sachsen, VwV Abiturprüfung 2028",
+   "url": "https://www.revosax.sachsen.de/vorschrift_gesamt/21595/49852.pdf",
+   "stand": "Fassung vom 01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-bg": {
+   "titel": "Lehrplan Berufliches Gymnasium Sachsen, Mathematik",
+   "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/183/LpA8fO0l8cf8EjT4GVYR",
+   "stand": "Ausgabe 2020/2021, Datei vom 10.01.2025",
+   "geprueft": "2026-12-30"
+  },
+  "bg-27": {
+   "titel": "Kultusministerium Sachsen, VwV Vorbereitung Abiturprüfungen am Beruflichen Gymnasium 2027",
+   "url": "https://www.revosax.sachsen.de/vorschrift_gesamt/21301/48541.pdf",
+   "stand": "21.07.2025",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Realschulabschluss",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "sn-hsa",
+   "name": "Hauptschulabschluss",
+   "lang": "Hauptschulabschluss nach Klasse 9",
+   "amtlich": "Abschlussprüfung zum Erwerb des Hauptschulabschlusses",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Hauptschulabschluss",
+   "abschluss": "ESA",
+   "quelle": ["sch-os", "vwv-ab"],
+   "hinweis": "Für den qualifizierenden Hauptschulabschluss schreibst du dieselbe Prüfung. Dazu kommen zwei mündliche Prüfungen. Aus dem Realschulbildungsgang schreibt sie nur mit, wer einen Antrag stellt.",
+   "fuer": [{ "schulen": ["Oberschule", "Gemeinschaftsschule", "Sonstige"], "klassen": [9] }],
+   "jahre": {
+    "2027": {
+     "uhr": "8:00",
+     "quelle": "termine",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-12", "nach": "2027-06-16" },
+      { "fach": "en", "datum": "2027-05-10", "nach": "2027-06-14" },
+      { "fach": "ma", "datum": "2027-05-14", "nach": "2027-06-18" }
+     ],
+     "dazu": [
+      { "name": "Praktischer Teil Englisch", "von": "2027-05-26", "bis": "2027-06-09" },
+      { "name": "Mündliche Prüfungen", "von": "2027-06-10", "bis": "2027-07-01" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 180,
+     "teile": [
+      { "name": "Teil 1: Textverständnis", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur"] },
+      { "name": "Teil 2: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"], "fehlt": "die gestaltende Schreibaufgabe" }
+     ],
+     "hinweis": "Teil 1: mehrere Aufgaben zu einem Text. Teil 2: eine von zwei Schreibaufgaben, erörternd oder gestaltend. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 90,
+     "teile": [
+      {
+       "name": "Hören, Lesen, Schreiben",
+       "min": 90,
+       "hilfen": "zweisprachiges Wörterbuch, Grammatik zum Nachschlagen, Rechtschreibwörterbuch",
+       "art": ["hoeren", "lesen", "schreiben"]
+      }
+     ],
+     "hinweis": "Drei Abschnitte: Hörverstehen, Leseverstehen und Schreiben, dazu kommen kurze Übertragungen zwischen Deutsch und Englisch. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit. An einem anderen Tag folgt der praktische Teil: ein Gespräch zu zweit, etwa 20 Minuten."
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 180,
+     "teile": [
+      { "name": "Teil 1", "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Teil 2",
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Tabellen- und Formelsammlung, Zeichengeräte, Rechtschreibwörterbuch",
+       "art": ["mit"]
+      }
+     ],
+     "hinweis": "Teil 1: nur Pflichtaufgaben. Teil 2: Pflichtaufgaben und eine von zwei Wahlaufgaben. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    }
+   },
+   "stoff": {
+    "ma": { "dazu": ["ma-trigo", "+kegelkugel", "+zweigeraden"], "ohne": ["+kosinustangens", "+kugel"], "quelle": "lp-ma" },
+    "de": { "schreiben": ["stellungnahme"], "quelle": "vwv-ab" },
+    "en": { "ohne": ["me-reported", "me-passive", "me-gerund", "+if3", "+whose", "+vorvergangenheit"], "quelle": "lp-en" }
+   }
   },
   {
-   "id": "abitur",
-   "name": "Abitur",
+   "id": "sn-rsa",
+   "name": "Realschulabschluss",
+   "lang": "Realschulabschluss nach Klasse 10",
+   "amtlich": "Abschlussprüfung zum Erwerb des Realschulabschlusses",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Realschulabschluss",
+   "abschluss": "MSA",
+   "quelle": ["sch-os", "vwv-ab"],
+   "hinweis": "Schriftlich schreibst du Deutsch, Mathe, Englisch und eine Naturwissenschaft, die du selbst wählst. Dazu kommt eine mündliche Prüfung.",
+   "fuer": [{ "schulen": ["Oberschule", "Sonstige"], "klassen": [10], "ueblich": [10] }, { "schulen": ["Gemeinschaftsschule"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": "8:00",
+     "quelle": "termine",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-12", "nach": "2027-06-16" },
+      { "fach": "en", "datum": "2027-05-10", "nach": "2027-06-14" },
+      { "fach": "ma", "datum": "2027-05-14", "nach": "2027-06-18" },
+      { "fach": "bio", "einzeln": true, "datum": "2027-05-20", "nach": "2027-06-22" },
+      { "fach": "ch", "einzeln": true, "datum": "2027-05-21", "nach": "2027-06-22" },
+      { "fach": "ph", "einzeln": true, "datum": "2027-05-21", "nach": "2027-06-22" }
+     ],
+     "dazu": [
+      { "name": "Praktischer Teil Englisch", "von": "2027-05-26", "bis": "2027-06-09" },
+      { "name": "Mündliche Prüfungen", "von": "2027-06-10", "bis": "2027-07-01" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 240,
+     "teile": [
+      { "name": "Teil 1: Textverständnis", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur"] },
+      { "name": "Teil 2: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"], "fehlt": "die gestaltende Schreibaufgabe" }
+     ],
+     "hinweis": "Teil 1: mehrere Aufgaben zu einem Text. Teil 2: eine von drei Schreibaufgaben, erörternd oder gestaltend. Auch „Faust I“ (Goethe), „Taras Augen“ (Bendixen) und „Bis die Sterne zittern“ (Herwig) können drankommen. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 180,
+     "teile": [
+      {
+       "name": "Hören, Lesen, Schreiben",
+       "min": 180,
+       "hilfen": "zweisprachiges Wörterbuch, Grammatik zum Nachschlagen, Rechtschreibwörterbuch",
+       "art": ["hoeren", "lesen", "schreiben"]
+      }
+     ],
+     "hinweis": "Drei Abschnitte: Hörverstehen, Leseverstehen und Schreiben, dazu kommen kurze Übertragungen zwischen Deutsch und Englisch. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit. An einem anderen Tag folgt der praktische Teil: ein Gespräch zu zweit, etwa 25 Minuten nach 10 Minuten Vorbereitung."
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 240,
+     "teile": [
+      { "name": "Teil 1", "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Teil 2",
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Tabellen- und Formelsammlung, Zeichengeräte, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "Sinus- und Kosinussatz"
+      }
+     ],
+     "hinweis": "Teil 1: nur Pflichtaufgaben. Teil 2: Pflichtaufgaben und eine von drei Wahlaufgaben. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 150,
+     "teile": [
+      {
+       "name": "Teil 1 und Teil 2",
+       "min": 150,
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Tabellen- und Formelsammlung, Zeichengeräte, Bestimmungsbuch, Rechtschreibwörterbuch"
+      }
+     ],
+     "hinweis": "Teil 1: Pflichtaufgaben. Teil 2: eine von drei Wahlaufgaben, dabei ist auch eine mit eigenem Experiment. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 150,
+     "teile": [
+      {
+       "name": "Teil 1 und Teil 2",
+       "min": 150,
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Tabellen- und Formelsammlung, Zeichengeräte, Periodensystem, Rechtschreibwörterbuch"
+      }
+     ],
+     "hinweis": "Teil 1: Pflichtaufgaben, eine davon zu einem vorgeführten Experiment. Teil 2: eine von drei Wahlaufgaben, dabei ist auch eine mit eigenem Experiment. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": ["sch-os", "vwv-ab"],
+     "gesamt": 150,
+     "teile": [
+      {
+       "name": "Teil 1 und Teil 2",
+       "min": 150,
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Tabellen- und Formelsammlung, Zeichengeräte, Sternkarte, Rechtschreibwörterbuch"
+      }
+     ],
+     "hinweis": "Teil 1: Pflichtaufgaben, eine davon zu einem vorgeführten Experiment. Teil 2: eine von drei Wahlaufgaben, dabei ist auch eine mit eigenem Experiment. Dazu kommen in der Regel 15 Minuten zum Einlesen, sie zählen nicht zur Arbeitszeit."
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+binom", "+boxplot", "+potenzgesetze"], "quelle": "lp-ma" },
+    "de": { "schreiben": ["stellungnahme"], "quelle": "vwv-ab" },
+    "en": { "quelle": "vwv-ab" }
+   }
+  },
+  {
+   "id": "sn-blf",
+   "name": "Besondere Leistungsfeststellung",
+   "lang": "Besondere Leistungsfeststellung in Klasse 10",
+   "amtlich": "Besondere Leistungsfeststellung",
+   "kurz": "Leistungsfeststellung",
+   "bis": "zur Besonderen Leistungsfeststellung",
+   "abschluss": "MSA",
+   "quelle": "vwv-blf",
+   "hinweis": "Geschrieben wird in der ersten und zweiten Stunde, in Deutsch auch in der dritten. Die Note zählt doppelt so viel wie die einer Klassenarbeit.",
+   "fuer": [{ "schulen": ["Gymnasium"], "klassen": [10], "ueblich": true }, { "schulen": ["Gemeinschaftsschule"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine",
+     "termine": [
+      { "fach": "de", "datum": "2027-03-01", "nach": "2027-03-15" },
+      { "fach": "en", "datum": "2027-03-03", "nach": "2027-03-17" },
+      { "fach": "ma", "datum": "2027-03-05", "nach": "2027-03-19" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "vwv-blf",
+     "hinweis": "Du bearbeitest eine von zwei Aufgaben: einen literarischen Text interpretieren oder einen Sachtext erörtern. Die Zeit zum Lesen und Auswählen ist dabei.",
+     "gesamt": 135,
+     "teile": [
+      {
+       "name": "Eine von zwei Aufgaben",
+       "min": 135,
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "die Erörterung eines Sachtextes"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "vwv-blf",
+     "hinweis": "Schreiben nimmt mindestens die halbe Zeit ein und zählt auch mindestens die Hälfte.",
+     "gesamt": 90,
+     "teile": [
+      {
+       "name": "Hören, Lesen, Schreiben",
+       "min": 90,
+       "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+       "art": ["hoeren", "lesen", "schreiben"]
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "vwv-blf",
+     "gesamt": 90,
+     "hinweis": "Wann du Teil A abgibst, entscheidest du in den ersten 25 Minuten selbst. Danach bekommst du die Hilfsmittel für Teil B. Aus Klasse 10 kommen Zufallsgrößen, Umkehrfunktionen, Logarithmus, Zahlenfolgen und Zinsrechnung nicht dran.",
+     "teile": [
+      { "name": "Teil A", "max": 25, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Teil B",
+       "hilfen": "Mathe-Software (CAS/MMS), Tabellen- und Formelsammlung, Zeichengeräte, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "Sinus- und Kosinussatz"
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+boxplot"], "quelle": "lp-gy" },
+    "de": { "schreiben": ["analyse"], "quelle": "vwv-blf" },
+    "en": { "quelle": "vwv-blf" }
+   }
+  },
+  {
+   "id": "sn-abitur",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "name": "Abitur",
+   "quelle": "sogya",
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs. Dazu kommen zwei mündliche Prüfungen. Deutsch und Mathe sind auf jeden Fall dabei, schriftlich oder mündlich.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gemeinschaftsschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine",
+     "termine": [
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-06-02" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-20" },
+      { "fach": "erd", "name": "Geographie", "niveau": "gA", "datum": "2027-04-23", "nach": "2027-05-13" },
+      { "fach": "pol", "name": "Gemeinschaftskunde", "niveau": "gA", "datum": "2027-04-23", "nach": "2027-05-13" },
+      { "fach": "gesch", "datum": "2027-04-26", "nach": "2027-05-19" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-21" },
+      { "fach": "en", "niveau": "eA", "datum": "2027-04-30", "nach": "2027-05-26" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-24" },
+      { "fach": "bio", "datum": "2027-05-11", "nach": "2027-05-28" }
+     ],
+     "dazu": [
+      { "name": "Praktischer Teil Englisch", "von": "2027-04-29", "bis": "2027-04-29" },
+      { "name": "Mündliche Prüfungen", "von": "2027-05-13", "bis": "2027-06-04" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["abi-27", "abi-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Lesen und Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, Textausgabe, wenn deine Aufgabe eine braucht",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, Textausgabe, wenn deine Aufgabe eine braucht",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "Leistungskurs: „Landnahme“ (Hein), „Maria Stuart“ (Schiller), „Woyzeck“ (Büchner), „Heimsuchung“ (Erpenbeck), „In der Strafkolonie“ (Kafka), „Medea“ (Euripides) und „Medea. Stimmen“ (Wolf). Grundkurs: „In seiner frühen Kindheit ein Garten“ (Hein), „Der Sandmann“ (Hoffmann), „Heimsuchung“ (Erpenbeck), „Medea“ (Euripides) und „Der Besuch der alten Dame“ (Dürrenmatt)",
+      "2028": "Leistungskurs: „Landnahme“ (Hein), „Maria Stuart“ (Schiller), „Woyzeck“ (Büchner), „Heimsuchung“ (Erpenbeck), „In der Strafkolonie“ (Kafka), „Medea“ (Euripides) und „Medea. Stimmen“ (Wolf). Grundkurs: „In seiner frühen Kindheit ein Garten“ (Hein), „Der Sandmann“ (Hoffmann), „Heimsuchung“ (Erpenbeck), „Medea“ (Euripides) und „Der Besuch der alten Dame“ (Dürrenmatt)"
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["abi-27", "abi-28"],
+     "hinweis": "Wann du Teil A abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel für Teil B.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Mathe-Software (CAS/MMS), Formelsammlung des IQB, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Mathe-Software (CAS/MMS), Formelsammlung des IQB, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Konfidenzintervalle"
+        }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["abi-27", "abi-28"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Der praktische Teil ist ein Gespräch zu zweit, etwa 20 Minuten, ohne Wörterbuch.",
+       "gesamt": 285,
+       "teile": [
+        {
+         "name": "Schreibaufgabe und Sprachmittlung",
+         "min": 285,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": { "satz": "Englisch wird schriftlich nur im Leistungskurs geprüft." }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["abi-27", "abi-28"],
+     "hinweis": "Du bearbeitest drei von vier Aufgaben, genau eine davon hat einen praktischen Teil. Für den gibt es 15 Minuten dazu. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "dazu": 15,
+         "hilfen": "Mathe-Software (CAS/MMS), Zeichengeräte, Pflanzenbestimmungsbuch, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "dazu": 15,
+         "hilfen": "Mathe-Software (CAS/MMS), Zeichengeräte, Pflanzenbestimmungsbuch, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["abi-27", "abi-28"],
+     "hinweis": "Du bearbeitest drei von vier Aufgaben, genau eine davon hat einen praktischen Teil. Für den gibt es 15 Minuten dazu. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "dazu": 15,
+         "hilfen": "Mathe-Software (CAS/MMS), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "dazu": 15,
+         "hilfen": "Mathe-Software (CAS/MMS), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["abi-27", "abi-28"],
+     "hinweis": "Du bearbeitest drei von vier Aufgaben, genau eine davon hat einen praktischen Teil. Für den gibt es 15 Minuten dazu. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "dazu": 15,
+         "hilfen": "Mathe-Software (CAS/MMS), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "dazu": 15,
+         "hilfen": "Mathe-Software (CAS/MMS), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "gA": { "dazu": ["+kettenregel", "+lnfunktion", "st-hypothesentest", "+hypothese", "ag-abstaende", "+geradeebene"], "ohne": ["+abstandgerade"] },
+     "quelle": "lp-gy"
+    },
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": ["abi-27", "abi-28"] }
+   }
+  },
+  {
+   "id": "sn-abitur-bg",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": "bg-27",
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs. Der zweite Leistungskurs ist ein berufliches Fach.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine",
+     "termine": [
+      { "fach": "ph", "niveau": "gA", "datum": "2027-04-20", "nach": "2027-05-28" },
+      { "fach": "profil", "name": "Beruflicher Leistungskurs", "niveau": "eA", "datum": "2027-04-23", "nach": "2027-05-25" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-24" },
+      { "fach": "en", "niveau": "eA", "datum": "2027-04-30", "nach": "2027-05-27" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-26" }
+     ],
+     "dazu": [
+      { "name": "Praktischer Teil Englisch", "von": "2027-04-29", "bis": "2027-04-29" },
+      { "name": "Mündliche Prüfungen", "von": "2027-05-10", "bis": "2027-05-21" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "bg-27",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Dazu kommen 15 Minuten zum Einlesen und Auswählen.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine von vier Aufgaben", "min": 300, "hilfen": "Rechtschreibwörterbuch, Textausgabe ohne Kommentar", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 240,
+       "teile": [
+        { "name": "Eine von vier Aufgaben", "min": 240, "hilfen": "Rechtschreibwörterbuch, Textausgabe ohne Kommentar", "art": ["aufsatz"] }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "Leistungskurs: „Der zerbrochene Krug“ (Kleist), „Woyzeck“ (Büchner), „Irrungen, Wirrungen“ (Fontane), „Der gute Mensch von Sezuan“ (Brecht) und „Heimsuchung“ (Erpenbeck). Grundkurs: „Der zerbrochene Krug“ (Kleist), „Der Trafikant“ (Seethaler) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "bg-27",
+     "hinweis": "Teil A: Pflichtaufgaben und zwei Wahlaufgaben, die Höchstzeit enthält schon 15 Minuten zum Einlesen. Teil B: je eine Aufgabe aus Analysis, Vektorgeometrie oder Linearer Algebra und Stochastik. Dazu kommen 15 Minuten zum Einlesen und Auswählen.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Mathe-Software (CAS/MMS), Formelsammlung des IQB, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 240,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        { "name": "Teil B", "hilfen": "Mathe-Software (CAS/MMS), Formelsammlung des IQB, Zeichengeräte, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "bg-27",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Dazu kommen 15 Minuten zum Einlesen und Auswählen. Der praktische Teil ist ein Gespräch zu zweit, 20 Minuten.",
+       "gesamt": 270,
+       "teile": [
+        {
+         "name": "Schreibaufgabe und Sprachmittlung",
+         "min": 270,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": { "satz": "Englisch wird schriftlich nur im Leistungskurs geprüft." }
+     }
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": "bg-27",
+     "hinweis": "Du bearbeitest zwei Aufgaben mit Material und eine von zwei Aufgaben mit Experiment. Die 15 Minuten für den Aufbau sind dabei. Dazu kommen 15 Minuten zum Einlesen und Auswählen.",
+     "gesamt": 255,
+     "teile": [
+      {
+       "name": "Eine Prüfung am Stück",
+       "min": 255,
+       "hilfen": "Mathe-Software (CAS/MMS), Formelsammlung des IQB, Rechtschreibwörterbuch",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": {
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "bg-27" },
+     "gA": {
+      "dazu": ["st-hypothesentest", "+hypothese"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "bg-27" }
+     },
+     "quelle": ["bg-27", "lp-bg"]
+    },
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": "bg-27" },
+    "ph": { "quelle": "bg-27" }
+   }
   }
  ]
 }

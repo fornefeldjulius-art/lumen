@@ -113,10 +113,13 @@ html.dark .btn.primary { background: var(--glow); color: #0B1630; border-color: 
 .stack-s { display: grid; gap: var(--s2); }
 .row { display: flex; align-items: center; gap: var(--s3); }
 .row.tight { gap: var(--s2); flex: none; }
+.focus-add { flex-wrap: wrap; }
+.focus-add .answer-input { flex: 1 1 calc(190px * var(--fs, 1)); }
 /* Knöpfe rutschen unter den Text, wenn daneben zu wenig Platz ist */
 .list-item:has(> .row.tight) { flex-wrap: wrap; }
 .list-item:has(> .row.tight) > .row-text { flex: 1 1 120px; overflow-wrap: anywhere; hyphens: auto; }
 .list-item > .row.tight { margin-left: auto; }
+.list-item.modul:has(> .row.tight) > .row-text { flex-basis: 170px; }
 .spread { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-l); padding: var(--s5); }
 .card.navy { background: var(--navy); color: #E9EEF7; border-color: var(--navy); }
@@ -322,7 +325,8 @@ html.dark .cell.pick { background: #C9D3E6; border-color: #C9D3E6; }
 .task-box { white-space: pre-line; }
 .offscreen { position: fixed; left: -9999px; opacity: 0; }
 .sheet-close { position: absolute; top: 10px; right: 12px; width: 44px; height: 44px; border-radius: var(--r-s); border: 0; background: var(--bg); color: var(--muted); font-size: var(--t-xl); line-height: 1; cursor: pointer; }
-.toast { pointer-events: none; position: fixed; left: 0; right: 0; margin: 0 auto; width: max-content; bottom: calc(96px + var(--safe-b)); background: var(--navy); color: #fff; padding: var(--s3) var(--s4); border-radius: var(--r-s); font-size: var(--t-s); z-index: 60; animation: fadeIn .25s var(--ease) both; max-width: 90vw; text-align: center; }
+.toasts { pointer-events: none; position: fixed; left: 0; right: 0; bottom: calc(96px + var(--safe-b)); display: grid; justify-items: center; gap: var(--s2); z-index: 60; }
+.toast { width: max-content; background: var(--navy); color: #fff; padding: var(--s3) var(--s4); border-radius: var(--r-s); font-size: var(--t-s); animation: fadeIn .25s var(--ease) both; max-width: 90vw; text-align: center; }
 html.dark .toast { background: #E9EEF7; color: #0B1630; }
 /* Wissensalbum */
 .tiers { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s2); }
@@ -334,10 +338,11 @@ html.dark .toast { background: #E9EEF7; color: #0B1630; }
 .tier.t4::before { background: #E0A92E; }
 .tier b { display: block; font-size: var(--t-l); }
 .tier span { font-size: var(--t-xs); color: var(--muted); }
-.album-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
+.album-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
 .acard { border-radius: var(--r-m); padding: var(--s3); min-height: 96px; display: flex; flex-direction: column; justify-content: space-between; gap: var(--s2); cursor: pointer; border: 1px solid var(--line); background: var(--card); text-align: left; }
-.acard .aq { font-size: var(--t-s); line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.acard .aq { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; font-size: var(--t-s); line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .acard .at { font-size: var(--t-xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+@media (max-width: 350px) { html.fs-l .acard .at { font-size: calc(var(--t-xs) * .9); letter-spacing: 0; } } /* „Eingebrannt“ passt sonst nicht */
 .acard.g1 { border-color: #C9CED8; } .acard.g1 .at { color: #8A94A6; }
 .acard.g2 { background: linear-gradient(145deg, #FFFFFF, #E9EDF3); border-color: #B9C1CE; color: #0F1E3D; } .acard.g2 .at { color: #6B7587; }
 .acard.g3 { background: #0F1E3D; border-color: #0F1E3D; color: #E9EEF7; } .acard.g3 .at { color: #6EA8FF; }
@@ -349,7 +354,7 @@ html.dark .toast { background: #E9EEF7; color: #0B1630; }
 .duel-p { display: grid; justify-items: center; gap: var(--s1); min-width: 96px; opacity: .75; }
 .duel-p b { font-size: var(--t-num); font-weight: 300; line-height: 1.1; }
 .duel-p span { color: #C9D3E6; }
-.duel-p .small { font-size: var(--t-xs); color: #8A94A6; }
+.duel-p .small { font-size: var(--t-xs); }
 .duel-p.win { opacity: 1; }
 .duel-p.win b { color: #6EA8FF; text-shadow: 0 0 18px rgba(110,168,255,.6); }
 .duel-vs { font-size: var(--t-2xl); color: #8A94A6; }
@@ -395,8 +400,9 @@ select.date-input { color: var(--text); }
 .memo-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s4); margin-bottom: var(--s4); display: grid; gap: var(--s2); font-size: var(--t-l); }
 
 /* Länder-Profil auf „Prüfen“ */
-.exam-info { border-top: 1px solid var(--line, rgba(127,127,127,.2)); padding: var(--s3) 0; }
-.exam-info summary { cursor: pointer; font-weight: 600; list-style-position: inside; min-height: 44px; padding: var(--s3) 0; }
+.exam-info { border-top: 1px solid var(--line, rgba(127,127,127,.2)); padding: var(--s3) 0; overflow-wrap: anywhere; } /* lange Web-Adressen */
+.quelle a { color: inherit; padding: 14px 0; } /* Tippfläche über die Zeile hinaus */
+.exam-info summary { position: relative; cursor: pointer; font-weight: 600; list-style-position: inside; min-height: 44px; padding: var(--s3) 0; }
 .tl-gap { height: 10px; }
 
 /* ---------- Kindermodus (Klasse 1–4): gleiche Optik, größer und ruhiger ---------- */
@@ -444,11 +450,12 @@ body.kid .card { border-radius: var(--r-xl); }
 /* Fokus-Zeile und Arbeits-Modus */
 .home > .card:has(.focus-line) { gap: var(--s3); padding-bottom: var(--s2); }
 .work-card { display: grid; gap: var(--s3); }
+.work-name { width: 100%; color: var(--text); }
 .focus-line { display: flex; align-items: center; justify-content: center; gap: var(--s2); min-height: 44px; }
 .focus-on { font-weight: 600; }
 .focus-x { min-width: 44px; min-height: 44px; border: 0; background: transparent; color: var(--muted); font-size: var(--t-m); cursor: pointer; }
 .toggle-row { display: flex; align-items: center; gap: var(--s3); min-height: 44px; }
-.toggle-row input { width: 22px; height: 22px; }
+.toggle-row input { width: 22px; height: 22px; flex: none; }
 
 /* ---------- Update 2, Teil 5: Benutzerfreundlichkeit ---------- */
 summary { min-height: 44px; padding: var(--s3) 0; box-sizing: border-box; cursor: pointer; }
@@ -458,6 +465,8 @@ summary { min-height: 44px; padding: var(--s3) 0; box-sizing: border-box; cursor
 .go-btn span { font-size: var(--t-s); font-weight: 500; opacity: .85; }
 .goal-row { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--s3); }
 .goal-row > :only-child { grid-column: 1 / -1; }
+/* „Eintragen“ passt sonst nicht */
+@media (max-width: 350px) { html.fs-l .goal-row { grid-template-columns: 1fr; } html:not(.fs-l) .exam-mini { padding-left: var(--s2); padding-right: var(--s2); } }
 .goal-card b { font-size: var(--t-m); }
 .goal-card { display: flex; align-items: center; gap: var(--s3); padding: var(--s4); width: 100%; text-align: left; font: inherit; color: var(--text); }
 button.goal-card { cursor: pointer; }
@@ -521,6 +530,7 @@ html.dark .profile-row.me .avatar { background: var(--glow); color: #0B1630; }
 /* ---------- Update 3: einheitliche Bausteine (js/ui.js: pageHead, group, row, fold, empty) ---------- */
 .page-head { display: grid; gap: var(--s2); min-width: 0; }
 .page-head h1, .row-title, .row-sub, .list-item > span { overflow-wrap: anywhere; hyphens: auto; }
+.card h2 { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphenate-limit-before: 8; -webkit-hyphenate-limit-after: 6; hyphenate-limit-chars: 16 8 6; } /* trennt nur sehr lange Wörter, z. B. „Werkrealschulabschlussprüfung“ */
 .group { display: grid; gap: var(--s2); }
 /* leere Platzhalter nehmen keinen Abstand ein. Nur diese Elemente: Eingabefelder gelten immer als „leer“ */
 .stack > div:empty, .stack > p:empty, .stack > section:empty { display: none; }

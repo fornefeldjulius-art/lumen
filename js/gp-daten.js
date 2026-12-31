@@ -1,6 +1,6 @@
 // Generalprobe: Dateien der Proben laden, offline bereithalten und mit Lernzeit, Flamme und Tagesrunde verbinden.
 // Inhalte der Proben kommen nie in content.tasks, Suche, Karte oder Tagesrunde.
-import { content } from './content.js';
+import { content, themaId } from './content.js';
 import { store, dayKey, dayNum } from './store.js';
 import { NS } from './ns.js';
 import { wahlVon } from './gp-punkte.js';
@@ -18,7 +18,7 @@ export async function probenListe() {
 }
 export async function probe(id) { return (await probenListe()).find(p => p.id === id) || null; }
 export async function profile() {
-  if (!nw) nw = (await (await fetch(new URL('../content/laender/NW.json', import.meta.url), { cache: 'no-cache' })).json()).pruefungen.filter(p => p.probe);
+  if (!nw) nw = (await (await fetch(new URL('../content/laender/NW.json', import.meta.url), { cache: 'no-cache' })).json()).generalprobe.filter(p => p.probe);
   return nw;
 }
 // P für eine Probe. Beim Testlauf steht es in seiner eigenen Datei.
@@ -151,7 +151,7 @@ export function schrittGutschreiben(v, schritt, minuten, jetzt = Date.now()) {
 // Themen der drei nächsten Schritte: eine Woche lang etwa 30 Prozent der Tagesrunde
 export function themenNachProbe(v, ids, jetzt = Date.now()) {
   if (v.probe === 'testlauf') return;
-  const topics = [...new Set(ids)].filter(t => content.byTopic[t]).slice(0, 12);
+  const topics = [...new Set(ids.map(themaId))].filter(t => content.byTopic[t]).slice(0, 12);
   const alt = (store.state.nach || []).filter(x => x.v !== v.id);
   store.state.nach = topics.length ? [{ v: v.id, topics, bis: dayNum(new Date(jetzt)) + 7 }, ...alt].slice(0, 6) : alt;
   store.save();

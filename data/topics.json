@@ -74,7 +74,8 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-dassdas"
   },
   {
    "id": "de-komma",
@@ -92,7 +93,8 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-komma"
   },
   {
    "id": "de-gross",
@@ -110,7 +112,14 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-gross",
+   "gleich": {
+    "mdgk-001": "dg01",
+    "mdgk-002": "dg02",
+    "mdgk-004": "dg03",
+    "mdgk-006": "dg06"
+   }
   },
   {
    "id": "de-zeiten",
@@ -128,7 +137,8 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-zeitformen"
   },
   {
    "id": "de-zusammen",
@@ -148,7 +158,11 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-getrennt",
+   "gleich": {
+    "mdgz-001": "dz01"
+   }
   },
   {
    "id": "de-satzglieder",
@@ -168,7 +182,11 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-satzglieder",
+   "gleich": {
+    "mdsg-014": "ds05"
+   }
   },
   {
    "id": "de-passiv",
@@ -188,12 +206,13 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-passiv"
   },
   {
    "id": "de-konjunktiv",
    "subject": "de",
-   "name": "Konjunktiv I",
+   "name": "Konjunktiv und indirekte Rede",
    "file": "de-konjunktiv.json",
    "requires": [
     "de-zeiten"
@@ -208,7 +227,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-konjunktiv"
   },
   {
    "id": "de-lesen",
@@ -226,7 +246,8 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-lesen-sachtext"
   },
   {
    "id": "de-operatoren",
@@ -245,7 +266,8 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "md-operatoren"
   },
   {
    "id": "de-schreiben",
@@ -328,7 +350,8 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-kopfrechnen"
   },
   {
    "id": "ma-prozent",
@@ -347,7 +370,8 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-prozent"
   },
   {
    "id": "ma-terme",
@@ -366,12 +390,13 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-terme"
   },
   {
    "id": "ma-potenzen",
    "subject": "ma",
-   "name": "Potenzen",
+   "name": "Potenzen und Wurzeln",
    "file": "ma-potenzen.json",
    "requires": [
     "ma-kopf"
@@ -384,7 +409,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-potenzen"
   },
   {
    "id": "ma-flaechen",
@@ -404,7 +430,11 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-flaechen",
+   "gleich": {
+    "mfl-018": "mf06"
+   }
   },
   {
    "id": "ma-pythagoras",
@@ -424,7 +454,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-pythagoras"
   },
   {
    "id": "ma-wahrsch",
@@ -442,7 +473,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-wahrscheinlichkeit"
   },
   {
    "id": "ma-linear",
@@ -463,12 +495,16 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-linear",
+   "gleich": {
+    "mli-001": "ml04"
+   }
   },
   {
    "id": "ma-quadratisch",
    "subject": "ma",
-   "name": "Quadratische Funktionen",
+   "name": "Quadratische Funktionen und Gleichungen",
    "file": "ma-quadratisch.json",
    "requires": [
     "ma-linear"
@@ -484,7 +520,8 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-quadratisch"
   },
   {
    "id": "ma-exponentiell",
@@ -506,7 +543,8 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-exponential"
   },
   {
    "id": "ma-trigo",
@@ -527,7 +565,11 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-trigonometrie",
+   "gleich": {
+    "mtr-013": "mr15"
+   }
   },
   {
    "id": "ma-statistik",
@@ -546,7 +588,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "msa-statistik"
   },
   {
    "id": "abi-ma-analysis",
@@ -654,7 +697,7 @@
   {
    "id": "en-travel",
    "subject": "en",
-   "name": "Travel: UK & Canada",
+   "name": "Travel",
    "file": "en-travel.json",
    "requires": [],
    "grades": [
@@ -667,7 +710,8 @@
    "level": 1,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "me-travel"
   },
   {
    "id": "en-media",
@@ -687,7 +731,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "me-media"
   },
   {
    "id": "en-environment",
@@ -707,7 +752,8 @@
    "level": 2,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "me-environment"
   },
   {
    "id": "en-falsefriends",
@@ -745,7 +791,8 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "me-reading"
   },
   {
    "id": "en-hoeren",
@@ -763,7 +810,8 @@
    "level": 3,
    "schools": [
     "all"
-   ]
+   ],
+   "auch": "me-listening"
   },
   {
    "id": "en-grammar",

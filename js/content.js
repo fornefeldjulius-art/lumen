@@ -1,6 +1,8 @@
-// Lädt die Themen (data/topics.json), alle Aufgaben-Dateien (data/tasks/*.json),
-// die Lernpakete (content/packs/*.json) und die Länder-Profile (content/laender/*.json).
+// Lädt die Themen (data/topics.json), alle Aufgaben-Dateien (data/tasks/*.json), die Lernpakete (content/packs/*.json)
+// und die Prüfungen der Bundesländer (content/laender/*.json).
 import { convertPack } from './packs.js';
+import { setLaender } from './schule.js';
+import { baueModule } from './pruefung.js';
 export const content = {
   subjects: [],
   topics: [],
@@ -8,14 +10,17 @@ export const content = {
   bySubject: {}, // subjectId -> Subject
   tasks: {},     // taskId -> Task (mit .topic)
   taskList: {},  // topicId -> [Task]
+  alias: {},     // Thema, das in einem anderen aufgeht -> dieses Thema (Feld „auch“ in data/topics.json), z. B. md-komma -> de-komma
+  gleich: {},    // Aufgabe, die es im anderen Thema wortgleich gibt -> diese Aufgabe (Feld „gleich“). Sie steht nicht noch einmal in der Liste.
+  klasse: () => 10, // Klasse, für die die Aufgabenlisten gelten (setzt learn.js)
   texts: {},     // Lesetexte: id -> { title, kind, lines }
   audios: {},    // Hörtexte: id -> { title, context, lines: [{ v, t }] }
   writing: [],   // Schreibaufgaben (data/writing.json)
-  modules: [],   // Prüfungstrainer-Module (data/modules/*.json)
+  modules: [],   // Prüfungstrainer-Module (data/modules/*.json), dazu eines je Prüfung aus content/laender (pruefung.js)
   mini: [],      // kleine Schreibaufgaben für die Tagesrunde
   packs: [],     // geladene Lernpakete: { id, titel, stufe, fach, grundlage }
-  laender: {},   // Kürzel -> Name (content/laender/index.json)
   laenderHinweis: '',
+  stoff: {},     // was in welchem Abschluss nicht drankommt (data/stoff.json)
 };
 
 export async function loadContent() {
@@ -23,7 +28,10 @@ export async function loadContent() {
   content.subjects = meta.subjects;
   content.topics = meta.topics;
   for (const s of meta.subjects) content.bySubject[s.id] = s;
-  for (const t of meta.topics) { content.byTopic[t.id] = t; content.taskList[t.id] = []; }
+  for (const t of meta.topics) {
+    content.byTopic[t.id] = t; content.taskList[t.id] = [];
+    if (t.auch) { content.alias[t.auch] = t.id; Object.assign(content.gleich, t.gleich); }
+  }
   const files = await Promise.all(meta.topics.map(t =>
     getJSON('data/tasks/' + t.file).catch(err => { console.warn('Lumen: fehlt', t.file, err); return { tasks: [] }; })
   ));
@@ -44,10 +52,16 @@ export async function loadContent() {
     const packs = await Promise.all((idx.pakete || []).map(f => getJSON('content/packs/' + f).catch(() => null)));
     for (const p of packs) if (p) addPack(p);
   } catch { /* noch keine Pakete */ }
+  nachKlasse();
+  // Prüfungen aller Bundesländer. Ohne die Datei eines Landes bleiben Ziel und Termine dort unangetastet.
+  let laender = [];
   try {
-    const l = await getJSON('content/laender/index.json');
-    content.laender = l.laender || {}; content.laenderHinweis = l.hinweis || '';
-  } catch { content.laender = {}; }
+    const idx = await getJSON('content/laender/index.json');
+    content.laenderHinweis = idx.hinweis || '';
+    laender = (await Promise.all(Object.keys(idx.laender || {}).map(k => getJSON('content/laender/' + k + '.json').catch(() => null)))).filter(l => l && l.quellen);
+    setLaender(laender);
+  } catch { /* noch keine Länder */ }
+  content.stoff = await getJSON('data/stoff.json').catch(() => ({}));
   // Prüfungsmodule: jede Datei aus data/modules/index.json, fehlerhafte werden übersprungen
   try {
     const idx = await getJSON('data/modules/index.json');
@@ -56,45 +70,55 @@ export async function loadContent() {
   } catch { content.modules = []; }
   try { const w = await getJSON('data/writing.json'); content.writing = w.prompts || []; Object.assign(content.texts, w.texts || {}); }
   catch { content.writing = []; }
+  baueModule(content, laender);
   return content;
 }
 
+// Kennung des Themas, unter der es jetzt läuft (alte Kennungen stehen in Lernständen, Generalproben und Paketen)
+export const themaId = id => content.alias[id] || id;
+
 // Ein Lernpaket einhängen: Knoten werden Themen auf der Karte, Aufgaben laufen wie alle anderen
 export function addPack(pack) {
-  const r = convertPack(pack);
+  const r = convertPack(pack), ab = {};
   if (r.errors.length) console.warn('Lumen: Paket', pack.id, r.errors);
   for (const t of r.topics) {
+    // Dasselbe Thema gibt es schon in data/topics.json: Seine Aufgaben kommen dort dazu, für die Klassen aus dem Paket und höher
+    const main = content.byTopic[content.alias[t.id]];
+    if (main) {
+      ab[t.id] = t.grades[0];
+      main.grades = [Math.min(main.grades[0], t.grades[0]), Math.max(main.grades[1], t.grades[1])];
+      continue;
+    }
     if (content.byTopic[t.id]) continue;
+    t.requires = [...new Set(t.requires.map(themaId))];
     content.topics.push(t); content.byTopic[t.id] = t; content.taskList[t.id] = [];
   }
   Object.assign(content.texts, r.texts);
   Object.assign(content.audios, r.audios);
   for (const task of r.tasks) {
-    if (content.tasks[task.id] || !content.taskList[task.topic]) continue;
-    content.tasks[task.id] = task; content.taskList[task.topic].push(task);
+    if (content.tasks[task.id]) continue;
+    if (ab[task.topic]) { task.aus = task.topic; task.ab = ab[task.topic]; task.topic = themaId(task.topic); }
+    if (!content.taskList[task.topic]) continue;
+    content.tasks[task.id] = task;
+    if (!content.gleich[task.id]) content.taskList[task.topic].push(task);
   }
   content.packs.push({ id: pack.id, titel: pack.titel, stufe: pack.stufe, fach: pack.fach, grundlage: pack.grundlage });
   return r;
 }
 
-// Länder-Profil laden (Kürzel wie „NW“), null wenn es fehlt
-const landCache = {};
-export async function loadLand(name) {
-  const k = Object.keys(content.laender).find(x => content.laender[x] === name);
-  if (!k) return null;
-  if (!(k in landCache)) landCache[k] = await getJSON('content/laender/' + k + '.json').catch(() => null);
-  return landCache[k];
+// Zusammengelegte Themen: Aufgaben aus dem Paket sieht man erst ab ihrer Klasse. Die Liste passt sich von selbst an, wenn sich die Klasse ändert.
+function nachKlasse() {
+  for (const id of Object.values(content.alias)) {
+    const alle = content.taskList[id], fertig = {};
+    Object.defineProperty(content.taskList, id, { enumerable: true, configurable: true, get() { const k = content.klasse(); return fertig[k] || (fertig[k] = alle.filter(t => !(t.ab > k))); },
+      set(l) { Object.defineProperty(content.taskList, id, { value: l, writable: true, enumerable: true, configurable: true }); } });
+  }
 }
 
 async function getJSON(url) {
   const res = await fetch(new URL('../' + url, import.meta.url), { cache: 'no-cache' });
   if (!res.ok) throw new Error(url + ' ' + res.status);
   return res.json();
-}
-
-export function subjectOf(topicId) {
-  const t = content.byTopic[topicId];
-  return t ? content.bySubject[t.subject] : null;
 }
 
 // ---------- Eigener Stoff: Themen und Aufgaben aus eigenen Karten erzeugen ----------

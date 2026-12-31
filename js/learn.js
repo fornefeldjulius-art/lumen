@@ -1,9 +1,10 @@
 // Lernlogik: verteiltes Wiederholen, Wert pro Thema (wie Elo beim Schach), Helligkeit, Tagesrunde.
 import { store, dayNum, dayKey, weekday, keyToNum, REAL_STAMP } from './store.js';
-import { content } from './content.js';
+import { content, themaId } from './content.js';
 import { classify } from './modus.js';
 import { F, Rating, State } from './fsrs.js';
 import { planTopicsNow } from './plan.js';
+import { stoffKlasse, stoffSchule, schreibtZP10 } from './schule.js';
 
 export const INTERVALS = [1, 3, 7, 14, 30];      // alte feste Abstände (nur noch für die Übernahme alter Stände)
 export const LEVEL_D = { 1: 900, 2: 1100, 3: 1300 }; // Schwierigkeit der Stufen als Wert
@@ -15,7 +16,6 @@ const S = () => store.state;
 export function topicRec(id) {
   return S().topics[id] || (S().topics[id] = { R: START_R, last: null, n: 0 });
 }
-export function taskRec(id) { return S().tasks[id]; }
 
 // ---------- FSRS: Wann kommt eine Aufgabe wieder? ----------
 // ts-fsrs plant jede Aufgabe einzeln nach Stabilität und Schwierigkeit (Ziel: 90 % Abrufwahrscheinlichkeit).
@@ -327,6 +327,29 @@ export function topicStats(id, today = dayNum()) {
   return { R, skill, retention, brightness, due, seen, total: list.length, last: t.last, faded: known > 0 && sumR / known < 0.8, fresh: false };
 }
 
+// Bis v31 gab es 27 Themen doppelt (content.alias). Der Lernstand des zweiten zieht einmalig zum ersten um:
+// Werte werden nach der Zahl der Antworten gemittelt, Listen umgeschrieben. Aufgaben behalten ihre eigenen Karten.
+export function migrateThemen() {
+  const st = S(), neu = l => [...new Set((l || []).map(themaId))];
+  const alt = Object.keys(content.alias).filter(id => st.topics[id] || st.unlocked.includes(id));
+  // Was geübt wurde, war offen und bleibt es, auch wenn das zusammengelegte Thema jetzt eine Voraussetzung hat
+  if (alt.length) st.unlocked = neu([...st.unlocked, ...Object.keys(st.topics).filter(id => st.topics[id].n > 0)]);
+  for (const id of alt.filter(x => st.topics[x])) {
+    const a = st.topics[id], b = st.topics[themaId(id)];
+    if (!b || !b.n) st.topics[themaId(id)] = a;
+    else if (a.n) st.topics[themaId(id)] = { R: Math.round((a.R * a.n + b.R * b.n) / (a.n + b.n)), n: a.n + b.n, last: Math.max(a.last || 0, b.last || 0) };
+    delete st.topics[id];
+  }
+  for (const [zwei, eins] of Object.entries(content.gleich)) if (st.tasks[zwei] && !st.tasks[eins]) st.tasks[eins] = { ...st.tasks[zwei] };
+  for (const e of [...st.exams, ...st.ablage]) { e.topics = neu(e.topics); if (e.rev) e.rev.hard = neu(e.rev.hard); }
+  for (const x of st.nach) x.topics = neu(x.topics);
+  st.review = neu(st.review);
+  if (st.settings.focus && st.settings.focus.topics) st.settings.focus.topics = neu(st.settings.focus.topics);
+  if (st.plan) { const da = new Set(); st.plan.items = st.plan.items.map(x => ({ ...x, t: themaId(x.t) })).filter(x => !da.has(x.t) && da.add(x.t)); }
+  for (const [id, v] of Object.entries((st.round || {}).before || {})) if (content.alias[id]) { st.round.before[themaId(id)] = Math.max(v, st.round.before[themaId(id)] || 0); delete st.round.before[id]; }
+  store.save();
+}
+
 export function subjectStats(subjectId, today = dayNum()) {
   const ts = content.topics.filter(t => t.subject === subjectId && onMap(t) && isUnlocked(t.id));
   if (!ts.length) return { brightness: 0, due: 0 };
@@ -371,9 +394,6 @@ export function refreshUnlocks() {
 export function topicLabel(t, list) {
   if (!t.grades || !list.some(x => x !== t && x.name === t.name)) return t.name;
   return `${t.name} (Klasse ${t.grades[0] === t.grades[1] ? t.grades[0] : t.grades.join(' bis ')})`;
-}
-export function unlockHint(id) {
-  return openRequires(content.byTopic[id]).map(r => topicLabel(content.byTopic[r], [content.byTopic[id]])).join(', ');
 }
 
 // ---------- Aufgaben auswählen ----------
@@ -425,13 +445,13 @@ function prio(topicId) {
 
 // ---------- Profil: Relevanz eines Themas ----------
 // Kindermodus: Klasse 1–4 (abschaltbar im Eltern-Bereich). Dann gibt es nur Grundschul-Themen, sonst keine.
-export function kidMode() { const p = S().profile; return !!p && p.grade <= 4 && p.kidMode !== false; }
-// Grobe Stufe: Grundschule, Schule oder Studium (für die Suche)
-export function visibleTopic(t) {
+export function kidMode(p = S().profile) { return !!p && p.grade <= 4 && p.kidMode !== false; }
+// Grobe Stufe: Grundschule, Schule oder Studium
+function stufePasst(t, profil) {
   if (!t) return false;
   if (t.own) return true;
-  const p = S().profile || {};
-  if (p.stage === 'grundschule' || kidMode()) return t.stufe === 'grundschule';
+  const p = profil || {};
+  if (p.stage === 'grundschule' || kidMode(p)) return t.stufe === 'grundschule';
   if (p.stage === 'studium') return t.stufe === 'studium' || ['lo', 'ge', 'aw'].includes(t.subject);
   return t.stufe !== 'grundschule' && t.stufe !== 'studium';
 }
@@ -450,32 +470,28 @@ export function topicChosen(t) {
 export const fachChosen = f => { const p = S().profile; return !p || p.subjects.includes(f); };
 
 // ---------- Mein Stoff: Was gehört auf die Karte und in die Tagesrunde? ----------
-// Klasse, nach der gefiltert wird. Beruf und Bildungsgänge, die auf den Abschluss nach Klasse 10 zielen, zählen als 10.
-export function planGrade(p = S().profile) {
-  if (!p) return 10;
-  if (p.stage === 'beruf') return 10;
-  if (p.school === 'Berufskolleg' && !['hhs', 'fos', 'bg'].includes(p.track)) return 10;
-  return p.grade;
-}
-// Passt das Thema zu Klasse und Schulform (ohne auf das Fach zu achten)?
-export function fitsLevel(t) {
-  if (!visibleTopic(t)) return false;
-  const p = S().profile;
+// Klasse, nach der gefiltert wird (Regeln in schule.js)
+export const planGrade = () => stoffKlasse(S().profile);
+content.klasse = planGrade;
+// Passt das Thema zu Klasse und Schulform eines Profils (ohne auf das Fach zu achten)?
+export function passtZu(t, p) {
+  if (!stufePasst(t, p)) return false;
   if (t.own || !p || p.stage === 'studium') return true;
-  const g = planGrade(p);
+  const g = stoffKlasse(p);
   if (t.grades && (g < t.grades[0] || g > t.grades[1])) return false;
-  return !t.schools || t.schools.includes('all') || t.schools.includes(p.school);
+  return !t.schools || t.schools.includes('all') || t.schools.includes(stoffSchule(p));
 }
+export const fitsLevel = t => passtZu(t, S().profile);
 export const inPlan = t => fitsLevel(t) && topicChosen(t);
 
 // Themen, die zusätzlich dazukommen: selbst gewählte Wiederholungen (state.review), Fokus und offene Prüfungen.
 // Ergebnis: Map id → 'review' | 'auto'. Gemerkt, solange sich die Auswahl nicht ändert.
-// Themen der nächsten Schritte nach einer Generalprobe, eine Woche lang
-export const nachTopics = (today = dayNum()) => new Set((S().nach || []).filter(x => x.bis >= today).flatMap(x => x.topics));
+// Themen der nächsten Schritte nach einer Generalprobe, eine Woche lang (nur solange die ZP10 dran ist)
+export const nachTopics = (today = dayNum()) => new Set(!schreibtZP10(S().profile) ? [] : (S().nach || []).filter(x => x.bis >= today).flatMap(x => x.topics));
 let extraSig = '', extraMap = new Map();
 export function extraTopics() {
   const s = S(), p = s.profile, f = (s.settings || {}).focus, today = dayNum();
-  const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.kidMode, p.subjects].join() : '', (s.review || []).join(), (s.nach || []).map(x => [x.bis, x.topics].join()).join(';'),
+  const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.land, p.g8, p.kidMode, p.subjects].join() : '', (s.review || []).join(), (s.nach || []).map(x => [x.bis, x.topics].join()).join(';'),
     f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics, e.rev ? [e.rev.day, e.rev.hard].join() : ''].join()).join(';')].join('|');
   if (sig === extraSig) return extraMap;
   const m = new Map();
@@ -486,7 +502,7 @@ export function extraTopics() {
   if (focusState(today)) auto(f.topics, f.subject);
   for (const e of s.exams || []) if (!e.date || keyToNum(e.date) >= today) auto(e.topics, e.subject);
   for (const id of [...hardTopics(today), ...nachTopics(today)]) if (content.byTopic[id]) m.set(id, 'auto');
-  for (const id of s.review || []) if (content.byTopic[id]) m.set(id, 'review');
+  for (const id of s.review || []) if (frueher(content.byTopic[id])) m.set(id, 'review');
   extraSig = sig; extraMap = m;
   return m;
 }
@@ -504,12 +520,16 @@ export function extraKind(id) {
   const k = extraTopics().get(id);
   return k === 'review' ? 'review' : k ? 'auto' : null;
 }
+// Stammt das Thema aus einer früheren Klasse? Nach einem Wechsel in eine niedrigere Klasse ruhen Wiederholungen von weiter oben.
+function frueher(t) {
+  const g = (S().profile || {}).stage === 'studium' ? 14 : planGrade();
+  return !!t && !t.own && t.stufe !== 'studium' && !!t.grades && t.grades[1] < g;
+}
 // Themen aus früheren Klassen zu einem Fach, nach Klasse sortiert (die neuesten zuerst): [{ grade, topics }]
 export function reviewCandidates(fach) {
-  const g = (S().profile || {}).stage === 'studium' ? 14 : planGrade();
   const by = {};
   for (const t of content.topics) {
-    if (t.own || t.special || t.stufe === 'studium' || !t.grades || t.grades[1] >= g || !matchesSubject(t, fach) || inPlan(t) || !(content.taskList[t.id] || []).length) continue;
+    if (t.special || !frueher(t) || !matchesSubject(t, fach) || inPlan(t) || !(content.taskList[t.id] || []).length) continue;
     (by[t.grades[1]] = by[t.grades[1]] || []).push(t);
   }
   return Object.keys(by).map(Number).sort((a, b) => b - a).map(grade => ({ grade, topics: by[grade].sort((a, b) => a.name.localeCompare(b.name, 'de')) }));
@@ -524,8 +544,7 @@ export function toggleReview(id, on) {
 }
 // Eine heute noch nicht begonnene Runde neu bauen lassen, damit eine Änderung sofort wirkt
 export function resetUnstartedRound() {
-  const r = S().round;
-  if (r && r.date === dayKey() && !r.results.length) S().round = null;
+  for (const k of ['round', 'bonus']) { const r = S()[k]; if (r && r.date === dayKey() && !r.results.length) S()[k] = null; }
 }
 
 // Gewicht in der Tagesrunde: 0 = nicht auf meiner Karte, größer = angekreuzte Schwierigkeit
@@ -754,11 +773,10 @@ function buildRoundInner({ bonus = false } = {}) {
     idx: 0,
     results: [],
     riddle: riddle ? { id: riddle.id, done: false, ok: null } : null,
-    before: snapshotBrightness(),
+    before: bonus ? {} : snapshotBrightness(),
     started: Date.now(),
   };
-  if (bonus) { S().bonus = { date: round.date }; store.save(); return round; }
-  S().round = round;
+  S()[bonus ? 'bonus' : 'round'] = round;
   store.save();
   return round;
 }
@@ -868,12 +886,14 @@ export function readiness(e, today = dayNum()) {
   return ts.reduce((a, t) => a + topicStats(t.id, day).brightness, 0) / ts.length;
 }
 const isShort = x => x.type !== 'write' && !x.text && !x.listen; // steht für sich, ohne Text oder Tonspur
+// Lese- oder Hör-Thema: mehr als die Hälfte der Aufgaben gehört zu einem Text. Es kommt als Block, auch wenn ein paar kurze Aufgaben dabei sind.
+const kurzThema = t => { const l = content.taskList[t.id] || [], n = l.filter(isShort).length; return n > 0 && n >= l.length / 2; };
 // Lesetexte und Höraufgaben der Themen als Blöcke: alle Fragen zu EINEM Text bleiben direkt hintereinander.
 // Fällige und lange nicht geübte Texte zuerst. Ergebnis: [{ tasks, topic }]
-function mediaBlocks(topics) {
+function mediaBlocks(topics, ohne = new Set()) {
   const today = dayNum(), by = new Map();
   for (const t of topics) for (const task of content.taskList[t.id] || []) {
-    if (task.type === 'write' || isShort(task)) continue;
+    if (task.type === 'write' || isShort(task) || ohne.has(task.id)) continue;
     const key = task.text ? 't:' + task.text : 'h:' + task.listen;
     if (!by.has(key)) by.set(key, { tasks: [], topic: t.id });
     by.get(key).tasks.push(task);
@@ -894,16 +914,31 @@ function blockItems(block, kind, max, secs = Infinity) {
   }
   return { items: out, secs: spent };
 }
+// ---------- Auswahl für eine zentrale Prüfung ----------
+// Sprint, Abschluss-Test und Prüfungsmodus bekommen aus plan.js mit, was dort nicht drankommt (ohne: Set von Aufgaben) und wie die
+// Themen gewichtet sind (gewicht: Map Thema → Anteil, nur wo das Land es vorgibt). Selbst dazugenommene Themen zählen wie der Durchschnitt.
+function anteil(gewicht) {
+  if (!gewicht || !gewicht.size) return () => 1;
+  const schnitt = [...gewicht.values()].reduce((a, b) => a + b, 0) / gewicht.size;
+  return id => gewicht.get(id) ?? schnitt;
+}
+// n Plätze auf die Themen verteilen: [[Thema, Anzahl]]. Reihenfolge wie in der Prüfung, damit auch die Anteile der Bereiche stimmen.
+function plaetze(ids, n, gewicht) {
+  const g = anteil(gewicht), folge = [...gewicht.keys()], l = [...ids].sort((a, b) => folge.indexOf(a) - folge.indexOf(b));
+  const schritt = l.reduce((s, id) => s + g(id), 0) / Math.max(1, n);
+  let bis = 0, stelle = Math.random() * schritt;
+  return l.map(id => { let k = 0; bis += g(id); while (stelle < bis && k < n) { k++; stelle += schritt; } return [id, k]; });
+}
 // Ein Sprint: etwa 5 Minuten aus den Themen, schwache Themen und fällige Aufgaben zuerst.
-// Themen, die nur aus Lese- oder Höraufgaben bestehen, kommen als ein Text mit seinen Fragen dazu.
-export function buildSprint(topics, secs = 300, kind = 'sprint') {
-  const used = new Set(); const items = []; let spent = 0, guard = 0;
-  const ts = topics.filter(t => (content.taskList[t.id] || []).some(isShort));
+// Lese- und Hör-Themen kommen als ein Text mit seinen Fragen dazu.
+export function buildSprint(topics, secs = 300, kind = 'sprint', { ohne, gewicht } = {}) {
+  const used = new Set(ohne), g = anteil(gewicht); const items = []; let spent = 0, guard = 0;
+  const ts = topics.filter(kurzThema);
   const reading = topics.filter(t => !ts.includes(t));
   // Lese- und Hör-Themen neben anderen: nur manchmal ein Text, je nach ihrem Anteil. Allein: so viele Texte, wie in die Zeit passen.
   const texts = [];
   const addTexts = (from, one) => {
-    for (const b of mediaBlocks(from)) {
+    for (const b of mediaBlocks(from, ohne)) {
       const r = blockItems(b, kind, Infinity, secs - spent);
       if (texts.length && (one || spent + r.secs > secs + 20)) break;
       texts.push(...r.items); spent += r.secs;
@@ -913,7 +948,7 @@ export function buildSprint(topics, secs = 300, kind = 'sprint') {
   const count = {}; // höchstens die Hälfte aus einem Thema, sonst lässt es sich nicht mischen
   while (ts.length && spent < secs - 20 && guard++ < 60) {
     const open = ts.length > 1 ? ts.filter(c => (count[c.id] || 0) <= items.length / 2) : ts;
-    const t = weighted(open, c => 1.25 - topicStats(c.id).brightness);
+    const t = weighted(open, c => (1.25 - topicStats(c.id).brightness) * g(c.id));
     const task = pickTask(t.id, used);
     if (!task || !isShort(task)) { if (task) used.add(task.id); continue; }
     count[t.id] = (count[t.id] || 0) + 1;
@@ -923,42 +958,47 @@ export function buildSprint(topics, secs = 300, kind = 'sprint') {
   return [...mixTopics(items), ...texts];
 }
 // Abschluss-Test am Tag vor der Arbeit und Gesamt-Test: reihum aus allen Themen.
-// Themen, die nur aus Lese- oder Höraufgaben bestehen, bekommen ihren Anteil als Block (ein Text, seine Fragen).
-export function buildCheck(topics, n = 20, kind = 'check') {
-  const used = new Set(); const items = [];
-  const ts = topics.filter(t => (content.taskList[t.id] || []).some(isShort)).sort(() => Math.random() - 0.5);
+// Lese- und Hör-Themen bekommen ihren Anteil als Block (ein Text, seine Fragen).
+export function buildCheck(topics, n = 20, kind = 'check', { ohne, gewicht } = {}) {
+  const used = new Set(ohne); const items = [];
+  const ts = topics.filter(kurzThema).sort(() => Math.random() - 0.5);
   const media = topics.filter(t => !ts.includes(t));
   const texts = [];
   const addBlocks = (from, max) => {
-    for (const b of mediaBlocks(from)) {
+    for (const b of mediaBlocks(from, ohne)) {
       const room = max - texts.length;
       if (room >= Math.min(2, b.tasks.length)) texts.push(...blockItems(b, kind, room).items);
     }
   };
   addBlocks(media, ts.length ? Math.round(n * Math.min(0.5, media.length / topics.length)) : n);
+  const nimm = id => {
+    let task;
+    while ((task = pickTask(id, used))) { used.add(task.id); if (isShort(task)) break; }
+    if (task) items.push({ id: task.id, kind });
+    return !!task;
+  };
+  if (gewicht) for (const [id, k] of plaetze(ts.map(t => t.id), n - texts.length, gewicht)) for (let i = 0; i < k && nimm(id); i++);
   for (let miss = 0; ts.length && items.length + texts.length < n && miss < ts.length;) {
     miss = 0;
     for (const t of ts) {
       if (items.length + texts.length >= n) break;
-      let task;
-      while ((task = pickTask(t.id, used))) { used.add(task.id); if (isShort(task)) break; }
-      if (task) items.push({ id: task.id, kind }); else miss++;
+      if (!nimm(t.id)) miss++;
     }
   }
   if (ts.length) addBlocks(ts, n - items.length); // zu wenig kurze Aufgaben: mit Texten auffüllen
   return [...interleave(items), ...texts];
 }
-// Generalprobe: Aufgaben für einen Prüfungsteil. parts: [{ themen, bloecke, max }] für Texte, Hörtexte und Aufgaben mit Kontext,
+// Übungsprobe: Aufgaben für einen Prüfungsteil. parts: [{ themen, bloecke, max }] für Texte, Hörtexte und Aufgaben mit Kontext,
 // [{ themen, aufgaben, hilfe }] für einzelne Aufgaben. Lange nicht gesehene zuerst, ohne Selbstbewertung und Gedächtnisspiele.
-export function probeItems(parts) {
-  const out = [], used = new Set();
+export function probeItems(parts, { ohne, gewicht } = {}) {
+  const out = [], used = new Set(ohne);
   const fits = (x, s) => !['short', 'write', ...MEMORY_TYPES].includes(x.type) && (!s.hilfe || x.aid === s.hilfe) && !used.has(x.id);
   const take = x => { used.add(x.id); out.push(x.id); };
   for (const s of parts || []) {
     const topics = s.themen.map(id => content.byTopic[id]).filter(Boolean);
     if (s.bloecke) {
       let n = 0;
-      for (const b of mediaBlocks(topics)) {
+      for (const b of mediaBlocks(topics, ohne)) {
         const ts = b.tasks.filter(x => fits(x, s)).slice(0, s.max || 10);
         if (ts.length < 3) continue;
         ts.forEach(take);
@@ -966,19 +1006,32 @@ export function probeItems(parts) {
       }
       continue;
     }
-    const lists = topics.map(t => (content.taskList[t.id] || []).filter(x => isShort(x) && fits(x, s))
-      .map(x => [x, ((S().tasks[x.id] || {}).last ?? -30) + Math.random() * 20]).sort((a, b) => a[1] - b[1]).map(x => x[0])).filter(l => l.length).sort(() => Math.random() - 0.5);
-    for (let i = 0, n = 0; n < s.aufgaben && lists.some(l => l.length); i++) { const x = lists[i % lists.length].shift(); if (x) { take(x); n++; } }
+    const by = new Map(topics.map(t => [t.id, (content.taskList[t.id] || []).filter(x => isShort(x) && fits(x, s))
+      .map(x => [x, ((S().tasks[x.id] || {}).last ?? -30) + Math.random() * 20]).sort((a, b) => a[1] - b[1]).map(x => x[0])]).filter(([, l]) => l.length).sort(() => Math.random() - 0.5));
+    const lists = [...by.values()];
+    let n = 0;
+    if (gewicht) for (const [id, k] of plaetze([...by.keys()], s.aufgaben, gewicht)) for (const x of by.get(id).splice(0, k)) { take(x); n++; }
+    for (let i = 0; n < s.aufgaben && lists.some(l => l.length); i++) { const x = lists[i % lists.length].shift(); if (x) { take(x); n++; } }
   }
   return out;
+}
+// Aufgaben für alle Teile einer Übungsprobe. Zwei Teile können dieselbe Art haben (Lesen), trotzdem kommt nichts zweimal.
+export function probeTeile(c, a) {
+  const schon = new Set(a.ohne);
+  return c.teile.map(t => {
+    const ids = probeItems(t.aufgaben, c.eigene ? { ...a, ohne: schon } : a), text = q => q.text || q.listen;
+    const texte = new Set(ids.map(id => text(content.tasks[id])).filter(Boolean));
+    for (const id of new Set(t.aufgaben.flatMap(s => s.themen))) for (const q of content.taskList[id] || []) if (ids.includes(q.id) || texte.has(text(q))) schon.add(q.id);
+    return ids;
+  });
 }
 // Gesamt-Test: quer durch alle gewählten Fächer und freigeschalteten Themen
 export function buildOverallCheck(n = 24) {
   return buildCheck(content.topics.filter(t => !t.special && isUnlocked(t.id) && topicRelevant(t.id) > 0), n, 'check');
 }
 
-export function refreshSet(topicId, n = 5) {
-  const used = new Set();
+export function refreshSet(topicId, n = 5, ohne = null) {
+  const used = new Set(ohne);
   const out = [];
   for (let k = 0; k < n; k++) {
     const t = pickTask(topicId, used);
@@ -1078,6 +1131,5 @@ export function flameState(today = dayNum()) {
   res.jokerUsed = jokerWeek === monday(today);
   return res;
 }
-export function streak(today = dayNum()) { const f = flameState(today); return { days: f.days, restThisWeek: f.jokerUsed }; }
 
 function clamp(x, a = 0, b = 1) { return Math.max(a, Math.min(b, x)); }

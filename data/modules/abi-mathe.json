@@ -3,6 +3,7 @@
  "name": "Abitur Mathe",
  "long": "Analysis, Stochastik, Analytische Geometrie · nach den KMK-Bildungsstandards",
  "region": "alle Bundesländer",
+ "baukasten": "abitur",
  "suggest": {
   "examTypes": [
    "Abitur"
@@ -31,11 +32,12 @@
     "an-aenderungsraten",
     "an-gebrochen-rational",
     "abi-ma-analysis"
-   ]
+   ],
+   "fach": "ma"
   },
   {
    "title": "Stochastik",
-   "note": "Baumdiagramme, bedingte Wahrscheinlichkeit, Erwartungswert, Binomialverteilung, Hypothesentests. Normalverteilung nur auf erhöhtem Niveau. Hypothesentests sind nicht in jedem Land Pflicht.",
+   "note": "Baumdiagramme, bedingte Wahrscheinlichkeit, Erwartungswert, Binomialverteilung, Hypothesentests. Normalverteilung nur auf erhöhtem Niveau.",
    "topics": [
     "st-kombinatorik",
     "st-baumdiagramm",
@@ -46,11 +48,12 @@
     "st-normalverteilung",
     "st-hypothesentest",
     "abi-ma-stochastik"
-   ]
+   ],
+   "fach": "ma"
   },
   {
    "title": "Analytische Geometrie und Lineare Algebra",
-   "note": "Vektoren, Geraden, Ebenen, Lagebeziehungen, Abstände und Winkel. Matrizen und Übergangsprozesse je nach Land.",
+   "note": "Vektoren, Geraden, Ebenen, Lagebeziehungen, Abstände und Winkel. Matrizen und Übergangsprozesse.",
    "topics": [
     "ag-vektoren",
     "ag-skalarprodukt",
@@ -63,7 +66,8 @@
     "ag-lgs",
     "ag-matrizen",
     "abi-ma-geometrie"
-   ]
+   ],
+   "fach": "ma"
   }
  ],
  "modi": [
@@ -77,7 +81,7 @@
    "label": "Teil B üben · mit Hilfsmitteln",
    "hilfsmittel": "mit",
    "n": 6,
-   "note": "Längere Rechnungen. Taschenrechner und Formelsammlung erlaubt, wie in deinem Land zugelassen."
+   "note": "Längere Rechnungen. Taschenrechner und Formelsammlung erlaubt."
   }
  ]
 }

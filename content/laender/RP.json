@@ -1,26 +1,489 @@
 {
  "land": "RP",
  "name": "Rheinland-Pfalz",
+ "quellen": {
+  "mss": {
+   "titel": "Bildungsministerium Rheinland-Pfalz, Mainzer Studienstufe, Prüfungsbereich",
+   "url": "https://mss.rlp.de/abitur-und-fh-reife/pruefungsbereich",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Bildungsministerium Rheinland-Pfalz, Mainzer Studienstufe, Termine Abitur 2027",
+   "url": "https://mss.rlp.de/termine/termine-abitur-2027",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Bildungsministerium Rheinland-Pfalz, Mainzer Studienstufe, Termine Abitur 2028",
+   "url": "https://mss.rlp.de/termine/termine-abitur-2028",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "abi-rs": {
+   "titel": "Bildungsministerium Rheinland-Pfalz, Rundschreiben zur Abiturprüfungsordnung, Schuljahr 2026/2027",
+   "url": "https://mss.rlp.de/fileadmin/mss/Downloads/Rundschreiben-AbiPrO-2026.pdf",
+   "stand": "19.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bg-rs": {
+   "titel": "Bildungsministerium Rheinland-Pfalz, Rundschreiben zur Abiturprüfung am Beruflichen Gymnasium, Schuljahr 2026/2027",
+   "url": "https://bildung.rlp.de/fileadmin/user_upload/bbs/Informationen_und_Materialien/Schulformbezogene_Informationen/Berufliches_Gymnasium/Verfahrensrichtlinie_zur_Vorlage_der_Aufgabenvorschlaege/26_27/BM_Rundschreiben_Abitur_BGY_2026-2027_final.pdf",
+   "stand": "02.11.2026",
+   "geprueft": "2026-12-30"
+  },
+  "schulo": {
+   "titel": "Übergreifende Schulordnung Rheinland-Pfalz, §§ 74 und 75",
+   "url": "https://bildung.rlp.de/fileadmin/user_upload/schulemedienrecht.bildung.rlp.de/Downloads/Broschuere_Schulordnung_LAY_07102022.pdf",
+   "stand": "Broschüre von Januar 2022",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Sekundarabschluss I",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": "",
-   "zentral": false,
-   "hinweis": "Keine zentrale Abschlussprüfung: Lumen bietet hier nur den Kern-Stoff ohne Prüfungsmodus an."
+   "id": "rp-abitur",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungsfach", "gA": "Grundfach" },
+   "name": "Abitur",
+   "quelle": "mss",
+   "hinweis": "Schriftlich schreibst du nur deine drei Leistungsfächer. Grundfächer werden mündlich geprüft. Geschichte, Erdkunde und Sozialkunde haben keinen landesweiten Prüfungstag, den nennt dir deine Schule.",
+   "fuer": [
+    { "schulen": ["Gymnasium"], "g8": false, "klassen": "ende", "ueblich": true },
+    { "schulen": ["Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-01-13" },
+      { "fach": "en", "datum": "2027-01-15", "nach": "2027-02-17" },
+      { "fach": "ma", "datum": "2027-01-20" },
+      { "fach": "bio", "datum": "2027-01-22" },
+      { "fach": "ph", "datum": "2027-01-27" },
+      { "fach": "ch", "datum": "2027-01-29" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-03-11", "bis": "2027-03-17" }]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-01-12" },
+      { "fach": "en", "datum": "2028-01-14", "nach": "2028-02-18" },
+      { "fach": "ma", "datum": "2028-01-19" },
+      { "fach": "bio", "datum": "2028-01-21" },
+      { "fach": "ph", "datum": "2028-01-26" },
+      { "fach": "ch", "datum": "2028-01-27" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-03-20", "bis": "2028-03-29" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: zwei kommen von deiner Schule, zwei sind im ganzen Land gleich (Sachtext untersuchen, materialgestütztes Argumentieren). Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Wörterbuch der deutschen Sprache, unkommentierte Textausgabe, wenn deine Aufgabe eine braucht",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs Wahlaufgaben. Teil B: je eine Aufgabe aus Analysis, Linearer Algebra/Analytischer Geometrie und Stochastik.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Wörterbuch der deutschen Sprache", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS), Formelsammlung des IQB, Zeichengeräte, Wörterbuch der deutschen Sprache",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Beim Schreiben wählst du eine von zwei Aufgaben, die Zeit dafür ist dabei. Jeden Hörtext hörst du zweimal.",
+       "gesamt": 315,
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "ca": true, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Leseverstehen", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "pause": 15, "art": ["lesen"] },
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [{ "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner", "art": ["mit"] }]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "gewichte": { "anteile": { "Analysis": 40, "Stochastik": 25, "Analytische Geometrie und Lineare Algebra": 25 }, "quelle": "abi-rs" },
+     "quelle": "abi-rs"
+    }
+   }
   },
   {
-   "id": "abitur",
-   "name": "Abitur",
+   "id": "rp-abitur-g8",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "Leistungsfach", "gA": "Grundfach" },
+   "name": "Abitur (G8)",
+   "quelle": "mss",
+   "hinweis": "Schriftlich schreibst du nur deine drei Leistungsfächer. Grundfächer werden mündlich geprüft. Geschichte, Erdkunde und Sozialkunde haben keinen landesweiten Prüfungstag, den nennt dir deine Schule.",
+   "fuer": [{ "schulen": ["Gymnasium"], "g8": true, "klassen": "ende", "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-25" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-18" }]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-24" },
+      { "fach": "ma", "datum": "2028-05-03" },
+      { "fach": "bio", "datum": "2028-05-09" },
+      { "fach": "ph", "datum": "2028-05-10" },
+      { "fach": "ch", "datum": "2028-05-11" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-06-20", "bis": "2028-06-23" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: zwei kommen von deiner Schule, zwei sind im ganzen Land gleich (Sachtext untersuchen, materialgestütztes Argumentieren). Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Wörterbuch der deutschen Sprache, unkommentierte Textausgabe, wenn deine Aufgabe eine braucht",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs Wahlaufgaben. Teil B: je eine Aufgabe aus Analysis, Linearer Algebra/Analytischer Geometrie und Stochastik.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Wörterbuch der deutschen Sprache", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS), Formelsammlung des IQB, Zeichengeräte, Wörterbuch der deutschen Sprache",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Beim Schreiben wählst du eine von zwei Aufgaben, die Zeit dafür ist dabei. Jeden Hörtext hörst du zweimal.",
+       "gesamt": 315,
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "ca": true, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Leseverstehen", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "pause": 15, "art": ["lesen"] },
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [{ "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner", "art": ["mit"] }]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": "abi-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "gewichte": { "anteile": { "Analysis": 40, "Stochastik": 25, "Analytische Geometrie und Lineare Algebra": 25 }, "quelle": "abi-rs" },
+     "quelle": "abi-rs"
+    }
+   }
+  },
+  {
+   "id": "rp-abitur-bg",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungsfach", "gA": "Grundfach" },
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": "bg-rs",
+   "hinweis": "Schriftlich schreibst du nur deine drei Leistungsfächer. Grundfächer werden mündlich geprüft. Die beruflichen Fächer haben keinen landesweiten Prüfungstag, den nennt dir deine Schule.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-25" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-18" }]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-24" },
+      { "fach": "ma", "datum": "2028-05-03" },
+      { "fach": "bio", "datum": "2028-05-09" },
+      { "fach": "ph", "datum": "2028-05-10" },
+      { "fach": "ch", "datum": "2028-05-11" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-06-20", "bis": "2028-06-23" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "bg-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: zwei kommen von deiner Schule, zwei sind im ganzen Land gleich (Sachtext untersuchen, materialgestütztes Argumentieren). Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Wörterbuch der deutschen Sprache, unkommentierte Textausgabe, wenn deine Aufgabe eine braucht",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "bg-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs Wahlaufgaben. Teil B: je eine Aufgabe aus Analysis, Linearer Algebra/Analytischer Geometrie und Stochastik.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Wörterbuch der deutschen Sprache", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (MMS), Formelsammlung des IQB, Zeichengeräte, Wörterbuch der deutschen Sprache",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "bg-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Beim Schreiben wählst du eine von zwei Aufgaben, die Zeit dafür ist dabei. Jeden Hörtext hörst du zweimal.",
+       "gesamt": 315,
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "ca": true, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Leseverstehen", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "pause": 15, "art": ["lesen"] },
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": "bg-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": "bg-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": "bg-rs",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Grundfächer werden nur mündlich geprüft." }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "gewichte": { "anteile": { "Analysis": 40, "Stochastik": 25, "Analytische Geometrie und Lineare Algebra": 25 }, "quelle": "bg-rs" },
+     "quelle": "bg-rs"
+    }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Realschule plus", "Gesamtschule", "Gymnasium", "Sonstige"],
+   "klassen": [9, 10],
+   "satz": "In Rheinland-Pfalz gibt es nach Klasse 9 und 10 keine zentrale Prüfung. Für deinen Abschluss zählen die Noten im Zeugnis.",
+   "quelle": "schulo"
   }
  ]
 }

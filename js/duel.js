@@ -140,7 +140,7 @@ export function receiveDuel(d, ui) {
 function duelOverview(view, ui) {
   const box = h('div', 'stack fade-in');
   const list = duelList();
-  box.append(pageHead('Duell', { back: ['/profil', 'Profil'], sub: 'Dieselben 8 Aufgaben für euch beide. Wer hat mehr richtig?' }));
+  box.append(pageHead('Duell', { back: ['/profil', 'Profil'], sub: 'Dieselben Aufgaben für euch beide. Wer hat mehr richtig?' }));
   const start = () => startNewDuel(ui);
   if (!list.length) { box.append(empty('Noch keine Duelle. Fordere eine Freundin oder einen Freund heraus.', 'Duell starten', start, true)); view.append(box); return; }
   const b = h('button', 'btn primary wide', 'Duell starten'); b.onclick = start;

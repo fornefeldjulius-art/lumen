@@ -319,10 +319,10 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
       cleanup = ac.cleanup;
       wrap.append(ac);
     }
-    // Höhere Album-Stufen: bewusst als freie Antwort (eintippen statt auswählen)
-    const free = !exam && !isRiddle && !desk && !kidMode() && wantsFree(task);
+    // Höhere Album-Stufen: bewusst als freie Antwort (eintippen statt auswählen). Im Kindermodus nur, was man dort ohnehin eintippt.
+    const free = !exam && !isRiddle && !desk && wantsFree(task) && (!kidMode() || freeVersion(task) === task);
     const shown = free ? freeVersion(task) : task;
-    if (free) wrap.append(h('div', 'free-note', 'Freie Antwort: ohne Auswahl, einfach eintippen. Zählt für „Eingebrannt“.'));
+    if (free && !kidMode()) wrap.append(h('div', 'free-note', 'Freie Antwort: ohne Auswahl, einfach eintippen. Zählt für „Eingebrannt“.'));
     const area = h('div');
     wrap.append(area);
     body.append(wrap);

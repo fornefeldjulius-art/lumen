@@ -8,11 +8,14 @@ import { textCard } from './media.js';
 import { overlay } from './nav.js';
 import { h, syncInert, moveFocus, toast } from './ui.js';
 import { fmtTime } from './session.js';
+import { schreibtZP10 } from './schule.js';
 
 function draft(id) {
   const w = store.state.writing || (store.state.writing = {});
   return w[id] || (w[id] = { text: '', checks: [], done: false, updated: null });
 }
+// Art der Aufgabe. Nur wer die ZP10 schreibt, liest deren Namen („Aufgabentyp 4a“).
+export const artName = p => (p.labelZp && schreibtZP10(store.state.profile) ? p.labelZp : p.label);
 export function words(t) { return (t.trim().match(/\S+/g) || []).length; }
 
 export function writingStatus(id) {
@@ -34,7 +37,7 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
   if (parts && !(Array.isArray(d.parts) && d.parts.length === parts.length)) { d.parts = parts.map((_, i) => (d.parts || [])[i] || ''); if (!Number.isInteger(d.pick)) d.pick = -1; }
   const top = h('div', 's-top');
   const close = h('button', 's-close' + (timer ? ' s-pause' : ''), timer ? 'Pause' : '×'); close.setAttribute('aria-label', timer ? 'Pause: später genau hier weitermachen' : 'Schließen');
-  const title = h('span', 'muted small grow', p.label);
+  const title = h('span', 'muted small grow', artName(p));
   const clock = timer ? h('span', 's-timer', fmtTime(timer.left)) : null;
   top.append(close, title); if (clock) top.append(clock);
   const body = h('div', 's-body');
@@ -75,7 +78,7 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
   const pageTask = () => {
     body.innerHTML = ''; body.scrollTop = 0;
     const box = h('div', 'stack fade-in');
-    box.append(h('p', 'eyebrow', p.label), h('h2', null, p.title));
+    box.append(h('p', 'eyebrow', artName(p)), h('h2', null, p.title));
     if (parts) material(box); else { box.append(taskCard('Aufgabe', p)); material(box); }
     if (parts) parts.forEach((q, i) => {
       if (!q.wahl) { box.append(taskCard(partName(q, i), q)); return; }
@@ -102,7 +105,7 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
   const pageWrite = () => {
     body.innerHTML = ''; body.scrollTop = 0;
     const box = h('div', 'stack fade-in');
-    const back = h('button', 'back', '‹ Aufgabe und Material');
+    const back = h('button', 'back', (p.material || []).length ? '‹ Aufgabe und Material' : '‹ Aufgabe');
     back.onclick = () => { store.save(); pageTask(); };
     box.append(back);
     const q = parts ? parts[cur] : p, it = parts ? chosen(q, d) : p;

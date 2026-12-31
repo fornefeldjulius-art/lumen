@@ -13,7 +13,7 @@
 .gp-taste[disabled] { opacity: .45; }
 .gp-tasten, .gp-springen { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .gp-auswahl { display: block; }
-.gp-ja-nein, .gp-weiter { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--s2); }
+.gp-weiter { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--s2); }
 .gp-gefahr { color: var(--bad); }
 .gp-session :focus-visible, .gp-voll :focus-visible, .gp-opt:focus-visible, .gp-taste:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .gp-session .btn.primary[disabled], .gp-voll .btn.primary[disabled] { opacity: .45; }

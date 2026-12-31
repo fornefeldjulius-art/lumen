@@ -1,33 +1,632 @@
 {
  "land": "HH",
  "name": "Hamburg",
+ "quellen": {
+  "termine-27": {
+   "titel": "Schulbehörde Hamburg, Termine für die Abschlussarbeiten 2027",
+   "url": "https://dokumente.hamburg.de/resource/blob/133042/4f1f02707fcc1ed54e5d7df781fa614a/termine-schuljahr-2027-data.pdf",
+   "stand": "09.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "termine-28": {
+   "titel": "Schulbehörde Hamburg, Termine für die zentralen Prüfungen 2028",
+   "url": "https://dokumente.hamburg.de/resource/blob/1236586/6aed9d2b5a6dfde417cb782ee70ceb88/termine-schuljahr-2028-data.pdf",
+   "stand": "11.11.2026",
+   "geprueft": "2026-12-30"
+  },
+  "esa": {
+   "titel": "Schulbehörde Hamburg, Regelungen für die schriftlichen Prüfungsaufgaben ESA 2027",
+   "url": "https://dokumente.hamburg.de/resource/blob/1195958/3873b13ca47a3332b02855221e0722ad/regelungen-fuer-die-zentralen-schriftlichen-pruefungsaufgaben-esa-2027-data.pdf",
+   "stand": "21.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "msa": {
+   "titel": "Schulbehörde Hamburg, Regelungen für die schriftlichen Prüfungsaufgaben MSA 2027",
+   "url": "https://dokumente.hamburg.de/resource/blob/1195960/58aabaa9d3267888bab6af08bc8ace6a/regelungen-fuer-die-zentralen-schriftlichen-pruefungsaufgaben-mittlerer-schulabschluss-2027-data.pdf",
+   "stand": "21.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-27": {
+   "titel": "Schulbehörde Hamburg, Regelungen für die schriftlichen Prüfungsaufgaben Abitur 2027 (A-Heft)",
+   "url": "https://dokumente.hamburg.de/resource/blob/1074128/9a9b1afacd506b6058cb4c3379abaeb6/abitur-a-heft-2027-data.pdf",
+   "stand": "01.09.2025",
+   "geprueft": "2026-12-30"
+  },
+  "a-28": {
+   "titel": "Schulbehörde Hamburg, Regelungen für die schriftlichen Prüfungsaufgaben Abitur 2028 (A-Heft)",
+   "url": "https://dokumente.hamburg.de/resource/blob/1184102/9824585ffb0da46c83f00db2fa8cc7f9/abitur-a-heft-2028-data.pdf",
+   "stand": "15.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "rp-ma-abi": {
+   "titel": "Bildungsplan Studienstufe Hamburg, Rahmenplan Mathematik",
+   "url": "https://dokumente.hamburg.de/resource/blob/123074/23276415bdfb32ba8bb652f7c1998a4c/mathematik-gyo-2022-data.pdf",
+   "stand": "2022",
+   "geprueft": "2026-12-30"
+  },
+  "apo": {
+   "titel": "Schulbehörde Hamburg, Ausbildungs- und Prüfungsordnung Klasse 1 bis 10, § 17",
+   "url": "https://www.hamburg.de/resource/blob/136184/69ad10852d90527097c7cc28fafd894b/apo-grundstgy-data.pdf",
+   "stand": "Broschüre von September 2024",
+   "geprueft": "2026-12-30"
+  },
+  "reform": {
+   "titel": "Schulbehörde Hamburg, Reform der ESA- und MSA-Prüfungen zum Schuljahr 2025/26",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/reform-der-esa-und-msa-pruefungen-1063444",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "apo-ah": {
+   "titel": "Ausbildungs- und Prüfungsordnung zum Abitur Hamburg, § 20",
+   "url": "https://dokumente.hamburg.de/resource/blob/133942/83622ebebbcb4b771d65dc3b1f1a3996/bsb-apo-ah-18-03-2009-data.pdf",
+   "stand": "Fassung vom 26.10.2022",
+   "geprueft": "2026-12-30"
+  },
+  "gym": {
+   "titel": "Schulbehörde Hamburg, Entlastungen am Gymnasium: keine Überprüfungen mehr in Klasse 10",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/pressemeldungen/2024-08-25-bsb-entlastungen-fuer-gymnasial-schuelerinnen-und-schueler-959126",
+   "stand": "25.08.2024",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Mittlerer Schulabschluss",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
-  },
-  {
-   "id": "abschluss10-2",
+   "id": "hh-esa",
    "name": "Erster allgemeinbildender Schulabschluss",
+   "lang": "Erster allgemeinbildender Schulabschluss (ESA)",
+   "amtlich": "Abschlussprüfung zum ersten allgemeinbildenden Schulabschluss",
+   "kurz": "ESA",
+   "bis": "zum ESA",
    "abschluss": "ESA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "quelle": ["esa", "apo"],
+   "hinweis": "In Klasse 9 schreibst du die Prüfung, wenn im Halbjahreszeugnis der ESA als Prognose steht. Andere können sie auf Antrag mitschreiben. Dazu kommt eine mündliche Prüfung in einem Fach, das du aus dem Angebot deiner Schule wählst.",
+   "fuer": [{ "schulen": ["Stadtteilschule", "Sonstige"], "klassen": [9, 10] }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine-27",
+     "termine": [{ "fach": "de", "datum": "2027-04-08", "nach": "2027-05-19" }, { "fach": "ma", "datum": "2027-04-12", "nach": "2027-05-21" }],
+     "dazu": [{ "name": "Nachprüfungen", "von": "2027-08-10", "bis": "2027-08-11" }]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [{ "fach": "de", "datum": "2028-04-19", "nach": "2028-05-16" }, { "fach": "ma", "datum": "2028-04-24", "nach": "2028-05-18" }],
+     "dazu": [{ "name": "Nachprüfungen", "von": "2028-08-10", "bis": "2028-08-11" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "esa",
+     "gesamt": 135,
+     "hinweis": "Grundlage sind Sachtexte, auch mit Tabellen und Schaubildern. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Teil 1: Leseverstehen", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext"] },
+      { "name": "Teil 2: Sprachwissen", "hilfen": "Rechtschreibwörterbuch", "art": ["rechtschreibung", "grammatik"] },
+      { "name": "Teil 3: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "esa",
+     "hinweis": "Teil I: Aufgaben zum Ankreuzen. Teil II: kürzere Aufgaben. Teil II bekommst du, wenn du Teil I abgibst. Schwerpunkte sind Zahlen, Größen und Geometrie.",
+     "restzeit": true,
+     "teile": [
+      { "name": "Teil I", "min": 40, "ca": true, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Teil II",
+       "min": 80,
+       "ca": true,
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Formelsammlung (liegt bei), Zeichengeräte, Rechtschreibwörterbuch",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+pyramide", "+aehnlichkeit"], "quelle": "esa" },
+    "de": { "ohne": ["md-lesen-literatur", "md-textanalyse"], "quelle": "esa" }
+   }
   },
   {
-   "id": "abitur",
+   "id": "hh-msa",
+   "name": "Mittlerer Schulabschluss",
+   "lang": "Mittlerer Schulabschluss (MSA)",
+   "amtlich": "Abschlussprüfung zum mittleren Schulabschluss",
+   "kurz": "MSA",
+   "bis": "zum MSA",
+   "abschluss": "MSA",
+   "quelle": ["msa", "reform"],
+   "hinweis": "Schriftlich schreibst du nur Deutsch und Mathe. Dazu kommen zwei mündliche Prüfungen: Englisch und ein Fach, das du aus dem Angebot deiner Schule wählst. An der Stadtteilschule kannst du auf die Prüfung verzichten, wenn du voraussichtlich in die Vorstufe kommst.",
+   "fuer": [
+    { "schulen": ["Stadtteilschule", "Sonstige"], "klassen": [10], "ueblich": [10] },
+    { "schulen": ["Gymnasium"], "klassen": [10], "kann": true }
+   ],
+   "jahre": {
+    "2027": {
+     "quelle": "termine-27",
+     "termine": [{ "fach": "de", "datum": "2027-04-09", "nach": "2027-05-19" }, { "fach": "ma", "datum": "2027-04-13", "nach": "2027-05-21" }],
+     "dazu": [{ "name": "Nachprüfungen", "von": "2027-08-10", "bis": "2027-08-11" }]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [{ "fach": "de", "datum": "2028-04-20", "nach": "2028-05-16" }, { "fach": "ma", "datum": "2028-04-25", "nach": "2028-05-18" }],
+     "dazu": [{ "name": "Nachprüfungen", "von": "2028-08-10", "bis": "2028-08-11" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "msa",
+     "gesamt": 155,
+     "hinweis": "Grundlage ist ein literarischer Text oder ein Sachtext. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Teil 1: Leseverstehen", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur"] },
+      { "name": "Teil 2: Sprachwissen", "hilfen": "Rechtschreibwörterbuch", "art": ["rechtschreibung", "grammatik"] },
+      { "name": "Teil 3: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "msa",
+     "hinweis": "Aufgabe I: Ankreuzen und kurze Aufgaben aus allen Bereichen. Aufgabe II: Körper, Flächen, Pythagoras und Trigonometrie mit Sinussatz. Danach wählst du: Aufgabe III mit linearen und quadratischen Funktionen oder Aufgabe IV mit Daten und Zufall. Die Aufgaben II bis IV bekommst du, wenn du Aufgabe I abgibst.",
+     "restzeit": true,
+     "teile": [
+      { "name": "Aufgabe I", "min": 45, "ca": true, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Aufgaben II und III oder IV",
+       "min": 90,
+       "ca": true,
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Formelsammlung (liegt bei), Zeichengeräte, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "der Sinussatz"
+      }
+     ]
+    },
+    "en": { "quelle": "msa", "satz": "Englisch wird in Hamburg nur mündlich geprüft." }
+   },
+   "stoff": { "ma": { "quelle": "msa" }, "de": { "quelle": "msa" } }
+  },
+  {
+   "id": "hh-abitur",
    "name": "Abitur",
+   "quelle": "apo-ah",
+   "hinweis": "Du schreibst drei Prüfungen, mindestens zwei davon auf erhöhtem Niveau. Dazu kommt eine mündliche Prüfung.",
+   "fuer": [{ "schulen": ["Gymnasium", "Stadtteilschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Niveau", "gA": "grundlegendes Niveau" },
+   "jahre": {
+    "2027": {
+     "quelle": "termine-27",
+     "termine": [
+      { "fach": "de", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "en", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "ma", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "bio", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "ch", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "ph", "von": "2027-04-13", "bis": "2027-05-05" }
+     ],
+     "dazu": [{ "name": "Nachschreibtermine", "von": "2027-05-25", "bis": "2027-05-31" }]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [
+      { "fach": "de", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "en", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "ma", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "bio", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "ch", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "ph", "von": "2028-04-21", "bis": "2028-05-11" }
+     ],
+     "dazu": [{ "name": "Nachschreibtermine", "von": "2028-05-18", "bis": "2028-05-31" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Extra Zeit zum Auswählen gibt es nicht.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren ohne eigene Notizen",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren ohne eigene Notizen",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist) und „Dschinns“ (Aydemir)",
+      "2028": "„Der zerbrochne Krug“ (Kleist) und „Dschinns“ (Aydemir)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst die Teile nacheinander und gibst jeden ab, bevor der nächste kommt. Beim Schreiben wählst du eine von zwei Aufgaben. Themen beim Schreiben: 2027 „USA“ oder „The Individual and Society“, 2028 „The Individual and Society“ oder „United Kingdom“.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Schreiben", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Aufgabe I: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem Niveau drei Pflichtaufgaben und zwei zur Wahl. Danach je eine Aufgabe aus Analysis, Geometrie oder Linearer Algebra und Stochastik. In Analysis wählst du eine von zweien. Ob dein Kurs Analytische Geometrie oder Lineare Algebra (Matrizen) schreibt, legt deine Schule fest.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Aufgabe I", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Aufgaben II, III und IV",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in Kursen mit Mathe-Software diese, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Aufgabe I", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Aufgaben II, III und IV",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in Kursen mit Mathe-Software diese, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["+kreuzprodukt"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "a-27" },
+     "gA": {
+      "dazu": ["+kettenregel", "+geradeebene"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "a-27" }
+     },
+     "quelle": "rp-ma-abi"
+    }
+   }
+  },
+  {
+   "id": "hh-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["apo-ah", "a-27"],
+   "hinweis": "Du schreibst drei Prüfungen, mindestens zwei davon auf erhöhtem Niveau. Dazu kommt eine mündliche Prüfung. Dein Profilfach gehört zu den schriftlichen. In Betriebswirtschaft, Pädagogik und Technik dauert es 330 Minuten.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Niveau", "gA": "grundlegendes Niveau" },
+   "jahre": {
+    "2027": {
+     "quelle": "termine-27",
+     "termine": [
+      { "fach": "de", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "en", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "ma", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "bio", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "ch", "von": "2027-04-13", "bis": "2027-05-05" },
+      { "fach": "ph", "von": "2027-04-13", "bis": "2027-05-05" }
+     ],
+     "dazu": [{ "name": "Nachschreibtermine", "von": "2027-05-25", "bis": "2027-05-31" }]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [
+      { "fach": "de", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "en", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "ma", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "bio", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "ch", "von": "2028-04-21", "bis": "2028-05-11" },
+      { "fach": "ph", "von": "2028-04-21", "bis": "2028-05-11" }
+     ],
+     "dazu": [{ "name": "Nachschreibtermine", "von": "2028-05-18", "bis": "2028-05-31" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Extra Zeit zum Auswählen gibt es nicht.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren ohne eigene Notizen",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren ohne eigene Notizen",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist) und „Dschinns“ (Aydemir)",
+      "2028": "„Der zerbrochne Krug“ (Kleist) und „Dschinns“ (Aydemir)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst die Teile nacheinander und gibst jeden ab, bevor der nächste kommt. Beim Schreiben wählst du eine von zwei Aufgaben. Themen beim Schreiben: 2027 „USA“ oder „Marketing to Young People“, 2028 „The Individual and Society“ oder „Marketing to Young People“.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Schreiben", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Aufgabe I: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem Niveau drei Pflichtaufgaben und zwei zur Wahl. Danach je eine Aufgabe aus Analysis, Geometrie oder Linearer Algebra und Stochastik. In Analysis wählst du eine von zweien. Ob dein Kurs Analytische Geometrie oder Lineare Algebra (Matrizen) schreibt, legt deine Schule fest.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Aufgabe I", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Aufgaben II, III und IV",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in Kursen mit Mathe-Software diese, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Aufgabe I", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Aufgaben II, III und IV",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in Kursen mit Mathe-Software diese, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-27", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), Zeichengeräte, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["+kreuzprodukt"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "a-27" },
+     "gA": {
+      "dazu": ["+kettenregel", "+geradeebene"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "a-27" }
+     },
+     "quelle": "rp-ma-abi"
+    }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium gibt es in Hamburg nach Klasse 9 und 10 keine zentrale Prüfung. Den MSA bekommst du mit der Versetzung in die Studienstufe. Wer nicht versetzt wird, kann ihn mit der MSA-Prüfung machen.",
+   "quelle": "gym"
   }
  ]
 }

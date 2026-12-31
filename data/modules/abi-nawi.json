@@ -3,6 +3,7 @@
  "name": "Abitur Biologie, Chemie, Physik",
  "long": "Grundlagen nach den KMK-Bildungsstandards. Seit 2025 gibt es auch für diese Fächer einen gemeinsamen Aufgabenpool.",
  "region": "alle Bundesländer",
+ "baukasten": "abitur",
  "suggest": {
   "examTypes": [
    "Abitur"
@@ -30,7 +31,8 @@
     "abio-neuro",
     "abio-oekologie",
     "abio-evolution"
-   ]
+   ],
+   "fach": "bio"
   },
   {
    "title": "Chemie",
@@ -42,7 +44,8 @@
     "achem-saeure",
     "achem-redox",
     "achem-organik"
-   ]
+   ],
+   "fach": "ch"
   },
   {
    "title": "Physik",
@@ -53,7 +56,8 @@
     "aphy-wellen",
     "aphy-quanten",
     "aphy-kern"
-   ]
+   ],
+   "fach": "ph"
   }
  ]
 }

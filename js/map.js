@@ -297,12 +297,12 @@ export class BrainMap {
       ctx.globalAlpha = (sub ? 1 : tv) * this.born(n);
       const klein = `${12 * this.fs}px ${FONT}`;
       ctx.strokeStyle = f.grund; ctx.lineWidth = 4;
-      if (count && f.muster) { ctx.font = klein; ctx.strokeText(count, n.sx, y0 + hgt); } // auf dem Muster braucht auch die kleine Zeile einen Rand
+      if (count) { ctx.font = klein; ctx.strokeText(count, n.sx, y0 + hgt); } // über hellen Punkten und dem Muster braucht auch die kleine Zeile einen Rand
       ctx.font = n.font;
       n.lines.forEach((l, i) => ctx.strokeText(l, n.sx, y0 + i * n.lh));
       ctx.fillStyle = sub ? f.text : f.text2;
       n.lines.forEach((l, i) => ctx.fillText(l, n.sx, y0 + i * n.lh));
-      if (count) { ctx.font = klein; ctx.fillStyle = f.muster ? f.text2 : f.text3; ctx.fillText(count, n.sx, y0 + hgt); }
+      if (count) { ctx.font = klein; ctx.fillStyle = f.text2; ctx.fillText(count, n.sx, y0 + hgt); }
     }
   }
 

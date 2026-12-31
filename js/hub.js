@@ -7,7 +7,9 @@ import { h, pageHead, row, group, fold, toast, shareFile } from './ui.js';
 import { navigate } from './nav.js';
 import { profile, schoolLine, placementTest } from './profile.js';
 import { openDuels } from './duel.js';
-import { mistakes, resetUnstartedRound, kidMode } from './learn.js';
+import { mistakes, kidMode, onMap } from './learn.js';
+import { inSchule, mitGeneralprobe, modulPasst, pruefungen } from './schule.js';
+import { zielModul } from './plan.js';
 import { runSession, deskList, pausedSessions, resumePaused, dropPaused } from './session.js';
 
 const st = () => store.state;
@@ -91,15 +93,6 @@ function lookCard() {
   return c;
 }
 
-// Tägliche Lernzeit: wirkt sofort auf eine noch nicht begonnene Runde
-function timeCard() {
-  const p = profile();
-  const c = h('div', 'card stack');
-  const opts = p.stage === 'grundschule' ? [5, 10] : [10, 20, 30];
-  c.append(h('h2', null, 'Tägliche Lernzeit'), seg('So lange dauert die Tagesrunde', opts.map(m => [m, `${m} Min.`]), p.minutes, v => { p.minutes = v; resetUnstartedRound(); store.save(); }));
-  return c;
-}
-
 // ---------- Mehrere Profile ----------
 function profilesFold() {
   const c = h('div', 'stack-s');
@@ -157,7 +150,8 @@ function backupCard() {
   im.onclick = () => file.click();
   file.onchange = async () => {
     const f = file.files[0]; if (!f) return;
-    if (await probeLaeuft()) { file.value = ''; return; }
+    file.value = ''; // sonst meldet der Browser dieselbe Datei beim zweiten Versuch nicht mehr
+    if (await probeLaeuft()) return;
     try {
       const text = await f.text();
       if (!confirm('Den Fortschritt dieses Profils durch die Datei ersetzen?')) return;
@@ -168,7 +162,6 @@ function backupCard() {
       alert('Fortschritt importiert.');
       location.reload();
     } catch (e) { alert('Diese Datei konnte nicht gelesen werden.'); }
-    file.value = '';
   };
   c.append(ex, im, file);
   return c;
@@ -198,8 +191,13 @@ export function backupReminder(today = dayNum()) {
 const DAYS = [['MO', 'Mo', 1], ['TU', 'Di', 2], ['WE', 'Mi', 3], ['TH', 'Do', 4], ['FR', 'Fr', 5], ['SA', 'Sa', 6], ['SU', 'So', 0]];
 const esc = t => String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
 const ymd = d => d.toISOString().slice(0, 10).replace(/-/g, '');
-// Zeilen über 75 Zeichen falten (Vorgabe von RFC 5545)
-const foldLine = line => { const out = []; let s = line; while (s.length > 74) { out.push(s.slice(0, 74)); s = ' ' + s.slice(74); } out.push(s); return out.join('\r\n'); };
+// Zeilen über 75 Bytes falten (Vorgabe von RFC 5545). Umlaute zählen doppelt und werden nie zerteilt.
+const bytes = s => new TextEncoder().encode(s).length;
+function foldLine(line) {
+  const out = [''];
+  for (const z of line) { if (bytes(out[out.length - 1] + z) > 74) out.push(' '); out[out.length - 1] += z; }
+  return out.join('\r\n');
+}
 
 export function buildIcs(now = new Date()) {
   const s = st().settings, p = profile();
@@ -260,7 +258,8 @@ function reportsFold() {
   reps.slice().reverse().slice(0, 30).forEach(r => {
     const it = h('div', 'list-item');
     const left = h('div', 'row-text');
-    left.append(h('span', 'muted small', `${r.kind} · ${r.topic} · ${dayKey(r.day)}`), h('span', 'small', r.q.slice(0, 120)));
+    left.append(h('span', 'muted small', [r.kind, r.topic, fmtDay(dayKey(r.day))].filter(Boolean).join(' · ')));
+    if (r.q) left.append(h('span', 'small', r.q.slice(0, 120)));
     if (r.note) left.append(h('span', 'muted small', '„' + r.note + '“'));
     const del = h('button', 'btn icon-btn', '×'); del.setAttribute('aria-label', 'Meldung löschen');
     del.onclick = () => { const i = st().reports.indexOf(r); if (i >= 0) st().reports.splice(i, 1); store.save(); navigate('/erweitert', { replace: true }); };
@@ -323,7 +322,7 @@ function pausedRow(pz, again) {
 export function renderSettings(view) {
   openFolds.clear();
   const box = h('div', 'stack fade-in');
-  box.append(pageHead('Einstellungen', { back: ['/profil', 'Profil'] }), designCard(), lookCard(), timeCard(), backupCard(),
+  box.append(pageHead('Einstellungen', { back: ['/profil', 'Profil'] }), designCard(), lookCard(), backupCard(),
     group('', [row({ title: 'Erweitert', sub: 'Profile, Kalender, gemeldete Fehler', onClick: () => navigate('/erweitert') })]));
   view.append(box);
 }
@@ -342,11 +341,13 @@ export function renderAdvanced(view) {
   const text = t => h('p', 'muted small', t);
   const button = (label, onClick) => { const b = h('button', 'btn wide', label); b.onclick = onClick; return b; };
   const s = st();
-  const seen = Object.keys(s.tasks).length;
+  // Aufgaben auf der eigenen Karte, dazu alle, die schon dran waren
+  const alle = Object.values(content.tasks).filter(t => s.tasks[t.id] || (onMap(content.byTopic[t.topic]) && content.taskList[t.topic].includes(t)));
+  const seen = alle.filter(t => s.tasks[t.id]).length;
   const answers = Object.values(s.tasks).reduce((a, r) => a + r.n, 0);
   const daysDone = Object.values(s.days).filter(d => d.done).length;
   const list = h('div', 'list');
-  for (const [l, v] of [['Tagesrunden', daysDone], ['Antworten', answers], ['Aufgaben gesehen', `${seen} von ${Object.keys(content.tasks).length}`]]) { const it = h('div', 'list-item'); it.append(h('span', null, l), h('span', 'pct', String(v))); list.append(it); }
+  for (const [l, v] of [['Tagesrunden', daysDone], ['Antworten', answers], ['Aufgaben gesehen', `${seen} von ${alle.length}`]]) { const it = h('div', 'list-item'); it.append(h('span', null, l), h('span', 'pct', String(v))); list.append(it); }
   box.append(pageHead('Erweitert', { back: ['/einstellungen', 'Einstellungen'] }),
     profilesFold(), calendarFold(), reportsFold(),
     keepFold('Einstufungstest wiederholen', [text('10 Aufgaben aus deinen Fächern. Danach startet Lumen wieder auf deinem Niveau. Dein Fortschritt bleibt erhalten.'),
@@ -357,51 +358,77 @@ export function renderAdvanced(view) {
   view.append(box);
 }
 
+// Kurzer Überblick über alle Tests, je Zeile: Name, wozu, für wen
+const TESTS = [
+  ['Einstufungstest', '10 Aufgaben, danach passt die Schwierigkeit zu dir.'],
+  ['Wochen-Check', 'die Tagesrunde am Sonntag, mit dem Stoff deiner Woche.'],
+  ['Prüfungsmodus', 'ein paar Aufgaben zu einem Thema oder einer Prüfung, mit Timer und ohne Hilfen.'],
+  ['Abschluss-Test', '20 Aufgaben am Tag vor einer Prüfung, aus allen ihren Themen.'],
+  ['Gesamt-Test', 'einmal quer durch alle deine Fächer.'],
+  ['Generalprobe', 'die ganze ZP10 mit echter Zeit und eigenen Aufgaben, die du sonst nirgends in Lumen siehst.', () => mitGeneralprobe(profile())],
+  ['Übungsprobe', 'deine Abschlussprüfung mit den echten Teilen, Zeiten und Hilfsmitteln, aus Aufgaben, die es in Lumen schon gibt.', () => PROBE()],
+];
+const testListe = () => TESTS.filter(([, , wann]) => !wann || wann()).map(([n, t]) => { const p = h('p', 'muted small'); p.append(h('b', null, n), `: ${t}`); return p; });
+
 // ---------- Hilfe ----------
+// Jeder sieht nur Hilfe zu dem, was es bei ihm gibt. Der dritte Wert sagt, wann ein Eintrag erscheint (ohne: immer).
+const KIND = () => kidMode(), GROSS = () => !kidMode(), ZP10 = () => mitGeneralprobe(profile());
+// Zentrale Prüfung mit amtlichen Terminen, die noch kommen. PROBE: noch in diesem Schuljahr und ohne echte Generalprobe
+const PRUEF = () => !kidMode() && pruefungen(profile()).some(e => e.x.id) && zielModul(), PROBE = () => { const m = PRUEF(); return !!m && m.klasse === profile().grade && !m.pruefung.x.generalprobe; };
+const terminName = () => { const k = PRUEF().pruefung.x.kurz; return /prüfung/i.test(k) ? 'Prüfungstermine' : k + '-Termine'; };
 const HELP_ALL = [
-  ['Weiter lernen', 'Der große Knopf auf der Startseite startet deine Tagesrunde oder macht genau dort weiter, wo du aufgehört hast. Der Ring zeigt, wie viel vom Tagesziel geschafft ist. Ist er voll, gibt es noch eine freiwillige Bonusrunde.'],
-  ['Tagesrätsel', 'Am Ende der Tagesrunde wartet jeden Tag ein Rätsel, ganz ohne Uhr. Es gehört zum Tagesziel und kommt, wenn du das Training „Logik“ gewählt hast.'],
-  ['Wochen-Check', 'Sonntags fragt die Tagesrunde vor allem ab, was du in der Woche geübt hast und was noch wackelt. Dafür brauchst du mindestens 8 geübte Aufgaben. Mit einem Fokus fällt er aus.'],
+  ['Los geht’s', 'Der große Knopf auf der Startseite startet die Tagesrunde oder macht genau dort weiter, wo dein Kind aufgehört hat. Der Ring zeigt, wie viel vom Tagesziel geschafft ist. Ist er voll, gibt es noch eine freiwillige Bonusrunde.', KIND],
+  ['Eltern-Bereich', 'Hier siehst du den Fortschritt und stellst Klasse, Lernzeit und Vorlesen ein. „Zum Profil“ führt zu Fehlerheft, Suche und Einstellungen. Prüfungen, Fokus und Tagesrätsel gibt es in der Ansicht „Normal“.', KIND],
+  ['Weiter lernen', 'Der große Knopf auf der Startseite startet deine Tagesrunde oder macht genau dort weiter, wo du aufgehört hast. Der Ring zeigt, wie viel vom Tagesziel geschafft ist. Ist er voll, gibt es noch eine freiwillige Bonusrunde. Wie lange die Tagesrunde dauert, stellst du unter „Profil → Meine Angaben“ ein.', GROSS],
+  ['Klasse, Schulform und Bundesland', 'Die Klasse bestimmt deinen Stoff. Bis Klasse 10 ist er in allen Bundesländern und Schulformen gleich, danach zählt auch die Schulform. Bundesland und Schulform bestimmen, welche Klassen es gibt, welche Prüfung du schreibst und was dafür im Prüfungstrainer steht. Du änderst alles unter „Profil → Meine Angaben“, dein Fortschritt bleibt erhalten.', () => !kidMode() && inSchule(profile())],
+  ['Tagesrätsel', 'Am Ende der Tagesrunde wartet jeden Tag ein Rätsel, ganz ohne Uhr. Es gehört zum Tagesziel und kommt, wenn du das Training „Logik“ gewählt hast.', GROSS],
+  ['Wochen-Check', 'Sonntags fragt die Tagesrunde vor allem ab, was du in der Woche geübt hast und was noch wackelt. Dafür brauchst du mindestens 8 geübte Aufgaben. Mit einem Fokus fällt er aus.', GROSS],
+  ['Wochen-Check', 'Sonntags fragt die Tagesrunde vor allem ab, was in der Woche dran war und was noch wackelt. Dafür braucht es mindestens 8 geübte Aufgaben.', KIND],
   ['Flamme', 'Sie wächst mit jedem Tagesziel um 1. Einmal pro Woche darfst du aussetzen, der Ruhetag-Joker springt automatisch ein. Bei besonderen Zahlen erreichst du einen Meilenstein. Tippe auf die Flamme, um mehr zu sehen.'],
   ['Karte', 'Jeder Punkt ist ein Thema aus deinem eigenen Stoff. Hell heißt: Du weißt es morgen noch. Grau heißt: Es verblasst. Tippe auf einen Punkt zum Üben.'],
-  ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder. Themen aus deinem Fokus und deinen Prüfungen erscheinen automatisch.'],
-  ['Unterwegs oder am Schreibtisch', 'Unterwegs bekommst du nur Kopf-Aufgaben. Am Schreibtisch kommen auch Aufgaben mit Stift und Papier. Mit „Später am Schreibtisch“ hebst du sie auf, sie liegen dann unter Profil.'],
-  ['Fokus', 'Mit „Fokus wählen“ kommen etwa 80 % der Tagesrunde aus einem Fach. Der Rest sind fällige Wiederholungen. Dort findest du auch den Gesamt-Test.'],
-  ['Pause', 'In der Tagesrunde und beim Üben eines Themas steht oben links „Pause“. Die Tagesrunde setzt du mit „Weiter lernen“ fort, andere Übungen unter Profil. Sprints, Tests und Duelle haben ein ×: Brichst du ab, fängst du neu an.'],
-  ['Selbstbewertung', 'Nach einer richtigen Antwort sagst du, wie gut du es wusstest: „Sofort gewusst“, „Mit Mühe“ oder „Nicht gewusst“. Danach plant Lumen, wann die Aufgabe wiederkommt.'],
-  ['Tipp', 'Bei schweren Aufgaben gibt es zuerst einen Tipp. Mit Tipp gelöst zählt als „Mit Mühe“. Danach kannst du dir auch die Lösung zeigen lassen, das zählt als „Nicht gewusst“.'],
-  ['Ich habe mich vertippt', 'Nach einer falschen Antwort kannst du sagen, dass du es eigentlich wusstest. Die Aufgabe zählt dann als „Mit Mühe“.'],
+  ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder. Themen aus deinem Fokus und deinen Prüfungen erscheinen automatisch.', GROSS],
+  ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder.', KIND],
+  ['Unterwegs oder am Schreibtisch', 'Unterwegs bekommst du nur Kopf-Aufgaben. Am Schreibtisch kommen auch Aufgaben mit Stift und Papier. Mit „Später am Schreibtisch“ hebst du sie auf, sie liegen dann unter Profil.', GROSS],
+  ['Fokus', 'Mit „Fokus wählen“ kommen etwa 80 % der Tagesrunde aus einem Fach. Der Rest sind fällige Wiederholungen. Dort findest du auch den Gesamt-Test.', GROSS],
+  ['Pause', 'In der Tagesrunde und beim Üben eines Themas steht oben links „Pause“. Die Tagesrunde setzt du mit „Weiter lernen“ fort, andere Übungen unter Profil. Sprints, Tests und Duelle haben ein ×: Brichst du ab, fängst du neu an.', GROSS],
+  ['Pause', 'In der Tagesrunde steht oben links „Pause“. Mit „Los geht’s“ geht es genau dort weiter. Andere Übungen haben ein ×: Danach beginnen sie von vorn.', KIND],
+  ['Selbstbewertung', 'Nach einer richtigen Antwort sagst du, wie gut du es wusstest: „Sofort gewusst“, „Mit Mühe“ oder „Nicht gewusst“. Danach plant Lumen, wann die Aufgabe wiederkommt.', GROSS],
+  ['Tipp', 'Bei schweren Aufgaben gibt es zuerst einen Tipp. Mit Tipp gelöst zählt als „Mit Mühe“. Danach kannst du dir auch die Lösung zeigen lassen, das zählt als „Nicht gewusst“.', GROSS],
+  ['Ich habe mich vertippt', 'Nach einer falschen Antwort kannst du sagen, dass du es eigentlich wusstest. Die Aufgabe zählt dann als „Mit Mühe“.', GROSS],
   ['Themen mischen', 'Jede Tagesrunde wechselt zwischen Themen ab. Das ist anstrengender als Blöcke, aber du merkst es dir viel besser.'],
   ['Fehlerheft', 'Unter Profil liegen alle Aufgaben, die du zuletzt falsch oder nicht gewusst hast. „Fehler wiederholen“ übt bis zu 15 davon. Richtig beantwortet verschwinden sie.'],
   ['Album', 'Jede Aufgabe steigt auf: Gelernt, Gefestigt (nach 30 Tagen noch gewusst), Sicher (90 Tage) und Eingebrannt (180 Tage und frei eingetippt).'],
-  ['Prüfungen und Sprints', 'Trag Klassenarbeiten, Tests und Prüfungen mit Datum ein. Bis dahin übst du jeden Tag in Sprints von 5 Minuten. „Bereit“ zeigt deinen Stand, am Vortag kommt ein Abschluss-Test.'],
-  ['ZP10-Termine und Fahrplan', 'In Klasse 10 in Nordrhein-Westfalen trägst du unter „Prüfungen“ alle ZP10-Termine mit einem Tipp ein. Der Fahrplan verteilt die Themen auf die Wochen bis dahin. Ein Thema ist geschafft, wenn du 10 Aufgaben daraus richtig hast.'],
-  ['Generalprobe', 'Unter „Prüfungen“ im Trainer „ZP10 NRW“. Du machst beide Prüfungsteile mit echter Zeit, die Lösungen kommen erst am Ende. Mit „Pause“ hältst du die Uhr an und machst später weiter.'],
-  ['Nach einer Klassenarbeit', 'Unter „Prüfungen“ fragt Lumen, was schwierig war. Diese Themen kommen dann vier Wochen lang öfter dran.'],
-  ['Woran lag’s?', 'Nach einer falschen Antwort kannst du antippen, ob du es nicht wusstest, dich vertan oder die Frage falsch gelesen hast. Ab drei Angaben zeigt dir das Fehlerheft, was am häufigsten vorkommt.'],
-  ['Spickzettel', 'Ab drei Tagen vor einer Prüfung findest du ihn auf ihrer Seite: deine letzten Fehler mit Lösung und die wichtigsten Regeln.'],
-  ['Vokabeln als Liste', 'Profil → Eigener Stoff → „Liste“. Füg eine Zeile pro Karte ein, zum Beispiel „Haus = house“, und prüf die Vorschau.'],
-  ['Prüfungstrainer', 'Unter „Prüfungen“ findest du fertige Module, zum Beispiel für die ZP10 oder das Abitur, nach Bereichen sortiert. Unter „Weitere Module“ fügst du welche hinzu oder entfernst sie.'],
-  ['Prüfungsmodus', 'Mit Timer, ohne Hilfen und mit einer Auswertung am Ende. Du startest ihn als Probeprüfung bei deinen Prüfungen, an jedem Thema auf der Karte und in der Suche.'],
+  ['Prüfungen und Sprints', 'Trag Klassenarbeiten, Tests und Prüfungen mit Datum ein. Bis dahin übst du jeden Tag in Sprints von 5 Minuten. „Bereit“ zeigt deinen Stand, am Vortag kommt ein Abschluss-Test.', GROSS],
+  [() => `${terminName()} und Fahrplan`, () => [h('p', 'muted small', `Unter „Prüfungen“ trägst du ${PRUEF().termine.liste.some(t => t.datum) ? `die amtlichen ${terminName()} mit einem Tipp ein` : 'ein, wann du schreibst'}. Im Schuljahr der Prüfung verteilt der Fahrplan die Themen auf die Wochen bis dahin. Ein Thema ist geschafft, wenn du 10 Aufgaben daraus richtig hast.`)], () => !!PRUEF()],
+  ['ZP10-Generalprobe', 'Ein eigener Bereich unter „Prüfungen“. Du schreibst beide Prüfungsteile mit echter Zeit. Die Uhr läuft weiter, auch wenn du die App schließt. Nur für Notfälle gibt es im Menü eine Pause, dann steht „mit Pause“ an der Probe. Die Lösungen kommen nach dem Abgeben.', ZP10],
+  ['Übungsprobe', 'Unter „Prüfungen“ schreibst du deine Abschlussprüfung zur Probe, mit den echten Teilen, Zeiten und Hilfsmitteln deines Bundeslands. Die Aufgaben kommen aus Lumen. Du kannst jederzeit Pause machen, dann steht die Uhr.', () => PROBE()],
+  ['Nach einer Klassenarbeit', 'Unter „Prüfungen“ fragt Lumen, was schwierig war. Diese Themen kommen dann vier Wochen lang öfter dran.', GROSS],
+  ['Woran lag’s?', 'Nach einer falschen Antwort kannst du antippen, ob du es nicht wusstest, dich vertan oder die Frage falsch gelesen hast. Ab drei Angaben zeigt dir das Fehlerheft, was am häufigsten vorkommt.', GROSS],
+  ['Spickzettel', 'Ab drei Tagen vor einer Prüfung findest du ihn auf ihrer Seite: deine letzten Fehler mit Lösung und die wichtigsten Regeln.', GROSS],
+  ['Vokabeln als Liste', 'Profil → Eigener Stoff → „Liste“. Füg eine Zeile pro Karte ein, zum Beispiel „Haus = house“, und prüf die Vorschau.', GROSS],
+  ['Welcher Test ist was?', testListe, GROSS],
+  ['Prüfungstrainer', 'Unter „Prüfungen“ findest du fertige Übungen, nach Bereichen sortiert und passend zu deinen Angaben. Weiter unten fügst du welche hinzu oder entfernst sie.', () => !kidMode() && content.modules.some(m => modulPasst(m, profile()))],
+  ['Prüfungsmodus', 'Mit Timer, ohne Hilfen und mit einer Auswertung am Ende. Du startest ihn bei deinen Prüfungen, an jedem Thema auf der Karte und in der Suche.', GROSS],
   ['Einstufungstest', 'Unter „Einstellungen → Erweitert“ zeigst du mit 10 Aufgaben, wo du gerade stehst. Danach wählt Lumen passend schwere Aufgaben. Dein Fortschritt bleibt erhalten.'],
   ['Suche', 'Unter Profil findest du Themen und Aufgaben. Aus jedem Treffer kannst du direkt üben.'],
   ['Eigener Stoff', 'Unter Profil legst du eigene Themen und Karten an, auch per Foto. Du kannst sie als Datei verschicken. Wer sie importiert, bekommt deine Karten, nicht deinen Fortschritt.'],
-  ['Duell', 'Unter Profil spielst du 8 Aufgaben und schickst sie als Link weiter. Wer mehr richtig hat, gewinnt, bei Gleichstand zählt die Zeit. Zum Öffnen braucht man den Lumen-Code.'],
+  ['Duell', 'Unter Profil spielst du bis zu 8 Aufgaben und schickst sie als Link weiter. Wer mehr richtig hat, gewinnt, bei Gleichstand zählt die Zeit. Zum Öffnen braucht man den Lumen-Code.'],
   ['Wochenrückblick', 'Unter Profil siehst du jederzeit deine letzten 7 Tage und übst deine Schwachstellen.'],
   ['Backup', 'Alles liegt nur auf diesem Gerät. Unter „Einstellungen“ sicherst du deinen Fortschritt als Datei. Lumen erinnert dich alle 7 Tage im Profil.'],
-  ['Lesbarkeit', 'Schriftgröße und Darstellung stellst du unter „Einstellungen“ ein.'],
+  ['Design und Lesbarkeit', 'Unter „Einstellungen“ wählst du das Design, die Schriftgröße und ob Lumen hell oder dunkel ist.'],
   ['Kalender', 'Unter „Einstellungen → Erweitert“ erstellt Lumen eine Kalenderdatei mit Lernzeiten und Prüfungen. Öffnen, in den Kalender übernehmen, fertig.'],
   ['Mehrere Profile', 'Unter „Einstellungen → Erweitert“ kann jede Person auf diesem Gerät ein eigenes Profil anlegen.'],
-  ['Fehler melden', 'Stimmt bei einer Aufgabe etwas nicht? Tippe auf „Fehler melden“. Die Meldungen stehen unter „Einstellungen → Erweitert“ und lassen sich als Datei exportieren.'],
+  ['Fehler melden', 'Stimmt bei einer Aufgabe etwas nicht? Tippe auf „Fehler melden“. Die Meldungen stehen unter „Einstellungen → Erweitert“ und lassen sich als Datei exportieren.', GROSS],
   ['Datenschutz', 'Lumen hat keine Konten, keine Werbung und keine Tracker. Daten verlassen das Gerät nur, wenn du selbst etwas exportierst oder teilst.'],
 ];
 export function renderHelp(view) {
   const box = h('div', 'stack fade-in');
   const c = h('div', 'card help-list');
-  for (const [t, d] of HELP_ALL) {
+  for (const [t, d, wann] of HELP_ALL) {
+    if (wann && !wann()) continue;
     const det = h('details', 'help-item');
-    const s = h('summary', 'fold-head'); s.append(h('span', 'row-title grow', t), h('span', 'fold-arrow', '›'));
-    det.append(s, h('p', 'muted small', d));
+    const s = h('summary', 'fold-head'); s.append(h('span', 'row-title grow', typeof t === 'function' ? t() : t), h('span', 'fold-arrow', '›'));
+    det.append(s, ...(typeof d === 'function' ? d() : [h('p', 'muted small', d)]));
     c.append(det);
   }
   box.append(pageHead('Hilfe', { back: ['/profil', 'Profil'] }), c);

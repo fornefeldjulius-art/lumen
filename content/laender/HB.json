@@ -1,24 +1,740 @@
 {
  "land": "HB",
  "name": "Bremen",
+ "quellen": {
+  "termine-27": {
+   "titel": "Bildungsverwaltung Bremen, Mitteilung 211/2025 (Abschlussprüfungen 2027)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/11138-Mitteilung%20211-2025.pdf",
+   "stand": "25.09.2025",
+   "geprueft": "2026-12-30"
+  },
+  "termine-28": {
+   "titel": "Bildungsverwaltung Bremen, Mitteilung 184/2026 (Abschlussprüfungen 2028)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/mitteilung_184_2026.pdf",
+   "stand": "21.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "zap": {
+   "titel": "Bildungsverwaltung Bremen, Schwerpunkte der Abschlussprüfungen 2027 (Mitteilung 71/2026)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/11276-Anlage%2071-2026%20Ge%C3%A4ndert%20am%2006.05.pdf",
+   "stand": "06.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "zap-26": {
+   "titel": "Bildungsverwaltung Bremen, Durchführung der Abschlussprüfungen 2026 (Mitteilung 39/2026)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/11244-Anlage%2039-2026_1.pdf",
+   "stand": "12.03.2026",
+   "geprueft": "2026-12-30"
+  },
+  "osch-vo": {
+   "titel": "Verordnung über die Sekundarstufe I der Oberschule Bremen, §§ 13 bis 16",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/11094-Anlage%20169-2025_ANL%20verordnung-ueber-die-sekundarstufe-i-der-oberschule2025.pdf",
+   "stand": "Fassung 2025",
+   "geprueft": "2026-12-30"
+  },
+  "schulrecht": {
+   "titel": "Bildungsverwaltung Bremen, Handbuch des bremischen Schulrechts (Gymnasium § 14, Oberstufe § 19, Abitur § 9)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/260610%20Handbuch%20des%20bremischen%20Schulrechts%20April26_online_.pdf",
+   "stand": "April 2026",
+   "geprueft": "2026-12-30"
+  },
+  "bp-osch": {
+   "titel": "Landesinstitut für Schule Bremen, Bildungsplan Mathematik Oberschule",
+   "url": "https://www.lis.bremen.de/sixcms/media.php/13/OSch_Mathematik_2010.pdf",
+   "stand": "2010",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Bildungsverwaltung Bremen, Mitteilung 110/2025 (Abitur 2027)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/Abiturtermine%202027.pdf",
+   "stand": "22.05.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Bildungsverwaltung Bremen, Mitteilung 174/2026 (Abitur 2028)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/mitteilung_174_2026.pdf",
+   "stand": "01.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abi-26": {
+   "titel": "Bildungsverwaltung Bremen, Durchführung der Abiturprüfung 2026 (Mitteilung 28/2026)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/11232-Anlage%2028-2026_1.pdf",
+   "stand": "05.02.2026",
+   "geprueft": "2026-12-30"
+  },
+  "reg-27": {
+   "titel": "Bildungsverwaltung Bremen, Regelungen für das Abitur 2027 (Mitteilung 115/2025)",
+   "url": "https://bildung.bremen.de/sixcms/media.php/13/20260615_Korrektur_Mitteilung_115-2025_Anlage_1.pdf",
+   "stand": "15.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "reg-28": {
+   "titel": "Bildungsverwaltung Bremen, Regelungen für das Abitur 2028 (Mitteilung 97/2026)",
+   "url": "https://www.bildung.bremen.de/sixcms/media.php/13/mitteilung_97_2026_anlage_1.pdf",
+   "stand": "15.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bp-ma": {
+   "titel": "Landesinstitut für Schule Bremen, Bildungsplan Mathematik Gymnasiale Oberstufe",
+   "url": "https://www.lis.bremen.de/sixcms/media.php/13/GyO_Mathematik_2022_%C3%84nderung%20Vorwort%202026.pdf",
+   "stand": "2022, Vorwort 2026",
+   "geprueft": "2026-12-30"
+  },
+  "bp-ph": {
+   "titel": "Landesinstitut für Schule Bremen, Bildungsplan Physik Gymnasiale Oberstufe",
+   "url": "https://www.lis.bremen.de/sixcms/media.php/13/GyO_Physik_2026.pdf",
+   "stand": "2026",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Mittlerer Schulabschluss",
+   "id": "hb-msa",
+   "name": "MSA und Erweiterte Berufsbildungsreife",
+   "lang": "Mittlerer Schulabschluss (MSA) oder Erweiterte Berufsbildungsreife (EBBR)",
+   "amtlich": "Zentrale Abschlussprüfung (ZAP)",
+   "kurz": "ZAP",
+   "bis": "zur Abschlussprüfung",
    "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "niveaus": { "eA": "erweitertes Niveau", "gA": "grundlegendes Niveau" },
+   "quelle": ["osch-vo", "zap", "zap-26"],
+   "hinweis": "MSA und Erweiterte Berufsbildungsreife (EBBR) sind eine gemeinsame Prüfung. Deine Noten entscheiden, welchen Abschluss du bekommst. Jedes Fach gibt es auf zwei Niveaus. Welches du schreibst, sagt dir deine Schule. In jedem Fach zählt die Prüfung ein Drittel, dein Unterricht zwei Drittel. Dazu kommt eine mündliche Prüfung in einem weiteren Fach. 2026 ging es um 10 Uhr los.",
+   "fuer": [{ "schulen": ["Oberschule", "Sonstige"], "klassen": [10], "ueblich": true }, { "schulen": ["Gymnasium"], "klassen": [10], "kann": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-12", "nach": "2027-06-01" },
+      { "fach": "en", "datum": "2027-05-14", "nach": "2027-06-02" },
+      { "fach": "ma", "datum": "2027-05-19", "nach": "2027-06-03" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-04-12", "bis": "2027-06-10" }]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-19", "nach": "2028-06-12" },
+      { "fach": "ma", "datum": "2028-05-22", "nach": "2028-06-13" },
+      { "fach": "en", "datum": "2028-05-24", "nach": "2028-06-14" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-04-24", "bis": "2028-06-16" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "zap",
+     "hinweis": "In Teil 1 beantwortest du Fragen zu einem Text und einem Schaubild. In Teil 2 wählst du zwischen einem Sachtext und einem literarischen Text und schreibst dazu. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 180,
+       "teile": [
+        { "name": "Teil 1: Lesen und Sprache", "hilfen": "Rechtschreibwörterbuch, Textmarker, Lineal", "art": ["sachtext", "literatur", "sprache"] },
+        {
+         "name": "Teil 2: Schreiben",
+         "hilfen": "Rechtschreibwörterbuch, Textmarker, Lineal",
+         "art": ["schreiben"],
+         "fehlt": "das gestaltende Schreiben, zum Beispiel ein innerer Monolog"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 150,
+       "teile": [
+        { "name": "Teil 1: Lesen und Sprache", "hilfen": "Rechtschreibwörterbuch, Textmarker, Lineal", "art": ["sachtext", "literatur", "sprache"] },
+        {
+         "name": "Teil 2: Schreiben",
+         "hilfen": "Rechtschreibwörterbuch, Textmarker, Lineal",
+         "art": ["schreiben"],
+         "fehlt": "das gestaltende Schreiben, zum Beispiel ein innerer Monolog"
+        }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "zap",
+     "hinweis": "Bei Mediation überträgst du einen Text ins Deutsche und einen ins Englische. Beim Schreiben wählst du eine von zwei Aufgaben. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 120,
+       "teile": [
+        { "name": "Listening", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["hoeren"] },
+        { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["lesen"] },
+        {
+         "name": "Mediation",
+         "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+         "art": ["sprachmittlung"]
+        },
+        { "name": "Writing", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["schreiben"] }
+       ],
+       "hinweis": "Dein Text hat mindestens 200 Wörter."
+      },
+      "gA": {
+       "gesamt": 120,
+       "teile": [
+        { "name": "Listening", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["hoeren"] },
+        { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["lesen"] },
+        {
+         "name": "Mediation",
+         "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+         "art": ["sprachmittlung"]
+        },
+        { "name": "Writing", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["schreiben"] }
+       ],
+       "hinweis": "Dein Text hat mindestens 100 Wörter."
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "zap",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil 2: je eine Aufgabe zur Stochastik und zu quadratischen Zusammenhängen, dazu Geometrie mit Trigonometrie oder exponentielle Zusammenhänge. Die dritte Aufgabe sucht deine Lehrkraft aus.",
+       "teile": [
+        { "name": "Teil 1: Grundlagen", "min": 40, "ohne": true, "hilfen": "nur Zeichengeräte, Geodreieck und Zirkel", "art": ["ohne"] },
+        { "name": "Teil 2: Größere Aufgaben", "min": 80, "hilfen": "Taschenrechner, Formelsammlung der Schule, Zeichengeräte", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "hinweis": "Teil 2: je eine Aufgabe zur Stochastik, zu linearen Zusammenhängen und zur Geometrie. Die dritte sucht deine Lehrkraft aus zwei aus.",
+       "teile": [
+        { "name": "Teil 1: Grundlagen", "min": 40, "ohne": true, "hilfen": "nur Zeichengeräte, Geodreieck und Zirkel", "art": ["ohne"] },
+        { "name": "Teil 2: Größere Aufgaben", "min": 80, "hilfen": "Taschenrechner, Formelsammlung der Schule, Zeichengeräte", "art": ["mit"] }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["analyse", "informieren", "stellungnahme"], "quelle": "zap" },
+    "en": { "quelle": "zap" },
+    "ma": {
+     "gA": {
+      "ohne": [
+       "ma-trigo",
+       "ma-quadratisch",
+       "ma-exponentiell",
+       "msa-lgs",
+       "+lgs",
+       "+kegelkugel",
+       "+binom",
+       "+potenzgesetze",
+       "+boxplot",
+       "+kontextmsa"
+      ]
+     },
+     "quelle": ["zap", "bp-osch"]
+    }
+   }
   },
   {
-   "id": "abitur",
+   "id": "hb-bbr",
+   "name": "Einfache Berufsbildungsreife",
+   "lang": "Einfache Berufsbildungsreife (EinfBBR)",
+   "amtlich": "Zentrale Abschlussprüfung (ZAP) zur Einfachen Berufsbildungsreife",
+   "kurz": "BBR",
+   "bis": "zur Einfachen Berufsbildungsreife",
+   "abschluss": "ESA",
+   "quelle": ["osch-vo", "zap-26"],
+   "hinweis": "Die Einfache Berufsbildungsreife bekommst du normalerweise über deine Noten, frühestens am Ende von Klasse 9. Diese Prüfung schreibst du nur, wenn das nicht klappt. Ob du teilnehmen kannst, entscheidet die Zeugniskonferenz nach dem ersten Halbjahr von Klasse 10. 2026 ging es um 10 Uhr los.",
+   "fuer": [{ "schulen": ["Oberschule", "Sonstige"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-12", "nach": "2027-06-01" },
+      { "fach": "en", "datum": "2027-05-14", "nach": "2027-06-02" },
+      { "fach": "ma", "datum": "2027-05-19", "nach": "2027-06-03" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-04-12", "bis": "2027-06-10" }]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-19", "nach": "2028-06-12" },
+      { "fach": "ma", "datum": "2028-05-22", "nach": "2028-06-13" },
+      { "fach": "en", "datum": "2028-05-24", "nach": "2028-06-14" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-04-24", "bis": "2028-06-16" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "zap",
+     "hinweis": "In Teil 1 beantwortest du Fragen zu einem Text und einem Schaubild. In Teil 2 wählst du zwischen einem Sachtext und einem kurzen literarischen Text und schreibst dazu. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "gesamt": 120,
+     "teile": [
+      { "name": "Teil 1: Lesen und Sprache", "hilfen": "Rechtschreibwörterbuch, Textmarker, Lineal", "art": ["sachtext", "literatur", "sprache"] },
+      {
+       "name": "Teil 2: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch, Textmarker, Lineal",
+       "art": ["schreiben"],
+       "fehlt": "das gestaltende Schreiben, zum Beispiel ein innerer Monolog"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "zap",
+     "hinweis": "Bei Mediation überträgst du einen kurzen Text ins Deutsche. Beim Schreiben füllst du ein Formular aus und schreibst mindestens 50 Wörter. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "gesamt": 75,
+     "teile": [
+      { "name": "Listening", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["hoeren"] },
+      { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["lesen"] },
+      { "name": "Mediation", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["sprachmittlung"] },
+      {
+       "name": "Writing",
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["schreiben"],
+       "fehlt": "das Formular"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "zap",
+     "hinweis": "Die Aufgaben brauchen nur wenige Rechenschritte.",
+     "gesamt": 75,
+     "teile": [
+      {
+       "name": "Eine Prüfung am Stück",
+       "min": 75,
+       "hilfen": "Taschenrechner, Formelsammlung der Schule, Zeichengeräte, Geodreieck",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["informieren", "stellungnahme"], "quelle": "zap" },
+    "en": { "quelle": "zap" },
+    "ma": {
+     "ohne": ["ma-pythagoras", "ma-potenzen", "msa-aehnlichkeit", "+geradengleichung", "+geradepunkte", "+median", "+modalwert"],
+     "quelle": "zap"
+    }
+   }
+  },
+  {
+   "id": "hb-abitur",
    "name": "Abitur",
+   "quelle": ["schulrecht", "abi-27", "abi-28", "abi-26"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs, in einem weiteren Grundkurs wirst du mündlich geprüft. Leistungskurse, für die es keine zentralen Aufgaben gibt, prüft deine Schule: 2027 ab dem 13. April, 2028 ab dem 25. April. 2026 ging es um 9 Uhr los.",
+   "fuer": [{ "schulen": ["Gymnasium", "Oberschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-14" },
+      { "fach": "pol", "name": "Politik", "niveau": "gA", "datum": "2027-04-14" },
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2027-05-10", "bis": "2027-05-21" },
+      { "name": "Nachschreiben", "von": "2027-05-24", "bis": "2027-05-31" }
+     ]
+    },
+    "2028": {
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26" },
+      { "fach": "en", "datum": "2028-04-28" },
+      { "fach": "ma", "datum": "2028-05-03" },
+      { "fach": "gesch", "datum": "2028-05-08" },
+      { "fach": "pol", "name": "Politik", "datum": "2028-05-08" },
+      { "fach": "bio", "datum": "2028-05-09" },
+      { "fach": "ph", "datum": "2028-05-10" },
+      { "fach": "ch", "datum": "2028-05-11" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2028-05-15", "bis": "2028-05-24" },
+      { "name": "Nachschreiben", "von": "2028-05-29", "bis": "2028-06-09" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Lesen und Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 255, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ und Briefe (Kleist), „Nach Mitternacht“ (Keun). Im Leistungskurs dazu eine Erzählung von Kleist und „Mario und der Zauberer“ (Thomas Mann).",
+      "2028": "„Der zerbrochne Krug“ und Briefe (Kleist), „Nach Mitternacht“ (Keun). Im Leistungskurs dazu eine Erzählung von Kleist und „Mario und der Zauberer“ (Thomas Mann)."
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Beim Schreiben wählst du eine von zwei Aufgaben, die Zeit dafür ist dabei. Das Schreiben zählt 55 Prozent, die Sprachmittlung 25 und das Hören 20.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Teil 1: Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 2: Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 3: Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Teil 1: Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 2: Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 3: Schreiben", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Teil A: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil B: eine von zwei Aufgaben zur Analysis, dazu je eine zu Stochastik und Analytischer Geometrie. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nichts, auch kein Taschenrechner und keine Formelsammlung", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "der Rechner aus dem Unterricht, Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nichts, auch kein Taschenrechner und keine Formelsammlung", "art": ["ohne"] },
+        { "name": "Teil B", "hilfen": "der Rechner aus dem Unterricht, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Drei von vier Aufgaben", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Zwei der vier Aufgaben sind zu Feldern, je eine zu Schwingungen und Wellen und zur Quantenphysik.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational", "st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "reg-27" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+kettenregel", "+geradeebene", "+zweiebenen"],
+      "ohne": ["+abstandgerade"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "reg-27" }
+     },
+     "quelle": ["reg-27", "reg-28", "bp-ma"]
+    },
+    "ch": { "ohne": ["achem-redox"], "quelle": ["reg-27", "reg-28"] },
+    "ph": { "gA": { "dazu": ["+resonanz"] }, "quelle": ["reg-27", "reg-28", "bp-ph"] }
+   }
+  },
+  {
+   "id": "hb-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["schulrecht", "abi-27", "abi-28", "abi-26"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs, in einem weiteren Grundkurs wirst du mündlich geprüft. Leistungskurse, für die es keine zentralen Aufgaben gibt, prüft deine Schule: 2027 ab dem 13. April, 2028 ab dem 25. April. 2026 ging es um 9 Uhr los.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-14" },
+      { "fach": "pol", "name": "Politik", "niveau": "gA", "datum": "2027-04-14" },
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2027-05-10", "bis": "2027-05-21" },
+      { "name": "Nachschreiben", "von": "2027-05-24", "bis": "2027-05-31" }
+     ]
+    },
+    "2028": {
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26" },
+      { "fach": "en", "datum": "2028-04-28" },
+      { "fach": "ma", "datum": "2028-05-03" },
+      { "fach": "gesch", "datum": "2028-05-08" },
+      { "fach": "pol", "name": "Politik", "datum": "2028-05-08" },
+      { "fach": "bio", "datum": "2028-05-09" },
+      { "fach": "ph", "datum": "2028-05-10" },
+      { "fach": "ch", "datum": "2028-05-11" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2028-05-15", "bis": "2028-05-24" },
+      { "name": "Nachschreiben", "von": "2028-05-29", "bis": "2028-06-09" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Lesen und Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 255, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ und Briefe (Kleist), „Nach Mitternacht“ (Keun). Im Leistungskurs dazu eine Erzählung von Kleist und „Mario und der Zauberer“ (Thomas Mann).",
+      "2028": "„Der zerbrochne Krug“ und Briefe (Kleist), „Nach Mitternacht“ (Keun). Im Leistungskurs dazu eine Erzählung von Kleist und „Mario und der Zauberer“ (Thomas Mann)."
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Beim Schreiben wählst du eine von zwei Aufgaben, die Zeit dafür ist dabei. Das Schreiben zählt 55 Prozent, die Sprachmittlung 25 und das Hören 20.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Teil 1: Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 2: Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 3: Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Teil 1: Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 2: Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Teil 3: Schreiben", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Teil A: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil B: eine von zwei Aufgaben zur Analysis, dazu je eine zu Stochastik und Analytischer Geometrie. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nichts, auch kein Taschenrechner und keine Formelsammlung", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "der Rechner aus dem Unterricht, Formelsammlung des IQB",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nichts, auch kein Taschenrechner und keine Formelsammlung", "art": ["ohne"] },
+        { "name": "Teil B", "hilfen": "der Rechner aus dem Unterricht, Formelsammlung des IQB", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Drei von vier Aufgaben", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["reg-27", "reg-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Zwei der vier Aufgaben sind zu Feldern, je eine zu Schwingungen und Wellen und zur Quantenphysik.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational", "st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "reg-27" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+kettenregel", "+geradeebene", "+zweiebenen"],
+      "ohne": ["+abstandgerade"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "reg-27" }
+     },
+     "quelle": ["reg-27", "reg-28", "bp-ma"]
+    },
+    "ch": { "ohne": ["achem-redox"], "quelle": ["reg-27", "reg-28"] },
+    "ph": { "gA": { "dazu": ["+resonanz"] }, "quelle": ["reg-27", "reg-28", "bp-ph"] }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9],
+   "satz": "Am Gymnasium gibt es in Bremen in Klasse 9 keine zentrale Prüfung. Mit der Versetzung in die Oberstufe hast du die Einfache Berufsbildungsreife.",
+   "quelle": "schulrecht"
+  },
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [10],
+   "satz": "Am Gymnasium gibt es in Bremen in Klasse 10 normalerweise keine zentrale Prüfung. Nur wenn deine Versetzung in Klasse 11 gefährdet ist, schreibst du die Prüfung zum MSA in Deutsch, Englisch und Mathe. Deine Unterrichtsnoten zählen dabei nicht mit.",
+   "quelle": ["schulrecht", "termine-27"]
   }
  ]
 }

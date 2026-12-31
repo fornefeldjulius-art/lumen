@@ -625,7 +625,12 @@
   {
    "id": "w-de-4a",
    "subject": "de",
-   "label": "Aufgabentyp 4a",
+   "label": "Textanalyse",
+   "labelZp": "Aufgabentyp 4a",
+   "art": "analyse",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Kurzgeschichte analysieren: „Das grüne Licht“",
    "material": [
     "wm-licht"
@@ -652,7 +657,13 @@
   {
    "id": "w-de-4b",
    "subject": "de",
-   "label": "Aufgabentyp 2",
+   "label": "Materialgestütztes Schreiben",
+   "labelZp": "Aufgabentyp 2",
+   "art": "informieren",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Informierender Text: Schlaf im Jugendalter",
    "material": [
     "dl-schlaf",
@@ -683,6 +694,11 @@
    "id": "w-de-sn",
    "subject": "de",
    "label": "Stellungnahme",
+   "art": "stellungnahme",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Schule erst um 9 Uhr?",
    "material": [
     "dl-schlaf",
@@ -711,6 +727,10 @@
    "id": "w-en-comment",
    "subject": "en",
    "label": "Comment",
+   "art": "comment",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Should homework be abolished?",
    "material": [],
    "length": "about 180 words",
@@ -736,6 +756,11 @@
    "id": "w-en-email",
    "subject": "en",
    "label": "E-mail",
+   "art": "email",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "E-mail to your host family in Halifax",
    "material": [],
    "length": "about 150 words",
@@ -761,6 +786,11 @@
    "id": "w-en-letter",
    "subject": "en",
    "label": "Letter",
+   "art": "letter",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Application for a summer job in Brighton",
    "material": [],
    "length": "about 150 words",
@@ -785,6 +815,11 @@
    "id": "w-en-diary",
    "subject": "en",
    "label": "Diary entry",
+   "art": "diary",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Your first day in London",
    "material": [],
    "length": "about 150 words",
@@ -810,6 +845,10 @@
    "id": "w-en-continue",
    "subject": "en",
    "label": "Continuation",
+   "art": "story",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Continue the story “The last bus”",
    "material": [
     "wm-bus"
@@ -836,6 +875,10 @@
    "id": "w-en-ending",
    "subject": "en",
    "label": "Alternative ending",
+   "art": "story",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "A different ending for “The lake”",
    "material": [
     "wm-lake"
@@ -861,6 +904,11 @@
    "id": "w-en-web",
    "subject": "en",
    "label": "Website post",
+   "art": "article",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Post for the school website: Beach clean-up",
    "material": [],
    "length": "about 150 words",
@@ -885,7 +933,12 @@
   {
    "id": "w-de-4a2",
    "subject": "de",
-   "label": "Aufgabentyp 4a",
+   "label": "Textanalyse",
+   "labelZp": "Aufgabentyp 4a",
+   "art": "analyse",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Gedicht analysieren: „Funkloch“",
    "material": [
     "wm-funkloch"
@@ -913,7 +966,12 @@
   {
    "id": "w-de-4a3",
    "subject": "de",
-   "label": "Aufgabentyp 4a",
+   "label": "Textanalyse",
+   "labelZp": "Aufgabentyp 4a",
+   "art": "analyse",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Kurzgeschichte analysieren: „Der Schlüssel“",
    "material": [
     "wm-schluessel"
@@ -941,7 +999,13 @@
   {
    "id": "w-de-2b",
    "subject": "de",
-   "label": "Aufgabentyp 2",
+   "label": "Materialgestütztes Schreiben",
+   "labelZp": "Aufgabentyp 2",
+   "art": "informieren",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Informierender Text: Repair-Cafés",
    "material": [
     "wm-repair1",
@@ -971,7 +1035,13 @@
   {
    "id": "w-de-2c",
    "subject": "de",
-   "label": "Aufgabentyp 2",
+   "label": "Materialgestütztes Schreiben",
+   "labelZp": "Aufgabentyp 2",
+   "art": "informieren",
+   "abschluss": [
+    "ESA",
+    "MSA"
+   ],
    "title": "Informierender Text: Lichtverschmutzung",
    "material": [
     "wm-licht1",
@@ -1001,7 +1071,12 @@
   {
    "id": "w-de-4b1",
    "subject": "de",
-   "label": "Aufgabentyp 4b",
+   "label": "Materialvergleich",
+   "labelZp": "Aufgabentyp 4b",
+   "art": "vergleichen",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Texte vergleichen: Handyfreie Pause",
    "material": [
     "wm-handy1",
@@ -1031,7 +1106,12 @@
   {
    "id": "w-de-4b2",
    "subject": "de",
-   "label": "Aufgabentyp 4b",
+   "label": "Materialvergleich",
+   "labelZp": "Aufgabentyp 4b",
+   "art": "vergleichen",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Texte vergleichen: E-Scooter in der Stadt",
    "material": [
     "wm-roller1",
@@ -1062,6 +1142,10 @@
    "id": "w-en-zp1",
    "subject": "en",
    "label": "Writing in three parts",
+   "art": "dreiteilig",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "The audition",
    "material": [
     "wm-audition"
@@ -1142,6 +1226,10 @@
    "id": "w-en-zp2",
    "subject": "en",
    "label": "Writing in three parts",
+   "art": "dreiteilig",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "The Library of Things",
    "material": [
     "wm-things"
@@ -1222,6 +1310,10 @@
    "id": "w-en-zp3",
    "subject": "en",
    "label": "Writing in three parts",
+   "art": "dreiteilig",
+   "abschluss": [
+    "MSA"
+   ],
    "title": "Island time",
    "material": [
     "wm-ferry"

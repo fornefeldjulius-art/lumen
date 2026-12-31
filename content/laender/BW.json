@@ -1,24 +1,712 @@
 {
  "land": "BW",
  "name": "Baden-Württemberg",
+ "quellen": {
+  "rs-termine": {
+   "titel": "Kultusministerium Baden-Württemberg, Prüfungstermine Realschule",
+   "url": "https://km.baden-wuerttemberg.de/de/schule/realschule/pruefungstermine-abschlusspruefungen-realschule",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "hs-termine": {
+   "titel": "Kultusministerium Baden-Württemberg, Termine der Abschlussprüfungen der Haupt- und Werkrealschule",
+   "url": "https://km.baden-wuerttemberg.de/de/schule/werkrealschule/hauptschule/termine-der-abschlusspruefungen-der-haupt-und-werkrealschule",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "rs-ausf": {
+   "titel": "Kultusministerium Baden-Württemberg, Ausführungsbestimmungen Realschulabschlussprüfung 2027",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Realschule/Ausf%C3%BChrungsbestimmungen_2027/Ausf%C3%BChrungsbestimmungen_Realschulabschlusspr%C3%BCfung_2027.pdf",
+   "stand": "07.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "hs-ausf": {
+   "titel": "Kultusministerium Baden-Württemberg, Ausführungsbestimmungen Hauptschulabschlussprüfung 2027",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Hauptschule_Werkrealschule/Ausf%C3%BChrungsbestimmungen_2027/HSAPO/Ausf%C3%BChrungsbestimmungen_Hauptschulabschlusspr%C3%BCfung_2027.pdf",
+   "stand": "07.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "wrs-ausf": {
+   "titel": "Kultusministerium Baden-Württemberg, Ausführungsbestimmungen Werkrealschulabschlussprüfung 2027",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Hauptschule_Werkrealschule/Ausf%C3%BChrungsbestimmungen_2027/WRSAPO/Ausf%C3%BChrungsbestimmungen_Werkrealschulabschlusspr%C3%BCfung_2027.pdf",
+   "stand": "07.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bp-ma": {
+   "titel": "Bildungsplan Baden-Württemberg, Mathematik Klassen 7 bis 9, grundlegendes Niveau",
+   "url": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_SEK1_M.V2_IK_7-8-9_01_00",
+   "stand": "Fassung vom 29.02.2024",
+   "geprueft": "2026-12-30"
+  },
+  "bp-en": {
+   "titel": "Bildungsplan Baden-Württemberg, Englisch Klassen 7 bis 9, grundlegendes Niveau",
+   "url": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_SEK1_E1_IK_7-8-9_03_08",
+   "stand": "Fassung vom 23.03.2016",
+   "geprueft": "2026-12-30"
+  },
+  "bp-abi-ma": {
+   "titel": "Bildungsplan Baden-Württemberg, Mathematik Klassen 11 und 12, Leistungsfach",
+   "url": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_GYM_M.V2_IK_11-12-LF",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "bp-abi-ph": {
+   "titel": "Bildungsplan Baden-Württemberg, Physik Klassen 11 und 12, Leistungsfach",
+   "url": "https://www.bildungsplaene-bw.de/,Lde/BP2016BW_ALLG_GYM_PH.V2_IK_11-12-LF",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "wege": {
+   "titel": "Kultusministerium Baden-Württemberg, Bildungswege in Baden-Württemberg, Schuljahr 2026/2027",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Publikationen/Schulartuebergreifend/2025_Bildungswege_in_Baden-W%C3%BCrttemberg_Schuljahr_2026-27.pdf",
+   "stand": "25.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abitur": {
+   "titel": "Kultusministerium Baden-Württemberg, Abitur und Oberstufe",
+   "url": "https://km.baden-wuerttemberg.de/de/schule/gymnasium/abitur-und-oberstufe",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Kultusministerium Baden-Württemberg, Terminplan im Detail, Abiturprüfung 2027 (KM35-6615-140/2)",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Gymnasium/Dokumente_Abitur/Abitur_2027/Abitur_2027_Detailplan.pdf",
+   "stand": "20.03.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Kultusministerium Baden-Württemberg, Terminplan im Detail, Abiturprüfung 2028 (KM35-6615-149/4/1)",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Gymnasium/Dokumente_Abitur/Abitur_2028/Anl_1b_2028_Detailplan_Stand_16.03.2026.pdf",
+   "stand": "16.03.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abi-fach": {
+   "titel": "Kultusministerium Baden-Württemberg, Facherlass für die Abiturprüfung 2028, in diesen Punkten gleich wie 2027",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Gymnasium/Dokumente_Abitur/Abitur_2028/ANL_2_Facherlass_2028_Stand_02.07.2026.pdf",
+   "stand": "02.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bg-27": {
+   "titel": "Kultusministerium Baden-Württemberg, Terminplan für die Abiturprüfung 2027 an den Beruflichen Gymnasien",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Berufliche_Schulen/Terminplan_Abitur_2026_27_Internet_barrierefrei.pdf",
+   "stand": "17.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bg-28": {
+   "titel": "Kultusministerium Baden-Württemberg, Terminplan für die Abiturprüfung 2028 an den Beruflichen Gymnasien",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Berufliche_Schulen/Homepage_Terminplan_Abitur_2028_barrierefrei.pdf",
+   "stand": "15.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bg-anf": {
+   "titel": "Kultusministerium Baden-Württemberg, Anforderungen für die Abiturprüfung 2028 am Beruflichen Gymnasium, Zeiten gleich wie 2027",
+   "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Dateien/Berufliche_Schulen/Homepage_Anforderungen_Abitur_2028.pdf",
+   "stand": "15.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "bg-ma": {
+   "titel": "Bildungsplan Baden-Württemberg, Berufliches Gymnasium, Mathematik, grundlegendes Niveau",
+   "url": "https://www.bildungsplaene-bw.de/M_OS_gN",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Realschulabschluss (zentrale Abschlussprüfung)",
+   "id": "bw-rsa",
+   "name": "Realschulabschlussprüfung",
+   "kurz": "Abschlussprüfung",
+   "bis": "zur Realschulabschlussprüfung",
    "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "fuer": [{ "schulen": ["Realschule", "Gemeinschaftsschule"], "klassen": [10], "ueblich": [9, 10] }, { "schulen": ["Sonstige"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "termine": [
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-06-03" },
+      { "fach": "ma", "datum": "2027-04-29", "nach": "2027-06-04" },
+      { "fach": "en", "datum": "2027-05-03", "nach": "2027-06-07" },
+      { "fach": "wpf", "name": "Wahlpflichtfach", "datum": "2027-05-05", "nach": "2027-06-08" }
+     ],
+     "quelle": "rs-termine",
+     "dazu": [
+      { "name": "Kommunikationsprüfung Englisch", "von": "2027-02-22", "bis": "2027-03-02" },
+      { "name": "Mündliche Prüfung", "von": "2027-06-28", "bis": "2027-07-09" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-03", "nach": "2028-05-22" },
+      { "fach": "ma", "datum": "2028-05-05", "nach": "2028-05-23" },
+      { "fach": "en", "datum": "2028-05-09", "nach": "2028-05-29" },
+      { "fach": "wpf", "name": "Wahlpflichtfach", "datum": "2028-05-11", "nach": "2028-05-30" }
+     ],
+     "quelle": "rs-termine",
+     "dazu": [{ "name": "Kommunikationsprüfung Englisch", "von": "2028-02-14", "bis": "2028-02-25" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "rs-ausf",
+     "hinweis": "Teil A (60 Punkte): Sachtexte verstehen, Rechtschreibung und Zeichensetzung, mit Materialien argumentieren. Teil B (40 Punkte): Lyrik oder Prosa verstehen, dazu eine Schreibaufgabe zur Ganzschrift.",
+     "lektuere": {
+      "2027": "Ganzschrift: „Windstärke 17“ von Caroline Wahl oder „Weggesperrt“ von Grit Poppe",
+      "2028": "Ganzschrift: „Paradise Garden“ von Elena Fischer oder „Das Feuer vergessen wir nicht“ von Sarah Jäger"
+     },
+     "teile": [
+      {
+       "name": "Teil A und Teil B am Stück",
+       "min": 240,
+       "hilfen": "Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch, deine Ganzschrift",
+       "art": ["sachtext", "sprache", "literatur", "schreiben"],
+       "fehlt": "die Schreibaufgabe zur Ganzschrift"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "rs-ausf",
+     "hinweis": "Im Wahlteil B bearbeitest du zwei von drei Aufgaben. Jede davon hat einen Teil zu Funktionen.",
+     "teile": [
+      {
+       "name": "Teil A1",
+       "min": 45,
+       "ohne": true,
+       "hilfen": "nur Zeichengeräte mit Parabelschablone, dazu Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch",
+       "pause": 20,
+       "art": ["ohne"]
+      },
+      {
+       "name": "Teil A2 und Wahlteil B",
+       "min": 165,
+       "hilfen": "Taschenrechner (nicht programmierbar), Formelsammlung, Zeichengeräte mit Parabelschablone, Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch",
+       "art": ["mit"]
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "rs-ausf",
+     "hinweis": "Teil B: Aufgaben zu einem Text. Teil C: Wortschatz und Grammatik. Teil D: zwei eigene Texte, etwa 100 und 160 Wörter. Teil E: Arbeitstechniken und Dolmetschen.",
+     "teile": [
+      { "name": "Teil A: Hörverstehen", "min": 30, "hilfen": "kein Wörterbuch", "pause": 20, "art": ["hoeren"] },
+      { "name": "Teile B bis E", "min": 120, "hilfen": "zweisprachiges Wörterbuch", "art": ["lesen", "sprache", "sprachmittlung", "schreiben"] }
+     ]
+    },
+    "wpf": {
+     "name": "Wahlpflichtfach",
+     "gilt": [2027],
+     "quelle": "rs-ausf",
+     "hinweis": "Technik, Alltagskultur, Ernährung und Soziales oder die zweite Fremdsprache. In der Fremdsprache sind es 20 Minuten Hörverstehen, 20 Minuten Pause und 70 Minuten für den Rest.",
+     "teile": [{ "name": "Eine Prüfung am Stück", "min": 90, "hilfen": "je nach Fach, in Technik zum Beispiel Taschenrechner und Zeichengeräte" }]
+    }
+   },
+   "stoff": { "de": { "schreiben": ["stellungnahme"], "quelle": "rs-ausf" }, "en": { "quelle": "rs-ausf" } }
   },
   {
-   "id": "abitur",
+   "id": "bw-wrsa",
+   "name": "Werkrealschulabschlussprüfung",
+   "kurz": "Abschlussprüfung",
+   "bis": "zur Werkrealschulabschlussprüfung",
+   "abschluss": "MSA",
+   "fuer": [{ "schulen": ["Haupt- oder Werkrealschule"], "klassen": [10], "ueblich": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "termine": [
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-06-03" },
+      { "fach": "ma", "datum": "2027-04-29", "nach": "2027-06-04" },
+      { "fach": "en", "datum": "2027-05-03", "nach": "2027-06-07" },
+      { "fach": "wpf", "name": "Wahlpflichtfach", "datum": "2027-05-05", "nach": "2027-06-08" }
+     ],
+     "quelle": "hs-termine"
+    },
+    "2028": {
+     "uhr": "9:00",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-03", "nach": "2028-05-22" },
+      { "fach": "ma", "datum": "2028-05-05", "nach": "2028-05-23" },
+      { "fach": "en", "datum": "2028-05-09", "nach": "2028-05-29" },
+      { "fach": "wpf", "name": "Wahlpflichtfach", "datum": "2028-05-11", "nach": "2028-05-30" }
+     ],
+     "quelle": "hs-termine"
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "wrs-ausf",
+     "hinweis": "Teil A: Sach- und Gebrauchstexte, Rechtschreibung und Zeichensetzung, mit Materialien argumentieren. Teil B: Lyrik oder Prosa, dazu eine Schreibaufgabe zur Ganzschrift.",
+     "teile": [
+      {
+       "name": "Teil A und Teil B am Stück",
+       "min": 240,
+       "hilfen": "Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch, deine Ganzschrift",
+       "art": ["sachtext", "sprache", "literatur", "schreiben"],
+       "fehlt": "die Schreibaufgabe zur Ganzschrift"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "wrs-ausf",
+     "hinweis": "Im Wahlteil B bearbeitest du zwei von drei Aufgaben. Jede davon hat einen Teil zu Funktionen.",
+     "teile": [
+      {
+       "name": "Teil A1",
+       "min": 45,
+       "ohne": true,
+       "hilfen": "nur Zeichengeräte mit Parabelschablone, dazu Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch",
+       "pause": 20,
+       "art": ["ohne"]
+      },
+      {
+       "name": "Teil A2 und Wahlteil B",
+       "min": 165,
+       "hilfen": "Taschenrechner (nicht programmierbar), Formelsammlung, Zeichengeräte mit Parabelschablone, Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch",
+       "art": ["mit"]
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "wrs-ausf",
+     "hinweis": "Teil B: Aufgaben zu einem Text. Teil C: Wortschatz und Grammatik. Teil D: zwei eigene Texte, etwa 100 und 120 Wörter. Teil E: Arbeitstechniken und Dolmetschen.",
+     "teile": [
+      { "name": "Teil A: Hörverstehen", "min": 30, "hilfen": "kein Wörterbuch", "pause": 20, "art": ["hoeren"] },
+      { "name": "Teile B bis E", "min": 120, "hilfen": "zweisprachiges Wörterbuch", "art": ["lesen", "sprache", "sprachmittlung", "schreiben"] }
+     ]
+    },
+    "wpf": {
+     "name": "Wahlpflichtfach",
+     "gilt": [2027],
+     "quelle": "wrs-ausf",
+     "hinweis": "Technik oder Alltagskultur, Ernährung und Soziales.",
+     "teile": [{ "name": "Eine Prüfung am Stück", "min": 90, "hilfen": "je nach Fach, in Technik zum Beispiel Taschenrechner und Zeichengeräte" }]
+    }
+   },
+   "stoff": { "de": { "schreiben": ["stellungnahme"], "quelle": "wrs-ausf" }, "en": { "quelle": "wrs-ausf" } }
+  },
+  {
+   "id": "bw-hsa",
+   "name": "Hauptschulabschlussprüfung",
+   "kurz": "Abschlussprüfung",
+   "bis": "zur Hauptschulabschlussprüfung",
+   "abschluss": "ESA",
+   "fuer": [
+    { "schulen": ["Haupt- oder Werkrealschule"], "klassen": [9, 10], "ueblich": [9] },
+    { "schulen": ["Gemeinschaftsschule", "Sonstige"], "klassen": [9, 10] },
+    { "schulen": ["Realschule"], "klassen": [9] }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "termine": [
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-06-03" },
+      { "fach": "ma", "datum": "2027-04-29", "nach": "2027-06-04" },
+      { "fach": "en", "datum": "2027-05-03", "nach": "2027-06-07" }
+     ],
+     "quelle": "hs-termine"
+    },
+    "2028": {
+     "uhr": "9:00",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-03", "nach": "2028-05-22" },
+      { "fach": "ma", "datum": "2028-05-05", "nach": "2028-05-23" },
+      { "fach": "en", "datum": "2028-05-09", "nach": "2028-05-29" }
+     ],
+     "quelle": "hs-termine"
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "hs-ausf",
+     "hinweis": "Teil A: einen Sachtext verstehen, Rechtschreibung, dazu eine begründete Stellungnahme. Teil B: Lyrik oder Prosa mit Sprachgebrauch, dazu eine Schreibaufgabe zur Ganzschrift. Jeder Teil zählt etwa die Hälfte.",
+     "lektuere": {
+      "2027": "Ganzschrift: „Der Tunnelbauer“ von Maja Nielsen oder „Über kurz oder lang“ von Marie-Aude Murail",
+      "2028": "Ganzschrift: „Schallplattensommer“ von Alina Bronsky oder „Eine Weile bleibt die Zeit für uns stehen“ von Jacqueline Woodson"
+     },
+     "teile": [
+      {
+       "name": "Teil A und Teil B am Stück",
+       "min": 180,
+       "hilfen": "Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch, deine Ganzschrift",
+       "art": ["sachtext", "sprache", "schreiben", "literatur"],
+       "fehlt": "die Schreibaufgabe zur Ganzschrift"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "hs-ausf",
+     "hinweis": "Im Wahlteil B bearbeitest du zwei von drei Aufgaben.",
+     "teile": [
+      {
+       "name": "Teil A1",
+       "min": 45,
+       "ohne": true,
+       "hilfen": "nur Zeichengeräte wie Geodreieck und Zirkel, dazu Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch",
+       "pause": 20,
+       "art": ["ohne"]
+      },
+      {
+       "name": "Teil A2 und Wahlteil B",
+       "min": 90,
+       "hilfen": "Taschenrechner (nicht programmierbar), Formelsammlung, Zeichengeräte, Rechtschreibwörterbuch und deutsches Bedeutungswörterbuch",
+       "art": ["mit"]
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "hs-ausf",
+     "hinweis": "Teil B: Aufgaben zu einem Text. Teil C: Wortschatz und Grammatik. Teil D: zwei eigene Texte, etwa 60 und 80 Wörter.",
+     "teile": [
+      { "name": "Teil A: Hörverstehen", "min": 30, "hilfen": "kein Wörterbuch", "pause": 20, "art": ["hoeren"] },
+      { "name": "Teile B bis D", "min": 90, "hilfen": "zweisprachiges Wörterbuch", "art": ["lesen", "sprache", "schreiben"] }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+median", "+geradepunkte"], "jahr": { "2027": ["+geradengleichung"] }, "dazu": [], "quelle": "bp-ma" },
+    "de": { "schreiben": ["stellungnahme"], "quelle": "hs-ausf" },
+    "en": { "ohne": ["me-reported", "me-passive", "me-gerund", "+if3", "+whose", "+vorvergangenheit"], "quelle": "bp-en" }
+   }
+  },
+  {
+   "id": "bw-abitur",
+   "ziel": "Abitur",
    "name": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "fuer": [{ "schulen": ["Gymnasium", "Gemeinschaftsschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "wahl": true,
+   "niveaus": { "eA": "Leistungsfach", "gA": "Basisfach" },
+   "quelle": "abitur",
+   "hinweis": "Schriftlich schreibst du nur deine drei Leistungsfächer. Die Basisfächer werden mündlich geprüft.",
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-04" },
+      { "fach": "gesch", "datum": "2027-04-19", "nach": "2027-05-10" },
+      { "fach": "erd", "datum": "2027-04-19", "nach": "2027-05-10" },
+      { "fach": "pol", "name": "Gemeinschaftskunde", "datum": "2027-04-19", "nach": "2027-05-10" },
+      { "fach": "wi", "datum": "2027-04-19", "nach": "2027-05-10" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-11" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-12" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-13" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-14" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-31" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-12" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-16" },
+      { "fach": "gesch", "datum": "2028-05-02", "nach": "2028-05-17" },
+      { "fach": "erd", "datum": "2028-05-02", "nach": "2028-05-17" },
+      { "fach": "pol", "name": "Gemeinschaftskunde", "datum": "2028-05-02", "nach": "2028-05-17" },
+      { "fach": "wi", "datum": "2028-05-02", "nach": "2028-05-17" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-05-18" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-05-24" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-05-29" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-05-30" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-fach",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: literarische Erörterung, Interpretation, Sachtext oder materialgestütztes Schreiben. Die Zeit zum Auswählen ist dabei.",
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, unkommentierte Ausgaben der Pflichtlektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": { "satz": "Basisfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-fach",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs Wahlaufgaben. Teil B: je eine Aufgabe aus Analysis, Analytischer Geometrie und Stochastik.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Geodreieck, Zirkel und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Geodreieck, Zirkel, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": { "satz": "Basisfächer werden nur mündlich geprüft." }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-fach",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil II: ein Text mit Aufgaben zu Verstehen und Analyse, dazu Stellungnahme oder gestaltende Schreibaufgabe. Die Kommunikationsprüfung ist extra.",
+       "teile": [
+        { "name": "Teil I: Hörverstehen", "min": 30, "ca": true, "hilfen": "ein- und zweisprachiges Wörterbuch", "pause": 15, "art": ["hoeren"] },
+        { "name": "Teil II: Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": { "satz": "Basisfächer werden nur mündlich geprüft." }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-fach",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": { "satz": "Basisfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-fach",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Formelsammlung des IQB, wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": { "satz": "Basisfächer werden nur mündlich geprüft." }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-fach",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Formelsammlung des IQB, wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": { "satz": "Basisfächer werden nur mündlich geprüft." }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen"],
+     "gewichte": { "anteile": { "Analysis": 1, "Stochastik": 1, "Analytische Geometrie und Lineare Algebra": 1 }, "quelle": "abi-fach" },
+     "quelle": "bp-abi-ma"
+    },
+    "ph": { "quelle": "bp-abi-ph" }
+   }
+  },
+  {
+   "id": "bw-abitur-bg",
+   "ziel": "Abitur",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Niveau", "gA": "grundlegendes Niveau" },
+   "jahre": {
+    "2027": {
+     "quelle": "bg-27",
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "profil", "name": "Profilfach", "datum": "2027-04-23" },
+      { "fach": "gesch", "name": "Geschichte mit Gemeinschaftskunde", "datum": "2027-04-26" },
+      { "fach": "wi", "name": "Wirtschaftslehre", "datum": "2027-04-26" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [{ "name": "Nachtermine", "von": "2027-05-10", "bis": "2027-06-02" }]
+    },
+    "2028": {
+     "quelle": "bg-28",
+     "termine": [
+      { "fach": "bio", "datum": "2028-03-29" },
+      { "fach": "ph", "datum": "2028-03-30" },
+      { "fach": "ch", "datum": "2028-03-31" },
+      { "fach": "gesch", "name": "Geschichte mit Gemeinschaftskunde", "datum": "2028-03-31" },
+      { "fach": "wi", "name": "Wirtschaftslehre", "datum": "2028-03-31" },
+      { "fach": "profil", "name": "Profilfach", "datum": "2028-04-25" },
+      { "fach": "de", "datum": "2028-04-26" },
+      { "fach": "en", "datum": "2028-04-28" },
+      { "fach": "ma", "datum": "2028-05-03" }
+     ],
+     "dazu": [{ "name": "Nachtermine", "von": "2028-05-10", "bis": "2028-05-18" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-anf",
+     "hinweis": "Du bekommst mehrere Aufgaben und bearbeitest eine. Die Zeit zum Einlesen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine Aufgabe zur Wahl",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, unkommentierte Ausgaben der Pflichtlektüre",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, unkommentierte Ausgaben der Pflichtlektüre",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-anf",
+     "hinweis": "Teil A: Pflichtaufgaben und Wahlaufgaben. Teil B: je eine Aufgabe aus jedem Sachgebiet, deine Lehrkraft wählt sie aus.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Merkhilfe, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Merkhilfe, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Ebenen in Parameterform"
+        }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-anf",
+     "hinweis": "Teil II: zwei Aufgabensätze zur Wahl, je mit Leseverstehen, Textanalyse und eigener Schreibaufgabe. Die Kommunikationsprüfung ist extra.",
+     "gesamt": 225,
+     "teile": [
+      { "name": "Teil I: Hörverstehen", "min": 30, "ca": true, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+      {
+       "name": "Teil II: Lesen und Schreiben",
+       "min": 195,
+       "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+       "art": ["aufsatz"]
+      }
+     ]
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-anf",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon.",
+     "gesamt": 255,
+     "teile": [
+      { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+     ]
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-anf",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon.",
+     "gesamt": 255,
+     "teile": [
+      { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB", "art": ["mit"] }
+     ]
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-anf",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon.",
+     "gesamt": 255,
+     "teile": [
+      { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "Formelsammlung des IQB, wissenschaftlicher Taschenrechner", "art": ["mit"] }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "bg-anf" },
+     "gA": {
+      "ohne": ["ag-matrizen", "+kreuzprodukt", "+ebenenform", "+ebenenwinkel", "+abstandebene"],
+      "dazu": ["ag-abstaende"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "bg-anf" }
+     },
+     "quelle": ["bg-anf", "bg-ma"]
+    },
+    "bio": { "ohne": ["+crispr"], "quelle": "bg-anf" },
+    "ch": { "ohne": ["+puffer"], "quelle": "bg-anf" },
+    "ph": { "quelle": "bg-anf" }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium in Baden-Württemberg gibt es nach Klasse 9 und 10 keine zentrale Prüfung. Den mittleren Bildungsabschluss bekommst du mit der Versetzung in die Oberstufe.",
+   "quelle": "wege"
   }
  ]
 }

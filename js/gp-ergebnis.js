@@ -2,7 +2,6 @@
 import { h, group, fold, toast } from './ui.js';
 import { ergebnis, mitZweifel, werZaehlt, wertVon, kriterienVon, pruefeAufgabe } from './gp-punkte.js';
 import { naechsteSchritte } from './gp-auswertung.js';
-import { speichern } from './gp-versuch.js';
 import { extern, punkte, vonPunkten, knopf, mitZeilen, teileFuer, aufgabenIn, vollbild, liste } from './gp-bausteine.js';
 import { kopfzeile, mehrZeilen, schritteNachher, ohneSchritte, kriteriumLose } from './gp-korrektur.js';
 
@@ -111,8 +110,8 @@ function erklaerung(c, x) {
 // Übung von der Karte. Gibt es zu den Themen keine Aufgaben, bleibt die Erklärung stehen.
 async function ueben(c, x) {
   try {
-    const [{ buildSprint }, { runSession }, { content }] = await Promise.all([import('./learn.js'), import('./session.js'), import('./content.js')]);
-    const themen = x.themen.map(t => content.byTopic[t]).filter(Boolean), items = themen.length ? buildSprint(themen, 600) : [];
+    const [{ buildSprint }, { runSession }, { content, themaId }] = await Promise.all([import('./learn.js'), import('./session.js'), import('./content.js')]);
+    const themen = [...new Set(x.themen.map(themaId))].map(t => content.byTopic[t]).filter(Boolean), items = themen.length ? buildSprint(themen, 600) : [];
     if (!items.length) { toast('Dazu gibt es noch keine Aufgaben. Nimm die Erklärung und das Beispiel.'); return; }
     runSession({ items, pause: { label: x.titel }, onEnd: () => extern.neuZeichnen() });
   } catch (e) { console.warn('Lumen: Übung', e); toast('Die Übung lädt gerade nicht.'); }

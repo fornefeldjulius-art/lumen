@@ -3,6 +3,7 @@
  "name": "Deutsch Mittlerer Schulabschluss",
  "long": "Bundesweit nach den KMK-Bildungsstandards (2022): Lesen, Schreiben, Sprache",
  "region": "alle Bundesländer",
+ "baukasten": "mittel",
  "suggest": {
   "examTypes": [
    "ZP10",
@@ -25,12 +26,13 @@
    "title": "Lesen: Sachtexte, Literatur, Diagramme",
    "note": "Leseverstehen mit eigenen Übungstexten, sprachliche Mittel, Operatoren.",
    "topics": [
-    "md-operatoren",
-    "md-lesen-sachtext",
+    "de-operatoren",
+    "de-lesen",
     "md-lesen-literatur",
     "md-diagramme",
     "md-stilmittel"
-   ]
+   ],
+   "fach": "de"
   },
   {
    "title": "Schreiben",
@@ -46,30 +48,75 @@
     "w-de-4a",
     "w-de-4b",
     "w-de-sn"
-   ]
+   ],
+   "fach": "de"
   },
   {
    "title": "Rechtschreibung",
-   "note": "Komma, das/dass, Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung, Fremdwörter. Ob ein Wörterbuch erlaubt ist, legt dein Land fest.",
+   "note": "Komma, das/dass, Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung, Fremdwörter.",
    "topics": [
-    "md-komma",
-    "md-dassdas",
-    "md-gross",
-    "md-getrennt",
+    "de-komma",
+    "de-dassdas",
+    "de-gross",
+    "de-zusammen",
     "md-fremdwoerter"
-   ]
+   ],
+   "fach": "de"
   },
   {
    "title": "Grammatik",
    "note": "Wortarten, Satzglieder, Satzarten, Zeitformen, Aktiv und Passiv, Konjunktiv und indirekte Rede.",
    "topics": [
     "md-wortarten",
-    "md-satzglieder",
+    "de-satzglieder",
     "md-satzarten",
-    "md-zeitformen",
-    "md-passiv",
-    "md-konjunktiv"
-   ]
+    "de-zeiten",
+    "de-passiv",
+    "de-konjunktiv"
+   ],
+   "fach": "de"
   }
- ]
+ ],
+ "arten": {
+  "lesen": [
+   "de-lesen",
+   "md-lesen-literatur",
+   "md-diagramme"
+  ],
+  "sachtext": [
+   "de-lesen",
+   "md-diagramme"
+  ],
+  "literatur": [
+   "md-lesen-literatur"
+  ],
+  "rechtschreibung": [
+   "de-komma",
+   "de-dassdas",
+   "de-gross",
+   "de-zusammen",
+   "md-fremdwoerter"
+  ],
+  "grammatik": [
+   "md-wortarten",
+   "de-satzglieder",
+   "md-satzarten",
+   "de-zeiten",
+   "de-passiv",
+   "de-konjunktiv"
+  ],
+  "sprache": [
+   "de-komma",
+   "de-dassdas",
+   "de-gross",
+   "de-zusammen",
+   "md-fremdwoerter",
+   "md-wortarten",
+   "de-satzglieder",
+   "md-satzarten",
+   "de-zeiten",
+   "de-passiv",
+   "de-konjunktiv"
+  ]
+ }
 }

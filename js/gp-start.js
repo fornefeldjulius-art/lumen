@@ -3,7 +3,7 @@ import { store } from './store.js';
 import { h, pageHead, row, group, fold, empty, toast } from './ui.js';
 import { TEST } from './ns.js';
 import { profile as meinProfil } from './profile.js';
-import { isZp } from './plan.js';
+import { mitGeneralprobe, NRW } from './schule.js';
 import { keepUnlocked } from './lock.js';
 import * as U from './gp-uhr.js';
 import { neuerVersuch, ladeVersuch, liste as versuche, speichern, aktiver, setzeAktiv } from './gp-versuch.js';
@@ -20,8 +20,7 @@ export function anschluss(neu) { for (const [k, f] of Object.entries(neu || {}))
 
 const START = '/generalprobe/start/', VERSUCH = '/generalprobe/versuch/';
 const UNGEPRUEFT = 'Noch nicht von einem Menschen geprüft.';
-const NRW = 'Nordrhein-Westfalen';
-const TAG = 86400000;
+const NUR_ZP10 = `Die Generalprobe gibt es nur für die ZP10 zum Mittleren Schulabschluss in ${NRW}, Klasse 10.`;
 const gesperrt = e => TEST && e.fach !== 'testlauf';
 
 // ---------- Empfohlene Termine ----------
@@ -70,12 +69,8 @@ async function offeneZeilen(l) {
 }
 
 // ---------- Bereich auf der Seite „Prüfungen“ ----------
-const nrwKey = () => 'nrw.' + store.pid;
-function passt() {
-  const p = meinProfil(), gesagt = merk(nrwKey());
-  if (TEST || gesagt === true || store.state.exams.some(isZp)) return true;
-  return gesagt === false ? false : !p.land ? null : p.land === NRW && p.stage === 'sek1' && Number(p.grade) === 10;
-}
+// Nur wer die ZP10 schreibt, sieht die Proben. Schon geschriebene bleiben auch nach einem Wechsel erreichbar.
+const passt = () => TEST || mitGeneralprobe(meinProfil());
 export function probenBereich() {
   const s = h('section', 'group gp-bereich');
   s.append(h('h2', 'group-title', 'ZP10-Generalprobe'));
@@ -83,18 +78,12 @@ export function probenBereich() {
   return s;
 }
 async function zeichneBereich(s) {
-  const titel = s.firstChild, ja = passt();
+  const titel = s.firstChild;
   s.hidden = true;
-  if (ja === null) {
-    const c = h('div', 'card stack-s'), k = h('div', 'gp-ja-nein');
-    k.append(knopf('Ja', 'btn', () => { const p = meinProfil(); if (!p.land) { p.land = NRW; store.save(); } merk(nrwKey(), true); zeichneBereich(s); }), knopf('Nein', 'btn', () => { merk(nrwKey(), false); zeichneBereich(s); }));
-    c.append(h('p', 'strong', 'Schreibst du die ZP10 in NRW?'), k);
-    s.replaceChildren(titel, c); s.hidden = false;
-    return;
-  }
   let l;
   try { l = await lage(); } catch (e) { console.warn('Lumen: Generalprobe', e); return; }
-  if (!l.proben.length || (!ja && !l.alle.length)) return;
+  if (!passt()) l.proben = l.proben.filter(e => l.letzte[e.id]);
+  if (!l.proben.length) return;
   const offen = await offeneZeilen(l), zeilen = [];
   for (const f of FACHFOLGE) {
     const p = l.proben.filter(e => e.fach === f);
@@ -132,6 +121,8 @@ async function uebersicht(box) {
   box.append(pageHead('ZP10-Generalprobe', { back: ['/pruefen', 'Prüfungen'], sub: 'Beide Prüfungsteile mit echten Zeiten. Am Ende steht eine Übungsnote.' }));
   const l = await lage(), offen = await offeneZeilen(l);
   if (!box.isConnected) return;
+  if (!passt()) l.proben = l.proben.filter(e => l.letzte[e.id]);
+  if (!l.proben.length && !passt()) { box.append(empty(NUR_ZP10, 'Zu den Prüfungen', () => extern.navigate('/pruefen'))); return; }
   if (!l.proben.length) { box.append(empty('Hier liegen noch keine Proben.', 'Zu den Prüfungen', () => extern.navigate('/pruefen'))); return; }
   if (offen.length) box.append(group('Offene Korrekturen', offen));
   for (const f of [...FACHFOLGE, 'testlauf']) { const p = l.proben.filter(e => e.fach === f); if (p.length) box.append(group(f === 'testlauf' ? 'Zum Ausprobieren' : FACHNAME[f], p.map(e => probenZeile(e, l)))); }
@@ -187,6 +178,7 @@ async function vorbereitung(box, id) {
   const e = await eintragVon(id), zurueck = { back: ['/pruefen', 'Prüfungen'] };
   if (!box.isConnected) return;
   if (!e) { box.append(pageHead('Generalprobe', zurueck), empty('Diese Probe gibt es nicht.', 'Zu den Proben', () => extern.navigate('/generalprobe'))); return; }
+  if (!passt() && !(await versuche()).some(x => x.probe === id)) { box.append(pageHead(e.titel, zurueck), empty(NUR_ZP10, 'Zu den Prüfungen', () => extern.navigate('/pruefen'))); return; }
   if (gesperrt(e)) { box.append(pageHead(e.titel, zurueck), empty('In der Testversion lässt sich nur der Testlauf starten.', 'Zu den Proben', () => extern.navigate('/generalprobe'))); return; }
   const a = await aktiver();
   if (a) {

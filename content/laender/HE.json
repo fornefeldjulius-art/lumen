@@ -1,24 +1,785 @@
 {
  "land": "HE",
  "name": "Hessen",
+ "quellen": {
+  "dfb": {
+   "titel": "Kultusministerium Hessen, Durchführungsbestimmungen zu den Zentralen Abschlussarbeiten 2026/2027",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-10/druckversion_durchfuehrungsbestimmungen_zaa_hr_2026_2027_1.pdf",
+   "stand": "01.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fi-de": {
+   "titel": "Lehrkräfteakademie Hessen, Informationen zu den Zentralen Abschlussarbeiten 2027, Deutsch",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-10/zaa_2027_fachinformation_deutsch_0.pdf",
+   "stand": "21.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fi-en-hs": {
+   "titel": "Lehrkräfteakademie Hessen, Informationen zu den Zentralen Abschlussarbeiten 2027, Englisch Hauptschule",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-10/zaa_2027_fachinformationen_englisch_hs.pdf",
+   "stand": "19.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fi-en-rs": {
+   "titel": "Lehrkräfteakademie Hessen, Informationen zu den Zentralen Abschlussarbeiten 2027, Englisch Realschule",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-10/zaa_2027_fachinformationen_englisch_rs.pdf",
+   "stand": "19.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fi-ma-hs": {
+   "titel": "Lehrkräfteakademie Hessen, Informationen zu den Zentralen Abschlussarbeiten 2027, Mathematik Hauptschule",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-10/zaa_2027_fachinformationen_mathematik_hs.pdf",
+   "stand": "19.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fi-ma-rs": {
+   "titel": "Lehrkräfteakademie Hessen, Informationen zu den Zentralen Abschlussarbeiten 2027, Mathematik Realschule",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-10/zaa_2027_fachinformationen_mathematik_rs.pdf",
+   "stand": "19.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "seite-hs": {
+   "titel": "Kultusministerium Hessen, Hauptschulabschluss, Termine 2027/2028",
+   "url": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/hauptschule/hauptschulabschluss",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "seite-rs": {
+   "titel": "Kultusministerium Hessen, Realschulabschluss, Termine 2027/2028",
+   "url": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/realschule/realschulabschluss",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "hand": {
+   "titel": "Kultusministerium Hessen, Handreichung „Die zentralen Abschlussprüfungen“",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2023-07/web_bf_die_zentralen_abschlusspruefungen_haupt_u_real.pdf",
+   "stand": "17.07.2023",
+   "geprueft": "2026-12-30"
+  },
+  "vobgm": {
+   "titel": "Verordnung über die Bildungsgänge und Abschlussprüfungen der Mittelstufe (VOBGM) Hessen, §§ 41, 48 und 51",
+   "url": "https://sts-ghrf-giessen.bildung.hessen.de/intern/Pruefungsvorbereitung/vobgm-ausgestaltung-der-billdungsgaenge-2023.pdf",
+   "stand": "Fassung vom 20.05.2022",
+   "geprueft": "2026-12-30"
+  },
+  "gym": {
+   "titel": "Kultusministerium Hessen, Mittlerer Abschluss am Gymnasium",
+   "url": "https://kultus.hessen.de/Schulsystem/Schulformen-und-Bildungsgaenge/Gymnasium/Mittlerer-Abschluss",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "la": {
+   "titel": "Kultusministerium Hessen, Landesabitur",
+   "url": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/gymnasium/landesabitur",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "bg": {
+   "titel": "Kultusministerium Hessen, Berufliches Gymnasium",
+   "url": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/berufliche-schulen/berufliches-gymnasium",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "erl-27": {
+   "titel": "Kultusministerium Hessen, Erlass zum Landesabitur 2027",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/abiturerlass_la_2027.pdf",
+   "stand": "02.07.2025, Datei vom 18.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "erl-28": {
+   "titel": "Kultusministerium Hessen, Erlass zum Landesabitur 2028",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-07/abiturerlass_2028.pdf",
+   "stand": "28.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "kc-ma": {
+   "titel": "Kerncurriculum gymnasiale Oberstufe Hessen, Mathematik",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kerncurriculum_gymnasiale_oberstufe-mathematik.pdf",
+   "stand": "Ausgabe 2024, Stand 01.08.2025",
+   "geprueft": "2026-12-30"
+  },
+  "kc-ph": {
+   "titel": "Kerncurriculum gymnasiale Oberstufe Hessen, Physik",
+   "url": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-10/kernkurriculum_gymnasiale_oberstufe-physik.pdf",
+   "stand": "Ausgabe 2024, Stand 01.08.2025",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Mittlerer Abschluss (Zentrale Abschlussarbeiten)",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "he-hsa",
+   "name": "Hauptschulabschluss",
+   "lang": "Hauptschulabschluss nach Klasse 9",
+   "amtlich": "Zentrale Abschlussarbeiten (ZAA) zum Hauptschulabschluss",
+   "kurz": "Abschlussarbeit",
+   "bis": "zum Hauptschulabschluss",
+   "abschluss": "ESA",
+   "quelle": ["vobgm", "hand", "dfb"],
+   "hinweis": "Dazu kommt im ersten Halbjahr eine Projektprüfung. In jedem Fach zählt die Prüfung ein Drittel, deine Jahresnote zwei Drittel. Englisch wird nur gewertet, wenn du den qualifizierenden Hauptschulabschluss schaffst. An Gesamtschulen und verbundenen Haupt- und Realschulen kannst du auch freiwillig mitschreiben. Vor der Arbeitszeit hast du 15 Minuten zum Einlesen und bis zu 15 Minuten für Fragen.",
+   "fuer": [
+    { "schulen": ["Hauptschule"], "klassen": [9], "ueblich": true },
+    { "schulen": ["Mittelstufenschule", "Realschule"], "klassen": [9] },
+    { "schulen": ["Gesamtschule", "Sonstige"], "klassen": [9, 10] }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "dfb",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-10", "nach": "2027-06-01" },
+      { "fach": "ma", "datum": "2027-05-12", "nach": "2027-06-02" },
+      { "fach": "en", "datum": "2027-05-14", "nach": "2027-06-03" }
+     ]
+    },
+    "2028": {
+     "quelle": "seite-hs",
+     "termine": [
+      { "fach": "de", "von": "2028-05-08", "bis": "2028-05-12" },
+      { "fach": "en", "von": "2028-05-08", "bis": "2028-05-12" },
+      { "fach": "ma", "von": "2028-05-08", "bis": "2028-05-12" }
+     ],
+     "dazu": [{ "name": "Nachschreiben", "von": "2028-06-06", "bis": "2028-06-08" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["dfb", "fi-de"],
+     "gesamt": 180,
+     "hinweis": "Du bekommst einen erzählenden Text und einen Sachtext, jeweils mit Aufgaben. Einen davon bearbeitest du. Bis zu 30 Minuten der Zeit sind zum Lesen und Auswählen gedacht. Beim Schreiben wählst du eine von zwei Aufgaben. Lesen und Schreiben zählen je 40 Prozent, Sprachliche Richtigkeit 20 Prozent.",
+     "teile": [
+      { "name": "Teil I: Lesen", "hilfen": "Rechtschreibwörterbuch", "art": ["lesen"] },
+      {
+       "name": "Teil II.A: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "das Erzählen, Berichten und Beschreiben"
+      },
+      { "name": "Teil II.B: Sprachliche Richtigkeit", "hilfen": "Rechtschreibwörterbuch", "art": ["sprache"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["dfb", "fi-ma-hs"],
+     "restzeit": true,
+     "hinweis": "Wann du Pflichtteil 1 abgibst, entscheidest du selbst. Danach bekommst du Taschenrechner und Formelsammlung. Im Wahlteil bearbeitest du zwei von vier Aufgaben. Für π darfst du 3,14 nehmen.",
+     "teile": [
+      { "name": "Pflichtteil 1", "min": 30, "ca": true, "ohne": true, "hilfen": "nur Geodreieck, Zirkel", "art": ["ohne"] },
+      {
+       "name": "Pflichtteil 2 und Wahlteil",
+       "min": 105,
+       "ca": true,
+       "hilfen": "Taschenrechner (nicht grafikfähig), Formelsammlung, Geodreieck, Zirkel",
+       "art": ["mit"]
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["dfb", "fi-en-hs"],
+     "gesamt": 135,
+     "zweimal": true,
+     "hinweis": "Zuerst hörst du die Hörtexte, jeden zweimal. Danach entscheidest du selbst, in welcher Reihenfolge du arbeitest. Du liest zwei Sachtexte. Use of Language: Sprachmittlung in beide Richtungen und Lückentexte. Beim Schreiben wählst du eine von zwei Aufgaben. Jeder Teil zählt ein Viertel.",
+     "teile": [
+      { "name": "Listening", "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)", "art": ["hoeren"] },
+      { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)", "art": ["lesen"] },
+      { "name": "Use of Language", "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)", "art": ["sprachmittlung", "sprache"] },
+      {
+       "name": "Text Production",
+       "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)",
+       "art": ["schreiben"],
+       "fehlt": "die Schreibaufgabe zu einem Bild"
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["stellungnahme"], "quelle": "fi-de" },
+    "en": { "quelle": "fi-en-hs" },
+    "ma": {
+     "dazu": ["+kegelkugel", "msa-baumdiagramm", "+mehrstufig"],
+     "ohne": [
+      "+kegel",
+      "+pyramide",
+      "+dreistufig",
+      "msa-aehnlichkeit",
+      "+geradengleichung",
+      "+geradepunkte",
+      "+median",
+      "+modalwert",
+      "+spannweite",
+      "+hochpotenz"
+     ],
+     "quelle": "fi-ma-hs"
+    }
+   }
   },
   {
-   "id": "abitur",
+   "id": "he-rsa",
+   "name": "Realschulabschluss",
+   "lang": "Realschulabschluss (mittlerer Abschluss)",
+   "amtlich": "Zentrale Abschlussarbeiten (ZAA) zum Realschulabschluss",
+   "kurz": "Abschlussarbeit",
+   "bis": "zum Realschulabschluss",
+   "abschluss": "MSA",
+   "quelle": ["vobgm", "hand", "dfb"],
+   "hinweis": "Dazu kommt im ersten Halbjahr eine Präsentation zu deiner Hausarbeit in einem anderen Fach. In jedem Fach zählt die Prüfung ein Drittel, deine Jahresnote zwei Drittel. An der Integrierten Gesamtschule schreibst du mit, wenn du voraussichtlich den Realschulabschluss bekommst, sonst ist es freiwillig. Vor der Arbeitszeit hast du 15 Minuten zum Einlesen und bis zu 15 Minuten für Fragen.",
+   "fuer": [
+    { "schulen": ["Realschule"], "klassen": [10], "ueblich": true },
+    { "schulen": ["Hauptschule", "Mittelstufenschule"], "klassen": [10], "ueblich": [10] },
+    { "schulen": ["Gesamtschule", "Sonstige"], "klassen": [10] },
+    { "schulen": ["Gymnasium"], "g8": true, "klassen": [9], "kann": true }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "dfb",
+     "termine": [
+      { "fach": "en", "datum": "2027-05-10", "nach": "2027-06-01" },
+      { "fach": "de", "datum": "2027-05-12", "nach": "2027-06-02" },
+      { "fach": "ma", "datum": "2027-05-14", "nach": "2027-06-03" }
+     ]
+    },
+    "2028": {
+     "quelle": "seite-rs",
+     "termine": [
+      { "fach": "de", "von": "2028-05-08", "bis": "2028-05-12" },
+      { "fach": "en", "von": "2028-05-08", "bis": "2028-05-12" },
+      { "fach": "ma", "von": "2028-05-08", "bis": "2028-05-12" }
+     ],
+     "dazu": [{ "name": "Nachschreiben", "von": "2028-06-06", "bis": "2028-06-08" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["dfb", "fi-de"],
+     "gesamt": 180,
+     "hinweis": "Du bekommst zwei Texte mit Aufgaben. Das können Gedichte, erzählende Texte oder Sachtexte sein. Einen davon bearbeitest du. Bis zu 30 Minuten der Zeit sind zum Lesen und Auswählen gedacht. Beim Schreiben wählst du eine von zwei Aufgaben. Lesen und Schreiben zählen je 40 Prozent, Sprachliche Richtigkeit 20 Prozent.",
+     "teile": [
+      { "name": "Teil I: Lesen", "hilfen": "Rechtschreibwörterbuch", "art": ["lesen"] },
+      {
+       "name": "Teil II.A: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "das Erzählen, Berichten und Beschreiben"
+      },
+      { "name": "Teil II.B: Sprachliche Richtigkeit", "hilfen": "Rechtschreibwörterbuch", "art": ["sprache"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["dfb", "fi-ma-rs"],
+     "restzeit": true,
+     "hinweis": "Wann du Pflichtteil 1 abgibst, entscheidest du selbst. Danach bekommst du Taschenrechner und Formelsammlung. Im Wahlteil bearbeitest du zwei von vier Aufgaben. Für π nimmst du die Taste auf dem Taschenrechner, nicht 3,14.",
+     "teile": [
+      { "name": "Pflichtteil 1", "min": 20, "ca": true, "ohne": true, "hilfen": "nur Geodreieck, Zirkel", "art": ["ohne"] },
+      {
+       "name": "Pflichtteil 2 und Wahlteil",
+       "min": 115,
+       "ca": true,
+       "hilfen": "Taschenrechner (nicht grafikfähig), Formelsammlung, Geodreieck, Zirkel",
+       "art": ["mit"],
+       "fehlt": "der Sinussatz"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["dfb", "fi-en-rs"],
+     "gesamt": 135,
+     "zweimal": true,
+     "hinweis": "Zuerst hörst du die Hörtexte, jeden zweimal. Danach entscheidest du selbst, in welcher Reihenfolge du arbeitest. Du liest zwei Sachtexte und einen Auszug aus einem Roman. Use of Language: Sprachmittlung in beide Richtungen und Lückentexte. Beim Schreiben wählst du eine von zwei Aufgaben. Jeder Teil zählt ein Viertel.",
+     "teile": [
+      { "name": "Listening", "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)", "art": ["hoeren"] },
+      { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)", "art": ["lesen"] },
+      { "name": "Use of Language", "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)", "art": ["sprachmittlung", "sprache"] },
+      {
+       "name": "Text Production",
+       "hilfen": "zweisprachiges Wörterbuch (nicht elektronisch)",
+       "art": ["schreiben"],
+       "fehlt": "die Schreibaufgabe zu einem Bild"
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["stellungnahme"], "quelle": "fi-de" },
+    "en": { "quelle": "fi-en-rs" },
+    "ma": {
+     "ohne": ["+kegel", "+parabel", "+aehnlichkeit", "+boxplot", "+modalwert", "+binom", "+potenzgesetze", "+hochpotenz"],
+     "quelle": "fi-ma-rs"
+    }
+   }
+  },
+  {
+   "id": "he-abitur",
    "name": "Abitur",
+   "quelle": ["la", "erl-27", "erl-28"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs. Im vierten Fach wirst du mündlich geprüft. Als fünfte Prüfung machst du noch eine mündliche, eine Präsentation oder eine besondere Lernleistung. Mündliche Prüfungen gibt es 2027 frühestens ab dem 10. Mai, 2028 ab dem 15. Mai.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "amtlich": "Landesabitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "erl-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "gesch", "niveau": "eA", "datum": "2027-04-19", "nach": "2027-05-20" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "eA", "datum": "2027-04-19", "nach": "2027-05-20" },
+      { "fach": "erd", "name": "Geographie", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "erd", "name": "Geographie", "niveau": "eA", "datum": "2027-04-19", "nach": "2027-05-20" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-19" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-21" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-24" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-26" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-06-01" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-06-03" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "erl-28",
+     "termine": [
+      { "fach": "gesch", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "gesch", "niveau": "eA", "datum": "2028-04-20", "nach": "2028-05-22" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "eA", "datum": "2028-04-20", "nach": "2028-05-22" },
+      { "fach": "erd", "name": "Geographie", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "erd", "name": "Geographie", "niveau": "eA", "datum": "2028-04-20", "nach": "2028-05-22" },
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-30" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-06-01" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-06-02" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-06-06" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-06-07" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-06-08" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren, Liste der Operatoren",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 285,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren, Liste der Operatoren",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist), „Faust I“ (Goethe), „Der Prozess“ (Kafka) und „Heimsuchung“ (Erpenbeck)",
+      "2028": "„Der zerbrochne Krug“ (Kleist), „Faust I“ (Goethe), „Der Prozess“ (Kafka) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Die Sprachmittlung ist Pflicht, beim Schreiben wählst du eine von zwei Aufgaben. Reihenfolge und Zeit teilst du dir selbst ein. Hörverstehen gibt es nicht.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil 1: Sprachmittlung", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["sprachmittlung"] },
+        { "name": "Teil 2: Lesen und Schreiben", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Teil 1: Sprachmittlung", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["sprachmittlung"] },
+        { "name": "Teil 2: Lesen und Schreiben", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„The Vanishing Half“ (Bennett), „Shooting an Elephant“ (Orwell), „My Son the Fanatic“ (Kureishi), „The Embassy of Cambodia“ (Smith) und der Film „Ex Machina“. Im Leistungskurs dazu „Macbeth“ (Shakespeare)",
+      "2028": "„The Vanishing Half“ (Bennett), „Shooting an Elephant“ (Orwell), „My Son the Fanatic“ (Kureishi), „The Embassy of Cambodia“ (Smith) und der Film „Ex Machina“. Im Leistungskurs dazu „Macbeth“ (Shakespeare)"
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Teil 1: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil 2: eine von zwei Aufgaben zur Analysis, dazu je eine zu Analytischer Geometrie und Stochastik. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil 1", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil 2",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS), Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil 1", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil 2",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS), Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": { "teile": [{ "name": "Drei von vier Aufgaben", "min": 300, "hilfen": "Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }] },
+      "gA": { "teile": [{ "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }] }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "erl-27" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+kettenregel", "+geradeebene"],
+      "ohne": ["+abstandgerade", "+kreuzprodukt"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "erl-27" }
+     },
+     "quelle": ["erl-27", "erl-28", "kc-ma"]
+    },
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": ["erl-27", "erl-28"] },
+    "bio": { "ohne": ["+crispr"], "gA": { "dazu": ["+pcr"] }, "quelle": ["erl-27", "erl-28"] },
+    "ch": { "ohne": ["+puffer", "+galvanisch"], "gA": { "ohne": ["+mwg"] }, "quelle": ["erl-27", "erl-28"] },
+    "ph": { "gA": { "dazu": ["+coulomb"] }, "quelle": ["erl-27", "erl-28", "kc-ph"] }
+   }
+  },
+  {
+   "id": "he-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["la", "bg", "erl-27", "erl-28"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs. Im vierten Fach wirst du mündlich geprüft. Als fünfte Prüfung machst du noch eine mündliche, eine Präsentation oder eine besondere Lernleistung. Mündliche Prüfungen gibt es 2027 frühestens ab dem 10. Mai, 2028 ab dem 15. Mai. Dein zweiter Leistungskurs steht mit der Fachrichtung fest.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "amtlich": "Landesabitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "erl-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "gesch", "niveau": "eA", "datum": "2027-04-19", "nach": "2027-05-20" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "eA", "datum": "2027-04-19", "nach": "2027-05-20" },
+      { "fach": "erd", "name": "Geographie", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "erd", "name": "Geographie", "niveau": "eA", "datum": "2027-04-19", "nach": "2027-05-20" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-19" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-21" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-24" },
+      { "fach": "gk", "name": "Grundkurs der Fachrichtung", "niveau": "gA", "datum": "2027-04-15", "nach": "2027-05-18" },
+      { "fach": "lk", "name": "Leistungskurs der Fachrichtung", "niveau": "eA", "datum": "2027-04-26", "nach": "2027-05-25" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-26" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-06-01" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-06-03" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "erl-28",
+     "termine": [
+      { "fach": "gesch", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "gesch", "niveau": "eA", "datum": "2028-04-20", "nach": "2028-05-22" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "pol", "name": "Politik und Wirtschaft", "niveau": "eA", "datum": "2028-04-20", "nach": "2028-05-22" },
+      { "fach": "erd", "name": "Geographie", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "erd", "name": "Geographie", "niveau": "eA", "datum": "2028-04-20", "nach": "2028-05-22" },
+      { "fach": "lk", "name": "Leistungskurs der Fachrichtung", "niveau": "eA", "datum": "2028-04-21", "nach": "2028-05-23" },
+      { "fach": "gk", "name": "Grundkurs der Fachrichtung", "niveau": "gA", "datum": "2028-04-24", "nach": "2028-05-24" },
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-30" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-06-01" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-06-02" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-06-06" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-06-07" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-06-08" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren, Liste der Operatoren",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 285,
+         "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren, Liste der Operatoren",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist), „Faust I“ (Goethe), „Der Prozess“ (Kafka) und „Heimsuchung“ (Erpenbeck)",
+      "2028": "„Der zerbrochne Krug“ (Kleist), „Faust I“ (Goethe), „Der Prozess“ (Kafka) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Die Sprachmittlung ist Pflicht, beim Schreiben wählst du eine von zwei Aufgaben. Reihenfolge und Zeit teilst du dir selbst ein. Hörverstehen gibt es nicht.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil 1: Sprachmittlung", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["sprachmittlung"] },
+        { "name": "Teil 2: Lesen und Schreiben", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Teil 1: Sprachmittlung", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["sprachmittlung"] },
+        { "name": "Teil 2: Lesen und Schreiben", "hilfen": "ein- und zweisprachiges Wörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„The Vanishing Half“ (Bennett), „Shooting an Elephant“ (Orwell), „My Son the Fanatic“ (Kureishi), „The Embassy of Cambodia“ (Smith) und der Film „Ex Machina“. Im Leistungskurs dazu „Macbeth“ (Shakespeare)",
+      "2028": "„The Vanishing Half“ (Bennett), „Shooting an Elephant“ (Orwell), „My Son the Fanatic“ (Kureishi), „The Embassy of Cambodia“ (Smith) und der Film „Ex Machina“. Im Leistungskurs dazu „Macbeth“ (Shakespeare)"
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Teil 1: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil 2: eine von zwei Aufgaben zur Analysis, dazu je eine zu Analytischer Geometrie und Stochastik. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil 1", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil 2",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS), Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil 1", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil 2",
+         "hilfen": "wissenschaftlicher Taschenrechner oder Mathe-Software (CAS), Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": { "teile": [{ "name": "Drei von vier Aufgaben", "min": 300, "hilfen": "Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }] },
+      "gA": { "teile": [{ "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }] }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["erl-27", "erl-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner, Formelsammlung (liegt bei), Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "erl-27" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+kettenregel", "+geradeebene"],
+      "ohne": ["+abstandgerade", "+kreuzprodukt"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "erl-27" }
+     },
+     "quelle": ["erl-27", "erl-28", "kc-ma"]
+    },
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": ["erl-27", "erl-28"] },
+    "bio": { "ohne": ["+crispr"], "gA": { "dazu": ["+pcr"] }, "quelle": ["erl-27", "erl-28"] },
+    "ch": { "ohne": ["+puffer", "+galvanisch"], "gA": { "ohne": ["+mwg"] }, "quelle": ["erl-27", "erl-28"] },
+    "ph": { "gA": { "dazu": ["+coulomb"] }, "quelle": ["erl-27", "erl-28", "kc-ph"] }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "g8": false,
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium gibt es in Hessen nach Klasse 9 und 10 keine zentrale Prüfung. Den mittleren Abschluss bekommst du am Ende von Klasse 10 mit der Versetzung in die Oberstufe.",
+   "quelle": "gym"
+  },
+  {
+   "schulen": ["Gymnasium"],
+   "g8": true,
+   "klassen": [9],
+   "satz": "Am Gymnasium mit G8 gibt es in Hessen in Klasse 9 normalerweise keine zentrale Prüfung. Nur wer nach Klasse 9 abgehen will, kann die Abschlussarbeiten der Realschule mitschreiben und so den mittleren Abschluss bekommen.",
+   "quelle": "gym"
+  },
+  {
+   "schulen": ["Gymnasium"],
+   "g8": true,
+   "klassen": [10],
+   "satz": "Am Gymnasium mit G8 gibt es in Hessen in Klasse 10 keine zentrale Prüfung. Den mittleren Abschluss bekommst du am Ende der Einführungsphase, wenn du in die Qualifikationsphase kommst.",
+   "quelle": "gym"
   }
  ]
 }

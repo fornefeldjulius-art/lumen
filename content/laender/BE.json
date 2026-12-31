@@ -1,33 +1,648 @@
 {
  "land": "BE",
  "name": "Berlin",
+ "quellen": {
+  "plan-27": {
+   "titel": "Bildungsverwaltung Berlin, Prüfungsplan 2027",
+   "url": "https://www.berlin.de/sen/bildung/schule/pruefungen-und-abschluesse/pruefungsplan-2027.pdf",
+   "stand": "15.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "plan-28": {
+   "titel": "Bildungsverwaltung Berlin, Prüfungsplan 2028",
+   "url": "https://www.berlin.de/sen/bildung/schule/pruefungen-und-abschluesse/pruefungsplan-2028.pdf",
+   "stand": "15.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "av": {
+   "titel": "Bildungsverwaltung Berlin, AV Prüfungen (Anlagen 5 b und 7 a)",
+   "url": "https://www.berlin.de/sen/bildung/schule/rechtsvorschriften/av-pruefungen.pdf",
+   "stand": "Fassung vom 17.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "iss": {
+   "titel": "Bildungsverwaltung Berlin, Abschlüsse an der Integrierten Sekundarschule nach Klasse 9 und 10",
+   "url": "https://www.berlin.de/sen/bildung/schule/pruefungen-und-abschluesse/abschluesse-an-der-iss-nach-klasse-9-und-10/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "gym": {
+   "titel": "Bildungsverwaltung Berlin, Abschlüsse am Gymnasium nach Klasse 9 und 10",
+   "url": "https://www.berlin.de/sen/bildung/schule/pruefungen-und-abschluesse/abschluesse-am-gymnasium-nach-klasse-9-und-10/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "fb-ma26": {
+   "titel": "Bildungsverwaltung Berlin, Fachbrief Mathematik Nr. 26 (Hilfsmittel)",
+   "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/mathematik/Fachbrief_Mathematik_26_mit_allen_Anlagen.pdf",
+   "stand": "August 2023",
+   "geprueft": "2026-12-30"
+  },
+  "fb-ma28": {
+   "titel": "Bildungsverwaltung Berlin, Fachbrief Mathematik Nr. 28",
+   "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/mathematik/Fachbrief_Ma_28.pdf",
+   "stand": "26.08.2024",
+   "geprueft": "2026-12-30"
+  },
+  "fb-ma30": {
+   "titel": "Bildungsverwaltung Berlin, Fachbrief Mathematik Nr. 30",
+   "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/mathematik/Fachbrief_Ma_30.pdf",
+   "stand": "Juli 2026",
+   "geprueft": "2026-12-30"
+  },
+  "fb-de38": {
+   "titel": "Bildungsverwaltung Berlin, Fachbrief Deutsch Nr. 38",
+   "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/deutsch/Fachbrief_Deutsch_38.pdf",
+   "stand": "12.07.2023",
+   "geprueft": "2026-12-30"
+  },
+  "fb-fs14": {
+   "titel": "Bildungsverwaltung Berlin, Fachbrief Moderne Fremdsprachen Nr. 14",
+   "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/moderne_fremdsprachen/Fachbrief_MFS_14.pdf",
+   "stand": "07.08.2023",
+   "geprueft": "2026-12-30"
+  },
+  "ps": {
+   "titel": "Bildungsverwaltung Berlin, Prüfungsschwerpunkte für das Abitur 2027 und 2028 (je Fach und Kurs eine Datei)",
+   "url": "https://www.berlin.de/sen/bildung/schule/pruefungen-und-abschluesse/abitur/",
+   "stand": "Dateien vom 13.01.2025, 18.03.2026 und 18.08.2026",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Mittlerer Schulabschluss (MSA)",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
-  },
-  {
-   "id": "abschluss10-2",
-   "name": "Erweiterte Berufsbildungsreife (eBBR)",
+   "id": "be-bbr",
+   "name": "Berufsbildungsreife",
+   "lang": "Berufsbildungsreife (BBR)",
+   "amtlich": "Vergleichende Arbeiten zum Erwerb der Berufsbildungsreife",
+   "kurz": "BBR",
+   "bis": "zur Berufsbildungsreife",
    "abschluss": "ESA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "quelle": "iss",
+   "hinweis": "Für die BBR gibt es keine Abschlussprüfung, sondern vergleichende Arbeiten in Deutsch und Mathe. Du brauchst in beiden mindestens eine 4. Eine 5 gleichst du mit einer 3 im anderen Fach aus. Klappt es in Klasse 9 nicht, geht es in Klasse 10 noch einmal.",
+   "fuer": [{ "schulen": ["Integrierte Sekundarschule", "Gemeinschaftsschule", "Sonstige"], "klassen": [9, 10], "ueblich": [9] }],
+   "jahre": {
+    "2027": {
+     "uhr": "10:00",
+     "quelle": "plan-27",
+     "termine": [{ "fach": "de", "datum": "2027-04-08", "nach": "2027-05-10" }, { "fach": "ma", "datum": "2027-04-15", "nach": "2027-05-24" }]
+    },
+    "2028": {
+     "uhr": "10:00",
+     "quelle": "plan-28",
+     "termine": [{ "fach": "de", "datum": "2028-04-25", "nach": "2028-05-19" }, { "fach": "ma", "datum": "2028-05-02", "nach": "2028-05-29" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["fb-de38", "iss"],
+     "hinweis": "Du beantwortest Fragen zu Texten und Diagrammen, zeigst, was du über Rechtschreibung und Sprache weißt, und überarbeitest Texte.",
+     "gesamt": 100,
+     "teile": [
+      {
+       "name": "Lesen, Rechtschreibung, Sprachwissen",
+       "min": 100,
+       "hilfen": "nicht veröffentlicht",
+       "art": ["sachtext", "literatur", "rechtschreibung", "grammatik"]
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["fb-ma30", "fb-ma26"],
+     "hinweis": "Insgesamt gibt es 51 Punkte.",
+     "gesamt": 90,
+     "teile": [
+      {
+       "name": "Eine Prüfung am Stück",
+       "min": 90,
+       "hilfen": "Formelblatt, Geodreieck, Taschenrechner (nicht grafikfähig, nicht programmierbar)",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "ohne": ["md-inhaltsangabe", "md-textanalyse", "md-informieren", "md-eroerterung", "md-stellungnahme"], "quelle": "fb-de38" },
+    "ma": {
+     "ohne": ["+geradengleichung", "+geradepunkte", "+median", "+modalwert", "+hochpotenz"],
+     "jahr": { "2027": ["+pyramide"], "2028": ["msa-aehnlichkeit"] },
+     "quelle": ["fb-ma28", "fb-ma30"]
+    }
+   }
   },
   {
-   "id": "abitur",
+   "id": "be-msa",
+   "name": "MSA und erweiterte Berufsbildungsreife",
+   "lang": "Mittlerer Schulabschluss (MSA) und erweiterte Berufsbildungsreife (eBBR)",
+   "amtlich": "Prüfung zum MSA und zur erweiterten Berufsbildungsreife",
+   "kurz": "MSA",
+   "bis": "zum MSA",
+   "abschluss": "MSA",
+   "quelle": ["iss", "plan-27"],
+   "hinweis": "MSA und erweiterte Berufsbildungsreife (eBBR) sind eine gemeinsame Prüfung. Deine Noten entscheiden, welchen Abschluss du bekommst. Dazu kommen eine Präsentationsprüfung in einem weiteren Fach und das Sprechen in der Fremdsprache, beides ab Mitte Februar.",
+   "fuer": [{ "schulen": ["Integrierte Sekundarschule", "Gemeinschaftsschule", "Sonstige"], "klassen": [10], "ueblich": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": "10:00",
+     "quelle": "plan-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-04-08", "nach": "2027-05-10" },
+      { "fach": "en", "datum": "2027-04-13", "nach": "2027-05-20" },
+      { "fach": "ma", "datum": "2027-04-15", "nach": "2027-05-24" }
+     ]
+    },
+    "2028": {
+     "uhr": "10:00",
+     "quelle": "plan-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-25", "nach": "2028-05-19" },
+      { "fach": "en", "datum": "2028-04-27", "nach": "2028-05-22" },
+      { "fach": "ma", "datum": "2028-05-02", "nach": "2028-05-29" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["fb-de38", "iss"],
+     "hinweis": "Du beantwortest Fragen zu Texten und Diagrammen, zeigst, was du über Rechtschreibung und Sprache weißt, und überarbeitest Texte.",
+     "gesamt": 180,
+     "teile": [
+      {
+       "name": "Lesen, Rechtschreibung, Sprachwissen",
+       "min": 180,
+       "hilfen": "nicht veröffentlicht",
+       "art": ["sachtext", "literatur", "rechtschreibung", "grammatik"]
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["fb-fs14", "av"],
+     "hinweis": "Zum Schreiben gehört auch eine Sprachmittlung. Das Sprechen ist an einem anderen Tag: ein Gespräch zu zweit, 10 bis 15 Minuten, ohne Vorbereitungszeit. Hast du eine andere 1. Fremdsprache als Englisch, schreibst du die Prüfung dort.",
+     "teile": [
+      { "name": "Teil I: Hören", "min": 45, "hilfen": "nicht veröffentlicht", "art": ["hoeren"] },
+      { "name": "Teil II: Lesen und Schreiben", "min": 105, "hilfen": "nicht veröffentlicht", "art": ["lesen", "schreiben", "sprachmittlung"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["fb-ma30", "fb-ma26"],
+     "hinweis": "Schwerere Aufgaben haben einen Stern. Insgesamt gibt es 60 Punkte, für die eBBR zählen 40 davon schon als 100 Prozent.",
+     "gesamt": 135,
+     "teile": [
+      {
+       "name": "Eine Prüfung am Stück",
+       "min": 135,
+       "hilfen": "Formelblatt, Geodreieck, Taschenrechner (nicht grafikfähig, nicht programmierbar)",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "ohne": ["md-inhaltsangabe", "md-textanalyse", "md-informieren", "md-eroerterung", "md-stellungnahme"], "quelle": "fb-de38" },
+    "ma": { "jahr": { "2028": ["+boxplot", "+massstab"] }, "quelle": ["fb-ma28", "fb-ma30"] },
+    "en": { "quelle": "fb-fs14" }
+   }
+  },
+  {
+   "id": "be-abitur",
    "name": "Abitur",
+   "quelle": ["plan-27", "av"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und das dritte Prüfungsfach als Grundkurs. Dazu kommen eine mündliche Prüfung ab Mitte Mai und die fünfte Prüfungskomponente.",
+   "fuer": [{ "schulen": ["Gymnasium", "Integrierte Sekundarschule", "Gemeinschaftsschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "plan-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "eA", "datum": "2027-04-07", "nach": "2027-05-31" },
+      { "fach": "erd", "name": "Geografie", "niveau": "eA", "datum": "2027-04-07", "nach": "2027-05-31" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-09", "nach": "2027-05-13" },
+      { "fach": "erd", "name": "Geografie", "niveau": "gA", "datum": "2027-04-09", "nach": "2027-05-13" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-11" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-26" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-21" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-10" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-20" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-24" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "plan-28",
+     "termine": [
+      { "fach": "gesch", "niveau": "eA", "datum": "2028-04-05", "nach": "2028-05-16" },
+      { "fach": "erd", "name": "Geografie", "niveau": "eA", "datum": "2028-04-05", "nach": "2028-05-16" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2028-04-07", "nach": "2028-05-18" },
+      { "fach": "erd", "name": "Geografie", "niveau": "gA", "datum": "2028-04-07", "nach": "2028-05-18" },
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-19" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-22" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-05-29" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-05-24" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-05-30" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-05-31" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Lesen und Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 255, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)",
+      "2028": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "In beiden Teilen wählst du eine von zwei Aufgaben. Die Zeit teilst du dir selbst ein, das Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 285,
+       "teile": [
+        {
+         "name": "Lesen und Schreiben, dazu Sprachmittlung",
+         "min": 285,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Lesen und Schreiben, dazu Sprachmittlung",
+         "min": 255,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Teil A: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil B: je eine Aufgabe aus Analysis, Analytischer Geometrie und Stochastik. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in CAS-Kursen die Mathe-Software der Schule, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in CAS-Kursen die Mathe-Software der Schule, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "Taschenrechner aus dem Unterricht, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "Taschenrechner aus dem Unterricht, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier Aufgaben hat in der Regel ein Experiment. Nimmst du sie, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier Aufgaben hat in der Regel ein Experiment. Nimmst du sie, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "+kreuzprodukt"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "fb-ma28" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+kettenregel", "+geradeebene", "+zweiebenen"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "fb-ma28" }
+     },
+     "quelle": "ps"
+    },
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": ["ps", "av"] }
+   }
+  },
+  {
+   "id": "be-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["plan-27", "av"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und das dritte Prüfungsfach als Grundkurs. Dazu kommen eine mündliche Prüfung ab Mitte Mai und die fünfte Prüfungskomponente. Für einen beruflichen Leistungskurs stellt deine Schule die Aufgaben. Diese Prüfungen beginnen am 7. April 2027 und dauern 240 Minuten.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "uhr": "9:00",
+     "quelle": "plan-27",
+     "termine": [
+      { "fach": "gesch", "niveau": "eA", "datum": "2027-04-07", "nach": "2027-05-31" },
+      { "fach": "erd", "name": "Geografie", "niveau": "eA", "datum": "2027-04-07", "nach": "2027-05-31" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-04-09", "nach": "2027-05-13" },
+      { "fach": "erd", "name": "Geografie", "niveau": "gA", "datum": "2027-04-09", "nach": "2027-05-13" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-11" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-26" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-05-21" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-10" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-20" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-24" }
+     ]
+    },
+    "2028": {
+     "uhr": "9:00",
+     "quelle": "plan-28",
+     "termine": [
+      { "fach": "gesch", "niveau": "eA", "datum": "2028-04-05", "nach": "2028-05-16" },
+      { "fach": "erd", "name": "Geografie", "niveau": "eA", "datum": "2028-04-05", "nach": "2028-05-16" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2028-04-07", "nach": "2028-05-18" },
+      { "fach": "erd", "name": "Geografie", "niveau": "gA", "datum": "2028-04-07", "nach": "2028-05-18" },
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-19" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-22" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-05-29" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-05-24" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-05-30" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-05-31" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Lesen und Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 255, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)",
+      "2028": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "In beiden Teilen wählst du eine von zwei Aufgaben. Die Zeit teilst du dir selbst ein, das Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 285,
+       "teile": [
+        {
+         "name": "Lesen und Schreiben, dazu Sprachmittlung",
+         "min": 285,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Lesen und Schreiben, dazu Sprachmittlung",
+         "min": 255,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Teil A: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil B: je eine Aufgabe aus Analysis, Analytischer Geometrie und Stochastik. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in CAS-Kursen die Mathe-Software der Schule, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Formelsammlung des IQB, Taschenrechner (nicht grafikfähig, nicht programmierbar), in CAS-Kursen die Mathe-Software der Schule, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "Taschenrechner aus dem Unterricht, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "Taschenrechner aus dem Unterricht, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier Aufgaben hat in der Regel ein Experiment. Nimmst du sie, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["ps", "av"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier Aufgaben hat in der Regel ein Experiment. Nimmst du sie, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "die Aufgabe mit Experiment"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "+kreuzprodukt"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "fb-ma28" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+kettenregel", "+geradeebene", "+zweiebenen"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "fb-ma28" }
+     },
+     "quelle": "ps"
+    },
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": ["ps", "av"] }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium gibt es in Berlin nach Klasse 9 und 10 keine zentrale Prüfung. Die Berufsbildungsreife hast du mit der Versetzung in Klasse 10, für den MSA zählen deine Noten in Klasse 10.",
+   "quelle": "gym"
   }
  ]
 }

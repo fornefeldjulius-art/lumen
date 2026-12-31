@@ -4,39 +4,15 @@
  "long": "Zentrale Prüfungen 10 · Mittlerer Schulabschluss",
  "region": "Nordrhein-Westfalen",
  "suggest": {
+  "lands": [
+   "Nordrhein-Westfalen"
+  ],
   "examTypes": [
    "ZP10"
   ],
   "grades": [
    9,
    10
-  ]
- },
- "termine": {
-  "jahr": 2027,
-  "land": "Nordrhein-Westfalen",
-  "klasse": 10,
-  "uhr": "9:00",
-  "quelle": "Schulministerium NRW, „Zentrale Prüfungen 10 – Termine 2027“ (standardsicherung.schulministerium.nrw.de), geprüft am 22.12.2026",
-  "liste": [
-   {
-    "fach": "de",
-    "name": "ZP10 Deutsch",
-    "datum": "2027-05-11",
-    "nach": "2027-05-25"
-   },
-   {
-    "fach": "en",
-    "name": "ZP10 Englisch",
-    "datum": "2027-05-13",
-    "nach": "2027-06-01"
-   },
-   {
-    "fach": "ma",
-    "name": "ZP10 Mathe",
-    "datum": "2027-05-20",
-    "nach": "2027-06-03"
-   }
   ]
  },
  "sections": [
@@ -152,7 +128,6 @@
       {
        "themen": [
         "de-lesen",
-        "md-lesen-sachtext",
         "md-lesen-literatur",
         "md-diagramme"
        ],
@@ -196,18 +171,18 @@
      "aufgaben": [
       {
        "themen": [
-        "msa-kopfrechnen",
+        "ma-kopf",
         "msa-brueche",
-        "msa-prozent",
-        "msa-terme",
-        "msa-potenzen",
+        "ma-prozent",
+        "ma-terme",
+        "ma-potenzen",
         "msa-gleichungen",
-        "msa-flaechen",
+        "ma-flaechen",
         "msa-koerper",
-        "msa-pythagoras",
-        "msa-linear",
-        "msa-wahrscheinlichkeit",
-        "msa-statistik"
+        "ma-pythagoras",
+        "ma-linear",
+        "ma-wahrsch",
+        "ma-statistik"
        ],
        "hilfe": "ohne",
        "aufgaben": 16
@@ -244,8 +219,7 @@
      "aufgaben": [
       {
        "themen": [
-        "en-hoeren",
-        "me-listening"
+        "en-hoeren"
        ],
        "bloecke": 2,
        "max": 6
@@ -261,8 +235,7 @@
      "aufgaben": [
       {
        "themen": [
-        "en-lesen",
-        "me-reading"
+        "en-lesen"
        ],
        "bloecke": 1,
        "max": 8

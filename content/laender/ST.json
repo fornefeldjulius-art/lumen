@@ -1,24 +1,675 @@
 {
  "land": "ST",
  "name": "Sachsen-Anhalt",
+ "quellen": {
+  "termine": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Terminplan Abschlussprüfung Sekundarstufe I 2026/2027",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Terminplan%20f%C3%BCr%20die%20Abschlusspr%C3%BCfung%20in%20der%20Sekundarstufe%20I%20im%20Schuljahr%202026-2027.pdf?collection=document",
+   "stand": "10.03.2026",
+   "geprueft": "2026-12-30"
+  },
+  "termine-q": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Terminplan besondere Leistungsfeststellung 2026/2027",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Terminplan%20f%C3%BCr%20die%20besondere%20Leistungsfeststellung%20im%20Schuljahr%202026-2027.pdf?collection=document",
+   "stand": "10.03.2026",
+   "geprueft": "2026-12-30"
+  },
+  "termine-abi": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Terminplan Abiturprüfung 2026/2027",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Terminplan_zur_Vorbereitung_und_Durchf%C3%BChrung__der_Abiturpr%C3%BCfung_f%C3%BCr_das_Schuljahr_2026_2027.pdf?collection=document",
+   "stand": "02.03.2026",
+   "geprueft": "2026-12-30"
+  },
+  "erl": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Runderlass Prüfungen in der Sekundarstufe I, Nr. 4.4",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Abschluesse_Sekundarstufe_I.pdf?collection=document",
+   "stand": "Fassung vom 06.11.2013",
+   "geprueft": "2026-12-30"
+  },
+  "erl-q": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Runderlass besondere Leistungsfeststellung, Nr. 4.4",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Besondere_Leistungsfeststellung_qualifiziertet_Hauptschulabschluss.pdf?collection=document",
+   "stand": "Fassung vom 23.04.2014",
+   "geprueft": "2026-12-30"
+  },
+  "erl-abi": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Runderlass Durchführung der Abiturprüfung, Nr. 7.3",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Abiturpr%C3%BCfung.pdf?collection=document",
+   "stand": "Fassung vom 28.04.2025",
+   "geprueft": "2026-12-30"
+  },
+  "vo": {
+   "titel": "Verordnung über die Abschlüsse in der Sekundarstufe I Sachsen-Anhalt, §§ 3 bis 19",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Verordnung_%C3%BCber_die_Abschl%C3%BCsse_in_der_Sekundarstufe_I.pdf?collection=document",
+   "stand": "Fassung vom 31.07.2024",
+   "geprueft": "2026-12-30"
+  },
+  "gemvo": {
+   "titel": "Gemeinschaftsschulverordnung Sachsen-Anhalt, § 7",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Gemeinschaftsschulverordnung.pdf?collection=document",
+   "stand": "Fassung vom 08.11.2022",
+   "geprueft": "2026-12-30"
+  },
+  "osvo": {
+   "titel": "Oberstufenverordnung Sachsen-Anhalt, § 20",
+   "url": "https://mb.sachsen-anhalt.de/api/media/Oberstufenverordnung.pdf?collection=document",
+   "stand": "Fassung vom 12.07.2023",
+   "geprueft": "2026-12-30"
+  },
+  "de": {
+   "titel": "Landesinstitut Sachsen-Anhalt (LISA), Hinweise zur Abschlussprüfung Deutsch 2026/27",
+   "url": "https://www.bildung-lsa.de/files/a7eb33e6928fda540accbe1a160afca2/Hinweise_MSA_Deutsch_2026_27_V_.pdf",
+   "stand": "01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "en": {
+   "titel": "Landesinstitut Sachsen-Anhalt (LISA), Hinweise zur Abschlussprüfung Englisch 2026/27",
+   "url": "https://www.bildung-lsa.de/files/88f13cd991348e881da87d44e73cac00/Hinweise_zur_Gestaltung_der_Abschlusspr_fung_2026_07_31.pdf",
+   "stand": "31.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma": {
+   "titel": "Landesinstitut Sachsen-Anhalt (LISA), Schriftliche Abschlussprüfung Realschulabschluss Mathematik",
+   "url": "https://www.bildung-lsa.de/files/67ad43a8a52b86f165b000935203f2ac/RSA_Information_Fachseiten.pdf",
+   "stand": "Datei vom 20.07.2023",
+   "geprueft": "2026-12-30"
+  },
+  "q-de": {
+   "titel": "Landesinstitut Sachsen-Anhalt (LISA), Besondere Leistungsfeststellung Deutsch",
+   "url": "https://www.bildung-lsa.de/files/14f55482b897df7146907fe0bbd5e0f2/blF_InformationFachseiten_Deutsch.pdf",
+   "stand": "Datei vom 27.02.2024",
+   "geprueft": "2026-12-30"
+  },
+  "q-ma": {
+   "titel": "Landesinstitut Sachsen-Anhalt (LISA), Besondere Leistungsfeststellung Mathematik",
+   "url": "https://www.bildung-lsa.de/files/ccf651ee9994342c5e1b5a98ef4759f6/blF_Information_Fachseiten.pdf",
+   "stand": "Datei vom 20.07.2023",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ma": {
+   "titel": "Fachlehrplan Sekundarschule Sachsen-Anhalt, Mathematik",
+   "url": "https://www.bildung-lsa.de/files/164f3f97e3adf65ff6f44685dd9e1ced/lp_sks_mathe_01_08_2019.pdf",
+   "stand": "01.08.2019",
+   "geprueft": "2026-12-30"
+  },
+  "lp-en": {
+   "titel": "Fachlehrplan Sekundarschule Sachsen-Anhalt, Englisch",
+   "url": "https://www.bildung-lsa.de/files/164f3f97e3adf65ff6f44685dd9e1ced/lp_sks_engl_01_08_2019.pdf",
+   "stand": "01.08.2019",
+   "geprueft": "2026-12-30"
+  },
+  "a-de": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Hinweise zu den schriftlichen Abiturprüfungen 2027, Deutsch",
+   "url": "https://www.bildung-lsa.de/files/1ef27029266fa93b77028e1566dbbe5b/SL_Brief_Gym_26_27_03082026mA_Deutsch.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-de28": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Ausblick auf die Abiturprüfungen 2028, Deutsch",
+   "url": "https://www.bildung-lsa.de/files/1ef27029266fa93b77028e1566dbbe5b/SL_Brief_Gym_26_27_03082026mA_Ausbl_Dtsch.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-en": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Hinweise zu den schriftlichen Abiturprüfungen 2027, Englisch",
+   "url": "https://www.bildung-lsa.de/files/57bba93cc3cba4a96335491c413cfdd9/SL_Brief_Gym_26_27_03082026mA_Spr.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-ma": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Hinweise zu den schriftlichen Abiturprüfungen 2027, Mathematik",
+   "url": "https://www.bildung-lsa.de/files/b39811575564779248a65a8a66b62ade/SL_Brief_Gym_26_27_03082026mA_Mathematik.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-bio": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Hinweise zu den schriftlichen Abiturprüfungen 2027, Biologie",
+   "url": "https://www.bildung-lsa.de/files/d2ca526babf064fa6eaffd4b34719925/SL_Brief_Gym_26_27_03082026mA_Biol.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-ch": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Hinweise zu den schriftlichen Abiturprüfungen 2027, Chemie",
+   "url": "https://www.bildung-lsa.de/files/bfd9f9c09db20413bd30bd7556dff199/SL_Brief_Gym_26_27_03082026mA_Chem.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-ph": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Hinweise zu den schriftlichen Abiturprüfungen 2027, Physik",
+   "url": "https://www.bildung-lsa.de/files/382b8a6a5562c037f81b64c1b9b0fdfa/SL_Brief_Gym_26_27_03082026mA_Phy.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "a-28": {
+   "titel": "Bildungsministerium Sachsen-Anhalt, Ausblick auf die Abiturprüfungen 2028, Mathematik, Naturwissenschaften und Fremdsprachen",
+   "url": "https://www.bildung-lsa.de/files/d2ca526babf064fa6eaffd4b34719925/SL_Brief_Gym_26_27_03082026mA_Ausbl.pdf",
+   "stand": "03.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "lp-abi": {
+   "titel": "Fachlehrplan Gymnasium Sachsen-Anhalt, Mathematik",
+   "url": "https://www.bildung-lsa.de/files/b45de329c361a40a2f0a7211902d5815/FLP_Mathe_Gym_010822_swd.pdf",
+   "stand": "01.08.2022",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Realschulabschluss",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "st-qhs",
+   "name": "Qualifizierter Hauptschulabschluss",
+   "lang": "Qualifizierter Hauptschulabschluss nach Klasse 9",
+   "amtlich": "Besondere Leistungsfeststellung zum Erwerb des qualifizierten Hauptschulabschlusses",
+   "kurz": "Leistungsfeststellung",
+   "bis": "zur besonderen Leistungsfeststellung",
+   "abschluss": "ESA",
+   "quelle": ["vo", "gemvo", "termine-q"],
+   "hinweis": "Sie ist freiwillig und für alle, die im Unterricht zum Hauptschulabschluss sind. An der Integrierten Gesamtschule geht sie nur, wenn du nicht in Klasse 10 versetzt wirst. Deine Eltern stellen den Antrag, 2027 bis zum 12. April. Dazu kommt eine mündliche Prüfung in einem Fach deiner Wahl. Den einfachen Hauptschulabschluss gibt es ohne Prüfung, dafür zählen deine Noten. Wer fehlt, holt die Prüfung an der Schule nach.",
+   "fuer": [{ "schulen": ["Sekundarschule", "Gemeinschaftsschule", "Gesamtschule", "Sonstige"], "klassen": [9] }],
+   "jahre": {
+    "2027": {
+     "uhr": "8:00",
+     "quelle": ["termine-q", "erl-q"],
+     "termine": [{ "fach": "de", "datum": "2027-05-12" }, { "fach": "ma", "datum": "2027-05-14" }],
+     "dazu": [{ "name": "Mündliche Prüfung", "von": "2027-05-24", "bis": "2027-07-09" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "q-de",
+     "gesamt": 170,
+     "teile": [
+      {
+       "name": "Teil A: Textverständnis und Sprache",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["sachtext", "literatur", "rechtschreibung", "grammatik"]
+      },
+      { "name": "Teil B: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"] }
+     ],
+     "hinweis": "Grundlage ist ein literarischer Text oder ein Sachtext. In Teil B wählst du eine von zwei Schreibaufgaben. Von den 170 Minuten sind 20 zum Einlesen da. Wie viel Zeit du danach für jeden Teil nimmst, ist nicht vorgegeben."
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "q-ma",
+     "teile": [
+      { "name": "Pflichtteil 1", "min": 15, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Pflichtteil 2 und Wahlpflichtteil",
+       "min": 85,
+       "hilfen": "wissenschaftlicher Taschenrechner, Tafelwerk, das deine Schule zugelassen hat, Zeichengeräte, Rechtschreibwörterbuch",
+       "art": ["mit"]
+      }
+     ],
+     "hinweis": "Im Wahlpflichtteil bearbeitest du eine von zwei Aufgaben. Pflichtteil 1 gibst du nach 15 Minuten ab. Danach hast du 10 Minuten zum Einlesen und 75 Minuten zum Arbeiten. Beim Einlesen darfst du schon anfangen."
+    }
+   },
+   "stoff": {
+    "ma": {
+     "dazu": ["msa-lgs", "+lgs", "+zweigeraden", "ma-exponentiell"],
+     "ohne": ["+expofunktion", "+aehnlichkeit", "+median", "+modalwert"],
+     "quelle": "lp-ma"
+    },
+    "de": { "quelle": "q-de" }
+   }
   },
   {
-   "id": "abitur",
+   "id": "st-rsa",
+   "name": "Realschulabschluss",
+   "lang": "Realschulabschluss nach Klasse 10",
+   "amtlich": "Abschlussprüfung zum Erwerb des Mittleren Schulabschlusses (Realschulabschluss)",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Realschulabschluss",
+   "abschluss": "MSA",
+   "quelle": ["vo", "gemvo"],
+   "hinweis": "Dazu kommen zwei mündliche Prüfungen: eine in Astronomie, Biologie, Chemie, Geographie oder Physik und eine in einem anderen Fach außer Sport. Einen landesweiten Nachtermin gibt es nur in Englisch. Deutsch und Mathe holst du an deiner Schule nach. Im Gymnasialzweig gibt es die Prüfung nicht, dort zählt die Versetzung in Klasse 11.",
+   "fuer": [{ "schulen": ["Sekundarschule", "Gemeinschaftsschule", "Gesamtschule", "Sonstige"], "klassen": [10], "ueblich": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": "8:00",
+     "quelle": ["termine", "erl"],
+     "termine": [
+      { "fach": "de", "datum": "2027-04-19" },
+      { "fach": "en", "datum": "2027-04-21", "nach": "2027-05-04" },
+      { "fach": "ma", "datum": "2027-04-23" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-06-07", "bis": "2027-07-09" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "de",
+     "gesamt": 240,
+     "teile": [
+      { "name": "Teil A: Textverständnis und Sprachuntersuchung", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "grammatik"] },
+      { "name": "Teil B: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"], "fehlt": "die gestaltende Schreibaufgabe" }
+     ],
+     "hinweis": "Du bekommst zwei Aufgabensätze und bearbeitest einen. Bei einem ist Teil A zu einem literarischen Text und Teil B zu einem Sachtext, beim anderen umgekehrt. Literarische Texte kommen 2027 aus Drama oder Lyrik. In Teil B wählst du eine von zwei Schreibaufgaben. Von den 240 Minuten sind 30 zum Einlesen da. Wie viel Zeit du danach für jeden Teil nimmst, ist nicht vorgegeben."
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "en",
+     "hinweis": "Teil A enthält 5 Minuten zum Einlesen und 2 Minuten zum Nachlesen. Teil B enthält 30 Minuten zum Einlesen, da darfst du schon anfangen. Beim Schreiben gibt es zwei Aufgaben. Bei der zweiten hast du die Wahl und schreibst mindestens 150 Wörter.",
+     "teile": [
+      { "name": "Teil A: Hören", "min": 30, "hilfen": "zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+      {
+       "name": "Teil B: Lesen, Sprache, Sprachmittlung und Schreiben",
+       "min": 150,
+       "hilfen": "zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+       "art": ["lesen", "grammatik", "wortschatz", "sprachmittlung", "schreiben"]
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "ma",
+     "teile": [
+      { "name": "Pflichtteil 1", "min": 20, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+      {
+       "name": "Pflichtteil 2 und Wahlpflichtteil",
+       "min": 180,
+       "hilfen": "wissenschaftlicher Taschenrechner, Tafelwerk, das deine Schule zugelassen hat, Zeichengeräte, Kurvenschablonen, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "Sinussatz, Kosinussatz und Sinusfunktion"
+      }
+     ],
+     "hinweis": "Im Wahlpflichtteil bearbeitest du eine Aufgabe, die du dir aussuchst. Pflichtteil 1 gibst du nach 20 Minuten ab. Danach hast du 20 Minuten zum Einlesen und 160 Minuten zum Arbeiten. Beim Einlesen darfst du schon anfangen."
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+boxplot", "+modalwert"], "quelle": "lp-ma" },
+    "de": { "schreiben": ["stellungnahme", "informieren"], "quelle": "de" },
+    "en": { "ohne": ["+if3"], "quelle": "lp-en" }
+   }
+  },
+  {
+   "id": "st-abitur",
    "name": "Abitur",
+   "quelle": ["osvo", "termine-abi"],
+   "hinweis": "Du schreibst vier Prüfungen: das erste und zweite Fach auf erhöhtem, das dritte und vierte auf grundlegendem Niveau. Dazu kommt im fünften Fach eine mündliche Prüfung, 2027 ab dem 10. Mai.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gemeinschaftsschule", "Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "jahre": {
+    "2027": {
+     "uhr": "8:00",
+     "quelle": ["termine-abi", "erl-abi"],
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-06-01" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-06-02" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-06-03" },
+      { "fach": "gesch", "datum": "2027-04-23", "nach": "2027-05-25" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-26" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-06-04" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-de", "a-de28"],
+     "hinweis": "Du bekommst vier Themen und bearbeitest eins: einen Sachtext analysieren, einen Text mit Material schreiben, einen Erzähltext interpretieren oder zwei Gedichte vergleichen. Die Zeit zum Auswählen ist dabei. Das Schreiben mit Material ist 2027 informierend, 2028 argumentierend. Themenfelder: „Literatur um 1800“, dazu 2027 „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“ und 2028 „Sprache und Kommunikation in analogen und digitalen Medien“. Pflichtlektüren nennt das Land nicht.",
+     "niveaus": {
+      "eA": { "gesamt": 315, "teile": [{ "name": "Eins von vier Themen", "min": 315, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }] },
+      "gA": { "gesamt": 255, "teile": [{ "name": "Eins von vier Themen", "min": 255, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }] }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-en", "a-28"],
+     "hinweis": "Zuerst kommt das Hörverstehen. Danach bekommst du die beiden anderen Teile zusammen. Beim Schreiben wählst du eins von zwei Themen. Themenfelder 2027 und 2028: „The individual and society“, „The USA“, „The UK“ und „Science and technology“.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        {
+         "name": "Schreiben mit Leseverstehen",
+         "min": 225,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        {
+         "name": "Schreiben mit Leseverstehen",
+         "min": 195,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-ma", "a-28"],
+     "hinweis": "Prüfungsteil 1: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem Niveau drei Pflichtaufgaben und zwei zur Wahl. Prüfungsteil 2: Aufgaben aus Analysis, Analytischer Geometrie und Stochastik, ohne Wahl. Wann du Teil 1 abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Prüfungsteil 1", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Prüfungsteil 2",
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Kurvenschablonen, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Prüfungsteil 1", "max": 100, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Prüfungsteil 2",
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Kurvenschablonen, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-bio", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier hat ein Experiment. Damit kann die Prüfung bis zu 60 Minuten länger dauern.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-ch", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier hat ein Experiment. Dafür gibt es 2027 keine Zusatzzeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-ph", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier hat ein Experiment. Dafür gibt es 2027 keine Zusatzzeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational", "st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "a-ma" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+geradeebene"],
+      "ohne": ["+abstandgerade"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "a-ma" }
+     },
+     "quelle": "lp-abi"
+    },
+    "ph": { "dazu": ["aphy-mechanik"], "quelle": "a-ph" }
+   }
+  },
+  {
+   "id": "st-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["osvo", "termine-abi"],
+   "hinweis": "Du schreibst vier Prüfungen: das erste und zweite Fach auf erhöhtem, das dritte und vierte auf grundlegendem Niveau. Dazu kommt im fünften Fach eine mündliche Prüfung, 2027 ab dem 10. Mai.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "jahre": {
+    "2027": {
+     "uhr": "8:00",
+     "quelle": ["termine-abi", "erl-abi"],
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-06-01" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-06-02" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-06-03" },
+      { "fach": "gesch", "datum": "2027-04-23", "nach": "2027-05-25" },
+      { "fach": "profil", "name": "Berufliches Fach", "datum": "2027-04-23" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-26" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-06-04" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-de", "a-de28"],
+     "hinweis": "Du bekommst vier Themen und bearbeitest eins: einen Sachtext analysieren, einen Text mit Material schreiben, einen Erzähltext interpretieren oder zwei Gedichte vergleichen. Die Zeit zum Auswählen ist dabei. Das Schreiben mit Material ist 2027 informierend, 2028 argumentierend. Themenfelder: „Literatur um 1800“, dazu 2027 „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“ und 2028 „Sprache und Kommunikation in analogen und digitalen Medien“. Pflichtlektüren nennt das Land nicht.",
+     "niveaus": {
+      "eA": { "gesamt": 315, "teile": [{ "name": "Eins von vier Themen", "min": 315, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }] },
+      "gA": { "gesamt": 255, "teile": [{ "name": "Eins von vier Themen", "min": 255, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }] }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-en", "a-28"],
+     "hinweis": "Zuerst kommt das Hörverstehen. Danach bekommst du die beiden anderen Teile zusammen. Beim Schreiben wählst du eins von zwei Themen. Themenfelder 2027 und 2028: „The individual and society“, „The USA“, „The UK“ und „Science and technology“.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        {
+         "name": "Schreiben mit Leseverstehen",
+         "min": 225,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["hoeren"] },
+        {
+         "name": "Schreiben mit Leseverstehen",
+         "min": 195,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch", "art": ["sprachmittlung"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-ma", "a-28"],
+     "hinweis": "Prüfungsteil 1: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem Niveau drei Pflichtaufgaben und zwei zur Wahl. Prüfungsteil 2: Aufgaben aus Analysis, Analytischer Geometrie und Stochastik, ohne Wahl. Wann du Teil 1 abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Prüfungsteil 1", "max": 110, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Prüfungsteil 2",
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Kurvenschablonen, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Prüfungsteil 1", "max": 100, "ohne": true, "hilfen": "nur Zeichengeräte und Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Prüfungsteil 2",
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Kurvenschablonen, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-bio", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier hat ein Experiment. Damit kann die Prüfung bis zu 60 Minuten länger dauern.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Eine Prüfung am Stück", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-ch", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier hat ein Experiment. Dafür gibt es 2027 keine Zusatzzeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["a-ph", "a-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier hat ein Experiment. Dafür gibt es 2027 keine Zusatzzeit.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 300,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine Prüfung am Stück",
+         "min": 255,
+         "hilfen": "Mathematisch-naturwissenschaftliche Formelsammlung, wissenschaftlicher Taschenrechner, Zeichengeräte, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational", "st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "a-ma" },
+     "gA": {
+      "dazu": ["ag-abstaende", "+geradeebene"],
+      "ohne": ["+abstandgerade"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "a-ma" }
+     },
+     "quelle": "lp-abi"
+    },
+    "ph": { "dazu": ["aphy-mechanik"], "quelle": "a-ph" }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium gibt es in Sachsen-Anhalt nach Klasse 9 und 10 keine zentrale Prüfung. Mit der Versetzung in Klasse 11 hast du einen Abschluss, der so viel zählt wie der erweiterte Realschulabschluss.",
+   "quelle": "vo"
   }
  ]
 }

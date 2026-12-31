@@ -1,4 +1,6 @@
 // Lesetexte mit Zeilennummern und Hörtexte über die Sprachausgabe des Browsers (Web Speech API).
+import { store } from './store.js';
+import { eigenePruefungen } from './schule.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
 // Text als Karte mit Zeilennummern (alle 5 Zeilen), auf- und zuklappbar.
@@ -84,7 +86,9 @@ export function audioCard(audio) {
   const row = h('div', 'row');
   const play = h('button', 'btn primary', 'Anhören');
   // Hinweis zur Prüfung nur, wenn er für den Hörtext belegt ist (ZP10-Hörtexte haben kein eigenes Feld, Paket-Hörtexte schon)
-  const info = h('span', 'muted small', audio.hint !== undefined ? audio.hint : (audio.fromPack ? 'Du kannst den Text beliebig oft abspielen.' : 'In der Prüfung hörst du jeden Text zweimal.'));
+  // und in der eigenen Prüfung jeder Text zweimal läuft (Feld „zweimal“ in der Länderdatei)
+  const p = store.state.profile, zweimal = eigenePruefungen(p).some(e => e.klasse === p.grade && (e.x.faecher.en || {}).zweimal);
+  const info = h('span', 'muted small', audio.hint !== undefined ? audio.hint : (audio.fromPack || !zweimal ? 'Du kannst den Text beliebig oft abspielen.' : 'In der Prüfung hörst du jeden Text zweimal.'));
   row.append(play, info);
   card.append(row);
   let plays = 0, stop = null;

@@ -35,19 +35,30 @@ nicht in der App auf dem Home-Bildschirm.
 
 ## Lernpakete und Länder-Profile (Lernstoff-Plan)
 
-Neuer Lernstoff kommt als Paket nach `content/packs/` (Format in `content/FORMAT.md`), Prüfungsregeln pro Bundesland
-stehen in `content/laender/`. Prüfen mit `node scripts/check-content.js`. Pakete erscheinen automatisch als Punkte auf
+Neuer Lernstoff kommt als Paket nach `content/packs/` (Format in `content/FORMAT.md`).
+Prüfen mit `node scripts/check-content.js`. Pakete erscheinen automatisch als Punkte auf
 der Karte im Bereich ihres Fachs. Selbsttest aller Paketaufgaben: `tools/selftest.html` (mit `?paket=…` für ein
 einzelnes Testpaket). Pakete erzeugen: `python tools/pack_abi_ma_analysis.py`, `pack_abi_de_literatur.py`, `pack_abi_en_skills.py`, `pack_gs_mathe.py`, `pack_studium_brueckenkurs.py`, `pack_studium_statistik.py`, `pack_studium_bwl.py`, `pack_studium_vwl.py`, `pack_studium_programmieren.py` usw. (Baukasten `tools/packkit.py`),
 Zahlen gegenrechnen: `python tools/verify_math.py`.
 
+## Prüfungen je Bundesland
+
+Welche zentrale Prüfung man mit welchem Bundesland, welcher Schulform und welcher Klasse schreibt, steht in
+`content/laender/<Land>.json`: Termine, Beginn, Prüfungsteile, Minuten, Hilfsmittel und Stoff, jede Angabe mit Quelle. Daraus baut
+Lumen Prüfungstrainer, Termine, Fahrplan, Spickzettel und Übungsprobe. Der Aufbau steht in `content/FORMAT.md` unter „Bundesland“,
+was je Land drin ist und was fehlt, in `LAENDER-STAND.md`. Neue Termine brauchen keinen neuen Code.
+
+- **Nur amtliche Quellen.** Eine Zahl kommt erst hinein, wenn sie im Dokument selbst gelesen wurde. Was nicht veröffentlicht ist, bleibt leer.
+- **Danach prüfen:** `node scripts/check-content.js`, `node tools/schule.test.mjs` und `node tools/ui-laender.mjs`.
+
 ## Prüfungstrainer-Module
 
-Jedes Modul ist eine JSON-Datei in `data/modules/` und steht in `data/modules/index.json`. Ein neues Modul braucht
-keinen neuen Code: Datei anlegen (Vorlage `zp10-nrw.json`), in `index.json` eintragen, hochladen. Aufbau:
-`id`, `name`, `long`, `region`, `suggest` (`examTypes`, `grades`, optional `lands` für den Vorschlag in der Einrichtung)
-und `sections` mit `title`, `note`, `topics` (IDs aus `data/topics.json`), optional `writing` (IDs aus `data/writing.json`)
-und `special` (z. B. Kopfrechen-Modus).
+Die Module zu den Prüfungen der Bundesländer entstehen von selbst. Alle übrigen sind JSON-Dateien in `data/modules/` und stehen in
+`data/modules/index.json`. Ein neues Modul braucht keinen neuen Code: Datei anlegen (Vorlage `studium-grundlagen.json`), in
+`index.json` eintragen, hochladen. Aufbau: `id`, `name`, `long`, `region`, `suggest` (`examTypes`, `stages`, `grades`, `lands`: für wen
+es das Modul gibt) und `sections` mit `title`, `note`, `topics` (IDs aus `data/topics.json`), optional `writing` (IDs aus
+`data/writing.json`) und `special` (z. B. Kopfrechen-Modus).
+Module mit `baukasten` liefern die Abschnitte für die Prüfungen der Länder.
 
 ## Bereiche der Karte erweitern
 
@@ -99,20 +110,25 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 
 ## Für Entwicklung
 
-- Neue Fassung online stellen (Git Bash, im Projektordner): `cp -r index.html manifest.webmanifest sw.js README.md css js data content icons vendor upload/`,
-  dann `cd upload && git add -A && git commit -m "Update" && git push`. Bei geänderten JS/CSS-Dateien in `sw.js` die
-  Cache-Version hochzählen (`lumen-v4` …), damit alle Geräte sicher die neue Fassung bekommen.
+- Neue Fassung online stellen (Git Bash, im Projektordner): `node werkstatt/paket.mjs echt upload`, dann
+  `cd upload && git add -A && git commit -m "Update" && git push`. `content` nie von Hand kopieren: Nur das Skript lässt interne
+  Unterlagen und Prüfmappen weg. Bei jeder Änderung oben in `sw.js` die Cache-Version hochzählen (`-v32` → `-v33`), damit alle
+  Geräte sicher die neue Fassung bekommen.
 
 - Starten: `python -m http.server 8780` im Ordner, dann http://localhost:8780 (auf localhost ist der
   Service Worker aus, außer mit `?sw`).
 - `python tools/gen_content.py` (Teil 1) und `python tools/gen_math2.py` (Teil 2) erzeugen die Mathe-, Zahlenreihen- und Gedächtnis-Aufgaben (Lösungen werden gerechnet).
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
-  Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` zum Freischalten).
+  Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` testet zusätzlich die Eingabe des Codes und ist freiwillig).
   `shots.mjs` startet einen eigenen Webserver. Mit `LUMEN_PORT=93xx` laufen mehrere Tests gleichzeitig.
 - Klick-Tests ohne Code, mit eigenem Server und Browser (`tools/ui.mjs`): `node tools/ui-teil1.mjs leer|voll|auf|dunkel|gross|kind|ablauf|sonntag`,
   `node tools/ui-teil2.mjs` (Karte), `node tools/ui-teil3.mjs` (Flamme), `node tools/ui-fixes.mjs <Teil>` (behobene Fehler).
   Weitere Testseiten: `tools/maptest.html`, `tools/flametest.html`.
+- **Schulform, Klasse, Bundesland, Prüfungen:** Alle Regeln stehen in `js/schule.js`, die Angaben der Länder in `content/laender/`. Nach jeder
+  Änderung daran `node tools/schule.test.mjs` starten (alle Kombinationen, etwa 5 Sekunden, ohne Browser). Danach
+  `node tools/ui-laender.mjs <Bilder-Ordner> [seiten|profile|tage|wechsel|proben]`: vergleicht die fertige Seite „Prüfungen“ für alle Länder und
+  Schulformen und spielt Profile ab der Einrichtung durch. „Heute“ ist dort immer der 6. Januar 2027.
 - Meilensteine der Flamme ändern: Konstante `MEILENSTEINE` oben in `js/flame.js`.
 - Die Designs (Leo Pink, Pink, Leo, Blau) stehen in `css/design.css`. Die Farben der Karte stehen in `js/farben.js`, für die drei neuen Designs
   als `--k-…`-Werte in `css/design.css`.

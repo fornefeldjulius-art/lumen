@@ -1,38 +1,739 @@
 {
  "land": "BY",
  "name": "Bayern",
+ "quellen": {
+  "quali": {
+   "titel": "Kultusministerium Bayern, Besondere Leistungsfeststellung zum qualifizierenden Abschluss 2027 (BayMBl. 2026 Nr. 245)",
+   "url": "https://www.verkuendung-bayern.de/baymbl/2026-245/",
+   "stand": "24.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "msa": {
+   "titel": "Kultusministerium Bayern, Abschlussprüfungen zum mittleren Schulabschluss an der Mittelschule 2027 (BayMBl. 2026 Nr. 244)",
+   "url": "https://www.verkuendung-bayern.de/baymbl/2026-244/",
+   "stand": "24.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "rs": {
+   "titel": "Kultusministerium Bayern, Abschlussprüfung an den bayerischen Realschulen 2027 (BayMBl. 2026 Nr. 6)",
+   "url": "https://www.verkuendung-bayern.de/baymbl/2026-6/",
+   "stand": "14.01.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ws": {
+   "titel": "Kultusministerium Bayern, Abschlussprüfung 2027 an Wirtschaftsschulen (BayMBl. 2026 Nr. 190)",
+   "url": "https://www.verkuendung-bayern.de/baymbl/2026-190/",
+   "stand": "13.05.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abi": {
+   "titel": "Kultusministerium Bayern, Abiturprüfung 2027 (BayMBl. 2025 Nr. 354)",
+   "url": "https://www.verkuendung-bayern.de/baymbl/2025-354/",
+   "stand": "03.09.2025",
+   "geprueft": "2026-12-30"
+  },
+  "km-termine": {
+   "titel": "Kultusministerium Bayern, Prüfungen und Zeugnisse",
+   "url": "https://www.km.bayern.de/termine/pruefungen-und-zeugnisse",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "mso": {
+   "titel": "Schulordnung für die Mittelschulen in Bayern, §§ 23 und 29",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayMSO/true",
+   "stand": "Fassung vom 15.12.2026",
+   "geprueft": "2026-12-30"
+  },
+  "rso": {
+   "titel": "Schulordnung für die Realschulen in Bayern, §§ 35 und 37",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayRSO/true",
+   "stand": "Fassung vom 15.12.2026",
+   "geprueft": "2026-12-30"
+  },
+  "wso": {
+   "titel": "Schulordnung für die Wirtschaftsschulen in Bayern, §§ 29 und 30",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayWSO/true",
+   "stand": "Fassung vom 01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "gso": {
+   "titel": "Schulordnung für die Gymnasien in Bayern, §§ 39, 48 und 50",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayGSO/true",
+   "stand": "Fassung vom 01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "gso8": {
+   "titel": "Schulordnung für die Gymnasien in Bayern, Anlage 8",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_13",
+   "stand": "Fassung vom 01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "hilfen-ms": {
+   "titel": "Kultusministerium Bayern, Hilfsmittel an der Mittelschule (BayMBl. 2023 Nr. 83)",
+   "url": "https://www.verkuendung-bayern.de/files/baymbl/2023/83/baymbl-2023-83.pdf",
+   "stand": "15.02.2023",
+   "geprueft": "2026-12-30"
+  },
+  "hilfen-rs": {
+   "titel": "Kultusministerium Bayern, Hilfsmittel an der Realschule",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2234_1_K_13989/true",
+   "stand": "Fassung vom 01.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "hilfen-gy": {
+   "titel": "Kultusministerium Bayern, Hilfsmittel am Gymnasium",
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2235_1_1_1_K_13677/true",
+   "stand": "Fassung vom 01.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "isb-qa-de": {
+   "titel": "ISB Bayern, Qualifizierender Abschluss Deutsch",
+   "url": "https://www.isb.bayern.de/schularten/mittelschule/qualifizierender-abschluss/deutsch/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-qa-en": {
+   "titel": "ISB Bayern, Qualifizierender Abschluss Englisch",
+   "url": "https://www.isb.bayern.de/schularten/mittelschule/qualifizierender-abschluss/englisch/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-msa-de": {
+   "titel": "ISB Bayern, Mittlerer Schulabschluss Deutsch",
+   "url": "https://www.isb.bayern.de/schularten/mittelschule/mittlerer-schulabschluss/deutsch/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-msa-en": {
+   "titel": "ISB Bayern, Mittlerer Schulabschluss Englisch",
+   "url": "https://www.isb.bayern.de/schularten/mittelschule/mittlerer-schulabschluss/englisch/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-rs-de": {
+   "titel": "ISB Bayern, Leistungserhebungen im Fach Deutsch an der Realschule",
+   "url": "https://www.isb.bayern.de/fileadmin/user_upload/Realschule/Deutsch/Handreichung_Leistungserhebung/ISB_Leistungserhebungen_im_Fach_Deutsch.pdf",
+   "stand": "Januar 2024",
+   "geprueft": "2026-12-30"
+  },
+  "isb-rs-en": {
+   "titel": "ISB Bayern, Abschlussprüfung Englisch, Guided Writing",
+   "url": "https://www.isb.bayern.de/schularten/realschule/leistungserhebungen/abschlusspruefungen/englisch/guided-writing-aufgaben/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-rs-ma": {
+   "titel": "ISB Bayern, Abschlussprüfung Mathematik",
+   "url": "https://www.isb.bayern.de/schularten/realschule/leistungserhebungen/abschlusspruefungen/mathematik/informationen/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-abi-de": {
+   "titel": "ISB Bayern, Abiturprüfung Deutsch",
+   "url": "https://www.isb.bayern.de/schularten/gymnasium/leistungserhebungen/abiturpruefung/deutsch/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "isb-abi-ma": {
+   "titel": "Kultusministerium Bayern, Abiturprüfung Mathematik ab 2026",
+   "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/Faecher/Mathematik/KMBek_und_KMS/Pruefungen/mathematik_abitur_ab_2026.pdf",
+   "stand": "23.07.2024",
+   "geprueft": "2026-12-30"
+  },
+  "isb-abi-en": {
+   "titel": "ISB Bayern, Abiturprüfung Englisch, Übersichtsblatt",
+   "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/IlluPA/E/IlluPA_Englisch_Uebersichtsblatt_06_25.pdf",
+   "stand": "Juni 2025",
+   "geprueft": "2026-12-30"
+  },
+  "isb-abi-bio": {
+   "titel": "ISB Bayern, Abiturprüfung Biologie, Übersichtsblatt",
+   "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/Faecher/Biologie/IlluPrA_Biologie_UEbersichtsblatt_2506.pdf",
+   "stand": "Juni 2025",
+   "geprueft": "2026-12-30"
+  },
+  "isb-abi-ch": {
+   "titel": "ISB Bayern, Abiturprüfung Chemie, Übersichtsblatt",
+   "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/Faecher/Chemie/IlluPruefA_Chemie_Uebersichtsblatt_2506.pdf",
+   "stand": "Juni 2025",
+   "geprueft": "2026-12-30"
+  },
+  "isb-abi-ph": {
+   "titel": "ISB Bayern, Abiturprüfung Physik, Übersichtsblatt",
+   "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/IlluPA/Ph/IlluPA_Physik_Uebersichtsblatt.pdf",
+   "stand": "September 2023",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ms-ma9": {
+   "titel": "LehrplanPLUS Bayern, Mathematik, Mittelschule 9",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/mathematik/regelklasse",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ms-en9": {
+   "titel": "LehrplanPLUS Bayern, Englisch, Mittelschule 9",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/regelklasse",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ms-ma10": {
+   "titel": "LehrplanPLUS Bayern, Mathematik, Mittelschule 10",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/mathematik",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-rs-ma1": {
+   "titel": "LehrplanPLUS Bayern, Mathematik I, Realschule 10",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/mathematik/wpfg1",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-rs-ma2": {
+   "titel": "LehrplanPLUS Bayern, Mathematik II, Realschule 10",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/10/mathematik/wpfg2-3",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ws-ma10": {
+   "titel": "LehrplanPLUS Bayern, Mathematik, zweistufige Wirtschaftsschule 10",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/wirtschaftsschule/10/mathematik/zweistufig",
+   "stand": "gültig ab 2025/26",
+   "geprueft": "2026-12-30"
+  },
+  "lp-ws-ma11": {
+   "titel": "LehrplanPLUS Bayern, Mathematik, Wirtschaftsschule 11",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/wirtschaftsschule/11/mathematik",
+   "stand": "gültig ab 2026/27",
+   "geprueft": "2026-12-30"
+  },
+  "lp-gy-ma13": {
+   "titel": "LehrplanPLUS Bayern, Mathematik, Gymnasium 13",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/mathematik",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-gy-ph13": {
+   "titel": "LehrplanPLUS Bayern, Physik, Gymnasium 13",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/physik/grundlegend",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "lp-gy-ch13": {
+   "titel": "LehrplanPLUS Bayern, Chemie, Gymnasium 13",
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/grundlegend",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Realschulabschluss (zentrale Prüfung in Deutsch, Englisch, Mathe und Profilfach)",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "by-qa",
+   "name": "Qualifizierender Abschluss der Mittelschule",
+   "lang": "Quali nach Klasse 9",
+   "amtlich": "Besondere Leistungsfeststellung zum Erwerb des qualifizierenden Abschlusses der Mittelschule",
+   "kurz": "Quali",
+   "bis": "zum Quali",
+   "abschluss": "ESA",
+   "quelle": ["mso", "quali"],
+   "hinweis": "Der Quali ist freiwillig. Deutsch und Mathe schreiben alle. Dazu wählst du Englisch, Natur und Technik oder Geschichte/Politik/Geographie und noch ein Fach wie Sport, Kunst, Religion oder Informatik. Nur Deutsch, Mathe und Englisch kommen vom Land. Die Termine der anderen Fächer legt deine Schule fest, 2027 frühestens ab dem 10. Mai.",
+   "fuer": [{ "schulen": ["Mittelschule", "Sonstige"], "klassen": [9] }],
+   "jahre": {
+    "2027": {
+     "uhr": { "ma": "8:30" },
+     "quelle": "quali",
+     "termine": [
+      { "fach": "en", "einzeln": true, "datum": "2027-06-24", "nach": "2027-09-28" },
+      { "fach": "de", "datum": "2027-06-28", "nach": "2027-09-29" },
+      { "fach": "ma", "datum": "2027-06-30", "nach": "2027-09-30" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["quali", "hilfen-ms", "isb-qa-de"],
+     "gesamt": 195,
+     "hinweis": "Wie lange ein Teil dauert, hat das Land nicht veröffentlicht.",
+     "teile": [
+      { "name": "Teil A: Zuhören", "hilfen": "deutsches Wörterbuch, gedruckt", "fehlt": "das Zuhören" },
+      { "name": "Teil B: Sprachgebrauch", "hilfen": "deutsches Wörterbuch, gedruckt", "art": ["grammatik", "rechtschreibung"] },
+      { "name": "Teil C: Lesen", "hilfen": "deutsches Wörterbuch, gedruckt", "art": ["sachtext", "literatur"] },
+      {
+       "name": "Teil D: Schreiben",
+       "hilfen": "deutsches Wörterbuch, gedruckt",
+       "art": ["schreiben"],
+       "fehlt": "die erzählende und die appellierende Schreibaufgabe"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["quali", "hilfen-ms", "mso"],
+     "gesamt": 120,
+     "hinweis": "Wie lange ein Teil dauert, hat das Land nicht veröffentlicht. Dazu kommt eine mündliche Prüfung mit 15 Minuten. Den Termin legt deine Schule fest.",
+     "teile": [
+      { "name": "Teil A: Hör- und Hörsehverstehen", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["hoeren"] },
+      { "name": "Teil B: Sprachgebrauch", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["grammatik", "wortschatz"] },
+      { "name": "Teil C: Leseverstehen", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["lesen"] },
+      { "name": "Teil D: Sprachmittlung", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["sprachmittlung"] },
+      { "name": "Teil E: Text- und Medienkompetenzen", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["lesen"] },
+      { "name": "Teil F: Schreiben", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["schreiben"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["quali", "hilfen-ms"],
+     "hinweis": "Teil A geht von 8:30 bis 9:00 Uhr, Teil B von 9:10 bis 10:40 Uhr. In einzelnen Teilen können Taschenrechner und Formelsammlung verboten sein. Ob das für Teil A gilt, steht nicht in den amtlichen Dokumenten. Die Übungsprobe nimmt dort nur Aufgaben, die ohne Taschenrechner gehen.",
+     "teile": [
+      { "name": "Teil A", "min": 30, "hilfen": "nicht veröffentlicht", "pause": 10, "art": ["ohne"] },
+      { "name": "Teil B", "min": 90, "hilfen": "Taschenrechner, zugelassene Formelsammlung, gedrucktes Wörterbuch", "art": ["mit"] }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "dazu": ["+kegelkugel"], "ohne": ["+kugel", "+aehnlichkeit", "+geradengleichung", "+geradepunkte", "+modalwert"], "quelle": "lp-ms-ma9" },
+    "de": { "schreiben": ["stellungnahme", "informieren"], "quelle": "isb-qa-de" },
+    "en": {
+     "ohne": ["me-reported", "me-passive", "+if2", "+if3", "+whose", "+pastperfect"],
+     "schreiben": ["email", "letter"],
+     "quelle": ["lp-ms-en9", "isb-qa-en"]
+    }
+   }
   },
   {
-   "id": "abschluss10-2",
+   "id": "by-msa",
    "name": "Mittlerer Schulabschluss an der Mittelschule",
+   "amtlich": "Abschlussprüfung zum mittleren Schulabschluss an der Mittelschule",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum mittleren Schulabschluss",
    "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "quelle": ["mso", "msa"],
+   "hinweis": "Dazu kommen ein Referat in Deutsch, eine mündliche Prüfung in Englisch und eine Projektprüfung. Die Termine dafür legt deine Schule fest, los geht es ab Mai.",
+   "fuer": [{ "schulen": ["Mittelschule"], "klassen": [10], "ueblich": [10] }, { "schulen": ["Sonstige"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": { "ma": "8:30" },
+     "quelle": "msa",
+     "termine": [
+      { "fach": "de", "datum": "2027-06-17", "nach": "2027-09-21" },
+      { "fach": "en", "datum": "2027-06-21", "nach": "2027-09-22" },
+      { "fach": "ma", "datum": "2027-06-23", "nach": "2027-09-23" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["msa", "hilfen-ms", "isb-msa-de"],
+     "gesamt": 215,
+     "hinweis": "Fragen zum Text, zur Sprache und die Schreibaufgabe stehen zusammen in einem Teil. Grundlage ist ein literarischer Text oder ein Sachtext.",
+     "teile": [
+      {
+       "name": "Eine Prüfung am Stück",
+       "min": 215,
+       "hilfen": "deutsches Wörterbuch, gedruckt",
+       "art": ["sachtext", "literatur", "sprache", "schreiben"],
+       "fehlt": "die erzählende und die appellierende Schreibaufgabe"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["msa", "hilfen-ms", "mso"],
+     "gesamt": 135,
+     "hinweis": "Wie lange ein Teil dauert, hat das Land nicht veröffentlicht. Dazu kommt eine mündliche Prüfung mit 15 Minuten. Den Termin legt deine Schule fest.",
+     "teile": [
+      { "name": "Teil A: Hör- und Hörsehverstehen", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["hoeren"] },
+      { "name": "Teil B: Sprachgebrauch", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["grammatik", "wortschatz"] },
+      { "name": "Teil C: Leseverstehen", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["lesen"] },
+      { "name": "Teil D: Sprachmittlung", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["sprachmittlung"] },
+      { "name": "Teil E: Text- und Medienkompetenzen", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["lesen"] },
+      { "name": "Teil F: Schreiben", "hilfen": "zweisprachiges Wörterbuch, gedruckt", "art": ["schreiben"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["msa", "hilfen-ms"],
+     "hinweis": "Teil A geht von 8:30 bis 9:00 Uhr, Teil B von 9:10 bis 11:40 Uhr. In einzelnen Teilen können Taschenrechner und Formelsammlung verboten sein. Ob das für Teil A gilt, steht nicht in den amtlichen Dokumenten. Die Übungsprobe nimmt dort nur Aufgaben, die ohne Taschenrechner gehen.",
+     "teile": [
+      { "name": "Teil A", "min": 30, "hilfen": "nicht veröffentlicht", "pause": 10, "art": ["ohne"] },
+      { "name": "Teil B", "min": 150, "hilfen": "Taschenrechner, zugelassene Formelsammlung, gedrucktes Wörterbuch", "art": ["mit"] }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+boxplot", "+modalwert"], "quelle": "lp-ms-ma10" },
+    "de": { "schreiben": ["stellungnahme"], "quelle": "isb-msa-de" },
+    "en": { "schreiben": ["email", "letter", "story"], "quelle": "isb-msa-en" }
+   }
   },
   {
-   "id": "abitur",
+   "id": "by-rsa",
+   "name": "Realschulabschluss",
+   "lang": "Realschulabschluss nach Klasse 10",
+   "amtlich": "Abschlussprüfung an den bayerischen Realschulen",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Realschulabschluss",
+   "abschluss": "MSA",
+   "quelle": ["rso", "rs"],
+   "hinweis": "Du schreibst Deutsch, Englisch, Mathe und ein viertes Fach. Das hängt von deiner Wahlpflichtfächergruppe ab: Physik (Gruppe I), BwR (Gruppe II) oder dein Wahlpflichtfach (Gruppe III). In Kunst, Werken und Ernährung und Gesundheit gehört eine praktische Prüfung dazu. Einen Nachtermin nennt das Land noch nicht.",
+   "fuer": [{ "schulen": ["Realschule"], "klassen": [10], "ueblich": [10] }, { "schulen": ["Sonstige"], "klassen": [10] }],
+   "jahre": {
+    "2027": {
+     "uhr": { "de": "8:00", "*": "8:30" },
+     "quelle": ["rs", "km-termine"],
+     "termine": [
+      { "fach": "de", "datum": "2027-06-23" },
+      { "fach": "fs", "name": "Französisch", "einzeln": true, "datum": "2027-06-24" },
+      { "fach": "en", "datum": "2027-06-25" },
+      { "fach": "ma", "datum": "2027-06-28" },
+      { "fach": "wi", "name": "BwR", "einzeln": true, "datum": "2027-06-29" },
+      { "fach": "ph", "einzeln": true, "datum": "2027-06-30" },
+      { "fach": "wpf", "name": "Kunst, Ernährung oder Sozialwesen", "einzeln": true, "datum": "2027-07-01" },
+      { "fach": "profil", "name": "Werken", "einzeln": true, "datum": "2027-07-02" }
+     ],
+     "dazu": [{ "name": "Englisch mündlich (Speaking Test)", "von": "2027-03-15", "bis": "2027-03-18" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["rs", "isb-rs-de", "hilfen-rs"],
+     "gesamt": 240,
+     "hinweis": "Du bekommst drei Themen und bearbeitest eins: argumentieren mit mehreren Materialien, einen Sachtext erschließen oder einen literarischen Text erschließen. Zum Argumentieren gehört eine Gliederung.",
+     "teile": [
+      {
+       "name": "Eins von drei Themen",
+       "min": 240,
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "das Argumentieren mit mehreren Materialien und das Erschließen eines Sachtextes"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["rs", "isb-rs-en", "hilfen-rs"],
+     "gesamt": 135,
+     "hinweis": "Beim Guided Writing wählst du eine von zwei Aufgaben und schreibst etwa 200 Wörter. Wie lange ein Teil dauert, hat das Land nicht veröffentlicht. Ein zweisprachiges Wörterbuch steht nicht auf der Liste der Hilfsmittel.",
+     "teile": [
+      { "name": "Hörverstehen", "hilfen": "deutsches Rechtschreibwörterbuch", "art": ["hoeren"] },
+      { "name": "Leseverstehen", "hilfen": "deutsches Rechtschreibwörterbuch", "art": ["lesen"] },
+      { "name": "Sprachmittlung", "hilfen": "deutsches Rechtschreibwörterbuch", "art": ["sprachmittlung"] },
+      { "name": "Guided Writing", "hilfen": "deutsches Rechtschreibwörterbuch", "art": ["schreiben"] }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["rs", "isb-rs-ma", "hilfen-rs"],
+     "hinweis": "Alle Aufgaben sind Pflicht. Bist du mit Teil A früher fertig, darfst du schon mit Teil B anfangen, bis zur Abgabe von Teil A aber ohne Taschenrechner. In den Gruppen II und III schreibst du Mathematik II.",
+     "teile": [
+      {
+       "name": "Teil A",
+       "min": 35,
+       "ohne": true,
+       "hilfen": "zugelassene Formelsammlung, Rechtschreibwörterbuch, kein Taschenrechner",
+       "art": ["ohne"]
+      },
+      {
+       "name": "Teil B",
+       "min": 135,
+       "hilfen": "Taschenrechner, zugelassene Formelsammlung, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "Sinus- und Kosinussatz"
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "ma": { "ohne": ["+boxplot"], "quelle": ["lp-rs-ma1", "lp-rs-ma2"] },
+    "de": { "schreiben": ["analyse", "stellungnahme"], "quelle": "isb-rs-de" },
+    "en": { "schreiben": ["email", "letter", "article", "story"], "quelle": "isb-rs-en" }
+   }
+  },
+  {
+   "id": "by-wsa",
+   "name": "Abschluss der Wirtschaftsschule",
+   "lang": "Abschluss der Wirtschaftsschule nach Klasse 10",
+   "hinweis": "So ist es an der drei- und vierstufigen Wirtschaftsschule. Dazu kommen eine mündliche Prüfung in Deutsch und Englisch und eine praktische in Übungsunternehmen. Wie die schriftlichen Prüfungen aufgebaut sind und welche Hilfsmittel erlaubt sind, hat das Land nicht veröffentlicht. Das sagt dir deine Schule.",
+   "fuer": [{ "schulen": ["Wirtschaftsschule"], "klassen": [10], "ueblich": [9, 10] }],
+   "amtlich": "Abschlussprüfung an Wirtschaftsschulen",
+   "kurz": "Abschlussprüfung",
+   "bis": "zur Abschlussprüfung",
+   "abschluss": "MSA",
+   "quelle": ["wso", "ws"],
+   "jahre": {
+    "2027": {
+     "uhr": "8:30",
+     "quelle": "ws",
+     "termine": [
+      { "fach": "de", "datum": "2027-06-25" },
+      { "fach": "en", "datum": "2027-06-28" },
+      { "fach": "wpf", "name": "Übungsunternehmen", "datum": "2027-06-30" },
+      { "fach": "ma", "datum": "2027-07-02" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2027-05-10", "bis": "2027-05-14" },
+      { "name": "Deutsch, Bekanntgabe der Rahmenthemen", "von": "2027-05-31", "bis": "2027-06-02" },
+      { "name": "Deutsch mündlich", "von": "2027-06-07", "bis": "2027-06-09" },
+      { "name": "Übungsunternehmen praktisch", "von": "2027-06-14", "bis": "2027-06-18" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": { "gilt": [2027], "quelle": "wso", "teile": [{ "name": "Schriftliche Prüfung", "min": 180, "hilfen": "nicht veröffentlicht" }] },
+    "en": { "gilt": [2027], "quelle": "wso", "teile": [{ "name": "Schriftliche Prüfung", "min": 110, "hilfen": "nicht veröffentlicht" }] },
+    "ma": { "gilt": [2027], "quelle": "wso", "teile": [{ "name": "Schriftliche Prüfung", "min": 150, "hilfen": "nicht veröffentlicht" }] },
+    "wpf": {
+     "name": "Übungsunternehmen",
+     "gilt": [2027],
+     "quelle": "wso",
+     "teile": [{ "name": "Schriftliche Prüfung", "min": 120, "hilfen": "nicht veröffentlicht" }]
+    }
+   },
+   "stoff": { "ma": { "ohne": ["+boxplot"], "quelle": "lp-ws-ma11" } }
+  },
+  {
+   "id": "by-wsa-11",
+   "name": "Abschluss der zweistufigen Wirtschaftsschule",
+   "lang": "Abschluss der zweistufigen Wirtschaftsschule nach Klasse 11",
+   "hinweis": "So ist es an der zweistufigen Wirtschaftsschule. Dazu kommen eine mündliche Prüfung in Deutsch und Englisch und eine praktische in Übungsunternehmen. Wie die schriftlichen Prüfungen aufgebaut sind und welche Hilfsmittel erlaubt sind, hat das Land nicht veröffentlicht. Das sagt dir deine Schule.",
+   "fuer": [{ "schulen": ["Wirtschaftsschule"], "klassen": [11], "ueblich": [11] }],
+   "amtlich": "Abschlussprüfung an Wirtschaftsschulen",
+   "kurz": "Abschlussprüfung",
+   "bis": "zur Abschlussprüfung",
+   "abschluss": "MSA",
+   "quelle": ["wso", "ws"],
+   "jahre": {
+    "2027": {
+     "uhr": "8:30",
+     "quelle": "ws",
+     "termine": [
+      { "fach": "de", "datum": "2027-06-25" },
+      { "fach": "en", "datum": "2027-06-28" },
+      { "fach": "wpf", "name": "Übungsunternehmen", "datum": "2027-06-30" },
+      { "fach": "ma", "datum": "2027-07-02" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2027-05-10", "bis": "2027-05-14" },
+      { "name": "Deutsch, Bekanntgabe der Rahmenthemen", "von": "2027-05-31", "bis": "2027-06-02" },
+      { "name": "Deutsch mündlich", "von": "2027-06-07", "bis": "2027-06-09" },
+      { "name": "Übungsunternehmen praktisch", "von": "2027-06-14", "bis": "2027-06-18" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": { "gilt": [2027], "quelle": "wso", "teile": [{ "name": "Schriftliche Prüfung", "min": 180, "hilfen": "nicht veröffentlicht" }] },
+    "en": { "gilt": [2027], "quelle": "wso", "teile": [{ "name": "Schriftliche Prüfung", "min": 110, "hilfen": "nicht veröffentlicht" }] },
+    "ma": { "gilt": [2027], "quelle": "wso", "teile": [{ "name": "Schriftliche Prüfung", "min": 150, "hilfen": "nicht veröffentlicht" }] },
+    "wpf": {
+     "name": "Übungsunternehmen",
+     "gilt": [2027],
+     "quelle": "wso",
+     "teile": [{ "name": "Schriftliche Prüfung", "min": 120, "hilfen": "nicht veröffentlicht" }]
+    }
+   },
+   "stoff": { "ma": { "ohne": ["+boxplot", "+expofunktion"], "quelle": ["lp-ws-ma10", "lp-ws-ma11"] } }
+  },
+  {
+   "id": "by-abitur",
    "name": "Abitur",
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": "Angabe aus dem Lernstoff-Plan, noch nicht mit dem Kultusministerium abgeglichen",
-   "regeln": [
-    "5 Prüfungsfächer, 3 auf erhöhtem und 2 auf grundlegendem Niveau",
-    "3 Fächer schriftlich, 2 mündlich",
-    "Nur eines der Fächer Deutsch oder Mathe ist als schriftliches Prüfungsfach Pflicht"
-   ]
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "quelle": "gso",
+   "hinweis": "Du hast fünf Prüfungen: drei schriftlich und zwei mündlich (Kolloquium, etwa 30 Minuten). Welche schriftlich sind, entscheidest du. Mindestens zwei schriftliche müssen auf erhöhtem Niveau sein. Deutsch, Mathe und dein Leistungsfach sind immer auf erhöhtem Niveau. Deutsch oder Mathe kannst du mit bestimmten Leistungsfächern ersetzen. Einen Nachtermin nennt das Land noch nicht.",
+   "fuer": [{ "schulen": ["Gymnasium", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "abi",
+     "termine": [
+      { "fach": "gesch", "niveau": "eA", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30" },
+      { "fach": "ma", "datum": "2027-05-05" },
+      { "fach": "gesch", "niveau": "gA", "datum": "2027-05-07" },
+      { "fach": "bio", "datum": "2027-05-11" },
+      { "fach": "ph", "datum": "2027-05-12" },
+      { "fach": "ch", "datum": "2027-05-13" }
+     ],
+     "dazu": [{ "name": "Kolloquium", "von": "2027-05-31", "bis": "2027-06-11" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["gso8", "isb-abi-de", "hilfen-gy"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine: zweimal einen literarischen Text interpretieren, mit Material informieren oder einen Sachtext erörtern. Themenfeld 2027 und 2028: „Literatur um 1800“. Dazu 2027 „Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen“ und 2028 „Sprache und Kommunikation in analogen und digitalen Medien“.",
+       "gesamt": 315,
+       "teile": [{ "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, die Pflichtlektüren", "art": ["aufsatz"] }]
+      },
+      "gA": { "satz": "Deutsch gibt es im Abitur nur auf erhöhtem Anforderungsniveau." }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)",
+      "2028": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["gso8", "isb-abi-en", "hilfen-gy"],
+     "hinweis": "Zuerst kommt das Hörverstehen. Beim Schreiben wählst du eine von zwei Aufgaben: ein literarischer Text oder ein anderer. Hören zählt 20 %, Schreiben 55 % und Sprachmittlung 25 %.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Hörverstehen",
+         "min": 30,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Bedeutungswörterbuch Deutsch, Rechtschreibwörterbuch",
+         "art": ["hoeren"]
+        },
+        {
+         "name": "Schreiben und Sprachmittlung",
+         "min": 285,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Bedeutungswörterbuch Deutsch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Hörverstehen",
+         "min": 30,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Bedeutungswörterbuch Deutsch, Rechtschreibwörterbuch",
+         "art": ["hoeren"]
+        },
+        {
+         "name": "Schreiben und Sprachmittlung",
+         "min": 255,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Bedeutungswörterbuch Deutsch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["gso8", "isb-abi-ma", "hilfen-gy"],
+     "niveaus": {
+      "eA": {
+       "hinweis": "Teil A: vier Pflichtaufgaben und zwei von sechs zur Wahl. Teil B: je eine Aufgabe zu Analysis, Stochastik und Geometrie. Die wählt deine Schule aus. Wann du Teil A abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel. Stochastische Tabellen sind nur noch 2027 erlaubt.",
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner, Dokument mit mathematischen Formeln, zugelassene Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": { "satz": "Mathe gibt es im Abitur nur auf erhöhtem Anforderungsniveau." }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["gso8", "isb-abi-bio", "hilfen-gy"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Drei von vier Aufgaben", "min": 300, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["gso8", "isb-abi-ch", "hilfen-gy"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, zugelassene Formelsammlung mit Periodensystem, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, zugelassene Formelsammlung mit Periodensystem, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["gso8", "isb-abi-ph", "hilfen-gy"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Dokument mit mathematischen Formeln, zugelassene Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Dokument mit mathematischen Formeln, zugelassene Formelsammlung, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "isb-abi-ma" },
+     "quelle": "lp-gy-ma13"
+    },
+    "ph": { "dazu": ["+kernphysik"], "quelle": "lp-gy-ph13" },
+    "ch": { "gA": { "dazu": ["+puffer"] }, "quelle": "lp-gy-ch13" }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium gibt es in Bayern nach Klasse 9 und 10 keine zentrale Prüfung. Den mittleren Schulabschluss hast du, wenn du Klasse 10 mit Erfolg besuchst. Das steht dann im Jahreszeugnis.",
+   "quelle": "gso"
   }
  ]
 }

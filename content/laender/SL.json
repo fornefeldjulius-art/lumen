@@ -1,24 +1,115 @@
 {
  "land": "SL",
  "name": "Saarland",
+ "quellen": {
+  "termine": {
+   "titel": "Bildungsministerium Saarland, Terminplanung für das Schuljahr 2026/2027, Gymnasien und Gemeinschaftsschulen",
+   "url": "https://www.saarland.de/SharedDocs/Downloads/DE/mbk/Bildungsserver/allgemeine-informationen/Termine_Gymnasien-Gemeinschaftsschulen.pdf?__blob=publicationFile&v=22",
+   "stand": "18.08.2026",
+   "geprueft": "2026-12-30"
+  },
+  "gemsvo": {
+   "titel": "Gemeinschaftsschulverordnung Saarland, §§ 21 und 24",
+   "url": "https://www.saarland.de/SharedDocs/Downloads/DE/mbk/Schwerpunktthemen/Gemeinschaftsschulverordnung/dld_Gemeinschaftsschulverordnung.pdf?__blob=publicationFile&v=1",
+   "stand": "19.11.2024",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Mittlerer Bildungsabschluss",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "sl-hsa",
+   "name": "Hauptschulabschluss",
+   "lang": "Hauptschulabschluss nach Klasse 9",
+   "amtlich": "Vergleichsarbeiten zum Hauptschulabschluss",
+   "kurz": "Vergleichsarbeit",
+   "bis": "zum Hauptschulabschluss",
+   "abschluss": "ESA",
+   "quelle": "gemsvo",
+   "hinweis": "Geschrieben werden landeszentrale Vergleichsarbeiten. Zur Prüfung gehören außerdem eine Präsentation, ein Projekt und eine individuelle Prüfungsleistung. Wer nach dem Halbjahreszeugnis voraussichtlich in Klasse 10 kommt, macht sie nicht mit.",
+   "fuer": [{ "schulen": ["Gemeinschaftsschule", "Sonstige"], "klassen": [9] }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine",
+     "termine": [{ "fach": "ma", "datum": "2027-02-17", "nach": "2027-03-19" }, { "fach": "de", "datum": "2027-02-23", "nach": "2027-03-15" }],
+     "dazu": [
+      { "name": "Projektprüfung", "von": "2026-10-19", "bis": "2027-04-30" },
+      { "name": "Individuelle Prüfungsleistung", "von": "2027-06-03", "bis": "2027-06-10" }
+     ]
+    }
+   },
+   "faecher": {}
   },
   {
-   "id": "abitur",
+   "id": "sl-mba",
+   "name": "Mittlerer Bildungsabschluss",
+   "lang": "Mittlerer Bildungsabschluss nach Klasse 10",
+   "amtlich": "Vergleichsarbeiten zum Mittleren Bildungsabschluss",
+   "kurz": "Vergleichsarbeit",
+   "bis": "zum Mittleren Bildungsabschluss",
+   "abschluss": "MSA",
+   "quelle": "gemsvo",
+   "hinweis": "Geschrieben werden landeszentrale Vergleichsarbeiten, in der ersten Fremdsprache auf Englisch oder Französisch. Zur Prüfung gehören außerdem eine Präsentation, ein Projekt und eine individuelle Prüfungsleistung. Wer nach dem Halbjahreszeugnis voraussichtlich in die Oberstufe kommt, macht sie nicht mit.",
+   "fuer": [{ "schulen": ["Gemeinschaftsschule", "Sonstige"], "klassen": [10], "ueblich": [10] }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine",
+     "termine": [
+      { "fach": "ma", "datum": "2027-02-17", "nach": "2027-03-19" },
+      { "fach": "en", "datum": "2027-02-19", "nach": "2027-03-17" },
+      { "fach": "de", "datum": "2027-02-23", "nach": "2027-03-15" }
+     ],
+     "dazu": [
+      { "name": "Projektprüfung", "von": "2026-10-19", "bis": "2027-04-30" },
+      { "name": "Individuelle Prüfungsleistung", "von": "2027-06-03", "bis": "2027-06-10" }
+     ]
+    }
+   },
+   "faecher": {}
+  },
+  {
+   "id": "sl-abitur",
+   "ziel": "Abitur",
    "name": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Niveau", "gA": "grundlegendes Niveau" },
+   "quelle": "termine",
+   "hinweis": "Die Tage in Deutsch, Mathe, Englisch, Biologie, Physik und Chemie können sich noch ändern, weil sie mit anderen Ländern abgestimmt werden.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gemeinschaftsschule", "Sonstige", "Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "termine",
+     "termine": [
+      { "fach": "gesch", "datum": "2027-04-13" },
+      { "fach": "erd", "datum": "2027-04-14" },
+      { "fach": "wi", "name": "Wirtschaftslehre", "niveau": "eA", "datum": "2027-04-15" },
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "pol", "datum": "2027-04-19" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-28" },
+      { "fach": "wi", "name": "Wirtschaftslehre", "niveau": "gA", "datum": "2027-04-29" },
+      { "fach": "en", "datum": "2027-04-30" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [
+      { "name": "Sprechprüfung Englisch", "von": "2027-03-18", "bis": "2027-03-19" },
+      { "name": "Nachtermine", "von": "2027-05-13", "bis": "2027-05-21" },
+      { "name": "Mündliche Prüfungen", "von": "2027-06-09", "bis": "2027-06-17" }
+     ]
+    }
+   },
+   "faecher": {}
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Die zentrale Abschlussprüfung nach Klasse 9 und 10 gibt es im Saarland an der Gemeinschaftsschule, nicht am Gymnasium.",
+   "quelle": "gemsvo"
   }
  ]
 }

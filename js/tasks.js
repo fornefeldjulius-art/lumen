@@ -569,8 +569,3 @@ function write(task, el, api) {
 }
 
 export const renderers = { mc, gap, number, match, order, tf, error, digits, pattern, short, write, sequence, pairs, chain, memo };
-
-export const typeNames = {
-  mc: 'Auswahl', gap: 'Lückentext', number: 'Zahl eingeben', match: 'Zuordnen', order: 'Reihenfolge',
-  tf: 'Richtig oder falsch', error: 'Fehler finden', digits: 'Gedächtnis', pattern: 'Gedächtnis', short: 'Kurzantwort', write: 'Schreiben', sequence: 'Gedächtnis', pairs: 'Gedächtnis', chain: 'Gedächtnis', memo: 'Gedächtnis',
-};

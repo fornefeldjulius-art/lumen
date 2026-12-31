@@ -1,24 +1,781 @@
 {
  "land": "MV",
  "name": "Mecklenburg-Vorpommern",
+ "quellen": {
+  "term-27": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Prüfungstermine 2027 (Vierte Berichtigung)",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/schule/pruefungstermine_2027.pdf",
+   "stand": "07.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "term-28": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Prüfungstermine 2028 (Erste Berichtigung)",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/schule/Pruefungstermine_2028.pdf",
+   "stand": "25.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "va-mr27": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Vorabhinweise zur Mittleren Reife 2027",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/pruefungen/Vorabhinweise_MR_2027.pdf",
+   "stand": "07.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "va-mr28": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Vorabhinweise zur Mittleren Reife 2028",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/pruefungen/Vorabhinweise_MR_2028.pdf",
+   "stand": "29.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "va-27": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Vorabhinweise zum Abitur 2027",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/pruefungen/Vorabhinweise_ABI-AB_2027.pdf",
+   "stand": "24.11.2025",
+   "geprueft": "2026-12-30"
+  },
+  "va-28": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Vorabhinweise zum Abitur 2028",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/pruefungen/Vorabhinweise_ABI-AB_2028.pdf",
+   "stand": "29.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abschluss": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Abschlüsse",
+   "url": "https://www.bildung-mv.de/schule/abschlusspruefungen/abschluesse/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "gym": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Gymnasium",
+   "url": "https://www.bildung-mv.de/schule/schularten/gymnasium/",
+   "stand": "Seite ohne Datum",
+   "geprueft": "2026-12-30"
+  },
+  "oberstufe": {
+   "titel": "Ministerium für Bildung Mecklenburg-Vorpommern, Broschüre „Die gymnasiale Oberstufe“",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/schule/Broschuere-zur-Oberstufen-und-Abiturpruefung.pdf",
+   "stand": "Datei vom 20.04.2026",
+   "geprueft": "2026-12-30"
+  },
+  "rp-ma10": {
+   "titel": "Rahmenplan Mathematik Mecklenburg-Vorpommern, Regionale Schule und Gesamtschule, Klasse 7 bis 10",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_MA_MR_7-10.pdf",
+   "stand": "Datei vom 01.07.2019",
+   "geprueft": "2026-12-30"
+  },
+  "rp-en": {
+   "titel": "Rahmenplan Englisch Mecklenburg-Vorpommern, Regionale Schule und Gesamtschule, Klasse 7 bis 10",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_EN_MR_7-10.pdf",
+   "stand": "Datei vom 03.07.2019",
+   "geprueft": "2026-12-30"
+  },
+  "rp-ma": {
+   "titel": "Rahmenplan Mathematik Mecklenburg-Vorpommern, gymnasiale Oberstufe",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_MA_SEK2.pdf",
+   "stand": "Datei vom 11.09.2019",
+   "geprueft": "2026-12-30"
+  },
+  "rp-ma-bg": {
+   "titel": "Rahmenplan Mathematik Mecklenburg-Vorpommern, Berufliches Gymnasium und Abendgymnasium",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_MA-FG-AG.pdf",
+   "stand": "Datei vom 04.05.2021",
+   "geprueft": "2026-12-30"
+  },
+  "rp-ch": {
+   "titel": "Rahmenplan Chemie Mecklenburg-Vorpommern, gymnasiale Oberstufe",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_CHE_SEK2_erprobungsfassung.pdf",
+   "stand": "Datei vom 15.06.2022",
+   "geprueft": "2026-12-30"
+  },
+  "rp-ph": {
+   "titel": "Rahmenplan Physik Mecklenburg-Vorpommern, gymnasiale Oberstufe",
+   "url": "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/unterricht/rahmenplaene/RP_PHYS_SEK2_Erprobungsfassung.pdf",
+   "stand": "Datei vom 15.06.2022",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
+   "id": "mv-mr",
    "name": "Mittlere Reife",
+   "amtlich": "Zentrale Prüfung zur Mittleren Reife",
+   "kurz": "Prüfung",
+   "bis": "zur Mittleren Reife",
    "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "quelle": ["abschluss", "gym", "term-27", "term-28"],
+   "hinweis": "Dazu kommt eine mündliche Prüfung in einem Fach, das du wählst, 2027 bis zum 12. Mai und 2028 bis zum 24. April. Kennst du deine schriftlichen Ergebnisse, kannst du dich für weitere mündliche Prüfungen anmelden. Mit dem Gesamtprädikat „befriedigend“ darfst du in die gymnasiale Oberstufe. Die Berufsreife bekommst du ohne Prüfung, wenn du Klasse 9 schaffst.",
+   "fuer": [{ "schulen": ["Regionale Schule", "Gesamtschule", "Sonstige"], "klassen": [10], "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "term-27",
+     "termine": [
+      { "fach": "en", "datum": "2027-05-13", "nach": "2027-06-07" },
+      { "fach": "de", "datum": "2027-05-19", "nach": "2027-06-04" },
+      { "fach": "ma", "datum": "2027-05-21", "nach": "2027-06-09" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-06-10", "bis": "2027-06-25" }]
+    },
+    "2028": {
+     "quelle": "term-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-25", "nach": "2028-05-17" },
+      { "fach": "en", "datum": "2028-04-27", "nach": "2028-05-19" },
+      { "fach": "ma", "datum": "2028-05-04", "nach": "2028-05-22" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-05-29", "bis": "2028-06-16" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-mr27", "va-mr28"],
+     "gesamt": 270,
+     "hinweis": "Du bekommst zwei Aufgabensätze und bearbeitest einen. Bei einem ist Teil A zu einem literarischen Text und Teil B zu einem Sachtext, beim anderen umgekehrt. In Teil B wählst du eine von zwei Schreibaufgaben und schreibst je nach Textsorte 350 bis 500 Wörter. Die Zeit zum Auswählen ist dabei. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Teil A: Textuntersuchung", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "grammatik"] },
+      {
+       "name": "Teil B: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "das gestaltende Schreiben, zum Beispiel ein Tagebucheintrag oder eine Szene"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-mr27", "va-mr28"],
+     "hinweis": "Es gibt 60 Punkte: 12 für Pflichtaufgabe 1, je 8 für die drei anderen Pflichtaufgaben und 24 für die Wahlaufgabe. Die Zeit zum Auswählen ist dabei. Schwerpunkte 2027: Prozentrechnung, Funktionen (auch die Sinusfunktion) und Stochastik, zur Wahl Gleichungen, Körper und Trigonometrie. Schwerpunkte 2028: Prozentrechnung, Funktionen und Flächen, zur Wahl Stochastik, Körper und Trigonometrie.",
+     "teile": [
+      {
+       "name": "Pflichtaufgabe 1 (Arbeitsblatt)",
+       "min": 15,
+       "ohne": true,
+       "hilfen": "nur Zeichengeräte, Kurvenschablonen, Millimeterpapier, Rechtschreibwörterbuch",
+       "art": ["ohne"]
+      },
+      {
+       "name": "Drei Pflichtaufgaben und eine von drei Wahlaufgaben",
+       "min": 180,
+       "hilfen": "wissenschaftlicher Taschenrechner (ohne CAS), Formelsammlung oder Tafelwerk, Zeichengeräte, Kurvenschablonen, Millimeterpapier, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "Sinussatz, Kosinussatz und Sinusfunktion"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-mr27", "va-mr28"],
+     "zweimal": true,
+     "hinweis": "Nach dem Hören gibst du Teil A ab. Von den 175 Minuten für Teil B sind die ersten 15 zum Einlesen. Die Sprachmittlung geht in beide Richtungen. Beim Schreiben wählst du eine Aufgabe, 2027 aus drei, 2028 aus zwei. Es zählen ungefähr: Hören 25 Prozent, Lesen 30, Sprachmittlung 20 und Schreiben 25.",
+     "teile": [
+      { "name": "Teil A: Listening", "min": 30, "ca": true, "hilfen": "keine", "art": ["hoeren"] },
+      {
+       "name": "Teil B: Reading, Mediation, Writing",
+       "min": 175,
+       "hilfen": "zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+       "art": ["lesen", "sprachmittlung", "schreiben"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["informieren", "stellungnahme"], "quelle": ["va-mr27", "va-mr28"] },
+    "en": { "quelle": ["va-mr27", "va-mr28", "rp-en"] },
+    "ma": { "ohne": ["+boxplot"], "quelle": ["va-mr27", "va-mr28", "rp-ma10"] }
+   }
   },
   {
-   "id": "abitur",
+   "id": "mv-mr-gy",
+   "name": "Mittlere Reife",
+   "amtlich": "Zentrale Prüfung zur Mittleren Reife",
+   "kurz": "Prüfung",
+   "bis": "zur Mittleren Reife",
+   "abschluss": "MSA",
+   "quelle": ["abschluss", "gym", "term-27", "term-28"],
+   "hinweis": "Du meldest dich an und nennst dabei gleich dein mündliches Prüfungsfach, 2027 bis zum 18. März und 2028 bis zum 29. Februar. Kennst du deine schriftlichen Ergebnisse, kannst du dich für weitere mündliche Prüfungen anmelden.",
+   "fuer": [{ "schulen": ["Gymnasium"], "klassen": [10], "kann": true }],
+   "jahre": {
+    "2027": {
+     "quelle": "term-27",
+     "termine": [
+      { "fach": "en", "datum": "2027-05-13", "nach": "2027-06-07" },
+      { "fach": "de", "datum": "2027-05-19", "nach": "2027-06-04" },
+      { "fach": "ma", "datum": "2027-05-21", "nach": "2027-06-09" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2027-06-10", "bis": "2027-06-25" }]
+    },
+    "2028": {
+     "quelle": "term-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-25", "nach": "2028-05-17" },
+      { "fach": "en", "datum": "2028-04-27", "nach": "2028-05-19" },
+      { "fach": "ma", "datum": "2028-05-04", "nach": "2028-05-22" }
+     ],
+     "dazu": [{ "name": "Mündliche Prüfungen", "von": "2028-05-29", "bis": "2028-06-16" }]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-mr27", "va-mr28"],
+     "gesamt": 270,
+     "hinweis": "Du bekommst zwei Aufgabensätze und bearbeitest einen. Bei einem ist Teil A zu einem literarischen Text und Teil B zu einem Sachtext, beim anderen umgekehrt. In Teil B wählst du eine von zwei Schreibaufgaben und schreibst je nach Textsorte 350 bis 500 Wörter. Die Zeit zum Auswählen ist dabei. Wie viel Zeit du für jeden Teil nimmst, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Teil A: Textuntersuchung", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "grammatik"] },
+      {
+       "name": "Teil B: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "das gestaltende Schreiben, zum Beispiel ein Tagebucheintrag oder eine Szene"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-mr27", "va-mr28"],
+     "hinweis": "Es gibt 60 Punkte: 12 für Pflichtaufgabe 1, je 8 für die drei anderen Pflichtaufgaben und 24 für die Wahlaufgabe. Die Zeit zum Auswählen ist dabei. Schwerpunkte 2027: Prozentrechnung, Funktionen (auch die Sinusfunktion) und Stochastik, zur Wahl Gleichungen, Körper und Trigonometrie. Schwerpunkte 2028: Prozentrechnung, Funktionen und Flächen, zur Wahl Stochastik, Körper und Trigonometrie.",
+     "teile": [
+      {
+       "name": "Pflichtaufgabe 1 (Arbeitsblatt)",
+       "min": 15,
+       "ohne": true,
+       "hilfen": "nur Zeichengeräte, Kurvenschablonen, Millimeterpapier, Rechtschreibwörterbuch",
+       "art": ["ohne"]
+      },
+      {
+       "name": "Drei Pflichtaufgaben und eine von drei Wahlaufgaben",
+       "min": 180,
+       "hilfen": "wissenschaftlicher Taschenrechner (ohne CAS), Formelsammlung oder Tafelwerk, Zeichengeräte, Kurvenschablonen, Millimeterpapier, Rechtschreibwörterbuch",
+       "art": ["mit"],
+       "fehlt": "Sinussatz, Kosinussatz und Sinusfunktion"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-mr27", "va-mr28"],
+     "zweimal": true,
+     "hinweis": "Nach dem Hören gibst du Teil A ab. Von den 175 Minuten für Teil B sind die ersten 15 zum Einlesen. Die Sprachmittlung geht in beide Richtungen. Beim Schreiben wählst du eine Aufgabe, 2027 aus drei, 2028 aus zwei. Es zählen ungefähr: Hören 25 Prozent, Lesen 30, Sprachmittlung 20 und Schreiben 25.",
+     "teile": [
+      { "name": "Teil A: Listening", "min": 30, "ca": true, "hilfen": "keine", "art": ["hoeren"] },
+      {
+       "name": "Teil B: Reading, Mediation, Writing",
+       "min": 175,
+       "hilfen": "zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+       "art": ["lesen", "sprachmittlung", "schreiben"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["informieren", "stellungnahme"], "quelle": ["va-mr27", "va-mr28"] },
+    "en": { "quelle": ["va-mr27", "va-mr28", "rp-en"] },
+    "ma": { "ohne": ["+boxplot"], "quelle": ["va-mr27", "va-mr28", "rp-ma10"] }
+   }
+  },
+  {
+   "id": "mv-abitur",
    "name": "Abitur",
+   "quelle": ["oberstufe", "term-27", "term-28"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs. Dazu kommen zwei mündliche Prüfungen. Eine davon kannst du durch eine besondere Lernleistung ersetzen. Die mündlichen Prüfungen sind 2027 spätestens am 23. Juni vorbei, 2028 am 13. Juni.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "quelle": "term-27",
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-06-02" },
+      { "fach": "gesch", "datum": "2027-04-19", "nach": "2027-05-31" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-06-02" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-06-02" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-27" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-06-01" },
+      { "fach": "erd", "name": "Geografie", "datum": "2027-05-12", "nach": "2027-05-28" },
+      { "fach": "pol", "name": "Sozialkunde", "datum": "2027-05-12", "nach": "2027-05-28" }
+     ]
+    },
+    "2028": {
+     "quelle": "term-28",
+     "termine": [
+      { "fach": "bio", "datum": "2028-03-29", "nach": "2028-05-24" },
+      { "fach": "gesch", "datum": "2028-03-31", "nach": "2028-05-22" },
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-18" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-19" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-05-23" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-05-24" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-05-24" },
+      { "fach": "erd", "name": "Geografie", "datum": "2028-04-06", "nach": "2028-05-19" },
+      { "fach": "pol", "name": "Sozialkunde", "datum": "2028-04-07", "nach": "2028-05-19" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgabenblöcke und bearbeitest einen. Die Zeit zum Auswählen ist dabei. Festes Thema ist „Literatur um 1800“ mit der Romantik, 2028 dazu „Sprache und Kommunikation in analogen und digitalen Medien“. Eine Pflichtlektüre ist nicht genannt.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [{ "name": "Einer von vier Aufgabenblöcken", "min": 315, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Einer von vier Aufgabenblöcken", "min": 255, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Zuerst kommt das Hörverstehen. Danach bekommst du die beiden anderen Teile zusammen. In Teil B wählst du einen von zwei Aufgabenblöcken. Themen: „The individual and society“, die USA, das Vereinigte Königreich und „Science and technology“. Statt der Sprachmittlung kannst du eine mündliche Prüfung zu zweit beantragen.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Teil A: Hörverstehen",
+         "min": 30,
+         "ca": true,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["hoeren"]
+        },
+        {
+         "name": "Teil B: Schreiben mit Leseverstehen",
+         "min": 225,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        {
+         "name": "Teil C: Sprachmittlung",
+         "min": 60,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["sprachmittlung"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Teil A: Hörverstehen",
+         "min": 30,
+         "ca": true,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["hoeren"]
+        },
+        {
+         "name": "Teil B: Schreiben mit Leseverstehen",
+         "min": 195,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        {
+         "name": "Teil C: Sprachmittlung",
+         "min": 60,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["sprachmittlung"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Teil A: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil B: eine Pflichtaufgabe zur Analysis, dazu je eine von zwei Aufgaben zu Geometrie und Stochastik. Wann du Teil A abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "einfacher wissenschaftlicher Taschenrechner oder CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "einfacher wissenschaftlicher Taschenrechner oder CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier kann ein Experiment sein. Nimmst du die, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier kann ein Experiment sein. Nimmst du die, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier kann ein Experiment sein. Nimmst du die, bekommst du bis zu 60 Minuten mehr. Im Leistungskurs kann das 2028 auch die Auswertung eines Videos sein.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["an-gebrochen-rational", "+uebergang"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "va-27" },
+     "gA": {
+      "dazu": ["+geradeebene", "+zweiebenen"],
+      "ohne": ["ag-matrizen", "+kreuzprodukt"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "va-27" }
+     },
+     "quelle": ["va-27", "va-28", "rp-ma", "rp-ma-bg"]
+    },
+    "ch": { "gA": { "ohne": ["+mwg"] }, "quelle": ["va-27", "va-28", "rp-ch"] },
+    "ph": { "dazu": ["aphy-mechanik"], "ohne": ["+bewegung"], "gA": { "dazu": ["+coulomb"] }, "quelle": ["va-27", "va-28", "rp-ph"] }
+   }
+  },
+  {
+   "id": "mv-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["oberstufe", "term-27", "term-28"],
+   "hinweis": "Schriftlich schreibst du deine zwei Leistungskurse und einen Grundkurs. Dazu kommen zwei mündliche Prüfungen. Eine davon kannst du durch eine besondere Lernleistung ersetzen. Die mündlichen Prüfungen sind 2027 spätestens am 23. Juni vorbei, 2028 am 30. Juni. In Pädagogik und Psychologie gibt es einen eigenen Tag, als Schwerpunktfach und als Grundkurs.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "Leistungskurs", "gA": "Grundkurs" },
+   "jahre": {
+    "2027": {
+     "quelle": "term-27",
+     "termine": [
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-06-02" },
+      { "fach": "gesch", "datum": "2027-04-19", "nach": "2027-05-31" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-06-02" },
+      { "fach": "ch", "datum": "2027-04-21", "nach": "2027-06-02" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-27" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-06-01" },
+      { "fach": "gk", "name": "Beruflicher Grundkurs", "niveau": "gA", "datum": "2027-04-26", "nach": "2027-06-02" },
+      { "fach": "profil", "name": "Pädagogik und Psychologie", "datum": "2027-05-04", "nach": "2027-06-02" },
+      { "fach": "lk", "name": "Berufliches Schwerpunktfach", "niveau": "eA", "datum": "2027-05-10", "nach": "2027-05-28" }
+     ]
+    },
+    "2028": {
+     "quelle": "term-28",
+     "termine": [
+      { "fach": "bio", "datum": "2028-03-29", "nach": "2028-05-24" },
+      { "fach": "gesch", "datum": "2028-03-31", "nach": "2028-05-22" },
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-18" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-19" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-05-23" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-05-24" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-05-24" },
+      { "fach": "profil", "name": "Pädagogik und Psychologie", "datum": "2028-04-03", "nach": "2028-05-24" },
+      { "fach": "lk", "name": "Berufliches Schwerpunktfach", "niveau": "eA", "datum": "2028-04-05", "nach": "2028-05-19" },
+      { "fach": "pol", "name": "Sozialkunde", "datum": "2028-04-07" },
+      { "fach": "gk", "name": "Beruflicher Grundkurs", "niveau": "gA", "datum": "2028-05-04", "nach": "2028-05-24" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgabenblöcke und bearbeitest einen. Die Zeit zum Auswählen ist dabei. Festes Thema ist „Literatur um 1800“ mit der Romantik, 2028 dazu „Sprache und Kommunikation in analogen und digitalen Medien“. Eine Pflichtlektüre ist nicht genannt.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [{ "name": "Einer von vier Aufgabenblöcken", "min": 315, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [{ "name": "Einer von vier Aufgabenblöcken", "min": 255, "hilfen": "Rechtschreibwörterbuch", "art": ["aufsatz"] }]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Zuerst kommt das Hörverstehen. Danach bekommst du die beiden anderen Teile zusammen. In Teil B wählst du einen von zwei Aufgabenblöcken. Themen: „The individual and society“, die USA, das Vereinigte Königreich und „Science and technology“. Statt der Sprachmittlung kannst du eine mündliche Prüfung zu zweit beantragen.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        {
+         "name": "Teil A: Hörverstehen",
+         "min": 30,
+         "ca": true,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["hoeren"]
+        },
+        {
+         "name": "Teil B: Schreiben mit Leseverstehen",
+         "min": 225,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        {
+         "name": "Teil C: Sprachmittlung",
+         "min": 60,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["sprachmittlung"]
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        {
+         "name": "Teil A: Hörverstehen",
+         "min": 30,
+         "ca": true,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["hoeren"]
+        },
+        {
+         "name": "Teil B: Schreiben mit Leseverstehen",
+         "min": 195,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["aufsatz"]
+        },
+        {
+         "name": "Teil C: Sprachmittlung",
+         "min": 60,
+         "hilfen": "ein- und zweisprachiges Wörterbuch, Rechtschreibwörterbuch",
+         "art": ["sprachmittlung"]
+        }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Teil A: im Leistungskurs vier Pflichtaufgaben und zwei von sechs zur Wahl, im Grundkurs drei Pflichtaufgaben und zwei zur Wahl. Teil B: eine Pflichtaufgabe zur Analysis, dazu je eine von zwei Aufgaben zu Geometrie und Stochastik. Wann du Teil A abgibst, entscheidest du selbst. Danach bekommst du die Hilfsmittel.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "einfacher wissenschaftlicher Taschenrechner oder CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "einfacher wissenschaftlicher Taschenrechner oder CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier kann ein Experiment sein. Nimmst du die, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier kann ein Experiment sein. Nimmst du die, bekommst du bis zu 60 Minuten mehr.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": ["va-27", "va-28"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der vier kann ein Experiment sein. Nimmst du die, bekommst du bis zu 60 Minuten mehr. Im Leistungskurs kann das 2028 auch die Auswertung eines Videos sein.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner und CAS, Formelsammlung oder Tafelwerk, Rechtschreibwörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["an-gebrochen-rational", "+uebergang"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "va-27" },
+     "gA": {
+      "dazu": ["+geradeebene", "+zweiebenen"],
+      "ohne": ["ag-matrizen", "+kreuzprodukt"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "va-27" }
+     },
+     "quelle": ["va-27", "va-28", "rp-ma", "rp-ma-bg"]
+    },
+    "ch": { "gA": { "ohne": ["+mwg"] }, "quelle": ["va-27", "va-28", "rp-ch"] },
+    "ph": { "dazu": ["aphy-mechanik"], "ohne": ["+bewegung"], "gA": { "dazu": ["+coulomb"] }, "quelle": ["va-27", "va-28", "rp-ph"] }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9],
+   "satz": "Am Gymnasium gibt es in Mecklenburg-Vorpommern in Klasse 9 keine zentrale Prüfung. Mit der Versetzung in Klasse 10 hast du einen Abschluss, der so viel zählt wie die Berufsreife.",
+   "quelle": "abschluss"
+  },
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [10],
+   "satz": "Am Gymnasium gibt es in Mecklenburg-Vorpommern in Klasse 10 normalerweise keine zentrale Prüfung. Wirst du mit einem Notenschnitt von 3,9 oder besser in Klasse 11 versetzt, zählt das so viel wie die Mittlere Reife. Nur wer das Gymnasium vor dem Abitur verlassen will, kann die Prüfung zur Mittleren Reife mitschreiben.",
+   "quelle": ["abschluss", "gym"]
   }
  ]
 }

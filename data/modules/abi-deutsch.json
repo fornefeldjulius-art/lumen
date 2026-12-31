@@ -3,6 +3,7 @@
  "name": "Abitur Deutsch",
  "long": "Literatur, Sachtexte, Sprache und Medien · nach den KMK-Bildungsstandards",
  "region": "alle Bundesländer",
+ "baukasten": "abitur",
  "suggest": {
   "examTypes": [
    "Abitur"
@@ -19,7 +20,8 @@
    "topics": [
     "ad-operatoren",
     "ad-handwerk"
-   ]
+   ],
+   "fach": "de"
   },
   {
    "title": "Literarische Texte interpretieren und erörtern",
@@ -33,9 +35,7 @@
     "ad-literatur-schreiben",
     "abi-de-analyse"
    ],
-   "writing": [
-    "w-de-4a"
-   ]
+   "fach": "de"
   },
   {
    "title": "Pragmatische Texte analysieren und erörtern",
@@ -46,9 +46,7 @@
     "ad-eroerterung",
     "abi-de-eroerterung"
    ],
-   "writing": [
-    "w-de-sn"
-   ]
+   "fach": "de"
   },
   {
    "title": "Materialgestütztes Schreiben",
@@ -56,9 +54,7 @@
    "topics": [
     "ad-material"
    ],
-   "writing": [
-    "w-de-4b"
-   ]
+   "fach": "de"
   },
   {
    "title": "Sprache, Kommunikation und Medien",
@@ -67,7 +63,8 @@
     "ad-sprachwandel",
     "ad-kommunikation",
     "ad-medien"
-   ]
+   ],
+   "fach": "de"
   }
  ]
 }

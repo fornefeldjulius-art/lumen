@@ -1,19 +1,18 @@
 // Spickzettel (#/spickzettel/ID): ruhige Seite für den letzten Abend vor einer Prüfung.
 // Zeiten und Hilfsmittel (nur zentrale Prüfungen), die letzten Fehler mit Lösung und die wichtigsten Regeln (data/regeln.json).
 import { store } from './store.js';
-import { content, loadLand } from './content.js';
+import { content } from './content.js';
 import { h, pageHead, fold, empty } from './ui.js';
 import { navigate } from './nav.js';
 import { examTopics, mistakes, topicStats } from './learn.js';
 import { solutionOf } from './session.js';
 import { questionText } from './album.js';
 import { daysLeft, dayText } from './exams.js';
-import { zpModule, isZp } from './plan.js';
-import { profile } from './profile.js';
+import { ablauf } from './pruefinfo.js';
+import { terminVon, auswahlZu } from './plan.js';
 
 const EARLY = 3; // so viele Tage vorher taucht er auf der Seite der Prüfung auf
 export const spickReady = e => { const d = daysLeft(e); return d != null && d >= 0 && d <= EARLY && examTopics(e).length > 0; };
-const LAND_FACH = { de: 'deutsch', ma: 'mathe', en: 'englisch' };
 const MAX_WRONG = 8, MAX_RULES = 8;
 
 let rules = null; // erst laden, wenn jemand die Seite öffnet
@@ -50,11 +49,14 @@ export async function renderSpick(view, id) {
   const R = await loadRules();
   if (!box.isConnected) return;
   const miss = {}; for (const m of wrong) miss[m.task.topic] = (miss[m.task.topic] || 0) + 1;
-  const seen = new Set(), list = [];
+  const seen = new Set(), list = [], { ohne } = auswahlZu(e);
+  // Merksatz zu einer Aufgabenart, die in dieser Prüfung nicht drankommt: weglassen
+  const kommt = l => !l.merkmal || !ohne || ![l.merkmal].flat().every(m => content.stoff.merkmale[m].aufgaben.every(a => ohne.has(a)));
   for (const t of [...topics].sort((a, b) => (miss[b.id] || 0) - (miss[a.id] || 0) || topicStats(a.id).brightness - topicStats(b.id).brightness)) {
     const key = R.regeln[t.id] ? t.id : R.wie[t.id];
     if (!key || !R.regeln[key] || seen.has(key)) continue;
-    seen.add(key); list.push({ t, lines: R.regeln[key] });
+    const lines = R.regeln[key].filter(kommt).map(l => l.text || l);
+    seen.add(key); if (lines.length) list.push({ t, lines });
   }
   const card = x => { const c = h('div', 'card stack-s'); c.append(h('h2', null, x.t.name)); const ul = h('ul', 'spick-rules'); ul.append(...x.lines.map(l => h('li', null, l))); c.append(ul); return c; };
   if (list.length) {
@@ -63,15 +65,9 @@ export async function renderSpick(view, id) {
   }
 
   // Zentrale Prüfung: Beginn, Teile und Hilfsmittel
-  const m = isZp(e) && zpModule();
-  if (!m) return;
-  const land = await loadLand(profile().land);
-  if (!box.isConnected) return;
-  const x = land && land.pruefungen.find(p => p.verifiziert && p.abschluss === 'MSA' && p.fach === LAND_FACH[e.subject]);
+  const a = terminVon(e), zeilen = a ? ablauf(a.m, a.fach, a.niveau) : [];
+  if (!zeilen.length) return;
   const c = h('div', 'card stack-s');
-  c.append(h('p', null, `Beginn: ${m.termine.uhr} Uhr. Sei rechtzeitig da.`));
-  for (const t of x ? x.teile : []) c.append(h('p', 'small', `${t.name}: ${t.ca ? 'etwa ' : ''}${t.minuten} Minuten · ${t.hilfsmittel}`));
-  const extra = x ? [x.bonuszeit && `${x.bonuszeit.minuten} Minuten Bonuszeit`, x.auswahlzeit && `${x.auswahlzeit.minuten} Minuten zum Auswählen`].filter(Boolean) : [];
-  if (extra.length) c.append(h('p', 'muted small', 'Dazu kommen ' + extra.join(' und ') + '.'));
+  c.append(...zeilen);
   const g = h('section', 'group'); g.append(h('h2', 'group-title', day === 0 ? 'Heute' : 'Der Ablauf'), c); facts.replaceWith(g);
 }

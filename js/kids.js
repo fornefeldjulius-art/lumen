@@ -105,5 +105,3 @@ export function renderParents(view) {
   box.append(more);
   view.append(box);
 }
-
-export function parentsUnlocked() { return Date.now() <= unlockedUntil; }

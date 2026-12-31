@@ -1,24 +1,1176 @@
 {
  "land": "NI",
  "name": "Niedersachsen",
+ "quellen": {
+  "ab-27": {
+   "titel": "Kultusministerium Niedersachsen, Termine für die Abschlussprüfungen 2027",
+   "url": "https://www.mk.niedersachsen.de/download/142641/Abschlusspruefungen_2027.pdf",
+   "stand": "05.05.2025",
+   "geprueft": "2026-12-30"
+  },
+  "ab-28": {
+   "titel": "Kultusministerium Niedersachsen, Termine für die Abschlussprüfungen 2028",
+   "url": "https://www.mk.niedersachsen.de/download/99041/Abschlusspruefungen_2028.pdf",
+   "stand": "06.05.2026, korrigiert am 13.07.2026",
+   "geprueft": "2026-12-30"
+  },
+  "avo": {
+   "titel": "Verordnung über die Abschlüsse im Sekundarbereich I (AVO-Sek I), §§ 1 bis 16 und 27 bis 29",
+   "url": "https://www.mk.niedersachsen.de/download/107546/AVO-Sek_I_Lesefassung_Stand_13.09.2023.pdf",
+   "stand": "13.09.2023",
+   "geprueft": "2026-12-30"
+  },
+  "eb-avo": {
+   "titel": "Ergänzende Bestimmungen zur AVO-Sek I Niedersachsen, Nr. 5 und 6",
+   "url": "https://voris.wolterskluwer-online.de/browse/document/c86d39db-7304-3e3b-a227-8d2b2d04479f",
+   "stand": "gültig ab 01.06.2016",
+   "geprueft": "2026-12-30"
+  },
+  "de-9": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Deutsch, Klasse 9, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=24290&token=b781f73db53631fe50fd8a52a5a6199ccc5111a4",
+   "stand": "16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "de-hs10": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Deutsch, Klasse 10, Fassung Hauptschule, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=24280&token=508e4330b6460c833619ead71aabee602d4f2424",
+   "stand": "16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "de-rs10": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Deutsch, Klasse 10, Fassung Realschule, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=24291&token=8259e622515ee9f49fbd47e5e36f3f395f267152",
+   "stand": "16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "de-igs27": {
+   "titel": "Kultusministerium Niedersachsen, Inhaltsbereiche Deutsch, Klasse 10 an der IGS, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=22317&token=b9bdafab1697ab21072bb73bd4c9cb732f51dcc0",
+   "stand": "November 2025",
+   "geprueft": "2026-12-30"
+  },
+  "de-igs28": {
+   "titel": "Kultusministerium Niedersachsen, Inhaltsbereiche Deutsch, Klasse 10 an der IGS, 2028",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=25380&token=1791c3c2b946663d8b9c3f0a7390f79933d364be",
+   "stand": "November 2026",
+   "geprueft": "2026-12-30"
+  },
+  "en": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Englisch, Klasse 10, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=24286&token=506c0e3bae587a7f63ad57f361ef216b5e07c9ed",
+   "stand": "16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma-9": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Mathematik, Klasse 9, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=24289&token=8204398a26cd498e7f0906e5028a3a84eaef054c",
+   "stand": "16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma-10": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Mathematik, Klasse 10, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=24287&token=0e204f310abf3a0cea1296da703d3ae9b1f939a4",
+   "stand": "16.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ma-igs": {
+   "titel": "Kultusministerium Niedersachsen, Inhaltsbereiche Mathematik, Klasse 10 an der IGS, 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=22873&token=a0a31a4876debb4d4b2bc471671b1e00ec0ffcd5",
+   "stand": "Februar 2026",
+   "geprueft": "2026-12-30"
+  },
+  "kc-hs": {
+   "titel": "Kerncurriculum Mathematik Niedersachsen, Hauptschule",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=344",
+   "stand": "Datei vom 30.08.2021",
+   "geprueft": "2026-12-30"
+  },
+  "kc-rs": {
+   "titel": "Kerncurriculum Mathematik Niedersachsen, Realschule",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=255",
+   "stand": "Datei vom 11.08.2020",
+   "geprueft": "2026-12-30"
+  },
+  "kc-igs": {
+   "titel": "Kerncurriculum Mathematik Niedersachsen, Integrierte Gesamtschule",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=235",
+   "stand": "Datei vom 20.01.2020",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Kultusministerium Niedersachsen, Termine für die Abiturprüfungen 2027",
+   "url": "https://www.mk.niedersachsen.de/download/99040/Abiturtermine_2027.pdf",
+   "stand": "28.04.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Kultusministerium Niedersachsen, Termine für die Abiturprüfungen 2028",
+   "url": "https://www.mk.niedersachsen.de/download/89181/Abiturtermine_2028.pdf",
+   "stand": "03.06.2026",
+   "geprueft": "2026-12-30"
+  },
+  "gobak": {
+   "titel": "Verordnung über die Abschlüsse in der gymnasialen Oberstufe Niedersachsen (AVO-GOBAK), §§ 2, 10 und 11",
+   "url": "https://www.mk.niedersachsen.de/download/110382/AVO-GOBAK_und_EB-AVO-GOBAK_Maerz_2025.pdf",
+   "stand": "März 2025",
+   "geprueft": "2026-12-30"
+  },
+  "zeiten": {
+   "titel": "Kultusministerium Niedersachsen, Prüfungszeiten im Abitur 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=25001&token=c8142afe02918d3c03544da83cb7766ff3301e21",
+   "stand": "Datei vom 15.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "de-27": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Deutsch, Abitur 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=14066&token=ecc36d7ac0a1d4ccaa72db0dc77c25f0d7ac018f",
+   "stand": "Mai 2024",
+   "geprueft": "2026-12-30"
+  },
+  "de-28": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Deutsch, Abitur 2028",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=21407&token=5e9d5559dd21995d463d85fe4ce551c3a0727640",
+   "stand": "August 2025",
+   "geprueft": "2026-12-30"
+  },
+  "de-hilf": {
+   "titel": "Kultusministerium Niedersachsen, Hilfsmittel im Abitur, Deutsch",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=10973&token=442e39cff7ca608c9f82eecdadf022dbf46b6f19",
+   "stand": "26.06.2023",
+   "geprueft": "2026-12-30"
+  },
+  "en-27": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Englisch, Abitur 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=16403&token=233cfdbf196bb2ef2021919e6225f30feaf17948",
+   "stand": "Mai 2024",
+   "geprueft": "2026-12-30"
+  },
+  "en-28": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Englisch, Abitur 2028",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=21247&token=5457c1569e84a428df3bdce71fb4180add9853ea",
+   "stand": "Juli 2025",
+   "geprueft": "2026-12-30"
+  },
+  "woerter": {
+   "titel": "Kultusministerium Niedersachsen, Nutzung von Wörterbüchern in Prüfungen",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=7301&token=f51ae75f2446a3d2882c4b0a6062337918cca3ef",
+   "stand": "01.03.2022",
+   "geprueft": "2026-12-30"
+  },
+  "ma-27": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Mathematik, Abitur 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=22173&token=1dd77432a3e33b9a41d9bb3f68480e05a512bdf2",
+   "stand": "September 2025",
+   "geprueft": "2026-12-30"
+  },
+  "ma-28": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Mathematik, Abitur 2028",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=22174&token=9bd63a9dec902ecc9e0882fe02b03635c03d4091",
+   "stand": "September 2025",
+   "geprueft": "2026-12-30"
+  },
+  "ma-bg27": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Mathematik am Beruflichen Gymnasium, Abitur 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=21334&token=3c731319db2a5e1359ae50a5c7cd1d0645abc78e",
+   "stand": "Juli 2025",
+   "geprueft": "2026-12-30"
+  },
+  "ma-bg28": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Mathematik am Beruflichen Gymnasium, Abitur 2028",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=21335&token=2badc65330048ff8d7865000957c4eec362c1633",
+   "stand": "Juli 2025",
+   "geprueft": "2026-12-30"
+  },
+  "fs": {
+   "titel": "Kultusministerium Niedersachsen, Formelsammlungen im Abitur",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=13940&token=1389fd78eff3aa7809ba7e271afa1d8fea1c89b3",
+   "stand": "11.06.2024",
+   "geprueft": "2026-12-30"
+  },
+  "ph-27": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Physik, Abitur 2027",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=20426&token=779d6c06dbd1df91fd2df45544bd044c121471dd",
+   "stand": "Juni 2024",
+   "geprueft": "2026-12-30"
+  },
+  "ph-28": {
+   "titel": "Kultusministerium Niedersachsen, Hinweise Physik, Abitur 2028",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=21173&token=0c47968d191497ce2e860aa11ef880e592dd7155",
+   "stand": "Juli 2025",
+   "geprueft": "2026-12-30"
+  },
+  "versuch": {
+   "titel": "Kultusministerium Niedersachsen, Erlass zu Experimenten im Abitur, Biologie und Chemie",
+   "url": "https://bildungsportal-niedersachsen.de/index.php?eID=dumpFile&t=f&f=22510&token=5463fa4bd1ddf915a9ff2c49ded271cb8e91d3f4",
+   "stand": "01.12.2025",
+   "geprueft": "2026-12-30"
+  },
+  "iqb-hilf": {
+   "titel": "IQB, Hinweise zur Verwendung von Hilfsmitteln",
+   "url": "https://www.iqb.hu-berlin.de/media/documents/Mathematik_Naturwissenschaften_-_Hinweise_zur_Verwendung_von_Hilfsmitteln_-_g%C3%BC_YnUq6lF.pdf",
+   "stand": "01.12.2026",
+   "geprueft": "2026-12-30"
+  },
+  "kc-ma": {
+   "titel": "Kerncurriculum Mathematik Niedersachsen, gymnasiale Oberstufe",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=208",
+   "stand": "2018",
+   "geprueft": "2026-12-30"
+  },
+  "kc-bio": {
+   "titel": "Kerncurriculum Biologie Niedersachsen, gymnasiale Oberstufe",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=359",
+   "stand": "2022",
+   "geprueft": "2026-12-30"
+  },
+  "kc-ch": {
+   "titel": "Kerncurriculum Chemie Niedersachsen, gymnasiale Oberstufe",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=362",
+   "stand": "2022",
+   "geprueft": "2026-12-30"
+  },
+  "kc-ph": {
+   "titel": "Kerncurriculum Physik Niedersachsen, gymnasiale Oberstufe",
+   "url": "https://cuvo.nibis.de/index.php?p=download&upload=363",
+   "stand": "2022",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Sekundarabschluss I (Abschlussarbeiten)",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "ni-hsa",
+   "name": "Hauptschulabschluss",
+   "lang": "Hauptschulabschluss nach Klasse 9",
+   "amtlich": "Abschlussprüfung zum Erwerb des Hauptschulabschlusses",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Hauptschulabschluss",
+   "abschluss": "ESA",
+   "quelle": "avo",
+   "hinweis": "Dazu kommt eine mündliche Prüfung in einem weiteren Fach, das du wählst. Statt der mündlichen Prüfung im Wahlfach kannst du ein Thema ausarbeiten und in einem Gespräch vorstellen. In jedem Fach zählt die Prüfung ein Drittel der Jahresnote. Schlechter als 4 darf höchstens eins deiner Prüfungsfächer sein.",
+   "fuer": [
+    { "schulen": ["Hauptschule"], "klassen": [9], "ueblich": true },
+    { "schulen": ["Oberschule", "Gesamtschule", "Sonstige"], "klassen": [9] }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-27",
+     "termine": [{ "fach": "de", "datum": "2027-05-10", "nach": "2027-05-25" }, { "fach": "ma", "datum": "2027-05-20", "nach": "2027-06-01" }],
+     "dazu": [
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2027-02-03", "bis": "2027-06-22" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-22" }
+     ]
+    },
+    "2028": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-28",
+     "termine": [{ "fach": "de", "datum": "2028-05-22", "nach": "2028-06-02" }, { "fach": "ma", "datum": "2028-05-29", "nach": "2028-06-09" }],
+     "dazu": [
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2028-02-02", "bis": "2028-06-27" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2028-06-20", "bis": "2028-06-27" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "de-9",
+     "gesamt": 135,
+     "hinweis": "Zuerst hast du 15 Minuten, um dir alles anzusehen und einen Wahlteil auszusuchen. Danach laufen die 120 Minuten, los geht es mit dem Hörtext, der zweimal vorgelesen wird. Den Hörteil gibst du ab, sobald du fertig bist. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Hauptteil 1: Hörverstehen", "hilfen": "Rechtschreibwörterbuch", "fehlt": "das Hörverstehen" },
+      { "name": "Hauptteil 2: Lesen und Sprache", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "sprache"] },
+      {
+       "name": "Wahlteil: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "erzählende und appellierende Texte und der innere Monolog"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "ma-9",
+     "hinweis": "Hauptteil 1 gibst du spätestens nach 40 Minuten ab. Bist du früher fertig, hast du mehr Zeit für den Rest. Im Wahlteil bearbeitest du zwei von vier Aufgaben. In der Gesamtzeit stecken 15 Minuten zum Auswählen. Hauptteil 2 und Wahlteil gibt es für den G-Kurs und den E-Kurs. Sie unterscheiden sich nur darin, wie schwer die Aufgaben sind.",
+     "gesamt": 135,
+     "teile": [
+      { "name": "Hauptteil 1", "max": 40, "ohne": true, "hilfen": "nur Geodreieck und Zirkel", "art": ["ohne"] },
+      {
+       "name": "Hauptteil 2 und Wahlteil",
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), vorgegebene Formelsammlung, Geodreieck und Zirkel",
+       "art": ["mit"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["informieren", "stellungnahme"], "quelle": "de-9" },
+    "ma": {
+     "dazu": ["msa-baumdiagramm", "+mehrstufig", "+zweigeraden"],
+     "ohne": ["+dreistufig", "+pyramide", "+aehnlichkeit", "+median", "+modalwert", "+spannweite", "+hochpotenz", "+geradepunkte"],
+     "quelle": ["ma-9", "kc-hs"]
+    }
+   }
   },
   {
-   "id": "abitur",
+   "id": "ni-rsa",
+   "name": "Realschulabschluss",
+   "lang": "Realschulabschluss nach Klasse 10",
+   "amtlich": "Abschlussprüfung im Sekundarbereich I",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Realschulabschluss",
+   "abschluss": "MSA",
+   "quelle": "avo",
+   "hinweis": "Je nach Noten bekommst du den Hauptschulabschluss, den Realschulabschluss oder den Erweiterten Sekundarabschluss I. Mit dem Erweiterten darfst du in die gymnasiale Oberstufe. In Englisch wirst du auch mündlich geprüft, dazu in einem weiteren Fach, das du wählst. Statt der mündlichen Prüfung im Wahlfach kannst du ein Thema ausarbeiten und in einem Gespräch vorstellen. In jedem Fach zählt die Prüfung ein Drittel der Jahresnote. Schlechter als 4 darf höchstens eins deiner Prüfungsfächer sein.",
+   "fuer": [{ "schulen": ["Realschule"], "klassen": [10], "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-10", "nach": "2027-05-25" },
+      { "fach": "en", "datum": "2027-05-14", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-20", "nach": "2027-06-01" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2027-03-01", "bis": "2027-03-19" },
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2027-02-03", "bis": "2027-06-22" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-22" }
+     ]
+    },
+    "2028": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-22", "nach": "2028-06-02" },
+      { "fach": "en", "datum": "2028-05-24", "nach": "2028-06-07" },
+      { "fach": "ma", "datum": "2028-05-29", "nach": "2028-06-09" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2028-02-02", "bis": "2028-04-07" },
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2028-02-02", "bis": "2028-06-27" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2028-06-20", "bis": "2028-06-27" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": "de-rs10",
+     "gesamt": 195,
+     "hinweis": "Zuerst hast du 15 Minuten, um dir alles anzusehen und einen Wahlteil auszusuchen. Danach laufen die 180 Minuten, los geht es mit dem Hörtext, der zweimal abgespielt wird. Den Hörteil gibst du ab, sobald du fertig bist. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Hauptteil 1: Hörverstehen", "hilfen": "Rechtschreibwörterbuch", "fehlt": "das Hörverstehen" },
+      { "name": "Hauptteil 2: Lesen und Sprache", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "sprache"] },
+      {
+       "name": "Wahlteil: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "erzählende und appellierende Texte und der innere Monolog"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "en",
+     "gesamt": 135,
+     "zweimal": true,
+     "hinweis": "Zuerst hast du 15 Minuten, um dir alles anzusehen und deine Schreibaufgabe auszusuchen. Danach läuft die Hördatei einmal durch, die Wiederholungen sind schon drin. Ein Wörterbuch ist auch beim Hören erlaubt, das Land rät aber davon ab. Hören, Lesen und Schreiben zählen ungefähr gleich viel. Es gibt eine Fassung für den G-Kurs und eine für den E-Kurs und die Realschule.",
+     "teile": [
+      {
+       "name": "Listening",
+       "min": 30,
+       "ca": true,
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["hoeren"]
+      },
+      { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["lesen"] },
+      {
+       "name": "Writing",
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["schreiben"],
+       "fehlt": "das Formular und der Text zu einem Bild"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "ma-10",
+     "hinweis": "Hauptteil 1 gibst du spätestens nach 50 Minuten ab. Bist du früher fertig, hast du mehr Zeit für den Rest. Im Wahlteil bearbeitest du zwei von vier Aufgaben. In der Gesamtzeit stecken 15 Minuten zum Auswählen. An der Realschule schreibst du die Fassung für den E-Kurs und die Realschule.",
+     "gesamt": 165,
+     "teile": [
+      { "name": "Hauptteil 1", "max": 50, "ohne": true, "hilfen": "nur Geodreieck, Zirkel und Parabelschablone", "art": ["ohne"] },
+      {
+       "name": "Hauptteil 2 und Wahlteil",
+       "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), vorgegebene Formelsammlung, Geodreieck, Zirkel und Parabelschablone",
+       "art": ["mit"],
+       "fehlt": "der Sinussatz und die Oberfläche von Kegeln"
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["analyse", "informieren", "stellungnahme"], "quelle": "de-rs10" },
+    "en": { "ohne": ["me-mediation"], "quelle": "en" },
+    "ma": { "ohne": ["+dreistufig", "+boxplot", "+modalwert", "+potenzgesetze"], "quelle": ["ma-10", "kc-rs"] }
+   }
+  },
+  {
+   "id": "ni-sek1",
+   "name": "Sekundarabschluss I",
+   "lang": "Sekundarabschluss I nach Klasse 10",
+   "amtlich": "Abschlussprüfung im Sekundarbereich I",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Sekundarabschluss I",
+   "abschluss": "MSA",
+   "niveaus": { "eA": "E-Kurs", "gA": "G-Kurs" },
+   "quelle": "avo",
+   "hinweis": "Je nach Noten bekommst du den Hauptschulabschluss, den Realschulabschluss oder den Erweiterten Sekundarabschluss I. Mit dem Erweiterten darfst du in die gymnasiale Oberstufe. In Englisch wirst du auch mündlich geprüft, dazu in einem weiteren Fach, das du wählst. Statt der mündlichen Prüfung im Wahlfach kannst du ein Thema ausarbeiten und in einem Gespräch vorstellen. In jedem Fach zählt die Prüfung ein Drittel der Jahresnote. Schlechter als 4 darf höchstens eins deiner Prüfungsfächer sein. Im Gymnasialzweig einer Oberschule gibt es keine Abschlussprüfung.",
+   "fuer": [
+    { "schulen": ["Hauptschule"], "klassen": [10], "ueblich": [10] },
+    { "schulen": ["Oberschule", "Sonstige"], "klassen": [10], "ueblich": true }
+   ],
+   "jahre": {
+    "2027": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-10", "nach": "2027-05-25" },
+      { "fach": "en", "datum": "2027-05-14", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-20", "nach": "2027-06-01" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2027-03-01", "bis": "2027-03-19" },
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2027-02-03", "bis": "2027-06-22" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-22" }
+     ]
+    },
+    "2028": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-22", "nach": "2028-06-02" },
+      { "fach": "en", "datum": "2028-05-24", "nach": "2028-06-07" },
+      { "fach": "ma", "datum": "2028-05-29", "nach": "2028-06-09" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2028-02-02", "bis": "2028-04-07" },
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2028-02-02", "bis": "2028-06-27" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2028-06-20", "bis": "2028-06-27" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["de-hs10", "de-rs10"],
+     "gesamt": 195,
+     "hinweis": "Zuerst hast du 15 Minuten, um dir alles anzusehen und einen Wahlteil auszusuchen. Danach laufen die 180 Minuten, los geht es mit dem Hörtext, der zweimal abgespielt wird. Den Hörteil gibst du ab, sobald du fertig bist. Wie lange ein Teil dauert, ist nicht vorgegeben. Es gibt eine Fassung für die Hauptschule und eine für die Realschule.",
+     "teile": [
+      { "name": "Hauptteil 1: Hörverstehen", "hilfen": "Rechtschreibwörterbuch", "fehlt": "das Hörverstehen" },
+      { "name": "Hauptteil 2: Lesen und Sprache", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "sprache"] },
+      {
+       "name": "Wahlteil: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "erzählende und appellierende Texte und der innere Monolog"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "en",
+     "gesamt": 135,
+     "zweimal": true,
+     "hinweis": "Zuerst hast du 15 Minuten, um dir alles anzusehen und deine Schreibaufgabe auszusuchen. Danach läuft die Hördatei einmal durch, die Wiederholungen sind schon drin. Ein Wörterbuch ist auch beim Hören erlaubt, das Land rät aber davon ab. Hören, Lesen und Schreiben zählen ungefähr gleich viel. Es gibt eine Fassung für den G-Kurs und eine für den E-Kurs und die Realschule.",
+     "teile": [
+      {
+       "name": "Listening",
+       "min": 30,
+       "ca": true,
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["hoeren"]
+      },
+      { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["lesen"] },
+      {
+       "name": "Writing",
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["schreiben"],
+       "fehlt": "das Formular und der Text zu einem Bild"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "ma-10",
+     "hinweis": "Hauptteil 1 gibst du spätestens nach 50 Minuten ab. Bist du früher fertig, hast du mehr Zeit für den Rest. Im Wahlteil bearbeitest du zwei von vier Aufgaben. In der Gesamtzeit stecken 15 Minuten zum Auswählen. Im Realschulzweig einer Oberschule schreibst du immer die Fassung für den E-Kurs.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 165,
+       "teile": [
+        { "name": "Hauptteil 1", "max": 50, "ohne": true, "hilfen": "nur Geodreieck, Zirkel und Parabelschablone", "art": ["ohne"] },
+        {
+         "name": "Hauptteil 2 und Wahlteil",
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), vorgegebene Formelsammlung, Geodreieck, Zirkel und Parabelschablone",
+         "art": ["mit"],
+         "fehlt": "der Sinussatz und die Oberfläche von Kegeln"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 165,
+       "teile": [
+        { "name": "Hauptteil 1", "max": 50, "ohne": true, "hilfen": "nur Geodreieck, Zirkel und Parabelschablone", "art": ["ohne"] },
+        {
+         "name": "Hauptteil 2 und Wahlteil",
+         "hilfen": "Taschenrechner (nicht grafikfähig, nicht programmierbar), vorgegebene Formelsammlung, Geodreieck, Zirkel und Parabelschablone",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["analyse", "informieren", "stellungnahme"], "quelle": ["de-hs10", "de-rs10"] },
+    "en": { "ohne": ["me-mediation"], "quelle": "en" },
+    "ma": {
+     "ohne": ["+dreistufig", "+boxplot", "+modalwert", "+potenzgesetze"],
+     "gA": { "ohne": ["+quadratgleichung", "+scheitelform", "+binom"] },
+     "quelle": ["ma-10", "kc-hs", "kc-rs"]
+    }
+   }
+  },
+  {
+   "id": "ni-sek1-igs",
+   "name": "Sekundarabschluss I",
+   "lang": "Sekundarabschluss I nach Klasse 10",
+   "amtlich": "Abschlussprüfung im Sekundarbereich I",
+   "kurz": "Abschlussprüfung",
+   "bis": "zum Sekundarabschluss I",
+   "abschluss": "MSA",
+   "niveaus": { "eA": "E-Kurs", "gA": "G-Kurs" },
+   "quelle": "avo",
+   "hinweis": "Je nach Noten bekommst du den Hauptschulabschluss, den Realschulabschluss oder den Erweiterten Sekundarabschluss I. Mit dem Erweiterten darfst du in die gymnasiale Oberstufe. In Englisch wirst du auch mündlich geprüft, dazu in einem weiteren Fach, das du wählst. Statt der mündlichen Prüfung im Wahlfach kannst du ein Thema ausarbeiten und in einem Gespräch vorstellen. In jedem Fach zählt die Prüfung ein Drittel der Jahresnote. Schlechter als 4 darf höchstens eins deiner Prüfungsfächer sein. Deutsch und Mathe stehen hier so, wie sie an der Integrierten Gesamtschule (IGS) sind. An der Kooperativen (KGS) schreibst du im Haupt- und Realschulzweig an denselben Tagen die Aufgaben der Haupt- und Realschule. Im Gymnasialzweig gibt es keine Prüfung.",
+   "fuer": [{ "schulen": ["Gesamtschule"], "klassen": [10], "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-27",
+     "termine": [
+      { "fach": "de", "datum": "2027-05-10", "nach": "2027-05-25" },
+      { "fach": "en", "datum": "2027-05-14", "nach": "2027-05-28" },
+      { "fach": "ma", "datum": "2027-05-20", "nach": "2027-06-01" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2027-03-01", "bis": "2027-03-19" },
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2027-02-03", "bis": "2027-06-22" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-22" }
+     ]
+    },
+    "2028": {
+     "uhr": "zwischen 8:00 und 8:15",
+     "quelle": "ab-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-05-22", "nach": "2028-06-02" },
+      { "fach": "en", "datum": "2028-05-24", "nach": "2028-06-07" },
+      { "fach": "ma", "datum": "2028-05-29", "nach": "2028-06-09" }
+     ],
+     "dazu": [
+      { "name": "Englisch mündlich", "von": "2028-02-02", "bis": "2028-04-07" },
+      { "name": "Mündliche Prüfung in deinem Wahlfach", "von": "2028-02-02", "bis": "2028-06-27" },
+      { "name": "Zusätzliche mündliche Prüfungen", "von": "2028-06-20", "bis": "2028-06-27" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": ["de-igs27", "de-igs28", "eb-avo"],
+     "gesamt": 195,
+     "teile": [
+      {
+       "name": "Eine von zwei Aufgaben",
+       "min": 195,
+       "hilfen": "Wörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "Aufgaben zu den Pflichtlektüren, zu Naturlyrik und zum Drama"
+      }
+     ],
+     "hinweis": "In der Zeit stecken 15 Minuten zum Auswählen. Du gibst einen Text wieder, untersuchst ihn und schreibst, was du davon hältst. Themen 2027: ein Roman, Naturlyrik oder Sachtexte zur Frage, wie Sprache die Gesellschaft spiegelt. Themen 2028: ein Roman, ein Drama oder Sachtexte zur Zukunft der Arbeit. G-Kurs und E-Kurs bekommen verschiedene Aufgaben.",
+     "lektuere": {
+      "2027": "„22 Bahnen“ (Caroline Wahl), dazu Gedichte und Liedtexte zur Natur, die deine Schule mit euch liest.",
+      "2028": "„Wer ist Edward Moon?“ (Sarah Crossan) und „Furor“ (Lutz Hübner und Sarah Nemitz)."
+     }
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": "en",
+     "gesamt": 135,
+     "zweimal": true,
+     "hinweis": "Zuerst hast du 15 Minuten, um dir alles anzusehen und deine Schreibaufgabe auszusuchen. Danach läuft die Hördatei einmal durch, die Wiederholungen sind schon drin. Ein Wörterbuch ist auch beim Hören erlaubt, das Land rät aber davon ab. Hören, Lesen und Schreiben zählen ungefähr gleich viel. Es gibt eine Fassung für den G-Kurs und eine für den E-Kurs und die Realschule.",
+     "teile": [
+      {
+       "name": "Listening",
+       "min": 30,
+       "ca": true,
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["hoeren"]
+      },
+      { "name": "Reading", "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)", "art": ["lesen"] },
+      {
+       "name": "Writing",
+       "hilfen": "zweisprachiges Wörterbuch (elektronisch nur, wenn ihr es im Unterricht benutzt)",
+       "art": ["schreiben"],
+       "fehlt": "das Formular und der Text zu einem Bild"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": "ma-igs",
+     "hinweis": "Der erste Teil bringt ungefähr ein Drittel der Punkte. In den 115 Minuten stecken 15 Minuten zum Auswählen.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Teil ohne Hilfsmittel", "min": 50, "ohne": true, "hilfen": "nur Geodreieck und Zirkel", "art": ["ohne"] },
+        {
+         "name": "Pflichtteil und Wahlteil",
+         "min": 115,
+         "hilfen": "grafikfähiger Taschenrechner, vorgegebene Formelsammlung, Zeichengeräte",
+         "art": ["mit"],
+         "fehlt": "die Vierfeldertafel"
+        }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Teil ohne Hilfsmittel", "min": 50, "ohne": true, "hilfen": "nur Geodreieck und Zirkel", "art": ["ohne"] },
+        {
+         "name": "Pflichtteil und Wahlteil",
+         "min": 115,
+         "hilfen": "wissenschaftlicher oder grafikfähiger Taschenrechner (legt deine Schule fest), vorgegebene Formelsammlung, Zeichengeräte",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["analyse"], "quelle": ["de-igs27", "de-igs28"] },
+    "en": { "ohne": ["me-mediation"], "quelle": "en" },
+    "ma": {
+     "ohne": ["ma-statistik", "+aehnlichkeit", "+potenzgesetze"],
+     "gA": { "ohne": ["ma-quadratisch", "ma-exponentiell", "+parabel", "+binom", "+wachstumskontext"] },
+     "quelle": ["ma-igs", "kc-igs"]
+    }
+   }
+  },
+  {
+   "id": "ni-abitur",
    "name": "Abitur",
+   "quelle": "gobak",
+   "hinweis": "Schriftlich schreibst du deine ersten vier Prüfungsfächer: drei auf erhöhtem und eins auf grundlegendem Niveau. Die Prüfung im vierten kannst du durch eine besondere Lernleistung ersetzen. Im fünften Fach wirst du mündlich geprüft, auf Wunsch mit einer Präsentation.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gesamtschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "jahre": {
+    "2027": {
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "gesch", "datum": "2027-04-07", "nach": "2027-05-11" },
+      { "fach": "erd", "name": "Erdkunde", "datum": "2027-04-13", "nach": "2027-05-24" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-20" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-25" },
+      { "fach": "pol", "name": "Politik-Wirtschaft", "datum": "2027-04-21", "nach": "2027-05-26" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-21" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-27" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-31" },
+      { "fach": "ch", "datum": "2027-05-13", "nach": "2027-06-03" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2027-05-19", "bis": "2027-06-07" },
+      { "name": "Mündliche Nachprüfungen", "von": "2027-06-28", "bis": "2027-06-30" }
+     ]
+    },
+    "2028": {
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-24" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-30" },
+      { "fach": "gesch", "datum": "2028-05-02", "nach": "2028-05-23" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-06-08" },
+      { "fach": "erd", "name": "Erdkunde", "datum": "2028-05-04", "nach": "2028-06-02" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-06-09" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-06-19" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-06-14" },
+      { "fach": "pol", "name": "Politik-Wirtschaft", "datum": "2028-05-15", "nach": "2028-06-07" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2028-05-29", "bis": "2028-06-19" },
+      { "name": "Mündliche Nachprüfungen", "von": "2028-07-03", "bis": "2028-07-05" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "de-27", "de-28", "de-hilf"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Auswählen ist dabei. 2027 geht es in einer der vier um Sprache in Politik und Gesellschaft. 2028 ist eine zur Literatur um 1800 mit der Romantik und eine zur Kommunikation in analogen und digitalen Medien.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, Fremdwörterlexikon, die Pflichtlektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, Fremdwörterlexikon, die Pflichtlektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der Runenberg“ (Tieck), „Die Bergwerke zu Falun“ (E. T. A. Hoffmann) und „Heimsuchung“ (Erpenbeck). Auf erhöhtem Niveau dazu „Des Lebens Überfluß“ (Tieck) und „Sibirien“ (Erpenbeck).",
+      "2028": "„Dschinns“ (Aydemir). Auf erhöhtem Niveau dazu „Am Beispiel meines Bruders“ (Timm)."
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["zeiten", "en-27", "en-28"],
+     "hinweis": "Bei der Textaufgabe wählst du eine von zwei. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Textaufgabe", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Textaufgabe", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["ma-27", "ma-28", "fs", "woerter"],
+     "hinweis": "Teil A: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem drei Pflichtaufgaben und zwei zur Wahl. Teil B: je eine von zwei Aufgaben zu Analysis, Stochastik und Geometrie. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch und Fremdwörterlexikon", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "grafikfähiger Taschenrechner oder CAS (legt deine Schule fest), Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch und Fremdwörterlexikon", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "grafikfähiger Taschenrechner oder CAS (legt deine Schule fest), Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"],
+         "fehlt": "Ebenen in Parameterform"
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "versuch", "iqb-hilf", "woerter"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ],
+       "hinweis": "Auf erhöhtem Niveau gehört zu einer der vier Aufgaben ein Experiment, wenn deine Schule das einrichten kann."
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "versuch", "iqb-hilf", "fs", "woerter"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ],
+       "hinweis": "Auf erhöhtem Niveau gehört zu einer der vier Aufgaben ein Experiment, wenn deine Schule das einrichten kann."
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "ph-27", "woerter"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ],
+       "hinweis": "Hast du den Kurs „mit Experimentieren“, gehört zu einer der vier Aufgaben ein Experiment."
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational", "st-hypothesentest", "+hypothese", "+kreuzprodukt"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "ma-27" },
+     "gA": {
+      "ohne": ["+ebenenform", "+ebenenwinkel", "+winkelebene"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "ma-27" }
+     },
+     "quelle": ["ma-27", "ma-28", "kc-ma"]
+    },
+    "bio": { "ohne": ["+crispr"], "gA": { "dazu": ["+pcr"] }, "quelle": "kc-bio" },
+    "ch": { "gA": { "ohne": ["+gleichgewichtskonstante", "+akku"] }, "quelle": "kc-ch" },
+    "ph": { "dazu": ["+kernphysik"], "ohne": ["+kernenergie"], "quelle": ["ph-27", "ph-28", "kc-ph"] }
+   }
+  },
+  {
+   "id": "ni-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": ["gobak", "abi-27", "abi-28"],
+   "hinweis": "Schriftlich schreibst du deine ersten vier Prüfungsfächer: drei auf erhöhtem und eins auf grundlegendem Niveau. Die Prüfung im vierten kannst du durch eine besondere Lernleistung ersetzen. Im fünften Fach wirst du mündlich geprüft, auf Wunsch mit einer Präsentation. Beim Termin „Berufliches Fach“ geht es um Ernährung, Gesundheit-Pflege, Pädagogik-Psychologie, Mechatronik und Betriebswirtschaft mit Rechnungswesen-Controlling. Der Termin für Volkswirtschaft gilt auch für Betriebs- und Volkswirtschaft.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Anforderungsniveau", "gA": "grundlegendes Anforderungsniveau" },
+   "jahre": {
+    "2027": {
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "gesch", "datum": "2027-04-07", "nach": "2027-05-11" },
+      { "fach": "erd", "name": "Erdkunde", "datum": "2027-04-13", "nach": "2027-05-24" },
+      { "fach": "bio", "datum": "2027-04-16", "nach": "2027-05-20" },
+      { "fach": "ph", "datum": "2027-04-20", "nach": "2027-05-25" },
+      { "fach": "pol", "name": "Politik-Wirtschaft", "datum": "2027-04-21", "nach": "2027-05-26" },
+      { "fach": "de", "datum": "2027-04-27", "nach": "2027-05-21" },
+      { "fach": "en", "datum": "2027-04-30", "nach": "2027-05-27" },
+      { "fach": "ma", "datum": "2027-05-05", "nach": "2027-05-31" },
+      { "fach": "ch", "datum": "2027-05-13", "nach": "2027-06-03" },
+      { "fach": "profil", "name": "Berufliches Fach", "datum": "2027-04-08", "nach": "2027-05-12" },
+      { "fach": "wi", "name": "Volkswirtschaft", "niveau": "gA", "datum": "2027-04-21", "nach": "2027-05-28" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2027-05-19", "bis": "2027-06-07" },
+      { "name": "Mündliche Nachprüfungen", "von": "2027-06-28", "bis": "2027-06-30" }
+     ]
+    },
+    "2028": {
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "de", "datum": "2028-04-26", "nach": "2028-05-24" },
+      { "fach": "en", "datum": "2028-04-28", "nach": "2028-05-30" },
+      { "fach": "gesch", "datum": "2028-05-02", "nach": "2028-05-23" },
+      { "fach": "ma", "datum": "2028-05-03", "nach": "2028-06-08" },
+      { "fach": "erd", "name": "Erdkunde", "datum": "2028-05-04", "nach": "2028-06-02" },
+      { "fach": "bio", "datum": "2028-05-09", "nach": "2028-06-09" },
+      { "fach": "ph", "datum": "2028-05-10", "nach": "2028-06-19" },
+      { "fach": "ch", "datum": "2028-05-11", "nach": "2028-06-14" },
+      { "fach": "pol", "name": "Politik-Wirtschaft", "datum": "2028-05-15", "nach": "2028-06-07" },
+      { "fach": "profil", "name": "Berufliches Fach", "datum": "2028-05-04", "nach": "2028-05-29" },
+      { "fach": "wi", "name": "Volkswirtschaft", "niveau": "gA", "datum": "2028-05-15", "nach": "2028-06-07" }
+     ],
+     "dazu": [
+      { "name": "Mündliche Prüfungen", "von": "2028-05-29", "bis": "2028-06-19" },
+      { "name": "Mündliche Nachprüfungen", "von": "2028-07-03", "bis": "2028-07-05" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "de-27", "de-28", "de-hilf"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Auswählen ist dabei. 2027 geht es in einer der vier um Sprache in Politik und Gesellschaft. 2028 ist eine zur Literatur um 1800 mit der Romantik und eine zur Kommunikation in analogen und digitalen Medien.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 315,
+         "hilfen": "Rechtschreibwörterbuch, Fremdwörterlexikon, die Pflichtlektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Eine von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Rechtschreibwörterbuch, Fremdwörterlexikon, die Pflichtlektüren",
+         "art": ["aufsatz"]
+        }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der Runenberg“ (Tieck), „Die Bergwerke zu Falun“ (E. T. A. Hoffmann) und „Heimsuchung“ (Erpenbeck). Auf erhöhtem Niveau dazu „Des Lebens Überfluß“ (Tieck) und „Sibirien“ (Erpenbeck).",
+      "2028": "„Dschinns“ (Aydemir). Auf erhöhtem Niveau dazu „Am Beispiel meines Bruders“ (Timm)."
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": ["zeiten", "en-27", "en-28"],
+     "hinweis": "Bei der Textaufgabe wählst du eine von zwei. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Textaufgabe", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] },
+        { "name": "Textaufgabe", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": ["ma-bg27", "ma-bg28", "woerter"],
+     "hinweis": "Teil A: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem drei Pflichtaufgaben und zwei zur Wahl. Teil B: je eine von zwei Aufgaben zu Analysis, Stochastik und Geometrie. Die Zeit zum Auswählen ist dabei. Im Schwerpunkt Wirtschaft kommen Matrizen und gebrochen-rationale Funktionen dran, im Schwerpunkt Technik nicht. Frag nach, welchen deine Schule hat.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "hinweis": "2028 gibst du Teil A spätestens nach 100 Minuten ab.",
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch und Fremdwörterlexikon", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "CAS, gedruckte Formelsammlung aus dem Unterricht, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "hinweis": "2028 gibst du Teil A spätestens nach 90 Minuten ab.",
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Rechtschreibwörterbuch und Fremdwörterlexikon", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "CAS, gedruckte Formelsammlung aus dem Unterricht, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"],
+         "fehlt": "Ebenen in Parameterform"
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "versuch", "iqb-hilf", "woerter"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ],
+       "hinweis": "Auf erhöhtem Niveau gehört zu einer der vier Aufgaben ein Experiment, wenn deine Schule das einrichten kann."
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "versuch", "iqb-hilf", "fs", "woerter"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ],
+       "hinweis": "Auf erhöhtem Niveau gehört zu einer der vier Aufgaben ein Experiment, wenn deine Schule das einrichten kann."
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027],
+     "quelle": ["zeiten", "ph-27", "woerter"],
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ],
+       "hinweis": "Hast du den Kurs „mit Experimentieren“, gehört zu einer der vier Aufgaben ein Experiment."
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 255,
+         "hilfen": "Taschenrechner aus dem Unterricht, Formelsammlung des IQB, Rechtschreibwörterbuch, Fremdwörterlexikon",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["st-hypothesentest", "+hypothese"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "ma-bg27" },
+     "gA": {
+      "ohne": ["+ebenenform", "+ebenenwinkel", "+winkelebene", "+kreuzprodukt", "+uebergang"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "ma-bg27" }
+     },
+     "quelle": ["ma-bg27", "ma-bg28", "kc-ma"]
+    },
+    "bio": { "ohne": ["+crispr"], "gA": { "dazu": ["+pcr"] }, "quelle": "kc-bio" },
+    "ch": { "gA": { "ohne": ["+gleichgewichtskonstante", "+akku"] }, "quelle": "kc-ch" },
+    "ph": { "dazu": ["+kernphysik"], "ohne": ["+kernenergie"], "quelle": ["ph-27", "ph-28", "kc-ph"] }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9],
+   "satz": "Am Gymnasium gibt es in Niedersachsen nach Klasse 9 keine Abschlussprüfung. Verlässt du die Schule, kann der Hauptschulabschluss auch ohne Prüfung im Abgangszeugnis stehen.",
+   "quelle": "avo"
+  },
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [10],
+   "satz": "Am Gymnasium gibt es in Niedersachsen nach Klasse 10 keine Abschlussprüfung. Verlässt du danach die Schule, steht dein Abschluss im Abgangszeugnis. Welcher das ist, hängt nur von deinen Noten ab.",
+   "quelle": "avo"
   }
  ]
 }

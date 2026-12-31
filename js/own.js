@@ -49,7 +49,9 @@ export function renderOwn(view) {
 }
 
 function newTopic(mode = '') {
-  const t = { id: uid('ot-'), subject: own().subjects[0] ? own().subjects[0].id : '', name: 'Neues Thema', kind: 'vocab', langA: 'Latein', langB: 'Deutsch', created: Date.now(), cards: [] };
+  // Fach und Sprachen vom letzten Vokabel-Thema übernehmen, beim ersten Mal trägt man sie selbst ein
+  const last = own().topics.filter(x => x.kind === 'vocab').pop() || { subject: (own().subjects[0] || {}).id || '', langA: '', langB: 'Deutsch' };
+  const t = { id: uid('ot-'), subject: last.subject, name: 'Neues Thema', kind: 'vocab', langA: last.langA, langB: last.langB, created: Date.now(), cards: [] };
   own().topics.push(t);
   infoOpen = t.id;
   changed();

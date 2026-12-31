@@ -2,7 +2,7 @@
 import { store, dayKey, dayNum } from './store.js';
 import { isUnlocked as lockOpen, showLock } from './lock.js';
 import { loadContent, content, syncOwn } from './content.js';
-import { migrateToFsrs, refreshUnlocks, kidMode } from './learn.js';
+import { migrateToFsrs, migrateThemen, refreshUnlocks, kidMode } from './learn.js';
 import { startRouter, navigate, currentPath, overlayOpen, onOverlaysClosed } from './nav.js';
 import { h, openSheet, closeSheet, backBar, toast } from './ui.js';
 import { parseDuel, receiveDuel, renderDuel } from './duel.js';
@@ -16,12 +16,12 @@ import { renderSpick } from './spick.js';
 import { renderProbe, setNeu } from './probe.js';
 import { anschluss, renderGeneralprobe } from './gp-start.js';
 import { oeffneLauf } from './gp-lauf.js';
-import { aktiver, ladeVersuch, gebraucht, bereit, offeneArbeit } from './gp-versuch.js';
+import { aktiver, ladeVersuch, gebraucht, bereit, offeneArbeit, liste as versuche } from './gp-versuch.js';
 import { probenListe, aufraeumen } from './gp-daten.js';
 import { renderPlan } from './fahrplan.js';
 import { renderAlbum } from './album.js';
 import { renderHub, renderSettings, renderAdvanced, renderHelp, applyLook, exportProgress } from './hub.js';
-import { renderSetup, renderProfile, needsSetup } from './profile.js';
+import { renderSetup, renderProfile, needsSetup, migrateProfile, FAECHER } from './profile.js';
 import { renderFocus } from './focus.js';
 import { renderMistakes, renderSearch, renderWeek, updateSnap, helpOnce } from './review.js';
 import { renderOwn, renderOwnTopic } from './own.js';
@@ -49,7 +49,9 @@ async function start() {
   catch (e) { view.textContent = 'Inhalte konnten nicht geladen werden.'; console.error(e); document.getElementById('app').hidden = false; return; }
   syncOwn(store.state.own);
   migrateExamDate();
+  migrateProfile((await versuche().catch(() => [])).length > 0); // Angaben aus älteren Fassungen, neue Prüfungen und Termine
   migrateToFsrs(); // alter Fortschritt → FSRS-Karten (einmalig)
+  migrateThemen(); // Lernstand doppelter Themen zusammenführen (einmalig)
   refreshUnlocks();
   updateSnap();
   const laeuft = await generalprobe();
@@ -151,7 +153,7 @@ const ALIAS = { zap: 'pruefen', mehr: 'profil' };
 const PAGES = {
   heute: a => renderHome(view, a), ergebnis: () => renderResult(view), flamme: () => renderFlame(view), fokus: () => renderFocus(view),
   karte: () => renderMap(view), wiederholen: a => renderRepeat(view, a),
-  pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: a => renderModule(view, a), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => (['de', 'ma', 'en'].includes(a) ? renderProbe(view, a, sub) : renderGeneralprobe(view, a, sub)), spickzettel: a => renderSpick(view, a),
+  pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: (a, sub) => renderModule(view, a, sub), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => (FAECHER.some(f => f[0] === a) ? renderProbe(view, a, sub) : renderGeneralprobe(view, a, sub)), spickzettel: a => renderSpick(view, a),
   album: () => { renderAlbum(view, { openSheet }); addHelp('album', 1); },
   profil: () => renderHub(view, ui), angaben: () => renderProfile(view), einstellungen: () => renderSettings(view), erweitert: () => renderAdvanced(view),
   rueckblick: () => renderWeek(view), stoff: (a, sub) => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)), fehler: () => renderMistakes(view), suche: a => renderSearch(view, a || ''),

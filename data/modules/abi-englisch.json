@@ -3,6 +3,7 @@
  "name": "Abitur Englisch",
  "long": "Writing, mediation, listening and topics · nach den KMK-Bildungsstandards",
  "region": "alle Bundesländer",
+ "baukasten": "abitur",
  "suggest": {
   "examTypes": [
    "Abitur"
@@ -15,10 +16,11 @@
  "sections": [
   {
    "title": "Operators and task types",
-   "note": "Was die Aufgabe verlangt: Anforderungsbereiche I–III. Zeiten, Hilfsmittel und Gewichtung der Prüfungsteile legt dein Land fest.",
+   "note": "Was die Aufgabe verlangt: Anforderungsbereiche I–III.",
    "topics": [
     "ae-operators"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Text analysis: fiction, non-fiction, film",
@@ -30,10 +32,7 @@
     "ae-film",
     "abi-en-analysis"
    ],
-   "writing": [
-    "w-en-continue",
-    "w-en-ending"
-   ]
+   "fach": "en"
   },
   {
    "title": "Writing: comment and formal texts",
@@ -43,16 +42,15 @@
     "abi-en-comment",
     "en-falsefriends"
    ],
-   "writing": [
-    "w-en-comment"
-   ]
+   "fach": "en"
   },
   {
    "title": "Mediation (German → English)",
    "note": "Relevante Informationen für Adressat und Zweck auswählen, deutsche Begriffe erklären statt übersetzen.",
    "topics": [
     "ae-mediation"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Listening",
@@ -60,7 +58,8 @@
    "topics": [
     "ae-listening",
     "en-hoeren"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Topics",
@@ -73,7 +72,16 @@
     "ae-englishworld",
     "ae-dystopia",
     "ae-identity"
-   ]
+   ],
+   "fach": "en"
   }
- ]
+ ],
+ "arten": {
+  "hoeren": [
+   "ae-listening"
+  ],
+  "sprachmittlung": [
+   "ae-mediation"
+  ]
+ }
 }

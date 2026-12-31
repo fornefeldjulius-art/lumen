@@ -1,10 +1,15 @@
-# Lernpakete und Länder-Profile
+# Lernpakete und Angaben der Bundesländer
 
 Zwei Ebenen:
 
 1. **Kern-Pakete** (`content/packs/<id>.json`): Lernstoff nach den KMK-Bildungsstandards, bundesweit gültig.
-2. **Länder-Profile** (`content/laender/<Kürzel>.json`): Prüfungsname, Teile, Zeiten, Hilfsmittel. Nur sichere
-   Angaben, sonst leer und `"verifiziert": false`.
+2. **Bundesländer** (`content/laender/<Kürzel>.json`): welche zentralen Prüfungen es gibt, wer sie schreibt, Termine, Teile,
+   Zeiten, Hilfsmittel und Stoff. Nur aus amtlichen Quellen. Was nicht veröffentlicht ist, bleibt leer, und Lumen sagt das.
+
+`data/regeln.json` enthält die Merksätze für den Spickzettel, je Thema eine Liste. Gehört ein Satz zu einer Aufgabenart, die nicht
+in jeder Prüfung drankommt, steht dort `{ "merkmal": "binom", "text": "(a + b)² = …" }`. Fällt das Merkmal für eine Prüfung weg,
+fehlt auch der Satz auf dem Spickzettel. `merkmal` darf eine Liste sein, dann muss alles davon wegfallen. `wie` leiht einem Thema
+die Sätze eines anderen.
 
 Nach jeder Änderung: `node scripts/check-content.js` (0 Fehler nötig). Ein einzelnes Paket vorab prüfen:
 `node scripts/check-content.js pfad/zum/paket.json`. Neue Pakete in `content/packs/index.json` eintragen.
@@ -71,16 +76,74 @@ Hörtexte stehen im Paket unter `hoertexte` und werden von der Sprachausgabe des
 
 Alle Texte werden nur als reiner Text angezeigt, nie als HTML.
 
-## Länder-Profil
+## Bundesland
+
+Regeln: Eine Zahl kommt nur hinein, wenn sie im amtlichen Dokument selbst gelesen wurde (Ministerium, Landesinstitut,
+Bildungsserver, Amtsblatt, Landesrecht). Nichts aus dem Gedächtnis, nichts von einem anderen Land, nichts aus privaten Seiten.
+`js/schule.js` sucht zu jedem Profil die Prüfungen heraus, `js/pruefung.js` macht daraus Modul, Termine, Stoff und Übungsprobe.
+Kein Land hat im Code einen Sonderfall.
 
 ```json
-{ "land": "NW", "name": "Nordrhein-Westfalen", "pruefungen": [
-  { "id": "zp10-msa-deutsch", "name": "ZP10 Deutsch · Mittlerer Schulabschluss", "abschluss": "MSA", "fach": "deutsch", "jahr": 2026,
-    "teile": [ { "name": "Erster Prüfungsteil", "minuten": 30, "hilfsmittel": "…", "formate": [] } ],
-    "bonuszeit": { "minuten": 10, "teil": "…" }, "auswahlzeit": null,
-    "verifiziert": true, "quelle": "…" } ] }
+{ "land": "BW", "name": "Baden-Württemberg",
+  "quellen": {                              // jede Angabe verweist auf einen Schlüssel von hier
+    "rs-ausf": { "titel": "Kultusministerium …, Ausführungsbestimmungen 2027", "url": "https://…", "stand": "07.09.2026", "geprueft": "2026-12-30" } },
+  "pruefungen": [ {
+    "id": "bw-rsa",                         // bleibt für immer gleich, daran hängen Termine, Fahrplan und Ziel
+    "ziel": "Abitur",                       // nur beim Abitur und der ZP10, sonst ist die id das Ziel
+    "name": "Realschulabschlussprüfung",    // „lang“: Name in der Zielfrage, „amtlich“: Titel des Aufklappers, falls anders
+    "kurz": "Abschlussprüfung",             // vor dem Fach im Kalender: „Abschlussprüfung Mathe“
+    "bis": "zur Realschulabschlussprüfung", // „Fahrplan bis …“
+    "abschluss": "MSA",                     // ESA | MSA | Abitur, bestimmt den Stoff (data/stoff.json)
+    "hinweis": "Ein Satz, der über allem steht.", "quelle": "wege",
+    "fuer": [ { "schulen": ["Realschule"], "klassen": [10], "ueblich": [9, 10] } ],
+    "jahre": { "2027": { "uhr": "9:00", "quelle": "rs-termine",
+      "termine": [ { "fach": "de", "datum": "2027-04-27", "nach": "2027-06-03" } ],
+      "dazu": [ { "name": "Mündliche Prüfung", "von": "2027-06-28", "bis": "2027-07-09" } ] } },
+    "faecher": { "ma": { "gilt": [2027], "quelle": "rs-ausf", "hinweis": "…", "teile": [
+      { "name": "Teil A1", "min": 45, "ohne": true, "hilfen": "nur Zeichengeräte", "pause": 20, "art": ["ohne"] },
+      { "name": "Teil A2 und Wahlteil B", "min": 165, "hilfen": "Taschenrechner, Formelsammlung", "art": ["mit"] } ] } },
+    "stoff": { "ma": { "ohne": ["ma-trigo", "+median"], "quelle": "bp-ma" } } } ],
+  "keine": [ { "schulen": ["Gymnasium"], "klassen": [9, 10], "satz": "Am Gymnasium gibt es …", "quelle": "wege" } ] }
 ```
 
-- `abschluss`: ESA | MSA | Abitur. `verifiziert: true` nur mit `quelle` und vollständigen Teilen.
-- Pflichtlektüren und Jahresschwerpunkte gehören **nicht** hierher: Jeder trägt sie in der App unter
-  Profil → „Meine Schwerpunktthemen“ selbst ein.
+- `fuer`: Schulformen wie in `js/schule.js` („Sonstige“ = andere Schule, „Berufliches Gymnasium“ = Berufskolleg mit diesem
+  Bildungsgang), `klassen` als Liste oder `"ende"` (letzte Klasse vor dem Abitur), `g8: true` oder `false`, falls es darauf
+  ankommt. `ueblich` belegt das Ziel vor: `true` oder die Klassen, in denen das gilt. `kann: true`: An dieser Schulform schreibt sie nur,
+  wer sie ausnahmsweise braucht (am Gymnasium ohne Versetzung). Dann steht dort der Satz aus `keine`, und man kann sie als Ziel wählen.
+- `jahre`: Schlüssel ist das Kalenderjahr der Prüfung. Fehlt es (oder ist `jahre` leer), fragt Lumen im Schuljahr der Prüfung bei jedem
+  schriftlichen Fach nach dem Tag. Mit dem eingetragenen Tag gibt es den Fahrplan wie überall. `uhr` und `nach` fehlen, wenn das Land sie nicht nennt. Beginnen die Fächer
+  zu verschiedenen Zeiten, steht bei `uhr` ein Objekt: `{ "de": "8:00", "*": "8:30" }`, `*` für alle übrigen. Legt die Schule den Beginn
+  in einem Rahmen fest, geht auch `"zwischen 8:00 und 8:15"` oder `"spätestens 9:00"`. Nennt das Land zu einem Fach nur den Zeitraum, steht beim Termin `von`
+  und `bis` statt `datum`. Lumen fragt dann beim Eintragen nach dem Tag. Beim Termin gibt `name` einen eigenen Fachnamen, `niveau` das
+  Niveau (`eA`, `gA`), `einzeln: true` heißt: Fach zur Wahl, wird einzeln eingetragen.
+  `quelle` darf eine Liste sein, wenn der Beginn in einem anderen Dokument steht als die Termine.
+- `wahl: true`: Fächer sucht man sich aus (Abitur), jeder Termin wird einzeln eingetragen. `niveaus` nennt die Namen des Landes:
+  `{ "eA": "Leistungskurs", "gA": "Grundkurs" }`. Zwei Niveaus gehen in jeder Prüfung, auch in Klasse 10 (Bremen: „erweitertes Niveau“).
+  Die Wahl steht im Profil unter `niveau`, außerhalb des Abiturs mit dem Abschluss davor (`MSA-ma`), damit sie nicht ins Abitur rutscht.
+- `faecher`: `gilt` sind die Jahre, für die das Dokument gilt. Fehlt das eigene Jahr, zeigt Lumen die Angaben mit der Jahreszahl.
+  `quelle` darf hier auch eine Liste sein, wenn Zeiten und Hilfsmittel in verschiedenen Dokumenten stehen.
+  Statt `teile` gehen `niveaus: { eA: { teile … }, gA: { … } }` oder `satz` (wird nicht geschrieben). `gesamt`: eine Zeit für
+  alle Teile, dann haben die Teile höchstens `max` oder gar keine Zeit (die Übungsprobe teilt dann selbst auf). `restzeit`: Was in Teil 1 übrig bleibt, gilt in Teil 2. `zweimal`: Hörtexte
+  laufen zweimal. `lektuere`: je Jahr ein Satz, nur als Hinweis.
+- `teile`: `min` Minuten, `ca` ungefähr, `dazu` Bonus- und Auswahlzeit, `pause` danach, `ohne` ohne Hilfsmittel, `hilfen` für den
+  Satz „Erlaubt: …“ (`nicht veröffentlicht`, wenn das Land keine nennt, `stehen hier noch nicht`, wenn sich die amtliche Datei nicht lesen
+  ließ, `sagt dir deine Schule`), `fehlt`, was Lumen in diesem Teil nicht üben kann. Ein Teil mit
+  `fehlt`, aber ohne `art`, fällt in der Übungsprobe ganz weg. Ohne beides heißt: Das Land sagt nicht, was drankommt, dann gibt es keine
+  Übungsprobe. `art` sagt, was drankommt: `ohne`, `mit` (Mathe,
+  Naturwissenschaften), `sachtext`, `literatur`, `lesen`, `sprache`, `rechtschreibung`, `grammatik`, `wortschatz`, `schreiben`
+  (höchstens in einem Teil), `sprachmittlung`, `hoeren`, `aufsatz` (keine Übungsprobe).
+- `stoff`: `ohne` lässt Themen (`ma-trigo`) oder Merkmale (`+median`) weg, `dazu` holt zurück, was `data/stoff.json` für den Abschluss
+  streicht. `gA` gilt nur im grundlegenden Niveau, `jahr` nur in einem Prüfungsjahr. `schreiben` nennt die Arten von
+  Schreibaufgaben, `quelle` darf auch eine Liste sein. `gewichte` nur mit Quelle: `{ "anteile": { "Analysis": 3, … }, "quelle": "…" }`, Schlüssel sind die Bereiche
+  aus `data/modules`.
+- `keine`: der Satz für Schulformen ohne zentrale Prüfung. Alles, was sonst keine hat, braucht hier einen Eintrag. `quelle` ist ein Schlüssel oder eine Liste.
+- `modul`, `zusatz`, `generalprobe`, `alteNamen` hat nur die ZP10: ein Modul von Hand, weitere Module dazu, die echte Generalprobe
+  und Namen aus alten Fassungen, an denen Lumen eingetragene Termine erkennt. Die Liste `generalprobe` am Ende von `NW.json`
+  gehört zur Generalprobe (`werkstatt/generalprobe/SCHNITTSTELLEN.md`).
+
+`data/stoff.json` sagt für alle Länder, was zum Ersten Schulabschluss, zum Mittleren Schulabschluss und zum Abitur gehört (nach den
+Bildungsstandards der KMK), und welche Aufgaben ein Merkmal haben. Themen, die in einer Prüfung nicht drankommen, fehlen nur dort,
+nicht auf der Karte und in der Tagesrunde.
+
+Nach jeder Änderung: `node scripts/check-content.js` (Aufbau, amtliche Seiten) und `node tools/schule.test.mjs` (Werktage, Nachtermine,
+wer schreibt was, Übungsproben). Übersicht über alle Länder: `LAENDER-STAND.md`.

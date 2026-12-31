@@ -3,6 +3,7 @@
  "name": "Englisch Mittlerer Schulabschluss",
  "long": "Bundesweit nach den KMK-Bildungsstandards (2022): Hören, Lesen, Schreiben, Mediation, Grammatik, Wortschatz, Landeskunde",
  "region": "alle Bundesländer",
+ "baukasten": "mittel",
  "suggest": {
   "examTypes": [
    "ZP10",
@@ -17,7 +18,7 @@
   {
    "label": "Gemischt üben · alle Bereiche",
    "n": 10,
-   "note": "Aufgaben reihum aus allen Bereichen. Ob Wörterbücher erlaubt sind und wie oft du Hörtexte hörst, legt dein Land fest."
+   "note": "Aufgaben reihum aus allen Bereichen."
   }
  ],
  "sections": [
@@ -25,9 +26,10 @@
    "title": "Listening and reading",
    "note": "Eigene Hörtexte (Sprachausgabe des Geräts) und ein Zeitschriftenartikel.",
    "topics": [
-    "me-listening",
-    "me-reading"
-   ]
+    "en-hoeren",
+    "en-lesen"
+   ],
+   "fach": "en"
   },
   {
    "title": "Writing",
@@ -40,14 +42,16 @@
     "w-en-email",
     "w-en-letter",
     "w-en-comment"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Mediation",
    "note": "Deutsche Informationen auf Englisch weitergeben.",
    "topics": [
     "me-mediation"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Grammar",
@@ -59,7 +63,8 @@
     "me-reported",
     "me-relative",
     "me-gerund"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Vocabulary",
@@ -67,11 +72,12 @@
    "topics": [
     "me-school",
     "me-work",
-    "me-environment",
-    "me-media",
-    "me-travel",
+    "en-environment",
+    "en-media",
+    "en-travel",
     "me-society"
-   ]
+   ],
+   "fach": "en"
   },
   {
    "title": "Countries",
@@ -79,7 +85,49 @@
    "topics": [
     "me-uk-usa",
     "me-canada-australia"
-   ]
+   ],
+   "fach": "en"
   }
- ]
+ ],
+ "arten": {
+  "hoeren": [
+   "en-hoeren"
+  ],
+  "lesen": [
+   "en-lesen"
+  ],
+  "wortschatz": [
+   "me-school",
+   "me-work",
+   "en-environment",
+   "en-media",
+   "en-travel",
+   "me-society"
+  ],
+  "grammatik": [
+   "me-tenses",
+   "me-if",
+   "me-passive",
+   "me-reported",
+   "me-relative",
+   "me-gerund"
+  ],
+  "sprache": [
+   "me-tenses",
+   "me-if",
+   "me-passive",
+   "me-reported",
+   "me-relative",
+   "me-gerund",
+   "me-school",
+   "me-work",
+   "en-environment",
+   "en-media",
+   "en-travel",
+   "me-society"
+  ],
+  "sprachmittlung": [
+   "me-mediation"
+  ]
+ }
 }

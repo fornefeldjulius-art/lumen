@@ -43,6 +43,7 @@
 
 /* Blatt zu einem Punkt */
 .map-sheet h2 { padding-right: var(--s8); overflow-wrap: anywhere; }
+.map-sheet .kv { grid-template-columns: 1fr 1.3fr 1fr; }
 .map-remove { justify-self: center; font-size: var(--t-s); }
 .map-topics { margin: 0 calc(-1 * var(--s4)); }
 .map-topics .row-item { color: var(--text); }

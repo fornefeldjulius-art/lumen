@@ -90,7 +90,7 @@ function subjectFold(s, list, openSheet) {
   // alle Aufgaben meines Stoffs in diesem Fach, dazu schon gelernte aus Themen, die nicht mehr auf der Karte stehen
   const total = content.topics.filter(t => t.subject === s.id && !t.special && onMap(t))
     .reduce((a, t) => a + (content.taskList[t.id] || []).filter(x => !SKIP.includes(x.type)).length, 0)
-    + list.filter(c => { const t = content.byTopic[c.task.topic]; return t.special || !onMap(t); }).length;
+    + list.filter(c => { const t = content.byTopic[c.task.topic]; return t.special || !onMap(t) || !content.taskList[t.id].includes(c.task); }).length;
   const per = [0, 0, 0, 0, 0]; for (const c of list) per[c.g]++;
   const bar = h('span', 'level-bar'); bar.setAttribute('role', 'img');
   bar.setAttribute('aria-label', `${per[1]} gelernt, ${per[2]} gefestigt, ${per[3]} sicher, ${per[4]} eingebrannt von ${total}`);

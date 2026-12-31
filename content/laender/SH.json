@@ -1,24 +1,642 @@
 {
  "land": "SH",
  "name": "Schleswig-Holstein",
+ "quellen": {
+  "termine-27": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Prüfungstermine ESA und MSA 2027",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/esa-msa/ESA_MSA_Pruefungstermine_2027",
+   "stand": "Mai 2026",
+   "geprueft": "2026-12-30"
+  },
+  "termine-28": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Prüfungstermine ESA und MSA 2028",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/esa-msa/ESA_MSA_Pruefungstermine_2028",
+   "stand": "13.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "ablauf": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Durchführungsbestimmungen für die Prüfungen zum ESA und MSA 2027",
+   "url": "https://www.schleswig-holstein.de/DE/fachinhalte/Z/zentrale_abschluesse/Durchfuehrungsbestimmungen_ESA_MSA",
+   "stand": "16.12.2026",
+   "geprueft": "2026-12-30"
+  },
+  "regeln": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Fachspezifische Hinweise zu Deutsch, Englisch und Mathematik, ESA und MSA ab 2026/27",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/esa-msa/ESA_MSA_Pruefungsregelungen",
+   "stand": "18.09.2026",
+   "geprueft": "2026-12-30"
+  },
+  "heft-esa": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Übungshefte ESA",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/esa-msa/ESA_Uebungshefte",
+   "stand": "Übungsheft 2026",
+   "geprueft": "2026-12-30"
+  },
+  "heft-msa": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Übungshefte MSA",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/esa-msa/MSA_Uebungshefte",
+   "stand": "Übungsheft 2026",
+   "geprueft": "2026-12-30"
+  },
+  "nachrichten": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Nachrichtenblatt 9/2024 mit den Verordnungen für Gymnasien (§ 13) und Gemeinschaftsschulen (§§ 8 bis 18)",
+   "url": "https://transparenz.schleswig-holstein.de/dataset/34b5af12-8908-4736-a277-e73d6b200c65/resource/44797548-98c5-4da0-99db-94099f9b2e77/download/nbl_09_2024_druckfassung_barr.pdf",
+   "stand": "25.09.2024",
+   "geprueft": "2026-12-30"
+  },
+  "fa-ma": {
+   "titel": "Fachanforderungen Mathematik Schleswig-Holstein, Sekundarstufe",
+   "url": "https://fachportal.lernnetz.de/sh/faecher/mathematik/fachanforderungen.html?file=files/Fachanforderungen%20und%20Leitf%C3%A4den/Sekundarstufe/Fachanforderungen/Fachanforderungen%20Mathematik%20Sekundarstufe%20%282024%29%2C%20barrierearm.pdf&cid=17776",
+   "stand": "2024",
+   "geprueft": "2026-12-30"
+  },
+  "abi-27": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Terminplan für das Abitur 2027",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/allg-zentralabitur/Zentralabitur_Pruefungstermine",
+   "stand": "24.07.2025",
+   "geprueft": "2026-12-30"
+  },
+  "abi-28": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Terminplan für das Abitur 2028",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/allg-zentralabitur/Zentralabitur_Pruefungstermine",
+   "stand": "12.03.2026",
+   "geprueft": "2026-12-30"
+  },
+  "abi-regeln": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Fachspezifische Prüfungsregelungen für das Abitur 2027 und 2028",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/allg-zentralabitur/Zentralabitur_fachspez_Pruefungsregelungen",
+   "stand": "26.11.2026",
+   "geprueft": "2026-12-30"
+  },
+  "faecher": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Fragen und Antworten zu den Fächern im Abitur ab 2027",
+   "url": "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulrecht/Downloads/Verordnungen/Downloads/OAPVO_FAQ.pdf?__blob=publicationFile&v=1",
+   "stand": "Februar 2025",
+   "geprueft": "2026-12-30"
+  },
+  "zentral": {
+   "titel": "Bildungsministerium Schleswig-Holstein, Zentrale Abschlüsse",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse",
+   "stand": "01.10.2026",
+   "geprueft": "2026-12-30"
+  },
+  "fa-bio": {
+   "titel": "Fachanforderungen Biologie Schleswig-Holstein, Sekundarstufe",
+   "url": "https://fachportal.lernnetz.de/sh/faecher/biologie/fachanforderungen.html?file=files/Fachanforderungen%20und%20Leitf%C3%A4den/Sekundarstufe/Fachanforderungen/Fachanforderungen%20Biologie%20Sekundarstufe%20%282023%2C%20barrierearm%29.pdf&cid=29947",
+   "stand": "2023",
+   "geprueft": "2026-12-30"
+  },
+  "fa-ph": {
+   "titel": "Fachanforderungen Physik Schleswig-Holstein, Sekundarstufe",
+   "url": "https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html?file=files/Fachanforderungen%20und%20Leitf%C3%A4den/Sekundarstufe/Fachanforderungen/Fachanforderungen%20Physik%20Sekundarstufe%20%282022%2C%20barrierearm%29.pdf&cid=18041",
+   "stand": "2022",
+   "geprueft": "2026-12-30"
+  },
+  "bg-ma": {
+   "titel": "Fachanforderungen Mathematik Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Themen/Themenfelder/Lehrplanportal/BeruflichesGymnasium/_documents/_downloads/fachrichtungsuebergreifend/bg_mathe_fa2026.pdf?__blob=publicationFile&v=3",
+   "stand": "März 2025",
+   "geprueft": "2026-12-30"
+  },
+  "bg-en": {
+   "titel": "Fachanforderungen Fremdsprachen Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Themen/Themenfelder/Lehrplanportal/BeruflichesGymnasium/_documents/_downloads/fachrichtungsuebergreifend/bg_fremdsprachen_lp_fa_bi_08_2023.pdf?__blob=publicationFile&v=2",
+   "stand": "August 2023",
+   "geprueft": "2026-12-30"
+  },
+  "bg-de": {
+   "titel": "Fachanforderungen Deutsch Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Themen/Themenfelder/Lehrplanportal/BeruflichesGymnasium/_documents/_downloads/fachrichtungsuebergreifend/bg_deutsch_fa_ab2026.pdf?__blob=publicationFile&v=2",
+   "stand": "August 2024",
+   "geprueft": "2026-12-30"
+  },
+  "bg-themen": {
+   "titel": "Themenkorridore Deutsch 2025 bis 2027 Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Behoerde/03_Schulische_Berufliche_Bildung/Dezernat_3/_fachinhalte/downloads/BG/Themenkorridor_Deutsch_25_bis_27.pdf?__blob=publicationFile&v=1",
+   "stand": "30.09.2024",
+   "geprueft": "2026-12-30"
+  },
+  "bg-bio": {
+   "titel": "Fachanforderungen Biologie Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Themen/Themenfelder/Lehrplanportal/BeruflichesGymnasium/_documents/_downloads/fachrichtungsuebergreifend/bg_biologie_fa_082025.pdf?__blob=publicationFile&v=2",
+   "stand": "August 2025",
+   "geprueft": "2026-12-30"
+  },
+  "bg-ch": {
+   "titel": "Fachanforderungen Chemie Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Themen/Themenfelder/Lehrplanportal/BeruflichesGymnasium/_documents/_downloads/fachrichtungsuebergreifend/bg_chemie_fa_082025.pdf?__blob=publicationFile&v=2",
+   "stand": "August 2025",
+   "geprueft": "2026-12-30"
+  },
+  "bg-ph": {
+   "titel": "Fachanforderungen Physik Schleswig-Holstein, Berufliches Gymnasium",
+   "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/SHIBB/Themen/Themenfelder/Lehrplanportal/BeruflichesGymnasium/_documents/_downloads/fachrichtungsuebergreifend/bg_physik_fa_082025.pdf?__blob=publicationFile&v=2",
+   "stand": "August 2025",
+   "geprueft": "2026-12-30"
+  }
+ },
  "pruefungen": [
   {
-   "id": "abschluss10",
-   "name": "Mittlerer Schulabschluss",
-   "abschluss": "MSA",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "id": "sh-esa",
+   "name": "Erster allgemeinbildender Schulabschluss",
+   "lang": "Erster allgemeinbildender Schulabschluss (ESA)",
+   "amtlich": "Prüfung zum Ersten allgemeinbildenden Schulabschluss",
+   "kurz": "ESA",
+   "bis": "zum ESA",
+   "abschluss": "ESA",
+   "quelle": ["nachrichten", "termine-27", "termine-28"],
+   "hinweis": "In Klasse 9 schreibst du die Prüfung, wenn du sie beantragst. Ist deine Versetzung in Klasse 10 nach dem Halbjahr gefährdet, kann die Schule sie dir vorschreiben. Dazu gehört eine Projektarbeit, die du vorstellst. Mündlich wirst du auf Antrag in bis zu zwei Fächern geprüft, die Prüfungen beginnen 2027 am 14. Juni und 2028 am 6. Juni. Deine Prüfung zählt ein Drittel der Endnote. Höchstens eine Endnote darf schlechter als 4 sein, eine 6 darf nicht dabei sein.",
+   "fuer": [{ "schulen": ["Gemeinschaftsschule", "Sonstige"], "klassen": [9] }],
+   "jahre": {
+    "2027": {
+     "uhr": "spätestens 9:00",
+     "quelle": ["termine-27", "ablauf"],
+     "termine": [
+      { "fach": "en", "datum": "2027-04-29", "nach": "2027-05-25" },
+      { "fach": "de", "datum": "2027-05-11", "nach": "2027-05-24" },
+      { "fach": "ma", "datum": "2027-05-13", "nach": "2027-05-27" }
+     ],
+     "dazu": [
+      { "name": "Englisch, sprachpraktischer Teil", "von": "2027-05-18", "bis": "2027-05-20" },
+      { "name": "Englisch, sprachpraktischer Teil, zweiter Zeitraum", "von": "2027-05-26", "bis": "2027-05-28" }
+     ]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [
+      { "fach": "ma", "datum": "2028-04-25", "nach": "2028-05-18" },
+      { "fach": "en", "datum": "2028-04-27", "nach": "2028-05-16" },
+      { "fach": "de", "datum": "2028-05-05", "nach": "2028-05-15" }
+     ],
+     "dazu": [
+      { "name": "Englisch, sprachpraktischer Teil", "von": "2028-05-09", "bis": "2028-05-11" },
+      { "name": "Englisch, sprachpraktischer Teil, zweiter Zeitraum", "von": "2028-05-17", "bis": "2028-05-19" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["ablauf", "regeln", "heft-esa"],
+     "gesamt": 135,
+     "hinweis": "Vorher hast du 15 Minuten zum Einlesen. Bei Teil B wählst du eine von zwei Aufgaben. Du informierst, argumentierst oder deutest einen Text. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Teil A: Leseverständnis und Sprache", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "sprache"] },
+      {
+       "name": "Teil B: Schreiben",
+       "hilfen": "Rechtschreibwörterbuch",
+       "art": ["schreiben"],
+       "fehlt": "ein Text aus der Sicht einer Figur, zum Beispiel ein Tagebucheintrag"
+      }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["ablauf", "regeln"],
+     "gesamt": 135,
+     "hinweis": "Vorher hast du 20 Minuten zum Einlesen, rechnen darfst du da noch nicht. Teil 1 sind kurze Aufgaben aus allen Bereichen, sie bringen 20 von 50 Punkten. Gibst du Teil 1 früher ab, hast du mehr Zeit für Teil 2. Teil 2 sind zwei große Aufgaben mit je einem Pflicht- und einem Wahlteil. Einen der beiden Wahlteile lässt du weg.",
+     "teile": [
+      {
+       "name": "Teil 1",
+       "max": 45,
+       "ohne": true,
+       "hilfen": "Formelsammlung (liegt bei), Geodreieck, Lineal, Zirkel, aber kein Taschenrechner",
+       "art": ["ohne"]
+      },
+      { "name": "Teil 2", "hilfen": "Formelsammlung (liegt bei), Geodreieck, Lineal, Zirkel, Taschenrechner (nicht grafikfähig)", "art": ["mit"] }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["ablauf", "regeln", "heft-esa"],
+     "gesamt": 105,
+     "hinweis": "Beim Hören läuft die Aufnahme am Stück durch, Wiederholungen und Zeit zum Aufschreiben sind schon drin. Die Minuten dafür nennt das Land nicht, im Übungsheft 2026 sind es ungefähr 18. Lesen und Schreiben machst du danach in deiner Reihenfolge. Dazu kommt der sprachpraktische Teil: 30 Minuten, meistens zu zweit. Er zählt so viel wie der schriftliche. In welchem der beiden Zeiträume er liegt, entscheidet deine Schule.",
+     "teile": [
+      { "name": "Hörverstehen", "min": 18, "ca": true, "hilfen": "keine", "art": ["hoeren"] },
+      {
+       "name": "Leseverstehen und Schreiben",
+       "hilfen": "ein- oder zweisprachiges Wörterbuch, gedruckt oder elektronisch",
+       "art": ["lesen", "schreiben"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["stellungnahme", "informieren"], "quelle": "regeln" },
+    "en": { "schreiben": ["article", "email", "letter"], "quelle": ["regeln", "heft-esa"] },
+    "ma": {
+     "dazu": ["+kegelkugel", "msa-baumdiagramm", "+mehrstufig"],
+     "ohne": ["+pfadregel", "+dreistufig", "+aehnlichkeit", "+modalwert", "+spannweite", "+hochpotenz"],
+     "quelle": ["regeln", "fa-ma", "heft-esa"]
+    }
+   }
   },
   {
-   "id": "abitur",
+   "id": "sh-msa",
+   "name": "Mittlerer Schulabschluss",
+   "lang": "Mittlerer Schulabschluss (MSA)",
+   "amtlich": "Prüfung zum Mittleren Schulabschluss",
+   "kurz": "MSA",
+   "bis": "zum MSA",
+   "abschluss": "MSA",
+   "quelle": ["nachrichten", "termine-27", "termine-28"],
+   "hinweis": "In Klasse 10 der Gemeinschaftsschule schreiben alle diese Prüfung. Hat deine Schule eine Oberstufe und kommst du voraussichtlich in Klasse 11, können deine Eltern beantragen, dass du sie nicht schreiben musst. Dazu gehört eine Projektarbeit, die du vorstellst. Mündlich wirst du auf Antrag in bis zu zwei Fächern geprüft, die Prüfungen beginnen 2027 am 14. Juni und 2028 am 6. Juni. Deine Prüfung zählt ein Drittel der Endnote. Höchstens eine Endnote darf schlechter als 4 sein, eine 6 darf nicht dabei sein.",
+   "fuer": [{ "schulen": ["Gemeinschaftsschule", "Sonstige"], "klassen": [10], "ueblich": true }],
+   "jahre": {
+    "2027": {
+     "uhr": "spätestens 9:00",
+     "quelle": ["termine-27", "ablauf"],
+     "termine": [
+      { "fach": "de", "datum": "2027-04-29", "nach": "2027-05-24" },
+      { "fach": "ma", "datum": "2027-05-11", "nach": "2027-05-27" },
+      { "fach": "en", "datum": "2027-05-13", "nach": "2027-05-25" }
+     ],
+     "dazu": [
+      { "name": "Englisch, sprachpraktischer Teil", "von": "2027-05-18", "bis": "2027-05-20" },
+      { "name": "Englisch, sprachpraktischer Teil, zweiter Zeitraum", "von": "2027-05-26", "bis": "2027-05-28" }
+     ]
+    },
+    "2028": {
+     "quelle": "termine-28",
+     "termine": [
+      { "fach": "en", "datum": "2028-04-25", "nach": "2028-05-16" },
+      { "fach": "de", "datum": "2028-04-27", "nach": "2028-05-15" },
+      { "fach": "ma", "datum": "2028-05-05", "nach": "2028-05-18" }
+     ],
+     "dazu": [
+      { "name": "Englisch, sprachpraktischer Teil", "von": "2028-05-09", "bis": "2028-05-11" },
+      { "name": "Englisch, sprachpraktischer Teil, zweiter Zeitraum", "von": "2028-05-17", "bis": "2028-05-19" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["ablauf", "regeln", "heft-msa"],
+     "gesamt": 135,
+     "hinweis": "Vorher hast du 15 Minuten zum Einlesen. Bei Teil B wählst du eine von zwei Aufgaben. Du informierst, argumentierst oder interpretierst einen Text, das kann auch ein Gedicht sein. Wie lange ein Teil dauert, ist nicht vorgegeben.",
+     "teile": [
+      { "name": "Teil A: Leseverständnis und Sprache", "hilfen": "Rechtschreibwörterbuch", "art": ["sachtext", "literatur", "sprache"] },
+      { "name": "Teil B: Schreiben", "hilfen": "Rechtschreibwörterbuch", "art": ["schreiben"], "fehlt": "die Charakteristik einer Figur" }
+     ]
+    },
+    "ma": {
+     "gilt": [2027],
+     "quelle": ["ablauf", "regeln"],
+     "gesamt": 135,
+     "hinweis": "Vorher hast du 30 Minuten zum Einlesen, rechnen darfst du da noch nicht. Teil 1 sind kurze Aufgaben aus allen Bereichen, sie bringen 32 von 80 Punkten. Gibst du Teil 1 früher ab, hast du mehr Zeit für Teil 2. Teil 2 sind vier große Aufgaben: Trigonometrie, Körper, Funktionen sowie Statistik und Wahrscheinlichkeit. Dazu machst du zwei von vier Wahlteilen.",
+     "teile": [
+      {
+       "name": "Teil 1",
+       "max": 45,
+       "ohne": true,
+       "hilfen": "Formelsammlung (liegt bei), Geodreieck, Lineal, Zirkel, aber kein Taschenrechner",
+       "art": ["ohne"]
+      },
+      {
+       "name": "Teil 2",
+       "hilfen": "Formelsammlung (liegt bei), Geodreieck, Lineal, Zirkel, Taschenrechner (nicht grafikfähig)",
+       "art": ["mit"],
+       "fehlt": "Sinus- und Kosinussatz und die Oberfläche von Pyramide, Kegel und Kugel"
+      }
+     ]
+    },
+    "en": {
+     "gilt": [2027],
+     "quelle": ["ablauf", "regeln", "heft-msa"],
+     "gesamt": 105,
+     "hinweis": "Beim Hören läuft die Aufnahme am Stück durch, Wiederholungen und Zeit zum Aufschreiben sind schon drin. Die Minuten dafür nennt das Land nicht, im Übungsheft 2026 sind es ungefähr 16. Lesen und Schreiben machst du danach in deiner Reihenfolge. Dazu kommt der sprachpraktische Teil: 30 Minuten, meistens zu zweit. Er zählt so viel wie der schriftliche. In welchem der beiden Zeiträume er liegt, entscheidet deine Schule.",
+     "teile": [
+      { "name": "Hörverstehen", "min": 16, "ca": true, "hilfen": "keine", "art": ["hoeren"] },
+      {
+       "name": "Leseverstehen und Schreiben",
+       "hilfen": "ein- oder zweisprachiges Wörterbuch, gedruckt oder elektronisch",
+       "art": ["lesen", "schreiben"]
+      }
+     ]
+    }
+   },
+   "stoff": {
+    "de": { "schreiben": ["analyse", "stellungnahme", "informieren"], "quelle": "regeln" },
+    "en": { "schreiben": ["article", "comment", "email", "letter"], "quelle": ["regeln", "heft-msa"] },
+    "ma": { "ohne": ["+boxplot", "+modalwert", "+spannweite"], "quelle": ["regeln", "fa-ma", "heft-msa"] }
+   }
+  },
+  {
+   "id": "sh-abitur",
    "name": "Abitur",
+   "quelle": ["faecher", "zentral", "abi-27"],
+   "hinweis": "Schriftlich schreibst du drei Fächer: dein Profilfach und ein Kernfach auf erhöhtem Niveau, dazu ein zweites Kernfach auf grundlegendem. Kernfächer sind Deutsch, Mathe und deine Fremdsprache. Dazu kommen eine oder zwei mündliche Prüfungen. Im Profilfach stellt deine Schule die Aufgaben, nur in Biologie, Chemie und Physik kommen sie vom Land. Nachtermine stehen nicht im Terminplan.",
+   "fuer": [{ "schulen": ["Gymnasium", "Gemeinschaftsschule", "Sonstige"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
    "abschluss": "Abitur",
-   "fach": "",
-   "teile": [],
-   "verifiziert": false,
-   "quelle": ""
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Niveau", "gA": "grundlegendes Niveau" },
+   "jahre": {
+    "2027": {
+     "quelle": "abi-27",
+     "termine": [
+      { "fach": "profil", "name": "Andere Profilfächer", "niveau": "eA", "datum": "2027-03-24" },
+      { "fach": "bio", "datum": "2027-04-16" },
+      { "fach": "ph", "datum": "2027-04-20" },
+      { "fach": "ch", "datum": "2027-04-21" },
+      { "fach": "de", "datum": "2027-04-27" },
+      { "fach": "en", "datum": "2027-04-30" },
+      { "fach": "ma", "datum": "2027-05-05" }
+     ],
+     "dazu": [
+      { "name": "Sprechprüfung Englisch", "von": "2027-03-17", "bis": "2027-03-18" },
+      { "name": "Mündliche Prüfungen", "von": "2027-06-14", "bis": "2027-06-25" }
+     ]
+    },
+    "2028": {
+     "quelle": "abi-28",
+     "termine": [
+      { "fach": "profil", "name": "Andere Profilfächer", "niveau": "eA", "datum": "2028-03-29" },
+      { "fach": "bio", "datum": "2028-03-29" },
+      { "fach": "ph", "datum": "2028-03-30" },
+      { "fach": "ch", "datum": "2028-03-31" },
+      { "fach": "de", "datum": "2028-04-26" },
+      { "fach": "en", "datum": "2028-04-28" },
+      { "fach": "ma", "datum": "2028-05-03" }
+     ],
+     "dazu": [
+      { "name": "Sprechprüfung Englisch", "von": "2028-03-22", "bis": "2028-03-23" },
+      { "name": "Mündliche Prüfungen", "von": "2028-06-06", "bis": "2028-06-16" }
+     ]
+    }
+   },
+   "faecher": {
+    "de": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-regeln",
+     "hinweis": "Du bekommst vier Aufgaben und bearbeitest eine. Die Zeit zum Lesen und Auswählen ist dabei. In deinen Lektüren dürfen nur Markierungen und kurze Notizen zum Text stehen.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 315,
+       "teile": [
+        { "name": "Eine von vier Aufgaben", "min": 315, "hilfen": "Rechtschreibwörterbuch, deine eigenen Pflichtlektüren", "art": ["aufsatz"] }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Eine von vier Aufgaben", "min": 255, "hilfen": "Rechtschreibwörterbuch, deine eigenen Pflichtlektüren", "art": ["aufsatz"] }
+       ]
+      }
+     },
+     "lektuere": {
+      "2027": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)",
+      "2028": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)"
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-regeln",
+     "hinweis": "Die Reihenfolge wählst du selbst. In der Zeit fürs Schreiben stecken 15 Minuten zum Lesen und Auswählen. Hörverstehen gibt es nicht. Die Sprechprüfung ist an einem eigenen Tag im März, meistens zu zweit und ohne Wörterbuch. Schreiben zählt 55 Prozent, Sprachmittlung 25 und Sprechen 20. Ist Englisch dein Profilfach, stellt deine Schule die Schreibaufgabe. Dann schreibst du am Termin der anderen Profilfächer, 315 Minuten.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Schreiben", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] }
+       ]
+      }
+     }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-regeln",
+     "hinweis": "Teil A: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem drei Pflichtaufgaben und zwei zur Wahl. Teil B: je eine Aufgabe zu Analysis, Stochastik und Geometrie. In Geometrie wählst du eine von zwei. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 330,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "kein Taschenrechner, keine Formelsammlung", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner, an manchen Schulen CAS, Formelsammlung des IQB (liegt bei)",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper und Konfidenzintervalle"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 285,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "kein Taschenrechner, keine Formelsammlung", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "wissenschaftlicher Taschenrechner, an manchen Schulen CAS, Formelsammlung des IQB (liegt bei)",
+         "art": ["mit"]
+        }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-regeln",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der Aufgaben kann einen Versuch enthalten. Wählst du sie, bekommst du bis zu 60 Minuten mehr.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Zeichengeräte, deutsches Wörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": { "satz": "Eine zentrale Prüfung gibt es in diesem Fach nur, wenn es dein Profilfach ist, also auf erhöhtem Niveau." }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-regeln",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. 2027 kann eine der Aufgaben einen Versuch enthalten. Wählst du sie, bekommst du bis zu 60 Minuten mehr. Für 2028 steht das nicht mehr in den Regeln.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formeldokument (liegt bei), Zeichengeräte, deutsches Wörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": { "satz": "Eine zentrale Prüfung gibt es in diesem Fach nur, wenn es dein Profilfach ist, also auf erhöhtem Niveau." }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": "abi-regeln",
+     "niveaus": {
+      "eA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Eine der Aufgaben kann einen Versuch enthalten. Wählst du sie, bekommst du bis zu 60 Minuten mehr.",
+       "gesamt": 300,
+       "teile": [
+        {
+         "name": "Drei von vier Aufgaben",
+         "min": 300,
+         "hilfen": "wissenschaftlicher Taschenrechner, Formeldokument (liegt bei), Zeichengeräte, deutsches Wörterbuch",
+         "art": ["mit"]
+        }
+       ]
+      },
+      "gA": { "satz": "Eine zentrale Prüfung gibt es in diesem Fach nur, wenn es dein Profilfach ist, also auf erhöhtem Niveau." }
+     }
+    }
+   },
+   "stoff": {
+    "en": { "ohne": ["ae-listening", "en-hoeren"], "quelle": "abi-regeln" },
+    "ma": {
+     "ohne": ["ag-matrizen", "an-gebrochen-rational"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "abi-regeln" },
+     "gA": {
+      "dazu": ["+kettenregel", "+geradeebene", "+zweiebenen"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "abi-regeln" }
+     },
+     "quelle": ["abi-regeln", "fa-ma"]
+    },
+    "bio": { "ohne": ["+crispr"], "quelle": "fa-bio" },
+    "ph": { "dazu": ["+gravitation", "+doppler"], "quelle": "fa-ph" }
+   }
+  },
+  {
+   "id": "sh-abitur-bg",
+   "name": "Abitur am Beruflichen Gymnasium",
+   "quelle": "zentral",
+   "hinweis": "Schriftlich schreibst du vier Fächer, dazu kommt eine mündliche Prüfung. Vom Land kommen die Aufgaben in Deutsch, Mathe, Englisch und den Naturwissenschaften. In deinem beruflichen Fach stellt sie deine Schule. Statt Mathe kannst du eine Naturwissenschaft schreiben oder statt Englisch eine zweite Fremdsprache.",
+   "fuer": [{ "schulen": ["Berufliches Gymnasium"], "klassen": "ende", "ueblich": true }],
+   "ziel": "Abitur",
+   "kurz": "Abitur",
+   "bis": "zum Abitur",
+   "abschluss": "Abitur",
+   "wahl": true,
+   "niveaus": { "eA": "erhöhtes Niveau", "gA": "grundlegendes Niveau" },
+   "jahre": {},
+   "faecher": {
+    "de": {
+     "gilt": [2027],
+     "quelle": ["bg-de", "bg-themen"],
+     "hinweis": "Wie lange die Prüfung dauert und welche Hilfsmittel erlaubt sind, hat das Land nicht veröffentlicht. Es gibt sechs Aufgabenarten, von der Interpretation bis zum eigenen Text mit Material. Themen sind die Zeit um 1800 und Sprache in Politik und Gesellschaft.",
+     "lektuere": { "2027": "„Der zerbrochne Krug“ (Kleist) und „Heimsuchung“ (Erpenbeck)" }
+    },
+    "ma": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-ma",
+     "hinweis": "Teil A: auf erhöhtem Niveau vier Pflichtaufgaben und zwei von sechs zur Wahl, auf grundlegendem drei Pflichtaufgaben und zwei zur Wahl. Teil B: je eine Aufgabe zu Analysis und Stochastik, dazu eine zu Geometrie oder zu Matrizen. Was von beidem, legt deine Schule fest. Die Zeit zum Auswählen ist dabei.",
+     "niveaus": {
+      "eA": {
+       "gesamt": 300,
+       "teile": [
+        { "name": "Teil A", "max": 110, "ohne": true, "hilfen": "nur Schreib- und Zeichengeräte", "art": ["ohne"] },
+        {
+         "name": "Teil B",
+         "hilfen": "Formelsammlung des IQB (liegt bei), Mathe-Software (CAS/MMS), Taschenrechner",
+         "art": ["mit"],
+         "fehlt": "Rotationskörper"
+        }
+       ]
+      },
+      "gA": {
+       "gesamt": 255,
+       "teile": [
+        { "name": "Teil A", "max": 100, "ohne": true, "hilfen": "nur Schreib- und Zeichengeräte", "art": ["ohne"] },
+        { "name": "Teil B", "hilfen": "Formelsammlung des IQB (liegt bei), Mathe-Software (CAS/MMS), Taschenrechner", "art": ["mit"] }
+       ]
+      }
+     }
+    },
+    "en": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-en",
+     "hinweis": "Zuerst kommt das Hörverstehen, vorher hast du noch Zeit zum Einlesen. Beim Schreiben wählst du eine von zwei Aufgaben. Die Zeit dafür ist dabei.",
+     "niveaus": {
+      "eA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Schreiben", "min": 225, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] }
+       ]
+      },
+      "gA": {
+       "teile": [
+        { "name": "Hörverstehen", "min": 30, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["hoeren"] },
+        { "name": "Schreiben", "min": 195, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["aufsatz"] },
+        { "name": "Sprachmittlung", "min": 60, "hilfen": "ein- und zweisprachiges Wörterbuch", "art": ["sprachmittlung"] }
+       ]
+      }
+     }
+    },
+    "bio": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-bio",
+     "niveaus": {
+      "eA": { "satz": "Am Beruflichen Gymnasium gibt es in diesem Fach nur auf grundlegendem Niveau eine zentrale Prüfung." },
+      "gA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Versuche kommen nicht vor.",
+       "gesamt": 255,
+       "teile": [{ "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "nicht veröffentlicht", "art": ["mit"] }]
+      }
+     }
+    },
+    "ch": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-ch",
+     "niveaus": {
+      "eA": { "satz": "Am Beruflichen Gymnasium gibt es in diesem Fach nur auf grundlegendem Niveau eine zentrale Prüfung." },
+      "gA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Versuche kommen nicht vor.",
+       "gesamt": 255,
+       "teile": [{ "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "nicht veröffentlicht", "art": ["mit"] }]
+      }
+     }
+    },
+    "ph": {
+     "gilt": [2027, 2028],
+     "quelle": "bg-ph",
+     "niveaus": {
+      "eA": { "satz": "Am Beruflichen Gymnasium gibt es in diesem Fach nur auf grundlegendem Niveau eine zentrale Prüfung." },
+      "gA": {
+       "hinweis": "Du bekommst vier Aufgaben und bearbeitest drei davon. Die Zeit zum Auswählen ist dabei. Versuche kommen nicht vor.",
+       "gesamt": 255,
+       "teile": [{ "name": "Drei von vier Aufgaben", "min": 255, "hilfen": "nicht veröffentlicht", "art": ["mit"] }]
+      }
+     }
+    }
+   },
+   "stoff": {
+    "ma": {
+     "ohne": ["+kreuzprodukt", "+zweiebenen", "+gebrochenquadrat"],
+     "gewichte": { "anteile": { "Analysis": 30, "Stochastik": 20, "Analytische Geometrie und Lineare Algebra": 20 }, "quelle": "bg-ma" },
+     "gA": {
+      "ohne": ["+ebenenwinkel", "+winkelebene", "+fixvektor"],
+      "gewichte": { "anteile": { "Analysis": 25, "Stochastik": 15, "Analytische Geometrie und Lineare Algebra": 15 }, "quelle": "bg-ma" }
+     },
+     "quelle": "bg-ma"
+    }
+   }
+  }
+ ],
+ "keine": [
+  {
+   "schulen": ["Gymnasium"],
+   "klassen": [9, 10],
+   "satz": "Am Gymnasium gibt es in Schleswig-Holstein nach Klasse 9 und 10 keine zentrale Prüfung. Den ESA hast du mit der Versetzung in Klasse 10, den MSA mit der Versetzung in Klasse 11.",
+   "quelle": "nachrichten"
   }
  ]
 }

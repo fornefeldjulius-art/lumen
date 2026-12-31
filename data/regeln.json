@@ -88,9 +88,9 @@
    "Zinseszins: K · (1 + p : 100)ⁿ"
   ],
   "ma-terme": [
-   "(a + b)² = a² + 2ab + b²",
-   "(a − b)² = a² − 2ab + b²",
-   "(a + b)(a − b) = a² − b²",
+   { "merkmal": "binom", "text": "(a + b)² = a² + 2ab + b²" },
+   { "merkmal": "binom", "text": "(a − b)² = a² − 2ab + b²" },
+   { "merkmal": "binom", "text": "(a + b)(a − b) = a² − b²" },
    "Minus vor der Klammer dreht alle Vorzeichen in der Klammer um."
   ],
   "msa-gleichungen": [
@@ -99,9 +99,9 @@
    "Probe: Lösung in die ursprüngliche Gleichung einsetzen."
   ],
   "ma-potenzen": [
-   "aᵐ · aⁿ = aᵐ⁺ⁿ und aᵐ : aⁿ = aᵐ⁻ⁿ",
-   "(aᵐ)ⁿ = aᵐ·ⁿ, a⁰ = 1, a⁻ⁿ = 1 : aⁿ",
-   "3,2 · 10⁴ = 32.000 und 3,2 · 10⁻³ = 0,0032"
+   { "merkmal": "potenzgesetze", "text": "aᵐ · aⁿ = aᵐ⁺ⁿ und aᵐ : aⁿ = aᵐ⁻ⁿ" },
+   { "merkmal": "potenzgesetze", "text": "(aᵐ)ⁿ = aᵐ·ⁿ, a⁰ = 1, a⁻ⁿ = 1 : aⁿ" },
+   { "merkmal": "hochpotenz", "text": "3,2 · 10⁴ = 32.000 und 3,2 · 10⁻³ = 0,0032" }
   ],
   "ma-flaechen": [
    "Dreieck: A = g · h : 2. Parallelogramm: A = g · h.",
@@ -114,51 +114,52 @@
   ],
   "ma-wahrsch": [
    "P = günstige : mögliche Ergebnisse. Immer zwischen 0 und 1.",
-   "Mindestens einmal: 1 minus die Wahrscheinlichkeit für keinmal."
+   { "merkmal": "mehrstufig", "text": "Mindestens einmal: 1 minus die Wahrscheinlichkeit für keinmal." }
   ],
   "msa-baumdiagramm": [
-   "Entlang eines Pfades malnehmen, verschiedene Pfade addieren.",
-   "Ohne Zurücklegen ändert sich beim zweiten Zug der Nenner."
+   { "merkmal": "pfadregel", "text": "Entlang eines Pfades malnehmen, verschiedene Pfade addieren." },
+   { "merkmal": "pfadregel", "text": "Ohne Zurücklegen ändert sich beim zweiten Zug der Nenner." }
   ],
   "ma-linear": [
-   "y = m · x + b: m ist die Steigung, b der Schnittpunkt mit der y-Achse.",
-   "m = (y₂ − y₁) : (x₂ − x₁)",
-   "Nullstelle: y = 0 setzen und nach x auflösen."
+   { "merkmal": "geradengleichung", "text": "y = m · x + b: m ist die Steigung, b der Schnittpunkt mit der y-Achse." },
+   { "merkmal": "geradepunkte", "text": "m = (y₂ − y₁) : (x₂ − x₁)" },
+   { "merkmal": "geradengleichung", "text": "Nullstelle: y = 0 setzen und nach x auflösen." }
   ],
   "msa-lgs": [
    "Gleichsetzen, wenn beide nach y aufgelöst sind. Addieren, wenn eine Variable dabei wegfällt.",
    "Lösung ist der Schnittpunkt (x | y). Probe in beiden Gleichungen."
   ],
   "ma-quadratisch": [
-   "pq-Formel für x² + px + q = 0: x = −p/2 ± √((p/2)² − q)",
-   "Vor der pq-Formel durch die Zahl vor x² teilen.",
-   "Scheitelform y = a(x − d)² + e: Scheitelpunkt (d | e)."
+   { "merkmal": "quadratgleichung", "text": "pq-Formel für x² + px + q = 0: x = −p/2 ± √((p/2)² − q)" },
+   { "merkmal": "quadratgleichung", "text": "Vor der pq-Formel durch die Zahl vor x² teilen." },
+   { "merkmal": "scheitelform", "text": "Scheitelform y = a(x − d)² + e: Scheitelpunkt (d | e)." }
   ],
   "ma-exponentiell": [
-   "y = Startwert · qⁿ",
+   { "merkmal": "expofunktion", "text": "y = Startwert · qⁿ" },
    "Zunahme um p %: q = 1 + p : 100. Abnahme: q = 1 − p : 100.",
    "Linear: immer plus dieselbe Zahl. Exponentiell: immer mal dieselbe Zahl."
   ],
   "msa-koerper": [
-   "Prisma und Zylinder: V = Grundfläche · Höhe. Pyramide und Kegel: davon ein Drittel.",
+   "Prisma und Zylinder: V = Grundfläche · Höhe.",
+   { "merkmal": ["pyramide", "kegel"], "text": "Pyramide und Kegel: Grundfläche · Höhe : 3." },
    "Zylinder: V = π · r² · h, Mantel M = 2 · π · r · h",
-   "Kugel: V = 4/3 · π · r³",
+   { "merkmal": "kugel", "text": "Kugel: V = 4/3 · π · r³" },
    "1 dm³ = 1 Liter = 1.000 cm³"
   ],
   "msa-aehnlichkeit": [
-   "Alle Längen mal k, Flächen mal k², Volumen mal k³.",
-   "Strahlensatz: Immer zusammengehörige Strecken ins Verhältnis setzen, vom Schnittpunkt aus."
+   { "merkmal": "aehnlichkeit", "text": "Alle Längen mal k, Flächen mal k², Volumen mal k³." },
+   { "merkmal": "aehnlichkeit", "text": "Strahlensatz: Immer zusammengehörige Strecken ins Verhältnis setzen, vom Schnittpunkt aus." }
   ],
   "ma-trigo": [
    "sin α = Gegenkathete : Hypotenuse",
-   "cos α = Ankathete : Hypotenuse",
-   "tan α = Gegenkathete : Ankathete",
+   { "merkmal": "kosinustangens", "text": "cos α = Ankathete : Hypotenuse" },
+   { "merkmal": "kosinustangens", "text": "tan α = Gegenkathete : Ankathete" },
    "Taschenrechner auf DEG stellen. Winkel gesucht: sin⁻¹, cos⁻¹ oder tan⁻¹."
   ],
   "ma-statistik": [
    "Mittelwert: Summe durch Anzahl.",
-   "Median: erst der Größe nach ordnen, dann den mittleren Wert nehmen.",
-   "Spannweite: größter minus kleinster Wert."
+   { "merkmal": "median", "text": "Median: erst der Größe nach ordnen, dann den mittleren Wert nehmen." },
+   { "merkmal": "spannweite", "text": "Spannweite: größter minus kleinster Wert." }
   ],
   "msa-kontexte": [
    "Erst alle Teilaufgaben lesen, dann a) anfangen.",
@@ -193,34 +194,10 @@
   ]
  },
  "wie": {
-  "msa-prozent": "ma-prozent",
-  "msa-terme": "ma-terme",
-  "msa-potenzen": "ma-potenzen",
-  "msa-kopfrechnen": "ma-kopf",
-  "msa-flaechen": "ma-flaechen",
-  "msa-trigonometrie": "ma-trigo",
-  "msa-pythagoras": "ma-pythagoras",
-  "msa-linear": "ma-linear",
-  "msa-quadratisch": "ma-quadratisch",
-  "msa-exponential": "ma-exponentiell",
-  "msa-wahrscheinlichkeit": "ma-wahrsch",
-  "msa-statistik": "ma-statistik",
-  "md-operatoren": "de-operatoren",
-  "md-lesen-sachtext": "de-lesen",
   "md-lesen-literatur": "de-lesen",
   "md-textanalyse": "de-schreiben",
   "md-informieren": "de-schreiben",
   "md-eroerterung": "md-stellungnahme",
-  "md-komma": "de-komma",
-  "md-dassdas": "de-dassdas",
-  "md-gross": "de-gross",
-  "md-getrennt": "de-zusammen",
-  "md-satzglieder": "de-satzglieder",
-  "md-zeitformen": "de-zeiten",
-  "md-passiv": "de-passiv",
-  "md-konjunktiv": "de-konjunktiv",
-  "me-listening": "en-hoeren",
-  "me-reading": "en-lesen",
   "me-writing-texts": "en-schreiben",
   "me-writing-mail": "en-schreiben",
   "me-tenses": "en-grammar",

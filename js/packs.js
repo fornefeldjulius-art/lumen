@@ -65,7 +65,6 @@ export function convertPack(pack) {
       schools: schools.filter(Boolean), level: EBENEN[k.ebene] || 1, skills: Array.isArray(k.skills) ? k.skills : [],
       pack: pack.id, stufe: pack.stufe, niveau: k.niveau || pack.niveau || 'beide',
     };
-    if (isStr(k.leitidee)) topic.leitidee = k.leitidee; // für die Gewichtung im Prüfungsmodus
     out.topics.push(topic);
     if (!Array.isArray(k.aufgaben)) { err(k.id, 'keine Aufgaben'); continue; }
     for (const a of k.aufgaben) {
