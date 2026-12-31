@@ -12,6 +12,8 @@ import { openWriting, schreibZeile } from './write.js';
 import { navigate } from './nav.js';
 import { h, pageHead, openSheet, closeSheet } from './ui.js';
 import { profile, laterQuestion, askLater, postponeLater, LATER_TITLES } from './profile.js';
+import { exportProgress } from './hub.js';
+import { hinweisKarte } from './homescreen.js';
 import { flameButton, flameNote, celebrateIfDue } from './flame.js';
 
 let view = null;
@@ -63,7 +65,8 @@ function heute(arg) {
   const goal = h('div', 'goal-row');
   goal.append(done ? goalRing(day.total, day.total, day.minutes, true) : goalRing(doneN, totalN, mins, false));
   if (!kid) goal.append(examMini());
-  box.append(headRow(), card, goal);
+  const hinweis = arg === 'los' ? null : hinweisKarte('start', exportProgress); // bei „los“ geht sofort die Übung auf
+  box.append(headRow(), ...(hinweis ? [hinweis] : []), card, goal);
   view.append(box);
 }
 
@@ -241,6 +244,7 @@ function resultView(key, day) {
   if (weekday(today) === 0) box.append(weekLine(today));
   if (day.riddle != null) box.append(h('p', 'muted center small', day.riddle ? 'Tagesrätsel gelöst.' : 'Das Tagesrätsel war heute knifflig. Jetzt kennst du die Lösung.'));
 
+  const hinweis = hinweisKarte('ergebnis', exportProgress); if (hinweis) box.append(hinweis);
   const ok = h('button', 'btn primary wide', 'Fertig');
   ok.onclick = () => go('heute');
   box.append(ok);

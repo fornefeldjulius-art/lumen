@@ -128,6 +128,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - `python tools/gen_content.py` (Teil 1) und `python tools/gen_math2.py` (Teil 2) erzeugen die Mathe-, Zahlenreihen- und Gedächtnis-Aufgaben (Lösungen werden gerechnet).
 - Uhr in Prüfungen und Bildschirm: `node tools/uhr.test.mjs` verlässt die App und kommt zurück, mit Uhr, ohne Uhr und mit abgelaufener Zeit
   (etwa eine Minute, einzelne Teile mit `modus|ohne|probe|schreiben|geraet|felder`).
+- Hinweis zum Home-Bildschirm: `node tools/homescreen.test.mjs` stellt iPhone, iPad, Android und PC nach, im Tab und als App (etwa eine
+  Minute). Text, Zeichen und Quellen stehen in `js/homescreen.js`. Nach einem neuen iOS dort nachlesen, ob die Schritte noch stimmen.
 - Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine

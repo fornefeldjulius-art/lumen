@@ -10,6 +10,7 @@ import { openDuels } from './duel.js';
 import { mistakes, kidMode, onMap } from './learn.js';
 import { inSchule, mitGeneralprobe, modulPasst, pruefungen } from './schule.js';
 import { zielModul } from './plan.js';
+import { hilfeText } from './homescreen.js';
 import { runSession, deskList, pausedSessions, resumePaused, dropPaused } from './session.js';
 
 const st = () => store.state;
@@ -415,6 +416,7 @@ const HELP_ALL = [
   ['Duell', 'Unter Profil spielst du bis zu 8 Aufgaben und schickst sie als Link weiter. Wer mehr richtig hat, gewinnt, bei Gleichstand zählt die Zeit. Zum Öffnen braucht man den Lumen-Code.'],
   ['Wochenrückblick', 'Unter Profil siehst du jederzeit deine letzten 7 Tage und übst deine Schwachstellen.'],
   ['Backup', 'Alles liegt nur auf diesem Gerät. Unter „Einstellungen“ sicherst du deinen Fortschritt als Datei. Lumen erinnert dich alle 7 Tage im Profil.'],
+  ['Lumen auf den Home-Bildschirm', () => hilfeText(exportProgress)],
   ['Design und Lesbarkeit', 'Unter „Einstellungen“ wählst du das Design, die Schriftgröße und ob Lumen hell oder dunkel ist.'],
   ['Kalender', 'Unter „Einstellungen → Erweitert“ erstellt Lumen eine Kalenderdatei mit Lernzeiten und Prüfungen. Öffnen, in den Kalender übernehmen, fertig.'],
   ['Mehrere Profile', 'Unter „Einstellungen → Erweitert“ kann jede Person auf diesem Gerät ein eigenes Profil anlegen.'],

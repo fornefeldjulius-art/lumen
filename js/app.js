@@ -22,6 +22,7 @@ import { renderPlan } from './fahrplan.js';
 import { renderAlbum } from './album.js';
 import { renderHub, renderSettings, renderAdvanced, renderHelp, applyLook, exportProgress } from './hub.js';
 import { renderSetup, renderProfile, needsSetup, migrateProfile, FAECHER } from './profile.js';
+import { vorDerErstenFrage, renderHinweis } from './homescreen.js';
 import { renderFocus } from './focus.js';
 import { renderMistakes, renderSearch, renderWeek, updateSnap, helpOnce } from './review.js';
 import { renderOwn, renderOwnTopic } from './own.js';
@@ -164,7 +165,7 @@ const PAGES = {
   album: () => { renderAlbum(view, { openSheet }); addHelp('album', 1); },
   profil: () => renderHub(view, ui), angaben: () => renderProfile(view), einstellungen: () => renderSettings(view), erweitert: () => renderAdvanced(view),
   rueckblick: () => renderWeek(view), stoff: (a, sub) => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)), fehler: () => renderMistakes(view), suche: a => renderSearch(view, a || ''),
-  hilfe: () => renderHelp(view), duell: a => renderDuel(view, a, ui), einrichtung: a => renderSetup(view, a), eltern: () => renderParents(view),
+  hilfe: () => renderHelp(view), duell: a => renderDuel(view, a, ui), einrichtung: a => (needsSetup() && vorDerErstenFrage() ? renderHinweis(view, () => render(currentPath())) : renderSetup(view, a)), eltern: () => renderParents(view),
 };
 function go(tab, arg) { navigate('/' + tab + (arg ? '/' + encodeURIComponent(arg) : '')); }
 

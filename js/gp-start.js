@@ -11,6 +11,7 @@ import { probenListe, probe as eintragVon, profile as pruefungen, profilFuer, ei
 import { schritteFuer, offenText } from './gp-auswertung.js';
 import { tonTest, tonFreigeben } from './gp-ton.js';
 import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
+import { imTab, umzugKarte } from './homescreen.js';
 import { extern, merk, FACHNAME, FACHFOLGE, UMFANG, uhr, tag, minuten, liste, knopf, wahlen, teileFuer, hoertZu, heftKnopf, punkte as punkteText } from './gp-bausteine.js';
 import { oeffneLauf, nachDemEnde, aufnahmeUrl } from './gp-lauf.js';
 import { renderUebertragen, renderKorrektur, PFLICHT } from './gp-korrektur.js';
@@ -172,8 +173,6 @@ async function versuchSeite(box, id) {
 
 // ---------- Vorbereitung ----------
 let vor = null; // { probe, schritt, umfang, arbeitsweise, haken: Set } bleibt beim Neuzeichnen stehen
-const istIPhone = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const alsApp = () => navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
 
 async function vorbereitung(box, id) {
   const e = await eintragVon(id), zurueck = { back: ['/pruefen', 'Prüfungen'] };
@@ -328,9 +327,8 @@ function technikSchritt(c) {
   // Speicher
   const fest = h('p', 'small'); fest.hidden = true;
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().then(ok => { store.persisted = ok; if (!ok) { fest.textContent = 'Der Browser sagt nicht fest zu, dass er deine Daten behält. Ein Backup schützt dich.'; fest.hidden = false; } }).catch(() => {}); } catch { /* geht auch ohne */ }
-  if (istIPhone() && !alsApp()) {
-    const o = h('ol', 'gp-weg'); for (const x of ['Backup exportieren', 'App zum Home-Bildschirm hinzufügen (Teilen-Menü)', 'App dort öffnen und das Backup importieren']) o.append(h('li', null, x));
-    out.push(karte('Du bist im Safari-Tab', h('p', 'small', 'Safari löscht Daten im Tab nach 7 Tagen ohne Nutzung. Der Home-Bildschirm hat einen eigenen Speicher. Geh deshalb so vor:'), o, knopf('Backup exportieren', 'btn wide', sichereBackup)));
+  if (imTab()) {
+    out.push(karte(...umzugKarte(sichereBackup)));
   } else if (e.fach !== 'testlauf' && !merk('backup.' + store.pid)) {
     const k = karte('Einmal vorher sichern', h('p', 'small', 'Vor deiner ersten Probe ist ein Backup gut. Dann geht nichts verloren.'), knopf('Backup exportieren', 'btn wide', async () => { await sichereBackup(); k.remove(); }), knopf('Nicht jetzt', 'link', () => { merk('backup.' + store.pid, 1); k.remove(); }));
     out.push(k);
