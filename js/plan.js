@@ -143,14 +143,19 @@ export function currentPlan(today = dayNum()) {
   return m && p && p.modul === m.id && p.jahr === m.jahr ? { m, p } : null;
 }
 const isWriting = id => !content.byTopic[id];
-// Fortschritt eines Eintrags: richtige Aufgaben seit dem Start, egal ob im Fahrplan oder in der Tagesrunde geübt
-export function itemState(id, since) {
+// Zählt diese Aufgabe im Fahrplan? Ihre letzte Antwort war richtig und kam seit dem Start.
+export const zaehlt = (r, since) => !!r && r.r === 1 && r.last != null && r.last >= since;
+// Fortschritt eines Eintrags: richtige Aufgaben seit dem Start, egal ob im Fahrplan oder in der Tagesrunde geübt. ohne: Aufgaben, die in der
+// Prüfung nicht drankommen. Bleiben ohne sie weniger als zehn übrig, reichen diese. Sonst wäre das Thema nie zu schaffen.
+export function itemState(id, since, ohne = new Set()) {
   if (isWriting(id)) { const d = !!((S().writing || {})[id] || {}).done; return { n: d ? 1 : 0, goal: 1, done: d }; }
-  const list = content.taskList[id] || [], goal = Math.min(GOAL, list.length);
+  const list = content.taskList[id] || [], goal = Math.min(GOAL, list.filter(t => !ohne.has(t.id)).length);
   let n = 0;
-  for (const t of list) { const r = S().tasks[t.id]; if (r && r.r === 1 && r.last != null && r.last >= since) n++; }
+  for (const t of list) if (zaehlt(S().tasks[t.id], since)) n++;
   return { n: Math.min(n, goal), goal, done: n >= goal };
 }
+// Welche Aufgaben in einem Fach nicht drankommen, je Aufruf nur einmal nachgesehen
+const ohneIn = m => { const merk = {}; return f => merk[f] || (merk[f] = stoffVon(m, f).ohne); };
 // Termine, für die es einen Plan gibt. Wo man die Fächer wählt (Abitur), eins von mehreren schreibt oder die Termine hier noch fehlen, zählen
 // nur eingetragene.
 export const zurWahl = (m, t) => !!(m.pruefung.x.wahl || t.einzeln);
@@ -174,8 +179,8 @@ export function makePlan(m, { since = null, log = {} } = {}, today = dayNum()) {
     let w0 = mondayOf(today);
     if (weekend && week - w0 > 7) w0 += 7;
     start = Math.min(start, w0);
-    const { topics, writing } = stoffVon(m, t.fach);
-    const open = id => !itemState(id, from).done;
+    const { topics, writing, ohne } = stoffVon(m, t.fach);
+    const open = id => !itemState(id, from, ohne).done;
     const rank = id => (topicStats(id, today).fresh ? 0.3 : Math.round(topicStats(id, today).brightness * 5) / 5) - (topicRelevant(id) > 1 ? 1 : 0);
     const list = topics.filter(open).map((id, i) => [id, rank(id), i]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).map(x => x[0]);
     const ws = writing.filter(open), n = list.length;
@@ -188,9 +193,9 @@ export function makePlan(m, { since = null, log = {} } = {}, today = dayNum()) {
 
 // Alles für die Anzeige: Wochen von jetzt bis zur letzten Prüfung, dazu was aus früheren Wochen offen ist
 export function planView({ m, p }, today = dayNum()) {
-  const exams = planExams(m, today), left = new Set(exams.map(x => x.t.fach));
-  const now = Math.max(mondayOf(today), p.start), last = exams.length ? exams[exams.length - 1].week : now;
-  const topicsOf = w => p.items.filter(x => x.w === w && left.has(x.f)).map(x => ({ kind: isWriting(x.t) ? 'schreiben' : 'thema', f: x.f, id: x.t, ...itemState(x.t, p.since) }));
+  const exams = planExams(m, today), left = new Set(exams.map(x => x.t.fach)), ohne = ohneIn(m);
+  const now = Math.max(mondayOf(today), p.start), last = Math.max(now, exams.length ? exams[exams.length - 1].week : now); // immer mindestens eine Woche
+  const topicsOf = w => p.items.filter(x => x.w === w && left.has(x.f)).map(x => ({ kind: isWriting(x.t) ? 'schreiben' : 'thema', f: x.f, id: x.t, ...itemState(x.t, p.since, ohne(x.f)) }));
   const repeats = w => exams.filter(x => x.stoff && w >= p.start && x.week > w && x.week - w <= 7 * REPEAT_WEEKS)
     .flatMap(x => ['wdh', 'probe'].map(kind => { const key = `${kind}-${x.t.fach}-${w}`, done = !!(p.log || {})[key]; return { kind, f: x.t.fach, key, n: done ? 1 : 0, goal: 1, done }; }));
   const weeks = [];
@@ -199,15 +204,36 @@ export function planView({ m, p }, today = dayNum()) {
   for (let w = p.start; w < now; w += 7) open.push(...topicsOf(w).filter(x => !x.done));
   // Prüfungen, die schon waren, zählen nicht mehr mit
   const all = allItems(m).filter(x => left.has(x.f));
-  return { now, weeks, open, no: (now - p.start) / 7 + 1, count: (last - p.start) / 7 + 1, done: all.filter(x => itemState(x.t, p.since).done).length, total: all.length };
+  return { now, weeks, open, no: (now - p.start) / 7 + 1, count: (last - p.start) / 7 + 1, done: all.filter(x => itemState(x.t, p.since, ohne(x.f)).done).length, total: all.length };
 }
 
-// Themen, die diese Woche dran und noch offen sind: Die Tagesrunde nimmt sie öfter
+// ---------- Fahrplan in der Tagesrunde ----------
+// Alle Themen, die bis zu dieser Woche dran waren: die älteste Woche zuerst, in einer Woche reihum aus den Fächern. Fächer, deren Prüfung
+// schon war, zählen nicht mehr mit.
+function bisJetzt({ m, p }, today) {
+  const now = mondayOf(today), left = new Set(planExams(m, today).map(x => x.t.fach)), n = {};
+  return p.items.filter(x => x.w <= now && !isWriting(x.t) && left.has(x.f)).map(x => ({ ...x, i: (n[x.f + x.w] = (n[x.f + x.w] || 0) + 1) })).sort((a, b) => a.w - b.w || a.i - b.i);
+}
+export function planThemen(today = dayNum()) { const c = currentPlan(today); return c ? bisJetzt(c, today).map(x => x.t) : []; }
+// Was davon noch offen ist: Das arbeitet die Tagesrunde ab
 export function planTopicsNow(today = dayNum()) {
+  const c = currentPlan(today), ohne = c && ohneIn(c.m);
+  return new Set(c ? bisJetzt(c, today).filter(x => !itemState(x.t, c.p.since, ohne(x.f)).done).map(x => x.t) : []);
+}
+// Was die Tagesrunde dafür wissen muss: { seit: Tag des Starts, ohne: Aufgaben, die in der Prüfung nicht drankommen }. Ohne Fahrplan null.
+export function planRunde(today = dayNum()) {
   const c = currentPlan(today);
-  if (!c) return new Set();
-  const now = mondayOf(today);
-  return new Set(c.p.items.filter(x => x.w === now && !isWriting(x.t) && !itemState(x.t, c.p.since).done).map(x => x.t));
+  return c ? { seit: c.p.since, ohne: new Set([...new Set(c.p.items.map(x => x.f))].flatMap(f => [...stoffVon(c.m, f).ohne])) } : null;
+}
+// Für den Start: { done, total, themen, texte, schreiben }. themen und texte: Was aus früheren Wochen fehlt. Ein Thema, das schon geschafft war
+// und nur wegen einer falschen Wiederholung wieder offen ist, zählt dort nicht mit. schreiben: Nummer der Schreibaufgabe dieser Woche oder ''
+export function planStand(today = dayNum()) {
+  const c = currentPlan(today);
+  if (!c) return null;
+  const v = planView(c, today), week = v.weeks[0], offen = k => v.open.filter(x => x.kind === k);
+  const war = x => content.taskList[x.id].filter(t => { const r = S().tasks[t.id]; return r && r.c > 0 && r.last >= c.p.since; }).length >= x.goal;
+  const text = week.w <= today && week.items.find(x => x.kind === 'schreiben' && !x.done);
+  return { done: v.done, total: v.total, themen: offen('thema').filter(x => !war(x)).length, texte: offen('schreiben').length, schreiben: text ? text.id : '' };
 }
 export const weekText = w => {
   const d = n => new Date(dayKey(n) + 'T12:00:00'), a = d(w), b = d(w + 6), mon = x => x.toLocaleDateString('de-DE', { day: 'numeric', month: 'short' });

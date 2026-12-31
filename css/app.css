@@ -452,6 +452,9 @@ body.kid .card { border-radius: var(--r-xl); }
 .work-card { display: grid; gap: var(--s3); }
 .work-name { width: 100%; color: var(--text); }
 .focus-line { display: flex; align-items: center; justify-content: center; gap: var(--s2); min-height: 44px; }
+/* Fahrplan auf dem Start: sein Stand und die Schreibaufgabe dieser Woche */
+.plan-line { text-align: center; text-wrap: balance; }
+.plan-write { margin-top: calc(-1 * var(--s2)); padding: 0 var(--s2); font-size: var(--t-s); text-wrap: balance; }
 .focus-on { font-weight: 600; }
 .focus-x { min-width: 44px; min-height: 44px; border: 0; background: transparent; color: var(--muted); font-size: var(--t-m); cursor: pointer; }
 .toggle-row { display: flex; align-items: center; gap: var(--s3); min-height: 44px; }

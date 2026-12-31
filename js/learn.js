@@ -3,7 +3,7 @@ import { store, dayNum, dayKey, weekday, keyToNum, REAL_STAMP } from './store.js
 import { content, themaId } from './content.js';
 import { classify } from './modus.js';
 import { F, Rating, State } from './fsrs.js';
-import { planTopicsNow } from './plan.js';
+import { planTopicsNow, planThemen, planRunde, zaehlt, GOAL } from './plan.js';
 import { stoffKlasse, stoffSchule, schreibtZP10 } from './schule.js';
 
 export const INTERVALS = [1, 3, 7, 14, 30];      // alte feste Abstände (nur noch für die Übernahme alter Stände)
@@ -366,7 +366,7 @@ export function isUnlocked(id) {
   const t = content.byTopic[id];
   if (!t) return false;
   if (S().unlocked.includes(id) || !openRequires(t).length) return true;
-  // selbst gewählte Wiederholungen und Themen aus Fokus oder Prüfung sind sofort offen
+  // selbst gewählte Wiederholungen und Themen aus Fokus, Prüfung oder Fahrplan sind sofort offen
   const x = extraTopics().get(id);
   if (x === 'review' || x === 'auto') return true;
   // Kindermodus: Themen der eigenen und früherer Klassen sind sofort offen
@@ -419,6 +419,7 @@ export function pickTask(topicId, used, opts = {}) {
     const r = S().tasks[task.id];
     if (opts.unseen && r) continue;
     if (opts.dueOnly && !(r && r.due <= today)) continue;
+    if (opts.nur && !opts.nur(task)) continue;
     let s = -Math.abs(task.lv - lvT) * 10 + Math.random() * 4;
     if (r && r.due <= today) s += 8;           // fällig
     if (r && r.r === 0) s += 6;                // zuletzt falsch
@@ -484,16 +485,16 @@ export function passtZu(t, p) {
 export const fitsLevel = t => passtZu(t, S().profile);
 export const inPlan = t => fitsLevel(t) && topicChosen(t);
 
-// Themen, die zusätzlich dazukommen: selbst gewählte Wiederholungen (state.review), Fokus und offene Prüfungen.
+// Themen, die zusätzlich dazukommen: selbst gewählte Wiederholungen (state.review), Fokus, offene Prüfungen und der Fahrplan bis zu dieser Woche.
 // Ergebnis: Map id → 'review' | 'auto'. Gemerkt, solange sich die Auswahl nicht ändert.
 // Themen der nächsten Schritte nach einer Generalprobe, eine Woche lang (nur solange die ZP10 dran ist)
 export const nachTopics = (today = dayNum()) => new Set(!schreibtZP10(S().profile) ? [] : (S().nach || []).filter(x => x.bis >= today).flatMap(x => x.topics));
-let extraSig = '', extraMap = new Map();
+let extraSig = '', extraPlan = null, extraMap = new Map();
 export function extraTopics() {
-  const s = S(), p = s.profile, f = (s.settings || {}).focus, today = dayNum();
+  const s = S(), p = s.profile, f = (s.settings || {}).focus, pl = s.plan, today = dayNum();
   const sig = [today, content.topics.length, p ? [p.stage, p.grade, p.school, p.track, p.land, p.g8, p.kidMode, p.subjects].join() : '', (s.review || []).join(), (s.nach || []).map(x => [x.bis, x.topics].join()).join(';'),
-    f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics, e.rev ? [e.rev.day, e.rev.hard].join() : ''].join()).join(';')].join('|');
-  if (sig === extraSig) return extraMap;
+    f ? [f.subject, f.topics, f.until, f.date, f.examId, f.set].join() : '', pl && p ? [p.examTypes, p.modules, Object.values(p.niveau || {})].join() : '', (s.exams || []).map(e => [e.id, e.date, e.subject, e.topics, e.rev ? [e.rev.day, e.rev.hard].join() : ''].join()).join(';')].join('|');
+  if (sig === extraSig && pl === extraPlan) return extraMap; // ein neu verteilter Fahrplan ist ein neues Objekt
   const m = new Map();
   const auto = (topics, subject) => {
     if (topics && topics.length) { for (const id of topics) if (content.byTopic[id]) m.set(id, 'auto'); return; }
@@ -501,9 +502,9 @@ export function extraTopics() {
   };
   if (focusState(today)) auto(f.topics, f.subject);
   for (const e of s.exams || []) if (!e.date || keyToNum(e.date) >= today) auto(e.topics, e.subject);
-  for (const id of [...hardTopics(today), ...nachTopics(today)]) if (content.byTopic[id]) m.set(id, 'auto');
+  for (const id of [...hardTopics(today), ...nachTopics(today), ...planThemen(today)]) if (content.byTopic[id]) m.set(id, 'auto');
   for (const id of s.review || []) if (frueher(content.byTopic[id])) m.set(id, 'review');
-  extraSig = sig; extraMap = m;
+  extraSig = sig; extraPlan = pl; extraMap = m;
   return m;
 }
 // „Was kam dran?“: Themen, die in einer Prüfung schwierig waren, kommen danach vier Wochen lang öfter
@@ -513,7 +514,7 @@ export function hardTopics(today = dayNum()) {
 }
 // Gehört das Thema auf meine Karte (und damit in Tagesrunde, Album und Tests)?
 export function onMap(t) { return !!t && (t.own || inPlan(t) || extraTopics().has(t.id)); }
-// 'review' = selbst zum Wiederholen gewählt, 'auto' = kommt aus Fokus oder Prüfung, null = normaler Stoff
+// 'review' = selbst zum Wiederholen gewählt, 'auto' = kommt aus Fokus, Prüfung oder Fahrplan, null = normaler Stoff
 export function extraKind(id) {
   const t = content.byTopic[id];
   if (!t || t.own || inPlan(t)) return null;
@@ -584,9 +585,12 @@ export function estimate(task, firstOfText = false) {
 }
 
 // Tiefen-Aufgabe des Tages: abwechselnd Lesetext mit Fragen oder kleine Schreibaufgabe
-function deepItems(today, used, maxSecs) {
+function deepItems(today, used, maxSecs, plan) {
   const relevantTopics = content.topics.filter(t => isUnlocked(t.id) && topicRelevant(t.id) >= 0.5);
-  const nach = nachTopics(today), near = x => nach.has(x.topic); // nach einer Generalprobe zuerst deren Themen
+  const text = x => x.text && x.type !== 'write', schreiben = x => x.type === 'write', hat = (ids, f) => relevantTopics.some(t => ids.has(t.id) && content.taskList[t.id].some(f));
+  // Nach einer Generalprobe zuerst deren Themen, sonst das älteste offene Lesethema aus dem Fahrplan. Lesetexte kommen nur hier vor.
+  const nach = nachTopics(today), lesen = [...plan].find(id => hat(new Set([id]), text));
+  const vorn = lesen && !hat(nach, x => text(x) || schreiben(x)) ? new Set([lesen]) : nach, near = x => vorn.has(x.topic);
   const reading = () => {
     const byText = {};
     for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text && task.type !== 'write') (byText[task.text] = byText[task.text] || []).push(task);
@@ -614,8 +618,7 @@ function deepItems(today, used, maxSecs) {
     const task = list.slice(0, 6).sort((a, b) => Math.abs(a.lv - lvT) - Math.abs(b.lv - lvT))[0];
     return { tasks: [task], secs: estimate(task), kind: 'write' };
   };
-  const fits = f => relevantTopics.some(t => nach.has(t.id) && content.taskList[t.id].some(f));
-  const r = fits(x => x.text && x.type !== 'write'), w = !headOnly && fits(x => x.type === 'write');
+  const r = hat(vorn, text), w = !headOnly && hat(vorn, schreiben);
   const first = (r !== w ? r : today % 2 === 0) ? reading : writing, second = first === reading ? writing : reading;
   const d = first() || second();
   if (!d) return null;
@@ -625,6 +628,10 @@ function deepItems(today, used, maxSecs) {
 
 // Tagesrunde nach Zeit (Standard 20 Minuten): 40 % fällig, 40 % Schwachstellen, 20 % neu,
 // dazu ein Gedächtnisspiel und jeden Tag eine Tiefen-Aufgabe. Sonntags Wochen-Check.
+// Läuft ein Fahrplan, arbeitet die Runde ihn ab: bis zu `anteil` der ganzen Zeit für höchstens `themen` offene Themen, je Thema höchstens
+// `jeThema` Aufgaben am Tag. Jede neue Aufgabe muss auch wiederholt werden, darum bekommt Fälliges dann `faellig` von der übrigen Zeit und
+// Neues aus anderen Themen kommt nur noch ab und zu. Nachgemessen in tools/fahrplan.test.mjs.
+const PLAN = { anteil: 0.4, themen: 4, jeThema: 4, faellig: 0.9 };
 export function buildRound(opts = {}) {
   headOnly = onTheGo();
   try { return buildRoundInner(opts); } finally { headOnly = false; }
@@ -652,7 +659,7 @@ function buildRoundInner({ bonus = false } = {}) {
   };
   const pool = normalPool();
   const poolIds = new Set(pool.map(t => t.id));
-  const plan = planTopicsNow(today); // Themen dieser Woche aus dem Fahrplan kommen öfter
+  const plan = planTopicsNow(today), lauf = bonus ? null : planRunde(today); // offene Themen aus dem Fahrplan
   const hard = hardTopics(today);     // schwierig in der letzten Prüfung
   const weight = id => prio(id) * topicRelevant(id) * Math.max(examBoost(id, today), plan.has(id) || hard.has(id) ? 3 : 1);
 
@@ -661,7 +668,7 @@ function buildRoundInner({ bonus = false } = {}) {
   // Tiefen-Aufgabe (nicht in der Bonusrunde, nicht im Fokus)
   let deep = null;
   if (!bonus && !kidMode() && !focus) {
-    deep = deepItems(today, used, Math.min(420, budget * 0.4));
+    deep = deepItems(today, used, Math.min(420, budget * 0.4), plan);
     if (deep) spent += deep.secs;
   }
   // Gedächtnisspiel (misst die Gedächtnisspanne); nicht während eines Fokus
@@ -725,6 +732,26 @@ function buildRoundInner({ bonus = false } = {}) {
       guard = 0;
     }
   }
+  if (kind === 'day' && lauf && plan.size) {
+    // Fahrplan: die ältesten offenen Themen reihum. Zuerst ungesehene Aufgaben. Sind aus einem Thema schon so viele gesehen, wie richtig sein
+    // müssen, kommen erst die falschen noch einmal. Aufgaben, die schon zählen, wiederholt der Teil mit den fälligen.
+    const rec = x => S().tasks[x.id], geht = x => !x.text && x.type !== 'write' && !(x.listen && heavy >= 2) && !lauf.ohne.has(x.id);
+    const genug = id => content.taskList[id].filter(x => rec(x) && rec(x).last >= lauf.seit).length >= GOAL;
+    const nimm = id => (genug(id) && pickTask(id, used, { dueOnly: true, nur: x => geht(x) && !rec(x).r })) || pickTask(id, used, { unseen: true, nur: geht })
+      || pickTask(id, used, { nur: x => geht(x) && rec(x) && !zaehlt(rec(x), lauf.seit) && rec(x).last < today });
+    const lesen = deep && plan.has(deep.tasks[0].topic) ? [deep.tasks[0].topic] : [];
+    const dran = [...lesen, ...[...plan].filter(id => !lesen.includes(id) && poolIds.has(id) && nimm(id))].slice(0, PLAN.themen);
+    // Was schon in der Runde steht, zählt mit
+    let got = (lesen.length ? deep.secs : 0) + items.map(x => content.tasks[x.id]).filter(x => plan.has(x.topic)).reduce((a, x) => a + estimate(x, true), 0);
+    for (let mehr = true; mehr;) {
+      mehr = false;
+      for (const id of dran) {
+        if (got >= budget * PLAN.anteil || (perTopic[id] || 0) >= PLAN.jeThema) continue;
+        const was = spent;
+        if (add(nimm(id), 'plan')) { got += spent - was; mehr = true; }
+      }
+    }
+  }
   if (kind === 'day') {
     // 1) fällige Wiederholungen
     const due = [];
@@ -734,11 +761,11 @@ function buildRoundInner({ bonus = false } = {}) {
       due.push({ task, score: (today - r.due) + 3 * Math.log2(weight(task.topic) + 0.5) + Math.random() });
     }
     due.sort((a, b) => b.score - a.score);
-    const dueGoal = spent + rest * 0.4;
+    const dueGoal = spent + (lauf ? (budget - spent) * PLAN.faellig : rest * 0.4);
     for (const d of due) { if (spent >= dueGoal) break; add(d.task, 'due'); }
-    // 2) Schwachstellen
+    // 2) Schwachstellen (mit Fahrplan nur, wenn nicht genug fällig ist)
     const stats = Object.fromEntries(pool.map(t => [t.id, topicStats(t.id, today)]));
-    const weakGoal = spent + rest * 0.4;
+    const weakGoal = lauf ? dueGoal : spent + rest * 0.4;
     while (spent < weakGoal && guard++ < 80) {
       const cands = pool.filter(t => (perTopic[t.id] || 0) < (examBoost(t.id, today) > 1 ? 7 : 3));
       if (!cands.length) break;

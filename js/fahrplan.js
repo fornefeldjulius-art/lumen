@@ -14,7 +14,7 @@ import { spanne, beginn } from './pruefinfo.js';
 import { newExamId, changed, dayText, field } from './exams.js';
 import { practiceTopic } from './trainer.js';
 import { probeFaecher, niveauCard } from './probe.js';
-import { zielModul, planModul, terminStand, enterDates, currentPlan, makePlan, planView, planExams, stoffVon, auswahlZu, allItems, weekText, GOAL } from './plan.js';
+import { zielModul, planModul, terminStand, enterDates, currentPlan, makePlan, planView, planExams, stoffVon, auswahlZu, allItems, weekText, zurWahl, GOAL } from './plan.js';
 
 const HERE = '/fahrplan';
 const longDate = key => new Date(key + 'T12:00:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'long' });
@@ -70,6 +70,17 @@ export function datesCard(back, { primary = false, hidden = false, id = '' } = {
   }
   c.append(...ende);
   return c;
+}
+// Vorschlag für „Nächste Prüfung“ auf dem Start, im Schuljahr der Prüfung: ihr erster amtlicher Termin, der noch nicht im Kalender steht.
+// { name: „ZP10 Deutsch“, wann: „am 11. Mai“ } oder null, auch wenn der Tag hier noch nicht steht. Wer die Karte mit den Terminen ausgeblendet
+// hat, bekommt keinen. Welche Fächer jemand im Abitur schreibt, weiß Lumen nicht, dann steht dort nur die Prüfung.
+export function terminVorschlag() {
+  const m = zielModul();
+  if (!m || m.klasse !== profile().grade || store.state.settings.termineAus.includes(ausKey(m))) return null;
+  const list = terminStand(m).filter(y => !y.e && !y.t.offen), fest = list.find(y => !zurWahl(m, y.t)), y = fest || list[0];
+  if (!y) return null;
+  const tag = new Date(frueh(y.t) + 'T12:00:00').toLocaleDateString('de-DE', { day: 'numeric', month: 'long' });
+  return { name: fest ? y.t.name : m.pruefung.x.kurz, wann: `${fest && y.t.datum ? 'am' : 'ab'} ${tag}` };
 }
 const zeitraum = list => spanne({ von: list.map(y => frueh(y.t)).sort()[0], bis: list.map(y => spaet(y.t)).sort().pop() });
 // Ein Fach mit eigenem Knopf
@@ -210,7 +221,7 @@ export function renderPlan(view) {
   const end = h('button', 'link danger', 'Fahrplan beenden');
   end.onclick = () => { if (!confirm('Fahrplan beenden? Dein Lernfortschritt bleibt.')) return; store.state.plan = null; changed(); redraw(); };
   const w = h('div', 'center'); w.append(end);
-  box.append(h('p', 'muted small', `Ein Thema ist geschafft, wenn du seit dem Start ${GOAL} Aufgaben daraus richtig hast. Die Tagesrunde zählt mit und nimmt die Themen der Woche öfter.`), w);
+  box.append(h('p', 'muted small', `Ein Thema ist geschafft, wenn du seit dem Start ${GOAL} Aufgaben daraus richtig hast. Die Tagesrunde arbeitet die Themen ab, die ältesten zuerst. Schreibaufgaben machst du extra.`), w);
 }
 const keyOf = n => new Date(n * 86400000).toISOString().slice(0, 10);
 // Warum es gerade keinen Fahrplan gibt

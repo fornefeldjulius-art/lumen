@@ -2,6 +2,7 @@
 import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
 import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, inPlan, kidMode } from './learn.js';
+import { planThemen } from './plan.js';
 import { BrainMap, mapSubjects, markIcon, LIT_AT } from './map.js';
 import { farben } from './farben.js';
 import { runSession } from './session.js';
@@ -86,20 +87,20 @@ function karte() {
   });
 }
 
-// ---------- Zusätzliche Themen (Wiederholung, Fokus, Prüfung) ----------
-// Woher kommt ein Thema, das nicht zu meiner Klasse oder meinen Fächern gehört?
+// ---------- Zusätzliche Themen (Wiederholung, Fokus, Prüfung, Fahrplan) ----------
+// Woher kommt ein Thema, das nicht zu meiner Klasse oder meinen Fächern gehört? { exam: die Prüfung, von: „Prüfung“, „Fahrplan“ oder „Fokus“ }
 function autoSource(t) {
   const today = dayNum();
-  const e = (store.state.exams || []).find(x => (!x.date || keyToNum(x.date) >= today) && (x.topics && x.topics.length ? x.topics.includes(t.id) : x.subject && matchesSubject(t, x.subject)));
-  return e ? { exam: e } : { focus: true };
+  const exam = (store.state.exams || []).find(x => (!x.date || keyToNum(x.date) >= today) && (x.topics && x.topics.length ? x.topics.includes(t.id) : x.subject && matchesSubject(t, x.subject)));
+  return { exam, von: exam ? 'Prüfung' : planThemen(today).includes(t.id) ? 'Fahrplan' : 'Fokus' };
 }
 function autoLabel() {
-  const kinds = new Set(activeMap.nodes.filter(n => n.kind === 'topic' && n.extra === 'auto').map(n => (autoSource(content.byTopic[n.id]).exam ? 'Prüfung' : 'Fokus')));
+  const kinds = new Set(activeMap.nodes.filter(n => n.kind === 'topic' && n.extra === 'auto').map(n => autoSource(content.byTopic[n.id]).von));
   return [...kinds].sort().reverse().join('/');
 }
 function autoText(t) {
-  const { exam } = autoSource(t);
-  return exam ? `Kommt aus deiner Prüfung${exam.name ? ` „${exam.name}“` : ''} und verschwindet danach von selbst.` : 'Kommt aus deinem Fokus und verschwindet danach von selbst.';
+  const { exam, von } = autoSource(t);
+  return `Kommt aus ${exam ? `deiner Prüfung${exam.name ? ` „${exam.name}“` : ''}` : `deinem ${von}`} und verschwindet danach von selbst.`;
 }
 
 // Langes Drücken: Wiederholung entfernen oder erklären, woher das Thema kommt
@@ -166,8 +167,8 @@ function subjectSheet(sid) {
   const list = h('div', 'map-topics');
   const all = content.topics.filter(x => x.subject === sid && onMap(x));
   for (const t of all.filter(x => isUnlocked(x.id))) {
-    const st = topicStats(t.id), kind = extraKind(t.id);
-    const more = [kind === 'review' ? 'Wiederholung' : kind ? (autoSource(t).exam ? 'aus deiner Prüfung' : 'aus deinem Fokus') : '', st.due ? `${st.due} fällig` : '', st.faded ? 'verblasst' : ''].filter(Boolean).join(' · ');
+    const st = topicStats(t.id), kind = extraKind(t.id), quelle = kind === 'auto' && autoSource(t);
+    const more = [kind === 'review' ? 'Wiederholung' : quelle ? `aus ${quelle.exam ? 'deiner' : 'deinem'} ${quelle.von}` : '', st.due ? `${st.due} fällig` : '', st.faded ? 'verblasst' : ''].filter(Boolean).join(' · ');
     list.append(row({ title: topicLabel(t, all), sub: more, value: st.fresh ? 'neu' : Math.round(st.brightness * 100) + ' %', onClick: () => nodeSheet(t.id) }));
   }
   for (const t of all.filter(x => !isUnlocked(x.id))) {

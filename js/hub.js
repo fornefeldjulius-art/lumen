@@ -386,7 +386,7 @@ const HELP_ALL = [
   ['Wochen-Check', 'Sonntags fragt die Tagesrunde vor allem ab, was in der Woche dran war und was noch wackelt. Dafür braucht es mindestens 8 geübte Aufgaben.', KIND],
   ['Flamme', 'Sie wächst mit jedem Tagesziel um 1. Einmal pro Woche darfst du aussetzen, der Ruhetag-Joker springt automatisch ein. Bei besonderen Zahlen erreichst du einen Meilenstein. Tippe auf die Flamme, um mehr zu sehen.'],
   ['Karte', 'Jeder Punkt ist ein Thema aus deinem eigenen Stoff. Hell heißt: Du weißt es morgen noch. Grau heißt: Es verblasst. Tippe auf einen Punkt zum Üben.'],
-  ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder. Themen aus deinem Fokus und deinen Prüfungen erscheinen automatisch.', GROSS],
+  ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder. Themen aus deinem Fokus, deinem Fahrplan und deinen Prüfungen erscheinen automatisch.', GROSS],
   ['Themen zum Wiederholen', 'Auf der Karte holst du mit „Themen zum Wiederholen hinzufügen“ Stoff aus früheren Klassen dazu. Langes Drücken auf so einen Punkt entfernt ihn wieder.', KIND],
   ['Unterwegs oder am Schreibtisch', 'Unterwegs bekommst du nur Kopf-Aufgaben. Am Schreibtisch kommen auch Aufgaben mit Stift und Papier. Mit „Später am Schreibtisch“ hebst du sie auf, sie liegen dann unter Profil.', GROSS],
   ['Fokus', 'Mit „Fokus wählen“ kommen etwa 80 % der Tagesrunde aus einem Fach. Der Rest sind fällige Wiederholungen. Dort findest du auch den Gesamt-Test.', GROSS],

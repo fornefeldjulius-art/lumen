@@ -16,6 +16,10 @@ function draft(id) {
 }
 // Art der Aufgabe. Nur wer die ZP10 schreibt, liest deren Namen („Aufgabentyp 4a“).
 export const artName = p => (p.labelZp && schreibtZP10(store.state.profile) ? p.labelZp : p.label);
+// Für die Zeile auf dem Start: „Stellungnahme schreiben · etwa 45 Minuten“. Die Zeiten sind geschätzt: 60 Minuten für Aufgaben, zu denen man
+// erst Texte liest oder drei Teile schreibt, 30 für die kurzen englischen Texte.
+const KURZ = { informieren: 'Informierenden Text', dreiteilig: 'Drei kurze Texte auf Englisch' }, DAUER = { analyse: 60, vergleichen: 60, dreiteilig: 60, informieren: 45, stellungnahme: 45 };
+export const schreibZeile = p => `${KURZ[p.art] || p.label} schreiben · etwa ${DAUER[p.art] || 30} Minuten`;
 export function words(t) { return (t.trim().match(/\S+/g) || []).length; }
 
 export function writingStatus(id) {

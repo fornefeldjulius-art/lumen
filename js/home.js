@@ -6,6 +6,9 @@ import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekT
 import { runSession } from './session.js';
 import { weekReview } from './review.js';
 import { focusLine } from './focus.js';
+import { planStand } from './plan.js';
+import { terminVorschlag } from './fahrplan.js';
+import { openWriting, schreibZeile } from './write.js';
 import { navigate } from './nav.js';
 import { h, pageHead, openSheet, closeSheet } from './ui.js';
 import { profile, laterQuestion, askLater, postponeLater, LATER_TITLES } from './profile.js';
@@ -19,7 +22,8 @@ export function renderHome(v, arg) { view = v; heute(arg); }
 export function renderResult(v) { view = v; const day = today0(); if (day && day.done) resultView(dayKey(), day); else navigate('/heute', { replace: true }); }
 
 // ---------- Start ----------
-// Genau sieben Dinge: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung.
+// Genau sieben Dinge: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung. Läuft ein Fahrplan, stehen
+// unter „Weiter lernen“ noch sein Stand und die Schreibaufgabe dieser Woche.
 function heute(arg) {
   const today = dayNum();
   const key = dayKey(today);
@@ -55,7 +59,7 @@ function heute(arg) {
   btn.append(h('b', null, title), h('span', null, sub));
   btn.onclick = action;
   card.append(btn);
-  if (!kid) card.append(placeToggle(() => go('heute')), focusLine(() => go('heute')));
+  if (!kid) card.append(...planLines(), placeToggle(() => go('heute')), focusLine(() => go('heute')));
   const goal = h('div', 'goal-row');
   goal.append(done ? goalRing(day.total, day.total, day.minutes, true) : goalRing(doneN, totalN, mins, false));
   if (!kid) goal.append(examMini());
@@ -91,10 +95,26 @@ function goalRing(doneN, totalN, mins, complete) {
   return c;
 }
 
+// Stand des Fahrplans und die Schreibaufgabe dieser Woche, die nicht in die Tagesrunde passt
+function planLines() {
+  const s = planStand();
+  if (!s) return [];
+  const fehlt = [[s.themen, 'Thema', 'Themen'], [s.texte, 'Schreibaufgabe', 'Schreibaufgaben']].filter(x => x[0]).map(([n, ein, mehr]) => `${n} ${n === 1 ? ein : mehr}`);
+  const out = [h('p', 'muted small plan-line', `Fahrplan: ${s.done} von ${s.total} geschafft, ${fehlt.length ? `${fehlt.join(' und ')} Rückstand` : 'du liegst im Plan'}`)];
+  const p = s.schreiben && content.writing.find(w => w.id === s.schreiben);
+  if (p) { const b = h('button', 'link plan-write', `Diese Woche: ${schreibZeile(p)}`); b.onclick = () => openWriting(p, () => go('heute')); out.push(b); }
+  return out;
+}
+
 function examMini() {
   const e = nextExam();
   const c = h('button', 'card exam-mini');
-  if (!e) { c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', null, '+ Eintragen')); c.onclick = () => go('pruefung', 'neu'); return c; }
+  if (!e) {
+    const v = terminVorschlag(); // amtlicher Termin, führt zu den Terminen und zum Fahrplan
+    c.append(h('span', 'eyebrow', 'Nächste Prüfung'), ...(v ? [h('b', 'two-lines', v.name), h('span', 'muted small', v.wann)] : [h('b', null, '+ Eintragen')]));
+    c.onclick = () => (v ? go('pruefen') : go('pruefung', 'neu'));
+    return c;
+  }
   const d = daysLeft(e);
   c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', 'cd-num', d === 0 ? 'Heute' : d === 1 ? 'Morgen' : `${d} Tage`), h('span', 'muted small two-lines', e.name));
   c.onclick = () => go('pruefung', e.id);
