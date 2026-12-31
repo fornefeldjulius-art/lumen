@@ -488,7 +488,7 @@ export function sanitizeState(st, strict = false) {
   const pb = isObj(st.probe) && idOk(st.probe.id) && idOk(st.probe.modul) && idOk(st.probe.fach) ? st.probe : null;
   if (pb) {
     const stage = /^(q[1-6]|pause|wahl|text)$/.test(pb.stage) ? pb.stage : 'q1', teil = num(pb.teil, 0, 6);
-    out.probe = { ...kopf(pb), stage, teil: teil || (stage === 'q1' ? 1 : 2), ...teile(pb), idx: num(pb.idx, 0, 80), left: num(pb.left, 0, 36000), total: teil || stage !== 'q1' ? num(pb.total, 0, 36000) : 0, wahl: pids(pb.wahl), w: pw(pb.w) };
+    out.probe = { ...kopf(pb), stage, teil: teil || (stage === 'q1' ? 1 : 2), ...teile(pb), idx: num(pb.idx, 0, 80), left: num(pb.left, 0, 36000), bis: num(pb.bis, 0, 1e14), total: teil || stage !== 'q1' ? num(pb.total, 0, 36000) : 0, wahl: pids(pb.wahl), w: pw(pb.w) };
   } else out.probe = null;
   out.probes = (Array.isArray(st.probes) ? st.probes : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.fach)).slice(0, 12).map(x => ({ ...kopf(x), ...teile(x), w: pw(x.w) }));
   out.nach = (Array.isArray(st.nach) ? st.nach : []).filter(x => isObj(x) && idOk(x.v) && Array.isArray(x.topics)).slice(0, 6).map(x => ({ v: x.v, topics: x.topics.filter(idOk).slice(0, 12), bis: num(x.bis) }));

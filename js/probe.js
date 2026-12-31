@@ -1,13 +1,14 @@
 // Übungsprobe (#/generalprobe/ma): alle Teile einer zentralen Prüfung nacheinander, jeder mit eigener Uhr und seinen Hilfsmitteln, aus
 // vorhandenen Aufgaben. Aufbau und Zeiten kommen aus den Angaben des Bundeslands (pruefung.js), bei der ZP10 aus ihrem Modul.
-// Der Stand liegt in state.probe, man kann jederzeit unterbrechen. Fertige Proben liegen in state.probes.
+// Der Stand liegt in state.probe, man kann jederzeit Pause machen. Fertige Proben liegen in state.probes.
+// Solange die Uhr läuft, steht in bis der Zeitpunkt, an dem die Zeit um ist. So läuft sie auch weiter, wenn das iPhone die App beendet.
 // Für die ZP10 in NRW gibt es die echte Generalprobe (gp-start.js). Dort bleiben hier nur die alten Ergebnisse.
 import { store, dayNum, dayKey } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, row, group, fold, empty, toast } from './ui.js';
 import { navigate } from './nav.js';
 import { probeTeile } from './learn.js';
-import { runSession, evalList, fmtTime } from './session.js';
+import { runSession, evalList, fmtTime, restSek } from './session.js';
 import { openWriting, checklistOf, words, artName } from './write.js';
 import { canSpeak } from './media.js';
 import { currentPlan, mondayOf, modulZu, meinePruefung, setzeNiveau } from './plan.js';
@@ -64,7 +65,7 @@ export function probeRows(m, only = null) {
 // Hinweis auf der Seite „Prüfungen“, solange eine Übungsprobe läuft
 export function runningRow() {
   const p = running(), m = modulVon(p);
-  return m && modulPasst(m, S().profile) ? group('', [row({ title: `Übungsprobe ${fachIn(m.pruefung.x, p.fach)} läuft`, sub: 'Mach genau dort weiter, wo du warst', onClick: () => navigate(here(p.fach, m)) })]) : null;
+  return m && modulPasst(m, S().profile) ? group('', [row({ title: `Übungsprobe ${fachIn(m.pruefung.x, p.fach)} läuft`, sub: p.bis > Date.now() ? 'Die Uhr läuft. Tippe zum Weitermachen' : 'Mach genau dort weiter, wo du warst', onClick: () => navigate(here(p.fach, m)) })]) : null;
 }
 
 // ---------- Ablauf ----------
@@ -85,7 +86,7 @@ function begin(m, fach) {
   const n = niveau(m, fach), c = bau(m, { fach, niveau: n }), old = running(), a = auswahl(content, m, fach, n, m.jahr);
   if (old && !confirm(`Deine angefangene Übungsprobe in ${fachIn((modulVon(old) || m).pruefung.x, old.fach)} geht dabei verloren. Neu beginnen?`)) return;
   if (old) dropDraft(old);
-  const p = S().probe = { id: 'g' + Math.random().toString(36).slice(2, 10), modul: m.id, fach, niveau: n, jahr: m.jahr, day: dayNum(), stage: 'q1', teil: 1, idx: 0, left: 0, total: 0, wahl: [], w: null };
+  const p = S().probe = { id: 'g' + Math.random().toString(36).slice(2, 10), modul: m.id, fach, niveau: n, jahr: m.jahr, day: dayNum(), stage: 'q1', teil: 1, idx: 0, left: 0, bis: 0, total: 0, wahl: [], w: null };
   probeTeile(c, a).forEach((ids, i) => Object.assign(p, { ['q' + (i + 1)]: ids, ['log' + (i + 1)]: [], ['used' + (i + 1)]: 0 }));
   p.wahl = ((c.teile.find(t => t.wahl) || {}).wahl || []).map(pickTask).filter(Boolean);
   p.left = p.total = zeitFuer(c, p, 1);
@@ -100,14 +101,26 @@ function starte(p, c) {
   store.save();
   if (p.stage === 'text') write(p, c); else if (S().probe) go(p);
 }
+// Die App war zu, während die Uhr lief: Restzeit neu rechnen. Ist sie um, wird der Teil abgegeben wie sonst auch. Ergebnis: true = abgegeben
+function nachholen(p, c) {
+  if (!p.bis) return false;
+  p.left = Math.min(p.left, restSek(p.bis));
+  if (p.left) return false;
+  p.bis = 0;
+  if (p.stage === 'text') { const d = S().writing[p.w.draft]; if (d) d.done = true; naechster(p, c); } else schreibTeil(p, c);
+  store.save();
+  toast('Die Zeit für diesen Teil ist um.');
+  if (S().probe) go(p);
+  return true;
+}
 function runPart(p, c) {
   const n = p.teil, T = c.teile[n - 1], items = p['q' + n].map(id => ({ id, kind: 'exam' }));
   runSession({
     items, startIdx: p.idx, rate: false,
-    exam: { secs: p.left, log: p['log' + n], title: T.titel, teil: { save: (idx, left, list) => { p.idx = idx; p.left = left; p['q' + n] = list.map(x => x.id); store.save(); } } },
+    exam: { secs: p.left, log: p['log' + n], title: T.titel, teil: { id: p.id, save: (idx, left, list, bis) => { p.idx = idx; p.left = left; p.bis = bis; p['q' + n] = list.map(x => x.id); store.save(); } } },
     onEnd: ({ aborted, left }) => {
       if (S().probe !== p) return;
-      p.left = left;
+      p.left = left; p.bis = 0;
       if (!aborted) schreibTeil(p, c);
       store.save();
       if (S().probe) go(p);
@@ -132,19 +145,19 @@ function choose(p, id) {
   p.stage = 'text';
 }
 function write(p, c) {
-  const t = taskOf(p.w.id), fertig = () => { naechster(p, c); store.save(); if (S().probe) go(p); };
+  const t = taskOf(p.w.id), d = S().writing[p.w.draft], fertig = () => { naechster(p, c); store.save(); if (S().probe) go(p); };
   if (!t) { fertig(); return; }
   openWriting(t, ({ done }) => {
     if (S().probe !== p) return;
     if (done) fertig(); else { store.save(); go(p); }
-  }, { draftId: p.w.draft, timer: { left: Math.max(1, p.left), save: left => { p.left = Math.max(0, left); } } });
+  }, { draftId: p.w.draft, timer: d && d.done ? null : { id: p.id, left: Math.max(1, p.left), save: (left, bis) => { p.left = Math.max(0, left); p.bis = bis; } } });
 }
 // Fertig: Ergebnis ablegen (höchstens zwölf) und im Fahrplan den Prüfungsmodus dieser Woche abhaken
 function finish(p) {
   const st = S();
   if (!Array.isArray(st.probes)) st.probes = [];
   if (p.w) countText(p.w);
-  const { stage, teil, idx, left, total, wahl, ...x } = p;
+  const { stage, teil, idx, left, bis, total, wahl, ...x } = p;
   st.probes.unshift({ ...x, day: dayNum() });
   for (const old of st.probes.splice(12)) dropDraft(old);
   st.probe = null;
@@ -210,7 +223,7 @@ function start(box, m, fach, titel, back) {
     weg.length ? `${weg.map(t => `„${t.titel}“`).join(' und ')} ${weg.length > 1 ? 'fehlen' : 'fehlt'} hier, denn dafür hat Lumen keine Aufgaben.${c.gesamt && weg.some(t => !t.min) ? ' Du hast also mehr Zeit als in der Prüfung.' : ''}` : '',
     fehlt.length ? `Nicht dabei: ${fehlt.join(' und ')}. Das übst du auf Papier.` : '',
     c.restzeit ? 'Gibst du Teil 1 früher ab, bekommst du die Zeit für Teil 2 dazu.' : c.gesamt && c.teile.length > 1 ? 'Die Zeit gilt für alle Teile zusammen. Was du nicht brauchst, bleibt dir für den nächsten.' : '',
-    c.rat || '', 'Tipps und Lösungen gibt es erst am Ende.', 'Du kannst jederzeit Pause machen. Solange die App zu ist, steht die Uhr.',
+    c.rat || '', 'Tipps und Lösungen gibt es erst am Ende.', 'Mit „Pause“ hältst du die Uhr an. Verlässt du die App ohne Pause, läuft sie weiter.',
   ].filter(Boolean)) g.append(h('p', 'small', s));
   if (fach === 'en' && !canSpeak()) g.append(h('p', 'small', 'Achtung: Dieser Browser kann keine Hörtexte vorlesen. Nimm für die Übungsprobe dein Handy.'));
   const b = h('button', 'btn primary wide', c.teile.length > 1 ? (c.eigene ? 'Ersten Teil starten' : 'Teil 1 starten') : 'Übungsprobe starten');
@@ -247,15 +260,27 @@ function resultText(x) {
   return [m && x.niveau && satzAnfang(niveauName(m, x.niveau)), ...l.map(n => `${l.length === 1 ? '' : (c && c.eigene && c.teile[n - 1] ? c.teile[n - 1].titel : 'Teil ' + n) + ': '}${okOf(x['log' + n])} von ${x['q' + n].length}`), x.w ? `Text: ${x.w.ok} von ${x.w.n} Haken` : ''].filter(Boolean).join(' · ');
 }
 
+const satz = (text, el) => { const e = h('p', null, text); e.append(el); return e; };
 function stage(box, m, c, p) {
   const T = c && c.teile[p.teil - 1];
   if (!T || !p['q' + p.teil]) { box.append(h('p', null, 'Der Aufbau dieser Prüfung hat sich geändert. Die angefangene Übungsprobe passt nicht mehr dazu.'), endLink(p)); return; }
   if (!p.total) p.total = zeitFuer(c, p, p.teil); // angefangen in einer Fassung bis v31
+  // Die Uhr läuft noch, weil die App ohne Pause zuging: hier mitzählen
+  if (p.bis) p.left = Math.min(p.left, restSek(p.bis));
+  if (p.bis && !p.left) { setTimeout(() => { if (S().probe === p) nachholen(p, c); }, 0); return; }
+  const weiter = tu => () => { if (!nachholen(p, c)) tu(p, c); };
   const card = h('div', 'card stack-s'), b = h('button', 'btn primary wide');
-  const left = `Noch ${fmtTime(p.left)} Minuten auf der Uhr.`;
+  const uhr = () => (p.bis ? `Die Uhr läuft: noch ${fmtTime(p.left)} Minuten.` : `Noch ${fmtTime(p.left)} Minuten auf der Uhr.`), left = h('span', null, uhr());
+  if (p.bis) {
+    const takt = setInterval(() => {
+      if (!left.isConnected || !document.getElementById('session').hidden || S().probe !== p) { clearInterval(takt); return; }
+      if (document.hidden) return;
+      if (nachholen(p, c)) clearInterval(takt); else left.textContent = uhr();
+    }, 1000);
+  }
   if (/^q\d$/.test(p.stage)) {
-    card.append(h('h2', null, T.titel), h('p', null, `${p['log' + p.teil].length} von ${p['q' + p.teil].length} Aufgaben beantwortet. ${left}`), h('p', 'muted small', erlaubt(T.hilfen)));
-    b.textContent = 'Weitermachen'; b.onclick = () => runPart(p, c);
+    card.append(h('h2', null, T.titel), satz(`${p['log' + p.teil].length} von ${p['q' + p.teil].length} Aufgaben beantwortet. `, left), h('p', 'muted small', erlaubt(T.hilfen)));
+    b.textContent = 'Weitermachen'; b.onclick = weiter(runPart);
   } else if (p.stage === 'pause') {
     const vor = c.teile[p.teil - 2];
     card.append(h('p', 'eyebrow', c.eigene ? `Abgegeben: ${vor.titel}` : `Teil ${p.teil - 1} ist abgegeben`), h('h2', null, T.titel), h('p', null, `Dafür hast du ${T.min || !c.eigene ? '' : 'noch '}${minText(p.left)}.`), h('p', null, T.jetzt || erlaubt(T.hilfen)));
@@ -278,8 +303,8 @@ function stage(box, m, c, p) {
     return;
   } else {
     const t = taskOf(p.w.id), d = S().writing[p.w.draft];
-    card.append(h('p', 'eyebrow', t ? artName(t) : 'Schreiben'), h('h2', null, t ? t.title : 'Schreibaufgabe'), h('p', null, `${words((d || { text: '' }).text)} Wörter geschrieben. ${left}`));
-    b.textContent = d && d.text.trim() ? 'Weiterschreiben' : 'Losschreiben'; b.onclick = () => write(p, c);
+    card.append(h('p', 'eyebrow', t ? artName(t) : 'Schreiben'), h('h2', null, t ? t.title : 'Schreibaufgabe'), satz(`${words((d || { text: '' }).text)} Wörter geschrieben. `, left));
+    b.textContent = d && d.text.trim() ? 'Weiterschreiben' : 'Losschreiben'; b.onclick = weiter(write);
   }
   card.append(b);
   box.append(card, endLink(p));

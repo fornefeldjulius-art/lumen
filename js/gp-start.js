@@ -9,9 +9,10 @@ import * as U from './gp-uhr.js';
 import { neuerVersuch, ladeVersuch, liste as versuche, speichern, aktiver, setzeAktiv } from './gp-versuch.js';
 import { probenListe, probe as eintragVon, profile as pruefungen, profilFuer, eintragFuer, ladeAufgaben, ladeLoesungen, hilfen, cacheFuellen, cacheBereit } from './gp-daten.js';
 import { schritteFuer, offenText } from './gp-auswertung.js';
-import { tonTest, tonFreigeben, bildschirmAn, bildschirmAus } from './gp-ton.js';
+import { tonTest, tonFreigeben } from './gp-ton.js';
+import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
 import { extern, merk, FACHNAME, FACHFOLGE, UMFANG, uhr, tag, minuten, liste, knopf, wahlen, teileFuer, hoertZu, heftKnopf, punkte as punkteText } from './gp-bausteine.js';
-import { oeffneLauf, nachDemEnde, aufnahmeUrl, SPERRE_AUS } from './gp-lauf.js';
+import { oeffneLauf, nachDemEnde, aufnahmeUrl } from './gp-lauf.js';
 import { renderUebertragen, renderKorrektur, PFLICHT } from './gp-korrektur.js';
 import { renderErgebnis } from './gp-ergebnis.js';
 
@@ -202,7 +203,7 @@ function restWahl(probe, alle) {
 }
 function zeigSchritt(c) {
   const { box, e } = c, n = vor.schritt;
-  clearInterval(c.takt); bildschirmAus();
+  clearInterval(c.takt); bildschirmAus('probe');
   const kopf = pageHead(e.titel, { back: ['/pruefen', 'Prüfungen'], sub: `Vorbereitung, Schritt ${n} von 3` });
   box.replaceChildren(kopf, ...[umfangSchritt, materialSchritt, technikSchritt][n - 1](c).filter(Boolean));
   window.scrollTo(0, 0);
@@ -322,7 +323,7 @@ function technikSchritt(c) {
   }
   // Bildschirm und Gerät
   const an = h('p', 'small', 'Der Bildschirm wird geprüft …');
-  bildschirmAn().then(r => { if (lebt()) an.textContent = r.ok ? 'Der Bildschirm bleibt während der Probe an.' : 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS; else bildschirmAus(); });
+  bildschirmAn('probe').then(r => { if (lebt()) an.textContent = r.ok ? 'Der Bildschirm bleibt während der Probe an.' : 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS; else bildschirmAus('probe'); });
   out.push(karte('Handy', an, haken(['Ladekabel steckt', 'Handy auf „Nicht stören“']), h('p', 'muted small', 'In der echten Prüfung ist dein Handy verboten. Heute ist es nur Uhr und Prüfungsheft' + (mitTon ? ' und spielt die Aufnahme ab.' : '.'))));
   // Speicher
   const fest = h('p', 'small'); fest.hidden = true;

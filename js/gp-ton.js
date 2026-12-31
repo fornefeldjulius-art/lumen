@@ -1,4 +1,4 @@
-// Generalprobe, Ton: Aufnahme abspielen, anhalten und an derselben Stelle fortsetzen, leises Signal, Bildschirm anlassen.
+// Generalprobe, Ton: Aufnahme abspielen, anhalten und an derselben Stelle fortsetzen, leises Signal.
 // Es gibt genau ein <audio>-Element für die ganze App. Einmal angetippt, darf es auf dem iPhone auch ohne neuen Tipp weiterlaufen.
 let el = null, chef = null;  // chef: die Aufnahme oder der Tontest, dem das Element gerade gehört
 function element() {
@@ -294,34 +294,3 @@ export async function signal() {
     return true;
   } catch { return false; }
 }
-
-// ---------- Bildschirm anlassen ----------
-let sperre = null, wunsch = false, nein = () => {};
-// Ergebnis: { ok, grund }. beiAblehnung (freiwillig) meldet, wenn es später beim Zurückkehren nicht mehr klappt.
-export async function bildschirmAn(beiAblehnung = () => {}) {
-  wunsch = true; nein = beiAblehnung;
-  return anfordern();
-}
-export async function bildschirmAus() {
-  wunsch = false; nein = () => {};
-  const s = sperre; sperre = null;
-  try { if (s) await s.release(); } catch { /* war schon frei */ }
-  return { ok: true, grund: '' };
-}
-async function anfordern() {
-  if (sperre && !sperre.released) return { ok: true, grund: '' };
-  if (!('wakeLock' in navigator)) return { ok: false, grund: 'fehlt' };
-  try {
-    const s = await navigator.wakeLock.request('screen');
-    if (!wunsch || (sperre && !sperre.released)) { s.release().catch(() => {}); return { ok: wunsch, grund: wunsch ? '' : 'beendet' }; }
-    sperre = s;
-    // Beim Verbergen gibt das System die Sperre selbst frei. Passiert es sichtbar (zum Beispiel Stromsparen), Bescheid sagen.
-    s.addEventListener('release', () => { if (wunsch && sperre === s && document.visibilityState === 'visible') nein({ ok: false, grund: 'entzogen' }); });
-    return { ok: true, grund: '' };
-  } catch (e) { return { ok: false, grund: e && e.name === 'NotAllowedError' ? 'abgelehnt' : 'fehler' }; }
-}
-document.addEventListener('visibilitychange', async () => {
-  if (!wunsch || document.visibilityState !== 'visible') return;
-  const e = await anfordern();
-  if (!e.ok && wunsch) nein(e);
-});

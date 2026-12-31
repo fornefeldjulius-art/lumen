@@ -6,11 +6,11 @@ import { NS } from './ns.js';
 import * as U from './gp-uhr.js';
 import { speichern, setzeAktiv, aktiver, ladeVersuch } from './gp-versuch.js';
 import { eintragFuer, profilFuer, ladeAufgaben, gutschreiben, dateiUrl, dateiBlob } from './gp-daten.js';
-import { Aufnahme, tonLaden, tonFreigeben, signal, bildschirmAn, bildschirmAus } from './gp-ton.js';
+import { Aufnahme, tonLaden, tonFreigeben, signal } from './gp-ton.js';
+import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
 import { extern, merk, uhr, rest, minuten, liste, knopf, absatz, dialog, teileFuer, reiterFuer, wahlFehlt, brauchtUebertragung, hoertZu, aufgabeEl, gruppenKopf, materialEl, heftKnopf } from './gp-bausteine.js';
 
 const STUFEN = 5; // Schriftgrößen gp-fs-0 bis gp-fs-4
-export const SPERRE_AUS = 'Schalte die automatische Sperre aus: Einstellungen → Anzeige & Helligkeit → Automatische Sperre → Nie.';
 let offen = false; // es läuft immer nur eine Probe
 
 // Spielbare Adresse der Aufnahme: zuerst über den Service Worker, sonst direkt aus dem Speicher. '' = lädt nicht
@@ -98,7 +98,7 @@ export async function oeffneLauf(v) {
     takter = setInterval(takt, 1000);
     if (hoertZu(v, probe)) tonVorbereiten();
     const dunkel = () => { if (zu || merk('schirm') === v.id) return; merk('schirm', v.id); melden('bildschirm', 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS); };
-    const an = await bildschirmAn(dunkel);
+    const an = await bildschirmAn('probe', dunkel);
     if (!an.ok) dunkel();
   }
   function voll(text, ...knoepfe) {
@@ -111,7 +111,7 @@ export async function oeffneLauf(v) {
     zu = true; anhalten(); if (dlg) dlg.zu();
     document.removeEventListener('visibilitychange', sichtbar); window.removeEventListener('pageshow', sichtbar);
     breit.removeEventListener('change', reiterStand);
-    bildschirmAus(); if (freigabe) freigabe();
+    bildschirmAus('probe'); if (freigabe) freigabe();
   }
   async function ende() {
     anhalten(); zu = true; if (dlg) dlg.zu();

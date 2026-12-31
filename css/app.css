@@ -73,8 +73,7 @@ input, textarea { font: inherit; color: var(--text); }
 ::placeholder { color: var(--muted); opacity: 1; }
 /* leere Kästchen im Dunkeln wie auf „Wiederholen“, der Browser zeichnet sie sonst bräunlich */
 html.dark input[type=checkbox]:not(:checked) { appearance: none; border: 2px solid var(--muted); border-radius: var(--s2); background: transparent; }
-/* nie unter 16px, sonst zoomt das iPhone beim Antippen hinein */
-input.date-input, select.date-input, .cell-in, .answer-input.small-input, .answer-area { font-size: max(16px, var(--t-m)); }
+/* Eingabefelder nie unter 16px, sonst zoomt das iPhone beim Antippen hinein. Deshalb steht unten bei jedem Feld max(16px, …) */
 .grow { flex: 1; min-width: 0; }
 .strong { font-weight: 600; }
 
@@ -287,7 +286,7 @@ html.dark .cell.pick { background: #C9D3E6; border-color: #C9D3E6; }
 .center { text-align: center; }
 
 /* Eingaben */
-.date-input { height: 48px; color: var(--text); border-radius: var(--r-s); border: 1px solid var(--line); background: var(--card); padding: 0 var(--s3); font-size: var(--t-m); }
+.date-input { height: 48px; color: var(--text); border-radius: var(--r-s); border: 1px solid var(--line); background: var(--card); padding: 0 var(--s3); font-size: max(16px, var(--t-m)); }
 .pill { display: inline-block; font-size: var(--t-xs); font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: var(--r-full); padding: var(--s1) var(--s3); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -314,10 +313,10 @@ html.dark .cell.pick { background: #C9D3E6; border-color: #C9D3E6; }
 .transcript summary { cursor: pointer; color: var(--glow); font-weight: 600; }
 .transcript p { margin-top: var(--s2); }
 /* Kurzantwort, Schreiben */
-.answer-area { width: 100%; border-radius: var(--r-m); border: 1px solid var(--line); background: var(--card); padding: var(--s3) var(--s4); font-size: var(--t-m); line-height: 1.45; resize: vertical; outline: none; color: var(--text); }
+.answer-area { width: 100%; border-radius: var(--r-m); border: 1px solid var(--line); background: var(--card); padding: var(--s3) var(--s4); font-size: max(16px, var(--t-m)); line-height: 1.45; resize: vertical; outline: none; color: var(--text); }
 .answer-area:focus { border-color: var(--glow); box-shadow: 0 0 0 4px rgba(110,168,255,.15); }
 .feedback.neutral { background: var(--card); border: 1px solid var(--line); }
-.write-area { min-height: 42vh; font-size: var(--t-m); }
+.write-area { min-height: 42vh; }
 .wc { font-size: var(--t-xs); color: var(--muted); text-align: right; margin-top: var(--s2); font-variant-numeric: tabular-nums; }
 .check-item { display: flex; gap: var(--s3); align-items: flex-start; padding: var(--s3) 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .check-item input { width: 22px; height: 22px; margin-top: 1px; accent-color: var(--glow); flex: none; }
@@ -374,13 +373,13 @@ html.dark .toast { background: #E9EEF7; color: #0B1630; }
 .choice.sel { border-color: var(--glow); background: var(--ok-bg); box-shadow: 0 0 0 3px rgba(110,168,255,.15); }
 
 /* ---------- Eigener Stoff ---------- */
-.small-input { height: 48px; font-size: var(--t-m); flex: 1; min-width: 0; }
+.small-input { height: 48px; font-size: max(16px, var(--t-m)); flex: 1; min-width: 0; }
 .cards-edit { display: grid; gap: var(--s2); }
 .card-row { display: grid; grid-template-columns: 1fr 1fr 40px; gap: var(--s2); align-items: center; }
-.card-row .ex { grid-column: 1 / 3; font-size: var(--t-s); height: 44px; color: var(--muted); }
+.card-row .ex { grid-column: 1 / 3; height: 44px; color: var(--muted); }
 .card-row:has(.row-check) { grid-template-columns: 36px 1fr 1fr; }
 .row-hit { display: flex; align-items: center; height: 44px; width: 44px; margin-right: -8px; }
-.cell-in { width: 100%; min-width: 0; height: 44px; border-radius: var(--r-s); border: 1px solid var(--line); background: var(--card); padding: 0 var(--s3); font-size: var(--t-m); color: var(--text); outline: none; }
+.cell-in { width: 100%; min-width: 0; height: 44px; border-radius: var(--r-s); border: 1px solid var(--line); background: var(--card); padding: 0 var(--s3); font-size: max(16px, var(--t-m)); color: var(--text); outline: none; }
 .cell-in:focus { border-color: var(--glow); }
 .icon-btn { width: 44px; height: 44px; flex: none; border-radius: var(--r-s); border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: var(--t-l); cursor: pointer; }
 .icon-btn.plus { color: var(--glow); font-weight: 700; }
@@ -494,7 +493,7 @@ button.goal-card { cursor: pointer; }
 .tip-box { background: var(--ok-bg); border-radius: var(--r-m); padding: var(--s3) var(--s4); margin: calc(-1 * var(--s2)) 0 var(--s4); font-size: var(--t-m); line-height: 1.45; }
 .opt.cut { text-decoration: line-through; opacity: .35; }
 .report-box { margin-top: var(--s3); }
-.report-note { height: auto; min-height: 60px; padding: var(--s3) var(--s4); font-size: var(--t-m); resize: vertical; }
+.report-note { height: auto; min-height: 60px; padding: var(--s3) var(--s4); font-size: max(16px, var(--t-m)); resize: vertical; }
 .wahl { text-align: left; white-space: pre-line; width: 100%; line-height: 1.5; }
 .part-nav { display: grid; grid-template-columns: repeat(3, 1fr); }
 .part-nav .choice { justify-content: center; }

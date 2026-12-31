@@ -8,6 +8,7 @@ import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
 import { kidMode } from './learn.js';
 import { readAloudButton, stopSpeaking } from './kids.js';
+import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
 
 // ---------- Aktive Lernzeit ----------
 // Die Uhr läuft nur, solange die App sichtbar ist; pro Aufgabe zählen höchstens 3 Minuten.
@@ -116,6 +117,29 @@ function reportPanel(task, onClose) {
   return box;
 }
 
+// ---------- Uhr in Prüfungen ----------
+// Das Ende ist ein fester Zeitpunkt, die Restzeit wird immer neu daraus gerechnet. Deshalb läuft die Zeit weiter, auch wenn die App im
+// Hintergrund oder das iPhone gesperrt ist. setInterval dient nur der Anzeige.
+export const restSek = bis => Math.max(0, Math.ceil((bis - Date.now()) / 1000));
+export const NUR_PAUSE = 'Die Uhr läuft weiter. Tippe auf „Pause“, um sie anzuhalten.';
+// Bildschirm anlassen, solange die Uhr läuft. Kann das Gerät es nicht, steht einmal je Prüfung (wer) ein Satz dazu über dem Knopf.
+// Ergebnis: Funktion, die den Bildschirm wieder freigibt
+const gesagt = new Set();
+export function wachBleiben(foot, wer) {
+  let hinweis = null;
+  const sagen = () => {
+    if (gesagt.has(wer) || !foot.isConnected) return;
+    gesagt.add(wer);
+    hinweis = h('div', 'gp-meldung'); hinweis.setAttribute('role', 'status');
+    const x = h('button', 's-close', '×'); x.setAttribute('aria-label', 'Hinweis schließen'); x.onclick = () => hinweis.remove();
+    hinweis.append(h('p', null, 'Der Bildschirm kann ausgehen. ' + SPERRE_AUS), x);
+    foot.before(hinweis);
+  };
+  let an = true;
+  bildschirmAn('uhr', () => { if (an) sagen(); }).then(r => { if (an && !r.ok) sagen(); });
+  return () => { if (!an) return; an = false; if (hinweis) hinweis.remove(); bildschirmAus('uhr'); };
+}
+
 export const fmtTime = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const NO_RATE = ['digits', 'pattern', 'sequence', 'pairs', 'chain', 'memo'];
 
@@ -185,34 +209,40 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   if (riddleGone && !riddle.done) { riddle.done = true; riddle.ok = null; if (round) store.save(); }
   const total = items.length + (riddle && !riddleGone ? 1 : 0);
   // Generalprobe (exam.teil): Uhr und Antworten werden gemerkt, man kann unterbrechen, Aufgaben auf später legen und früher abgeben.
-  // Die Auswertung zeigt dann probe.js. exam.teil.save(idx, left, items) speichert den Stand.
+  // Die Auswertung zeigt dann probe.js. exam.teil.save(idx, left, items, bis) speichert den Stand. bis: Zeitpunkt, an dem die Zeit um ist, 0 = Pause.
   const teil = exam && exam.teil;
   const examLog = (exam && exam.log) || []; // Prüfungsmodus: Antworten für die Auswertung
   let evaluated = false; // Auswertung steht schon da (Zeit abgelaufen oder letzte Aufgabe beantwortet)
   let left = exam ? Math.max(teil ? 1 : 60, exam.secs || examSecs(items)) : 0;
-  const keep = () => { if (teil && !evaluated) teil.save(idx, left, items); };
-  const onHide = () => { if (document.hidden) keep(); };
-  if (teil) document.addEventListener('visibilitychange', onHide);
-  let tick = null;
+  let tick = null, bis = 0, schlafen = () => {};
+  const keep = () => { if (teil && !evaluated) teil.save(idx, left, items, bis); };
+  // Im Hintergrund wird nur gespeichert. Ist die Zeit dort abgelaufen, kommt die Auswertung beim Zurückkommen.
+  const takt = () => {
+    if (document.hidden || !tick || restSek(bis) >= left) return;
+    left = restSek(bis); timer.textContent = fmtTime(left);
+    timer.classList.toggle('low', left <= (teil ? 300 : 60));
+    if (teil && left % 15 === 0) keep();
+    if (left <= 0) evaluate(true);
+  };
+  const sicht = () => { if (document.hidden) keep(); else takt(); };
   if (exam) {
     timer.textContent = fmtTime(left);
-    tick = setInterval(() => {
-      if (document.hidden) return;
-      left--; timer.textContent = fmtTime(Math.max(0, left));
-      timer.classList.toggle('low', left <= (teil ? 300 : 60));
-      if (teil && left % 15 === 0) keep();
-      if (left <= 0) { clearInterval(tick); evaluate(true); }
-    }, 1000);
+    bis = Date.now() + left * 1000;
+    keep();
+    document.addEventListener('visibilitychange', sicht);
+    tick = setInterval(takt, 250);
+    schlafen = wachBleiben(foot, teil ? teil.id : {});
   }
 
   let cleanup = null;
   let aborted = true; // Zurück-Geste oder × gilt als Abbruch (Fortschritt bleibt gespeichert)
   // Prüfung: vor dem Abbrechen nachfragen, solange Antworten verloren gehen würden
-  const mayLeave = () => !exam || teil || evaluated || !examLog.length || confirm('Prüfung abbrechen? Deine Antworten werden dann nicht ausgewertet.');
+  const mayLeave = () => !exam || evaluated || !examLog.length || confirm('Prüfung abbrechen? Deine Antworten werden dann nicht ausgewertet.');
   const ov = overlay(() => {
     if (cleanup) cleanup();
-    if (tick) clearInterval(tick);
-    if (teil) { document.removeEventListener('visibilitychange', onHide); if (aborted) { keep(); toast('Unterbrochen. Die Uhr steht, du kannst später weitermachen.'); } }
+    if (tick) { clearInterval(tick); tick = null; }
+    document.removeEventListener('visibilitychange', sicht); schlafen(); bildschirmAus('papier');
+    if (teil) { if (aborted) { left = Math.max(1, Math.min(left, restSek(bis))); bis = 0; keep(); toast('Unterbrochen. Die Uhr steht, du kannst später weitermachen.'); } }
     root.hidden = true; root.replaceChildren(); root.className = 'session';
     document.body.style.overflow = '';
     syncInert(); focusBack();
@@ -226,9 +256,9 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     }
     if (round && aborted && idx < items.length) toast(`Pausiert. Mit „${kidMode() ? 'Los geht’s' : 'Weiter lernen'}“ machst du bei derselben Aufgabe weiter.`);
     onEnd && onEnd({ results, aborted, exam: examLog, left: Math.max(0, left) });
-  }, { confirm: mayLeave });
+  }, { confirm: () => { if (!teil || evaluated) return mayLeave(); toast(NUR_PAUSE); return false; } }); // Übungsprobe: Nur der Pause-Knopf hält die Uhr an
   const finish = (wasAborted) => { aborted = wasAborted; ov.close(); };
-  close.onclick = () => { if (mayLeave()) finish(true); };
+  close.onclick = () => { if (teil || mayLeave()) finish(true); };
 
   function progress() {
     const n = Math.min(idx, total);
@@ -249,6 +279,8 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     if (evaluated) return;
     evaluated = true;
     if (tick) { clearInterval(tick); tick = null; }
+    left = Math.min(left, restSek(bis));
+    schlafen(); bildschirmAus('papier');
     if (teil) { if (timeUp) toast('Die Zeit für diesen Teil ist um.'); finish(false); return; }
     if (timer) timer.hidden = true;
     if (cleanup) { cleanup(); cleanup = null; }
@@ -271,6 +303,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   }
 
   function riddleIntro() {
+    bildschirmAus('papier');
     body.innerHTML = '';
     const box = h('div', 'stack riddle-intro fade-in');
     box.append(h('div', 'riddle-badge', 'Tagesrätsel'));
@@ -327,6 +360,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     wrap.append(area);
     body.append(wrap);
     clockStart();
+    if (isPaperTask(task)) bildschirmAn('papier'); else bildschirmAus('papier'); // auf Papier rechnen: So lange berührt niemand das Handy
     let answered = false;
     let enterInput = null;
     let hinted = false;
@@ -425,6 +459,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
       done(ok, info = {}) {
         if (answered || evaluated) return;
         answered = true;
+        bildschirmAus('papier');
         const secs = clockSecs();
         recordAnswer(task, ok, { free });
         removeDesk(task.id);

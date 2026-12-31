@@ -1,6 +1,7 @@
 // Lesetexte mit Zeilennummern und Hörtexte über die Sprachausgabe des Browsers (Web Speech API).
 import { store } from './store.js';
 import { eigenePruefungen } from './schule.js';
+import { bildschirmAn, bildschirmAus } from './wach.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
 // Text als Karte mit Zeilennummern (alle 5 Zeilen), auf- und zuklappbar.
@@ -94,13 +95,15 @@ export function audioCard(audio) {
   let plays = 0, stop = null;
   if (!canSpeak()) { play.disabled = true; info.textContent = 'Dieser Browser kann keine Sprache ausgeben. Den Hörtext siehst du nach der Antwort.'; }
   play.onclick = () => {
-    if (stop) { stop(); stop = null; play.textContent = 'Nochmal anhören'; return; }
+    if (stop) { stop(); stop = null; bildschirmAus('hoeren'); play.textContent = 'Nochmal anhören'; return; }
     plays++;
     play.textContent = 'Stopp';
     info.textContent = `Läuft … (${plays}. Mal)`;
     const noEnglish = voices().length > 0 && !pickVoices().A;
+    bildschirmAn('hoeren'); // geht er aus, bricht die Sprachausgabe ab
     stop = speak(audio.lines, {
       onEnd: () => {
+        bildschirmAus('hoeren');
         stop = null; play.textContent = 'Nochmal anhören';
         info.textContent = noEnglish
           ? 'Auf diesem Gerät fehlt eine englische Stimme. iPhone: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Englisch.'
@@ -108,7 +111,7 @@ export function audioCard(audio) {
       },
     });
   };
-  card.cleanup = () => { if (stop) stop(); };
+  card.cleanup = () => { if (stop) stop(); bildschirmAus('hoeren'); };
   return card;
 }
 

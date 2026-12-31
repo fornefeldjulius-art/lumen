@@ -7,7 +7,7 @@ import { content } from './content.js';
 import { textCard } from './media.js';
 import { overlay } from './nav.js';
 import { h, syncInert, moveFocus, toast } from './ui.js';
-import { fmtTime } from './session.js';
+import { fmtTime, restSek, wachBleiben, NUR_PAUSE } from './session.js';
 import { schreibtZP10 } from './schule.js';
 
 function draft(id) {
@@ -31,7 +31,8 @@ export function writingStatus(id) {
 const chosen = (q, d) => (q.wahl ? q.wahl[d.pick] || null : q);
 export function checklistOf(p, d) { return p.parts ? p.parts.flatMap(q => (chosen(q, d) || { checklist: [] }).checklist) : p.checklist; }
 
-// draftId: eigener Entwurf (Generalprobe). timer: { left, save(left) } zeigt eine Uhr, danach wird abgegeben und nichts mehr geändert.
+// draftId: eigener Entwurf (Übungsprobe). timer: { id, left, save(left, bis) } zeigt eine Uhr, danach wird abgegeben und nichts mehr geändert.
+// bis: Zeitpunkt, an dem die Zeit um ist, 0 = Pause.
 // onClose({ done }): done = Text ist abgegeben
 export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
   const root = document.getElementById('session');
@@ -51,23 +52,29 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
   root.append(top, body, foot);
   const back = moveFocus(root);
   syncInert();
-  let left = timer ? timer.left : 0, tick = null;
-  const onHide = () => { if (document.hidden && tick) { timer.save(left); store.save(); } };
-  const stop = () => { if (tick) { clearInterval(tick); tick = null; timer.save(left); } document.removeEventListener('visibilitychange', onHide); };
+  let left = timer ? timer.left : 0, tick = null, schlafen = () => {};
+  const bis = Date.now() + left * 1000;
+  const merken = () => { timer.save(left, bis); store.save(); };
+  // Im Hintergrund läuft die Zeit weiter. Ist sie dort abgelaufen, wird beim Zurückkommen abgegeben.
+  const takt = () => {
+    if (document.hidden || !tick || restSek(bis) >= left) return;
+    left = restSek(bis); clock.textContent = fmtTime(left); clock.classList.toggle('low', left <= 300);
+    if (left <= 0) submit(true); else if (left % 15 === 0) merken();
+  };
+  const sicht = () => { if (!tick) return; if (document.hidden) merken(); else takt(); };
+  const stop = () => { if (tick) { clearInterval(tick); tick = null; left = Math.min(left, restSek(bis)); timer.save(left, 0); } schlafen(); document.removeEventListener('visibilitychange', sicht); };
   const ov = overlay(() => {
     if (tick) toast('Unterbrochen. Die Uhr steht, du kannst später weitermachen.');
     stop(); store.save(); root.hidden = true; root.replaceChildren(); document.body.style.overflow = ''; syncInert(); back(); onClose && onClose({ done: d.done });
-  });
+  }, { confirm: () => { if (!tick) return true; toast(NUR_PAUSE); return false; } }); // Nur der Pause-Knopf hält die Uhr an
   const exit = () => ov.close();
   close.onclick = exit;
   const submit = timeUp => { d.done = true; stop(); store.save(); if (clock) clock.remove(); close.textContent = '×'; close.classList.remove('s-pause'); close.setAttribute('aria-label', 'Schließen'); pageCheck(timeUp); };
   if (timer) {
-    document.addEventListener('visibilitychange', onHide);
-    tick = setInterval(() => {
-      if (document.hidden) return;
-      left--; clock.textContent = fmtTime(Math.max(0, left)); clock.classList.toggle('low', left <= 300);
-      if (left <= 0) submit(true); else if (left % 15 === 0) { timer.save(left); store.save(); }
-    }, 1000);
+    document.addEventListener('visibilitychange', sicht);
+    tick = setInterval(takt, 250);
+    merken();
+    schlafen = wachBleiben(foot, timer.id);
   }
   const partName = (q, i) => `${en ? 'Part' : 'Teil'} ${i + 1}${q.title ? ' · ' + q.title : ''}`;
   const material = box => { for (const m of p.material || []) { const t = content.texts[m]; if (t) box.append(textCard(t, { open: false })); } };
