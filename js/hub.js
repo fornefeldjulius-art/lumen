@@ -413,6 +413,7 @@ const HELP_ALL = [
   ['Einstufungstest', 'Unter „Einstellungen → Erweitert“ zeigst du mit 10 Aufgaben, wo du gerade stehst. Danach wählt Lumen passend schwere Aufgaben. Dein Fortschritt bleibt erhalten.'],
   ['Suche', 'Unter Profil findest du Themen und Aufgaben. Aus jedem Treffer kannst du direkt üben.'],
   ['Eigener Stoff', 'Unter Profil legst du eigene Themen und Karten an, auch per Foto. Du kannst sie als Datei verschicken. Wer sie importiert, bekommt deine Karten, nicht deinen Fortschritt.'],
+  ['Für einen Vokabeltest lernen', 'Öffne dein Thema unter „Eigener Stoff“ und tippe auf „Alle durchgehen“. Jedes Wort kommt dran, bis du es einmal richtig getippt hast. Du kannst jederzeit aufhören und später weitermachen. Trägst du den Test unter „Prüfungen“ ein, steht der Knopf in der Woche davor auch auf dem Start.', GROSS],
   ['Duell', 'Unter Profil spielst du bis zu 8 Aufgaben und schickst sie als Link weiter. Wer mehr richtig hat, gewinnt, bei Gleichstand zählt die Zeit. Zum Öffnen braucht man den Lumen-Code.'],
   ['Wochenrückblick', 'Unter Profil siehst du jederzeit deine letzten 7 Tage und übst deine Schwachstellen.'],
   ['Backup', 'Alles liegt nur auf diesem Gerät. Unter „Einstellungen“ sicherst du deinen Fortschritt als Datei. Lumen erinnert dich alle 7 Tage im Profil.'],

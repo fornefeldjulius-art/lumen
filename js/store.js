@@ -22,6 +22,7 @@ export function fresh() {
     exams: [],     // Meine Prüfungen: { id, name, subject, date, topics }
     ablage: [],    // Termine zentraler Prüfungen, die gerade nicht zum Profil passen (andere Klasse, anderes Bundesland), kommen von selbst zurück (plan.js)
     own: { subjects: [], topics: [] }, // Eigener Stoff
+    gang: {},      // „Alle durchgehen“ je eigenem Thema: id -> { ri, ok, offen, rest, teil, zeit, fertig } (durchgang.js)
     bonus: null,   // freiwillige Bonusrunde von heute, aufgebaut wie round
     paused: [],    // pausierte Übungen, neueste zuerst: { id, label, items, idx, day }
     reports: [],   // gemeldete Fehler in Aufgaben
@@ -152,7 +153,7 @@ function cleanMeta(m) {
 // ---------- Zwei Stände zusammenführen ----------
 // Nötig, wenn ein anderes Fenster inzwischen gespeichert hat oder ein Ersatz-Stand neben der Datenbank liegt.
 const TAB = Math.random().toString(36).slice(2, 10); // dieses Fenster
-const MAPS = ['tasks', 'topics', 'days', 'writing', 'duels'];
+const MAPS = ['tasks', 'topics', 'days', 'writing', 'duels', 'gang'];
 const fieldsOf = st => Object.fromEntries(Object.keys(fresh()).filter(k => k !== 'v' && k !== 'created').map(k => [k, JSON.stringify(st[k])]));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 // theirs übernehmen, gleiche Einträge aber als dasselbe Objekt behalten (eine offene Übung hält sie noch fest)
@@ -172,7 +173,7 @@ function mergeInto(mine, theirs, base = {}) {
   const now = fieldsOf(mine), other = fieldsOf(theirs);
   const better = {
     tasks: (m, t) => t.n > m.n, topics: (m, t) => t.n > m.n, writing: (m, t) => (t.updated || 0) > (m.updated || 0),
-    days: (m, t) => (t.done === m.done ? t.total > m.total : t.done), duels: (m, t) => !m.b && !!t.b,
+    days: (m, t) => (t.done === m.done ? t.total > m.total : t.done), duels: (m, t) => !m.b && !!t.b, gang: (m, t) => t.zeit > m.zeit,
   };
   // Minuten aus Proben gehen nie verloren, egal welche Tagesbilanz gewinnt
   const extra = {};
@@ -493,6 +494,10 @@ export function sanitizeState(st, strict = false) {
   out.probes = (Array.isArray(st.probes) ? st.probes : []).filter(x => isObj(x) && idOk(x.id) && idOk(x.fach)).slice(0, 12).map(x => ({ ...kopf(x), ...teile(x), w: pw(x.w) }));
   out.nach = (Array.isArray(st.nach) ? st.nach : []).filter(x => isObj(x) && idOk(x.v) && Array.isArray(x.topics)).slice(0, 6).map(x => ({ v: x.v, topics: x.topics.filter(idOk).slice(0, 12), bis: num(x.bis) }));
   out.own = sanitizeOwn(st.own);
+  const gids = l => (Array.isArray(l) ? l : []).filter(idOk).slice(0, 2100), themen = new Set(out.own.topics.map(t => t.id));
+  for (const [k, g] of Object.entries(isObj(st.gang) ? st.gang : {})) {
+    if (themen.has(k) && isObj(g)) out.gang[k] = { ri: ['ab', 'ba', 'mix'].includes(g.ri) ? g.ri : 'ab', ok: [...new Set(gids(g.ok))], offen: gids(g.offen), rest: gids(g.rest), teil: num(g.teil, 0, 200), zeit: stamp(g.zeit), fertig: num(g.fertig) };
+  }
   // bis Update 3 gab es nur eine pausierte Übung (Objekt statt Liste, ohne id)
   out.paused = (Array.isArray(st.paused) ? st.paused : [st.paused]).filter(pz => isObj(pz) && Array.isArray(pz.items)).slice(0, 8).map((pz, i) => ({
     id: idOk(pz.id) ? pz.id : 'z' + num(pz.day) + i,

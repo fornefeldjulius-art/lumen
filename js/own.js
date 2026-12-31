@@ -6,6 +6,7 @@ import { h, pageHead, row, group, fold, empty, toast, shareFile } from './ui.js'
 import { navigate } from './nav.js';
 import { runSession } from './session.js';
 import { refreshSet, topicStats } from './learn.js';
+import { durchgehen, offenerGang, standText, uebeWackelige, vergiss, wackelige, zustand } from './durchgang.js';
 
 const uid = p => p + Math.random().toString(36).slice(2, 10);
 const own = () => store.state.own;
@@ -71,8 +72,19 @@ export function renderOwnTopic(view, id, mode) {
   box.append(head);
 
   const acts = h('div', 'stack-s');
-  const play = h('button', 'btn primary wide', 'Üben');
-  play.onclick = () => { const items = refreshSet(t.id, Math.min(10, t.cards.length * 2)); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate('/stoff/' + t.id, { replace: true }) }); };
+  const here = () => navigate('/stoff/' + t.id, { replace: true });
+  // „Alle durchgehen“ nimmt jedes Wort dran. Ist ein Durchgang offen, geht es genau dort weiter.
+  const alle = h('button', 'btn primary wide go-btn all-btn'), alleSub = h('span');
+  alle.append(h('b', null, 'Alle durchgehen'), alleSub);
+  alle.onclick = () => durchgehen(t, here);
+  const vonVorn = h('button', 'link', 'Von vorn anfangen');
+  vonVorn.onclick = () => durchgehen(t, here, { neu: true });
+  const vw = h('div', 'center'); vw.append(vonVorn);
+  const play = h('button', 'btn grow', 'Üben');
+  const wack = h('button', 'btn grow');
+  wack.onclick = () => uebeWackelige(t, here);
+  const uebe = h('div', 'row'); uebe.append(play, wack);
+  play.onclick = () => { const items = refreshSet(t.id, Math.min(10, t.cards.length * 2)); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: here }); };
   const scan = h('button', 'btn grow', 'Foto');
   scan.setAttribute('aria-label', 'Karten per Foto hinzufügen');
   scan.onclick = () => navigate('/stoff/' + t.id + '/foto');
@@ -83,12 +95,16 @@ export function renderOwnTopic(view, id, mode) {
   paste.setAttribute('aria-label', 'Karten als Liste einfügen');
   paste.onclick = () => navigate('/stoff/' + t.id + '/liste');
   const two = h('div', 'row'); two.append(paste, scan, share);
-  acts.append(play, two);
+  acts.append(alle, vw, uebe, two);
   const hint = h('p', 'muted small'); acts.append(hint);
   // Knöpfe und Hinweis passen immer zur Zahl der Karten
   const sync = () => {
     const n = t.cards.length;
-    play.disabled = n < 2; share.disabled = !n; hint.hidden = n >= 4;
+    const g = offenerGang(t), w = wackelige(t).length;
+    alle.disabled = play.disabled = n < 2; share.disabled = !n; hint.hidden = n >= 4;
+    alleSub.textContent = g ? `Weitermachen · ${standText(g)}` : t.kind === 'vocab' ? 'Jedes Wort, bis es sitzt' : 'Jede Karte, bis sie sitzt';
+    vw.hidden = !g;
+    wack.hidden = !w; wack.textContent = `Wackelige (${w})`; wack.setAttribute('aria-label', w === 1 ? 'Nur das eine wackelige üben' : `Nur die ${w} wackeligen üben`);
     hint.textContent = n < 2 ? 'Zum Üben brauchst du mindestens 2 Karten.' : 'Ab 4 Karten gibt es auch Auswahl- und Zuordnungsaufgaben.';
   };
   sync();
@@ -116,7 +132,9 @@ export function renderOwnTopic(view, id, mode) {
     };
     a.onchange = save; b.onchange = save; ex.onchange = save;
     del.onclick = () => { t.cards = t.cards.filter(x => x !== card); changed(); r.remove(); sync(); };
-    r.append(a, b, del, ex);
+    const z = zustand(t, card), st = h('span', 'stand ' + z, z);
+    st.setAttribute('aria-label', 'Stand: ' + z);
+    r.append(a, b, del, ex, st);
     return r;
   };
   t.cards.forEach(card => list.append(rowFor(card)));
@@ -142,7 +160,7 @@ export function renderOwnTopic(view, id, mode) {
   const del = h('button', 'link danger', 'Thema löschen');
   del.onclick = () => {
     if (!confirm(`„${t.name}“ mit ${cardsN(t.cards.length)} löschen? Das lässt sich nicht rückgängig machen.`)) return;
-    own().topics = own().topics.filter(x => x !== t); changed(); navigate('/stoff', { replace: true });
+    own().topics = own().topics.filter(x => x !== t); vergiss(t.id); changed(); navigate('/stoff', { replace: true });
   };
   const dw = h('div', 'center'); dw.append(del);
   box.append(dw);

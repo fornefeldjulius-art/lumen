@@ -8,6 +8,7 @@ import { weekReview } from './review.js';
 import { focusLine } from './focus.js';
 import { planStand } from './plan.js';
 import { terminVorschlag } from './fahrplan.js';
+import { durchgehen, vorPruefung } from './durchgang.js';
 import { openWriting, schreibZeile } from './write.js';
 import { navigate } from './nav.js';
 import { h, pageHead, openSheet, closeSheet } from './ui.js';
@@ -25,7 +26,7 @@ export function renderResult(v) { view = v; const day = today0(); if (day && day
 
 // ---------- Start ----------
 // Genau sieben Dinge: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung. Läuft ein Fahrplan, stehen
-// unter „Weiter lernen“ noch sein Stand und die Schreibaufgabe dieser Woche.
+// unter „Weiter lernen“ noch sein Stand und die Schreibaufgabe dieser Woche. Kurz vor einer Prüfung mit eigenem Stoff kommt „Alle durchgehen“ dazu.
 function heute(arg) {
   const today = dayNum();
   const key = dayKey(today);
@@ -61,7 +62,7 @@ function heute(arg) {
   btn.append(h('b', null, title), h('span', null, sub));
   btn.onclick = action;
   card.append(btn);
-  if (!kid) card.append(...planLines(), placeToggle(() => go('heute')), focusLine(() => go('heute')));
+  if (!kid) card.append(...testKnopf(), ...planLines(), placeToggle(() => go('heute')), focusLine(() => go('heute')));
   const goal = h('div', 'goal-row');
   goal.append(done ? goalRing(day.total, day.total, day.minutes, true) : goalRing(doneN, totalN, mins, false));
   if (!kid) goal.append(examMini());
@@ -96,6 +97,16 @@ function goalRing(doneN, totalN, mins, complete) {
   if (complete) c.onclick = () => go('ergebnis'); else c.setAttribute('role', 'group');
   c.setAttribute('aria-label', `Tagesziel: ${Math.round(frac * 100)} Prozent${complete ? ', Ergebnis ansehen' : ''}`);
   return c;
+}
+
+// In den Tagen vor einer Prüfung mit eigenem Stoff: „Alle durchgehen“ für genau dieses Thema
+function testKnopf() {
+  const p = vorPruefung();
+  if (!p) return [];
+  const b = h('button', 'btn wide go-btn test-btn');
+  b.append(h('b', null, `Alle durchgehen: ${p.t.name}`), h('span', null, p.sub));
+  b.onclick = () => durchgehen(p.t, () => go('heute'));
+  return [b];
 }
 
 // Stand des Fahrplans und die Schreibaufgabe dieser Woche, die nicht in die Tagesrunde passt

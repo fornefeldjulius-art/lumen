@@ -1,5 +1,6 @@
 // Aufgabentypen. Jede Funktion baut die Aufgabe in `el` und ruft am Ende api.done(ok, info).
 // api.setCheck(fn|null) schaltet den Knopf "Prüfen" unten an oder aus.
+import { formOk, dreiTeile, formenText } from './vokabel.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const norm = (s, cs) => { let t = String(s).trim().replace(/\s+/g, ' ').replace(/[.!]$/, ''); t = t.replace(/[’‘`]/g, "'"); return cs ? t : t.toLowerCase(); };
@@ -95,12 +96,13 @@ function gap(task, el, api) {
       box.append(b);
     });
     el.append(box);
-  } else {
+  } else if (task.formen) dreiFormen(task, el, api, fill);
+  else {
     const inp = textInput(el, task.placeholder || 'Antwort');
     const accept = task.accept.map(a => norm(a, task.cs));
     api.setCheck(() => {
       if (!inp.value.trim()) return;
-      const ok = accept.includes(norm(inp.value, task.cs));
+      const ok = task.pruef ? task.pruef(inp.value) : accept.includes(norm(inp.value, task.cs)); // pruef: eigene Karten (vokabel.js)
       inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
       fill(task.accept[0]);
       api.done(ok, { solution: task.accept[0] });
@@ -108,13 +110,34 @@ function gap(task, el, api) {
   }
 }
 
-function textInput(el, ph, mode = 'text') {
+// Drei Verbformen: drei Felder. Wer alle drei ins erste tippt („buy, bought, bought“), hat sie auch.
+function dreiFormen(task, el, api, fill) {
+  const box = h('div', 'formen');
+  el.append(box);
+  const felder = task.formen.map((_, k) => { const i = textInput(box, `${k + 1}. Form`, 'text', !k); i.setAttribute('aria-label', `${k + 1}. Form`); return i; });
+  const voll = () => felder.every(i => i.value.trim()), alleImErsten = () => (felder.slice(1).some(i => i.value.trim()) ? null : dreiTeile(felder[0].value));
+  const check = () => {
+    const alle = alleImErsten();
+    if (alle) felder.forEach((i, k) => { i.value = alle[k]; });
+    if (!voll()) { felder.find(i => !i.value.trim()).focus({ preventScroll: true }); return; }
+    const gut = felder.map((i, k) => formOk(i.value, task.formen[k]));
+    felder.forEach((i, k) => { i.classList.add(gut[k] ? 'right' : 'wrong'); i.disabled = true; });
+    fill(formenText(task.formen));
+    api.done(gut.every(Boolean), { solution: formenText(task.formen) });
+  };
+  api.setCheck(check, felder[0], () => voll() || !!alleImErsten());
+  for (const i of felder.slice(1)) i.addEventListener('input', () => felder[0].dispatchEvent(new Event('input')));
+  // Eingabetaste: zum nächsten leeren Feld, am Ende prüfen
+  felder.forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter' && i !== felder[0]) { e.preventDefault(); check(); } }));
+}
+
+function textInput(el, ph, mode = 'text', fokus = true) {
   const inp = h('input', 'answer-input');
   inp.type = 'text'; inp.inputMode = mode; inp.placeholder = ph;
   inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false;
   inp.setAttribute('autocorrect', 'off');
   el.append(inp);
-  setTimeout(() => inp.focus({ preventScroll: true }), 80);
+  if (fokus) setTimeout(() => inp.focus({ preventScroll: true }), 80);
   return inp;
 }
 

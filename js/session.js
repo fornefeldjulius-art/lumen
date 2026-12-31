@@ -178,7 +178,8 @@ export function evalList(ids, log) {
   return list;
 }
 
-export function runSession({ items, round = null, riddle = null, onEnd, desk = false, rate = true, exam = null, pause = null, startIdx = 0, resumed = null }) {
+// gang: „Alle durchgehen“ (durchgang.js) bestimmt selbst, welche Aufgabe als Nächstes kommt, dann ist items leer.
+export function runSession({ items, gang = null, round = null, riddle = null, onEnd, desk = false, rate = true, exam = null, pause = null, startIdx = 0, resumed = null }) {
   const root = document.getElementById('session');
   root.hidden = false;
   const focusBack = moveFocus(root);
@@ -187,7 +188,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   root.className = 'session' + (exam ? ' exam' : '');
   document.body.style.overflow = 'hidden';
   if (kidMode()) pause = null; // im Kindermodus gibt es keinen Profil-Tab zum Fortsetzen
-  const pausable = !!((round || pause) && !exam) || !!(exam && exam.teil);
+  const pausable = !!((round || pause || gang) && !exam) || !!(exam && exam.teil);
   const top = h('div', 's-top');
   const close = h('button', 's-close' + (pausable ? ' s-pause' : ''), pausable ? 'Pause' : '×');
   close.setAttribute('aria-label', pausable ? 'Pause: später genau hier weitermachen' : 'Schließen');
@@ -261,6 +262,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   close.onclick = () => { if (teil || mayLeave()) finish(true); };
 
   function progress() {
+    if (gang) { fill.style.width = gang.anteil() * 100 + '%'; count.textContent = gang.text(); return; }
     const n = Math.min(idx, total);
     fill.style.width = (n / total * 100) + '%';
     count.textContent = `${Math.min(idx + 1, total)} / ${total}`;
@@ -268,10 +270,26 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
 
   function next() {
     progress();
+    if (gang) return gang.dran() ? show(content.tasks[gang.dran()], false) : gangPause();
     if (idx < items.length) return show(content.tasks[items[idx].id], false);
     if (riddle && !riddle.done) return riddleIntro();
     if (exam) return evaluate(false);
     finish(false);
+  }
+
+  // „Alle durchgehen“: eine Portion ist geschafft, oder alles sitzt
+  function gangPause() {
+    if (cleanup) { cleanup(); cleanup = null; }
+    bildschirmAus('papier');
+    clearRate();
+    const fertig = gang.fertig(), box = h('div', 'stack riddle-intro fade-in');
+    if (fertig) { const m = h('div', 'done-mark'); m.append(h('span')); box.append(m); }
+    box.append(h('h2', null, fertig ? 'Geschafft' : `${gang.portion()} geschafft`), h('p', null, gang.text() + '.'), h('p', 'muted', fertig ? gang.lob : 'Mach gleich weiter oder später genau hier.'));
+    body.replaceChildren(box); body.scrollTop = 0;
+    if (fertig) close.hidden = true;
+    btn.textContent = fertig ? 'Fertig' : 'Nächste Portion'; btn.disabled = false; btn.style.visibility = 'visible';
+    btn.onclick = fertig ? () => finish(false) : () => { gang.weiter(); next(); };
+    setTimeout(() => btn.focus({ preventScroll: true }), 30);
   }
 
   // Prüfungsmodus: Auswertung am Ende (oder wenn die Zeit abgelaufen ist)
@@ -321,7 +339,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     rate.setAttribute('role', 'group'); rate.setAttribute('aria-label', 'Wie gut wusstest du es?');
     for (const [label, grade, cls] of [['Sofort gewusst', GRADE.gewusst, 'btn primary'], ['Mit Mühe', GRADE.muehe, 'btn'], ['Nicht gewusst', GRADE.nicht, 'btn']]) {
       const b = h('button', cls + ' rate-btn', label);
-      b.onclick = () => { rateLast(task.id, grade); clearRate(); next(); };
+      b.onclick = () => { rateLast(task.id, grade); if (gang && grade === GRADE.nicht) gang.zurueck(task.id); clearRate(); next(); };
       rate.append(b);
     }
     btn.style.display = 'none';
@@ -332,7 +350,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
   function show(task, isRiddle) {
     if (cleanup) { cleanup(); cleanup = null; }
     clearRate();
-    if (!task) { idx++; if (round) { round.idx = idx; store.save(); } return next(); }
+    if (!task) { idx++; if (gang) return finish(true); if (round) { round.idx = idx; store.save(); } return next(); }
     body.innerHTML = '';
     body.scrollTop = 0;
     const wrap = h('div', 'fade-in');
@@ -341,7 +359,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
     const tag = h('div', 'task-tag');
     if (isRiddle) tag.append(h('span', 'riddle-badge', 'Tagesrätsel'));
     else {
-      tag.append(h('span', null, `${subj.name} · ${topic.name}`));
+      tag.append(h('span', null, gang ? [topic.name, gang.portion()].filter(Boolean).join(' · ') : `${subj.name} · ${topic.name}`));
       tag.append(h('span', 'lv', '●'.repeat(task.lv) + '○'.repeat(3 - task.lv)));
     }
     wrap.append(tag);
@@ -469,6 +487,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
         if (isRiddle) { riddle.done = true; riddle.ok = ok; }
         else { results.push(res); idx++; }
         if (round) { round.idx = idx; round.results = results; store.save(); }
+        if (gang) { gang.antwort(task.id, ok); progress(); }
         const fresh = refreshUnlocks();
         // Prüfungsmodus: keine Rückmeldung, keine Hilfen, gleich weiter; Auswertung am Ende
         if (exam) {
@@ -482,7 +501,7 @@ export function runSession({ items, round = null, riddle = null, onEnd, desk = f
         if (task.listen && content.audios[task.listen]) area.append(transcript(content.audios[task.listen]));
         btn.disabled = false;
         btn.style.visibility = 'visible';
-        btn.textContent = (idx >= items.length && (!riddle || riddle.done)) ? 'Fertig' : 'Weiter';
+        btn.textContent = !gang && idx >= items.length && (!riddle || riddle.done) ? 'Fertig' : 'Weiter';
         btn.onclick = () => next();
         // Richtig: selbst bewerten (mit Tipp: automatisch „Mit Mühe“). Falsch: zählt als „Nicht gewusst“.
         const rateable = rate && !isRiddle && !info.memory && !kidMode() && !NO_RATE.includes(task.type);

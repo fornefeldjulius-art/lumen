@@ -183,7 +183,7 @@ html.dark .btn.primary { background: var(--glow); color: #0B1630; border-color: 
 .s-top { display: flex; align-items: center; gap: var(--s4); padding: calc(var(--s4) + var(--safe-t)) var(--s4) var(--s2); max-width: 600px; width: 100%; margin: 0 auto; }
 .s-close { width: 44px; height: 44px; border-radius: var(--r-s); border: 0; background: transparent; font-size: var(--t-xl); line-height: 1; color: var(--muted); cursor: pointer; flex: none; }
 .s-top .bar { flex: 1; }
-.s-count { font-size: var(--t-s); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 44px; text-align: right; }
+.s-count { font-size: var(--t-s); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 44px; white-space: nowrap; text-align: right; }
 .s-body { flex: 1; overflow: auto; padding: var(--s4) var(--s5) var(--s6); max-width: 600px; width: 100%; margin: 0 auto; }
 .s-foot { padding: var(--s3) var(--s5) calc(var(--s4) + var(--safe-b)); max-width: 600px; width: 100%; margin: 0 auto; }
 .task-tag { font-size: var(--t-xs); color: var(--muted); font-weight: 600; margin-bottom: var(--s3); display: flex; gap: var(--s2); align-items: center; }
@@ -377,6 +377,17 @@ html.dark .toast { background: #E9EEF7; color: #0B1630; }
 .cards-edit { display: grid; gap: var(--s2); }
 .card-row { display: grid; grid-template-columns: 1fr 1fr 40px; gap: var(--s2); align-items: center; }
 .card-row .ex { grid-column: 1 / 3; height: 44px; color: var(--muted); }
+/* Eigener Stoff: Sitzt das Wort? Drei Felder für Verbformen, zweizeilige Knöpfe für „Alle durchgehen“ */
+.card-row:has(.stand) { grid-template-columns: 1fr 1fr calc(52px * var(--fs)); justify-items: center; }
+.card-row:has(.stand) > .cell-in { justify-self: stretch; }
+.stand { font-size: var(--t-xs); font-weight: 600; color: var(--muted); }
+.stand.sitzt { color: var(--ok); }
+.stand.wackelt { color: var(--bad); }
+.formen { display: grid; gap: var(--s2); }
+.go-btn.all-btn { min-height: 64px; }
+.go-btn.test-btn { min-height: 60px; text-wrap: balance; }
+.go-btn.test-btn b { font-size: var(--t-m); }
+.go-btn.test-btn span { color: var(--muted); opacity: 1; }
 .card-row:has(.row-check) { grid-template-columns: 36px 1fr 1fr; }
 .row-hit { display: flex; align-items: center; height: 44px; width: 44px; margin-right: -8px; }
 .cell-in { width: 100%; min-width: 0; height: 44px; border-radius: var(--r-s); border: 1px solid var(--line); background: var(--card); padding: 0 var(--s3); font-size: max(16px, var(--t-m)); color: var(--text); outline: none; }

@@ -3,6 +3,7 @@
 import { convertPack } from './packs.js';
 import { setLaender } from './schule.js';
 import { baueModule } from './pruefung.js';
+import { antworten, anzeige, falscheAntworten, formen, formenText, pruefer, sprachen, wortart } from './vokabel.js';
 export const content = {
   subjects: [],
   topics: [],
@@ -122,15 +123,6 @@ async function getJSON(url) {
 }
 
 // ---------- Eigener Stoff: Themen und Aufgaben aus eigenen Karten erzeugen ----------
-const ARTICLE = /^(der|die|das|ein|eine|the|a|an|to)\s+/i;
-function alts(s) {
-  const out = new Set([s]);
-  for (const part of s.split(/\s*[,;/]\s*/)) {
-    const p = part.replace(/\(.*?\)/g, '').trim();
-    if (p) { out.add(p); out.add(p.replace(ARTICLE, '')); }
-  }
-  return [...out].filter(Boolean);
-}
 function keywordsFrom(s) { return s.split(/[^A-Za-zÄÖÜäöüß0-9]+/).filter(w => w.length > 4).slice(0, 6); }
 
 export function syncOwn(own) {
@@ -147,6 +139,13 @@ export function syncOwn(own) {
     const add = task => { task.topic = t.id; content.tasks[task.id] = task; content.taskList[t.id].push(task); };
     const cards = t.cards;
     const A = t.langA || '', B = t.langB || '';
+    const spr = t.kind === 'vocab' ? sprachen(t) : ['', ''], arten = t.kind === 'vocab' ? cards.map(c => wortart(c, spr)) : [], falsche = falscheAntworten(cards, arten);
+    // Lückenaufgabe zu einer Seite. pruef entscheidet, ob die Antwort stimmt. Stehen dort drei Verbformen, werden alle drei abgefragt.
+    const tippen = (k, von, nach, hint) => {
+      const c = cards[k], f = formen(c[nach]);
+      return { type: 'gap', q: `${c[von]} → ___`, hint: f ? [hint, 'Schreib alle drei Formen.'].filter(Boolean).join(' · ') : hint, accept: f ? [formenText(f)] : antworten(c[nach]), ...(f ? { formen: f } : {}),
+        pruef: pruefer(c[nach], { spr: spr[nach === 'a' ? 0 : 1], art: arten[k], frage: c[von] }) };
+    };
     const others = (k, field) => {
       const seen = new Set([cards[k][field].toLowerCase()]); const out = [];
       for (let j = 1; j < cards.length && out.length < 3; j++) { const v = cards[(k + j * 3) % cards.length][field]; if (!seen.has(v.toLowerCase())) { seen.add(v.toLowerCase()); out.push(v); } }
@@ -155,10 +154,15 @@ export function syncOwn(own) {
     cards.forEach((c, k) => {
       const more = c.ex ? '\n' + c.ex : '';
       if (t.kind === 'vocab') {
-        add({ id: c.id + '-ab', lv: 1, type: 'gap', q: `${c.a} → ___`, hint: A && B ? `${A} → ${B}` : '', accept: alts(c.b), explain: `${c.a} = ${c.b}${more}` });
-        add({ id: c.id + '-ba', lv: 2, type: 'gap', q: `${c.b} → ___`, hint: A && B ? `${B} → ${A}` : '', accept: alts(c.a), explain: `${c.b} = ${c.a}${more}` });
+        add({ id: c.id + '-ab', lv: 1, ...tippen(k, 'a', 'b', A && B ? `${A} → ${B}` : ''), explain: `${c.a} = ${c.b}${more}` });
+        add({ id: c.id + '-ba', lv: 2, ...tippen(k, 'b', 'a', A && B ? `${B} → ${A}` : ''), explain: `${c.b} = ${c.a}${more}` });
         const wrong = others(k, 'b');
-        if (wrong.length === 3) add({ id: c.id + '-mc', lv: 1, type: 'mc', q: `Was heißt „${c.a}“?`, options: [c.b, ...wrong], answer: 0, explain: `${c.a} = ${c.b}` });
+        if (wrong.length === 3) {
+          // Die falschen Antworten werden erst gesucht, wenn die Aufgabe drankommt. Bei langen Listen bleibt die App so schnell.
+          let opts = null;
+          add({ id: c.id + '-mc', lv: 1, type: 'mc', q: `Was heißt „${c.a}“?`, answer: 0, explain: `${c.a} = ${c.b}`, pruef: pruefer(anzeige(c.b), { spr: spr[1], art: arten[k], frage: c.a }),
+            get options() { if (!opts) { const l = falsche(k, 'b'); opts = [anzeige(c.b), ...(l.length ? l : wrong)]; } return opts; } });
+        }
         const i = c.ex ? c.ex.toLowerCase().indexOf(c.a.toLowerCase()) : -1;
         if (i >= 0) add({ id: c.id + '-gap', lv: 2, type: 'gap', q: c.ex.slice(0, i) + '___' + c.ex.slice(i + c.a.length), hint: `(${c.b})`, accept: [c.ex.slice(i, i + c.a.length)], explain: c.ex });
       } else if (t.kind === 'term') {
@@ -166,7 +170,7 @@ export function syncOwn(own) {
         const wrongDef = others(k, 'b'), wrongTerm = others(k, 'a');
         if (wrongDef.length === 3) add({ id: c.id + '-def', lv: 1, type: 'mc', q: `Was bedeutet „${c.a}“?`, options: [c.b, ...wrongDef], answer: 0, explain: `${c.a}: ${c.b}${more}` });
         if (wrongTerm.length === 3) add({ id: c.id + '-term', lv: 2, type: 'mc', q: `Welcher Begriff passt? ${c.b}`, options: [c.a, ...wrongTerm], answer: 0, explain: `${c.a}: ${c.b}${more}` });
-        add({ id: c.id + '-name', lv: 2, type: 'gap', q: `${c.b} → Begriff: ___`, accept: alts(c.a), explain: `${c.a}: ${c.b}${more}` });
+        add({ id: c.id + '-name', lv: 2, type: 'gap', q: `${c.b} → Begriff: ___`, accept: antworten(c.a), pruef: pruefer(c.a), explain: `${c.a}: ${c.b}${more}` });
         add({ id: c.id + '-q', lv: 3, type: 'short', q: `Erkläre den Begriff „${c.a}“.`, sample: c.b, keywords: keywordsFrom(c.b), explain: c.ex || 'Vergleiche mit deiner Erklärung.' });
       } else {
         add({ id: c.id + '-q', lv: 1, type: 'short', q: c.a, sample: c.b, keywords: keywordsFrom(c.b), explain: c.ex || 'Vergleiche mit deiner Antwort.' });
