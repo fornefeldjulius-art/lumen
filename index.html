@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'sha256-4fXb3Kr6uTqPC3w86ssg2h5rwGeaAyAnsGmzFVJCYX4='; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; manifest-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lumen</title>
@@ -20,6 +20,21 @@
 <link rel="stylesheet" href="css/flame.css">
 <link rel="stylesheet" href="css/gp.css">
 <link rel="stylesheet" href="css/design.css">
+<style>
+/* Hinweis, falls die App nicht startet. Er steht hier und nicht in css/, damit er immer zu dieser Datei passt.
+   Nach jeder Änderung hier die Prüfsumme oben in der Sicherheitsregel erneuern: node scripts/check-fassung.mjs */
+.nicht-da { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 20px; padding: 24px; text-align: center;
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #F5F7FA; color: #0F1E3D;
+  visibility: hidden; animation: nicht-da .01s 8s forwards; }
+@keyframes nicht-da { to { visibility: visible; } }
+#lock:not([hidden]) ~ .nicht-da, #app:not([hidden]) ~ .nicht-da { display: none; }
+.nicht-da p { margin: 0; max-width: 300px; }
+.nicht-da a { padding: 14px 32px; border-radius: 14px; font-weight: 600; text-decoration: none; background: #0F1E3D; color: #fff; }
+@media (prefers-color-scheme: dark) {
+  .nicht-da { background: #0B1630; color: #E9EEF7; }
+  .nicht-da a { background: #6EA8FF; color: #0B1630; }
+}
+</style>
 </head>
 <body>
 <div id="lock" class="lock" hidden>
@@ -45,9 +60,16 @@
   </nav>
 </div>
 
+<!-- Muss hinter #lock und #app stehen: Sobald eins davon zu sehen ist, verschwindet der Hinweis (siehe style oben) -->
+<div class="nicht-da">
+  <p><b>Lumen startet gerade nicht.</b><br>Prüf dein Internet und lade neu. Dein Lernfortschritt bleibt da.</p>
+  <a href="./">Neu laden</a>
+</div>
+
 <div id="session" class="session" hidden></div>
 <div id="sheet-wrap" class="sheet-wrap" hidden><div class="sheet-bg" data-close></div><div class="sheet" id="sheet"></div></div>
 
+<script src="js/start.js"></script>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>

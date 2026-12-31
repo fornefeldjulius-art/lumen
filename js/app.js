@@ -38,6 +38,10 @@ if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEven
 if ('serviceWorker' in navigator && location.protocol !== 'file:' && (!['localhost', '127.0.0.1'].includes(location.hostname) || location.search.includes('sw'))) {
   navigator.serviceWorker.register('sw.js').catch(e => console.warn('Lumen: Service Worker', e));
 }
+// sw.js hat eine neue Fassung vollständig geladen und umgeschaltet. Diese Seite behält ihre alten Dateien, bis sie neu lädt:
+// beim nächsten Start oder beim Zurückkehren (checkFresh). Beim allerersten Besuch gab es vorher keine Fassung, da ist nichts zu tun.
+let neueFassung = false;
+if (navigator.serviceWorker?.controller) navigator.serviceWorker.addEventListener('controllerchange', () => { neueFassung = true; });
 lockOpen().then(open => (open ? start() : showLock(start)));
 
 async function start() {
@@ -115,7 +119,7 @@ async function putzen() {
 }
 
 // ---------- Aktuell bleiben ----------
-// Die App bleibt oft tagelang offen. Beim Zurückkehren: neuer Tag → Seite neu zeichnen, anderes Fenster hat gespeichert → neu laden.
+// Die App bleibt oft tagelang offen. Beim Zurückkehren: neuer Tag → Seite neu zeichnen, anderes Fenster hat gespeichert oder neue Fassung → neu laden.
 let drawnDay = '';
 // Nicht stören: offene Übung oder Blatt, Einrichtung, angefangene Eingaben
 const busy = () => overlayOpen() || !document.getElementById('session').hidden || (currentPath() || '').startsWith('/einrichtung')
@@ -125,10 +129,13 @@ function checkDay() {
   refreshUnlocks(); updateSnap();
   render(currentPath() || '/heute');
 }
-async function checkFresh() {
+// Auf die neue Fassung wechseln: nur beim Zurückkehren in die App und nur auf einer Hauptseite. Auf allen anderen Seiten kann etwas
+// angefangen sein, das man der Seite nicht ansieht (Prüfung anlegen, Angaben ändern, Foto auswählen, Generalprobe vorbereiten).
+const wechseln = e => neueFassung && !!e && e.type !== 'focus' && TABS.includes((currentPath() || '').split('/')[1]);
+async function checkFresh(e) {
   checkDay();
   // Solange eine Generalprobe läuft oder eine Korrektur offen ist, lädt die App nie von selbst neu
-  if (document.hidden || busy() || offeneArbeit() || !await store.outdated() || busy() || offeneArbeit()) return;
+  if (document.hidden || busy() || offeneArbeit() || !(wechseln(e) || await store.outdated()) || busy() || offeneArbeit()) return;
   await store.flushChanged(); // eigene Änderungen kommen dazu, nichts geht verloren
   location.reload();
 }

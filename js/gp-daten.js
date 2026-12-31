@@ -32,7 +32,7 @@ export async function profilFuer(eintrag) {
 const cacheName = e => `${NS}-probe-${e.id}-${e.inhalt}`;
 const url = (e, name) => new URL(`${e.ordner}/${name}?v=${e.inhalt}`, BASIS).href;
 const kannCache = () => 'caches' in globalThis;
-// Alle Dateien der Probe laden. fortschritt(fertig, alle). Ergebnis: { ok, fehlt: [Dateinamen] }
+// Alle Dateien der Probe laden. fortschritt(fertig, alle). Ergebnis: { ok, fehlt: [Dateinamen], neu: auf dem Server liegt schon eine neuere Fassung von Lumen }
 export async function cacheFuellen(e, fortschritt = () => {}) {
   const r = await fuellen(e, fortschritt);
   // Manchmal nimmt ein vorhandener Cache nichts mehr an, ohne einen Fehler zu melden (gesehen in WebKit). Dann einmal neu anlegen.
@@ -43,11 +43,12 @@ export async function cacheFuellen(e, fortschritt = () => {}) {
 async function fuellen(e, fortschritt) {
   if (!kannCache()) return { ok: false, fehlt: [...e.dateien] };
   const c = await caches.open(cacheName(e)), fehlt = [];
-  let n = 0;
+  let n = 0, neu = false;
   await Promise.all(e.dateien.map(async name => {
     try {
       if (!await c.match(url(e, name))) {
         const r = await fetch(url(e, name), { cache: 'reload' });
+        if (r.status === 409) neu = true; // sw.js lässt keine Dateien aus einer anderen Fassung durch
         if (!r.ok || r.status !== 200) throw new Error('fehlt');
         const b = await r.blob();
         if (!b.size) throw new Error('leer');
@@ -57,7 +58,8 @@ async function fuellen(e, fortschritt) {
     fortschritt(++n, e.dateien.length);
   }));
   try { await profile(); } catch { fehlt.push('Prüfungsprofil'); }
-  return { ok: !fehlt.length, fehlt };
+  if (neu) navigator.serviceWorker.getRegistration().then(x => x && x.update()).catch(() => {}); // die neue Fassung schon mal holen
+  return { ok: !fehlt.length, fehlt, neu };
 }
 export async function cacheBereit(e) {
   if (!kannCache()) return false;

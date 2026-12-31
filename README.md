@@ -76,8 +76,12 @@ geprüft und nur als Text angezeigt. Texterkennung: Tesseract.js liegt in `vendo
 
 ## Später etwas ändern
 
-Geänderte Dateien wieder über **Add file → Upload files** ins Repository ziehen (gleicher Name überschreibt).
-Die App holt neue Dateien beim Öffnen im Hintergrund; sichtbar sind sie beim nächsten Start.
+Nie einzelne Dateien hochladen, immer die ganze Fassung mit neuer Nummer (Ablauf unter „Für Entwicklung“). Einzelne Dateien
+kommen auf keinem Handy an.
+
+So kommt ein Update aufs Handy: Beim Öffnen lädt die neue Fassung im Hintergrund in ihren eigenen Speicher. Erst wenn alles da
+ist, wird umgeschaltet. Zu sehen ist sie beim nächsten Start oder wenn du in die App zurückkehrst und gerade nichts offen ist.
+Reißt die Verbindung ab, läuft die alte Fassung vollständig weiter, und der nächste Start lädt den Rest.
 
 ## Neue Aufgaben ergänzen
 
@@ -110,10 +114,14 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 
 ## Für Entwicklung
 
-- Neue Fassung online stellen (Git Bash, im Projektordner): `node werkstatt/paket.mjs echt upload`, dann
-  `cd upload && git add -A && git commit -m "Update" && git push`. `content` nie von Hand kopieren: Nur das Skript lässt interne
-  Unterlagen und Prüfmappen weg. Bei jeder Änderung oben in `sw.js` die Cache-Version hochzählen (`-v32` → `-v33`), damit alle
-  Geräte sicher die neue Fassung bekommen.
+- Neue Fassung online stellen (Git Bash, im Projektordner):
+  1. Oben in `sw.js` die Nummer in `CACHE` erhöhen, zum Beispiel `-v33` → `-v34`. Das muss bei jedem Hochladen sein.
+  2. `node werkstatt/paket.mjs echt upload`. Am Ende läuft `scripts/check-fassung.mjs`: Steht dort **NICHT HOCHLADEN**, erst den
+     Fehler beheben. Es meckert, wenn sich Dateien geändert haben, die Nummer aber nicht, und wenn eine Datei in der Liste in `sw.js` fehlt.
+  3. Bei „Alles in Ordnung“: `cd upload && git add -A && git commit -m "Update" && git push`.
+
+  `content` nie von Hand kopieren: Nur das Skript lässt interne Unterlagen und Prüfmappen weg und trägt die Prüfsummen in `sw.js` ein.
+  Ohne sie könnten kurz nach dem Hochladen noch alte Dateien von GitHub in die neue Fassung geraten.
 
 - Starten: `python -m http.server 8780` im Ordner, dann http://localhost:8780 (auf localhost ist der
   Service Worker aus, außer mit `?sw`).
@@ -125,6 +133,9 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Klick-Tests ohne Code, mit eigenem Server und Browser (`tools/ui.mjs`): `node tools/ui-teil1.mjs leer|voll|auf|dunkel|gross|kind|ablauf|sonntag`,
   `node tools/ui-teil2.mjs` (Karte), `node tools/ui-teil3.mjs` (Flamme), `node tools/ui-fixes.mjs <Teil>` (behobene Fehler).
   Weitere Testseiten: `tools/maptest.html`, `tools/flametest.html`.
+- Nach jeder Änderung an `sw.js`, `js/start.js` oder am Umschalten in `js/app.js`: `node tools/update.test.mjs chromium` und `webkit`
+  (je etwa 7 Minuten). Kappt die Verbindung mitten im Update, startet ohne und mit Netz und prüft, dass nie Dateien aus zwei Fassungen
+  zusammenkommen. Mit `TEIL=1` bis `TEIL=6` läuft nur ein Teil. Dazu `node tools/gp-update.test.mjs`.
 - **Schulform, Klasse, Bundesland, Prüfungen:** Alle Regeln stehen in `js/schule.js`, die Angaben der Länder in `content/laender/`. Nach jeder
   Änderung daran `node tools/schule.test.mjs` starten (alle Kombinationen, etwa 5 Sekunden, ohne Browser). Danach
   `node tools/ui-laender.mjs <Bilder-Ordner> [seiten|profile|tage|wechsel|proben]`: vergleicht die fertige Seite „Prüfungen“ für alle Länder und

@@ -298,6 +298,7 @@ function technikSchritt(c) {
     const r = await cacheFuellen(e, (n, alle) => { fuell.style.width = `${Math.round(n / alle * 100)}%`; });
     if (!lebt()) return;
     const ohneCache = !('caches' in globalThis);
+    if (r.neu) { dateien.replaceChildren(h('p', null, 'Es gibt eine neue Fassung von Lumen. Lade neu, dann kannst du die Probe starten.'), knopf('Neu laden', 'btn wide', () => location.reload())); return; }
     if (!ohneCache && (!r.ok || !await cacheBereit(e))) {
       dateien.replaceChildren(h('p', null, r.fehlt.length === 1 ? 'Eine Datei fehlt noch. Prüf deine Verbindung.' : `${r.fehlt.length || 'Einige'} Dateien fehlen noch. Prüf deine Verbindung.`), knopf('Noch mal laden', 'btn wide', laden));
       return;

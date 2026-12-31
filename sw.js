@@ -1,73 +1,168 @@
-// Service Worker: alles offline verfügbar. Antwortet sofort aus dem Speicher
-// und holt im Hintergrund die neueste Fassung (neue Aufgaben sind beim nächsten Start da).
+// Service Worker: Lumen läuft auch ohne Netz, und jede Fassung wird immer als Ganzes benutzt.
+// - Jede Fassung hat ihren eigenen Speicher. Eine neue lädt im Hintergrund vollständig dorthin, erst dann wird umgeschaltet.
+//   Bricht das Laden ab, bleibt die alte Fassung, und beim nächsten Start lädt der Rest.
+// - Dateien einer Fassung werden nie einzeln ausgetauscht. Deshalb: Hat sich eine Datei geändert, muss die Nummer in CACHE steigen,
+//   sonst kommt die Änderung auf keinem Handy an. Darauf achtet scripts/check-fassung.mjs.
+// - Ein Fenster, das beim Umschalten offen ist, bekommt bis zum Neuladen weiter die Dateien seiner alten Fassung.
 // Auf GitHub Pages teilen sich alle Seiten eines Kontos die Caches. Deshalb eigener Vorname, abgeleitet aus dem Ordner (wie js/ns.js).
 const ROOT = new URL(self.registration.scope).pathname;
 const seg = ROOT.split('/')[1] || '';
 const NS = /^lumen-[a-z0-9]{1,20}$/.test(seg) ? seg : 'lumen';
-const CACHE = NS + '-v32';
+const CACHE = NS + '-v33';
 const SHELL = [
-  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/map.css', 'css/flame.css', 'css/gp.css', 'css/design.css', 'icons/leo-pink.svg', 'icons/leo-natur.svg', 'icons/leo-pfote.svg',
-  'js/app.js', 'js/store.js', 'js/lock.js', 'js/content.js', 'js/learn.js', 'js/map.js', 'js/tasks.js', 'js/session.js', 'js/media.js', 'js/album.js', 'js/write.js', 'js/probe.js', 'js/ns.js', 'js/farben.js', 'js/gp-text.js', 'js/gp-daten.js', 'js/gp-uhr.js', 'js/gp-versuch.js', 'js/gp-punkte.js', 'js/gp-auswertung.js', 'js/gp-ton.js', 'js/gp-start.js', 'js/gp-lauf.js', 'js/gp-korrektur.js', 'js/gp-ergebnis.js', 'js/gp-bausteine.js', 'js/spick.js', 'js/duel.js', 'js/nav.js', 'js/ui.js', 'js/profile.js', 'js/schule.js', 'js/modus.js', 'js/fsrs.js', 'js/focus.js', 'js/review.js', 'js/hub.js', 'vendor/ts-fsrs/ts-fsrs.umd.js', 'js/own.js', 'js/exams.js', 'js/trainer.js', 'js/fahrplan.js', 'js/plan.js', 'js/pruefung.js', 'js/pruefinfo.js', 'js/packs.js', 'js/kids.js', 'js/home.js', 'js/mapview.js', 'js/repeat.js', 'js/flame.js',
+  'index.html', 'manifest.webmanifest', 'css/app.css', 'css/map.css', 'css/flame.css', 'css/gp.css', 'css/design.css', 'icons/leo-pink.svg', 'icons/leo-natur.svg', 'icons/leo-pfote.svg',
+  'js/start.js', 'js/app.js', 'js/store.js', 'js/lock.js', 'js/content.js', 'js/learn.js', 'js/map.js', 'js/tasks.js', 'js/session.js', 'js/media.js', 'js/album.js', 'js/write.js', 'js/probe.js', 'js/ns.js', 'js/farben.js', 'js/gp-text.js', 'js/gp-daten.js', 'js/gp-uhr.js', 'js/gp-versuch.js', 'js/gp-punkte.js', 'js/gp-auswertung.js', 'js/gp-ton.js', 'js/gp-start.js', 'js/gp-lauf.js', 'js/gp-korrektur.js', 'js/gp-ergebnis.js', 'js/gp-bausteine.js', 'js/spick.js', 'js/duel.js', 'js/nav.js', 'js/ui.js', 'js/profile.js', 'js/schule.js', 'js/modus.js', 'js/fsrs.js', 'js/focus.js', 'js/review.js', 'js/hub.js', 'vendor/ts-fsrs/ts-fsrs.umd.js', 'js/own.js', 'js/exams.js', 'js/trainer.js', 'js/fahrplan.js', 'js/plan.js', 'js/pruefung.js', 'js/pruefinfo.js', 'js/packs.js', 'js/kids.js', 'js/home.js', 'js/mapview.js', 'js/repeat.js', 'js/flame.js',
   'data/topics.json', 'data/writing.json', 'data/regeln.json', 'data/stoff.json', 'data/modules/index.json', 'content/packs/index.json', 'content/packs/abi-mathe-analysis.json', 'content/packs/abi-mathe-stochastik.json', 'content/packs/abi-mathe-geometrie.json', 'content/packs/abi-deutsch-literatur.json', 'content/packs/abi-deutsch-sachtexte.json', 'content/packs/abi-englisch-skills.json', 'content/packs/abi-englisch-topics.json', 'content/packs/msa-mathe.json', 'content/packs/msa-kontexte.json', 'content/packs/msa-deutsch-lesen.json', 'content/packs/msa-deutsch-sprache.json', 'content/packs/msa-englisch-sprache.json', 'content/packs/msa-englisch-skills.json', 'content/packs/gs-mathe.json', 'content/packs/gs-deutsch.json', 'content/packs/studium-brueckenkurs-mathe.json', 'content/packs/abi-biologie.json', 'content/packs/abi-chemie.json', 'content/packs/abi-physik.json', 'content/packs/studium-wissenschaftliches-arbeiten.json', 'content/packs/studium-statistik.json', 'content/packs/studium-bwl.json', 'content/packs/studium-vwl.json', 'content/packs/studium-programmieren.json', 'content/packs/sek-deutsch-sprachliche-mittel.json', 'content/laender/index.json', 'content/laender/BW.json', 'content/laender/BY.json', 'content/laender/BE.json', 'content/laender/BB.json', 'content/laender/HB.json', 'content/laender/HH.json', 'content/laender/HE.json', 'content/laender/MV.json', 'content/laender/NI.json', 'content/laender/NW.json', 'content/laender/RP.json', 'content/laender/SL.json', 'content/laender/SN.json', 'content/laender/ST.json', 'content/laender/SH.json', 'content/laender/TH.json', 'content/generalprobe/index.json', 'content/generalprobe/hilfen-testlauf.json', 'content/generalprobe/hilfen-deutsch.json', 'content/generalprobe/hilfen-mathe.json', 'content/generalprobe/hilfen-englisch.json', 'content/generalprobe/tontest.mp3', 'data/modules/zp10-nrw.json', 'data/modules/msa-mathe.json', 'data/modules/msa-deutsch.json', 'data/modules/msa-englisch.json', 'data/modules/brueckenkurs-mathe.json', 'data/modules/abi-nawi.json', 'data/modules/studium-grundlagen.json', 'data/modules/abi-deutsch.json', 'data/modules/abi-mathe.json', 'data/modules/abi-englisch.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
+// Prüfsummen aller Dateien dieser Fassung. werkstatt/paket.mjs trägt sie beim Packen ein, beim Entwickeln bleibt das leer (keine Prüfung).
+// Nötig, weil GitHub nach dem Hochladen noch bis zu zehn Minuten alte Dateien ausliefert. Die dürfen nie in die neue Fassung.
+const SUMMEN = {"content/FORMAT.md":"2a4f1fe25dc5080c","content/generalprobe/hilfen-deutsch.json":"e8fdda1187600ed4","content/generalprobe/hilfen-englisch.json":"32656ff1c278ed6c","content/generalprobe/hilfen-mathe.json":"42ebd24b63953177","content/generalprobe/hilfen-testlauf.json":"4157769e58ddac20","content/generalprobe/index.json":"750636fffa7dab4e","content/generalprobe/msa/deutsch-1/aufgaben.json":"987b7f843f18c254","content/generalprobe/msa/deutsch-1/heft-teil-1.pdf":"fef66758c34f4aa7","content/generalprobe/msa/deutsch-1/heft-teil-2.pdf":"b03dd01451a4d57b","content/generalprobe/msa/deutsch-1/korrekturbogen-a.pdf":"e0649fa8bd25ebfe","content/generalprobe/msa/deutsch-1/korrekturbogen-b.pdf":"9a4072f2b52ce5d8","content/generalprobe/msa/deutsch-1/loesungen.json":"778ad2d2b4ffda74","content/generalprobe/msa/deutsch-1/material-1.svg":"397aade173397c70","content/generalprobe/msa/deutsch-1/material-2.svg":"db51bf9e21243533","content/generalprobe/msa/deutsch-2/aufgaben.json":"1311ea25a4da5893","content/generalprobe/msa/deutsch-2/heft-teil-1.pdf":"fb5e544da137f1b0","content/generalprobe/msa/deutsch-2/heft-teil-2.pdf":"104444e3bb224a3e","content/generalprobe/msa/deutsch-2/korrekturbogen-a.pdf":"70db4bf7bf1e999a","content/generalprobe/msa/deutsch-2/korrekturbogen-b.pdf":"33c052e94aa24d2b","content/generalprobe/msa/deutsch-2/loesungen.json":"09620b5d937a0798","content/generalprobe/msa/deutsch-2/material-1.svg":"b551ded9360522d9","content/generalprobe/msa/deutsch-3/aufgaben.json":"32037c78f6696a4d","content/generalprobe/msa/deutsch-3/heft-teil-1.pdf":"d267c965cafd9f75","content/generalprobe/msa/deutsch-3/heft-teil-2.pdf":"8fc2a8331e15ded4","content/generalprobe/msa/deutsch-3/korrekturbogen-a.pdf":"0f23cc29ce6f2636","content/generalprobe/msa/deutsch-3/korrekturbogen-b.pdf":"177ccee4212541c6","content/generalprobe/msa/deutsch-3/loesungen.json":"5d46c9153725fa95","content/generalprobe/msa/deutsch-3/material-1.svg":"56ef109fc36fae3e","content/generalprobe/msa/deutsch-3/material-2.svg":"ab94df85bffd9815","content/generalprobe/msa/englisch-1/aufgaben.json":"9eee93e2b6ef6439","content/generalprobe/msa/englisch-1/heft-teil-1.pdf":"a886f247553dbc71","content/generalprobe/msa/englisch-1/heft-teil-2.pdf":"0c0ad59c1312ee17","content/generalprobe/msa/englisch-1/korrekturbogen.pdf":"bbb9459e950c69f5","content/generalprobe/msa/englisch-1/loesungen.json":"cb4b3f1c49e9e991","content/generalprobe/msa/englisch-1/ton.mp3":"0080b190462fe86b","content/generalprobe/msa/englisch-2/aufgaben.json":"6aed8d458f2a8a23","content/generalprobe/msa/englisch-2/heft-teil-1.pdf":"2d35ee48777b66b9","content/generalprobe/msa/englisch-2/heft-teil-2.pdf":"106922748bb38201","content/generalprobe/msa/englisch-2/korrekturbogen.pdf":"c59cd631d5b29055","content/generalprobe/msa/englisch-2/loesungen.json":"d663657fc35af1bd","content/generalprobe/msa/englisch-2/ton.mp3":"a42e59b301e3ef6b","content/generalprobe/msa/englisch-3/aufgaben.json":"5db9cc5e710723b3","content/generalprobe/msa/englisch-3/heft-teil-1.pdf":"44ed595915871642","content/generalprobe/msa/englisch-3/heft-teil-2.pdf":"b5053f2cc388a1f0","content/generalprobe/msa/englisch-3/korrekturbogen.pdf":"fde4702dc84e4287","content/generalprobe/msa/englisch-3/loesungen.json":"71516bb8ae5a3dab","content/generalprobe/msa/englisch-3/ton.mp3":"8c9523dbbf89d767","content/generalprobe/msa/mathe-1/aufgaben.json":"0a4606124a1e070f","content/generalprobe/msa/mathe-1/heft-teil-1.pdf":"d422f4e18689d6e5","content/generalprobe/msa/mathe-1/heft-teil-2.pdf":"3b20270558cca6b0","content/generalprobe/msa/mathe-1/korrekturbogen.pdf":"c92d27072ceedf34","content/generalprobe/msa/mathe-1/loesungen.json":"a4d6bd1bdaee0c3b","content/generalprobe/msa/mathe-1/material-1.svg":"af932e165859081f","content/generalprobe/msa/mathe-1/material-2.svg":"38fb282a074efbe3","content/generalprobe/msa/mathe-1/material-3.svg":"4acdeb946990f427","content/generalprobe/msa/mathe-1/material-4.svg":"a08751d5bd2e2d20","content/generalprobe/msa/mathe-1/material-5.svg":"45c3a7255124c721","content/generalprobe/msa/mathe-2/aufgaben.json":"343b84a229510199","content/generalprobe/msa/mathe-2/heft-teil-1.pdf":"9c8e7cdfd811d80c","content/generalprobe/msa/mathe-2/heft-teil-2.pdf":"701e9debf39ebcac","content/generalprobe/msa/mathe-2/korrekturbogen.pdf":"6ff236b59c9275b9","content/generalprobe/msa/mathe-2/loesungen.json":"19c39c577d3b8887","content/generalprobe/msa/mathe-2/material-1.svg":"6326e931472a1d72","content/generalprobe/msa/mathe-2/material-2.svg":"1ab6deec4c09e6f3","content/generalprobe/msa/mathe-2/material-3.svg":"745c2d613520e590","content/generalprobe/msa/mathe-2/material-4.svg":"a7f6e3cb07977aa6","content/generalprobe/msa/mathe-2/material-5.svg":"00dd26e640bd0168","content/generalprobe/msa/mathe-2/material-6.svg":"a7d64193d98cf048","content/generalprobe/msa/mathe-3/aufgaben.json":"f6c792924620c97e","content/generalprobe/msa/mathe-3/heft-teil-1.pdf":"c3eec7ffc43d1551","content/generalprobe/msa/mathe-3/heft-teil-2.pdf":"e7b5816180fded4b","content/generalprobe/msa/mathe-3/korrekturbogen.pdf":"850f380a1050760d","content/generalprobe/msa/mathe-3/loesungen.json":"b9841475abc74edf","content/generalprobe/msa/mathe-3/material-1.svg":"1b601aa06cc9ba7e","content/generalprobe/msa/mathe-3/material-2.svg":"8e45965fdf0a9e56","content/generalprobe/msa/mathe-3/material-3.svg":"62c58dda844f365c","content/generalprobe/msa/mathe-3/material-4.svg":"e2e88b3a1c781a5c","content/generalprobe/msa/mathe-3/material-5.svg":"7dd1c06d49f06bdd","content/generalprobe/testlauf/aufgaben.json":"71101fe446e506c0","content/generalprobe/testlauf/heft-teil-1.pdf":"75e40f4a1e311e44","content/generalprobe/testlauf/heft-teil-2.pdf":"1c791fc00d6bc0d8","content/generalprobe/testlauf/korrekturbogen.pdf":"e00e147d172c4901","content/generalprobe/testlauf/loesungen.json":"08f2fa52e7ae2b0b","content/generalprobe/testlauf/material-1.svg":"15dac1dcf7baa9c6","content/generalprobe/testlauf/ton.mp3":"5b9985df10e1069b","content/generalprobe/tontest.mp3":"5bb750016f6c3493","content/laender/BB.json":"c053eb746609030f","content/laender/BE.json":"2148293d672793a7","content/laender/BW.json":"e3932d6604233722","content/laender/BY.json":"6e1c2bf208c74fa0","content/laender/HB.json":"03a2ec4fe0ba847e","content/laender/HE.json":"c9ed30e776e9957b","content/laender/HH.json":"6f04f0c167163610","content/laender/MV.json":"7a2f443ce42b5f0f","content/laender/NI.json":"aabb1c2872c5d7a5","content/laender/NW.json":"968b473c7d22600d","content/laender/RP.json":"f8d29eedac1a12df","content/laender/SH.json":"4e400a56a2e173fd","content/laender/SL.json":"33f181ecc36b31bf","content/laender/SN.json":"a78ca0163afb783c","content/laender/ST.json":"751af7876e070459","content/laender/TH.json":"df4a95faa664b11f","content/laender/index.json":"ae4ba6363aeb4315","content/packs/abi-biologie.json":"81ec3e4dc3df641a","content/packs/abi-chemie.json":"71297c059b113713","content/packs/abi-deutsch-literatur.json":"c175847c41ed0b7e","content/packs/abi-deutsch-sachtexte.json":"4699357c70feb104","content/packs/abi-englisch-skills.json":"750cfafb36c1d101","content/packs/abi-englisch-topics.json":"9b9a518289b38bfa","content/packs/abi-mathe-analysis.json":"3fe7dff97d2c68eb","content/packs/abi-mathe-geometrie.json":"80cb63da30552bde","content/packs/abi-mathe-stochastik.json":"a4b5d78830b9b623","content/packs/abi-physik.json":"ce704f0ebf4e0414","content/packs/gs-deutsch.json":"b8d0d23bb84db9a8","content/packs/gs-mathe.json":"f27d93d7703efac0","content/packs/index.json":"46efb62b9fc9c6ae","content/packs/msa-deutsch-lesen.json":"9ee2d9281d0054be","content/packs/msa-deutsch-sprache.json":"913bd6ba129a662a","content/packs/msa-englisch-skills.json":"8fd4a2233251fdde","content/packs/msa-englisch-sprache.json":"14332e53623b786a","content/packs/msa-kontexte.json":"c5ce5d656d0eec1e","content/packs/msa-mathe.json":"273adbb733e8275c","content/packs/sek-deutsch-sprachliche-mittel.json":"b5d11be86a92461f","content/packs/studium-brueckenkurs-mathe.json":"3ce3f12339838fe8","content/packs/studium-bwl.json":"c1d2d46e91ef1705","content/packs/studium-programmieren.json":"573efc918fb82bf1","content/packs/studium-statistik.json":"f6ef62121ba956da","content/packs/studium-vwl.json":"c6cdd3999823ea34","content/packs/studium-wissenschaftliches-arbeiten.json":"c0cd7ff0d0f4b376","css/app.css":"4622d88cda492932","css/design.css":"1d0c6fb879b3419c","css/flame.css":"9be83e9d580ead9b","css/gp.css":"44c8fd98a57b1c70","css/map.css":"7a6a5934765e9525","data/modules/abi-deutsch.json":"cd295ba75be6562f","data/modules/abi-englisch.json":"7b9f223d9577e7ac","data/modules/abi-mathe.json":"2d4e101b6e7b9094","data/modules/abi-nawi.json":"e94a6a18a769865f","data/modules/brueckenkurs-mathe.json":"960dac1563d295d0","data/modules/index.json":"b6d0817fd8402c26","data/modules/msa-deutsch.json":"e984d8fd0857977a","data/modules/msa-englisch.json":"11e47690c48d5cb6","data/modules/msa-mathe.json":"b7db01d74ba83a7a","data/modules/studium-grundlagen.json":"fe5b850acdf12222","data/modules/zp10-nrw.json":"8241c416771b656e","data/modus-ausnahmen.json":"3deccdd556d350c5","data/regeln.json":"fa18227fb9ef91ca","data/stoff.json":"68df846dfd0938cf","data/tasks/abi-de-analyse.json":"3a0b0bf8298b4bf8","data/tasks/abi-de-eroerterung.json":"5cd6c58909574984","data/tasks/abi-en-analysis.json":"4ce8e6dda7b62999","data/tasks/abi-en-comment.json":"457ff5d19101fbb8","data/tasks/abi-ma-analysis.json":"ed83e6cc5c8acabb","data/tasks/abi-ma-geometrie.json":"075dc1c5befa8c50","data/tasks/abi-ma-stochastik.json":"9ba9cc13fff30945","data/tasks/aw-erdkunde.json":"55142cc3955f2466","data/tasks/aw-erfindungen.json":"4fe157f271185d44","data/tasks/aw-europa.json":"170edea87c8399c4","data/tasks/aw-kultur.json":"1f0bc370f7967145","data/tasks/aw-medien.json":"5b9f5d3cda3bc1ce","data/tasks/aw-redewendungen.json":"b91f4519d7f59766","data/tasks/aw-sport.json":"5833fb477b7c5a4a","data/tasks/aw-ukcanada.json":"5d662d7b3b8d186e","data/tasks/aw-welt.json":"89a8becdadd72f66","data/tasks/aw-weltall.json":"0a88cc4399621b96","data/tasks/de-dassdas.json":"57de9c1e86c9cc21","data/tasks/de-gross.json":"9e3fdb89582ac4ce","data/tasks/de-komma.json":"9fc5818de63d2356","data/tasks/de-konjunktiv.json":"9a4fd044f31e48d9","data/tasks/de-lesen.json":"a5fe6381a9117eab","data/tasks/de-operatoren.json":"31ff8f6fe0b5c143","data/tasks/de-passiv.json":"623e9d58ff5d84ae","data/tasks/de-satzglieder.json":"972a9ae0cc86514c","data/tasks/de-schreiben.json":"b1394a12eb72ef61","data/tasks/de-zeiten.json":"548ff9b4cc640f62","data/tasks/de-zusammen.json":"26706f284e9ebe22","data/tasks/en-environment.json":"3e3be8dbf3e6d064","data/tasks/en-everyday.json":"52377379f4bab033","data/tasks/en-falsefriends.json":"6eef9058f6e84bbb","data/tasks/en-feelings.json":"f3717709632766ce","data/tasks/en-grammar.json":"bca578a8cb7d0f46","data/tasks/en-hoeren.json":"e56a4fbd704ec189","data/tasks/en-lesen.json":"d369ce08ebcd3afa","data/tasks/en-media.json":"5b203e26f4df90c6","data/tasks/en-schreiben.json":"4eb3dcc32250072e","data/tasks/en-travel.json":"fb3e94184b213a0e","data/tasks/ge-buchstaben.json":"f409bb0c12d289ab","data/tasks/ge-einkauf.json":"0e517566279ac1f0","data/tasks/ge-kette.json":"e4e536c01df74988","data/tasks/ge-muster.json":"fa3cc9e9a29903f8","data/tasks/ge-namen.json":"d86ab9f25d087d2b","data/tasks/ge-paare.json":"6f3de84409ca8e0e","data/tasks/ge-reihenfolge.json":"ba0f77abe3b709a4","data/tasks/ge-rueckwaerts.json":"d98fd85dcb9becc6","data/tasks/ge-woerter.json":"b01fc722ecbfa7e2","data/tasks/ge-zahlen.json":"998d901b05630b9a","data/tasks/ges-19jh.json":"0dd284fdfaa74b9a","data/tasks/ges-antike.json":"3efa968304133e13","data/tasks/ges-brd.json":"ef270d828019764b","data/tasks/ges-demokratie.json":"725027d3bc6ee603","data/tasks/ges-eu.json":"73e819386d030d49","data/tasks/ges-global.json":"8f85825b02640de3","data/tasks/ges-klima.json":"d1958cebd72518b8","data/tasks/ges-mittelalter.json":"28c5048808094a5d","data/tasks/ges-neuzeit.json":"f1a4ff150b3248e5","data/tasks/ges-ns.json":"47cdf596cba5eaad","data/tasks/lo-buchstaben.json":"997626ec805a1457","data/tasks/lo-codes.json":"427374a17dc95cda","data/tasks/lo-kalender.json":"a88d8f4900aab446","data/tasks/lo-kombi.json":"42b5a5cca7fbe36c","data/tasks/lo-matrix.json":"b9e3082c741b003b","data/tasks/lo-muster.json":"29233c662aff356d","data/tasks/lo-raetsel.json":"20d801826150c1a7","data/tasks/lo-reihen.json":"edc7c8a31bfcbc9e","data/tasks/lo-schluss.json":"7e991193bd28ef92","data/tasks/lo-uhrzeit.json":"b37493beb47e27a3","data/tasks/ma-exponentiell.json":"091c6c2b2481d91f","data/tasks/ma-flaechen.json":"ff1e623cdb2cd19a","data/tasks/ma-kopf.json":"706597c6d6054ac9","data/tasks/ma-linear.json":"8f74e8356ecc5598","data/tasks/ma-potenzen.json":"e90a572507c0104e","data/tasks/ma-prozent.json":"55d5c1f38de6fc79","data/tasks/ma-pythagoras.json":"e3e0e5603165dcb4","data/tasks/ma-quadratisch.json":"0c3dbf3e9f5c0f8a","data/tasks/ma-statistik.json":"4feafbff8dc12991","data/tasks/ma-terme.json":"59e42aaad715d77d","data/tasks/ma-trigo.json":"bafc71a15c42a145","data/tasks/ma-wahrsch.json":"b91d308fe85ecaf4","data/tasks/nw-atom.json":"21e794373e63ee0f","data/tasks/nw-energie.json":"000c9158bec8294b","data/tasks/nw-genetik.json":"d28624d396e2a4ff","data/tasks/nw-mechanik.json":"5bcfc59015df409c","data/tasks/nw-mensch.json":"27d9e8c33cf50ab7","data/tasks/nw-oekologie.json":"9e81ce181e17375b","data/tasks/nw-reaktion.json":"03fd209d4fc9ef26","data/tasks/nw-saeuren.json":"db1306d50bfe703c","data/tasks/nw-strom.json":"62638a5fe07e0809","data/tasks/nw-zelle.json":"6a83ccf221d10559","data/tasks/wi-bank.json":"83f8880a15a032bd","data/tasks/wi-beruf.json":"30cf56045a3e12a6","data/tasks/wi-geld.json":"05f22b2c549ea640","data/tasks/wi-kalkulation.json":"b4c2a754ea5948e5","data/tasks/wi-lohn.json":"c39e6baca6684815","data/tasks/wi-markt.json":"0e5e03b3873d09df","data/tasks/wi-nachhaltig.json":"a774ce0cf3240d46","data/tasks/wi-staat.json":"5b31f900dcd35106","data/tasks/wi-unternehmen.json":"f5a5aa29e3b64345","data/tasks/wi-verbraucher.json":"aa8ff0101f893be5","data/topics.json":"d4855851e643831a","data/writing.json":"daee9d7d287df5fe","icons/apple-touch-icon.png":"399684da88c06171","icons/icon-192.png":"5960acadbb8b9b50","icons/icon-512.png":"ae252e8a7fa302cc","icons/icon-maskable-512.png":"e45b1e11a5645ae3","icons/leo-natur.svg":"292def7e64ec5309","icons/leo-pfote.svg":"f7c3fe41c7f63112","icons/leo-pink.svg":"260053bcefcbbfda","index.html":"32f1e030ada45d3a","js/album.js":"2bff565b9ae9c210","js/app.js":"b8293d16e15f0281","js/content.js":"8f9dd91576def4e6","js/duel.js":"c6f627e1b38c03c5","js/exams.js":"53c36f896a5ff607","js/fahrplan.js":"c46fe92e40bc1f2c","js/farben.js":"8b1bd0b90e82c817","js/flame.js":"f1e5f9e181df1d02","js/focus.js":"551065bef888a767","js/fsrs.js":"83c00658bb2bfacd","js/gp-auswertung.js":"2c844352d9083487","js/gp-bausteine.js":"60d1c645beddec64","js/gp-daten.js":"d8b32e3ab58a7a84","js/gp-ergebnis.js":"dae9395bdcf9358d","js/gp-korrektur.js":"53e8fc03adb69d98","js/gp-lauf.js":"0161c4c22479c752","js/gp-punkte.js":"1a190d44e0a51c39","js/gp-start.js":"aeb5be7cbd221889","js/gp-text.js":"d86641c31c6fde0b","js/gp-ton.js":"0293ffeb4362a3f5","js/gp-uhr.js":"8cbf7659ce95390c","js/gp-versuch.js":"dacfb7e91a3a8eb8","js/home.js":"44ae9b13d70fe03d","js/hub.js":"f07f3bed3b207283","js/kids.js":"7c67f46c949ea4b1","js/learn.js":"16d75010b5eddec9","js/lock.js":"6a5cba9a58238641","js/map.js":"03d77897191a48d0","js/mapview.js":"7eb5ca78dea04970","js/media.js":"eb587bbc7db6f683","js/modus.js":"3dce2e3ff41d5a98","js/nav.js":"57a400d1da61cd6c","js/ns.js":"c83d9811a07d9d1d","js/own.js":"b621d3ec5cc0cc49","js/packs.js":"9f54355f92a0be3b","js/plan.js":"017e3e3f5fb820f3","js/probe.js":"586e318a92b58f52","js/profile.js":"729d76580e744709","js/pruefinfo.js":"eec16fac09d6c3ae","js/pruefung.js":"d6f9ff18b68f79d4","js/repeat.js":"d022cf3ee9429896","js/review.js":"de8c820a8507db4b","js/schule.js":"041749560d7d2b92","js/session.js":"d493ec643eacae29","js/spick.js":"fbaa98e90268776d","js/start.js":"fc3ff4975a6241c3","js/store.js":"62e99f8d77175bae","js/tasks.js":"db514ca44b05eb5b","js/trainer.js":"8e8e4ee5cf544ad7","js/ui.js":"396d9504eda06f0b","js/write.js":"ed099b6ecaa7f718","manifest.webmanifest":"d191a75832f52c68","vendor/tesseract/LICENSE-tesseract.js-core.txt":"c6596eb7be8581c1","vendor/tesseract/LIZENZEN.txt":"80266f8eeef296da","vendor/tesseract/core/tesseract-core-lstm.wasm.js":"8f04aa0cc81e7bde","vendor/tesseract/core/tesseract-core-simd-lstm.wasm.js":"ce20eda9533cbed1","vendor/tesseract/lang/deu.traineddata":"940d5a21d7697cce","vendor/tesseract/lang/eng.traineddata":"dad4ee4e484ca8fd","vendor/tesseract/lang/lat.traineddata":"79f62ad72c25956b","vendor/tesseract/tesseract.min.js":"a8e29918d098b2b0","vendor/tesseract/tesseract.min.js.LICENSE.txt":"cdf963ced7d25a0f","vendor/tesseract/worker.min.js":"aca1229639fc9907","vendor/tesseract/worker.min.js.LICENSE.txt":"45f54171aeaa1d10","vendor/ts-fsrs/HERKUNFT.txt":"072908e75d1f053a","vendor/ts-fsrs/LICENSE":"8b83a73dd2894ff5","vendor/ts-fsrs/ts-fsrs.umd.js":"7dafe9005eba7361"};
+const MERK = '_fassung'; // Merkzettel im Speicher jeder Fassung, die schon übernommen hat: { summen, fenster: { <Fenster>: <seine alte Fassung> } }
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
-    const cache = await caches.open(CACHE);
-    // cache: 'reload' umgeht den HTTP-Cache des Browsers, sonst landen alte Dateien unter der neuen Version
-    const fresh = url => new Request(url, { cache: 'reload' });
-    await cache.addAll(SHELL.map(fresh));
-    try {
-      const meta = await (await fetch('data/topics.json', { cache: 'no-cache' })).json();
-      await cache.addAll(meta.topics.map(t => fresh('data/tasks/' + t.file)));
-    } catch (e) { /* beim nächsten Start erneut */ }
-    self.skipWaiting();
+    await laden(SHELL);
+    const { topics } = await (await caches.match('data/topics.json', { cacheName: CACHE })).json();
+    await laden(topics.map(t => 'data/tasks/' + t.file));
+    await ruhigerMoment().catch(() => {}); // klappt das Fragen nicht, wird trotzdem umgeschaltet
+    self.skipWaiting(); // erst jetzt, denn jetzt ist alles da
   })());
 });
 
+// Dateien in den Speicher dieser Fassung holen. Was vom letzten Versuch schon da ist, bleibt. Wirft, solange etwas fehlt.
+async function laden(dateien) {
+  const cache = await caches.open(CACHE), inBenutzung = !!await cache.match(MERK), offen = [...dateien];
+  const helfer = async () => {
+    for (let d; (d = offen.shift());) {
+      const da = await cache.match(d);
+      if (await geprueft(d, da)) continue;
+      if (da && inBenutzung) throw new Error('Datei geändert, aber dieselbe Nummer in sw.js: ' + d);
+      await cache.put(d, await holen(d));
+    }
+  };
+  await Promise.allSettled(Array.from({ length: 8 }, helfer)); // ohne Netz geben alle acht sofort auf
+  // Nachsehen statt glauben: Der Speicher im iPhone nimmt manchmal etwas nicht an, ohne es zu melden
+  for (const d of dateien) if (!await geprueft(d, await caches.match(d, { cacheName: CACHE }))) throw new Error('Noch nicht vollständig: ' + d);
+}
+// Eine Datei dieser Fassung: aus der Fassung davor, wenn sie gleich geblieben ist, sonst vom Server
+async function holen(d) {
+  const gleich = SUMMEN[d] && await geprueft(d, await caches.match(d));
+  if (gleich) return gleich;
+  const neu = await geprueft(d, await fetch(d, { cache: 'reload' })); // reload: am Zwischenspeicher des Browsers vorbei
+  if (!neu) throw new Error('Fehlt auf dem Server oder ist noch die alte: ' + d);
+  return neu;
+}
+// Kopie der Antwort, wenn sie vollständig ist und zur Fassung gehört, sonst null
+async function geprueft(d, res, summen = SUMMEN) {
+  if (!res || res.status !== 200) return null;
+  const inhalt = await res.arrayBuffer();
+  if (summen[d] && summen[d] !== await summe(inhalt)) return null;
+  return new Response(inhalt, { headers: { 'Content-Type': res.headers.get('Content-Type') || 'application/octet-stream', 'Content-Length': String(inhalt.byteLength) } });
+}
+// Wie in scripts/check-fassung.mjs. Zeilenenden zählen nicht, Windows speichert sie anders, als sie online liegen.
+async function summe(inhalt) {
+  const a = new Uint8Array(inhalt), b = new Uint8Array(a.length);
+  let n = 0;
+  for (let i = 0; i < a.length; i++) if (a[i] !== 13 || a[i + 1] !== 10) b[n++] = a[i];
+  return [...new Uint8Array(await crypto.subtle.digest('SHA-256', b.subarray(0, n)), 0, 8)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+
+// ---------- Umschalten ----------
+// Sind beim Wechsel gerade Anfragen unterwegs, schicken die Browser einzelne davon am Worker vorbei zum Server, und dort liegt schon die
+// neue Fassung. Deshalb fragt die neue Fassung die laufende, wie lange die letzte Anfrage her ist, und wartet auf drei ruhige Sekunden.
+let unterwegs = 0, zuletzt = Date.now();
+self.addEventListener('message', event => { if (event.data === 'ruhig?' && event.ports[0]) event.ports[0].postMessage(unterwegs ? 0 : Date.now() - zuletzt); });
+async function ruhigerMoment() {
+  let spricht = false;
+  for (let runde = 1; self.registration.active; runde++) {
+    const still = await new Promise(antwort => {
+      const kanal = new MessageChannel();
+      kanal.port1.onmessage = e => { spricht = true; antwort(e.data); };
+      self.registration.active.postMessage('ruhig?', [kanal.port2]);
+      // Das sw.js bis v32 antwortet nie. Nach drei Runden sind gut sechs Sekunden um, dann ist die offene Seite fertig gestartet.
+      setTimeout(() => antwort(spricht || runde < 3 ? 0 : 3000), 2000);
+    });
+    if (still >= 3000) return;
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
-    // nur eigene alte Fassungen. Proben-Caches (…-probe-…) räumt die Seite auf, wenn kein Versuch sie mehr braucht.
-    for (const key of await caches.keys()) if (key.startsWith(NS + '-v') && key !== CACHE) await caches.delete(key);
+    const { fenster } = await merkzettel();
+    // Nur eigene ältere Fassungen. Proben-Caches (…-probe-…) räumt die Seite auf, wenn kein Versuch sie mehr braucht.
+    for (const k of await andere()) if (nummer(k) < nummer(CACHE) && !Object.values(fenster).includes(k)) await caches.delete(k);
     await self.clients.claim();
   })());
 });
+const nummer = k => +k.slice(NS.length + 2);
+const andere = async () => (await caches.keys()).filter(k => k !== CACHE && k.startsWith(NS + '-v') && nummer(k) > 0);
+// Merkzettel dieser Fassung. Fehlt er, übernimmt sie gerade erst. Der Browser schickt manchmal schon Anfragen, bevor „activate“ dran ist.
+// Deshalb hält die erste Anfrage oder „activate“ fest, welche Fenster von vorher offen sind, bevor hier irgendetwas beantwortet wird.
+let merk = null;
+const merkzettel = () => (merk ||= lesen(CACHE).then(m => m || uebernehmen()).catch(e => { merk = null; throw e; }));
+const lesen = async fassung => { try { return await (await caches.match(MERK, { cacheName: fassung })).json(); } catch { return null; } };
+const schreiben = async m => (await caches.open(CACHE)).put(MERK, new Response(JSON.stringify(m)));
+async function uebernehmen() {
+  const zettel = {}, fenster = {}, alte = await andere();
+  for (const k of alte) zettel[k] = await lesen(k);
+  // Bisher lief die neueste Fassung mit Merkzettel. Bis v32 gab es noch keinen, dann ist es die älteste (die anderen sind abgebrochene Versuche).
+  const bisher = alte.filter(k => zettel[k]).sort((a, b) => nummer(b) - nummer(a))[0] || alte.sort((a, b) => nummer(a) - nummer(b))[0];
+  if (bisher) for (const c of await self.clients.matchAll({ type: 'window' })) fenster[c.id] = zettel[bisher]?.fenster[c.id] || bisher;
+  // Hat der Browser den Speicher dieser Fassung gelöscht, kommt alles ungeprüft vom Server. Dort liegt vielleicht schon eine neuere.
+  const m = { summen: await caches.match('index.html', { cacheName: CACHE }) ? SUMMEN : {}, fenster };
+  await schreiben(m).catch(() => {}); // notfalls gilt der Zettel nur, solange dieser Worker läuft
+  return m;
+}
+// Ist das letzte Fenster einer alten Fassung zu, wird ihr Speicher gelöscht
+let putzt = null;
+const aufraeumen = () => (putzt ||= (async () => {
+  const m = await merkzettel(), offen = new Set((await self.clients.matchAll({ type: 'window' })).map(c => c.id));
+  const zu = Object.keys(m.fenster).filter(id => !offen.has(id)), alt = new Set(zu.map(id => m.fenster[id]));
+  if (!zu.length) return;
+  for (const id of zu) delete m.fenster[id];
+  for (const k of alt) if (!Object.values(m.fenster).includes(k)) await caches.delete(k);
+  await schreiben(m);
+})().finally(() => { putzt = null; }));
 
 // Nur die App-Adresse selbst (Ordner oder index.html) ist die App. Andere direkt geöffnete Dateien behalten ihre Adresse.
 const isApp = url => { const p = new URL(url).pathname; return p === ROOT || p === ROOT + 'index.html'; };
+const offline = () => new Response('Offline', { status: 503, statusText: 'Offline' });
 
 self.addEventListener('fetch', event => {
-  const req = event.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
-  const probe = new URL(req.url);
-  if (probe.pathname.startsWith(ROOT + 'content/generalprobe/') && probe.searchParams.has('v')) { event.respondWith(ausProbe(req, probe.searchParams.get('v'))); return; }
-  if (req.headers.has('range')) { event.respondWith((async () => teil(req, await (await caches.open(CACHE)).match(req.url, { ignoreSearch: true })))()); return; }
+  const req = event.request, url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin || !url.pathname.startsWith(ROOT)) return;
+  unterwegs++;
   event.respondWith((async () => {
-    const cache = await caches.open(CACHE);
-    const key = req.mode === 'navigate' && isApp(req.url) ? 'index.html' : req;
-    const cached = await cache.match(key, { ignoreSearch: true });
-    const network = fetch(req.mode === 'navigate' ? req : new Request(req, { cache: 'no-cache' })).then(res => {
-      if (res && res.ok) cache.put(key, res.clone());
-      return res;
-    }).catch(() => null);
-    if (cached) { event.waitUntil(network); return cached; }
-    const res = await network;
-    return res || new Response('Offline', { status: 503, statusText: 'Offline' });
-  })());
+    // Wer die App öffnet oder neu lädt, bekommt diese Fassung. Nur Fenster von vorher behalten ihre alte.
+    const { fenster } = await merkzettel(), navi = req.mode === 'navigate', fassung = (!navi && fenster[event.clientId]) || CACHE;
+    if (fassung === CACHE && Object.keys(fenster).length) event.waitUntil(aufraeumen());
+    const probe = url.pathname.startsWith(ROOT + 'content/generalprobe/') && url.searchParams.get('v');
+    const hit = probe ? await ausProbe(req.url, probe) : await caches.match(navi && isApp(req.url) ? 'index.html' : req.url, { cacheName: fassung, ignoreSearch: true });
+    return hit ? teil(req, hit) : vomServer(req, url.pathname.slice(ROOT.length), fassung, probe);
+  })().catch(() => fetch(req).catch(offline)).finally(() => { unterwegs--; zuletzt = Date.now(); }));
 });
 
+// Nicht im Speicher: Texterkennung (vendor/) beim ersten Benutzen und Generalproben, die gerade geladen werden.
+// Auf dem Server kann schon eine neuere Fassung liegen. Was nicht zur Fassung des Fensters gehört, kommt nicht an (409, siehe js/gp-daten.js).
+async function vomServer(req, d, fassung, probe) {
+  try {
+    const res = await fetch(req.mode === 'navigate' || probe ? req : new Request(req, { cache: 'no-cache' }));
+    if (res.status !== 200) return res;
+    const summen = (await (fassung === CACHE ? merkzettel() : lesen(fassung)))?.summen || {}, gut = await geprueft(d, res, summen);
+    if (gut && !probe && fassung === CACHE && (summen[d] || d.startsWith('vendor/'))) await caches.open(CACHE).then(c => c.put(d, gut.clone())).catch(() => {});
+    return gut || new Response('', { status: 409, statusText: 'Andere Fassung' });
+  } catch { return offline(); }
+}
 // Dateien einer Generalprobe: immer genau die Fassung, mit der die Probe begonnen hat. Die Seite füllt den Cache vor dem Start.
-async function ausProbe(req, v) {
+async function ausProbe(adresse, v) {
   for (const key of await caches.keys()) {
-    if (!key.startsWith(NS + '-probe-') || !key.endsWith('-' + v)) continue;
-    const hit = await (await caches.open(key)).match(req.url);
-    if (hit) return teil(req, hit);
+    const hit = key.startsWith(NS + '-probe-') && key.endsWith('-' + v) && await caches.match(adresse, { cacheName: key });
+    if (hit) return hit;
   }
-  return teil(req, null);
+  return null;
 }
 // Ton: Das iPhone fragt nach Ausschnitten (Range) und spielt nur, wenn die Antwort 206 ist.
 async function teil(req, hit) {
-  if (!hit) return fetch(req).catch(() => new Response('Offline', { status: 503, statusText: 'Offline' }));
   const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range') || '');
   if (!range || (!range[1] && !range[2])) return hit;
   const b = await hit.blob(), typ = hit.headers.get('Content-Type') || b.type;
