@@ -3,7 +3,7 @@ import { store, dayNum, keyToNum, weekday, dayMinutes, extraMinutes } from './st
 import { content } from './content.js';
 import { h, pageHead, row, group, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { whyStats, whyOf, WHY, mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant } from './learn.js';
+import { whyStats, whyOf, WHY, mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant, wartende } from './learn.js';
 import { runSession, examSecs } from './session.js';
 import { albumCounts, questionText, emptyRound } from './album.js';
 
@@ -163,7 +163,7 @@ export function weekReview(today = dayNum()) {
   const was = (st.snap && st.snap.c) || now;
   const weak = content.topics.filter(t => !t.special && isUnlocked(t.id) && topicRelevant(t.id) > 0 && topicStats(t.id).seen >= 3)
     .map(t => ({ t, b: topicStats(t.id).brightness })).filter(x => x.b < 0.75).sort((a, b) => a.b - b.b).slice(0, 3);
-  return { days: days.length, minutes, tasks, burned: now[4], securedNew: Math.max(0, (now[3] + now[4]) - (was[3] + was[4])), weak };
+  return { days: days.length, minutes, tasks, burned: now[4], securedNew: Math.max(0, (now[3] + now[4]) - (was[3] + was[4])), weak, warten: wartende(today) };
 }
 
 // Seite „Wochenrückblick“ (#/rueckblick): jeden Tag die letzten 7 Tage
@@ -177,6 +177,7 @@ export function renderWeek(view) {
   for (const [v, l] of [[w.tasks, w.tasks === 1 ? 'Aufgabe geübt' : 'Auf\u00adgaben geübt'], [w.minutes, w.minutes === 1 ? 'Minute gelernt' : 'Minuten gelernt'], [w.burned, 'insge\u00adsamt einge\u00adbrannt']]) { const d = h('div', 'stat'); d.append(h('b', null, String(v)), h('span', null, l)); stats.append(d); }
   box.append(stats);
   if (w.securedNew) box.append(h('p', 'muted small', w.securedNew === 1 ? 'Eine Aufgabe sitzt seit Montag sicher.' : `${w.securedNew} Aufgaben sitzen seit Montag sicher.`));
+  if (w.warten) box.append(h('p', 'muted small', w.warten === 1 ? 'Eine Wiederholung wartet noch.' : `${w.warten} Wiederholungen warten noch.`));
   if (w.weak.length) {
     const c = h('div', 'card list');
     for (const x of w.weak) { const it = h('div', 'list-item'); it.append(h('span', null, x.t.name), h('span', 'pct', Math.round(x.b * 100) + ' %')); c.append(it); }

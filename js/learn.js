@@ -632,13 +632,13 @@ function deepItems(today, used, maxSecs, plan) {
     for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text && task.type !== 'write' && !(headOnly && isPaperTask(task))) (byText[task.text] = byText[task.text] || []).push(task);
     const texts = Object.values(byText).map(schneide).filter(x => x.tasks.length > 1 && (!kurz || x.fest <= maxSecs));
     if (!texts.length) return null;
-    // das Fach, das am längsten keinen Text hatte, daraus der am längsten nicht gelesene Text
+    // Texte mit fälligen Fragen vor neuen Texten. Sonst das Fach, das am längsten keinen Text hatte, daraus der am längsten nicht gelesene Text
     const dran = reihum(Object.values(byText).flat());
     texts.sort((a, b) => score(a.alle) - score(b.alle));
     function score(tasks) {
       const last = Math.max(-1, ...tasks.map(x => (S().tasks[x.id] || {}).last ?? -1));
       const due = tasks.filter(x => (S().tasks[x.id] || { due: Infinity }).due <= today).length;
-      return last - due * 5 + dran(tasks[0]) * 1e5 - (tasks.some(near) ? 1e9 : 0) + Math.random();
+      return last - due * 5 + dran(tasks[0]) * 1e5 - (due > 1 ? 1e7 : 0) - (tasks.some(near) ? 1e9 : 0) + Math.random();
     }
     return { tasks: texts[0].tasks, secs: texts[0].secs, kind: 'read' };
   };
@@ -674,12 +674,33 @@ function deepItems(today, used, maxSecs, plan) {
   return d;
 }
 
-// Tagesrunde nach Zeit (Standard 20 Minuten): in jedem Fach 40 % fällig, 40 % Schwachstellen, 20 % neu,
+// Tagesrunde nach Zeit (Standard 20 Minuten): in jedem Fach 40 % fällig, 40 % Schwachstellen, 20 % neu, bei einem Stau mehr Fälliges,
 // dazu ein Gedächtnisspiel und jeden Tag eine Tiefen-Aufgabe. Sonntags Wochen-Check. Wie viel jedes Fach bekommt, steht bei anteile().
 // Läuft ein Fahrplan, arbeitet die Runde ihn ab: bis zu `anteil` der ganzen Zeit für höchstens `themen` offene Themen, je Thema höchstens
 // `jeThema` Aufgaben am Tag. Jede neue Aufgabe muss auch wiederholt werden, darum bekommt Fälliges dann `faellig` von der übrigen Zeit und
 // Neues aus anderen Themen kommt nur noch ab und zu. Nachgemessen in tools/fahrplan.test.mjs.
 const PLAN = { anteil: 0.4, themen: 4, jeThema: 4, faellig: 0.9 };
+// Wartet viel, bekommt Fälliges mehr Zeit. Der Stau zählt je Fach in Tagen: 2 heißt, das Fällige braucht doppelt so viel Zeit, wie das Fach heute
+// hat. Bis `ab` bleibt es beim normalen Mix, bei `voll` sind es die Anteile hier. Dazwischen geht es gleitend. Nachgemessen in tools/wiederholungen.test.mjs.
+const MIX = { due: 0.4, weak: 0.4, new: 0.2 }, STAU = { ab: 2, voll: 6, due: 0.7, weak: 0.15, new: 0.15 };
+function mischung(stau) {
+  const s = clamp((stau - STAU.ab) / (STAU.voll - STAU.ab));
+  return Object.fromEntries(Object.keys(MIX).map(art => [art, MIX[art] + (STAU[art] - MIX[art]) * s]));
+}
+// Themen der nächsten eingetragenen Prüfung und des Fahrplans. Von gleich stark verblassten Aufgaben kommen ihre zuerst.
+function pruefungsThemen(today) {
+  const next = (S().exams || []).filter(e => e.date && keyToNum(e.date) >= today), tag = Math.min(...next.map(e => keyToNum(e.date)));
+  return new Set([...planThemen(today), ...next.filter(e => keyToNum(e.date) === tag).flatMap(e => examTopics(e).map(t => t.id))]);
+}
+// War in den letzten drei Wochen eine Pause von mindestens einer Woche? So lange dauert es, bis das Liegengebliebene wieder aufgeholt ist.
+function nachPause(today) {
+  let leer = 0;
+  for (let d = today - 1; d >= today - 400; d--) {
+    if ((S().days[dayKey(d)] || {}).done) { if (leer >= 7) return true; if (d < today - 21) return false; leer = 0; }
+    else leer++;
+  }
+  return false;
+}
 export function buildRound(opts = {}) {
   // Der Start hat die Runde für heute schon gebaut, um ihre Dauer zu zeigen: Dann kommt genau diese
   if (!opts.bonus && !opts.schau && vorschau && vorschau.stand === rundenStand()) { const r = vorschau.round; vorschau = null; S().round = { ...r, started: Date.now() }; store.save(); return S().round; }
@@ -739,6 +760,10 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   const plan = planTopicsNow(today), lauf = bonus ? null : planRunde(today); // offene Themen aus dem Fahrplan
   const hard = hardTopics(today);     // schwierig in der letzten Prüfung
   const weight = id => topicRelevant(id) * Math.max(examBoost(id, today), plan.has(id) || hard.has(id) ? 3 : 1);
+  // Welche fällige Aufgabe kommt zuerst? Die älteste, nach einer langen Pause die, die man am ehesten vergisst (in Stufen von 10 %). Bei gleichem
+  // Stand erst die Themen für die nächste Prüfung, dann der Rest.
+  const vorn = pruefungsThemen(today), pause = nachPause(today);
+  const dringend = (r, task) => 10 * (pause ? Math.floor(10 * (1 - recall(r))) : today - r.due + (lauf ? 3 * Math.log2(weight(task.topic) + 0.5) : 0)) + (vorn.has(task.topic) ? 5 : 0) + Math.min(4, Math.log2(weight(task.topic) + 0.5)) + Math.random() / 2;
 
   // Fokus (nie automatisch, nur wenn selbst gewählt)
   const focus = !bonus && !kidMode() ? focusState(today) : null;
@@ -781,7 +806,7 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
     }
     if (!focus.only) {
       const due = Object.entries(S().tasks).filter(([id, r]) => content.tasks[id] && !ftIds.has(content.tasks[id].topic) && poolIds.has(content.tasks[id].topic) && r.due <= today)
-        .map(([id, r]) => ({ task: content.tasks[id], score: today - r.due + Math.random() })).sort((a, b) => b.score - a.score);
+        .map(([id, r]) => ({ task: content.tasks[id], score: dringend(r, content.tasks[id]) })).sort((a, b) => b.score - a.score);
       for (const d of due) { if (spent >= ganz - 25 || !platzFrei()) break; add(d.task, 'due'); }
     }
   }
@@ -846,21 +871,25 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
     // Mit Fahrplan kommen Schwachstellen nur, wenn nicht genug fällig ist.
     const rec = x => S().tasks[x.id], passt = x => einzeln(x, heavy) && (!rec(x) || rec(x).due <= today);
     const stats = new Map(pool.map(t => [t.id, topicStats(t.id, today)]));
-    const mix = lauf ? { due: PLAN.faellig, weak: 0, new: 1 - PLAN.faellig } : { due: 0.4, weak: 0.4, new: 0.2 };
     const faecher = new Map([...teile.keys()].map(f => [f, { themen: pool.filter(t => topf(t) === f), due: [], secs: { due: 0, weak: 0, new: 0 }, leer: false }]));
     for (const [id, r] of Object.entries(S().tasks)) {
       const task = content.tasks[id];
       if (!task || !poolIds.has(task.topic) || r.due > today) continue;
-      faecher.get(topf(content.byTopic[task.topic])).due.push({ task, score: (today - r.due) + 3 * Math.log2(weight(task.topic) + 0.5) + Math.random() });
+      faecher.get(topf(content.byTopic[task.topic])).due.push({ task, score: dringend(r, task) });
     }
-    for (const x of faecher.values()) x.due.sort((a, b) => b.score - a.score);
+    for (const [f, x] of faecher) {
+      x.due.sort((a, b) => b.score - a.score);
+      const stau = x.due.reduce((a, y) => a + (passt(y.task) ? estimate(y.task) : 0), 0) / (teile.get(f) * budget);
+      x.voll = !lauf && stau > STAU.ab; // dann bringen auch die Schwachstellen nichts Neues dazu
+      x.mix = lauf ? { due: PLAN.faellig, weak: 0, new: 1 - PLAN.faellig } : mischung(stau);
+    }
     const faellig = x => { while (x.due.length) { const t = x.due.shift().task; if (!used.has(t.id) && passt(t)) return t; } return null; };
     const aus = (themen, gewicht, nur) => { for (let l = themen; l.length;) { const t = weighted(l, gewicht), task = pickTask(t.id, used, { nur }); if (task) return task; l = l.filter(y => y !== t); } return null; };
-    const schwach = x => aus(x.themen.filter(t => (perTopic[t.id] || 0) < (examBoost(t.id, today) > 1 ? 7 : 3)), t => (1.1 - stats.get(t.id).brightness) * weight(t.id) * (stats.get(t.id).seen ? 1.4 : 1), passt);
+    const schwach = x => aus(x.themen.filter(t => (perTopic[t.id] || 0) < (examBoost(t.id, today) > 1 ? 7 : 3)), t => (1.1 - stats.get(t.id).brightness) * weight(t.id) * (stats.get(t.id).seen ? 1.4 : 1), x.voll ? y => passt(y) && rec(y) : passt);
     const neu = x => aus(x.themen, t => weight(t.id) * (perTopic[t.id] ? 0.6 : 1), y => passt(y) && !rec(y));
     const holen = { due: faellig, weak: schwach, new: neu };
     const wahl = x => {
-      const zeit = x.secs.due + x.secs.weak + x.secs.new + 40, offen = art => mix[art] * zeit - x.secs[art]; // was nach dem Mix gerade am meisten fehlt
+      const zeit = x.secs.due + x.secs.weak + x.secs.new + 40, offen = art => x.mix[art] * zeit - x.secs[art]; // was nach dem Mix gerade am meisten fehlt
       // So viel, wie bis v39 in die Runde passte, wird gemischt. Was dazukommt, geht zuerst an Fälliges, dann an Schwachstellen, dann an Neues.
       const arten = ['due', 'weak', 'new']; if (fest < ganz - 25) arten.sort((a, b) => offen(b) - offen(a));
       for (const art of arten) { const t = holen[art](x); if (t) return [t, art]; }
@@ -868,6 +897,11 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
       return t && [t, 'fill'];
     };
     const zuFrueh = x => { const t = aus(x.themen, y => weight(y.id), y => einzeln(y, heavy)); return t && [t, 'fill']; };
+    // Etwas Neues ist immer dabei, auch wenn viel wartet
+    if (!bonus && kind === 'day' && [...faecher.values()].some(x => x.voll)) {
+      const luft = fehlt();
+      for (const [, x] of [...faecher].filter(([f]) => f !== 'training' || teile.size < 2).sort((a, b) => luft.get(b[0]) - luft.get(a[0]))) { const t = neu(x), was = spent; if (t && add(t, 'new')) { x.secs.new += spent - was; break; } }
+    }
     // Erst alles, was passt (neu oder fällig). Reicht das in keinem Fach, kommen Aufgaben, die eigentlich noch Zeit hätten.
     for (const frueh of [false, true]) {
       for (const x of faecher.values()) x.leer = false;
@@ -1220,6 +1254,12 @@ export function snapshotBrightness() {
   const out = {};
   for (const t of content.topics) if (onMap(t) && isUnlocked(t.id)) out[t.id] = Math.round(topicStats(t.id).brightness * 100);
   return out;
+}
+
+// Wiederholungen, die gerade fällig sind und in der Tagesrunde wiederkommen (für den Wochenrückblick). Schreibaufgaben zählen nicht.
+export function wartende(today = dayNum()) {
+  const themen = new Set(normalPool().map(t => t.id));
+  return Object.entries(S().tasks).filter(([id, r]) => { const t = content.tasks[id]; return t && t.type !== 'write' && themen.has(t.topic) && r.n && r.due <= today; }).length;
 }
 
 // Aufgaben, die in den letzten 7 Tagen geübt wurden (für den Wochen-Check am Sonntag)
