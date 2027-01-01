@@ -134,6 +134,9 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Fehler melden: `node tools/meldung.test.mjs [text|seite|probe]` prüft den Text der Meldung, das Teilen und die Bedienung (unter einer Minute). Die
   Nummer der Fassung im Text trägt `werkstatt/paket.mjs` beim Packen aus `sw.js` in `js/meldung.js` ein.
 - Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
+- Lernzeit: `node tools/lernzeit.test.mjs` spielt drei Menschen je 21 Tage nach und prüft, ob die Runde so lange dauert, wie es auf dem Start steht
+  (etwa 15 Sekunden, ohne Browser). `node tools/ui-lernzeit.mjs [Bilder-Ordner] [dunkel] [klein]` prüft dasselbe in der Oberfläche. Startwerte und
+  Grenzen stehen oben in `js/tempo.js`, die Obergrenze in `hoechstzahl` in `js/learn.js`.
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
   Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` testet zusätzlich die Eingabe des Codes und ist freiwillig).

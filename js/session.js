@@ -7,19 +7,16 @@ import { store, dayNum } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
 import { kidMode } from './learn.js';
+import { merkeZeit, hoechstens, LESEN_MAX } from './tempo.js';
 import { readAloudButton, stopSpeaking } from './kids.js';
 import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
 import { merkeMeldung, schickKnopf } from './meldung.js';
 
 // ---------- Aktive Lernzeit ----------
-// Die Uhr läuft nur, solange die App sichtbar ist; pro Aufgabe zählen höchstens 3 Minuten.
-export const MAX_TASK_SECS = 180;
+// Die Uhr läuft nur, solange die App sichtbar ist. Pro Aufgabe zählen höchstens 3 Minuten, beim Schreiben und Lesen mehr (hoechstens in tempo.js).
 const clock = { ms: 0, since: null };
 function clockStart() { clock.ms = 0; clock.since = document.hidden ? null : performance.now(); }
-function clockSecs() {
-  const run = clock.since != null ? performance.now() - clock.since : 0;
-  return Math.min(MAX_TASK_SECS, Math.round((clock.ms + run) / 1000));
-}
+const clockSecs = () => Math.round((clock.ms + (clock.since != null ? performance.now() - clock.since : 0)) / 1000);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) { if (clock.since != null) clock.ms += performance.now() - clock.since; clock.since = null; }
   else if (clock.since == null) clock.since = performance.now();
@@ -248,6 +245,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
     document.removeEventListener('visibilitychange', sicht); schlafen(); bildschirmAus('papier');
     if (teil) { if (aborted) { left = Math.max(1, Math.min(left, restSek(bis))); bis = 0; keep(); toast('Unterbrochen. Die Uhr steht, du kannst später weitermachen.'); } }
     root.hidden = true; root.replaceChildren(); root.className = 'session';
+    zeitMerken();
     document.body.style.overflow = '';
     syncInert(); focusBack();
     // Pause: Übung mit offenen Aufgaben merken, um genau dort weiterzumachen
@@ -271,7 +269,20 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
     count.textContent = `${Math.min(idx + 1, total)} / ${total}`;
   }
 
+  // Nach der Antwort läuft die Uhr weiter, bis die nächste Aufgabe kommt: Das Lesen der Erklärung gehört zur Lernzeit
+  let gelesen = null;
+  function zeitMerken() {
+    if (!gelesen) return;
+    const { task, erste, secs, res } = gelesen, lesen = Math.max(0, clockSecs() - secs);
+    gelesen = null;
+    merkeZeit(task, erste, secs, lesen);
+    if (res) res.nach = Math.min(LESEN_MAX, lesen); else riddle.secs = Math.min(hoechstens(task, erste), secs) + Math.min(LESEN_MAX, lesen);
+    if (round) round.results = results;
+    store.save();
+  }
+
   function next() {
+    zeitMerken();
     progress();
     if (gang) return gang.dran() ? show(content.tasks[gang.dran()], false) : gangPause();
     if (idx < items.length) return show(content.tasks[items[idx].id], false);
@@ -481,7 +492,8 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
         if (answered || evaluated) return;
         answered = true;
         bildschirmAus('papier');
-        const secs = clockSecs();
+        const roh = clockSecs(), quelle = task.text || task.listen, erste = !quelle || isRiddle || !items.slice(0, idx).some(x => { const t = content.tasks[x.id]; return t && (t.text || t.listen) === quelle; });
+        const secs = Math.min(hoechstens(task, erste), roh);
         recordAnswer(task, ok, { free });
         removeDesk(task.id);
         if (later) later.remove();
@@ -489,6 +501,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
         const res = { id: task.id, ok, secs, memory: !!info.memory, span: info.span || 0 };
         if (isRiddle) { riddle.done = true; riddle.ok = ok; }
         else { results.push(res); idx++; }
+        if (rate && !exam && !gang) gelesen = { task, erste, secs: roh, res: isRiddle ? null : res };
         if (round) { round.idx = idx; round.results = results; store.save(); }
         if (gang) { gang.antwort(task.id, ok); progress(); }
         const fresh = refreshUnlocks();

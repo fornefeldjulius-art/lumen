@@ -2,7 +2,7 @@
 import { store, dayNum, dayKey, keyToNum, weekday, extraMinutes } from './store.js';
 import { content } from './content.js';
 import { nextExam, daysLeft } from './exams.js';
-import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState } from './learn.js';
+import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState, rundenMinuten } from './learn.js';
 import { runSession } from './session.js';
 import { weekReview } from './review.js';
 import { focusLine } from './focus.js';
@@ -46,7 +46,7 @@ function heute(arg) {
   const totalN = round ? round.items.length + (round.riddle ? 1 : 0) : 0;
   const onlyRiddle = !!round && !!round.riddle && !round.riddle.done && round.idx >= round.items.length;
   const isWeek = round ? round.kind === 'week' : weekday(today) === 0 && weekTaskCount(today) >= 8 && (kid || !focusState(today)); // mit Fokus gibt es keinen Wochen-Check
-  const mins = profile().minutes; // immer die gewählte Lernzeit
+  const mins = done && !nurProbe ? profile().minutes : rundenMinuten(); // die Zeit, die wirklich zu erwarten ist, meist die gewählte Lernzeit
 
   let title = kid ? 'Los geht’s ▶' : 'Weiter lernen', sub, action = startDaily;
   if (nurProbe) sub = doneN > 0 ? `Tagesrunde · ${doneN} von ${totalN} geschafft` : 'Tagesrunde · heute freiwillig';

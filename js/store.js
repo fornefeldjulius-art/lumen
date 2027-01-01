@@ -15,6 +15,7 @@ export function fresh() {
     days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js), konto: Lernzeit je Fach zu viel oder zu wenig (learn.js)
     round: null,   // heutige Tagesrunde
     desk: [],      // Papier-Aufgaben „Für den Schreibtisch“
+    tempo: { n: 0, f: 1, art: {} }, // gemessene Zeit je Art von Aufgabe (tempo.js)
     settings: { examDate: '', name: '', termineAus: [] },
     writing: {},   // Schreibaufgaben: id -> { text, checks, done, updated }
     duels: {},     // Duelle: id -> { ids, a, b, role }
@@ -423,10 +424,14 @@ export function sanitizeState(st, strict = false) {
   const runde = r => (isObj(r) && dateOk(r.date) && Array.isArray(r.items) ? {
     date: r.date, kind: str(r.kind, 10) || 'day', idx: num(r.idx, 0, 500), started: stamp(r.started), minutes: num(r.minutes, 0, 120),
     items: r.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
-    results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
-    riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok } : null,
+    results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 1000), nach: num(x.nach, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
+    riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok, secs: num(r.riddle.secs, 0, 1000) } : null,
     before: isObj(r.before) ? Object.fromEntries(Object.entries(r.before).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {},
   } : null);
+  if (isObj(st.tempo)) out.tempo = {
+    n: Math.round(num(st.tempo.n, 0, 1e6)), f: num(st.tempo.f, 0, 10) || 1,
+    art: Object.fromEntries(Object.entries(isObj(st.tempo.art) ? st.tempo.art : {}).filter(([k, a]) => idOk(k) && isObj(a) && num(a.n) > 0 && num(a.s) > 0).slice(0, 40).map(([k, a]) => [k, { n: Math.round(num(a.n, 0, 1e6)), s: num(a.s, 0, 1000) }])),
+  };
   out.round = runde(st.round);
   out.bonus = runde(st.bonus);
   const s = isObj(st.settings) ? st.settings : {};
