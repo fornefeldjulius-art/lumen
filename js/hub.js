@@ -11,6 +11,7 @@ import { mistakes, kidMode, onMap } from './learn.js';
 import { inSchule, mitGeneralprobe, modulPasst, pruefungen } from './schule.js';
 import { zielModul } from './plan.js';
 import { hilfeText } from './homescreen.js';
+import { schickKnopf } from './meldung.js';
 import { runSession, deskList, pausedSessions, resumePaused, dropPaused } from './session.js';
 
 const st = () => store.state;
@@ -262,11 +263,12 @@ function reportsFold() {
     left.append(h('span', 'muted small', [r.kind, r.topic, fmtDay(dayKey(r.day))].filter(Boolean).join(' · ')));
     if (r.q) left.append(h('span', 'small', r.q.slice(0, 120)));
     if (r.note) left.append(h('span', 'muted small', '„' + r.note + '“'));
+    if (r.sent) left.append(h('span', 'report-sent', '✓ geschickt'));
     const del = h('button', 'btn icon-btn', '×'); del.setAttribute('aria-label', 'Meldung löschen');
     del.onclick = () => { const i = st().reports.indexOf(r); if (i >= 0) st().reports.splice(i, 1); store.save(); navigate('/erweitert', { replace: true }); };
     it.append(left, del); list.append(it);
   });
-  c.append(list);
+  c.append(list, schickKnopf('Alle schicken', 'btn wide', () => reps, () => { toast('Geschickt. Danke!'); navigate('/erweitert', { replace: true }); }));
   const ex = h('button', 'btn wide', 'Als Datei exportieren');
   ex.onclick = () => {
     const data = { app: 'lumen', kind: 'fehlermeldungen', version: 1, exported: new Date().toISOString(), reports: reps.map(r => ({ ...r, day: dayKey(r.day) })) };
@@ -421,7 +423,7 @@ const HELP_ALL = [
   ['Design und Lesbarkeit', 'Unter „Einstellungen“ wählst du das Design, die Schriftgröße und ob Lumen hell oder dunkel ist.'],
   ['Kalender', 'Unter „Einstellungen → Erweitert“ erstellt Lumen eine Kalenderdatei mit Lernzeiten und Prüfungen. Öffnen, in den Kalender übernehmen, fertig.'],
   ['Mehrere Profile', 'Unter „Einstellungen → Erweitert“ kann jede Person auf diesem Gerät ein eigenes Profil anlegen.'],
-  ['Fehler melden', 'Stimmt bei einer Aufgabe etwas nicht? Tippe auf „Fehler melden“. Die Meldungen stehen unter „Einstellungen → Erweitert“ und lassen sich als Datei exportieren.', GROSS],
+  ['Fehler melden', 'Stimmt bei einer Aufgabe etwas nicht? Tippe auf „Fehler melden“ und danach auf „Meldung schicken“. Alle Meldungen stehen unter „Einstellungen → Erweitert“, bis du sie löschst.', GROSS],
   ['Datenschutz', 'Lumen hat keine Konten, keine Werbung und keine Tracker. Daten verlassen das Gerät nur, wenn du selbst etwas exportierst oder teilst.'],
 ];
 export function renderHelp(view) {

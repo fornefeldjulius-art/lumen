@@ -509,6 +509,7 @@ button.goal-card { cursor: pointer; }
 .tip-box { background: var(--ok-bg); border-radius: var(--r-m); padding: var(--s3) var(--s4); margin: calc(-1 * var(--s2)) 0 var(--s4); font-size: var(--t-m); line-height: 1.45; }
 .opt.cut { text-decoration: line-through; opacity: .35; }
 .report-box { margin-top: var(--s3); }
+.report-sent { color: var(--muted); font-size: var(--t-xs); font-weight: 600; }
 .report-note { height: auto; min-height: 60px; padding: var(--s3) var(--s4); font-size: max(16px, var(--t-m)); resize: vertical; }
 .wahl { text-align: left; white-space: pre-line; width: 100%; line-height: 1.5; }
 .part-nav { display: grid; grid-template-columns: repeat(3, 1fr); }

@@ -131,6 +131,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
   (etwa eine Minute, einzelne Teile mit `modus|ohne|probe|schreiben|geraet|felder`).
 - Hinweis zum Home-Bildschirm: `node tools/homescreen.test.mjs` stellt iPhone, iPad, Android und PC nach, im Tab und als App (etwa eine
   Minute). Text, Zeichen und Quellen stehen in `js/homescreen.js`. Nach einem neuen iOS dort nachlesen, ob die Schritte noch stimmen.
+- Fehler melden: `node tools/meldung.test.mjs [text|seite|probe]` prüft den Text der Meldung, das Teilen und die Bedienung (unter einer Minute). Die
+  Nummer der Fassung im Text trägt `werkstatt/paket.mjs` beim Packen aus `sw.js` in `js/meldung.js` ein.
 - Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine

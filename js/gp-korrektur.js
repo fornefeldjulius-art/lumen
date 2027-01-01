@@ -131,9 +131,9 @@ function zweifel(c, a) {
     const l = c.v.zweifel, i = l.indexOf(a.id);
     if (i >= 0) l.splice(i, 1); else { l.push(a.id); extern.melde(a.id); }
     sichern(c); zeig();
-  }), t = h('p', 'muted small', 'Die Note steht im Ergebnis dann zweimal: wie gewertet und mit voller Punktzahl für diese Aufgabe.'), d = h('div', 'gp-zweifel');
-  const zeig = () => { const an = c.v.zweifel.includes(a.id); b.textContent = an ? 'Zweifel zurücknehmen' : 'Lösung anzweifeln'; t.hidden = !an; };
-  zeig(); d.append(b, t);
+  }), t = h('p', 'muted small', 'Die Note steht im Ergebnis dann zweimal: wie gewertet und mit voller Punktzahl für diese Aufgabe.'), d = h('div', 'gp-zweifel'), s = extern.schickKnopf(a.id);
+  const zeig = () => { const an = c.v.zweifel.includes(a.id); b.textContent = an ? 'Zweifel zurücknehmen' : 'Lösung anzweifeln'; t.hidden = s.hidden = !an; };
+  zeig(); d.append(b, t, s);
   return d;
 }
 

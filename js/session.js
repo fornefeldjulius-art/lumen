@@ -9,6 +9,7 @@ import { overlay } from './nav.js';
 import { kidMode } from './learn.js';
 import { readAloudButton, stopSpeaking } from './kids.js';
 import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
+import { merkeMeldung, schickKnopf } from './meldung.js';
 
 // ---------- Aktive Lernzeit ----------
 // Die Uhr läuft nur, solange die App sichtbar ist; pro Aufgabe zählen höchstens 3 Minuten.
@@ -96,7 +97,7 @@ export function solutionOf(task) {
 const REPORT_KINDS = ['Antwort ist falsch', 'Frage ist unklar', 'Tippfehler', 'Anderes'];
 function reportPanel(task, onClose) {
   const box = h('div', 'report-box card stack-s');
-  box.append(h('h3', null, 'Fehler in dieser Aufgabe melden'), h('p', 'muted small', 'Die Meldung bleibt auf diesem Gerät. Unter „Profil → Einstellungen → Erweitert“ kannst du alle Meldungen als Datei exportieren.'));
+  box.append(h('h3', null, 'Fehler in dieser Aufgabe melden'), h('p', 'muted small', 'Die Meldung bleibt auf diesem Gerät, bis du sie schickst.'));
   let kind = '';
   const ch = h('div', 'choices');
   for (const k of REPORT_KINDS) { const b = h('button', 'choice small-choice', k); b.onclick = () => { kind = k; ch.querySelectorAll('.choice').forEach(x => x.classList.toggle('sel', x === b)); send.disabled = false; }; ch.append(b); }
@@ -105,11 +106,13 @@ function reportPanel(task, onClose) {
   const send = h('button', 'btn grow', 'Melden'); send.disabled = true;
   const no = h('button', 'btn', 'Abbrechen');
   send.onclick = () => {
-    const st = store.state; if (!Array.isArray(st.reports)) st.reports = [];
     const topic = content.byTopic[task.topic];
-    st.reports.push({ id: task.id, topic: topic ? topic.name : '', q: String(task.q || task.prompt || '').slice(0, 200), kind, note: note.value.trim().slice(0, 300), day: dayNum() });
-    if (st.reports.length > 200) st.reports.splice(0, st.reports.length - 200);
-    store.save(); toast('Danke. Die Meldung liegt unter „Einstellungen → Erweitert“.'); onClose();
+    const r = merkeMeldung({ id: task.id, topic: topic ? topic.name : '', q: String(task.q || task.prompt || '').slice(0, 200), kind, note: note.value.trim().slice(0, 300) });
+    // Danach: mit einem Tipp verschicken oder einfach weitermachen
+    const zu = h('button', 'btn', 'Schließen'); zu.onclick = onClose;
+    const los = schickKnopf('Meldung schicken', 'btn', () => [r], () => { toast('Geschickt. Danke!'); onClose(); });
+    box.replaceChildren(h('h3', null, 'Danke, ist gemerkt'), h('p', 'muted small', 'Schick die Meldung an die Person, von der du Lumen hast. Nur so kann der Fehler behoben werden.'), los, zu);
+    moveFocus(box);
   };
   no.onclick = onClose;
   row.append(send, no);

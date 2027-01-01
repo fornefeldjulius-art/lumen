@@ -505,7 +505,7 @@ export function sanitizeState(st, strict = false) {
     items: pz.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
   })).filter(pz => pz.idx < pz.items.length);
   out.reports = (Array.isArray(st.reports) ? st.reports : []).filter(r => isObj(r) && idOk(r.id)).slice(-200).map(r => ({
-    id: r.id, topic: str(r.topic, 80), q: str(r.q, 200), kind: str(r.kind, 30), note: str(r.note, 300), day: num(r.day),
+    id: r.id, topic: str(r.topic, 80), q: str(r.q, 200), kind: str(r.kind, 30), note: str(r.note, 300), day: num(r.day), v: Math.round(num(r.v, 0, 1e5)), ...(r.sent === true ? { sent: true } : {}),
   }));
   out.review = Array.isArray(st.review) ? [...new Set(st.review.filter(idOk))].slice(0, 300) : [];
   const fl = isObj(st.flame) ? st.flame : {};

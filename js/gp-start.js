@@ -17,7 +17,7 @@ import { oeffneLauf, nachDemEnde, aufnahmeUrl } from './gp-lauf.js';
 import { renderUebertragen, renderKorrektur, PFLICHT } from './gp-korrektur.js';
 import { renderErgebnis } from './gp-ergebnis.js';
 
-// Der Haupt-Agent setzt hier die Verbindungen zur App: { melde, backup, neuZeichnen, navigate }
+// Der Haupt-Agent setzt hier die Verbindungen zur App: { melde, schickKnopf, backup, neuZeichnen, navigate }
 export function anschluss(neu) { for (const [k, f] of Object.entries(neu || {})) if (typeof f === 'function') extern[k] = f; }
 
 const START = '/generalprobe/start/', VERSUCH = '/generalprobe/versuch/';

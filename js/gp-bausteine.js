@@ -7,7 +7,7 @@ import { klar, zusammen, innen } from './gp-text.js';
 
 // Verbindungen nach außen. Der Haupt-Agent setzt sie über anschluss() in gp-start.js.
 export const extern = {
-  melde: () => {}, backup: async () => {}, navigate,
+  melde: () => {}, schickKnopf: () => h('span'), backup: async () => {}, navigate,
   neuZeichnen: () => navigate(currentPath() || '/pruefen', { replace: true }),
 };
 

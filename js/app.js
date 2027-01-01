@@ -1,5 +1,5 @@
 // Lumen: Start, Navigation und Bildschirme.
-import { store, dayKey, dayNum } from './store.js';
+import { store, dayKey } from './store.js';
 import { isUnlocked as lockOpen, showLock } from './lock.js';
 import { loadContent, content, syncOwn } from './content.js';
 import { migrateToFsrs, migrateThemen, refreshUnlocks, kidMode } from './learn.js';
@@ -27,6 +27,7 @@ import { renderFocus } from './focus.js';
 import { renderMistakes, renderSearch, renderWeek, updateSnap, helpOnce } from './review.js';
 import { renderOwn, renderOwnTopic } from './own.js';
 import { renderParents } from './kids.js';
+import { meldeProbe, schickKnopf } from './meldung.js';
 const view = document.getElementById('view');
 const tabbar = document.getElementById('tabbar');
 const ui = { go: (...a) => go(...a), openSheet: (...a) => openSheet(...a), closeSheet: after => closeSheet(after) };
@@ -85,13 +86,7 @@ async function generalprobe() {
   anschluss({
     navigate, backup: exportProgress, neuZeichnen: () => render(currentPath() || '/heute'),
     // „Lösung anzweifeln“: nur die Nummer, nie der Text der Aufgabe
-    melde: id => {
-      const st = store.state; if (!Array.isArray(st.reports)) st.reports = [];
-      if (st.reports.some(r => r.id === id && r.kind === 'Lösung angezweifelt')) return;
-      st.reports.push({ id, topic: 'Generalprobe', q: '', kind: 'Lösung angezweifelt', note: '', day: dayNum() });
-      if (st.reports.length > 200) st.reports.splice(0, st.reports.length - 200);
-      store.save();
-    },
+    melde: meldeProbe, schickKnopf: id => schickKnopf('Meldung schicken', 'btn small-btn', () => [meldeProbe(id)], () => toast('Geschickt. Danke!')),
   });
   try {
     const proben = await probenListe();
