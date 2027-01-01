@@ -6,9 +6,10 @@ import { h, pageHead, fold, empty, toast, openSheet, closeSheet } from './ui.js'
 import { navigate } from './nav.js';
 import { runSession } from './session.js';
 import { FAECHER, TRAINING, fachName, profile } from './profile.js';
-import { focusState, subjectTopics, examTopics, readiness, resetUnstartedRound, refreshUnlocks, buildSprint, buildCheck, buildOverallCheck } from './learn.js';
+import { focusState, subjectTopics, examTopics, readiness, resetUnstartedRound, refreshUnlocks, buildSprint, buildCheck, buildOverallCheck, activeMinutes } from './learn.js';
 import { daysLeft, topicPicker, dayText } from './exams.js';
 import { auswahlZu } from './plan.js';
+import { tagPlus } from './gp-daten.js';
 
 const S = () => store.state;
 const subjName = s => (FAECHER.some(f => f[0] === s) || TRAINING.some(f => f[0] === s) ? fachName(s) : s);
@@ -125,7 +126,7 @@ function runCheck(items, title, back, onResult) {
       const per = {};
       for (const r of results) { const t = content.tasks[r.id]; const s = content.bySubject[content.byTopic[t.topic].subject].name; (per[s] = per[s] || [0, 0])[1]++; if (r.ok) per[s][0]++; }
       const ok = results.filter(r => r.ok).length;
-      if (onResult) onResult(Math.round(ok / results.length * 100));
+      if (onResult) onResult(Math.round(ok / results.length * 100), results);
       setTimeout(() => {
         const el = h('div', 'stack');
         el.append(h('h2', null, `${title}: ${ok} von ${results.length} richtig`));
@@ -140,7 +141,8 @@ function runCheck(items, title, back, onResult) {
 }
 
 // ---------- Arbeits-Modus: Sprints und Abschluss-Test ----------
-// Was steht heute für diese Prüfung an? { label, start(danach) } oder null
+// Was steht heute für diese Prüfung an? { label, kurz, start(danach) } oder null. kurz steht auf dem Start, leer: Zu den Themen gibt es keine Aufgaben.
+// Die Minuten zählen beim Tag mit. Ein ganz gemachter Abschluss-Test schafft das Tagesziel.
 export function workDue(e) {
   const d = daysLeft(e), key = dayKey();
   if (!e.sprints || d == null || d < 1 || (e.lead && d > e.lead)) return null;
@@ -148,16 +150,23 @@ export function workDue(e) {
   if (!topics.length) return null;
   if (d === 1) {
     if (e.final === key) return null;
-    return { label: 'Abschluss-Test starten', start: after => runCheck(buildCheck(topics, 20, 'final', auswahlZu(e)), 'Abschluss-Test', after, score => { e.final = key; e.finalScore = score; store.save(); after(); }) };
+    let items = null;
+    const test = () => items || (items = buildCheck(topics, 20, 'final', auswahlZu(e)));
+    return {
+      label: 'Abschluss-Test starten',
+      get kurz() { const n = test().length; return n ? `Abschluss-Test · ${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}` : ''; },
+      start: after => runCheck(test(), 'Abschluss-Test', after, (score, results) => { e.final = key; e.finalScore = score; tagPlus(key, `arbeit:${e.id}:test`, activeMinutes(results), true); after(); }),
+    };
   }
   const done = (e.log || {})[key] || 0;
   if (done >= e.sprints) return null;
   return {
     label: `Sprint ${done + 1} von ${e.sprints} starten · 5 Min.`,
+    kurz: topics.some(t => (content.taskList[t.id] || []).length) ? `Sprint ${done + 1} von ${e.sprints} · 5 Min.` : '',
     start: after => {
       const items = buildSprint(topics, 300, 'sprint', auswahlZu(e));
       if (!items.length) { toast('Für diese Themen gibt es noch keine Aufgaben.'); return; }
-      runSession({ items, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log = e.log || {}; e.log[key] = (e.log[key] || 0) + 1; store.save(); } after(); } });
+      runSession({ items, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log = e.log || {}; e.log[key] = (e.log[key] || 0) + 1; tagPlus(key, `arbeit:${e.id}:${e.log[key]}`, activeMinutes(results), false); } after(); } });
     },
   };
 }

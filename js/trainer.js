@@ -41,14 +41,20 @@ export function renderTrainer(view) {
   const main = store.state.exams.filter(e => e.date && daysLeft(e) >= 0).sort((a, b) => a.date.localeCompare(b.date)).find(workDue) || null;
   const addBtn = primary => { const b = h('button', 'btn wide' + (primary ? ' primary' : ''), 'Prüfung eintragen'); b.onclick = add; return b; };
   const dates = datesCard('/pruefen', { primary: !main }), plan = planRow(), weitere = dates && dates.matches('details') ? dates : null; // Abitur: Stehen schon Fächer im Kalender, kommt „Weitere Fächer“ erst unter ihnen
+  // Am Tag selbst steht die heutige Prüfung mit ihrem Spickzettel ganz oben, erst danach die nächste
+  const heute = store.state.exams.filter(e => daysLeft(e) === 0), spick = e => navigate('/spickzettel/' + e.id);
+  if (heute.length) box.append(group('Heute', heute.flatMap(e => [
+    row({ title: e.name, sub: 'Viel Erfolg!', onClick: () => navigate('/pruefung/' + e.id) }),
+    spickReady(e) && row({ title: 'Spickzettel', sub: 'Das Wichtigste auf einer Seite', label: 'Spickzettel ' + e.name, onClick: () => spick(e) }),
+  ])));
   if (main) box.append(workCard(main, again));
-  // Am Abend davor (nach dem Abschluss-Test) und am Tag selbst: Spickzettel
-  const soon = store.state.exams.filter(e => spickReady(e) && daysLeft(e) <= 1 && !workDue(e));
-  if (soon.length) box.append(group('', soon.map(e => row({ title: 'Spickzettel ' + e.name, sub: `${daysLeft(e) ? 'Morgen' : 'Heute'} ist es so weit. Das Wichtigste auf einer Seite`, onClick: () => navigate('/spickzettel/' + e.id) }))));
+  // Am Abend davor, nach dem Abschluss-Test: Spickzettel
+  const soon = store.state.exams.filter(e => spickReady(e) && daysLeft(e) === 1 && !workDue(e));
+  if (soon.length) box.append(group('', soon.map(e => row({ title: 'Spickzettel ' + e.name, sub: 'Morgen ist es so weit. Das Wichtigste auf einer Seite', onClick: () => spick(e) }))));
   box.append(...[runningRow(), askCard('/pruefen'), landCard(), keineCard(), weitere ? null : dates, plan, probenBereich(), uebungsproben()].filter(Boolean));
   if (!store.state.exams.length) box.append(empty('Noch keine Prüfungen.', 'Prüfung eintragen', add, !dates));
-  else if (main) box.append(...examList(main), addBtn(false));
-  else box.append(addBtn(!dates || !!weitere), ...examList());
+  else if (main) box.append(...examList([main, ...heute]), addBtn(false));
+  else box.append(addBtn(!dates || !!weitere), ...examList(heute));
   if (weitere) box.append(weitere);
 
   const p = profile(), mine = myModules(p), other = content.modules.filter(m => !mine.includes(m) && modulPasst(m, p)), info = pruefGroup(p);

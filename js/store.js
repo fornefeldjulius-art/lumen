@@ -578,6 +578,6 @@ export function weekday(n = dayNum()) {
   return new Date(n * 86400000).getUTCDay(); // 0 = Sonntag
 }
 
-// Lernminuten eines Tages: Tagesrunde plus Generalproben und Korrekturen
+// Lernminuten eines Tages: Tagesrunde plus Generalproben, Korrekturen, Sprints und Abschluss-Test
 export const extraMinutes = d => Object.values((d && d.extra) || {}).reduce((a, b) => a + b, 0);
 export const dayMinutes = d => ((d && d.minutes) || 0) + extraMinutes(d);

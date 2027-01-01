@@ -127,7 +127,8 @@ export async function hilfen(fach) {
 
 // ---------- Verbindung zu Lernzeit, Flamme und Tagesrunde ----------
 // Gutgeschrieben wird je Versuch unter einem festen Schlüssel. Zweimal dasselbe zu melden, zählt also nur einmal.
-function tagPlus(tag, schluessel, minuten, ziel) {
+// Auch Sprints und Abschluss-Test laufen hierüber (focus.js), ihre Schlüssel beginnen mit „arbeit:“.
+export function tagPlus(tag, schluessel, minuten, ziel) {
   const days = store.state.days;
   const d = days[tag] || (days[tag] = { done: false, total: 0, correct: 0, secs: 0, span: 0, minutes: 0, riddle: null, kind: 'probe', before: {}, after: {}, bonus: false });
   d.extra = { ...(d.extra || {}), [schluessel]: Math.max(0, Math.min(200, Math.round(minuten))) };

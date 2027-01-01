@@ -1,11 +1,12 @@
 // Startseite, Tagesrunde und Ergebnis des Tages.
-import { store, dayNum, dayKey, keyToNum, weekday, extraMinutes } from './store.js';
+import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { content } from './content.js';
 import { nextExam, daysLeft } from './exams.js';
 import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState, rundenMinuten } from './learn.js';
 import { runSession } from './session.js';
 import { weekReview } from './review.js';
-import { focusLine } from './focus.js';
+import { focusLine, workDue } from './focus.js';
+import { spickReady } from './spick.js';
 import { planStand } from './plan.js';
 import { terminVorschlag } from './fahrplan.js';
 import { durchgehen, vorPruefung } from './durchgang.js';
@@ -19,21 +20,24 @@ import { flameButton, flameNote, celebrateIfDue } from './flame.js';
 
 let view = null;
 const go = (tab, arg) => navigate('/' + tab + (arg ? '/' + encodeURIComponent(arg) : ''));
+const FREI_BIS = 13; // Uhr: So lange hat die Tagesrunde am Tag einer Prüfung Zeit
 const today0 = () => store.state.days[dayKey()];
 export function renderHome(v, arg) { view = v; heute(arg); }
 // Ergebnis des Tages (eigene Seite nach der Runde)
 export function renderResult(v) { view = v; const day = today0(); if (day && day.done) resultView(dayKey(), day); else navigate('/heute', { replace: true }); }
 
 // ---------- Start ----------
-// Genau sieben Dinge: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung. Läuft ein Fahrplan, stehen
-// unter „Weiter lernen“ noch sein Stand und die Schreibaufgabe dieser Woche. Kurz vor einer Prüfung mit eigenem Stoff kommt „Alle durchgehen“ dazu.
+// Immer da: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung (im Kindermodus nur Flamme, Begrüßung,
+// „Los geht’s“ und Ring). Dazu kommen nur, wenn sie passen: der Hinweis zum Home-Bildschirm, der Stand des Fahrplans, die Schreibaufgabe dieser
+// Woche und kurz vor einer Prüfung mit eigenem Stoff „Alle durchgehen“. Es steht vor der Kachel „Nächste Prüfung“, also auch vor dem Sprint.
+// Die Kachel selbst bietet an, was heute für die Prüfung ansteht: Sprint, Abschluss-Test oder Spickzettel (heuteDran).
 function heute(arg) {
   const today = dayNum();
   const key = dayKey(today);
   const st = store.state;
   const day = today0();
   const done = !!(day && day.done);
-  const nurProbe = done && !day.total && !!day.extra; // Tagesziel mit einer Generalprobe erreicht: die Tagesrunde bleibt möglich
+  const nurProbe = done && !day.total && !!day.extra; // Tagesziel mit Generalprobe oder Abschluss-Test erreicht: die Tagesrunde bleibt möglich
   if (arg === 'los') {
     // nach dem schnellen Start: sofort die erste Aufgabe
     history.replaceState(null, '', '#/heute');
@@ -48,13 +52,19 @@ function heute(arg) {
   const isWeek = round ? round.kind === 'week' : weekday(today) === 0 && weekTaskCount(today) >= 8 && (kid || !focusState(today)); // mit Fokus gibt es keinen Wochen-Check
   const mins = done && !nurProbe ? profile().minutes : rundenMinuten(); // die Zeit, die wirklich zu erwarten ist, meist die gewählte Lernzeit
 
+  const frei = !kid && new Date().getHours() < FREI_BIS && st.exams.some(e => daysLeft(e) === 0); // am Morgen der Prüfung drängt die Tagesrunde nicht
+
   let title = kid ? 'Los geht’s ▶' : 'Weiter lernen', sub, action = startDaily;
   if (nurProbe) sub = doneN > 0 ? `Tagesrunde · ${doneN} von ${totalN} geschafft` : 'Tagesrunde · heute freiwillig';
   else if (done && !day.bonus) { sub = bonusText(); action = startBonus; }
   else if (done) { title = 'Für heute geschafft'; sub = 'Ergebnis ansehen'; action = () => go('ergebnis'); }
   else if (onlyRiddle) sub = 'Nur noch das Tagesrätsel';
   else if (doneN > 0) sub = `${isWeek ? 'Wochen-Check' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft`;
-  else sub = isWeek ? 'Wochen-Check · Sonntag' : `Tagesrunde · ca. ${mins} Minuten`;
+  else {
+    const normal = isWeek ? 'Wochen-Check · Sonntag' : `Tagesrunde · ca. ${mins} Minuten`;
+    sub = frei ? 'Hat heute Zeit bis nach der Prüfung' : normal;
+    if (frei) { const um = new Date(); um.setHours(FREI_BIS, 0, 1, 0); setTimeout(() => { if (btn.isConnected) btn.lastChild.textContent = normal; }, um.getTime() - Date.now()); } // Seite bleibt offen
+  }
 
   const box = h('div', 'stack home fade-in');
   const card = h('div', 'card stack');
@@ -65,7 +75,11 @@ function heute(arg) {
   if (!kid) card.append(...testKnopf(), ...planLines(), placeToggle(() => go('heute')), focusLine(() => go('heute')));
   const goal = h('div', 'goal-row');
   goal.append(done ? goalRing(day.total, day.total, day.minutes, true) : goalRing(doneN, totalN, mins, false));
-  if (!kid) goal.append(examMini());
+  if (!kid) {
+    const m = examMini(), breit = m.classList.contains('breit');
+    goal.classList.toggle('breit', breit);
+    if (breit) goal.prepend(m); else goal.append(m); // steht etwas an, kommt die Kachel vor den Ring: auf kleinen Handys sieht man sie sonst nicht
+  }
   const hinweis = arg === 'los' ? null : hinweisKarte('start', exportProgress); // bei „los“ geht sofort die Übung auf
   box.append(headRow(), ...(hinweis ? [hinweis] : []), card, goal);
   view.append(box);
@@ -120,6 +134,14 @@ function planLines() {
   return out;
 }
 
+// Was die Kachel heute für die nächste Prüfung anbietet: { text, los } oder null. Ein Tipp führt genau dorthin.
+function heuteDran(e) {
+  const due = workDue(e), d = daysLeft(e);
+  if (due && due.kurz) return { text: due.kurz, los: () => due.start(() => navigate('/heute', { replace: true })) };
+  if (d > 1) return null;
+  if (spickReady(e)) return { text: d === 0 ? 'Viel Erfolg! Spickzettel ansehen' : 'Spickzettel ansehen', los: () => go('spickzettel', e.id) };
+  return d === 0 ? { text: 'Viel Erfolg!', los: () => go('pruefung', e.id) } : null; // ohne Themen gibt es keinen Spickzettel
+}
 function examMini() {
   const e = nextExam();
   const c = h('button', 'card exam-mini');
@@ -129,9 +151,10 @@ function examMini() {
     c.onclick = () => (v ? go('pruefen') : go('pruefung', 'neu'));
     return c;
   }
-  const d = daysLeft(e);
+  const d = daysLeft(e), dran = heuteDran(e);
   c.append(h('span', 'eyebrow', 'Nächste Prüfung'), h('b', 'cd-num', d === 0 ? 'Heute' : d === 1 ? 'Morgen' : `${d} Tage`), h('span', 'muted small two-lines', e.name));
-  c.onclick = () => go('pruefung', e.id);
+  if (dran) { c.classList.add('breit'); c.append(h('span', 'mini-los', dran.text)); }
+  c.onclick = dran ? dran.los : () => go('pruefung', e.id);
   return c;
 }
 
@@ -203,19 +226,25 @@ function startBonus() {
 }
 
 // ---------- Ergebnis ----------
+// Minuten neben der Tagesrunde, z. B. „10 Minuten in Sprints und 12 Minuten im Abschluss-Test“. Schlüssel wie in focus.js und gp-daten.js
+function extraText(day) {
+  const teile = [['mit deiner Generalprobe', 0], ['in Sprints', 0], ['im Abschluss-Test', 0]];
+  for (const [k, v] of Object.entries(day.extra || {})) teile[!k.startsWith('arbeit:') ? 0 : k.endsWith(':test') ? 2 : 1][1] += v;
+  return teile.filter(x => x[1]).map(([wo, n]) => `${n} ${n === 1 ? 'Minute' : 'Minuten'} ${wo}`).join(' und ');
+}
 function resultView(key, day) {
   const today = keyToNum(key);
   const prev = previousDay(key);
   const box = h('div', 'stack fade-in');
-  const extra = extraMinutes(day), probe = extra ? `${extra} ${extra === 1 ? 'Minute' : 'Minuten'} mit deiner Generalprobe` : '';
-  if (!day.total) { // nur Generalprobe oder Korrektur, keine Tagesrunde
-    const head = pageHead('Fertig für heute', { sub: probe + '.' });
+  const extra = extraText(day);
+  if (!day.total) { // nur Generalprobe, Korrektur oder Abschluss-Test, keine Tagesrunde
+    const head = pageHead('Fertig für heute', { sub: extra + '.' });
     const m = h('div', 'done-mark'); m.append(h('span')); head.classList.add('center'); head.prepend(m);
     const ok = h('button', 'btn primary wide', 'Fertig'); ok.onclick = () => go('heute');
     box.append(head, ok); view.append(box);
     return;
   }
-  const top = pageHead(day.kind === 'week' ? 'Wochen-Check geschafft' : 'Fertig für heute', { sub: `${day.correct} von ${day.total} richtig in etwa ${day.minutes} ${day.minutes === 1 ? 'Minute' : 'Minuten'}.${probe ? ` Dazu ${probe}.` : ''}` });
+  const top = pageHead(day.kind === 'week' ? 'Wochen-Check geschafft' : 'Fertig für heute', { sub: `${day.correct} von ${day.total} richtig in etwa ${day.minutes} ${day.minutes === 1 ? 'Minute' : 'Minuten'}.${extra ? ` Dazu ${extra}.` : ''}` });
   top.classList.add('center');
   const mark = h('div', 'done-mark'); mark.append(h('span'));
   top.prepend(mark);

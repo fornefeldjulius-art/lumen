@@ -33,8 +33,10 @@ export function migrateExamDate() {
   }
 }
 
+// Nächste Prüfung. Mehrere am selben Tag: zuerst die, für die heute noch etwas offen ist, dann eine mit Spickzettel
 export function nextExam() {
-  return exams().filter(e => e.date && daysLeft(e) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0] || null;
+  const rang = e => { const due = workDue(e); return due && due.kurz ? 0 : spickReady(e) ? 1 : 2; };
+  return exams().filter(e => e.date && daysLeft(e) >= 0).sort((a, b) => a.date.localeCompare(b.date) || rang(a) - rang(b))[0] || null;
 }
 
 export function subjectLabel(s) {
@@ -45,9 +47,9 @@ const kindName = e => (KINDS.find(k => k[0] === e.kind) || KINDS[2])[1];
 function formatDate(d) { return new Date(d + 'T12:00:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'long' }); }
 
 // ---------- Liste ----------
-// main: Prüfung, die schon oben auf der Seite steht. Sie kommt hier nicht noch einmal vor.
-export function examList(main = null) {
-  const sorted = exams().filter(e => e !== main).sort((a, b) => (a.date || '9').localeCompare(b.date || '9'));
+// oben: Prüfungen, die schon oben auf der Seite stehen. Sie kommen hier nicht noch einmal vor.
+export function examList(oben = []) {
+  const sorted = exams().filter(e => !oben.includes(e)).sort((a, b) => (a.date || '9').localeCompare(b.date || '9'));
   const line = e => row({
     title: e.name, value: dayText(e), onClick: () => navigate('/pruefung/' + e.id),
     sub: [kindName(e), e.date && daysLeft(e) >= 0 && examTopics(e).length ? `Bereit: ${Math.round(readiness(e) * 100)} %` : '', workDue(e) ? (daysLeft(e) === 1 ? 'Abschluss-Test offen' : 'Sprint offen') : '', e.rev && e.rev.note && daysLeft(e) < 0 ? `Note ${e.rev.note}` : ''].filter(Boolean).join(' · '),
@@ -55,7 +57,7 @@ export function examList(main = null) {
   const past = sorted.filter(e => daysLeft(e) != null && daysLeft(e) < 0);
   const open = sorted.filter(e => !past.includes(e));
   const out = [];
-  if (open.length) out.push(group(main ? 'Weitere Prüfungen' : 'Meine Prüfungen', open.map(line)));
+  if (open.length) out.push(group(oben.length ? 'Weitere Prüfungen' : 'Meine Prüfungen', open.map(line)));
   if (past.length) { const c = h('div', 'rows'); c.append(...past.reverse().map(line)); out.push(fold('Vergangene Prüfungen', c, past.length === 1 ? 'Eine Prüfung' : `${past.length} Prüfungen`)); }
   return out;
 }

@@ -475,11 +475,11 @@ summary { min-height: 44px; padding: var(--s3) 0; box-sizing: border-box; cursor
 .head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s3); }
 .go-btn { min-height: 76px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s1); border-radius: var(--r-l); }
 .go-btn b { font-size: var(--t-l); }
-.go-btn span { font-size: var(--t-s); font-weight: 500; opacity: .85; }
+.go-btn span { font-size: var(--t-s); font-weight: 500; opacity: .85; text-wrap: balance; }
 .goal-row { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--s3); }
 .goal-row > :only-child { grid-column: 1 / -1; }
 /* „Eintragen“ passt sonst nicht */
-@media (max-width: 350px) { html.fs-l .goal-row { grid-template-columns: 1fr; } html:not(.fs-l) .exam-mini { padding-left: var(--s2); padding-right: var(--s2); } }
+@media (max-width: 350px) { html.fs-l .goal-row { grid-template-columns: 1fr; } html:not(.fs-l) .exam-mini:not(.breit) { padding-left: var(--s2); padding-right: var(--s2); } }
 .goal-card b { font-size: var(--t-m); }
 .goal-card { display: flex; align-items: center; gap: var(--s3); padding: var(--s4); width: 100%; text-align: left; font: inherit; color: var(--text); }
 button.goal-card { cursor: pointer; }
@@ -491,6 +491,13 @@ button.goal-card { cursor: pointer; }
 .ring-pct { position: absolute; inset: 0; display: grid; place-items: center; font-size: var(--t-xs); font-weight: 700; }
 .exam-mini { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--s1); padding: var(--s4); text-align: left; cursor: pointer; font: inherit; color: var(--text); min-width: 0; }
 .exam-mini .cd-num { font-size: var(--t-l); }
+/* Steht heute etwas an (Sprint, Abschluss-Test, Spickzettel), bekommt die Kachel die ganze Breite. Nichts wird abgeschnitten */
+.goal-row.breit { grid-template-columns: 1fr; }
+.exam-mini.breit { display: grid; grid-template-columns: 1fr auto; align-items: baseline; justify-content: stretch; column-gap: var(--s3); padding: var(--s4); }
+.exam-mini.breit .two-lines { display: block; }
+.exam-mini.breit .two-lines, .mini-los { grid-column: 1 / -1; }
+.mini-los { font-weight: 600; color: var(--link); }
+.mini-los::after { content: '\203A'; margin-left: var(--s2); }
 .two-lines { max-width: 100%; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; hyphens: auto; }
 .backup-note { display: flex; flex-direction: column; gap: var(--s2); padding: var(--s4); border: 1px dashed var(--line); border-radius: var(--r-l); }
 .weg { margin: 0; padding-left: var(--s5); display: grid; gap: var(--s3); line-height: 1.5; }

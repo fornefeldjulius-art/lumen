@@ -139,6 +139,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Lernzeit: `node tools/lernzeit.test.mjs` spielt drei Menschen je 21 Tage nach und prüft, ob die Runde so lange dauert, wie es auf dem Start steht
   (etwa 15 Sekunden, ohne Browser). `node tools/ui-lernzeit.mjs [Bilder-Ordner] [dunkel] [klein]` prüft dasselbe in der Oberfläche. Startwerte und
   Grenzen stehen oben in `js/tempo.js`, die Obergrenze in `hoechstzahl` in `js/learn.js`.
+- Start vor einer Arbeit: `node tools/ui-vor-arbeit.mjs [Teil|alle] [Bilder-Ordner] [dunkel] [klein] [gross]` stellt das Datum (15 und 4 Tage vorher, am Tag
+  davor, am Morgen, am Nachmittag, zwei Arbeiten an einem Tag), spielt Sprint und Abschluss-Test wirklich durch und prüft Kachel, Flamme und Minuten.
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
   Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` testet zusätzlich die Eingabe des Codes und ist freiwillig).
