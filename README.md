@@ -143,6 +143,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
   Minute). Text, Zeichen und Quellen stehen in `js/homescreen.js`. Nach einem neuen iOS dort nachlesen, ob die Schritte noch stimmen.
 - Fehler melden: `node tools/meldung.test.mjs [text|seite|probe]` prüft den Text der Meldung, das Teilen und die Bedienung (unter einer Minute). Die
   Nummer der Fassung im Text trägt `werkstatt/paket.mjs` beim Packen aus `sw.js` in `js/meldung.js` ein.
+- Rückmeldung zu eigenen Texten (`js/rueckmeldung.js`): `node tools/rueckmeldung.test.mjs [text|seite]` prüft Teilen, Kopieren und Notizen, mit `muster`
+  zeigt er den kopierten Text für eine deutsche und eine englische Aufgabe. Lumen selbst verschickt nichts.
 - Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
 - Wiederholungen: `node tools/wiederholungen.test.mjs` spielt 16 Wochen in Klasse 5, 10 und 12 nach und prüft, ob der Berg klein bleibt (etwa 10 Sekunden,
   ohne Browser). Ab wann Fälliges mehr Zeit bekommt, steht in `STAU` in `js/learn.js`.

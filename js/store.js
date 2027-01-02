@@ -19,6 +19,7 @@ export function fresh() {
     tempo: { n: 0, f: 1, art: {} }, // gemessene Zeit je Art von Aufgabe (tempo.js)
     settings: { examDate: '', name: '', termineAus: [] },
     writing: {},   // Schreibaufgaben: id -> { text, checks, done, updated }
+    notizen: {},   // „Darauf achte ich beim nächsten Mal“: Fach-Art der Schreibaufgabe -> bis zu drei Sätze (rueckmeldung.js)
     duels: {},     // Duelle: id -> { ids, a, b, role }
     profile: null, // Einrichtung: Name, Bundesland, Schulform, Klasse, Fächer, Schwierigkeiten …
     exams: [],     // Meine Prüfungen: { id, name, subject, date, topics }
@@ -466,6 +467,10 @@ export function sanitizeState(st, strict = false) {
     out.writing[k] = { text: str(w.text, 20000), checks: Array.isArray(w.checks) ? w.checks.slice(0, 30).map(Boolean) : [], done: !!w.done, updated: stamp(w.updated) || null };
     // dreiteilige Aufgabe: ein Text je Teil und die gewählte Wahlaufgabe (−1 = noch keine)
     if (Array.isArray(w.parts)) Object.assign(out.writing[k], { parts: w.parts.slice(0, 6).map(x => str(x, 10000)), pick: Number.isInteger(w.pick) && w.pick >= 0 && w.pick < 6 ? w.pick : -1 });
+  }
+  for (const [k, l] of Object.entries(isObj(st.notizen) ? st.notizen : {}).slice(0, 40)) {
+    const x = idOk(k) && Array.isArray(l) ? l.map(s => str(s, 100).trim()).filter(Boolean).slice(0, 3) : [];
+    if (x.length) out.notizen[k] = x;
   }
   for (const [k, d] of Object.entries(isObj(st.duels) ? st.duels : {})) {
     if (!idOk(k) || !isObj(d) || !Array.isArray(d.ids)) continue;

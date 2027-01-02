@@ -1,5 +1,6 @@
 // Freies Schreiben: Aufgabe und Material lesen, Text schreiben, danach Musterlösung und Checkliste.
-// Bewertet wird selbst: Musterlösung vergleichen und Checkliste abhaken. Keine KI, nichts verlässt das Gerät.
+// Bewertet wird selbst: Musterlösung vergleichen und Checkliste abhaken. Keine KI, nichts verlässt das Gerät. Wer eine Rückmeldung will,
+// teilt oder kopiert seinen Text selbst (rueckmeldung.js).
 // Aufgaben mit mehreren Teilen (Feld „parts“, z. B. Englisch wie in der ZP10) haben ein Textfeld je Teil.
 // Ein Teil kann eine Wahlaufgabe sein (Feld „wahl“): Dann wird nur eine davon geschrieben.
 import { store } from './store.js';
@@ -9,6 +10,7 @@ import { overlay } from './nav.js';
 import { h, syncInert, moveFocus, toast } from './ui.js';
 import { fmtTime, restSek, wachBleiben, NUR_PAUSE } from './session.js';
 import { schreibtZP10 } from './schule.js';
+import { textKnoepfe, notizFelder, notizKarte } from './rueckmeldung.js';
 
 function draft(id) {
   const w = store.state.writing || (store.state.writing = {});
@@ -167,6 +169,8 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
       if (parts) { d.parts[cur] = ta.value; d.text = d.parts.filter(x => x.trim()).join('\n\n'); } else d.text = ta.value;
       d.updated = Date.now(); count(); clearTimeout(t); t = setTimeout(() => store.save(), 600);
     });
+    const merk = timer ? null : notizKarte(p); // in der Probe gibt es wie bei den Tipps keine Hilfe
+    if (it && merk) box.append(merk);
     if (it) box.append(ta, wc); else box.append(h('p', 'muted small', en ? 'Choose one of the tasks first.' : 'Wähle zuerst eine der Aufgaben.'));
     body.append(box);
     btn.textContent = cur < last ? `Weiter zu ${en ? 'Part' : 'Teil'} ${cur + 2}` : timer ? 'Abgeben' : 'Fertig · Musterlösung zeigen';
@@ -187,6 +191,7 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
       box.append(back);
     }
     if (timeUp) box.append(h('p', null, 'Die Zeit ist um. Dein Text ist abgegeben.'));
+    const probe = draftId !== p.id, raus = d.text.trim() ? textKnoepfe(p, d, { probe }) : null;
     let k = 0;
     const checks = list => {
       const cl = h('div', 'card');
@@ -207,13 +212,17 @@ export function openWriting(p, onClose, { draftId = p.id, timer = null } = {}) {
       return c;
     };
     const model = text => { const c = h('div', 'card stack-s'); c.append(h('p', 'eyebrow', 'Musterlösung'), h('p', 'sample', text)); return c; };
-    if (!parts) box.append(mine(d.text), model(p.sample), checks(p.checklist));
-    else parts.forEach((q, i) => {
+    if (!parts) {
+      const c = mine(d.text); if (raus) c.append(raus);
+      box.append(c, model(p.sample), checks(p.checklist));
+    } else parts.forEach((q, i) => {
       const it = chosen(q, d);
       box.append(h('h2', null, partName(q, i)));
       if (!it) { box.append(h('p', 'muted small', 'Hier hast du keine Aufgabe gewählt.')); return; }
       box.append(mine(d.parts[i]), model(it.sample), checks(it.checklist));
     });
+    if (parts && raus) { const c = h('div', 'card stack-s'); c.append(h('p', 'eyebrow', 'Dein ganzer Text'), raus); box.append(c); }
+    box.append(notizFelder(p));
     body.append(box);
     btn.disabled = false;
     btn.textContent = 'Fertig';

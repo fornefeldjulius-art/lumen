@@ -346,6 +346,7 @@ html.dark .cell.pick { background: #C9D3E6; border-color: #C9D3E6; }
 .wc { font-size: var(--t-xs); color: var(--muted); text-align: right; margin-top: var(--s2); font-variant-numeric: tabular-nums; }
 .check-item { display: flex; gap: var(--s3); align-items: flex-start; padding: var(--s3) 0; border-bottom: 1px solid var(--line); cursor: pointer; }
 .check-item input { width: 22px; height: 22px; margin-top: 1px; accent-color: var(--glow); flex: none; }
+.notizen .answer-input { font-size: max(16px, var(--t-m)); min-height: 48px; }
 .sample { white-space: pre-wrap; font-size: var(--t-m); line-height: 1.55; }
 .task-box { white-space: pre-line; }
 .offscreen { position: fixed; left: -9999px; opacity: 0; }
