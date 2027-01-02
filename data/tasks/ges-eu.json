@@ -14,7 +14,8 @@
     "30"
    ],
    "answer": 0,
-   "explain": "Das Vereinigte Königreich trat 2020 aus."
+   "explain": "Das Vereinigte Königreich trat 2020 aus.",
+   "geprueft": "2027-01"
   },
   {
    "id": "geu02",
@@ -59,7 +60,8 @@
     "die Kommission"
    ],
    "answer": 0,
-   "explain": "Europawahl ist alle fünf Jahre. In Deutschland darf man ab 16 wählen."
+   "explain": "Europawahl ist alle fünf Jahre. In Deutschland darf man ab 16 wählen.",
+   "geprueft": "2027-01"
   },
   {
    "id": "geu05",
@@ -149,7 +151,8 @@
     "Dänemark"
    ],
    "answer": 0,
-   "explain": "Die Schweiz ist aber Teil des Schengen-Raums."
+   "explain": "Die Schweiz ist aber Teil des Schengen-Raums.",
+   "geprueft": "2027-01"
   },
   {
    "id": "geu11",
@@ -250,7 +253,8 @@
     "Die EU hat keine Währung."
    ],
    "reason": 0,
-   "explain": "20 EU-Staaten nutzen den Euro (Stand 2024)."
+   "explain": "Bulgarien führte den Euro am 1. Januar 2026 ein, als 21. EU-Staat.",
+   "geprueft": "2027-01"
   },
   {
    "id": "geu17",
@@ -260,7 +264,8 @@
    "q": "Alle wie viele Jahre wird das Europäische Parlament gewählt?",
    "answer": 5,
    "explain": "Die letzte Wahl war 2024.",
-   "unit": "Jahre"
+   "unit": "Jahre",
+   "geprueft": "2027-01"
   },
   {
    "id": "geu18",

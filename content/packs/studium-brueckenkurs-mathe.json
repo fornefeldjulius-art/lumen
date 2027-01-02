@@ -256,13 +256,14 @@
      "hilfsmittel": "ohne",
      "frage": "Welche Größenordnung hat die Einwohnerzahl Deutschlands?",
      "optionen": [
-      "etwa 10⁸ (rund 84 Millionen)",
+      "etwa 10⁸ (gut 80 Millionen)",
       "etwa 10⁶",
       "etwa 10¹⁰",
       "etwa 10⁴"
      ],
-     "loesung": "etwa 10⁸ (rund 84 Millionen)",
-     "erklaerung": "84 Millionen = 8,4 · 10⁷, also Größenordnung 10⁷ bis 10⁸."
+     "loesung": "etwa 10⁸ (gut 80 Millionen)",
+     "erklaerung": "Gut 80 Millionen sind etwa 8 · 10⁷. Das liegt nah an 10⁸.",
+     "geprueft": "2027-01"
     },
     {
      "id": "bkak-017",

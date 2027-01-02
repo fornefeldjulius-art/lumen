@@ -54,10 +54,11 @@
      "modus": "kopf",
      "schwierigkeit": 2,
      "hilfsmittel": "mit",
-     "frage": "Lea kann am Samstag 8 Stunden für 12 € pro Stunde arbeiten oder ins Festival gehen. Sie geht ins Festival. Wie hoch sind ihre Opportunitätskosten in Euro (nur entgangener Lohn)?",
+     "frage": "Lea kann am Samstag 8 Stunden für 20 € pro Stunde arbeiten oder ins Festival gehen. Sie geht ins Festival. Wie hoch sind ihre Opportunitätskosten in Euro (nur entgangener Lohn)?",
      "einheit": "€",
-     "loesung": 96,
-     "erklaerung": "8 · 12 € = 96 € entgangener Lohn."
+     "loesung": 160,
+     "erklaerung": "8 · 20 € = 160 € entgangener Lohn.",
+     "geprueft": "2027-01"
     },
     {
      "id": "vwgb-004",
@@ -1800,7 +1801,8 @@
       "10 %"
      ],
      "loesung": "2 % mittelfristig",
-     "erklaerung": "Seit 2021 symmetrisches Ziel von 2 %."
+     "erklaerung": "Seit 2021 symmetrisches Ziel von 2 %.",
+     "geprueft": "2027-01"
     },
     {
      "id": "vwge-011",
@@ -1810,13 +1812,14 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Leitzins?",
      "optionen": [
-      "der Zinssatz, zu dem sich Geschäftsbanken bei der Zentralbank Geld leihen können",
+      "ein Zinssatz der Zentralbank, zu dem Banken dort Geld leihen oder anlegen können",
       "der Zins für Sparbücher",
       "der Zins für Kreditkarten",
       "die Inflationsrate"
      ],
-     "loesung": "der Zinssatz, zu dem sich Geschäftsbanken bei der Zentralbank Geld leihen können",
-     "erklaerung": "Bei der EZB vor allem der Hauptrefinanzierungssatz."
+     "loesung": "ein Zinssatz der Zentralbank, zu dem Banken dort Geld leihen oder anlegen können",
+     "erklaerung": "Die EZB hat drei Leitzinsen. Seit 2024 steuert sie vor allem über den Einlagesatz: den Zins für Geld, das Banken bei ihr anlegen.",
+     "geprueft": "2027-01"
     },
     {
      "id": "vwge-012",
@@ -2969,7 +2972,8 @@
       "ein Programm der EZB"
      ],
      "loesung": "eine Regel im Grundgesetz, die die Neuverschuldung von Bund und Ländern begrenzt",
-     "erklaerung": "Mit Ausnahmen, z. B. bei Notlagen."
+     "erklaerung": "Mit Ausnahmen, z. B. bei Notlagen.",
+     "geprueft": "2027-01"
     },
     {
      "id": "vwst-020",

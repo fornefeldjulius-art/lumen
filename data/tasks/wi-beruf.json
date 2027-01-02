@@ -164,7 +164,8 @@
     "6 Monate"
    ],
    "answer": 0,
-   "explain": "Mindestens 1, höchstens 4 Monate. In dieser Zeit kann leichter gekündigt werden."
+   "explain": "Mindestens 1, höchstens 4 Monate. In dieser Zeit kann leichter gekündigt werden.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wbe12",
@@ -194,7 +195,8 @@
     "Es gibt keine Schulen."
    ],
    "answer": 0,
-   "explain": "Besonders in Pflege, Handwerk und IT."
+   "explain": "Besonders in der Pflege und im Handwerk.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wbe14",

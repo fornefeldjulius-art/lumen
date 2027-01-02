@@ -10,7 +10,8 @@
    "answer": 300,
    "explain": "20 · 15 € = 300 €.",
    "unit": "€",
-   "tol": 0.01
+   "tol": 0.01,
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo02",
@@ -21,7 +22,8 @@
    "answer": 560,
    "explain": "35 · 16 € = 560 €.",
    "unit": "€",
-   "tol": 0.01
+   "tol": 0.01,
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo03",
@@ -116,7 +118,8 @@
     "der Lohn für Praktika immer"
    ],
    "answer": 0,
-   "explain": "Für viele Praktika und für Jugendliche unter 18 ohne Ausbildung gibt es Ausnahmen."
+   "explain": "Für viele Praktika und für Jugendliche unter 18 ohne Ausbildung gibt es Ausnahmen.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo10",
@@ -131,7 +134,8 @@
     "10 Stunden"
    ],
    "answer": 0,
-   "explain": "Geregelt im Jugendarbeitsschutzgesetz. Pro Woche höchstens 40 Stunden."
+   "explain": "Geregelt im Jugendarbeitsschutzgesetz. Pro Woche höchstens 40 Stunden.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo11",
@@ -191,7 +195,8 @@
     "40 Werktage"
    ],
    "answer": 0,
-   "explain": "Jugendarbeitsschutzgesetz: unter 16 Jahren 30, unter 17 Jahren 27, unter 18 Jahren 25 Werktage. Erwachsene: mindestens 24 Werktage."
+   "explain": "Jugendarbeitsschutzgesetz: unter 16 Jahren 30, unter 17 Jahren 27, unter 18 Jahren 25 Werktage. Erwachsene: mindestens 24 Werktage.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo15",
@@ -221,7 +226,8 @@
     "nur Rabatte"
    ],
    "answer": 0,
-   "explain": "Seit 2020 gilt eine Mindestausbildungsvergütung."
+   "explain": "Seit 2020 gilt eine Mindestausbildungsvergütung.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo17",
@@ -277,7 +283,8 @@
     "Minijobs sind verboten."
    ],
    "reason": 0,
-   "explain": "Für Beschäftigte bleibt das Geld meist brutto gleich netto."
+   "explain": "Für Beschäftigte bleibt das Geld meist brutto gleich netto.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wlo20",

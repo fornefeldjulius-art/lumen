@@ -44,7 +44,8 @@
     "Es gibt keine Steuern."
    ],
    "answer": 0,
-   "explain": "Beispiele: Kindergeld, Bürgergeld, Rente, Krankenversicherung."
+   "explain": "Beispiele: Kindergeld, Grundsicherung, Rente, Krankenversicherung.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wst04",
@@ -149,22 +150,24 @@
     "eine Steuer für Banken"
    ],
    "answer": 0,
-   "explain": "Ausnahmen gibt es zum Beispiel bei Notlagen."
+   "explain": "Ausnahmen gibt es zum Beispiel bei Notlagen.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wst11",
    "lv": 1,
    "type": "mc",
    "modus": "kopf",
-   "q": "Was ist Bürgergeld?",
+   "q": "Was ist Grundsicherungsgeld?",
    "options": [
-    "eine Grundsicherung für Menschen ohne ausreichendes Einkommen",
+    "Geld vom Staat für Menschen ohne ausreichendes Einkommen",
     "ein Lottogewinn",
     "eine Steuer",
     "ein Gehalt für Politiker"
    ],
    "answer": 0,
-   "explain": "Es ersetzte 2023 das frühere Arbeitslosengeld II („Hartz IV“)."
+   "explain": "Bis Ende Juni 2026 hieß es Bürgergeld, bis Ende 2022 Arbeitslosengeld II („Hartz IV“).",
+   "geprueft": "2027-01"
   },
   {
    "id": "wst12",
@@ -179,7 +182,8 @@
     "jeder Erwachsene"
    ],
    "answer": 0,
-   "explain": "Bei Studierenden ist die Hälfte meist ein zinsloses Darlehen."
+   "explain": "Bei Studierenden ist die Hälfte meist ein zinsloses Darlehen.",
+   "geprueft": "2027-01"
   },
   {
    "id": "wst13",

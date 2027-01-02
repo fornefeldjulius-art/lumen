@@ -49,6 +49,10 @@ Pflicht immer: `id`, `typ`, `schwierigkeit` (1–3), `frage`, `loesung`, `erklae
 Optional: `hilfsmittel` (`ohne` | `mit`, Standard `mit`), `tags`, `hinweis`.
 `modus` (`kopf` | `papier`; setzt `node scripts/classify-modus.mjs` automatisch, Ausnahmen in `data/modus-ausnahmen.json`),
 `loesungsweg` (optional, Liste von Schritten für Papier-Aufgaben; sonst wird die Erklärung in Schritte zerlegt),
+`geprueft` (optional, Jahr und Monat, zum Beispiel `"2027-01"`): wann zuletzt in der Quelle nachgesehen wurde. Pflicht bei jeder Aufgabe, deren Antwort oder
+Erklärung sich ändern kann (Ämter, Mitglieder, Ranglisten, Termine, Gesetze mit Zahl oder Frist). Gilt genauso in `data/tasks/`. Die App zeigt es nicht.
+`check-content.js` nennt alle, die älter als zwölf Monate sind. Im Generator: `t.geprueft('2027-01', 'geu16')` vor `t.done()`, `P.geprueft(...)` vor `P.save()`.
+Besser gleich so fragen, dass nichts veraltet. „derzeit“, „aktuell“ und „die nächsten“ nur mit Jahr im selben Text.
 `code` (optional, höchstens 800 Zeichen): Programmcode, der unter der Frage in Festbreitenschrift mit erhaltener
 Einrückung erscheint, nur als Text. Nicht bei `fehler_antippen`, `lesetext` und `schreiben_selbstcheck`.
 
