@@ -503,6 +503,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
         const roh = clockSecs(), quelle = task.text || task.listen, erste = !quelle || isRiddle || !items.slice(0, idx).some(x => { const t = content.tasks[x.id]; return t && (t.text || t.listen) === quelle; });
         const secs = Math.min(hoechstens(task, erste), roh);
         recordAnswer(task, ok, { free });
+        if (info.fast) rateLast(task.id, GRADE.muehe); // nur ein Tippfehler
         removeDesk(task.id);
         if (later) later.remove();
         if (tipBtn) tipBtn.remove();
@@ -530,7 +531,10 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
         btn.onclick = () => next();
         // Richtig: selbst bewerten (mit Tipp: automatisch „Mit Mühe“). Falsch: zählt als „Nicht gewusst“.
         const rateable = rate && !isRiddle && !info.memory && !kidMode() && !NO_RATE.includes(task.type);
-        if (rateable && ok && hinted) {
+        if (info.fast) {
+          if (rateable) area.append(h('p', 'muted small rate-auto', 'Zählt als „Mit Mühe“.'));
+          setTimeout(() => btn.focus({ preventScroll: true }), 30);
+        } else if (rateable && ok && hinted) {
           rateLast(task.id, GRADE.muehe);
           area.append(h('p', 'muted small rate-auto', 'Mit Tipp gelöst: zählt als „Mit Mühe“.'));
           setTimeout(() => btn.focus({ preventScroll: true }), 30);
@@ -543,15 +547,15 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
             area.append(note);
             const why = info.shown ? null : whyBox(task);
             if (why) area.append(why.el);
-            // „Ich habe mich vertippt“: zählt dann als „Mit Mühe“. Nicht bei selbst bewerteten Antworten.
+            // Vertippt oder ein Wort, das dasselbe bedeutet: zählt dann als „Mit Mühe“, geprüft wird das nicht. Nicht bei selbst bewerteten Antworten.
             if (!info.shown && !['short', 'write'].includes(shown.type)) {
-              const typo = h('button', 'btn typo', 'Ich habe mich vertippt');
+              const typo = h('button', 'btn typo', 'Meine Antwort war auch richtig');
               typo.onclick = () => {
                 if (!typoFix(task.id)) return;
                 res.ok = true;
                 if (why) why.drop();
                 if (round) { round.results = results; store.save(); }
-                note.textContent = 'Vertippt: zählt als „Mit Mühe“. Die Aufgabe kommt trotzdem bald wieder.';
+                note.textContent = 'Zählt als „Mit Mühe“. Die Aufgabe kommt trotzdem bald wieder.';
                 const fb = area.querySelector('.feedback'); if (fb) { fb.classList.remove('wrong'); fb.classList.add('right'); const h3 = fb.querySelector('h3'); if (h3) h3.textContent = 'Als richtig gezählt'; }
                 typo.remove();
               };
@@ -615,8 +619,10 @@ function regelBox(topicId, label, beimOeffnen = null) {
 
 function feedback(area, task, ok, info, fresh, regel = null) {
   const fb = h('div', 'feedback ' + (ok ? 'right' : 'wrong'));
-  fb.append(h('h3', null, ok ? 'Richtig' : 'Nicht ganz'));
-  if (!ok && info.solution) { fb.append(h('p', 'sol', info.solution)); }
+  fb.append(h('h3', null, info.fast ? 'Fast richtig, nur ein Tippfehler' : ok ? 'Richtig' : 'Nicht ganz'));
+  if (info.fast) fb.append(h('p', 'sol', `Richtig geschrieben: ${info.solution}`));
+  else if (!ok && info.solution) { fb.append(h('p', 'sol', info.solution)); }
+  if (info.voll) fb.append(h('p', 'small', `Vollständig: ${info.voll}`));
   if (isPaperTask(task) && task.type !== 'write') {
     // Papier: kompletter Lösungsweg zum Vergleichen mit der eigenen Rechnung
     const steps = solutionSteps(task);

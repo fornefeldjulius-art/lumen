@@ -145,7 +145,7 @@ export function freeVersion(task) {
   if ((task.type === 'mc' || (task.type === 'gap' && task.options)) && !task.code) {
     const right = task.options[task.answer];
     if (typeof right !== 'string' || right.length > 32 || /…|\n/.test(right) || !typeable(task, right)) return null;
-    return { ...task, type: 'gap', options: undefined, fills: undefined, accept: spellings(right, task.q), placeholder: 'Antwort eintippen', free: true };
+    return { ...task, type: 'gap', options: undefined, fills: undefined, accept: spellings(right, task.q), andere: task.options.filter((_, i) => i !== task.answer).flatMap(o => spellings(o, task.q)), placeholder: 'Antwort eintippen', free: true };
   }
   return null;
 }
@@ -249,7 +249,7 @@ export function rateLast(taskId, grade) {
   return true;
 }
 
-// „Ich habe mich vertippt“: die falsche Antwort zurücknehmen und als „Mit Mühe“ werten
+// „Meine Antwort war auch richtig“ (vertippt oder ein Wort, das dasselbe bedeutet): die falsche Antwort zurücknehmen und als „Mit Mühe“ werten
 export function typoFix(taskId) {
   if (!pending || pending.id !== taskId || pending.ok) return false;
   const { undo, task, extra } = pending;

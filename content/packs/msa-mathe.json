@@ -4293,7 +4293,7 @@
      "modus": "kopf",
      "schwierigkeit": 1,
      "hilfsmittel": "ohne",
-     "frage": "Wie groß ist die Wahrscheinlichkeit, aus einem Kartenspiel mit 52 Karten (4 Farben) ein Ass zu ziehen? (Bruch oder Dezimalzahl)",
+     "frage": "Wie groß ist die Wahrscheinlichkeit, aus einem Kartenspiel mit 52 Karten (4 Farben) ein Ass zu ziehen? (als Bruch oder auf drei Stellen nach dem Komma)",
      "toleranz": 0.001,
      "loesung": 0.07692307692307693,
      "erklaerung": "Laplace: günstige : mögliche Ergebnisse = 4/52 = 1/13.",
@@ -4641,7 +4641,7 @@
      "modus": "kopf",
      "schwierigkeit": 3,
      "hilfsmittel": "ohne",
-     "frage": "Ein Würfel wird zweimal geworfen. Wie groß ist P(zwei Sechsen)? (Bruch oder Dezimalzahl)",
+     "frage": "Ein Würfel wird zweimal geworfen. Wie groß ist P(zwei Sechsen)? (als Bruch oder auf drei Stellen nach dem Komma)",
      "toleranz": 0.001,
      "loesung": 0.027777777777777776,
      "erklaerung": "(1/6) · (1/6) = 1/36."

@@ -127,6 +127,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
   Service Worker aus, außer mit `?sw`).
 - `python tools/gen_content.py` (Teil 1) und `python tools/gen_math2.py` (Teil 2) erzeugen die Mathe-, Zahlenreihen- und Gedächtnis-Aufgaben (Lösungen werden gerechnet).
 - Eigener Stoff: `node tools/eigener-stoff.test.mjs` prüft Schreibweisen, Verbformen und „Alle durchgehen“, `node tools/ui-stoff.mjs` die Bedienung.
+- Getippte Antworten: `node tools/antworten.test.mjs` geht alle Aufgaben zum Tippen in vielen Schreibweisen durch, `node tools/ui-antworten.mjs` prüft die
+  Anzeige. Neues Thema zu Rechtschreibung oder Grammatik: in `GENAU` in `js/antwort.js` eintragen, dort zählt jeder Buchstabe.
 - Suche: `node tools/suche.test.mjs` prüft, ob 362 Begriffe am richtigen Thema landen, `node tools/ui-suche.mjs` die Bedienung und das Tempo. Jedes
   neue Thema braucht eine Zeile Stichwörter in `data/suche.json`.
 - Uhr in Prüfungen und Bildschirm: `node tools/uhr.test.mjs` verlässt die App und kommt zurück, mit Uhr, ohne Uhr und mit abgelaufener Zeit

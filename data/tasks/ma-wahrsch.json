@@ -79,7 +79,7 @@
    "q": "Ein Würfel wird zweimal geworfen. Wie wahrscheinlich sind zwei Sechsen?",
    "answer": 0.027777777777777776,
    "explain": "Pfadregel: 1/6 · 1/6 = 1/36.",
-   "hint": "Als Bruch (z. B. 1/6) oder Dezimalzahl.",
+   "hint": "Als Bruch (z. B. 1/6) oder auf drei Stellen nach dem Komma.",
    "tol": 0.001
   },
   {

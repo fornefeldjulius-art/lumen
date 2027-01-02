@@ -404,7 +404,7 @@ const HELP_ALL = [
   ['Pause', 'In der Tagesrunde steht oben links „Pause“. Mit „Los geht’s“ geht es genau dort weiter. Andere Übungen haben ein ×: Danach beginnen sie von vorn.', KIND],
   ['Selbstbewertung', 'Nach einer richtigen Antwort sagst du, wie gut du es wusstest: „Sofort gewusst“, „Mit Mühe“ oder „Nicht gewusst“. Danach plant Lumen, wann die Aufgabe wiederkommt.', GROSS],
   ['Tipp', 'Bei schweren Aufgaben gibt es zuerst einen Tipp. Mit Tipp gelöst zählt als „Mit Mühe“. Danach kannst du dir auch die Lösung zeigen lassen, das zählt als „Nicht gewusst“.', GROSS],
-  ['Ich habe mich vertippt', 'Nach einer falschen Antwort kannst du sagen, dass du es eigentlich wusstest. Die Aufgabe zählt dann als „Mit Mühe“.', GROSS],
+  ['Meine Antwort war auch richtig', 'Du hast dich vertippt oder ein Wort genommen, das dasselbe bedeutet? Tipp nach der Antwort auf diesen Knopf. Die Aufgabe zählt dann als „Mit Mühe“.', GROSS],
   ['Themen mischen', 'Jede Tagesrunde wechselt zwischen Themen ab. Das ist anstrengender als Blöcke, aber du merkst es dir viel besser.'],
   ['Fehlerheft', 'Unter Profil liegen alle Aufgaben, die du zuletzt falsch oder nicht gewusst hast. „Fehler wiederholen“ übt bis zu 15 davon. Richtig beantwortet verschwinden sie.'],
   ['Album', 'Jede Aufgabe steigt auf: Gelernt, Gefestigt (nach 30 Tagen noch gewusst), Sicher (90 Tage) und Eingebrannt (180 Tage und frei eingetippt).'],

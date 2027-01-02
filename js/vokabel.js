@@ -201,13 +201,13 @@ const GENUS = { der: 'm', die: 'f', das: 'n', ein: 'mn', eine: 'f', le: 'm', la:
 const unbestimmt = x => (x.art ? /^(?:an?|ein.*)$/.test(x.art) : null); // „a few“ true, „the few“ false, „few“ null
 const anderesGenus = (a, b) => !!GENUS[a] && !!GENUS[b] && ![...GENUS[a]].some(x => GENUS[b].includes(x));
 
-function zerlegen(s, spr) {
+export function zerlegen(s, spr) {
   const to = (spr === 'en' || spr === '') && /^to (?=\S)/.exec(s);
   if (to) return { vorn: 'to', art: '', rest: s.slice(3) };
   const m = artikelRe[spr].exec(s);
   return m ? { vorn: 'artikel', art: m[1].trim(), rest: s.slice(m[0].length) } : { vorn: '', art: '', rest: s };
 }
-function gleich(getippt, soll, { spr, art, praep }) {
+export function gleich(getippt, soll, { spr, art, praep }) {
   if (getippt === soll) return true;
   if (art === 'satz') return false; // im Satz gehört der Artikel dazu
   const a = zerlegen(getippt, spr), b = zerlegen(soll, spr);

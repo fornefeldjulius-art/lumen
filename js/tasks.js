@@ -1,9 +1,9 @@
 // Aufgabentypen. Jede Funktion baut die Aufgabe in `el` und ruft am Ende api.done(ok, info).
 // api.setCheck(fn|null) schaltet den Knopf "Prüfen" unten an oder aus.
 import { formOk, dreiTeile, formenText } from './vokabel.js';
+import { bewerte } from './antwort.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-const norm = (s, cs) => { let t = String(s).trim().replace(/\s+/g, ' ').replace(/[.!]$/, ''); t = t.replace(/[’‘`]/g, "'"); return cs ? t : t.toLowerCase(); };
 
 export function parseNumber(s) {
   let t = String(s).trim().replace(/\s/g, '').replace(/[^\d.,\/-]+$/, '').replace(/^\+/, '').replace(/^[−–]/, '-');
@@ -99,13 +99,12 @@ function gap(task, el, api) {
   } else if (task.formen) dreiFormen(task, el, api, fill);
   else {
     const inp = textInput(el, task.placeholder || 'Antwort');
-    const accept = task.accept.map(a => norm(a, task.cs));
     api.setCheck(() => {
       if (!inp.value.trim()) return;
-      const ok = task.pruef ? task.pruef(inp.value) : accept.includes(norm(inp.value, task.cs)); // pruef: eigene Karten (vokabel.js)
+      const { ok, fast, voll } = task.pruef ? { ok: task.pruef(inp.value) } : bewerte(task, inp.value); // pruef: eigene Karten (vokabel.js)
       inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
       fill(task.accept[0]);
-      api.done(ok, { solution: task.accept[0] });
+      api.done(ok, { solution: task.accept[0], fast, voll });
     }, inp);
   }
 }
