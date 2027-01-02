@@ -173,7 +173,8 @@ export function evalList(ids, log) {
     if (!l || !l.ok) {
       const sol = (l && l.solution) || solutionOf(t);
       if (sol) { txt.append(h('span', 'small sol', 'Lösung: ' + sol)); }
-      if (t.explain) txt.append(h('span', 'muted small', t.explain));
+      const explain = (l && l.explain) || t.explain;
+      if (explain) txt.append(h('span', 'muted small', explain));
     }
     row.append(txt); list.append(row);
   });
@@ -606,7 +607,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
         const fresh = refreshUnlocks();
         // Prüfungsmodus: keine Rückmeldung, keine Hilfen, gleich weiter; Auswertung am Ende
         if (exam) {
-          examLog.push({ id: task.id, ok, solution: info.solution || '' });
+          examLog.push({ id: task.id, ok, solution: info.solution || '', explain: info.explain || '' });
           keep();
           btn.style.visibility = 'hidden';
           setTimeout(() => { if (ov.open && !evaluated) next(); }, 220);
@@ -724,7 +725,7 @@ function feedback(area, task, ok, info, fresh, regel = null) {
       for (const s of steps) ol.append(h('li', null, s));
       fb.append(ol);
     }
-  } else if (task.explain) fb.append(h('p', null, task.explain));
+  } else if (info.explain || task.explain) fb.append(h('p', null, info.explain || task.explain)); // info.explain: gewürfelte Listen und Ketten
   if (regel) fb.append(regel);
   for (const id of fresh) {
     fb.append(h('p', 'new-topic', 'Neuer Punkt auf deiner Karte: ' + content.byTopic[id].name));

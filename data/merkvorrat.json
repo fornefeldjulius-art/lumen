@@ -1,0 +1,42 @@
+{
+ "woerter": [
+  "Ameise", "Badewanne", "Anker", "Apfel", "Bagger", "Ballon", "Baum", "Besen", "Bett", "Biene",
+  "Blitz", "Brief", "Brille", "Brücke", "Brunnen", "Delfin", "Drache", "Eimer", "Elefant", "Fahne",
+  "Fahrrad", "Feder", "Fenster", "Bleistift", "Flasche", "Frosch", "Gabel", "Geschenk", "Gitarre", "Känguru",
+  "Hammer", "Handschuh", "Hase", "Helm", "Postkarte", "Dinosaurier", "Kaktus", "Kamera", "Kerze", "Kissen",
+  "Knopf", "Koffer", "Kompass", "König", "Krone", "Kuchen", "Lampe", "Giraffe", "Lenkrad", "Löwe",
+  "Mantel", "Wasserhahn", "Mond", "Mühle", "Muschel", "Nashorn", "Hufeisen", "Ofen", "Palme", "Papagei",
+  "Pferd", "Pilz", "Pinguin", "Pinsel", "Pirat", "Pokal", "Radio", "Rakete", "Regenschirm", "Ritter",
+  "Roboter", "Rucksack", "Sandburg", "Schaukel", "Schere", "Schiff", "Schildkröte", "Schlange", "Schlüssel", "Schneemann",
+  "Schrank", "Seil", "Sessel", "Kirche", "Sonne", "Spiegel", "Schubkarre", "Stern", "Marienkäfer", "Strohhut",
+  "Mikrofon", "Telefon", "Teppich", "Rutsche", "Tisch", "Traktor", "Treppe", "Trommel", "Trompete", "Tulpe",
+  "Turm", "Vogel", "Vulkan", "Waage", "Wecker", "Wolke", "Würfel", "Zahnbürste", "Toaster", "Zebra",
+  "Staubsauger", "Zitrone", "Zwerg", "Krokodil", "Magnet", "Fernseher", "Gespenst", "Kleeblatt", "Hubschrauber", "Eichhörnchen"
+ ],
+ "lebensmittel": [
+  ["Ananas", "Ananas"], ["Apfel", "Äpfel"], ["Aprikose", "Aprikosen"], ["Aubergine", "Auberginen"], ["Avocado", "Avocados"],
+  ["Banane", "Bananen"], ["Birne", "Birnen"], ["Brezel", "Brezeln"], ["Brötchen", "Brötchen"], ["Croissant", "Croissants"],
+  ["Ei", "Eier"], ["Erdbeere", "Erdbeeren"], ["Feige", "Feigen"], ["Fischstäbchen", "Fischstäbchen"], ["Frikadelle", "Frikadellen"],
+  ["Gurke", "Gurken"], ["Joghurt", "Joghurts"], ["Kartoffel", "Kartoffeln"], ["Keks", "Kekse"], ["Kiwi", "Kiwis"],
+  ["Knödel", "Knödel"], ["Kokosnuss", "Kokosnüsse"], ["Kürbis", "Kürbisse"], ["Maiskolben", "Maiskolben"], ["Mango", "Mangos"],
+  ["Melone", "Melonen"], ["Möhre", "Möhren"], ["Muffin", "Muffins"], ["Orange", "Orangen"], ["Paprika", "Paprikas"],
+  ["Pfannkuchen", "Pfannkuchen"], ["Pfirsich", "Pfirsiche"], ["Pizza", "Pizzen"], ["Radieschen", "Radieschen"], ["Salat", "Salate"],
+  ["Tomate", "Tomaten"], ["Donut", "Donuts"], ["Würstchen", "Würstchen"], ["Zitrone", "Zitronen"], ["Zwiebel", "Zwiebeln"]
+ ],
+ "vornamen": [
+  "Aylin", "Ben", "Bogdan", "Carmen", "Charlotte", "Chloé", "Dimitri", "Eleni", "Elif", "Matteo",
+  "Fatima", "Finn", "Giulia", "Greta", "Hassan", "Ingrid", "Jack", "Jonas", "Kenji", "Kwame",
+  "Lars", "Luca", "Vincent", "Marek", "Mehmet", "Mia", "Nadia", "Noah", "Olga", "Oskar",
+  "Pablo", "Pierre", "Priya", "Ruby", "Sofia", "Tuan", "Yuki", "Yusuf", "Zeynep", "Zuzanna"
+ ],
+ "staedte": [
+  "Aachen", "Berlin", "Bielefeld", "Bochum", "Bonn", "Bremen", "Dortmund", "Dresden", "Duisburg", "Düsseldorf",
+  "Erfurt", "Essen", "Frankfurt", "Freiburg", "Hamburg", "Hannover", "Karlsruhe", "Kassel", "Kiel", "Köln",
+  "Leipzig", "Lübeck", "Mannheim", "München", "Nürnberg", "Potsdam", "Rostock", "Stuttgart", "Trier", "Wuppertal"
+ ],
+ "hobbys": [
+  "Angeln", "Ballett", "Basteln", "Bogenschießen", "Boxen", "Eislaufen", "Fotografieren", "Fußball", "Gärtnern", "Hockey",
+  "Joggen", "Judo", "Karaoke", "Klettern", "Kochen", "Lesen", "Malen", "Minigolf", "Programmieren", "Puzzeln",
+  "Radfahren", "Reiten", "Schach", "Schwimmen", "Skaten", "Stricken", "Tanzen", "Tennis", "Theater", "Zaubern"
+ ]
+}

@@ -2168,7 +2168,7 @@
      ],
      "code": "name = \"Ada\"\nalter = 36\nprint(f\"{name} ist {alter} Jahre alt.\")",
      "loesung": "Ada ist 36 Jahre alt.",
-     "erklaerung": "f-Strings setzen Werte in geschweiften Klammern ein: Ada ist 36 Jahre alt.."
+     "erklaerung": "f-Strings setzen Werte in geschweiften Klammern ein: Ada ist 36 Jahre alt."
     },
     {
      "id": "prst-013",

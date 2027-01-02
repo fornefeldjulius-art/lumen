@@ -6,22 +6,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Brücke, Kaktus, Spiegel, Insel, Fenster"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Kaktus",
-     "Laterne",
-     "Tulpe",
-     "Löwe"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Brücke, Kaktus, Spiegel, Insel, Fenster. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo01"
   },
   {
@@ -29,22 +16,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Tulpe, Insel, Leiter, Anker, Pinsel"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Kaktus",
-     "Pinsel",
-     "Leiter",
-     "Insel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Tulpe, Insel, Leiter, Anker, Pinsel. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo02"
   },
   {
@@ -52,22 +26,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Zebra, Pinsel, Schlüssel, Brille, Gitarre"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Gitarre",
-     "Apfel",
-     "Mantel",
-     "Anker"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Zebra, Pinsel, Schlüssel, Brille, Gitarre. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo03"
   },
   {
@@ -75,22 +36,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Kompass, Muschel, Anker, Brille, Hammer"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Schlüssel",
-     "Muschel",
-     "Kompass",
-     "Anker"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Kompass, Muschel, Anker, Brille, Hammer. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo04"
   },
   {
@@ -98,22 +46,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Krone, Fenster, Muschel, Anker, Nebel"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Anker",
-     "Koffer",
-     "Apfel",
-     "Spiegel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Krone, Fenster, Muschel, Anker, Nebel. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo05"
   },
   {
@@ -121,22 +56,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Hammer, Wolke, Sessel, Insel, Löwe"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Rakete",
-     "Wolke",
-     "Sessel",
-     "Hammer"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Hammer, Wolke, Sessel, Insel, Löwe. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo06"
   },
   {
@@ -144,22 +66,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 5 Wörter.",
-   "memo": [
-    "Nebel, Teppich, Kompass, Schlüssel, Trommel"
-   ],
+   "liste": "woerter",
+   "n": 5,
    "secs": 14,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Teppich",
-     "Fahne",
-     "Tulpe",
-     "Zebra"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Nebel, Teppich, Kompass, Schlüssel, Trommel. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo07"
   },
   {
@@ -167,22 +76,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Fenster, Anker, Zebra, Koffer, Mantel, Tulpe, Fahne"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Pinsel",
-     "Mantel",
-     "Zebra",
-     "Fahne"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Fenster, Anker, Zebra, Koffer, Mantel, Tulpe, Fahne. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo08"
   },
   {
@@ -190,22 +86,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Zebra, Laterne, Fahne, Wolke, Kerze, Tulpe, Fenster"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Zebra",
-     "Nebel",
-     "Teppich",
-     "Sessel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Zebra, Laterne, Fahne, Wolke, Kerze, Tulpe, Fenster. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo09"
   },
   {
@@ -213,22 +96,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Apfel, Laterne, Pinsel, Trommel, Spiegel, Zebra, Wolke"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Muschel",
-     "Wolke",
-     "Apfel",
-     "Zebra"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Apfel, Laterne, Pinsel, Trommel, Spiegel, Zebra, Wolke. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo10"
   },
   {
@@ -236,22 +106,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Koffer, Kaktus, Hammer, Leiter, Nebel, Sessel, Laterne"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Koffer",
-     "Löwe",
-     "Tulpe",
-     "Insel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Koffer, Kaktus, Hammer, Leiter, Nebel, Sessel, Laterne. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo11"
   },
   {
@@ -259,22 +116,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Sessel, Muschel, Anker, Schlüssel, Kompass, Krone, Teppich"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Zebra",
-     "Sessel",
-     "Krone",
-     "Teppich"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Sessel, Muschel, Anker, Schlüssel, Kompass, Krone, Teppich. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo12"
   },
   {
@@ -282,22 +126,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Kompass, Nebel, Anker, Kaktus, Löwe, Krone, Sessel"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Nebel",
-     "Fenster",
-     "Brücke",
-     "Laterne"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Kompass, Nebel, Anker, Kaktus, Löwe, Krone, Sessel. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo13"
   },
   {
@@ -305,22 +136,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 7 Wörter.",
-   "memo": [
-    "Fenster, Mantel, Muschel, Kerze, Löwe, Gitarre, Zebra"
-   ],
+   "liste": "woerter",
+   "n": 7,
    "secs": 18,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Krone",
-     "Muschel",
-     "Löwe",
-     "Zebra"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Fenster, Mantel, Muschel, Kerze, Löwe, Gitarre, Zebra. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo14"
   },
   {
@@ -328,22 +146,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 9 Wörter.",
-   "memo": [
-    "Brücke, Rakete, Pinsel, Fahne, Sessel, Gitarre, Nebel, Mantel, Muschel"
-   ],
+   "liste": "woerter",
+   "n": 9,
    "secs": 22,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Fahne",
-     "Kerze",
-     "Wolke",
-     "Trommel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Brücke, Rakete, Pinsel, Fahne, Sessel, Gitarre, Nebel, Mantel, Muschel. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo15"
   },
   {
@@ -351,22 +156,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 9 Wörter.",
-   "memo": [
-    "Apfel, Rakete, Kerze, Mantel, Hammer, Koffer, Gitarre, Kaktus, Löwe"
-   ],
+   "liste": "woerter",
+   "n": 9,
    "secs": 22,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Sessel",
-     "Apfel",
-     "Mantel",
-     "Hammer"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Apfel, Rakete, Kerze, Mantel, Hammer, Koffer, Gitarre, Kaktus, Löwe. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo16"
   },
   {
@@ -374,22 +166,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 9 Wörter.",
-   "memo": [
-    "Spiegel, Nebel, Trommel, Hammer, Mantel, Anker, Rakete, Kompass, Kerze"
-   ],
+   "liste": "woerter",
+   "n": 9,
    "secs": 22,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Kompass",
-     "Zebra",
-     "Sessel",
-     "Muschel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Spiegel, Nebel, Trommel, Hammer, Mantel, Anker, Rakete, Kompass, Kerze. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo17"
   },
   {
@@ -397,22 +176,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 9 Wörter.",
-   "memo": [
-    "Koffer, Löwe, Pinsel, Kerze, Kompass, Leiter, Rakete, Brücke, Insel"
-   ],
+   "liste": "woerter",
+   "n": 9,
    "secs": 22,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Tulpe",
-     "Leiter",
-     "Rakete",
-     "Pinsel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Koffer, Löwe, Pinsel, Kerze, Kompass, Leiter, Rakete, Brücke, Insel. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo18"
   },
   {
@@ -420,22 +186,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 9 Wörter.",
-   "memo": [
-    "Leiter, Muschel, Anker, Fahne, Rakete, Brille, Fenster, Nebel, Laterne"
-   ],
+   "liste": "woerter",
+   "n": 9,
    "secs": 22,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand auf der Liste?",
-    "options": [
-     "Anker",
-     "Schlüssel",
-     "Kompass",
-     "Mantel"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Leiter, Muschel, Anker, Fahne, Rakete, Brille, Fenster, Nebel, Laterne. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo19"
   },
   {
@@ -443,22 +196,9 @@
    "type": "memo",
    "modus": "kopf",
    "q": "Merk dir diese 9 Wörter.",
-   "memo": [
-    "Apfel, Anker, Spiegel, Kompass, Gitarre, Zebra, Leiter, Insel, Teppich"
-   ],
+   "liste": "woerter",
+   "n": 9,
    "secs": 22,
-   "ask": {
-    "type": "mc",
-    "q": "Welches Wort stand NICHT auf der Liste?",
-    "options": [
-     "Sessel",
-     "Insel",
-     "Spiegel",
-     "Kompass"
-    ],
-    "answer": 0
-   },
-   "explain": "Die Liste war: Apfel, Anker, Spiegel, Kompass, Gitarre, Zebra, Leiter, Insel, Teppich. Tipp: Verbinde die Wörter zu einer kleinen Geschichte.",
    "id": "gwo20"
   }
  ]

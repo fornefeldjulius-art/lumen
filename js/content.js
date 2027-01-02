@@ -13,6 +13,7 @@ export const content = {
   taskList: {},  // topicId -> [Task]
   alias: {},     // Thema, das in einem anderen aufgeht -> dieses Thema (Feld „auch“ in data/topics.json), z. B. md-komma -> de-komma
   gleich: {},    // Aufgabe, die es im anderen Thema wortgleich gibt -> diese Aufgabe (Feld „gleich“). Sie steht nicht noch einmal in der Liste.
+  vorrat: null,  // Wörter, Lebensmittel, Namen, Städte und Hobbys fürs Gedächtnis-Training (data/merkvorrat.json), siehe merkstoff.js
   klasse: () => 10, // Klasse, für die die Aufgabenlisten gelten (setzt learn.js)
   texts: {},     // Lesetexte: id -> { title, kind, lines }
   aufnahmen: {}, // Aufnahmen der Hörtexte (content/hoertexte/index.json): id -> { datei, v, sek }, siehe hoeren.js
@@ -36,6 +37,7 @@ export async function loadContent() {
     content.byTopic[t.id] = t; content.taskList[t.id] = [];
     if (t.auch) { content.alias[t.auch] = t.id; Object.assign(content.gleich, t.gleich); }
   }
+  content.vorrat = await getJSON('data/merkvorrat.json').catch(() => null);
   const files = await Promise.all(meta.topics.map(t =>
     getJSON('data/tasks/' + t.file).catch(err => { console.warn('Lumen: fehlt', t.file, err); return { tasks: [] }; })
   ));
@@ -43,7 +45,7 @@ export async function loadContent() {
     Object.assign(content.texts, files[k].texts || {});
     Object.assign(content.audios, files[k].audios || {});
     for (const task of files[k].tasks || []) {
-      if (!task.id) continue;
+      if (!task.id || (task.liste && !content.vorrat)) continue; // ohne Vorrat gibt es keine Merklisten
       task.topic = t.id;
       task.lv = task.lv || 1;
       content.tasks[task.id] = task;

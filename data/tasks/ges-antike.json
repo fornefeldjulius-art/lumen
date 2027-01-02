@@ -186,7 +186,7 @@
    "lv": 3,
    "type": "mc",
    "modus": "kopf",
-   "q": "Welche Stadt war Rom ein großer Rivale um die Vorherrschaft im Mittelmeer?",
+   "q": "Welche Stadt war Roms größter Rivale im Mittelmeer?",
    "options": [
     "Karthago",
     "Athen",
@@ -216,9 +216,9 @@
    "lv": 2,
    "type": "number",
    "modus": "kopf",
-   "q": "In welchem Jahr: erste überlieferte Olympische Spiele?",
+   "q": "In welchem Jahr fanden die ersten überlieferten Olympischen Spiele statt?",
    "answer": -776,
-   "explain": "erste überlieferte Olympische Spiele: 776 v. Chr..",
+   "explain": "erste überlieferte Olympische Spiele: 776 v. Chr.",
    "hint": "Jahreszahl eingeben (vor Christus als negative Zahl)"
   },
   {
@@ -226,9 +226,9 @@
    "lv": 2,
    "type": "number",
    "modus": "kopf",
-   "q": "In welchem Jahr: Ermordung Caesars?",
+   "q": "In welchem Jahr wurde Caesar ermordet?",
    "answer": -44,
-   "explain": "Ermordung Caesars: 44 v. Chr..",
+   "explain": "Ermordung Caesars: 44 v. Chr.",
    "hint": "Jahreszahl eingeben (vor Christus als negative Zahl)"
   },
   {
@@ -236,7 +236,7 @@
    "lv": 2,
    "type": "number",
    "modus": "kopf",
-   "q": "In welchem Jahr: Varusschlacht?",
+   "q": "In welchem Jahr war die Varusschlacht?",
    "answer": 9,
    "explain": "Varusschlacht: 9.",
    "hint": "Jahreszahl eingeben"
@@ -246,7 +246,7 @@
    "lv": 2,
    "type": "number",
    "modus": "kopf",
-   "q": "In welchem Jahr: Ende des Weströmischen Reiches?",
+   "q": "In welchem Jahr endete das Weströmische Reich?",
    "answer": 476,
    "explain": "Ende des Weströmischen Reiches: 476.",
    "hint": "Jahreszahl eingeben"

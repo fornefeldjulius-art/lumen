@@ -1,6 +1,7 @@
 // Aufgabentypen. Jede Funktion baut die Aufgabe in `el` und ruft am Ende api.done(ok, info).
 // api.setCheck(fn|null) schaltet den Knopf "Prüfen" unten an oder aus.
 import { formOk, dreiTeile, formenText } from './vokabel.js';
+import { wuerfle } from './merkstoff.js';
 import { bewerte } from './antwort.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 export const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -426,6 +427,7 @@ function pairs(task, el, api) {
 
 // ---------- Gedächtnis: Rechenkette im Kopf ----------
 function chain(task, el, api) {
+  if (!task.ops) task = wuerfle(task);
   el.append(h('div', 'q', `Rechne im Kopf mit. Start: ${task.start}`));
   const hint = h('p', 'hint', 'Die Rechenschritte erscheinen nacheinander. Merke dir nur das Zwischenergebnis.');
   el.append(hint);
@@ -452,13 +454,14 @@ function chain(task, el, api) {
       if (Number.isNaN(v)) return;
       const ok = v === task.answer;
       inp.classList.add(ok ? 'right' : 'wrong'); inp.disabled = true;
-      api.done(ok, { solution: `${task.start} ${task.ops.join(' ')} = ${task.answer}`, memory: true });
+      api.done(ok, { solution: `Ergebnis: ${task.answer}`, explain: task.explain, memory: true });
     }, inp, hasDigit(inp));
   }
 }
 
 // ---------- Gedächtnis: Merkliste, danach eine Frage ----------
 function memo(task, el, api) {
+  if (!task.memo) task = wuerfle(task);
   el.append(h('div', 'q', task.q || 'Präg dir das gut ein.'));
   const card = h('div', 'memo-card');
   for (const line of task.memo) card.append(h('p', null, line));
@@ -477,7 +480,7 @@ function memo(task, el, api) {
     const sub = { ...task.ask, id: task.id, explain: task.explain, topic: task.topic, lv: task.lv };
     const area = h('div');
     el.append(area);
-    renderers[sub.type](sub, area, { ...api, done: (ok, info = {}) => api.done(ok, { ...info, memory: true }) });
+    renderers[sub.type](sub, area, { ...api, done: (ok, info = {}) => api.done(ok, { ...info, explain: task.explain, memory: true }) });
   }
 }
 

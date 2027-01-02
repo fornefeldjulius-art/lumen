@@ -15,6 +15,9 @@ die Sätze eines anderen.
 Nach jeder Änderung: `node scripts/check-content.js` (0 Fehler nötig). Ein einzelnes Paket vorab prüfen:
 `node scripts/check-content.js pfad/zum/paket.json`. Neue Pakete in `content/packs/index.json` eintragen.
 
+Das Skript meldet auch schiefe Texte: „Jahr(en)“ oder „Tag(e)“, zwei Punkte hintereinander, „In welchem Jahr:“ und „steigt von 20 auf 18“.
+Erlaubt sind „Schulleiter(in)“ und „Freiwillige(r)“. Jede Frage ist ein ganzer Satz und allein verständlich, denn Aufgaben kommen gemischt.
+
 ## Paket
 
 ```json

@@ -26,6 +26,7 @@ export function fresh() {
     own: { subjects: [], topics: [] }, // Eigener Stoff
     gang: {},      // „Alle durchgehen“ je eigenem Thema: id -> { ri, ok, offen, rest, teil, zeit, fertig } (durchgang.js)
     bonus: null,   // freiwillige Bonusrunde von heute, aufgebaut wie round
+    merk: {},      // die letzten Listen und Rechenketten im Gedächtnis-Training, damit sie nicht gleich wiederkommen (merkstoff.js)
     paused: [],    // pausierte Übungen, neueste zuerst: { id, label, items, idx, day }
     reports: [],   // gemeldete Fehler in Aufgaben
     review: [],    // Themen aus früheren Klassen, die ich zum Wiederholen auf die Karte geholt habe
@@ -438,6 +439,8 @@ export function sanitizeState(st, strict = false) {
   if (num(st.hoerNein) > 0) out.hoerNein = num(st.hoerNein);
   out.bonus = runde(st.bonus);
   const s = isObj(st.settings) ? st.settings : {};
+  const merk = isObj(st.merk) ? st.merk : {};
+  for (const a of ['woerter', 'einkauf', 'namen', 'kette']) if (Array.isArray(merk[a])) out.merk[a] = merk[a].filter(Array.isArray).slice(-60).map(l => l.filter(x => typeof x === 'string').slice(0, 20).map(x => str(x, 80)));
   out.desk = Array.isArray(st.desk) ? [...new Set(st.desk.filter(idOk))].slice(0, 300) : [];
   out.settings = { examDate: dateOk(s.examDate) ? s.examDate : '', name: str(s.name, 20), place: s.place === 'unterwegs' ? 'unterwegs' : 'schreibtisch' };
   // Lesbarkeit, Hilfe-Hinweise, Backup, Kalender

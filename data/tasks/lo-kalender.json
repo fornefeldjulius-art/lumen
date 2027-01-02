@@ -14,7 +14,7 @@
     "Montag"
    ],
    "answer": 0,
-   "explain": "15 Tage = 2 Woche(n) und 1 Tag(e). Dienstag + 1 → Mittwoch."
+   "explain": "15 Tage = 2 Wochen und 1 Tag. Dienstag + 1 → Mittwoch."
   },
   {
    "id": "lka02",
@@ -29,7 +29,7 @@
     "Sonntag"
    ],
    "answer": 0,
-   "explain": "5 Tage = 0 Woche(n) und 5 Tag(e). Mittwoch + 5 → Montag."
+   "explain": "Zähl 5 Tage weiter: Donnerstag, Freitag, Samstag, Sonntag, Montag."
   },
   {
    "id": "lka03",
@@ -44,7 +44,7 @@
     "Samstag"
    ],
    "answer": 0,
-   "explain": "8 Tage = 1 Woche(n) und 1 Tag(e). Dienstag + 1 → Mittwoch."
+   "explain": "8 Tage = 1 Woche und 1 Tag. Dienstag + 1 → Mittwoch."
   },
   {
    "id": "lka04",
@@ -59,7 +59,7 @@
     "Donnerstag"
    ],
    "answer": 0,
-   "explain": "15 Tage = 2 Woche(n) und 1 Tag(e). Sonntag + 1 → Montag."
+   "explain": "15 Tage = 2 Wochen und 1 Tag. Sonntag + 1 → Montag."
   },
   {
    "id": "lka05",
@@ -74,7 +74,7 @@
     "Donnerstag"
    ],
    "answer": 0,
-   "explain": "9 Tage = 1 Woche(n) und 2 Tag(e). Sonntag + 2 → Dienstag."
+   "explain": "9 Tage = 1 Woche und 2 Tage. Sonntag + 2 → Dienstag."
   },
   {
    "id": "lka06",
@@ -89,7 +89,7 @@
     "Dienstag"
    ],
    "answer": 0,
-   "explain": "3 Tage = 0 Woche(n) und 3 Tag(e). Donnerstag + 3 → Sonntag."
+   "explain": "Zähl 3 Tage weiter: Freitag, Samstag, Sonntag."
   },
   {
    "id": "lka07",
@@ -104,7 +104,7 @@
     "Dienstag"
    ],
    "answer": 0,
-   "explain": "5 Tage = 0 Woche(n) und 5 Tag(e). Montag + 5 → Samstag."
+   "explain": "Zähl 5 Tage weiter: Dienstag, Mittwoch, Donnerstag, Freitag, Samstag."
   },
   {
    "id": "lka08",
@@ -119,7 +119,7 @@
     "Dienstag"
    ],
    "answer": 0,
-   "explain": "12 Tage = 1 Woche(n) und 5 Tag(e). Sonntag + 5 → Freitag."
+   "explain": "12 Tage = 1 Woche und 5 Tage. Sonntag + 5 → Freitag."
   },
   {
    "id": "lka09",
@@ -134,7 +134,7 @@
     "Dienstag"
    ],
    "answer": 0,
-   "explain": "10 Tage zurück = 3 Tag(e) zurück (volle Wochen fallen weg) → Mittwoch."
+   "explain": "10 Tage zurück = 3 Tage zurück (volle Wochen fallen weg) → Mittwoch."
   },
   {
    "id": "lka10",
@@ -149,7 +149,7 @@
     "Dienstag"
    ],
    "answer": 0,
-   "explain": "4 Tage zurück = 4 Tag(e) zurück (volle Wochen fallen weg) → Montag."
+   "explain": "Zähl 4 Tage zurück: Donnerstag, Mittwoch, Dienstag, Montag."
   },
   {
    "id": "lka11",
@@ -164,7 +164,7 @@
     "Freitag"
    ],
    "answer": 0,
-   "explain": "11 Tage zurück = 4 Tag(e) zurück (volle Wochen fallen weg) → Mittwoch."
+   "explain": "11 Tage zurück = 4 Tage zurück (volle Wochen fallen weg) → Mittwoch."
   },
   {
    "id": "lka12",
@@ -179,7 +179,7 @@
     "Mittwoch"
    ],
    "answer": 0,
-   "explain": "20 Tage zurück = 6 Tag(e) zurück (volle Wochen fallen weg) → Dienstag."
+   "explain": "20 Tage zurück = 6 Tage zurück (volle Wochen fallen weg) → Dienstag."
   },
   {
    "id": "lka13",
@@ -194,7 +194,7 @@
     "Montag"
    ],
    "answer": 0,
-   "explain": "17 Tage zurück = 3 Tag(e) zurück (volle Wochen fallen weg) → Donnerstag."
+   "explain": "17 Tage zurück = 3 Tage zurück (volle Wochen fallen weg) → Donnerstag."
   },
   {
    "id": "lka14",
@@ -209,7 +209,7 @@
     "Dienstag"
    ],
    "answer": 0,
-   "explain": "6 Tage zurück = 6 Tag(e) zurück (volle Wochen fallen weg) → Sonntag."
+   "explain": "Zähl 6 Tage zurück: Freitag, Donnerstag, Mittwoch, Dienstag, Montag, Sonntag."
   },
   {
    "id": "lka15",
