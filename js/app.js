@@ -158,7 +158,7 @@ const PAGES = {
   karte: () => renderMap(view), wiederholen: a => renderRepeat(view, a),
   pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: (a, sub) => renderModule(view, a, sub), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => (FAECHER.some(f => f[0] === a) ? renderProbe(view, a, sub) : renderGeneralprobe(view, a, sub)), spickzettel: a => renderSpick(view, a),
   album: () => { renderAlbum(view, { openSheet }); addHelp('album', 1); },
-  profil: () => renderHub(view, ui), angaben: () => renderProfile(view), einstellungen: () => renderSettings(view), erweitert: () => renderAdvanced(view),
+  profil: () => renderHub(view, ui), angaben: () => renderProfile(view), einstellungen: a => renderSettings(view, a), erweitert: a => renderAdvanced(view, a),
   rueckblick: () => renderWeek(view), stoff: (a, sub) => (a ? renderOwnTopic(view, a, sub) : renderOwn(view)), fehler: () => renderMistakes(view), suche: a => renderSearch(view, a || ''),
   hilfe: () => renderHelp(view), duell: a => renderDuel(view, a, ui), einrichtung: a => (needsSetup() && vorDerErstenFrage() ? renderHinweis(view, () => render(currentPath())) : renderSetup(view, a)), eltern: () => renderParents(view),
 };

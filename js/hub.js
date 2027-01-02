@@ -322,12 +322,16 @@ function pausedRow(pz, again) {
 }
 
 // ---------- Einstellungen (#/einstellungen) ----------
-export function renderSettings(view) {
+// stelle: Aus der Suche springt die Seite gleich zu „schrift“ oder „sicherung“, auf „Erweitert“ zum aufgeklappten „kalender“
+const zeige = el => { if (!el) return; el.style.scrollMarginTop = 'calc(env(safe-area-inset-top, 0px) + 12px)'; requestAnimationFrame(() => el.scrollIntoView({ block: 'start' })); }; // nicht unter die Uhrzeit des iPhones
+export function renderSettings(view, stelle = '') {
   openFolds.clear();
+  const schrift = lookCard(), sicherung = backupCard();
   const box = h('div', 'stack fade-in');
-  box.append(pageHead('Einstellungen', { back: ['/profil', 'Profil'] }), designCard(), lookCard(), backupCard(),
+  box.append(pageHead('Einstellungen', { back: ['/profil', 'Profil'] }), designCard(), schrift, sicherung,
     group('', [row({ title: 'Erweitert', sub: 'Profile, Kalender, gemeldete Fehler', onClick: () => navigate('/erweitert') })]));
   view.append(box);
+  zeige({ schrift, sicherung }[stelle]);
 }
 
 // ---------- Erweitert (#/erweitert) ----------
@@ -339,7 +343,9 @@ function keepFold(title, body, sub) {
   f.addEventListener('toggle', () => { if (f.isConnected) openFolds[f.open ? 'add' : 'delete'](title); });
   return f;
 }
-export function renderAdvanced(view) {
+export function renderAdvanced(view, stelle = '') {
+  if (stelle === 'kalender') openFolds.add('Kalender-Erinnerung');
+  const kalender = calendarFold();
   const box = h('div', 'stack fade-in');
   const text = t => h('p', 'muted small', t);
   const button = (label, onClick) => { const b = h('button', 'btn wide', label); b.onclick = onClick; return b; };
@@ -352,13 +358,14 @@ export function renderAdvanced(view) {
   const list = h('div', 'list');
   for (const [l, v] of [['Tagesrunden', daysDone], ['Antworten', answers], ['Aufgaben gesehen', `${seen} von ${alle.length}`]]) { const it = h('div', 'list-item'); it.append(h('span', null, l), h('span', 'pct', String(v))); list.append(it); }
   box.append(pageHead('Erweitert', { back: ['/einstellungen', 'Einstellungen'] }),
-    profilesFold(), calendarFold(), reportsFold(),
+    profilesFold(), kalender, reportsFold(),
     keepFold('Einstufungstest wiederholen', [text('10 Aufgaben aus deinen Fächern. Danach startet Lumen wieder auf deinem Niveau. Dein Fortschritt bleibt erhalten.'),
       button('Test starten', () => placementTest(ok => { if (ok) toast('Startniveau aktualisiert.'); navigate('/erweitert', { replace: true }); }))], 'Startniveau neu bestimmen'),
     keepFold('Erste-Schritte-Hinweise', [text('Die kurzen Erklärungen beim ersten Öffnen einer Seite.'),
       button('Hinweise wieder zeigen', () => { s.settings.help = []; store.save(); toast('Die Hinweise erscheinen beim nächsten Öffnen wieder.'); })], 'Kurze Erklärungen wieder zeigen'),
     keepFold('Bisher', list, 'Deine Zahlen seit dem Start'));
   view.append(box);
+  if (stelle === 'kalender') zeige(kalender);
 }
 
 // Kurzer Überblick über alle Tests, je Zeile: Name, wozu, für wen

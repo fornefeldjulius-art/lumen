@@ -3,11 +3,12 @@ import { store, dayNum, keyToNum, weekday, dayMinutes, extraMinutes } from './st
 import { content } from './content.js';
 import { h, pageHead, row, group, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { whyStats, whyOf, WHY, mistakes, mixTopics, topicStats, refreshSet, onMap, topicChosen, isUnlocked, buildCheck, topicRelevant, wartende } from './learn.js';
+import { whyStats, whyOf, WHY, mistakes, mixTopics, topicStats, refreshSet, isUnlocked, buildCheck, topicRelevant, wartende, topicFach } from './learn.js';
 import { runSession, examSecs } from './session.js';
-import { albumCounts, questionText, emptyRound } from './album.js';
+import { albumCounts, emptyRound } from './album.js';
+import { fachName } from './profile.js';
+import { neuerIndex, finde, baueWeiter, fragetext as qText } from './suche.js';
 
-const qText = t => questionText(t).replace(/\s+/g, ' ').trim();
 
 // ---------- Fehlerheft ----------
 export function practiseMistakes(back = '/fehler') {
@@ -59,18 +60,9 @@ export function whyCard(days) {
 }
 
 // ---------- Suche ----------
-const plain = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
-let index = null;
-function buildIndex() {
-  const topics = content.topics.filter(t => !t.special && onMap(t) && (content.taskList[t.id] || []).length);
-  index = {
-    topics: topics.map(t => ({ t, key: plain(t.name + ' ' + (content.bySubject[t.subject] || {}).name) })),
-    tasks: topics.flatMap(t => content.taskList[t.id]).filter(t => !t.text && !t.listen && t.type !== 'write').map(t => ({ t, key: plain(qText(t) + ' ' + (t.options ? t.options.join(' ') : '')) })),
-  };
-}
-
+// Was gefunden wird und in welcher Reihenfolge, steht in suche.js, die Stichwörter in data/suche.json.
 export function renderSearch(view, q0 = '') {
-  buildIndex(); // jedes Mal neu: Stoff, Fächer und eigene Karten können sich geändert haben
+  const ix = neuerIndex();
   const box = h('div', 'stack fade-in');
   box.append(pageHead('Suche', { back: ['/profil', 'Profil'] }));
   const inp = h('input', 'answer-input');
@@ -80,40 +72,41 @@ export function renderSearch(view, q0 = '') {
   box.append(inp, res);
   view.append(box);
   const back = () => '/suche/' + encodeURIComponent(inp.value.trim());
+  const liste = (titel, themen, zeile) => {
+    const g = h('section', 'group'), c = h('div', 'card list');
+    if (titel) g.append(h('h2', 'group-title', titel));
+    c.append(...themen.map(zeile)); g.append(c);
+    return g;
+  };
+  const ueben = (t, label) => {
+    const b = h('button', 'btn small-btn', label);
+    b.onclick = () => { const items = refreshSet(t.id, 5); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate(back()) }); };
+    return b;
+  };
+  const zeile = (t, sub, ...knoepfe) => {
+    const line = h('div', 'list-item'), left = h('div', 'row-text'), acts = h('div', 'row tight');
+    left.append(h('span', null, t.name), h('span', 'muted small', sub));
+    acts.append(...knoepfe); line.append(left, acts);
+    return line;
+  };
+  const meins = t => {
+    const ex = h('button', 'btn small-btn', 'Prüfung');
+    ex.setAttribute('aria-label', 'Prüfungsmodus: ' + t.name);
+    ex.onclick = () => startExam([t], t.name, back());
+    return zeile(t, `${content.bySubject[t.subject].name} · ${Math.round(topicStats(t.id).brightness * 100)} %`, ueben(t, 'Üben'), ex);
+  };
+  const fremd = t => { const b = ueben(t, 'Einmal üben'); b.setAttribute('aria-label', 'Einmal üben: ' + t.name); return zeile(t, fachName(topicFach(t) || t.subject), b); };
   const draw = () => {
     res.replaceChildren();
-    const words = plain(inp.value).split(/\s+/).filter(w => w.length >= 2);
-    history.replaceState(null, '', '#' + back());
-    if (!words.length) { res.append(h('p', 'muted small', 'Gesucht wird in allen Themen und Aufgaben aus deinem Stoff.')); return; }
-    const hit = k => words.every(w => k.includes(w));
-    const ts = index.topics.filter(x => hit(x.key)).map(x => x.t)
-      .sort((a, b) => (topicChosen(b) - topicChosen(a)) || a.name.localeCompare(b.name)).slice(0, 12);
-    // zuerst Aufgaben aus passenden Themen, dann ganze Wörter, dann Wortteile
-    const inTopic = new Set(ts.map(t => t.id));
-    const rank = x => (inTopic.has(x.t.topic) ? 0 : words.every(w => (' ' + x.key.replace(/[^a-z0-9]+/g, ' ')).includes(' ' + w)) ? 1 : 2);
-    const ks = index.tasks.filter(x => hit(x.key)).map(x => [rank(x), x.t]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-    if (!ts.length && !ks.length) { res.append(h('p', 'muted', 'Nichts gefunden. Versuch ein anderes Wort.')); return; }
-    if (ts.length) {
-      const g = h('section', 'group');
-      const c = h('div', 'card list');
-      g.append(h('h2', 'group-title', `Themen · ${ts.length}`), c);
-      for (const t of ts) {
-        const line = h('div', 'list-item');
-        const left = h('div', 'row-text');
-        const st = topicStats(t.id);
-        left.append(h('span', null, t.name), h('span', 'muted small', `${content.bySubject[t.subject].name} · ${Math.round(st.brightness * 100)} %`));
-        const acts = h('div', 'row tight');
-        const learn = h('button', 'btn small-btn', 'Üben');
-        learn.onclick = () => { const items = refreshSet(t.id, 5); if (items.length) runSession({ items, pause: { label: t.name }, onEnd: () => navigate(back()) }); };
-        const ex = h('button', 'btn small-btn', 'Prüfung');
-        ex.setAttribute('aria-label', 'Prüfungsmodus: ' + t.name);
-        ex.onclick = () => startExam([t], t.name, back());
-        acts.append(learn, ex);
-        line.append(left, acts);
-        c.append(line);
-      }
-      res.append(g);
-    }
+    const r = finde(ix, inp.value);
+    if (!r) { res.append(h('p', 'muted small', 'Gesucht wird in allen Themen und Aufgaben aus deinem Stoff.')); return; }
+    const ks = r.aufgaben;
+    if (r.aehnlich.length) { res.append(h('p', 'muted', 'Dazu gibt es in deinem Stoff nichts. Vielleicht hilft dir eins davon:'), liste('Ähnliche Themen', r.aehnlich, meins)); return; }
+    const seiten = r.seiten.length ? group('Seiten in Lumen', r.seiten.map(s => row({ title: s.titel, sub: s.sub, onClick: () => navigate(s.pfad) }))) : null;
+    if (seiten && r.seitenZuerst) res.append(seiten);
+    if (r.themen.length) res.append(liste(`Themen · ${r.themen.length}`, r.themen, meins));
+    if (r.andere.length) { const g = liste(`In anderen Fächern · ${r.andere.length}`, r.andere, fremd); g.append(h('p', 'muted small', 'Diese Fächer hast du nicht gewählt. Üben geht trotzdem, deine Fächer bleiben gleich.')); res.append(g); }
+    if (seiten && !r.seitenZuerst) res.append(seiten);
     if (ks.length) {
       const g = group(`Aufgaben · ${ks.length > 300 ? 'über 300' : ks.length}`, ks.slice(0, PAGE).map(t => {
         // direkt üben: die gefundene Aufgabe und vier passende aus demselben Thema
@@ -130,9 +123,14 @@ export function renderSearch(view, q0 = '') {
       if (ks.length > PAGE) res.append(h('p', 'muted small center', `Die ersten ${PAGE} Treffer. Mit mehr Wörtern wird die Suche genauer.`));
     }
   };
+  // Gezeichnet wird bei jedem Buchstaben. Die Adresse folgt erst nach einer kurzen Pause, denn Safari erlaubt nur 100 Änderungen in 30 Sekunden.
   let tm = null;
-  inp.oninput = () => { clearTimeout(tm); tm = setTimeout(() => { if (inp.isConnected) draw(); }, 160); }; // Seite schon verlassen: Adresse nicht mehr ändern
-  draw();
+  const merke = () => { if (inp.isConnected) history.replaceState(null, '', '#' + back()); }; // Seite schon verlassen: Adresse nicht mehr ändern
+  inp.oninput = () => { draw(); clearTimeout(tm); tm = setTimeout(merke, 250); };
+  draw(); merke();
+  // Das Wörterbuch der Aufgaben entsteht nebenbei in kleinen Stücken, damit schon der erste Buchstabe schnell ist
+  const weiter = () => { if (inp.isConnected && !baueWeiter(ix, 8)) setTimeout(weiter, 0); };
+  setTimeout(weiter, 30);
   setTimeout(() => inp.focus({ preventScroll: true }), 60);
 }
 

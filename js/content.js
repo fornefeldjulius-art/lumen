@@ -22,6 +22,7 @@ export const content = {
   packs: [],     // geladene Lernpakete: { id, titel, stufe, fach, grundlage }
   laenderHinweis: '',
   stoff: {},     // was in welchem Abschluss nicht drankommt (data/stoff.json)
+  suche: {},     // Stichwörter und Seiten für die Suche (data/suche.json)
   regeln: { regeln: {}, wie: {} }, // Merksätze je Thema (data/regeln.json), siehe regelFuer
 };
 
@@ -63,7 +64,7 @@ export async function loadContent() {
     laender = (await Promise.all(Object.keys(idx.laender || {}).map(k => getJSON('content/laender/' + k + '.json').catch(() => null)))).filter(l => l && l.quellen);
     setLaender(laender);
   } catch { /* noch keine Länder */ }
-  [content.stoff, content.regeln] = await Promise.all([getJSON('data/stoff.json').catch(() => ({})), getJSON('data/regeln.json').catch(() => content.regeln)]);
+  [content.stoff, content.suche, content.regeln] = await Promise.all([getJSON('data/stoff.json').catch(() => ({})), getJSON('data/suche.json').catch(() => ({})), getJSON('data/regeln.json').catch(() => content.regeln)]);
   // Prüfungsmodule: jede Datei aus data/modules/index.json, fehlerhafte werden übersprungen
   try {
     const idx = await getJSON('data/modules/index.json');
