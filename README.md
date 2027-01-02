@@ -149,8 +149,11 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Wiederholungen: `node tools/wiederholungen.test.mjs` spielt 16 Wochen in Klasse 5, 10 und 12 nach und prüft, ob der Berg klein bleibt (etwa 10 Sekunden,
   ohne Browser). Ab wann Fälliges mehr Zeit bekommt, steht in `STAU` in `js/learn.js`.
 - Lernzeit: `node tools/lernzeit.test.mjs` spielt drei Menschen je 21 Tage nach und prüft, ob die Runde so lange dauert, wie es auf dem Start steht
-  (etwa 15 Sekunden, ohne Browser). `node tools/ui-lernzeit.mjs [Bilder-Ordner] [dunkel] [klein]` prüft dasselbe in der Oberfläche. Startwerte und
+  (gut eine Minute, ohne Browser). `node tools/ui-lernzeit.mjs [Bilder-Ordner] [dunkel] [klein]` prüft dasselbe in der Oberfläche. Startwerte und
   Grenzen stehen oben in `js/tempo.js`, die Obergrenze in `hoechstzahl` in `js/learn.js`.
+- Niveau: `node tools/niveau.test.mjs` spielt Schüler mit 95, 75 und 50 % richtigen Antworten je 30 Tage nach und prüft, wie viele leichte, mittlere und
+  schwere Aufgaben sie bekommen (wenige Sekunden, ohne Browser). Ab wann es schwerer wird, steht in `ERWARTET` in `js/learn.js`, ab wann der Knopf
+  „Tipp“ kommt, in `TIPP`. Beides hängt zusammen.
 - Start vor einer Arbeit: `node tools/ui-vor-arbeit.mjs [Teil|alle] [Bilder-Ordner] [dunkel] [klein] [gross]` stellt das Datum (15 und 4 Tage vorher, am Tag
   davor, am Morgen, am Nachmittag, zwei Arbeiten an einem Tag), spielt Sprint und Abschluss-Test wirklich durch und prüft Kachel, Flamme und Minuten.
 - Merklisten und Rechenketten: Liste, Frage und Erklärung würfelt `js/merkstoff.js` beim Öffnen, die Wörter stehen in `data/merkvorrat.json`. Nach jeder

@@ -11,6 +11,7 @@ export function fresh() {
     created: Date.now(),
     tasks: {},     // id -> { i: Stufe 0..4, due: Tag, last: Tag, n, c, r: letztes Ergebnis 1/0, g: Album 0..4 }
     topics: {},    // id -> { R: Wert wie beim Schach, last: Tag, n }
+    koennen: {},   // Fach -> { R: Wert, n: Antworten, s: sofort gewusst hintereinander }, damit neue Themen passend starten (learn.js)
     unlocked: [],  // freigeschaltete Unterpunkte
     days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js), konto: Lernzeit je Fach zu viel oder zu wenig (learn.js)
     round: null,   // heutige Tagesrunde. hoer: angefangener Hörblock { id, n: wie oft gehört, a: Antworten }
@@ -157,7 +158,7 @@ function cleanMeta(m) {
 // ---------- Zwei Stände zusammenführen ----------
 // Nötig, wenn ein anderes Fenster inzwischen gespeichert hat oder ein Ersatz-Stand neben der Datenbank liegt.
 const TAB = Math.random().toString(36).slice(2, 10); // dieses Fenster
-const MAPS = ['tasks', 'topics', 'days', 'writing', 'duels', 'gang'];
+const MAPS = ['tasks', 'topics', 'koennen', 'days', 'writing', 'duels', 'gang'];
 const fieldsOf = st => Object.fromEntries(Object.keys(fresh()).filter(k => k !== 'v' && k !== 'created').map(k => [k, JSON.stringify(st[k])]));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 // theirs übernehmen, gleiche Einträge aber als dasselbe Objekt behalten (eine offene Übung hält sie noch fest)
@@ -176,7 +177,7 @@ function addNew(mine, theirs, base) {
 function mergeInto(mine, theirs, base = {}) {
   const now = fieldsOf(mine), other = fieldsOf(theirs);
   const better = {
-    tasks: (m, t) => t.n > m.n, topics: (m, t) => t.n > m.n, writing: (m, t) => (t.updated || 0) > (m.updated || 0),
+    tasks: (m, t) => t.n > m.n, topics: (m, t) => t.n > m.n, koennen: (m, t) => t.n > m.n, writing: (m, t) => (t.updated || 0) > (m.updated || 0),
     days: (m, t) => (t.done === m.done ? t.total > m.total : t.done), duels: (m, t) => !m.b && !!t.b, gang: (m, t) => t.zeit > m.zeit,
   };
   // Minuten aus Proben gehen nie verloren, egal welche Tagesbilanz gewinnt
@@ -415,6 +416,9 @@ export function sanitizeState(st, strict = false) {
   for (const [k, t] of Object.entries(isObj(st.topics) ? st.topics : {})) {
     if (!idOk(k) || !isObj(t)) continue;
     out.topics[k] = { R: num(t.R, 400, 2400) || 850, last: t.last == null ? null : num(t.last), n: num(t.n, 0, 1e6) };
+  }
+  for (const [k, f] of Object.entries(isObj(st.koennen) ? st.koennen : {})) {
+    if (idOk(k) && isObj(f) && num(f.R)) out.koennen[k] = { R: num(f.R, 600, 1800), n: num(f.n, 0, 1e6), s: num(f.s, 0, 1e6) };
   }
   out.unlocked = Array.isArray(st.unlocked) ? st.unlocked.filter(idOk).slice(0, 2000) : [];
   for (const [k, d] of Object.entries(isObj(st.days) ? st.days : {})) {

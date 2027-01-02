@@ -6,7 +6,7 @@ import { content } from './content.js';
 import { runSession } from './session.js';
 import { h, pageHead, row, group, fold, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { LEVEL_D, topicRec, topicRelevant, topicFach, matchesSubject, inPlan, passtZu, resetUnstartedRound, refreshUnlocks } from './learn.js';
+import { LEVEL_D, topicRec, setzeKoennen, topicRelevant, topicFach, matchesSubject, inPlan, passtZu, resetUnstartedRound, refreshUnlocks } from './learn.js';
 import { ordneTermine, erkenneTermine, frueherBelegt } from './plan.js';
 import * as R from './schule.js';
 
@@ -420,7 +420,9 @@ export function placementTest(onDone) {
           if (!rs.length) continue;
           const pts = rs.reduce((a, r) => a + (r.ok ? LEVEL_D[content.tasks[r.id].lv] : 700), 0) / rs.length;
           const wert = Math.round(Math.max(800, Math.min(1250, pts - 50)));
-          for (const t of content.topics.filter(x => matchesSubject(x, s))) {
+          const themen = content.topics.filter(x => matchesSubject(x, s));
+          setzeKoennen(themen, wert, rs.every(r => r.ok));
+          for (const t of themen) {
             const rec = topicRec(t.id);
             if (!rec.n) { rec.R = wert; continue; }
             // schon geübt: nur die Hälfte des Wegs zum Testergebnis. Wer alles richtig hat, rutscht nie ab.

@@ -20,6 +20,62 @@ export function topicRec(id) {
   return S().topics[id] || (S().topics[id] = { R: START_R, last: null, n: 0 });
 }
 
+// ---------- Niveau: Wie schwer darf die nächste Aufgabe sein? ----------
+// Neben dem Wert je Thema gibt es einen Wert je Fach (state.koennen): Was jemand in einem Thema zeigt, hilft so auch dem nächsten. Ein neues Thema
+// startet etwas unter dem Wert des Fachs. Je mehr Antworten ein Thema hat, desto mehr zählt sein eigener Wert.
+// Ab 900 kommen mittlere, ab 1100 schwere Aufgaben (targetLevel). ERWARTET legt fest, wer dort ankommt: mittlere, wer gut 70 % der leichten schafft,
+// schwere, wer knapp 90 % der mittleren schafft. Nachgemessen in tools/niveau.test.mjs.
+const ERWARTET = { 1: 805, 2: 880, 3: 975 }, BREITE = 260;
+const SCHRITT = { neu: 32, normal: 20, bis: 20 };      // so weit bewegt eine Antwort den Wert höchstens: bei den ersten 20 Antworten mehr
+const LAUF = { ab: 4, mal: 1.5 };                      // ab der vierten sofort gewussten Aufgabe hintereinander geht es schneller nach oben
+const MUEHE = 0.4, VORSICHT = 30, EIGEN = 8;           // „Mit Mühe“ hebt weniger. EIGEN: Ab so vielen Antworten zählt das Thema mehr als das Fach
+const START_FACH = { R: START_R, n: 0, s: 0 };
+const besonders = id => !content.byTopic[id] || !!content.byTopic[id].special; // Gedächtnisspanne und Tagesrätsel rechnen wie bisher, jedes für sich
+// Wert des Fachs: { R, n: Antworten, s: sofort gewusst hintereinander }. Lernstände von früher haben noch keinen, dann gilt der Schnitt ihrer Themen.
+function koennen(topicId) {
+  const fach = fachVon(content.byTopic[topicId]), da = S().koennen[fach];
+  if (da) return da;
+  let sum = 0, gewicht = 0, n = 0;
+  for (const [id, t] of Object.entries(S().topics)) {
+    if (besonders(id) || (!t.n && t.R === START_R) || fachVon(content.byTopic[id]) !== fach) continue;
+    sum += t.R * Math.max(1, t.n); gewicht += Math.max(1, t.n); n += t.n;
+  }
+  return gewicht ? { R: Math.round(sum / gewicht), n, s: 0 } : START_FACH;
+}
+function niveau(topicId) {
+  const t = S().topics[topicId];
+  if (besonders(topicId)) return t ? t.R : START_R;
+  const start = koennen(topicId).R - VORSICHT, n = t ? t.n : 0;
+  return n ? (n * t.R + EIGEN * start) / (n + EIGEN) : start;
+}
+// Voraussichtlicher Erfolg (0 … 1) bei einer Aufgabe der Stufe lv. alt: Rechnung für Gedächtnisspanne und Rätsel
+const erfolg = (R, lv, alt = false) => 1 / (1 + Math.pow(10, ((alt ? LEVEL_D[lv] || 1000 : ERWARTET[lv] || ERWARTET[2]) - R) / (alt ? 400 : BREITE)));
+// Startwert eines Fachs aus dem Einstufungstest. Schon geübt: nur die Hälfte des Wegs, mit nieTiefer nur nach oben.
+export function setzeKoennen(themen, wert, nieTiefer = false) {
+  for (const t of new Map(themen.filter(x => !besonders(x.id)).map(x => [fachVon(x), x])).values()) {
+    const f = koennen(t.id), mitte = Math.round((f.R + wert) / 2);
+    S().koennen[fachVon(t)] = { R: !f.n ? wert : nieTiefer ? Math.max(f.R, mitte) : mitte, n: f.n, s: 0 };
+  }
+}
+// Neuer Wert nach einer Antwort. grade: GRADE.gewusst, GRADE.muehe oder GRADE.nicht, s: wie viele davor hintereinander sofort gewusst waren
+function neuerWert(R, n, lv, grade, s) {
+  const E = erfolg(R, lv), K = n < SCHRITT.bis ? SCHRITT.neu : SCHRITT.normal;
+  const d = grade === GRADE.nicht ? -K * E : K * (1 - E) * (grade === GRADE.muehe ? MUEHE : s + 1 >= LAUF.ab ? LAUF.mal : 1);
+  return Math.round(Math.max(600, Math.min(1800, R + d)));
+}
+// Werte von Thema und Fach nach einer Antwort setzen. vor: die Werte davor, damit die Selbsteinschätzung die Antwort neu bewerten kann
+function bewerte(task, vor, grade) {
+  const t = topicRec(task.topic);
+  if (besonders(task.topic)) {
+    const ok = grade !== GRADE.nicht, E = erfolg(vor.topic.R, task.lv, true), K = vor.topic.n < 20 ? 40 : 24;
+    t.R = Math.round(Math.max(600, Math.min(1800, vor.topic.R + K * ((ok ? 1 : 0) - E))));
+  } else {
+    const f = vor.koennen;
+    t.R = neuerWert(vor.topic.n ? vor.topic.R : f.R - VORSICHT, vor.topic.n, task.lv, grade, f.s);
+    S().koennen[fachVon(content.byTopic[task.topic])] = { R: neuerWert(f.R, f.n, task.lv, grade, f.s), n: f.n + 1, s: grade === GRADE.gewusst ? f.s + 1 : 0 };
+  }
+}
+
 // ---------- FSRS: Wann kommt eine Aufgabe wieder? ----------
 // ts-fsrs plant jede Aufgabe einzeln nach Stabilität und Schwierigkeit (Ziel: 90 % Abrufwahrscheinlichkeit).
 const scheduler = F.fsrs(F.generatorParameters({ request_retention: 0.9, maximum_interval: 365, enable_fuzz: true, enable_short_term: false }));
@@ -214,7 +270,7 @@ export function recordAnswer(task, ok, extra = {}) {
   const today = dayNum(now);
   const st = S();
   const prev = st.tasks[task.id];
-  const undo = { rec: prev ? JSON.parse(JSON.stringify(prev)) : null, topic: { ...topicRec(task.topic) } };
+  const undo = { rec: prev ? JSON.parse(JSON.stringify(prev)) : null, topic: { ...topicRec(task.topic) }, koennen: besonders(task.topic) ? null : { ...koennen(task.topic) } };
   const rec = prev ? { ...prev } : { i: -1, due: today, last: null, n: 0, c: 0, r: 0, g: 0, L: 0 };
   const gap = rec.last == null ? 0 : today - rec.last;
   const before = cardOf(rec, now);
@@ -227,12 +283,9 @@ export function recordAnswer(task, ok, extra = {}) {
   st.tasks[task.id] = rec;
   pending = { id: task.id, before, now, ok, L0, undo, task, extra };
 
-  // Wert des Themas anpassen
+  // Wert von Thema und Fach anpassen
   const t = topicRec(task.topic);
-  const D = LEVEL_D[task.lv] || 1000;
-  const E = 1 / (1 + Math.pow(10, (D - t.R) / 400));
-  const K = t.n < 20 ? 40 : 24;
-  t.R = Math.round(Math.max(600, Math.min(1800, t.R + K * ((ok ? 1 : 0) - E))));
+  bewerte(task, undo, ok ? GRADE.gewusst : GRADE.nicht);
   t.n++;
   t.last = today;
   store.save();
@@ -246,6 +299,7 @@ export function rateLast(taskId, grade) {
   applyGrade(rec, pending.before, pending.now, grade);
   if (grade === GRADE.nicht) { rec.r = 0; rec.L = pending.L0; } // geraten zählt nicht für das Album
   else rec.r = 1;
+  bewerte(pending.task, pending.undo, grade);
   store.save();
   return true;
 }
@@ -257,6 +311,7 @@ export function typoFix(taskId) {
   const st = S();
   if (undo.rec) st.tasks[taskId] = undo.rec; else delete st.tasks[taskId];
   st.topics[task.topic] = undo.topic;
+  if (undo.koennen) st.koennen[fachVon(content.byTopic[task.topic])] = undo.koennen;
   recordAnswer(task, true, extra);
   rateLast(taskId, GRADE.muehe);
   return true;
@@ -282,13 +337,14 @@ export function whyStats(days, today = dayNum()) {
 }
 export function whyOf(taskId) { const l = (S().why || []).filter(x => x.t === taskId); return l.length ? l[l.length - 1].w : 0; }
 
-// Schwere Aufgabe: Stufe 3 oder voraussichtlich unter 40 % Erfolg (nach dem Wert des Themas)
+// Schwere Aufgabe (dann gibt es den Knopf „Tipp“): Stufe 3, oder der Wert ist für diese Stufe noch niedrig. Die Grenzen sind so gewählt, dass
+// der Tipp etwa so oft kommt wie mit der alten Rechnung (voraussichtlich unter 40 % Erfolg).
+const TIPP = { 1: 770, 2: 975 };
 export function isHard(task) {
   if (!task || !task.lv) return false;
   if (task.lv >= 3) return true;
-  const t = S().topics[task.topic];
-  const R = t ? t.R : START_R;
-  return 1 / (1 + Math.pow(10, ((LEVEL_D[task.lv] || 1000) - R) / 400)) < 0.4;
+  const R = niveau(task.topic);
+  return besonders(task.topic) ? erfolg(R, task.lv, true) < 0.4 : R < TIPP[task.lv];
 }
 
 // ---------- Fehlerheft ----------
@@ -404,7 +460,7 @@ export function topicLabel(t, list) {
 
 // ---------- Aufgaben auswählen ----------
 export function targetLevel(topicId) {
-  const R = (S().topics[topicId] || { R: START_R }).R + 100; // ein Stück über dem eigenen Niveau. Nur lesen: Die Vorschau auf dem Start darf nichts anlegen
+  const R = niveau(topicId) + 100; // ein Stück über dem eigenen Niveau. Nur lesen: Die Vorschau auf dem Start darf nichts anlegen
   let best = 1, bd = Infinity;
   for (const lv of [1, 2, 3]) { const d = Math.abs(LEVEL_D[lv] - R); if (d < bd) { bd = d; best = lv; } }
   return best;
@@ -939,8 +995,8 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
       return t && [t, 'fill'];
     };
     const zuFrueh = x => { const t = aus(x.themen, y => weight(y.id), isShort); return t && [t, 'fill']; };
-    // Etwas Neues ist immer dabei, auch wenn viel wartet
-    if (!bonus && kind === 'day' && [...faecher.values()].some(x => x.voll)) {
+    // Etwas Neues ist immer dabei, auch wenn viel wartet. Mit Fahrplan sorgt der dafür.
+    if (!bonus && kind === 'day' && !lauf) {
       const luft = fehlt();
       for (const [, x] of [...faecher].filter(([f]) => f !== 'training' || teile.size < 2).sort((a, b) => luft.get(b[0]) - luft.get(a[0]))) { const t = neu(x), was = spent; if (t && add(t, 'new')) { x.secs.new += spent - was; break; } }
     }
