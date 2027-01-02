@@ -120,7 +120,7 @@ function block(title, ...els) { const g = h('section', 'group'); g.append(h('h2'
 function runCheck(items, title, back, onResult) {
   if (!items.length) { toast('Noch zu wenig freigeschaltete Themen für einen Test.'); return; }
   runSession({
-    items, onEnd: ({ results, aborted } = {}) => {
+    items, regeln: false, onEnd: ({ results, aborted } = {}) => {
       back();
       if (aborted || !results || !results.length) return;
       const per = {};
@@ -166,7 +166,7 @@ export function workDue(e) {
     start: after => {
       const items = buildSprint(topics, 300, 'sprint', auswahlZu(e));
       if (!items.length) { toast('Für diese Themen gibt es noch keine Aufgaben.'); return; }
-      runSession({ items, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log = e.log || {}; e.log[key] = (e.log[key] || 0) + 1; tagPlus(key, `arbeit:${e.id}:${e.log[key]}`, activeMinutes(results), false); } after(); } });
+      runSession({ items, regeln: false, onEnd: ({ results, aborted } = {}) => { if (!aborted && results && results.length) { e.log = e.log || {}; e.log[key] = (e.log[key] || 0) + 1; tagPlus(key, `arbeit:${e.id}:${e.log[key]}`, activeMinutes(results), false); } after(); } });
     },
   };
 }

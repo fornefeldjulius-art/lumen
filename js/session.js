@@ -1,8 +1,8 @@
 // Ablauf einer Übungsrunde (Tagesrunde oder freies Üben).
-import { content } from './content.js';
+import { content, regelFuer } from './content.js';
 import { renderers, fmtNumber, numberSolution, numberOk } from './tasks.js';
 import { recordAnswer, refreshUnlocks, isPaperTask, rateLast, GRADE, wantsFree, freeVersion, typoFix, isHard, setWhy } from './learn.js';
-import { h, toast, syncInert, moveFocus } from './ui.js';
+import { h, toast, syncInert, moveFocus, merkListe } from './ui.js';
 import { store, dayNum } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
@@ -178,8 +178,10 @@ export function evalList(ids, log) {
   return list;
 }
 
+// regeln: false für Tests und Sprints. Dort würde die Merkregel verraten, was gefragt ist. In Prüfungen (exam), im Duell und im Einstufungstest
+// (rate: false) gibt es sie nie.
 // gang: „Alle durchgehen“ (durchgang.js) bestimmt selbst, welche Aufgabe als Nächstes kommt, dann ist items leer.
-export function runSession({ items, gang = null, round = null, riddle = null, onEnd, desk = false, rate = true, exam = null, pause = null, startIdx = 0, resumed = null }) {
+export function runSession({ items, gang = null, round = null, riddle = null, onEnd, desk = false, rate = true, regeln = true, exam = null, pause = null, startIdx = 0, resumed = null }) {
   const root = document.getElementById('session');
   root.hidden = false;
   const focusBack = moveFocus(root);
@@ -212,6 +214,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
   // Generalprobe (exam.teil): Uhr und Antworten werden gemerkt, man kann unterbrechen, Aufgaben auf später legen und früher abgeben.
   // Die Auswertung zeigt dann probe.js. exam.teil.save(idx, left, items, bis) speichert den Stand. bis: Zeitpunkt, an dem die Zeit um ist, 0 = Pause.
   const teil = exam && exam.teil;
+  const mitRegel = regeln && rate && !exam;
   const examLog = (exam && exam.log) || []; // Prüfungsmodus: Antworten für die Auswertung
   let evaluated = false; // Auswertung steht schon da (Zeit abgelaufen oder letzte Aufgabe beantwortet)
   let left = exam ? Math.max(teil ? 1 : 60, exam.secs || examSecs(items)) : 0;
@@ -348,17 +351,18 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
 
   // Selbstbewertung nach richtiger Antwort; ersetzt so lange den Weiter-Knopf
   function clearRate() { foot.querySelectorAll('.rate, .typo').forEach(x => x.remove()); btn.style.display = ''; }
-  function askRating(task) {
+  // schwer: Die Regel war schon vor der Antwort offen. Dann ist „Mit Mühe“ vorgeschlagen, wählen kann man trotzdem alles.
+  function askRating(task, schwer) {
     const rate = h('div', 'rate');
     rate.setAttribute('role', 'group'); rate.setAttribute('aria-label', 'Wie gut wusstest du es?');
-    for (const [label, grade, cls] of [['Sofort gewusst', GRADE.gewusst, 'btn primary'], ['Mit Mühe', GRADE.muehe, 'btn'], ['Nicht gewusst', GRADE.nicht, 'btn']]) {
+    for (const [label, grade, cls] of [['Sofort gewusst', GRADE.gewusst, schwer ? 'btn' : 'btn primary'], ['Mit Mühe', GRADE.muehe, schwer ? 'btn primary' : 'btn'], ['Nicht gewusst', GRADE.nicht, 'btn']]) {
       const b = h('button', cls + ' rate-btn', label);
       b.onclick = () => { rateLast(task.id, grade); if (gang && grade === GRADE.nicht) gang.zurueck(task.id); clearRate(); next(); };
       rate.append(b);
     }
     btn.style.display = 'none';
     foot.prepend(rate);
-    setTimeout(() => rate.firstChild.focus({ preventScroll: true }), 30);
+    setTimeout(() => rate.querySelector('.primary').focus({ preventScroll: true }), 30);
   }
 
   function show(task, isRiddle) {
@@ -377,6 +381,10 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
       tag.append(h('span', 'lv', '●'.repeat(task.lv) + '○'.repeat(3 - task.lv)));
     }
     wrap.append(tag);
+    // Das Thema kommt zum allerersten Mal dran: Wer mag, liest vorher die Regel
+    let regelOffen = false;
+    const neu = mitRegel && !isRiddle && !(store.state.topics[task.topic] || {}).n ? regelBox(task.topic, 'Neu für dich: kurz die Regel ansehen', () => { regelOffen = true; }) : null;
+    if (neu) { neu.classList.add('neu'); wrap.append(neu); }
     // Lesetext oder Hörtext über der Frage
     if (task.text && content.texts[task.text]) wrap.append(textCard(content.texts[task.text], { open: true }));
     if (task.listen && content.audios[task.listen]) {
@@ -513,7 +521,8 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
           setTimeout(() => { if (ov.open && !evaluated) next(); }, 220);
           return;
         }
-        feedback(area, task, ok, info, fresh);
+        feedback(area, task, ok, info, fresh, mitRegel && !ok ? regelBox(task.topic, 'Regel ansehen') : null);
+        if (neu && (!ok || !regelOffen)) neu.remove(); // nach einer falschen Antwort steht sie unter der Erklärung
         if (task.listen && content.audios[task.listen]) area.append(transcript(content.audios[task.listen]));
         btn.disabled = false;
         btn.style.visibility = 'visible';
@@ -525,8 +534,10 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
           rateLast(task.id, GRADE.muehe);
           area.append(h('p', 'muted small rate-auto', 'Mit Tipp gelöst: zählt als „Mit Mühe“.'));
           setTimeout(() => btn.focus({ preventScroll: true }), 30);
-        } else if (rateable && ok) askRating(task);
-        else {
+        } else if (rateable && ok) {
+          if (regelOffen) area.append(h('p', 'muted small rate-auto', 'Du hast vorher die Regel angesehen. „Mit Mühe“ passt dann meist am besten.'));
+          askRating(task, regelOffen);
+        } else {
           if (rateable && !ok) {
             const note = h('p', 'muted small rate-auto', info.shown ? 'Lösung angesehen: zählt als „Nicht gewusst“ und kommt bald wieder.' : 'Zählt als „Nicht gewusst“ und kommt bald wieder.');
             area.append(note);
@@ -585,7 +596,24 @@ function whyBox(task) {
   return { el, drop: () => { if (entry) entry = setWhy(task.id, 0, entry); el.remove(); } };
 }
 
-function feedback(area, task, ok, info, fresh) {
+// Textknopf, der die Merksätze zum Thema aufklappt. beimOeffnen: einmal, beim ersten Aufklappen. Ergebnis: null, wenn es keine gibt
+function regelBox(topicId, label, beimOeffnen = null) {
+  const saetze = regelFuer(topicId);
+  if (!saetze) return null;
+  const el = h('div', 'regel-box'), b = h('button', 'link', label), list = merkListe(saetze);
+  const zeige = auf => { list.hidden = !auf; b.textContent = auf ? 'Regel zuklappen' : label; b.setAttribute('aria-expanded', String(auf)); };
+  b.onclick = () => {
+    zeige(list.hidden);
+    if (list.hidden) return;
+    if (beimOeffnen) { beimOeffnen(); beimOeffnen = null; }
+    el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+  zeige(false);
+  el.append(b, list);
+  return el;
+}
+
+function feedback(area, task, ok, info, fresh, regel = null) {
   const fb = h('div', 'feedback ' + (ok ? 'right' : 'wrong'));
   fb.append(h('h3', null, ok ? 'Richtig' : 'Nicht ganz'));
   if (!ok && info.solution) { fb.append(h('p', 'sol', info.solution)); }
@@ -599,6 +627,7 @@ function feedback(area, task, ok, info, fresh) {
       fb.append(ol);
     }
   } else if (task.explain) fb.append(h('p', null, task.explain));
+  if (regel) fb.append(regel);
   for (const id of fresh) {
     fb.append(h('p', 'new-topic', 'Neuer Punkt auf deiner Karte: ' + content.byTopic[id].name));
   }

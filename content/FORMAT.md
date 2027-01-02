@@ -6,7 +6,8 @@ Zwei Ebenen:
 2. **Bundesländer** (`content/laender/<Kürzel>.json`): welche zentralen Prüfungen es gibt, wer sie schreibt, Termine, Teile,
    Zeiten, Hilfsmittel und Stoff. Nur aus amtlichen Quellen. Was nicht veröffentlicht ist, bleibt leer, und Lumen sagt das.
 
-`data/regeln.json` enthält die Merksätze für den Spickzettel, je Thema eine Liste. Gehört ein Satz zu einer Aufgabenart, die nicht
+`data/regeln.json` enthält die Merksätze, je Thema eine Liste mit zwei bis vier kurzen Sätzen und einem Beispiel. Sie stehen beim Lernen
+hinter „Regel ansehen“, im Fenster eines Themas auf der Karte und auf dem Spickzettel. Gehört ein Satz zu einer Aufgabenart, die nicht
 in jeder Prüfung drankommt, steht dort `{ "merkmal": "binom", "text": "(a + b)² = …" }`. Fällt das Merkmal für eine Prüfung weg,
 fehlt auch der Satz auf dem Spickzettel. `merkmal` darf eine Liste sein, dann muss alles davon wegfallen. `wie` leiht einem Thema
 die Sätze eines anderen.

@@ -124,6 +124,12 @@ export function fold(title, body, sub = '') {
   d.append(s, b);
   return d;
 }
+// Merksätze zu einem Thema (regelFuer in content.js) als Liste
+export function merkListe(saetze) {
+  const ul = h('ul', 'merk-liste');
+  ul.append(...saetze.map(s => h('li', null, s.text || s)));
+  return ul;
+}
 // Leerer Zustand: ein freundlicher Satz und ein passender Knopf
 export function empty(text, label, onClick, primary = false) {
   const c = h('div', 'card empty');

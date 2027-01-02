@@ -210,10 +210,11 @@ function startMode(pool, n, onDone) {
   }
   uebe(out, onDone);
 }
+// Übungen „Wie in der Prüfung“ und Einstiegstest: ohne Merkregel
 function uebe(items, onDone = null) {
   if (!items.length) { toast('Für diesen Teil gibt es noch keine Aufgaben.'); return; }
   const back = currentPath() || '/pruefen';
-  runSession({ items, onEnd: ({ results, aborted } = {}) => { navigate(back, { replace: true }); if (onDone && !aborted && results && results.length) setTimeout(() => onDone(results), 350); } });
+  runSession({ items, regeln: false, onEnd: ({ results, aborted } = {}) => { navigate(back, { replace: true }); if (onDone && !aborted && results && results.length) setTimeout(() => onDone(results), 350); } });
 }
 
 // ---------- Modul einer zentralen Prüfung ----------

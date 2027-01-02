@@ -2,7 +2,7 @@
  "regeln": {
   "de-lesen": [
    "Lies zuerst die Fragen, dann den Text. Markiere beim Lesen die Stellen, die zu einer Frage passen.",
-   "Kreuz nur an, was wirklich im Text steht, nicht was du sonst darüber weißt.",
+   "Kreuz nur an, was du mit dem Text belegen kannst, nicht was du sonst darüber weißt.",
    "Bei „Begründe mit dem Text“ gehört eine Zeilenangabe dazu."
   ],
   "de-operatoren": [
@@ -12,7 +12,7 @@
   ],
   "de-schreiben": [
    "Erst fünf Minuten planen: Stichworte und Reihenfolge der Absätze.",
-   "Einleitung einer Analyse: Textsorte, Titel, Autor (wenn angegeben) und Thema.",
+   "Einleitung einer Analyse: Textsorte, Titel, Autor, Jahr (wenn angegeben) und Thema.",
    "Zitat, Zeile, Wirkung: Alle drei gehören zusammen.",
    "Am Ende zehn Minuten zum Durchlesen einplanen."
   ],
@@ -21,12 +21,13 @@
    "„dass“ leitet einen Nebensatz ein, oft nach sagen, denken, hoffen, wissen."
   ],
   "de-komma": [
-   "Komma vor Nebensätzen: weil, dass, wenn, ob, obwohl, damit. Das Verb steht dort am Ende.",
-   "Komma vor aber, sondern, denn. Kein Komma vor und oder oder in Aufzählungen.",
+   "Zwischen Hauptsatz und Nebensatz steht ein Komma (weil, dass, wenn, ob, obwohl, damit): Weil es regnet, bleiben wir hier.",
+   "Komma vor aber, sondern, denn. In Aufzählungen steht kein Komma vor „und“ und „oder“.",
    "Eingeschobene Nebensätze bekommen vorn und hinten ein Komma."
   ],
   "de-gross": [
-   "Nach zum, beim, vom, das, etwas, nichts und viel werden Verben und Adjektive großgeschrieben: beim Lesen, etwas Neues.",
+   "Nach zum, beim und vom schreibst du Verben groß: beim Lesen. Nach etwas, nichts, viel und alles schreibst du Adjektive groß: etwas Neues.",
+   "Kommt danach noch ein Nomen, bleibt das Adjektiv klein: das neue Auto.",
    "Tageszeiten nach heute, morgen, gestern groß: heute Abend. Mit s am Ende klein: abends.",
    "Höfliche Anrede groß: Sie, Ihnen, Ihr."
   ],
@@ -57,7 +58,7 @@
   ],
   "md-inhaltsangabe": [
    "Präsens, eigene Worte, keine wörtliche Rede, keine Meinung.",
-   "Einleitungssatz: Textsorte, Titel, Autor (wenn angegeben), Thema."
+   "Einleitungssatz: Textsorte, Titel, Autor, Jahr (wenn angegeben) und Thema."
   ],
   "md-stellungnahme": [
    "Argument: Behauptung, Begründung, Beispiel.",
@@ -83,7 +84,7 @@
    "1/4 = 0,25, 1/5 = 0,2, 1/8 = 0,125, 1/3 ≈ 0,333"
   ],
   "ma-prozent": [
-   "Prozentwert W = G · p : 100. Grundwert G = W : p · 100. Prozentsatz p = W : G · 100.",
+   "Prozentwert W = G · p : 100. Grundwert G = W : p · 100. Prozentsatz p = W : G · 100. Dabei ist p die Zahl vor dem %.",
    "Plus 19 %: mal 1,19. Minus 20 %: mal 0,8.",
    "Zinseszins: K · (1 + p : 100)ⁿ"
   ],
@@ -100,7 +101,7 @@
   ],
   "ma-potenzen": [
    { "merkmal": "potenzgesetze", "text": "aᵐ · aⁿ = aᵐ⁺ⁿ und aᵐ : aⁿ = aᵐ⁻ⁿ" },
-   { "merkmal": "potenzgesetze", "text": "(aᵐ)ⁿ = aᵐ·ⁿ, a⁰ = 1, a⁻ⁿ = 1 : aⁿ" },
+   { "merkmal": "potenzgesetze", "text": "Potenz hoch Zahl: Hochzahlen malnehmen, (2³)² = 2⁶. Außerdem a⁰ = 1 und a⁻ⁿ = 1 : aⁿ." },
    { "merkmal": "hochpotenz", "text": "3,2 · 10⁴ = 32.000 und 3,2 · 10⁻³ = 0,0032" }
   ],
   "ma-flaechen": [
@@ -113,20 +114,20 @@
    "Kathete gesucht: a = √(c² − b²)."
   ],
   "ma-wahrsch": [
-   "P = günstige : mögliche Ergebnisse. Immer zwischen 0 und 1.",
+   "P = günstige : mögliche Ergebnisse, wenn alle gleich wahrscheinlich sind. P liegt immer zwischen 0 und 1.",
    { "merkmal": "mehrstufig", "text": "Mindestens einmal: 1 minus die Wahrscheinlichkeit für keinmal." }
   ],
   "msa-baumdiagramm": [
    { "merkmal": "pfadregel", "text": "Entlang eines Pfades malnehmen, verschiedene Pfade addieren." },
-   { "merkmal": "pfadregel", "text": "Ohne Zurücklegen ändert sich beim zweiten Zug der Nenner." }
+   { "merkmal": "pfadregel", "text": "Ohne Zurücklegen fehlt beim zweiten Zug eine Kugel. Zweimal Rot bei 3 roten von 5: erst 3/5, dann 2/4." }
   ],
   "ma-linear": [
-   { "merkmal": "geradengleichung", "text": "y = m · x + b: m ist die Steigung, b der Schnittpunkt mit der y-Achse." },
+   { "merkmal": "geradengleichung", "text": "y = m · x + b: m ist die Steigung. Im Punkt (0 | b) schneidet die Gerade die y-Achse." },
    { "merkmal": "geradepunkte", "text": "m = (y₂ − y₁) : (x₂ − x₁)" },
    { "merkmal": "geradengleichung", "text": "Nullstelle: y = 0 setzen und nach x auflösen." }
   ],
   "msa-lgs": [
-   "Gleichsetzen, wenn beide nach y aufgelöst sind. Addieren, wenn eine Variable dabei wegfällt.",
+   "Gleichsetzen, wenn beide nach y aufgelöst sind. Einsetzen, wenn es nur eine ist. Addieren, wenn dabei eine Variable wegfällt.",
    "Lösung ist der Schnittpunkt (x | y). Probe in beiden Gleichungen."
   ],
   "ma-quadratisch": [
@@ -151,14 +152,14 @@
    { "merkmal": "aehnlichkeit", "text": "Strahlensatz: Immer zusammengehörige Strecken ins Verhältnis setzen, vom Schnittpunkt aus." }
   ],
   "ma-trigo": [
-   "sin α = Gegenkathete : Hypotenuse",
+   "Nur im rechtwinkligen Dreieck: sin α = Gegenkathete : Hypotenuse",
    { "merkmal": "kosinustangens", "text": "cos α = Ankathete : Hypotenuse" },
    { "merkmal": "kosinustangens", "text": "tan α = Gegenkathete : Ankathete" },
    "Taschenrechner auf DEG stellen. Winkel gesucht: sin⁻¹, cos⁻¹ oder tan⁻¹."
   ],
   "ma-statistik": [
    "Mittelwert: Summe durch Anzahl.",
-   { "merkmal": "median", "text": "Median: erst der Größe nach ordnen, dann den mittleren Wert nehmen." },
+   { "merkmal": "median", "text": "Median: erst der Größe nach ordnen, dann den mittleren Wert nehmen. Gibt es zwei mittlere Werte, nimm ihren Mittelwert." },
    { "merkmal": "spannweite", "text": "Spannweite: größter minus kleinster Wert." }
   ],
   "msa-kontexte": [
@@ -182,25 +183,352 @@
    "Am Ende prüfen: he, she, it und das s, Zeitform, Satzbau."
   ],
   "en-grammar": [
-   "yesterday, last week, ago: simple past. since, for, already, yet: present perfect.",
+   "yesterday, last week, ago: simple past. since und for (bis heute), already, yet: present perfect.",
    "If-Satz Typ 1: If it rains, I will stay. Typ 2: If I had time, I would come. Nie will oder would in den If-Teil.",
    "Adjektiv beschreibt ein Nomen, Adverb (-ly) ein Verb."
   ],
   "en-falsefriends": [
-   "become = werden, bekommen = get",
-   "actual = tatsächlich, aktuell = current",
-   "also = auch, also = so",
-   "gift = Geschenk, Gift = poison"
+   "Englisch become = werden. Deutsch bekommen = get.",
+   "Englisch actual = tatsächlich. Deutsch aktuell = current.",
+   "Englisch also = auch. Deutsch also = so.",
+   "Englisch gift = Geschenk. Deutsch Gift = poison."
+  ],
+  "md-fremdwoerter": [
+   "Wortteile helfen beim Verstehen: „inter-“ heißt zwischen. International heißt also zwischen Ländern.",
+   "Merk dir Wörter mit th, ph und rh: Thema, Strophe, Rhabarber.",
+   "Findest du ein Wort nicht im Wörterbuch, such unter einem anderen Anfang: Ph statt F, C statt K."
+  ],
+  "md-wortarten": [
+   "Nomen: Ein Artikel passt davor (der Baum). Verb: Du kannst es beugen (ich laufe, er läuft).",
+   "Adjektiv: lässt sich meist steigern (klein, kleiner). Auch in „Sie singt schön“ bleibt es ein Adjektiv.",
+   "Adverb: ändert seine Form nicht und sagt zum Beispiel wann oder wo (gestern, hier).",
+   "Präposition: steht meist vor einem Nomen (unter dem Bett). Konjunktion: verbindet Wörter oder Sätze (oder, dass)."
+  ],
+  "md-satzarten": [
+   "Das gebeugte Verb steht im Aussagesatz an zweiter Stelle, im Nebensatz am Ende.",
+   "Satzreihe: Hauptsatz und Hauptsatz. Ich koche, du deckst den Tisch.",
+   "Satzgefüge: Hauptsatz und Nebensatz. Ich koche, weil ich Hunger habe.",
+   "Nebensätze: Relativsatz (das Lied, das ich mag), Konjunktionalsatz (weil, dass, wenn), indirekter Fragesatz (Sie fragt, ob …)."
+  ],
+  "me-passive": [
+   "Passiv: Form von be und dritte Verbform. The song is played every day.",
+   "Die Zeit steckt in be: is made, was made, has been made, will be made.",
+   "Nach must, can und should: be und dritte Verbform. It can be done.",
+   "Wer es tut, steht mit by dahinter. Ist das unwichtig, lass es weg."
+  ],
+  "me-reported": [
+   "Steht said davor, rückt die Zeit einen Schritt zurück. “I am ill.” wird zu: He said he was ill.",
+   "am und is werden was, have wird had, will wird would, can wird could, saw wird had seen.",
+   "Fragen: Wortstellung wie im Aussagesatz, ohne do und did. She asked me where I worked. Ja-Nein-Fragen mit if.",
+   "Aufforderung: He told me to wait. He told me not to wait."
+  ],
+  "me-relative": [
+   "who für Menschen, which für Dinge und Tiere, where für Orte, when für Zeiten: the shop where I work.",
+   { "merkmal": "whose", "text": "whose zeigt, wem etwas gehört: the boy whose phone rang." },
+   { "merkmal": "whose", "text": "In einem Zusatz zwischen Kommas steht nie that: My dog, which is old, sleeps a lot." },
+   "Ohne Kommas darfst du who, which und that weglassen, wenn gleich ein neues Subjekt folgt: the song I like."
+  ],
+  "me-gerund": [
+   "Verb mit -ing nach enjoy, avoid, suggest, mind und give up: I enjoy dancing.",
+   "to und Grundform nach want, decide, hope, promise, manage und afford: I want to dance.",
+   "Nach Präpositionen steht -ing: good at drawing, interested in reading, look forward to meeting you.",
+   "stop talking: aufhören zu reden. stop to talk: anhalten, um zu reden."
+  ],
+  "me-mediation": [
+   "Nicht Wort für Wort übersetzen. Gib nur weiter, was die Person wissen will.",
+   "Fehlt dir ein Wort, umschreib es: Turnhalle, the place where you have PE.",
+   "Pass den Ton an: an Freunde locker (Hi Tom), an Fremde höflich (Dear Ms Smith).",
+   "Erklär kurz, was es nur in Deutschland gibt."
+  ],
+  "me-uk-usa": [
+   "UK: England, Schottland, Wales und Nordirland. Zu Great Britain gehört Nordirland nicht.",
+   "UK: Der König ist Staatsoberhaupt, der Premierminister regiert. USA: Der Präsident ist Staatsoberhaupt und regiert auch.",
+   "USA: 50 Staaten, Hauptstadt Washington, D.C., Nationalfeiertag am 4. Juli.",
+   "Wörter, erst britisch, dann amerikanisch: biscuit und cookie, holiday und vacation."
+  ],
+  "me-canada-australia": [
+   "Kanada: Hauptstadt Ottawa, nicht Toronto. Amtssprachen sind Englisch und Französisch.",
+   "Australien: Hauptstadt Canberra, nicht Sydney. Die Jahreszeiten sind umgekehrt, im Juli ist dort Winter.",
+   "Indigene Völker in Kanada: First Nations, Inuit und Métis. In Australien: Aboriginal und Torres Strait Islander peoples.",
+   "Beide Länder sind unabhängig. Staatsoberhaupt ist trotzdem der britische König."
+  ],
+  "sm-bilder": [
+   "Metapher: Bild ohne „wie“ (ein Meer aus Blumen). Vergleich: Bild mit „wie“ oder „als ob“ (schlau wie ein Fuchs).",
+   "Personifikation: Ein Ding handelt wie ein Mensch (Der Wecker brüllt mich an). Symbol: Ein Ding steht für eine Idee (ein Herz für Liebe).",
+   "Synästhesie: zwei Sinne gemischt (warme Farben). Lautmalerei: Das Wort klingt wie das Geräusch (zischen).",
+   "Neologismus: neu gebildetes Wort (Teuro). Diminutiv: Verkleinerung mit -chen oder -lein (Häuschen)."
+  ],
+  "sm-klang": [
+   "Alliteration: gleicher Anfangslaut (Haus und Hof). Anapher: gleiches Wort am Anfang (Ich will Ruhe. Ich will Zeit.)",
+   "Parallelismus: gleicher Satzbau (Er kocht, sie liest). Chiasmus: Satzbau über Kreuz (Groß ist der Hunger, das Brot ist klein).",
+   "Asyndeton: Reihe ohne „und“ (Ich kam, sah, siegte). Polysyndeton: Reihe mit vielen „und“ (und es blitzt und kracht und stürmt).",
+   "Pleonasmus: Ein Wort sagt, was im anderen schon steckt (nasses Wasser)."
+  ],
+  "sm-gegensatz": [
+   "Antithese: Zwei Gegensätze stehen sich gegenüber (Der Kopf sagt Nein, das Herz sagt Ja). Oxymoron: Widerspruch in einem Ausdruck (Hassliebe).",
+   "Paradoxon: klingt unsinnig und stimmt doch (Nichts ist so beständig wie der Wandel).",
+   "Hyperbel: Übertreibung (Ich sterbe vor Hunger). Litotes: das Gegenteil verneint (nicht dumm). Klimax: Steigerung (leise, laut, ohrenbetäubend).",
+   "Ironie: Du sagst das Gegenteil von dem, was du meinst (Na toll!). Euphemismus: Du sagst etwas schöner, als es ist (eine Sechs ist „ausbaufähig“)."
+  ],
+  "sm-satzbau": [
+   "Ellipse: Satzteile fehlen (Erst die Arbeit, dann das Vergnügen). Parenthese: Einschub mitten im Satz (Mein Hund – er heißt Max – bellt).",
+   "Inversion: Ein Wort steht an ungewohnter Stelle vorn (Schön war der Tag). Akkumulation: viele Wörter zu einem Oberbegriff (Hammer, Säge, Zange).",
+   "Rhetorische Frage: Die Antwort steht schon fest (Bin ich denn verrückt?). Apostrophe: Anrede von Dingen oder Abwesenden (O Nacht!).",
+   "Enjambement: Der Satz geht am Ende der Gedichtzeile einfach weiter (Ich gehe durch / die leere Stadt)."
+  ],
+  "sm-wirkung": [
+   "Frag dich: Was merkt oder fühlt man beim Lesen durch das Mittel?",
+   "Bilder machen etwas anschaulich. Wiederholungen wirken eindringlich. Kurze Reihen ohne „und“ wirken schnell.",
+   "Beispiel: „Ich sterbe vor Hunger“ übertreibt. So merkt man, wie stark das Gefühl ist."
+  ],
+  "sm-analyse": [
+   "Drei Schritte: Mittel nennen, mit Zitat und Zeile belegen, Wirkung erklären.",
+   "Beispiel: Der Vergleich „schlau wie ein Fuchs“ (Z. 4) macht deutlich, wie listig sie ist.",
+   "Gute Anfänge für die Wirkung: Dadurch wird deutlich, dass … oder: Das betont …"
+  ],
+  "sm-verwechslung": [
+   "Metapher ohne „wie“ (Du bist ein Fuchs), Vergleich mit „wie“ (Du bist schlau wie ein Fuchs).",
+   "Anapher: gleiche Wörter am Anfang. Parallelismus: gleicher Satzbau. Chiasmus: Satzbau über Kreuz.",
+   "Oxymoron: Widerspruch in einem Ausdruck (Hassliebe). Antithese: zwei Gegensätze nebeneinander (heute arm, morgen reich).",
+   "Hyperbel: Übertreibung (hundertmal). Litotes: Verneinung des Gegenteils (nicht dumm)."
+  ],
+  "abi-ma-analysis": [
+   "Potenzregel: Hochzahl nach vorn, dann Hochzahl minus 1. Aus 4x³ wird 12x².",
+   "Extremstelle: f′(x) = 0 und f″(x) ≠ 0. Wendestelle: f″(x) = 0 und f‴(x) ≠ 0.",
+   "Integral: Stammfunktion F bilden, dann F(obere Grenze) − F(untere Grenze).",
+   "eˣ bleibt beim Ableiten eˣ. Aus sin(x) wird cos(x), aus cos(x) wird −sin(x)."
+  ],
+  "an-funktionsklassen": [
+   "Der Grad einer ganzrationalen Funktion ist die höchste Hochzahl von x. f(x) = 4x⁵ − 2x hat Grad 5.",
+   "Nur gerade Hochzahlen: symmetrisch zur y-Achse, auch mit einer Zahl dahinter (x² + 3). Nur ungerade und keine Zahl dahinter: symmetrisch zum Ursprung.",
+   "Ganz weit rechts und ganz weit links zählt nur der Teil mit der höchsten Hochzahl.",
+   "Schnitt mit der y-Achse: 0 für x einsetzen."
+  ],
+  "an-trigonometrisch": [
+   "f(x) = a · sin(b · x) + d: Die Amplitude ist |a|, die Mittellinie liegt bei y = d.",
+   "Die Periode ist 2π : b (b > 0). Bei sin(4x) ist das π : 2.",
+   "Ableiten im Kreis: sin, cos, −sin, −cos, wieder sin.",
+   "Steht eine Zahl vor dem x, kommt sie beim Ableiten als Faktor dazu: Aus sin(4x) wird 4 · cos(4x)."
+  ],
+  "an-ableitungsregeln": [
+   "Potenzregel: Hochzahl nach vorn, dann Hochzahl minus 1. Aus x⁵ wird 5x⁴.",
+   "Produktregel: (u · v)′ = u′ · v + u · v′. Aus x · sin(x) wird sin(x) + x · cos(x).",
+   { "merkmal": "kettenregel", "text": "Kettenregel: äußere Ableitung mal innere Ableitung. Aus e^(3x) wird 3 · e^(3x)." },
+   { "merkmal": "lnfunktion", "text": "Aus ln(x) wird 1 : x." }
+  ],
+  "an-extrema": [
+   "f′(x) > 0: Der Graph steigt. f′(x) < 0: Der Graph fällt.",
+   "Extremstelle: f′(x) = 0 lösen, dann f″ prüfen. Negativ heißt Hochpunkt, positiv heißt Tiefpunkt.",
+   "Ist f″ dort 0, schau auf f′: Wechsel von + nach − ist ein Hochpunkt, von − nach + ein Tiefpunkt, kein Wechsel keins von beiden.",
+   "Beispiel: f(x) = x² − 8x, f′(x) = 2x − 8 = 0, also x = 4. f″(x) = 2 ist positiv: Tiefpunkt (4 | −16)."
+  ],
+  "an-wendepunkte": [
+   "f″(x) > 0: Linkskurve. f″(x) < 0: Rechtskurve.",
+   "Wendestelle: f″(x) = 0 lösen, dann f‴ prüfen. Ist f‴ dort nicht 0, passt es. Sonst schau, ob f″ das Vorzeichen wechselt.",
+   "Die Steigung der Wendetangente ist f′ an der Wendestelle.",
+   "Beispiel: f(x) = x³ − 9x², f″(x) = 6x − 18 = 0, also x = 3. f‴(x) = 6 ist nicht 0."
+  ],
+  "an-tangenten": [
+   "Die Steigung der Tangente ist die Ableitung an dieser Stelle: m = f′(x₀).",
+   "Tangente: t(x) = f′(x₀) · (x − x₀) + f(x₀)",
+   "Beispiel: f(x) = x² bei x = 5. m = 10, Punkt (5 | 25), also t(x) = 10x − 25.",
+   "Die Normale steht senkrecht auf der Tangente. Ihre Steigung ist −1 : m."
+  ],
+  "an-kurvendiskussion": [
+   "Reihenfolge: Symmetrie, Nullstellen, Ableitungen, Extrempunkte, Wendepunkte, Skizze.",
+   "Nullstellen: x ausklammern, wenn es geht. x³ − 9x = x · (x − 3) · (x + 3), also 0, 3 und −3.",
+   "Doppelte Nullstelle: Der Graph berührt die x-Achse nur.",
+   "Den y-Wert eines Punktes bekommst du aus f, die Steigung aus f′."
+  ],
+  "an-integral": [
+   "Stammfunktion: Hochzahl plus 1, dann durch die neue Hochzahl teilen. Aus x⁵ wird x⁶ : 6.",
+   { "merkmal": "lnfunktion", "text": "Ausnahme: Aus 1 : x wird ln(x), für x > 0." },
+   "Integral von a bis b: F(b) − F(a). Bei 3x² von 1 bis 2 ist F(x) = x³, also 8 − 1 = 7.",
+   "Probe: Leite F ab. Dann muss f herauskommen."
+  ],
+  "an-flaechen": [
+   "Beim Integral zählen Teile unter der x-Achse negativ. Eine Fläche ist immer positiv.",
+   "Darum an den Nullstellen aufteilen und die Beträge addieren.",
+   "Fläche zwischen zwei Graphen: Schnittstellen suchen, dann oberen minus unteren Graphen integrieren.",
+   "Beispiel: 6x und x² schneiden sich bei 0 und 6. Fläche: 3 · 6² − 6³ : 3 = 108 − 72 = 36."
+  ],
+  "an-rekonstruktion": [
+   "Jede Angabe wird eine Gleichung. Aus dem Punkt (2 | 5) wird f(2) = 5.",
+   "Extremstelle bei 3: f′(3) = 0. Wendestelle bei 1: f″(1) = 0. Der Graph berührt die x-Achse bei 4: f(4) = 0 und f′(4) = 0.",
+   "Grad 2 braucht drei Gleichungen, Grad 3 braucht vier.",
+   "Symmetrie spart Gleichungen: zur y-Achse nur gerade Hochzahlen, zum Ursprung nur ungerade."
+  ],
+  "an-wachstum": [
+   "Exponentiell: B(t) = Startwert · qᵗ. Plus 6 %: q = 1,06. Minus 6 %: q = 0,94.",
+   "Mit e: B(t) = Startwert · e^(k · t), dabei ist k = ln(q).",
+   "Verdopplungszeit und Halbwertszeit: ln(2) : |k|. Bei k = 0,2 sind das etwa 3,5.",
+   "Beschränkt: B(t) = S − c · e^(−k · t). Der Bestand nähert sich der Grenze S."
+  ],
+  "an-aenderungsraten": [
+   "Mittlere Änderungsrate von a bis b: (f(b) − f(a)) : (b − a)",
+   "Momentane Änderungsrate: f′(x). Sie sagt, wie schnell sich etwas in diesem Moment ändert.",
+   "Ist die Rate gegeben, ergibt das Integral die gesamte Änderung. Für den Bestand kommt der Anfangswert dazu.",
+   "Beispiel: 3 Minuten lang fließen 8 Liter pro Minute zu. Das sind 24 Liter mehr."
+  ],
+  "an-gebrochen-rational": [
+   "Nullstelle: Der Zähler ist 0, der Nenner nicht. Polstelle: Der Nenner ist 0, der Zähler nicht.",
+   "Sind beide 0, erst kürzen. Oft bleibt dort nur eine Lücke im Graphen.",
+   "Waagerechte Asymptote: Ist der Grad im Zähler kleiner, y = 0. Sind beide Grade gleich, teil die Zahlen vor den höchsten Potenzen.",
+   "Beispiel: f(x) = (6x + 1) : (2x − 8) hat die Polstelle 4 und die Asymptote y = 3."
+  ],
+  "abi-ma-stochastik": [
+   "Binomialverteilung: P(X = k) = (n über k) · pᵏ · (1 − p)ⁿ⁻ᵏ",
+   "Erwartungswert: n · p. Bei 60 Versuchen mit p = 0,2 erwartest du 12 Treffer.",
+   "Bedingt: P_A(B) = P(A ∩ B) : P(A). Unabhängig heißt: P(A ∩ B) = P(A) · P(B).",
+   { "merkmal": "hypothese", "text": "Fehler 1. Art: H₀ stimmt, aber du lehnst H₀ trotzdem ab." }
+  ],
+  "st-kombinatorik": [
+   "Alles anordnen: n! Für 3 Bücher gibt es 3 · 2 · 1 = 6 Reihenfolgen.",
+   "Mit Reihenfolge und mit Wiederholung: nᵏ. Für 3 Ziffern gibt es 10³ = 1.000 Codes.",
+   "Mit Reihenfolge, ohne Wiederholung: bei jedem Schritt eine Möglichkeit weniger, zum Beispiel 7 · 6 · 5.",
+   "Ohne Reihenfolge, ohne Wiederholung: (n über k)."
+  ],
+  "st-baumdiagramm": [
+   "Entlang eines Pfades malnehmen. Gehören mehrere Pfade zum Ereignis, addierst du sie.",
+   "Alle Äste an einer Verzweigung ergeben zusammen 1.",
+   "Ohne Zurücklegen ändert sich der zweite Zug. 4 von 9 Kugeln sind rot: erst 4/9, dann 3/8.",
+   "Mindestens einmal: 1 minus keinmal. Drei Münzwürfe, mindestens einmal Kopf: 1 − (1/2)³ = 7/8."
+  ],
+  "st-bedingt": [
+   "P_A(B) heißt: Wie wahrscheinlich ist B, wenn A schon feststeht?",
+   "P_A(B) = P(A ∩ B) : P(A). Das ist meistens nicht dasselbe wie P_B(A).",
+   "Unabhängig heißt: P(A ∩ B) = P(A) · P(B).",
+   "Beispiel: 50 % sind Mädchen, 10 % sind Mädchen mit Brille. Von den Mädchen tragen 0,1 : 0,5 = 20 % eine Brille."
+  ],
+  "st-zufallsgroessen": [
+   "Erwartungswert: jeden Wert mit seiner Wahrscheinlichkeit malnehmen, dann alles addieren.",
+   "Beispiel: Mit 0,5 gewinnst du 6 €, sonst nichts. E(X) = 6 · 0,5 + 0 · 0,5 = 3 €.",
+   "Fair ist ein Spiel, wenn Gewinn minus Einsatz den Erwartungswert 0 hat.",
+   "Alle Wahrscheinlichkeiten ergeben zusammen 1. Die Standardabweichung ist die Wurzel aus der Varianz."
+  ],
+  "st-binomial": [
+   "Die Binomialverteilung passt nur bei Treffer oder kein Treffer, immer gleichem p und unabhängigen Versuchen.",
+   "P(X = k) = (n über k) · pᵏ · (1 − p)ⁿ⁻ᵏ",
+   "Erwartungswert: μ = n · p. Standardabweichung: σ = √(n · p · (1 − p)).",
+   "Beispiel: n = 64 und p = 0,5. μ = 32 und σ = √16 = 4."
+  ],
+  "st-binomial-kumuliert": [
+   "P(X ≤ k) heißt höchstens k Treffer. Alles von 0 bis k zählt zusammen.",
+   "Mindestens k: 1 − P(X ≤ k − 1). Mehr als k: 1 − P(X ≤ k). Weniger als k: P(X ≤ k − 1).",
+   "Von 3 bis 7: P(X ≤ 7) − P(X ≤ 2).",
+   "Wie oft mindestens, damit mit 95 % ein Treffer dabei ist? 1 − (1 − p)ⁿ ≥ 0,95 nach n auflösen und aufrunden."
+  ],
+  "st-normalverteilung": [
+   "Die Glockenkurve ist bei μ am höchsten. Ein großes σ macht sie breit und flach.",
+   "Etwa 68 % der Werte liegen höchstens σ von μ entfernt, etwa 95 % höchstens 2σ, etwa 99,7 % höchstens 3σ.",
+   "z = (x − μ) : σ. Bei μ = 50 und σ = 5 gehört zu x = 65 der Wert z = 3.",
+   "Ein einzelner Wert hat die Wahrscheinlichkeit 0. Darum ist P(X ≤ 65) = P(X < 65)."
+  ],
+  "st-hypothesentest": [
+   "In H₀ steht, was du widerlegen willst. Deine Vermutung steht in H₁.",
+   "Rechtsseitig: Viele Treffer sprechen gegen H₀. Linksseitig: Wenige Treffer sprechen gegen H₀.",
+   "Fehler 1. Art: H₀ stimmt, du lehnst sie trotzdem ab. Fehler 2. Art: H₀ ist falsch, du lehnst sie nicht ab.",
+   "Beispiel: Landet eine Münze zu oft auf Kopf? H₀: p ≤ 0,5, rechtsseitiger Test."
+  ],
+  "abi-ma-geometrie": [
+   "Vektor von A nach B: B − A. Die Länge ist die Wurzel aus der Summe der Quadrate: (1 | 4 | 8) hat die Länge √81 = 9.",
+   "Skalarprodukt: gleiche Koordinaten malnehmen, dann addieren. Kommt 0 heraus, stehen die Vektoren senkrecht.",
+   "Gerade: x = Stützvektor + t · Richtungsvektor.",
+   { "merkmal": "ebenenform", "text": "Ebene ax + by + cz = d: (a | b | c) ist ein Normalenvektor, er steht senkrecht auf der Ebene." }
+  ],
+  "ag-vektoren": [
+   "Vektor von A nach B: B − A, also Spitze minus Fuß.",
+   "Länge: √(x² + y² + z²). Für (1 | 4 | 8) ist das √81 = 9.",
+   "Mittelpunkt: beide Punkte addieren, dann alles halbieren.",
+   "Kollinear heißt: Ein Vektor ist ein Vielfaches des anderen, zum Beispiel (1 | 2 | 3) und (3 | 6 | 9)."
+  ],
+  "ag-skalarprodukt": [
+   "a · b = a₁ · b₁ + a₂ · b₂ + a₃ · b₃. Das Ergebnis ist eine Zahl, kein Vektor.",
+   "Kommt 0 heraus, stehen die Vektoren senkrecht aufeinander.",
+   "Beispiel: (2 | 0 | 1) · (1 | 5 | −2) = 2 + 0 − 2 = 0, also senkrecht.",
+   "Positiv: Der Winkel ist kleiner als 90°. Negativ: Er ist größer als 90°."
+  ],
+  "ag-winkel": [
+   "Zwei Vektoren: cos(α) = (a · b) : (|a| · |b|). Bei 3 : (2 · 3) = 0,5 ist α = 60°.",
+   "Zwei Geraden: Nimm die Richtungsvektoren und oben den Betrag. Dann ist der Winkel höchstens 90°.",
+   { "merkmal": "ebenenwinkel", "text": "Zwei Ebenen: genauso, nur mit den Normalenvektoren." },
+   { "merkmal": "winkelebene", "text": "Gerade und Ebene: sin(α) = |u · n| : (|u| · |n|), mit Richtungsvektor u und Normalenvektor n." }
+  ],
+  "ag-geraden": [
+   "x = p + t · u: p ist ein Punkt der Geraden, u ist ihre Richtung.",
+   "Gerade durch A und B: p = A und u = B − A.",
+   "Liegt ein Punkt auf der Geraden? Setz ihn ein. Alle drei Zeilen müssen dasselbe t ergeben.",
+   "Beispiel: (1 | 0 | 2) + t · (2 | 1 | 0) trifft den Punkt (5 | 2 | 2) bei t = 2."
+  ],
+  "ag-ebenen": [
+   { "merkmal": "ebenenform", "text": "Koordinatenform: ax + by + cz = d. Dann ist (a | b | c) ein Normalenvektor." },
+   { "merkmal": "ebenenform", "text": "Punktprobe: einsetzen. (1 | 2 | 0) liegt in 3x + y + z = 5, denn 3 + 2 + 0 = 5." },
+   "Parameterform: x = p + r · u + s · v, also ein Punkt und zwei Richtungen.",
+   { "merkmal": "ebenenform", "text": "Umwandeln: Das Kreuzprodukt u × v ergibt den Normalenvektor. Setz dann den Punkt p ein, das ergibt d." }
+  ],
+  "ag-kreuzprodukt": [
+   { "merkmal": "kreuzprodukt", "text": "a × b steht senkrecht auf a und auf b. So findest du einen Normalenvektor." },
+   { "merkmal": "kreuzprodukt", "text": "a × b = (a₂b₃ − a₃b₂ | a₃b₁ − a₁b₃ | a₁b₂ − a₂b₁)" },
+   { "merkmal": "kreuzprodukt", "text": "Die Länge von a × b ist die Fläche des Parallelogramms. Die Hälfte davon ist das Dreieck." },
+   { "merkmal": "kreuzprodukt", "text": "Beispiel: (2 | 0 | 0) × (0 | 3 | 0) = (0 | 0 | 6). Das Parallelogramm hat die Fläche 6." }
+  ],
+  "ag-lagebeziehungen": [
+   "Zwei Geraden: Ist eine Richtung ein Vielfaches der anderen, zum Beispiel (1 | 2 | 0) und (3 | 6 | 0), sind sie parallel oder gleich.",
+   "Sonst gleichsetzen: Eine Lösung heißt Schnittpunkt, keine Lösung heißt windschief.",
+   { "merkmal": "geradeebene", "text": "Gerade und Ebene: Gerade einsetzen. Ein t heißt Schnittpunkt, kein t heißt parallel, jedes t heißt: Die Gerade liegt in der Ebene." },
+   { "merkmal": "zweiebenen", "text": "Zwei Ebenen: Sind die Normalenvektoren Vielfache, sind sie parallel oder gleich. Sonst schneiden sie sich in einer Geraden." }
+  ],
+  "ag-abstaende": [
+   "Zwei Punkte: Der Abstand ist die Länge des Vektors dazwischen.",
+   { "merkmal": "abstandebene", "text": "Punkt und Ebene ax + by + cz = d: Punkt einsetzen, d abziehen, Betrag nehmen, durch die Länge des Normalenvektors teilen." },
+   { "merkmal": "abstandebene", "text": "Beispiel: Punkt (3 | 1 | 2) und 2x + 2y + z = 1. |6 + 2 + 2 − 1| : 3 = 3." },
+   { "merkmal": "abstandgerade", "text": "Punkt und Gerade: Der kürzeste Weg steht senkrecht auf der Geraden. Er endet am Lotfußpunkt." }
+  ],
+  "ag-lgs": [
+   "Gauß-Verfahren: x aus zwei Gleichungen wegrechnen, dann y aus einer davon. Danach von unten nach oben einsetzen.",
+   "Erlaubt: Gleichungen tauschen, mit einer Zahl außer 0 malnehmen, eine Gleichung zu einer anderen addieren.",
+   "Drei Gleichungen, drei Unbekannte: Die Zeile 0 = 4 heißt keine Lösung. Die Zeile 0 = 0 heißt unendlich viele, wenn sonst nichts widerspricht.",
+   "Beispiel: x + y = 8 und x − y = 2 addieren. 2x = 10, also x = 5 und y = 3."
+  ],
+  "ag-matrizen": [
+   "Matrix mal Vektor: jede Zeile mal den Vektor. [(1 2) ; (0 3)] mal (4 | 1) ergibt (6 | 3).",
+   "A · B geht nur, wenn A so viele Spalten hat wie B Zeilen. Meist ist A · B nicht gleich B · A.",
+   { "merkmal": "uebergang", "text": "Übergangsmatrix: Die Spalte sagt, woher etwas kommt. M · v ist der nächste Schritt, M² · v der übernächste." },
+   { "merkmal": "fixvektor", "text": "Stabile Verteilung: M · v = v. Es ändert sich nichts mehr." }
+  ],
+  "md-informieren": [
+   "Schreib sachlich, meist im Präsens und ohne deine Meinung.",
+   "Wähl nur aus, was zur Aufgabe passt, und nenn die Quelle: Laut M2 …",
+   "Erklär schwierige Wörter gleich danach in einfachen Worten."
+  ],
+  "me-writing-texts": [
+   "Meinung: Sag zuerst, was du denkst (In my opinion, …). Dann ein Absatz für jedes Argument, mit Grund und Beispiel.",
+   "Bericht: simple past und nur Fakten (who, what, where, when, why).",
+   "Geschichte: Zeig Gefühle durch Handlungen. Her hands were shaking.",
+   "Linking words: however, for example, because, on the other hand."
+  ],
+  "me-writing-mail": [
+   "An Freunde: Hi Sam, am Ende Best wishes. Kurzformen wie I’m sind in Ordnung.",
+   "Förmlich mit Namen: Dear Mrs Brown, am Ende Yours sincerely. Ohne Namen: Dear Sir or Madam, am Ende Yours faithfully.",
+   "In förmlichen Briefen keine Kurzformen: I am statt I’m.",
+   "Geh auf jeden Punkt der Aufgabe ein."
+  ],
+  "me-tenses": [
+   "Simple present: oft oder immer (every day). Present progressive: gerade jetzt (now, look). She reads every day. She is reading now.",
+   "Simple past: vorbei, mit yesterday, last week, ago. Present perfect: bis heute, mit since, for, never, yet. I have lived here since 2019.",
+   { "merkmal": "vorvergangenheit", "text": "Past progressive: war gerade im Gange. Past perfect: war noch früher. She had left when I called." },
+   "will: Versprechen oder spontan entschieden. going to: Plan, oder man sieht es kommen."
+  ],
+  "me-if": [
+   "Typ 1, gut möglich: If it snows, we will stay. Typ 0, immer so: If you heat ice, it melts.",
+   { "merkmal": "if2", "text": "Typ 2, nur gedacht: If I had a car, I would drive." },
+   { "merkmal": "if3", "text": "Typ 3, vorbei und nicht mehr zu ändern: If I had known, I would have called." },
+   "In den If-Teil gehört kein will und kein would. Steht er vorn, kommt danach ein Komma."
   ]
  },
  "wie": {
   "md-lesen-literatur": "de-lesen",
   "md-textanalyse": "de-schreiben",
-  "md-informieren": "de-schreiben",
-  "md-eroerterung": "md-stellungnahme",
-  "me-writing-texts": "en-schreiben",
-  "me-writing-mail": "en-schreiben",
-  "me-tenses": "en-grammar",
-  "me-if": "en-grammar"
+  "md-eroerterung": "md-stellungnahme"
  }
 }

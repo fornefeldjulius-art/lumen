@@ -1,6 +1,6 @@
 // Seite „Karte“: Gehirn-Karte mit Themen-Blatt.
 import { store, dayNum, keyToNum } from './store.js';
-import { content } from './content.js';
+import { content, regelFuer } from './content.js';
 import { topicLabel, topicStats, subjectStats, isUnlocked, onMap, extraKind, toggleReview, matchesSubject, refreshSet, inPlan, kidMode } from './learn.js';
 import { planThemen } from './plan.js';
 import { BrainMap, mapSubjects, markIcon, LIT_AT } from './map.js';
@@ -8,7 +8,7 @@ import { farben } from './farben.js';
 import { runSession } from './session.js';
 import { startExam, helpOnce } from './review.js';
 import { navigate, currentPath } from './nav.js';
-import { h, openSheet, closeSheet, empty, row, toast } from './ui.js';
+import { h, openSheet, closeSheet, empty, row, toast, fold, merkListe } from './ui.js';
 
 let view = null, activeMap = null, refresh = null;
 export function renderMap(v) { view = v; karte(); }
@@ -144,7 +144,8 @@ function nodeSheet(id) {
   const b = h('button', 'btn primary wide', count > 1 ? `Üben · ${Math.min(5, count)} Aufgaben` : 'Üben');
   b.disabled = !count;
   b.onclick = () => practice(id, 5);
-  el.append(head, kv, b);
+  const regel = regelFuer(id);
+  el.append(head, kv, ...(regel ? [fold('Regel', merkListe(regel))] : []), b);
   if (!t.special && !kidMode() && count >= 4) {
     const ex = h('button', 'btn wide', 'Prüfungsmodus mit Timer');
     const back = currentPath() || '/karte';

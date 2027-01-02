@@ -141,6 +141,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
   Grenzen stehen oben in `js/tempo.js`, die Obergrenze in `hoechstzahl` in `js/learn.js`.
 - Start vor einer Arbeit: `node tools/ui-vor-arbeit.mjs [Teil|alle] [Bilder-Ordner] [dunkel] [klein] [gross]` stellt das Datum (15 und 4 Tage vorher, am Tag
   davor, am Morgen, am Nachmittag, zwei Arbeiten an einem Tag), spielt Sprint und Abschluss-Test wirklich durch und prüft Kachel, Flamme und Minuten.
+- Merkregeln: Die Sätze stehen in `data/regeln.json` (Aufbau: `content/FORMAT.md`). `node tools/regeln.test.mjs [daten|runde|karte|nirgends|offline]` prüft,
+  ob jede zu einem echten Thema gehört und ob „Regel ansehen“ nur dort steht, wo es darf (etwa drei Minuten, `daten` sofort und ohne Browser).
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über
   simulierte Tage), `node tools/shots.mjs <ordner>` (Handy-Bilder 390 × 844 über Edge; `LUMEN_PAGE=…` für eine
   Testseite, `LUMEN_PWA=1` für den Offline-Test, `LUMEN_HOUR=21` für den Abendmodus, `LUMEN_P2=1` für Lesen/Hören/Schreiben/Album, `LUMEN_DUEL=1` für einen Duell-Rundweg, `LUMEN_CODE` testet zusätzlich die Eingabe des Codes und ist freiwillig).

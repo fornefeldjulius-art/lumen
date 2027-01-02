@@ -525,7 +525,12 @@ button.goal-card { cursor: pointer; }
 .list-area { min-height: 24vh; }
 .card-row .pair-ex { grid-column: 2 / 4; }
 .spick .sol { font-weight: 600; white-space: pre-line; }
-.spick-rules { margin: 0; padding-left: var(--s5); display: grid; gap: var(--s2); }
+.merk-liste { margin: 0; padding-left: var(--s5); display: grid; gap: var(--s2); overflow-wrap: anywhere; }
+/* „Regel ansehen“: Textknopf, der die Merksätze aufklappt */
+.regel-box .link { padding: 0; font-size: var(--t-s); text-align: left; color: var(--text); }
+.regel-box .merk-liste { padding-top: var(--s1); }
+.regel-box.neu { margin: calc(-1 * var(--s2)) 0 var(--s4); }
+.regel-box.neu .merk-liste { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s3) var(--s4) var(--s3) var(--s7); }
 .why-box { margin-top: var(--s4); display: grid; gap: var(--s2); }
 .kv.kv3 { grid-template-columns: 1fr 1fr 1fr; }
 .kv3 b { white-space: nowrap; }

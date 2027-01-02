@@ -22,6 +22,7 @@ export const content = {
   packs: [],     // geladene Lernpakete: { id, titel, stufe, fach, grundlage }
   laenderHinweis: '',
   stoff: {},     // was in welchem Abschluss nicht drankommt (data/stoff.json)
+  regeln: { regeln: {}, wie: {} }, // Merksätze je Thema (data/regeln.json), siehe regelFuer
 };
 
 export async function loadContent() {
@@ -62,7 +63,7 @@ export async function loadContent() {
     laender = (await Promise.all(Object.keys(idx.laender || {}).map(k => getJSON('content/laender/' + k + '.json').catch(() => null)))).filter(l => l && l.quellen);
     setLaender(laender);
   } catch { /* noch keine Länder */ }
-  content.stoff = await getJSON('data/stoff.json').catch(() => ({}));
+  [content.stoff, content.regeln] = await Promise.all([getJSON('data/stoff.json').catch(() => ({})), getJSON('data/regeln.json').catch(() => content.regeln)]);
   // Prüfungsmodule: jede Datei aus data/modules/index.json, fehlerhafte werden übersprungen
   try {
     const idx = await getJSON('data/modules/index.json');
@@ -77,6 +78,9 @@ export async function loadContent() {
 
 // Kennung des Themas, unter der es jetzt läuft (alte Kennungen stehen in Lernständen, Generalproben und Paketen)
 export const themaId = id => content.alias[id] || id;
+
+// Merksätze zu einem Thema: Liste aus Texten und { text, merkmal }, sonst null. „wie“ leiht einem Thema die Sätze eines anderen.
+export const regelFuer = id => { const { regeln, wie } = content.regeln; return regeln[id] || regeln[wie[id]] || null; };
 
 // Ein Lernpaket einhängen: Knoten werden Themen auf der Karte, Aufgaben laufen wie alle anderen
 export function addPack(pack) {

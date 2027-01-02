@@ -1,8 +1,8 @@
 // Spickzettel (#/spickzettel/ID): ruhige Seite für den letzten Abend vor einer Prüfung.
 // Zeiten und Hilfsmittel (nur zentrale Prüfungen), die letzten Fehler mit Lösung und die wichtigsten Regeln (data/regeln.json).
 import { store } from './store.js';
-import { content } from './content.js';
-import { h, pageHead, fold, empty } from './ui.js';
+import { content, regelFuer } from './content.js';
+import { h, pageHead, fold, empty, merkListe } from './ui.js';
 import { navigate } from './nav.js';
 import { examTopics, mistakes, topicStats } from './learn.js';
 import { solutionOf } from './session.js';
@@ -15,13 +15,7 @@ const EARLY = 3; // so viele Tage vorher taucht er auf der Seite der Prüfung au
 export const spickReady = e => { const d = daysLeft(e); return d != null && d >= 0 && d <= EARLY && examTopics(e).length > 0; };
 const MAX_WRONG = 8, MAX_RULES = 8;
 
-let rules = null; // erst laden, wenn jemand die Seite öffnet
-async function loadRules() {
-  if (!rules) rules = await fetch(new URL('../data/regeln.json', import.meta.url), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null);
-  return rules || { regeln: {}, wie: {} };
-}
-
-export async function renderSpick(view, id) {
+export function renderSpick(view, id) {
   const e = store.state.exams.find(x => x.id === id), box = h('div', 'stack fade-in spick');
   view.append(box);
   if (!e) { box.append(pageHead('Spickzettel', { back: ['/pruefen', 'Prüfungen'] }), empty('Diese Prüfung gibt es nicht mehr.', 'Zu den Prüfungen', () => navigate('/pruefen'))); return; }
@@ -46,19 +40,17 @@ export async function renderSpick(view, id) {
   box.append(rulesBox, h('p', null, day === 0 ? 'Du hast genug geübt. Atme ruhig und fang mit dem an, was du sicher kannst.' : 'Einmal in Ruhe durchlesen, dann ist Schluss für heute. Pack deine Tasche und geh rechtzeitig schlafen.'));
 
   // Zuerst die Themen mit offenen Fehlern, dann die schwächsten
-  const R = await loadRules();
-  if (!box.isConnected) return;
   const miss = {}; for (const m of wrong) miss[m.task.topic] = (miss[m.task.topic] || 0) + 1;
   const seen = new Set(), list = [], { ohne } = auswahlZu(e);
   // Merksatz zu einer Aufgabenart, die in dieser Prüfung nicht drankommt: weglassen
   const kommt = l => !l.merkmal || !ohne || ![l.merkmal].flat().every(m => content.stoff.merkmale[m].aufgaben.every(a => ohne.has(a)));
   for (const t of [...topics].sort((a, b) => (miss[b.id] || 0) - (miss[a.id] || 0) || topicStats(a.id).brightness - topicStats(b.id).brightness)) {
-    const key = R.regeln[t.id] ? t.id : R.wie[t.id];
-    if (!key || !R.regeln[key] || seen.has(key)) continue;
-    const lines = R.regeln[key].filter(kommt).map(l => l.text || l);
-    seen.add(key); if (lines.length) list.push({ t, lines });
+    const saetze = regelFuer(t.id);
+    if (!saetze || seen.has(saetze)) continue; // zwei Themen mit denselben Sätzen: nur einmal zeigen
+    const lines = saetze.filter(kommt);
+    seen.add(saetze); if (lines.length) list.push({ t, lines });
   }
-  const card = x => { const c = h('div', 'card stack-s'); c.append(h('h2', null, x.t.name)); const ul = h('ul', 'spick-rules'); ul.append(...x.lines.map(l => h('li', null, l))); c.append(ul); return c; };
+  const card = x => { const c = h('div', 'card stack-s'); c.append(h('h2', null, x.t.name)); c.append(merkListe(x.lines)); return c; };
   if (list.length) {
     const g = h('section', 'group'); g.append(h('h2', 'group-title', 'Merk dir das'), ...list.slice(0, MAX_RULES).map(card)); rulesBox.append(g);
     if (list.length > MAX_RULES) rulesBox.append(fold('Regeln zu den übrigen Themen', list.slice(MAX_RULES).map(card), `${list.length - MAX_RULES} weitere Themen`));
