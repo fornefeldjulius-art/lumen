@@ -385,6 +385,11 @@ html.dark .toast { background: #E9EEF7; color: #0B1630; }
 .duel-p.win b { color: #6EA8FF; text-shadow: 0 0 18px rgba(110,168,255,.6); }
 .duel-vs { font-size: var(--t-2xl); color: #8A94A6; }
 .duel-marks { display: flex; gap: var(--s2); flex: none; }
+.duel-fehler { color: var(--bad); font-size: var(--t-s); }
+.duel-app .btn { align-self: flex-start; }
+/* Hinweis über der Sperre: auf kleinen Handys lässt sich die Sperre dann scrollen */
+.lock.mit-hinweis { align-content: safe center; gap: var(--s5); overflow: auto; }
+.lock .duel-app { width: 100%; max-width: 340px; background: var(--card); }
 .dm { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: var(--t-xs); font-weight: 700; }
 .dm.ok { background: var(--ok-bg); color: var(--ok); }
 .dm.no { background: var(--bad-bg); color: var(--bad); }

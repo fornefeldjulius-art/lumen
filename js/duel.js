@@ -1,11 +1,12 @@
 // Duelle mit Freunden, ganz ohne Server: Das Duell steckt im Link.
-// A spielt 8 Aufgaben und schickt den Link. B öffnet ihn (braucht den Lumen-Code), spielt dieselben
+// A spielt 8 Aufgaben und schickt den Link. B öffnet ihn (braucht den Lumen-Code) oder fügt ihn in der App ein, spielt dieselben
 // 8 Aufgaben und schickt das Ergebnis per Link zurück. Beide sehen dann den Vergleich.
 import { store } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
-import { inPlan, fitsLevel } from './learn.js';
+import { passtZu, topicChosen, planGrade } from './learn.js';
 import { questionText } from './album.js';
+import { imTab } from './homescreen.js';
 import { h, pageHead, row, group, empty, copyText, toast } from './ui.js';
 
 const N = 8;
@@ -45,11 +46,29 @@ export function parseDuel(hash) {
     return { id, ids, a, b };
   } catch { return null; }
 }
+// Duell aus einem eingefügten Text, zum Beispiel einer ganzen Nachricht. Stehen mehrere darin, zählt das letzte, das heil ist.
+// Ergebnis: { d } oder { fehler: Satz für die App }
+export function duelAusText(text) {
+  const links = String(text || '').match(/duell=[A-Za-z0-9_-]+/g) || [];
+  const d = links.map(parseDuel).filter(Boolean).pop();
+  if (d) return { d };
+  if (!String(text || '').trim()) return { fehler: 'Füge zuerst den Link ein.' };
+  return { fehler: links.length || /#duell/.test(text) ? 'Der Duell-Link ist unvollständig. Kopiere die ganze Nachricht oder lass ihn dir nochmal schicken.' : 'Darin steht kein Duell-Link. Kopiere die ganze Nachricht und füge sie hier ein.' };
+}
 
 // ---------- Duell anlegen ----------
-export function pickTasks() {
-  // Nur Stoff meiner Klasse und Fächer, reihum aus den Fächern (Deutsch, Mathe, Englisch zuerst). Eigener Stoff geht
-  // nicht: den kennt das andere Handy nicht. Reicht es nicht für 8 Aufgaben, kommen weitere Fächer meiner Klasse dazu.
+// Profil, nach dem die Aufgaben gewählt werden: das mit der niedrigeren Klasse. Den Stoff kennen beide. Von der anderen Person ist nur die
+// Klasse bekannt, deshalb gilt für sie meine Schulform. klasse 0: nicht mehr in der Schule, dann zählt mein Stoff.
+function gemeinsam(klasse) {
+  const p = store.state.profile;
+  if (!klasse || (p && p.stage !== 'studium' && klasse >= planGrade())) return p;
+  const school = !p || !p.school || p.school === 'Berufskolleg' ? 'Sonstige' : p.school; // Berufskolleg hat eigene Klassen
+  return { ...p, school, grade: klasse, stage: klasse <= 4 ? 'grundschule' : klasse <= 10 ? 'sek1' : 'oberstufe' };
+}
+export function pickTasks(klasse = 0) {
+  // Nur Stoff, der zu beiden passt, aus meinen Fächern, reihum aus den Fächern (Deutsch, Mathe, Englisch zuerst). Eigener Stoff geht
+  // nicht: den kennt das andere Handy nicht. Reicht es nicht für 8 Aufgaben, kommen weitere Fächer dieser Klasse dazu.
+  const profil = gemeinsam(klasse), passt = t => passtZu(t, profil);
   const fill = (ok, out, used) => {
     const pools = {};
     for (const t of content.topics) {
@@ -67,8 +86,8 @@ export function pickTasks() {
     return out;
   };
   const used = new Set();
-  const out = fill(inPlan, [], used);
-  if (out.length < N) fill(fitsLevel, out, used);
+  const out = fill(t => passt(t) && topicChosen(t), [], used);
+  if (out.length < N) fill(passt, out, used);
   return out.sort(() => Math.random() - 0.5);
 }
 const duels = () => store.state.duels || (store.state.duels = {});
@@ -97,6 +116,29 @@ function askName(ui) {
   });
 }
 
+// ---------- Klasse der anderen Person ----------
+// Freiwillig: Die eigene ist vorausgewählt. Die Angabe wird nicht gespeichert und steht nicht im Link.
+function askKlasse(ui) {
+  return new Promise(resolve => {
+    const p = store.state.profile || {}, fertig = ['studium', 'beruf'].includes(p.stage), von = p.grade <= 4 ? 1 : 5;
+    let wahl = fertig ? 0 : p.grade || 10;
+    const el = h('div', 'stack'), c = h('div', 'choices grid5'), alle = [];
+    const knopf = (wert, text, cls = 'choice') => {
+      const b = h('button', cls + (wert === wahl ? ' sel' : ''), text);
+      b.setAttribute('aria-pressed', String(wert === wahl));
+      b.onclick = () => { wahl = wert; alle.forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', String(x === b)); }); };
+      alle.push(b);
+      return b;
+    };
+    for (let g = von; g <= 13; g++) c.append(knopf(g, String(g)));
+    const los = h('button', 'btn primary wide', 'Los geht’s');
+    los.onclick = () => ui.closeSheet(() => resolve(wahl)); // erst weiter, wenn das Blatt zu ist
+    el.append(h('h2', null, 'In welcher Klasse ist die andere Person?'), h('p', 'muted small', 'Dann passen die Aufgaben zu euch beiden. Du weißt es nicht? Lass es einfach so.'),
+      c, knopf(0, 'Nicht mehr in der Schule'), los);
+    ui.openSheet(el);
+  });
+}
+
 function play(ids, onDone) {
   const t0 = Date.now();
   runSession({
@@ -111,8 +153,8 @@ function play(ids, onDone) {
 }
 
 export async function startNewDuel(ui) {
-  const name = await askName(ui);
-  const d = { id: Math.random().toString(36).slice(2, 10), ids: pickTasks(), created: Date.now() };
+  const name = await askName(ui), klasse = await askKlasse(ui);
+  const d = { id: Math.random().toString(36).slice(2, 10), ids: pickTasks(klasse), created: Date.now() };
   play(d.ids, res => {
     if (!res) { ui.go('duell'); return; }
     d.a = { n: name, ...res }; d.role = 'a';
@@ -121,18 +163,58 @@ export async function startNewDuel(ui) {
   });
 }
 
-// Link geöffnet
+// Link geöffnet oder eingefügt. Ergebnis: true, wenn das Duell schon da war und nichts Neues dazukam
 export function receiveDuel(d, ui) {
   const mine = getDuel(d.id);
   if (mine) {
     // eigenes Duell: Antwort von B übernehmen
-    if (mine.role === 'a' && d.b && !mine.b) { mine.b = d.b; store.save(); toast(`${d.b.n} hat geantwortet.`); }
+    const neu = mine.role === 'a' && d.b && !mine.b;
+    if (neu) { mine.b = d.b; store.save(); toast(`${d.b.n} hat geantwortet.`); }
     ui.go('duell', d.id);
-    return;
+    return !neu;
   }
-  if (d.a && d.b) { duels()[d.id] = { ...d, role: 'x', created: Date.now() }; store.save(); ui.go('duell', d.id); return; }
+  if (d.a && d.b) { duels()[d.id] = { ...d, role: 'x', created: Date.now() }; store.save(); ui.go('duell', d.id); return false; }
   duels()[d.id] = { ...d, role: 'b', created: Date.now(), b: null }; store.save();
   ui.go('duell', d.id);
+  return false;
+}
+
+// ---------- Link einfügen ----------
+// Auf dem iPhone öffnen Links aus Nachrichten nie in der App auf dem Home-Bildschirm. So kommt das Duell trotzdem hinein.
+function linkEinfuegen(ui) {
+  const el = h('div', 'stack'), ta = h('textarea', 'answer-area'), err = h('p', 'duel-fehler'), b = h('button', 'btn primary wide', 'Duell öffnen');
+  ta.rows = 4; ta.placeholder = 'Hier einfügen'; ta.spellcheck = false; ta.autocapitalize = 'off'; ta.autocomplete = 'off';
+  ta.setAttribute('aria-label', 'Nachricht mit dem Duell-Link');
+  err.setAttribute('aria-live', 'polite');
+  ta.oninput = () => { err.textContent = ''; };
+  b.onclick = () => {
+    const { d, fehler } = duelAusText(ta.value);
+    if (!d) { err.textContent = fehler; return; }
+    ui.closeSheet(() => { if (receiveDuel(d, ui)) toast('Dieses Duell hast du schon.'); });
+  };
+  el.append(h('h2', null, 'Link einfügen'), h('p', 'muted small', 'Kopiere die ganze Nachricht mit dem Duell-Link und füge sie hier ein.'), ta, err, b);
+  ui.openSheet(el);
+}
+
+// Duell-Link im Browser geöffnet, auf iPhone oder iPad: Die App auf dem Home-Bildschirm hat einen eigenen Speicher. link: Funktion, die
+// den Link liefert. null, wenn der Hinweis hier nicht passt
+export function appHinweis(link) {
+  if (!imTab()) return null;
+  const c = h('div', 'backup-note duel-app'), b = h('button', 'btn small-btn', 'Link kopieren');
+  b.type = 'button';
+  b.onclick = async () => {
+    if (await copyText(link())) { b.textContent = 'Link kopiert'; return; }
+    const ta = h('textarea', 'answer-area'); ta.readOnly = true; ta.rows = 3; ta.value = link(); b.replaceWith(ta); ta.select(); // zum Markieren
+  };
+  c.append(h('p', 'small', 'Du hast Lumen auf dem Home-Bildschirm? Dann kopiere den Link und füg ihn dort unter Duell ein.'), b);
+  return c;
+}
+
+// ---------- Löschen ----------
+function loeschen(d, ui) {
+  if (!confirm(d.role === 'a' ? 'Dieses Duell löschen? Es hat noch niemand geantwortet.' : `Das Duell von ${d.a.n} löschen? Du hast es noch nicht gespielt.`)) return;
+  delete duels()[d.id]; store.save();
+  ui.go('duell');
 }
 
 // ---------- Ansicht ----------
@@ -141,14 +223,23 @@ function duelOverview(view, ui) {
   const box = h('div', 'stack fade-in');
   const list = duelList();
   box.append(pageHead('Duell', { back: ['/profil', 'Profil'], sub: 'Dieselben Aufgaben für euch beide. Wer hat mehr richtig?' }));
-  const start = () => startNewDuel(ui);
-  if (!list.length) { box.append(empty('Noch keine Duelle. Fordere eine Freundin oder einen Freund heraus.', 'Duell starten', start, true)); view.append(box); return; }
+  const start = () => startNewDuel(ui), ein = h('button', 'btn wide', 'Link einfügen');
+  ein.onclick = () => linkEinfuegen(ui);
+  if (!list.length) { box.append(empty('Noch keine Duelle. Fordere eine Freundin oder einen Freund heraus.', 'Duell starten', start, true), ein); view.append(box); return; }
   const b = h('button', 'btn primary wide', 'Duell starten'); b.onclick = start;
-  box.append(b);
+  box.append(b, ein);
   const open = list.filter(isOpen), rest = list.filter(d => !isOpen(d));
   const line = d => row({ title: duelStatus(d), sub: d.created > 1e12 ? new Date(d.created).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' }) : '', onClick: () => ui.go('duell', d.id) });
-  if (open.length) box.append(group('Wartet auf dich', open.map(line)));
-  if (rest.length) box.append(group('Deine Duelle', rest.slice(0, 20).map(line)));
+  // Ohne Ergebnis von beiden ist ein Duell offen und lässt sich löschen
+  const mitLoeschen = d => {
+    if (d.b) return line(d);
+    const w = h('div', 'row-pair'), x = h('button', 'link', 'Löschen');
+    x.setAttribute('aria-label', `Duell löschen: ${duelStatus(d)}`); x.onclick = () => loeschen(d, ui);
+    w.append(line(d), x);
+    return w;
+  };
+  if (open.length) box.append(group('Wartet auf dich', open.map(mitLoeschen)));
+  if (rest.length) box.append(group('Deine Duelle', rest.slice(0, 20).map(mitLoeschen)));
   view.append(box);
 }
 
@@ -159,6 +250,8 @@ export function renderDuel(view, id, ui) {
   const head = (title, sub = '') => pageHead(title, { back: ['/duell', 'Duelle'], sub });
   if (!d) { box.append(head('Duell'), empty('Dieses Duell gibt es nicht mehr.', 'Zu den Duellen', () => ui.go('duell'))); view.append(box); return; }
   const me = store.state.settings.name || 'Du';
+  const hinweis = d.role === 'x' || (d.role === 'b' && !d.b) ? appHinweis(() => duelLink(d)) : null; // nur, wo ein Link hierher geführt hat
+  if (hinweis) box.append(hinweis);
 
   // B hat noch nicht gespielt
   if (d.role === 'b' && !d.b) {
@@ -182,7 +275,7 @@ export function renderDuel(view, id, ui) {
   if (d.role === 'a' && !d.b) {
     box.append(head(`${score(d.a)} von ${d.ids.length} richtig`, `In ${fmtTime(d.a.t)}. Schick den Link an eine Freundin oder einen Freund. Wer mehr richtig hat, gewinnt.`));
     box.append(shareButton(d, `Lumen-Duell: Ich habe ${score(d.a)} von ${d.ids.length}. Schaffst du mehr?`, 'Herausforderung senden'));
-    box.append(h('p', 'muted small', 'Wer den Link öffnet, braucht den Lumen-Code. Das Ergebnis kommt als Link zurück: einfach öffnen.'));
+    box.append(h('p', 'muted small', 'Wer den Link öffnet, braucht den Lumen-Code. Das Ergebnis kommt als Link zurück. Liegt Lumen auf deinem Home-Bildschirm, füg ihn dort unter Duell ein. Sonst öffne ihn einfach.'));
     box.append(questionList(d));
     view.append(box);
     return;

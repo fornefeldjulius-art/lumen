@@ -5,7 +5,7 @@ import { loadContent, content, syncOwn } from './content.js';
 import { migrateToFsrs, migrateThemen, refreshUnlocks, kidMode } from './learn.js';
 import { startRouter, navigate, currentPath, overlayOpen, onOverlaysClosed } from './nav.js';
 import { h, openSheet, closeSheet, backBar, toast } from './ui.js';
-import { parseDuel, receiveDuel, renderDuel } from './duel.js';
+import { parseDuel, receiveDuel, renderDuel, appHinweis } from './duel.js';
 import { renderHome, renderResult } from './home.js';
 import { renderKennen } from './kennen.js';
 import { renderMap, destroyMap } from './mapview.js';
@@ -46,7 +46,13 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:' && (!['localho
 // beim nächsten Start oder beim Zurückkehren (checkFresh). Beim allerersten Besuch gab es vorher keine Fassung, da ist nichts zu tun.
 let neueFassung = false;
 if (navigator.serviceWorker?.controller) navigator.serviceWorker.addEventListener('controllerchange', () => { neueFassung = true; });
-lockOpen().then(open => (open ? start() : showLock(start)));
+lockOpen().then(open => {
+  if (open) return start();
+  // Duell-Link auf dem iPhone im Browser: Wer die App hat, braucht den Code hier gar nicht erst einzugeben
+  const hinweis = location.hash.startsWith('#duell=') && appHinweis(() => location.href);
+  if (hinweis) { const sperre = document.getElementById('lock'); sperre.classList.add('mit-hinweis'); sperre.prepend(hinweis); }
+  showLock(start);
+});
 
 async function start() {
   addEventListener('lumen-nicht-gespeichert', () => toast('Dein Fortschritt konnte gerade nicht gespeichert werden. Sichere ihn unter „Profil → Einstellungen“.'));

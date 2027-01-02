@@ -30,8 +30,9 @@ die heller leuchtet, je mehr du kannst. Reines HTML, CSS und JavaScript, ohne Se
 
 Unter **Profil → Duell** spielst du 8 Aufgaben und schickst den Link (WhatsApp, iMessage …). Wer ihn öffnet,
 braucht den Lumen-Code, spielt dieselben Aufgaben und schickt das Ergebnis als Link zurück. Öffne ihn, dann siehst du
-den Vergleich. Es gibt keinen Server: alles steckt im Link. Hinweis fürs iPhone: Links aus Nachrichten öffnen in Safari,
-nicht in der App auf dem Home-Bildschirm.
+den Vergleich. Es gibt keinen Server: alles steckt im Link. Auf dem iPhone öffnen Links aus Nachrichten in Safari, nicht
+in der App auf dem Home-Bildschirm. Dafür gibt es unter **Duell** den Knopf **Link einfügen**: ganze Nachricht kopieren,
+einfügen, fertig. Vor dem Start fragt Lumen nach der Klasse der anderen Person, damit die Aufgaben zu beiden passen.
 
 ## Lernpakete und Länder-Profile (Lernstoff-Plan)
 
@@ -145,6 +146,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
   Nummer der Fassung im Text trägt `werkstatt/paket.mjs` beim Packen aus `sw.js` in `js/meldung.js` ein.
 - Rückmeldung zu eigenen Texten (`js/rueckmeldung.js`): `node tools/rueckmeldung.test.mjs [text|seite]` prüft Teilen, Kopieren und Notizen, mit `muster`
   zeigt er den kopierten Text für eine deutsche und eine englische Aufgabe. Lumen selbst verschickt nichts.
+- Duelle (`js/duel.js`): `node tools/duell.test.mjs [klassen|weg|hinweis|seiten]` prüft Link einfügen, den ganzen Weg von A nach B und zurück, Löschen,
+  den Hinweis im Safari-Tab und ob die Aufgaben zu beiden Klassen passen (etwa zwei Minuten, `klassen` ohne Browser).
 - Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
 - Wiederholungen: `node tools/wiederholungen.test.mjs` spielt 16 Wochen in Klasse 5, 10 und 12 nach und prüft, ob der Berg klein bleibt (etwa 10 Sekunden,
   ohne Browser). Ab wann Fälliges mehr Zeit bekommt, steht in `STAU` in `js/learn.js`.
