@@ -16,6 +16,7 @@ import { h, pageHead, openSheet, closeSheet } from './ui.js';
 import { profile, laterQuestion, askLater, postponeLater, LATER_TITLES } from './profile.js';
 import { exportProgress } from './hub.js';
 import { hinweisKarte } from './homescreen.js';
+import { schuljahrKarte } from './schuljahr.js';
 import { flameButton, flameNote, celebrateIfDue } from './flame.js';
 
 let view = null;
@@ -28,7 +29,7 @@ export function renderResult(v) { view = v; const day = today0(); if (day && day
 
 // ---------- Start ----------
 // Immer da: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung (im Kindermodus nur Flamme, Begrüßung,
-// „Los geht’s“ und Ring). Dazu kommen nur, wenn sie passen: der Hinweis zum Home-Bildschirm, der Stand des Fahrplans, die Schreibaufgabe dieser
+// „Los geht’s“ und Ring). Dazu kommen nur, wenn sie passen: die Frage zum neuen Schuljahr, der Hinweis zum Home-Bildschirm, der Stand des Fahrplans, die Schreibaufgabe dieser
 // Woche und kurz vor einer Prüfung mit eigenem Stoff „Alle durchgehen“. Es steht vor der Kachel „Nächste Prüfung“, also auch vor dem Sprint.
 // Die Kachel selbst bietet an, was heute für die Prüfung ansteht: Sprint, Abschluss-Test oder Spickzettel (heuteDran).
 function heute(arg) {
@@ -80,7 +81,8 @@ function heute(arg) {
     goal.classList.toggle('breit', breit);
     if (breit) goal.prepend(m); else goal.append(m); // steht etwas an, kommt die Kachel vor den Ring: auf kleinen Handys sieht man sie sonst nicht
   }
-  const hinweis = arg === 'los' ? null : hinweisKarte('start', exportProgress); // bei „los“ geht sofort die Übung auf
+  // bei „los“ geht sofort die Übung auf. Die Frage zum neuen Schuljahr geht vor, der Hinweis kommt beim nächsten Mal.
+  const hinweis = arg === 'los' ? null : schuljahrKarte(() => go('heute')) || hinweisKarte('start', exportProgress);
   box.append(headRow(), ...(hinweis ? [hinweis] : []), card, goal);
   view.append(box);
 }

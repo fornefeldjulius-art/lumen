@@ -131,6 +131,20 @@ export function klassenHinweis(p, { alle = false, sj = schuljahr() } = {}) {
   return out.join(' ');
 }
 
+// ---------- Neues Schuljahr ----------
+// p.sj: das Schuljahr, für das die Klasse im Profil stimmt. Ergebnis: { klasse, stufen } für das laufende Schuljahr oder null, wenn nichts zu
+// fragen ist. klasse: so viele Klassen weiter, wie Schuljahre vergangen sind. stufen ist leer, wenn es sie an dieser Schule gibt. Sonst stehen
+// dort die Stufen, in denen es weitergeht, nach der letzten Klasse bis zum Abitur nur noch Studium und Ausbildung.
+export function naechsteKlasse(p, sj = schuljahr()) {
+  if (!p || !p.sj || sj <= p.sj || !(inSchule(p) || p.stage === 'grundschule') || (p.school === 'Berufskolleg' && p.track !== 'bg')) return null;
+  const klasse = p.grade + sj - p.sj, da = klassen(p, { alle: true, sj });
+  if (da.includes(klasse)) return { klasse, stufen: [] };
+  const fertig = klasse > 13 || (p.stage !== 'grundschule' && schule(p).abi);
+  return { klasse, stufen: fertig ? ['studium', 'beruf'] : klasse <= 10 ? ['sek1'] : ['oberstufe', 'studium', 'beruf'] };
+}
+// Reihenfolge der Klassen, Studium und Ausbildung kommen nach der Schule
+export const rang = p => (inSchule(p) || p.stage === 'grundschule' ? p.grade : 14);
+
 // ---------- Was gehört zu diesem Profil? ----------
 // Klasse, nach der Themen und Module gewählt werden. Beruf und Bildungsgänge bis zum mittleren Abschluss zählen als Klasse 10.
 export function stoffKlasse(p) {

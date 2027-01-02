@@ -559,6 +559,8 @@ export function sanitizeProfile(p) {
     niveau: Object.fromEntries(Object.entries(isObj(p.niveau) ? p.niveau : {}).filter(([k, v]) => idOk(k) && ['eA', 'gA'].includes(v)).slice(0, 24)),
     gesehen: Array.isArray(p.gesehen) ? list(p.gesehen, 80) : null,
     // Fragen, die nach dem schnellen Start später einzeln kommen
+    // Schuljahr, für das die Klasse stimmt (Jahr, in dem es begonnen hat, 0 = noch nie gemerkt), wie oft „Noch nicht“ und ab welchem Tag wieder gefragt wird
+    sj: Math.round(num(p.sj, 0, 2100)), sjNein: Math.round(num(p.sjNein, 0, 9)), sjAb: num(p.sjAb),
     later: list(p.later, 10, 20).filter(k => ['minutes', 'exams', 'difficulties', 'name', 'land'].includes(k)), laterDay: num(p.laterDay),
   };
 }

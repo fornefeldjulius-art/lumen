@@ -159,6 +159,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Merklisten und Rechenketten: Liste, Frage und Erklärung würfelt `js/merkstoff.js` beim Öffnen, die Wörter stehen in `data/merkvorrat.json`. Nach jeder
   Änderung daran `node tools/merkstoff.test.mjs` (wenige Sekunden, ohne Browser, mit `beispiele` zeigt er Listen) und
   `node tools/ui-merkstoff.mjs [Bilder-Ordner] [dunkel] [klein]` (in der Oberfläche, etwa eine halbe Minute).
+- Neues Schuljahr: `node tools/schuljahr.test.mjs` prüft mit gestelltem Datum, wann Lumen nach der neuen Klasse fragt, und spielt Wechsel nach (60 Tage lernen,
+  30 Tage weiter, ohne Browser, `tage` zeigt jeden Tag). Dazu `node tools/ui-schuljahr.mjs [Bilder-Ordner] [dunkel] [klein]` (in der Oberfläche).
 - Merkregeln: Die Sätze stehen in `data/regeln.json` (Aufbau: `content/FORMAT.md`). `node tools/regeln.test.mjs [daten|runde|karte|nirgends|offline]` prüft,
   ob jede zu einem echten Thema gehört und ob „Regel ansehen“ nur dort steht, wo es darf (etwa drei Minuten, `daten` sofort und ohne Browser).
 - Tests: `tools/selftest.html` (jede Aufgabe richtig und falsch beantworten), `tools/learntest.html` (Lernlogik über

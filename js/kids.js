@@ -3,6 +3,7 @@ import { store, dayNum, keyToNum } from './store.js';
 import { content } from './content.js';
 import { h, pageHead, toast } from './ui.js';
 import { navigate } from './nav.js';
+import { setzeKlasse } from './profile.js';
 import { kidMode, topicStats, onMap, isUnlocked, resetUnstartedRound, refreshUnlocks } from './learn.js';
 
 // ---------- Vorlesen (Sprachausgabe des Geräts, Deutsch) ----------
@@ -91,7 +92,7 @@ export function renderParents(view) {
   set.append(
     row('Tägliche Lernzeit', [[5, '5 Minuten'], [10, '10 Minuten']], p.minutes, v => (p.minutes = v)),
     row('Vorlesen', [[true, 'An'], [false, 'Aus']], !!p.readAloud, v => (p.readAloud = v)),
-    row('Klasse', [[1, '1'], [2, '2'], [3, '3'], [4, '4']], p.grade, v => (p.grade = v)),
+    row('Klasse', [[1, '1'], [2, '2'], [3, '3'], [4, '4']], p.grade, v => { const satz = setzeKlasse(v); if (satz) toast(satz); }),
     row('Ansicht', [[true, 'Kindermodus'], [false, 'Normal']], kidMode(), v => { p.kidMode = v; setTimeout(() => navigate('/eltern'), 0); }),
   );
   if (!canSpeakDe()) set.append(h('p', 'muted small', 'Dieses Gerät unterstützt keine Sprachausgabe.'));
