@@ -151,6 +151,8 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Lernzeit: `node tools/lernzeit.test.mjs` spielt drei Menschen je 21 Tage nach und prüft, ob die Runde so lange dauert, wie es auf dem Start steht
   (gut eine Minute, ohne Browser). `node tools/ui-lernzeit.mjs [Bilder-Ordner] [dunkel] [klein]` prüft dasselbe in der Oberfläche. Startwerte und
   Grenzen stehen oben in `js/tempo.js`, die Obergrenze in `hoechstzahl` in `js/learn.js`.
+- Erster Start: `node tools/kennen.test.mjs [regeln|wege|bilder|alles] [Bilder-Ordner] [dunkel] [klein]` spielt den Weg eines neuen Nutzers durch (Klasse 2, 5, 10,
+  12, Studium, überspringen, nachholen, gut eine Minute). Bei jeder Änderung an der Einrichtung, am Einstufungstest oder am Start mitlaufen lassen.
 - Niveau: `node tools/niveau.test.mjs` spielt Schüler mit 95, 75 und 50 % richtigen Antworten je 30 Tage nach und prüft, wie viele leichte, mittlere und
   schwere Aufgaben sie bekommen (wenige Sekunden, ohne Browser). Ab wann es schwerer wird, steht in `ERWARTET` in `js/learn.js`, ab wann der Knopf
   „Tipp“ kommt, in `TIPP`. Beides hängt zusammen.

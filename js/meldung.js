@@ -6,7 +6,7 @@ import { store, dayNum } from './store.js';
 import { h, toast, copyText } from './ui.js';
 
 // Nummer dieser Fassung. werkstatt/paket.mjs trägt sie beim Packen aus sw.js ein, beim Entwickeln bleibt die 0.
-export const FASSUNG = 54;
+export const FASSUNG = 55;
 const PROBE = 'Generalprobe'; // steht als Thema bei Meldungen aus der Generalprobe (js/app.js)
 
 export function merkeMeldung({ id, topic = '', q = '', kind, note = '' }) {

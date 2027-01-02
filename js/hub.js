@@ -359,8 +359,8 @@ export function renderAdvanced(view, stelle = '') {
   for (const [l, v] of [['Tagesrunden', daysDone], ['Antworten', answers], ['Aufgaben gesehen', `${seen} von ${alle.length}`]]) { const it = h('div', 'list-item'); it.append(h('span', null, l), h('span', 'pct', String(v))); list.append(it); }
   box.append(pageHead('Erweitert', { back: ['/einstellungen', 'Einstellungen'] }),
     profilesFold(), kalender, reportsFold(),
-    keepFold('Einstufungstest wiederholen', [text('10 Aufgaben aus deinen Fächern. Danach startet Lumen wieder auf deinem Niveau. Dein Fortschritt bleibt erhalten.'),
-      button('Test starten', () => placementTest(ok => { if (ok) toast('Startniveau aktualisiert.'); navigate('/erweitert', { replace: true }); }))], 'Startniveau neu bestimmen'),
+    keepFold(`Einstufungstest ${profile().placed ? 'wiederholen' : 'machen'}`, [text(`10 Aufgaben aus deinen Fächern. Danach startet Lumen ${profile().placed ? 'wieder ' : ''}auf deinem Niveau. Dein Fortschritt bleibt erhalten.`),
+      button('Test starten', () => placementTest(ok => { if (ok) toast('Startniveau aktualisiert.'); navigate('/erweitert', { replace: true }); }))], profile().placed ? 'Startniveau neu bestimmen' : 'Startniveau bestimmen'),
     keepFold('Erste-Schritte-Hinweise', [text('Die kurzen Erklärungen beim ersten Öffnen einer Seite.'),
       button('Hinweise wieder zeigen', () => { s.settings.help = []; store.save(); toast('Die Hinweise erscheinen beim nächsten Öffnen wieder.'); })], 'Kurze Erklärungen wieder zeigen'),
     keepFold('Bisher', list, 'Deine Zahlen seit dem Start'));

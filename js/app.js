@@ -7,6 +7,7 @@ import { startRouter, navigate, currentPath, overlayOpen, onOverlaysClosed } fro
 import { h, openSheet, closeSheet, backBar, toast } from './ui.js';
 import { parseDuel, receiveDuel, renderDuel } from './duel.js';
 import { renderHome, renderResult } from './home.js';
+import { renderKennen } from './kennen.js';
 import { renderMap, destroyMap } from './mapview.js';
 import { renderRepeat } from './repeat.js';
 import { renderFlame } from './flame.js';
@@ -151,12 +152,12 @@ function watch() {
 
 const TABS = ['heute', 'karte', 'pruefen', 'album', 'profil', 'eltern'];
 // Seiten ohne eigenen Tab: welcher Tab leuchtet
-const TAB_OF = { ergebnis: 'heute', flamme: 'heute', fokus: 'heute', wiederholen: 'karte', pruefung: 'pruefen', modul: 'pruefen', fahrplan: 'pruefen', generalprobe: 'pruefen', spickzettel: 'pruefen', angaben: 'profil', einstellungen: 'profil', erweitert: 'profil', rueckblick: 'profil', stoff: 'profil', hilfe: 'profil', duell: 'profil', fehler: 'profil', suche: 'profil' };
+const TAB_OF = { ergebnis: 'heute', kennenlernen: 'heute', flamme: 'heute', fokus: 'heute', wiederholen: 'karte', pruefung: 'pruefen', modul: 'pruefen', fahrplan: 'pruefen', generalprobe: 'pruefen', spickzettel: 'pruefen', angaben: 'profil', einstellungen: 'profil', erweitert: 'profil', rueckblick: 'profil', stoff: 'profil', hilfe: 'profil', duell: 'profil', fehler: 'profil', suche: 'profil' };
 // Alte Adressen
 const ALIAS = { zap: 'pruefen', mehr: 'profil' };
 // Alle Seiten: Name in der Adresse (#/name/arg/sub) → zeichnet in view
 const PAGES = {
-  heute: a => renderHome(view, a), ergebnis: () => renderResult(view), flamme: () => renderFlame(view), fokus: () => renderFocus(view),
+  heute: a => renderHome(view, a), ergebnis: () => renderResult(view), kennenlernen: () => renderKennen(view), flamme: () => renderFlame(view), fokus: () => renderFocus(view),
   karte: () => renderMap(view), wiederholen: a => renderRepeat(view, a),
   pruefen: () => { renderTrainer(view); addHelp('pruefen', 1); }, pruefung: a => { renderExamEdit(view, a); addHelp('arbeit', 1); }, modul: (a, sub) => renderModule(view, a, sub), fahrplan: () => renderPlan(view), generalprobe: (a, sub) => (FAECHER.some(f => f[0] === a) ? renderProbe(view, a, sub) : renderGeneralprobe(view, a, sub)), spickzettel: a => renderSpick(view, a),
   album: () => { renderAlbum(view, { openSheet }); addHelp('album', 1); },
@@ -184,9 +185,10 @@ function render(path) {
   view.className = 'view' + (tab === 'karte' ? ' full' : '');
   view.innerHTML = '';
   window.scrollTo(0, 0);
-  tabbar.hidden = tab === 'einrichtung';
+  const ohneLeiste = tab === 'einrichtung' || tab === 'kennenlernen';
+  tabbar.hidden = ohneLeiste;
   PAGES[tab](arg, sub);
-  if (!TABS.includes(tab) && tab !== 'einrichtung' && !view.querySelector('.back')) view.prepend(backBar('/heute', 'Start'));
+  if (!TABS.includes(tab) && !ohneLeiste && !view.querySelector('.back')) view.prepend(backBar('/heute', 'Start'));
 }
 
 // Kurze Hilfe beim ersten Öffnen (erscheint nur einmal)

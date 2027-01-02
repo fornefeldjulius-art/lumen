@@ -16,6 +16,7 @@ import { h, pageHead, openSheet, closeSheet } from './ui.js';
 import { profile, laterQuestion, askLater, postponeLater, LATER_TITLES } from './profile.js';
 import { exportProgress } from './hub.js';
 import { hinweisKarte } from './homescreen.js';
+import { kennenKarte, kennenRunde, starteKennen, ergebnisSatz, ERGEBNIS_TITEL } from './kennen.js';
 import { schuljahrKarte } from './schuljahr.js';
 import { flameButton, flameNote, celebrateIfDue } from './flame.js';
 
@@ -29,7 +30,8 @@ export function renderResult(v) { view = v; const day = today0(); if (day && day
 
 // ---------- Start ----------
 // Immer da: Flamme, Begrüßung, „Weiter lernen“, Umschalter, Fokus, Tagesziel-Ring, nächste Prüfung (im Kindermodus nur Flamme, Begrüßung,
-// „Los geht’s“ und Ring). Dazu kommen nur, wenn sie passen: die Frage zum neuen Schuljahr, der Hinweis zum Home-Bildschirm, der Stand des Fahrplans, die Schreibaufgabe dieser
+// „Los geht’s“ und Ring). Dazu kommen nur, wenn sie passen: die Frage zum neuen Schuljahr, der Hinweis zum Home-Bildschirm oder zur
+// Kennenlern-Runde, der Stand des Fahrplans, die Schreibaufgabe dieser
 // Woche und kurz vor einer Prüfung mit eigenem Stoff „Alle durchgehen“. Es steht vor der Kachel „Nächste Prüfung“, also auch vor dem Sprint.
 // Die Kachel selbst bietet an, was heute für die Prüfung ansteht: Sprint, Abschluss-Test oder Spickzettel (heuteDran).
 function heute(arg) {
@@ -40,7 +42,7 @@ function heute(arg) {
   const done = !!(day && day.done);
   const nurProbe = done && !day.total && !!day.extra; // Tagesziel mit Generalprobe oder Abschluss-Test erreicht: die Tagesrunde bleibt möglich
   if (arg === 'los') {
-    // nach dem schnellen Start: sofort die erste Aufgabe
+    // von der Flamme oder dem Album: sofort die erste Aufgabe
     history.replaceState(null, '', '#/heute');
     if (!done || nurProbe) setTimeout(startDaily, 0);
   }
@@ -60,9 +62,9 @@ function heute(arg) {
   else if (done && !day.bonus) { sub = bonusText(); action = startBonus; }
   else if (done) { title = 'Für heute geschafft'; sub = 'Ergebnis ansehen'; action = () => go('ergebnis'); }
   else if (onlyRiddle) sub = 'Nur noch das Tagesrätsel';
-  else if (doneN > 0) sub = `${isWeek ? 'Wochen-Check' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft`;
+  else if (doneN > 0) sub = `${isWeek ? 'Wochen-Check' : kennenRunde() ? 'Kennenlern-Runde' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft`;
   else {
-    const normal = isWeek ? 'Wochen-Check · Sonntag' : `Tagesrunde · ca. ${mins} Minuten`;
+    const normal = isWeek ? 'Wochen-Check · Sonntag' : `${kennenRunde() ? 'Kennenlern-Runde' : 'Tagesrunde'} · ca. ${mins} Minuten`;
     sub = frei ? 'Hat heute Zeit bis nach der Prüfung' : normal;
     if (frei) { const um = new Date(); um.setHours(FREI_BIS, 0, 1, 0); setTimeout(() => { if (btn.isConnected) btn.lastChild.textContent = normal; }, um.getTime() - Date.now()); } // Seite bleibt offen
   }
@@ -81,8 +83,8 @@ function heute(arg) {
     goal.classList.toggle('breit', breit);
     if (breit) goal.prepend(m); else goal.append(m); // steht etwas an, kommt die Kachel vor den Ring: auf kleinen Handys sieht man sie sonst nicht
   }
-  // bei „los“ geht sofort die Übung auf. Die Frage zum neuen Schuljahr geht vor, der Hinweis kommt beim nächsten Mal.
-  const hinweis = arg === 'los' ? null : schuljahrKarte(() => go('heute')) || hinweisKarte('start', exportProgress);
+  // bei „los“ geht sofort die Übung auf. Die Frage zum neuen Schuljahr geht vor, ein Hinweis kommt beim nächsten Mal.
+  const hinweis = arg === 'los' ? null : schuljahrKarte(() => go('heute')) || hinweisKarte('start', exportProgress) || kennenKarte();
   box.append(headRow(), ...(hinweis ? [hinweis] : []), card, goal);
   view.append(box);
 }
@@ -175,6 +177,7 @@ function placeToggle(onChange) {
 }
 
 function startDaily() {
+  if (kennenRunde()) { starteKennen(); return; } // angefangen und unterbrochen
   const key = dayKey();
   let round = store.state.round;
   if (!round || round.date !== key) round = buildRound();
@@ -246,6 +249,7 @@ function resultView(key, day) {
     box.append(head, ok); view.append(box);
     return;
   }
+  if (day.kind === 'kennen') { kennenErgebnis(box, day); return; }
   const top = pageHead(day.kind === 'week' ? 'Wochen-Check geschafft' : 'Fertig für heute', { sub: `${day.correct} von ${day.total} richtig in etwa ${day.minutes} ${day.minutes === 1 ? 'Minute' : 'Minuten'}.${extra ? ` Dazu ${extra}.` : ''}` });
   top.classList.add('center');
   const mark = h('div', 'done-mark'); mark.append(h('span'));
@@ -297,6 +301,16 @@ function resultView(key, day) {
   }
   const lq = kidMode() ? null : laterQuestion(dayNum());
   if (lq) box.append(laterCard(lq));
+  view.append(box);
+}
+
+// Nach der Kennenlern-Runde: was dabei herauskam, ohne Punkte und Prozente
+function kennenErgebnis(box, day) {
+  const top = pageHead(ERGEBNIS_TITEL, { sub: ergebnisSatz(day.stufen || {}) }), mark = h('div', 'done-mark');
+  mark.append(h('span')); top.classList.add('center'); top.prepend(mark);
+  const hinweis = hinweisKarte('ergebnis', exportProgress), ok = h('button', 'btn primary wide', 'Fertig');
+  ok.onclick = () => go('heute');
+  box.append(top, h('p', 'muted center', 'Das war deine erste Tagesrunde. Deine Flamme brennt.'), ...(hinweis ? [hinweis] : []), ok);
   view.append(box);
 }
 

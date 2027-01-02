@@ -4,9 +4,10 @@ import { NS } from './ns.js';
 import { store, dayNum, sanitizeProfile } from './store.js';
 import { content } from './content.js';
 import { runSession } from './session.js';
+import { begruesst, willkommen } from './homescreen.js';
 import { h, pageHead, row, group, fold, toast } from './ui.js';
 import { navigate } from './nav.js';
-import { LEVEL_D, topicRec, setzeKoennen, topicRelevant, topicFach, matchesSubject, inPlan, passtZu, resetUnstartedRound, refreshUnlocks, gelernteThemen, wiederholeWeiter } from './learn.js';
+import { topicRec, setzeKoennen, startStufe, isPaperTask, topicRelevant, topicFach, matchesSubject, inPlan, passtZu, resetUnstartedRound, refreshUnlocks, gelernteThemen, wiederholeWeiter } from './learn.js';
 import { ordneTermine, erkenneTermine, frueherBelegt } from './plan.js';
 import * as R from './schule.js';
 
@@ -26,14 +27,16 @@ const DIFFICULTIES = {
   erd: [['karten', 'Karten und Orte'], ['klima', 'Klima und Umwelt'], ['begriffe', 'Fachbegriffe']],
   wi: [['rechnen', 'Rechnen mit Geld'], ['begriffe', 'Fachbegriffe'], ['zusammenhaenge', 'Zusammenhänge erklären']],
 };
+// Kein Schulfach, deshalb ein Satz dazu, was es ist
+const TRAINING_SATZ = 'Das ist kein Schulstoff: Logik sind Rätsel, Gedächtnis sind Merkspiele, Allgemeinwissen sind Fragen aus aller Welt.';
 export const fachName = id => ([...FAECHER, ...TRAINING].find(f => f[0] === id) || [id, id])[1];
 export const schoolLine = R.schulZeile;
 const kopie = x => JSON.parse(JSON.stringify(x));
 
 // land und school leer: noch nicht gefragt. NRW wird nie einfach angenommen.
-const FACH_START = ['de', 'ma', 'en', 'lo', 'ge', 'aw'];
+const FACH_START = ['de', 'ma', 'en'];
 export function defaultProfile() {
-  return { v: 3, stage: 'sek1', studyField: '', semester: 1, name: '', land: '', school: '', grade: 10, subjects: [...FACH_START], custom: [], examTypes: [], difficulties: {}, g8: false, track: '', minutes: 20, modules: [], focus: [], onboarded: false, placed: false, niveau: {}, gesehen: null, sj: 0, sjNein: 0, sjAb: 0 };
+  return { v: 3, stage: 'sek1', studyField: '', semester: 1, name: '', land: '', school: '', grade: 10, subjects: [...FACH_START], custom: [], examTypes: [], difficulties: {}, g8: false, track: '', minutes: 20, modules: [], focus: [], onboarded: false, placed: false, kennen: false, niveau: {}, gesehen: null, sj: 0, sjNein: 0, sjAb: 0 };
 }
 export function profile() { return store.state.profile || (store.state.profile = defaultProfile()); }
 export function needsSetup() { return !store.state.profile || !store.state.profile.onboarded; }
@@ -46,7 +49,7 @@ const punkte = (p, f) => (DIFFICULTIES[f] || []).filter(([k]) => hatThema(p, t =
 const aufzaehlen = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} und ${l[l.length - 1]}` : l[0] || '');
 
 // ---------- Einrichtung ----------
-// Schneller Start: nur, was für die richtigen Aufgaben nötig ist, danach sofort die erste Aufgabe.
+// Schneller Start: nur, was für die richtigen Aufgaben nötig ist, danach die Kennenlern-Runde (kennen.js).
 function schritte(d) {
   if (d.stage === 'grundschule') return ['stage', 'grade'];
   if (!R.inSchule(d)) return ['stage', 'subjects'];
@@ -183,7 +186,7 @@ function waehleStufe(d, st) {
   }
   R.antworte(d, 'stage', st);
   // Klasse 1 bis 4 und das Studium haben eigene Fächer. Danach wird neu gefragt.
-  const eigene = { grundschule: ['de', 'ma'], studium: ['ma', 'lo', 'ge', 'aw'] };
+  const eigene = { grundschule: ['de', 'ma'], studium: ['ma'] };
   if (eigene[st] && st !== alt) { d.subjects = eigene[st]; d.difficulties = {}; }
   else if (eigene[alt] && st !== alt) d.subjects = [...FACH_START];
   if (edit) edit.faecher = st !== 'grundschule' && (!!eigene[st] || !!eigene[alt]);
@@ -242,7 +245,10 @@ export function renderSetup(view, stepArg) {
   const kopf = (titel, sub = '') => box.append(pageHead(titel, { sub: id === 'grade' ? sub || grund : grund || sub }));
 
   if (id === 'stage') {
-    kopf(edit ? 'Wo stehst du?' : 'Willkommen. Wo stehst du?', edit ? 'Lumen fragt danach nur, was sich dadurch ändert.' : 'Danach passen sich die nächsten Fragen an.');
+    // Was Lumen ist, steht genau einmal da: hier oder schon über dem Hinweis zum Home-Bildschirm
+    const neu = !edit && !begruesst();
+    if (neu) box.append(willkommen());
+    kopf('Wo stehst du?', edit ? 'Lumen fragt danach nur, was sich dadurch ändert.' : 'Danach passen sich die nächsten Fragen an.');
     const stufen = (edit && edit.jahr && edit.jahr.stufen) || [], ja = stufen.length > 0;
     box.append(einzeln(R.STAGES.filter(([v]) => !ja || stufen.includes(v)).map(([v, l]) => [v, v === 'oberstufe' ? l + ', auch berufliche Schule' : l]), edit && !ja ? draft.stage : null, v => (ja ? stufeMitKlasse(v) : waehleStufe(draft, v))));
     const skip = h('button', 'link', 'Einrichtung überspringen'); skip.onclick = () => finishSetup(true);
@@ -287,7 +293,7 @@ export function renderSetup(view, stepArg) {
     const training = offered(TRAINING);
     box.append(choice(offered(FAECHER), draft.subjects, v => toggle(draft.subjects, v), true));
     if (leer.length && leer.length < 6) box.append(h('p', 'muted small', `Für ${aufzaehlen(leer.map(f => f[1]))} gibt es ${klasse} noch keine Aufgaben.`));
-    if (training.length) box.append(h('p', 'eyebrow', 'Training'), choice(training, draft.subjects, v => toggle(draft.subjects, v), true));
+    if (training.length) box.append(h('p', 'eyebrow', 'Training'), h('p', 'muted small', TRAINING_SATZ), choice(training, draft.subjects, v => toggle(draft.subjects, v), true));
     const own = h('div', 'stack-s');
     own.append(h('p', 'eyebrow', 'Eigene Fächer'));
     const list = h('div', 'choices');
@@ -409,10 +415,11 @@ function finishSetup(skipped = false) {
   const named = (store.meta.list.find(x => x.id === store.pid) || {}).name;
   if (!p.name && named) p.name = named.slice(0, 20);
   if (p.name) p.later = p.later.filter(k => k !== 'name');
+  p.kennen = testAufgaben().length > 0; // nur mit eigenen Fächern gibt es nichts zum Kennenlernen
   planChanged();
   draft = null; dropDraft();
   if (skipped) toast(`Lumen startet mit ${p.stage === 'studium' || p.stage === 'beruf' ? `„${R.stageName(p.stage)}“` : `Klasse ${p.grade}`}. Ändern kannst du das unter Profil → Meine Angaben.`);
-  navigate(skipped ? '/heute' : '/heute/los', { replace: true });
+  navigate(skipped ? '/heute' : p.kennen ? '/kennenlernen' : '/heute/los', { replace: true });
 }
 
 // Module, die Lumen schon einmal vorgeschlagen hat. Wer eines entfernt, bekommt es nicht noch einmal.
@@ -444,52 +451,57 @@ export function migrateProfile(probenBelegt = false) {
 }
 
 // ---------- Einstufungstest ----------
-export function placementTest(onDone) {
+// Zehn Aufgaben aus den gewählten Schulfächern, Deutsch, Mathe und Englisch zuerst. Höchstens drei Fächer, damit aus jedem eine leichte, eine mittlere
+// und eine schwere dabei ist. Logik, Gedächtnis und Allgemeinwissen kommen nur dran, wenn es sonst nichts gibt.
+const TEST_STUFEN = [1, 2, 3, 2]; // reihum je Fach: Es geht leicht los und wird schwerer
+export function testAufgaben() {
   const p = profile();
-  // Deutsch, Mathe, Englisch zuerst, sonst die übrigen gewählten Fächer mit passenden Aufgaben
-  const topicsOf = s => content.topics.filter(t => matchesSubject(t, s) && !t.special && !t.own && inPlan(t) && topicRelevant(t.id) > 0.5);
-  const has = s => topicsOf(s).some(t => (content.taskList[t.id] || []).some(k => !k.text && !k.listen && k.type !== 'short' && k.type !== 'write'));
-  const main = ['de', 'ma', 'en'].filter(s => p.subjects.includes(s) && has(s));
-  const pools = main.length ? main : p.subjects.filter(has).slice(0, 4);
-  if (!pools.length) { toast('Für deine Fächer gibt es noch keinen Einstufungstest.'); onDone(false); return; }
-  const per = [];
-  for (let k = 0; k < 10; k++) per.push(pools[k % pools.length]);
-  const used = new Set();
-  const items = [];
-  per.forEach((s, k) => {
-    const lv = 1 + (k % 3);
-    const all = topicsOf(s).flatMap(t => content.taskList[t.id]).filter(t => !used.has(t.id) && !t.text && !t.listen && t.type !== 'short' && t.type !== 'write');
-    const exact = all.filter(t => t.lv === lv), cand = exact.length ? exact : all;
-    if (!cand.length) return;
+  const aufgaben = s => content.topics.filter(t => matchesSubject(t, s) && !t.special && !t.own && inPlan(t) && topicRelevant(t.id) > 0.5)
+    .flatMap(t => content.taskList[t.id] || []).filter(k => !k.text && !k.listen && k.type !== 'short' && k.type !== 'write');
+  const wahl = [...new Set([...['de', 'ma', 'en'].filter(s => p.subjects.includes(s)), ...p.subjects])].map(s => [s, aufgaben(s)]).filter(x => x[1].length);
+  const schule = wahl.filter(([s]) => !TRAINING.some(t => t[0] === s)), faecher = (schule.length ? schule : wahl).slice(0, 3);
+  const used = new Set(), items = [];
+  for (let k = 0; faecher.length && k < 10; k++) {
+    const lv = TEST_STUFEN[Math.floor(k / faecher.length) % TEST_STUFEN.length];
+    const all = faecher[k % faecher.length][1].filter(t => !used.has(t.id)), exact = all.filter(t => t.lv === lv), kopf = exact.filter(t => !isPaperTask(t));
+    const cand = kopf.length ? kopf : exact.length ? exact : all; // möglichst ohne Stift und Papier
+    if (!cand.length) continue;
     const t = cand[Math.floor(Math.random() * cand.length)];
     used.add(t.id); items.push({ id: t.id, kind: 'test' });
-  });
+  }
+  return items;
+}
+// Aus den Antworten den Startwert je Fach setzen. Ergebnis: mit welcher Stufe es in jedem Fach losgeht, { Fach: 1 … 3 }
+export function testWerten(results) {
+  const p = profile(), stufen = {};
+  for (const s of new Set(p.subjects)) {
+    const rs = results.filter(r => content.tasks[r.id] && matchesSubject(content.byTopic[content.tasks[r.id].topic], s));
+    if (!rs.length) continue;
+    // Schwere Aufgaben zählen mehr: alles richtig = 1150 (es geht schwer los), nur die schwere falsch = 950 (mittel), nur die leichte richtig = leicht
+    const punkte = l => l.reduce((a, r) => a + (content.tasks[r.id].lv || 1), 0), alle = rs.every(r => r.ok);
+    const wert = Math.round(Math.max(800, 750 + 400 * punkte(rs.filter(r => r.ok)) / punkte(rs)));
+    const themen = content.topics.filter(x => matchesSubject(x, s));
+    setzeKoennen(themen, wert, alle, rs.length);
+    for (const t of themen) {
+      const rec = topicRec(t.id);
+      if (!rec.n) { rec.R = wert; continue; }
+      // schon geübt: nur die Hälfte des Wegs zum Testergebnis. Wer alles richtig hat, rutscht nie ab.
+      const mid = Math.round((rec.R + wert) / 2);
+      rec.R = alle ? Math.max(rec.R, mid) : mid;
+    }
+    stufen[s] = startStufe(s);
+  }
+  p.placed = true; p.kennen = false;
+  store.save();
+  return stufen;
+}
+export function placementTest(onDone) {
+  const items = testAufgaben();
+  if (!items.length) { toast('Für deine Fächer gibt es noch keinen Einstufungstest.'); onDone(false); return; }
   runSession({
     items,
     rate: false, // Einstufung: keine Selbstbewertung
-    onEnd: ({ results, aborted }) => {
-      if (!aborted) {
-        // Startwert je Fach: viele richtige schwerere Aufgaben → höherer Wert
-        for (const s of pools) {
-          const rs = results.filter(r => matchesSubject(content.byTopic[content.tasks[r.id].topic], s));
-          if (!rs.length) continue;
-          const pts = rs.reduce((a, r) => a + (r.ok ? LEVEL_D[content.tasks[r.id].lv] : 700), 0) / rs.length;
-          const wert = Math.round(Math.max(800, Math.min(1250, pts - 50)));
-          const themen = content.topics.filter(x => matchesSubject(x, s));
-          setzeKoennen(themen, wert, rs.every(r => r.ok));
-          for (const t of themen) {
-            const rec = topicRec(t.id);
-            if (!rec.n) { rec.R = wert; continue; }
-            // schon geübt: nur die Hälfte des Wegs zum Testergebnis. Wer alles richtig hat, rutscht nie ab.
-            const mid = Math.round((rec.R + wert) / 2);
-            rec.R = rs.every(r => r.ok) ? Math.max(rec.R, mid) : mid;
-          }
-        }
-        p.placed = true;
-        store.save();
-      }
-      onDone(!aborted);
-    },
+    onEnd: ({ results, aborted }) => { if (!aborted) testWerten(results); onDone(!aborted); },
   });
 }
 

@@ -51,10 +51,11 @@ function niveau(topicId) {
 // Voraussichtlicher Erfolg (0 … 1) bei einer Aufgabe der Stufe lv. alt: Rechnung für Gedächtnisspanne und Rätsel
 const erfolg = (R, lv, alt = false) => 1 / (1 + Math.pow(10, ((alt ? LEVEL_D[lv] || 1000 : ERWARTET[lv] || ERWARTET[2]) - R) / (alt ? 400 : BREITE)));
 // Startwert eines Fachs aus dem Einstufungstest. Schon geübt: nur die Hälfte des Wegs, mit nieTiefer nur nach oben.
-export function setzeKoennen(themen, wert, nieTiefer = false) {
+// imTest: so viele Antworten stammen aus dem Test selbst, die zählen nicht als „schon geübt“.
+export function setzeKoennen(themen, wert, nieTiefer = false, imTest = 0) {
   for (const t of new Map(themen.filter(x => !besonders(x.id)).map(x => [fachVon(x), x])).values()) {
     const f = koennen(t.id), mitte = Math.round((f.R + wert) / 2);
-    S().koennen[fachVon(t)] = { R: !f.n ? wert : nieTiefer ? Math.max(f.R, mitte) : mitte, n: f.n, s: 0 };
+    S().koennen[fachVon(t)] = { R: f.n <= imTest ? wert : nieTiefer ? Math.max(f.R, mitte) : mitte, n: f.n, s: 0 };
   }
 }
 // Neuer Wert nach einer Antwort. grade: GRADE.gewusst, GRADE.muehe oder GRADE.nicht, s: wie viele davor hintereinander sofort gewusst waren
@@ -459,8 +460,12 @@ export function topicLabel(t, list) {
 }
 
 // ---------- Aufgaben auswählen ----------
-export function targetLevel(topicId) {
-  const R = niveau(topicId) + 100; // ein Stück über dem eigenen Niveau. Nur lesen: Die Vorschau auf dem Start darf nichts anlegen
+// Ein Stück über dem eigenen Niveau. Nur lesen: Die Vorschau auf dem Start darf nichts anlegen
+export const targetLevel = topicId => stufeZu(niveau(topicId));
+// Mit welcher Stufe (1 bis 3) ein neues Thema in einem Fach gerade beginnt, z. B. nach der Kennenlern-Runde
+export const startStufe = fach => stufeZu((S().koennen[fach] || START_FACH).R - VORSICHT);
+function stufeZu(wert) {
+  const R = wert + 100;
   let best = 1, bd = Infinity;
   for (const lv of [1, 2, 3]) { const d = Math.abs(LEVEL_D[lv] - R); if (d < bd) { bd = d; best = lv; } }
   return best;

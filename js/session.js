@@ -601,7 +601,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
         const res = { id: task.id, ok, secs, memory: !!info.memory, span: info.span || 0 };
         if (isRiddle) { riddle.done = true; riddle.ok = ok; }
         else { results.push(res); idx++; }
-        if (rate && !exam && !gang) gelesen = { task, erste, secs: roh, res: isRiddle ? null : res };
+        if ((rate || round) && !exam && !gang) gelesen = { task, erste, secs: roh, res: isRiddle ? null : res };
         if (round) { round.idx = idx; round.results = results; store.save(); }
         if (gang) { gang.antwort(task.id, ok); progress(); }
         const fresh = refreshUnlocks();

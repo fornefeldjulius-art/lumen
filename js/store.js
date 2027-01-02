@@ -13,7 +13,7 @@ export function fresh() {
     topics: {},    // id -> { R: Wert wie beim Schach, last: Tag, n }
     koennen: {},   // Fach -> { R: Wert, n: Antworten, s: sofort gewusst hintereinander }, damit neue Themen passend starten (learn.js)
     unlocked: [],  // freigeschaltete Unterpunkte
-    days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js), konto: Lernzeit je Fach zu viel oder zu wenig (learn.js)
+    days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js), konto: Lernzeit je Fach zu viel oder zu wenig (learn.js), stufen: Ergebnis der Kennenlern-Runde je Fach, 1 leicht bis 3 schwer
     round: null,   // heutige Tagesrunde. hoer: angefangener Hörblock { id, n: wie oft gehört, a: Antworten }
     hoerNein: 0,   // Tag, an dem zuletzt „Heute nicht“ zum Hörtext angetippt wurde
     desk: [],      // Papier-Aufgaben „Für den Schreibtisch“
@@ -425,6 +425,7 @@ export function sanitizeState(st, strict = false) {
     if (!dateOk(k) || !isObj(d)) continue;
     const pct = o => (isObj(o) ? Object.fromEntries(Object.entries(o).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {});
     out.days[k] = { done: !!d.done, total: num(d.total, 0, 500), correct: num(d.correct, 0, 500), secs: num(d.secs, 0, 180), span: num(d.span, 0, 30), minutes: fixMinutes(d), riddle: d.riddle == null ? null : !!d.riddle, kind: str(d.kind, 10), before: pct(d.before), after: pct(d.after), bonus: !!d.bonus };
+    if (isObj(d.stufen)) out.days[k].stufen = Object.fromEntries(Object.entries(d.stufen).filter(([a, v]) => idOk(a) && [1, 2, 3].includes(v)).slice(0, 10));
     if (isObj(d.extra)) { const x = Object.entries(d.extra).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, 0, 200)]); if (x.length) out.days[k].extra = Object.fromEntries(x); }
     if (isObj(d.konto)) out.days[k].konto = Object.fromEntries(Object.entries(d.konto).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, -3600, 3600)]));
   }
@@ -554,7 +555,7 @@ export function sanitizeProfile(p) {
     // Version 2: Logik, Gedächtnis, Allgemeinwissen sind wählbar. Wer schon eingerichtet war, behält sie.
     // Version 3: Das Bundesland ist wirklich gewählt oder leer, Ziele und Module richten sich danach (migrateProfile in profile.js).
     v: p.v >= 3 ? 3 : 2, g8: !!p.g8, track: ['berufsschule', 'berufsfachschule', 'hhs', 'fos', 'bg', 'sonstiger'].includes(p.track) ? p.track : '',
-    onboarded: !!p.onboarded, placed: !!p.placed,
+    onboarded: !!p.onboarded, placed: !!p.placed, kennen: p.kennen === true, // kennen: Die Kennenlern-Runde steht noch aus (kennen.js)
     // Niveau je Fach (eA: Leistungskurs oder erweitert, gA: Grundkurs oder grundlegend, siehe niveauKey) und Module, die Lumen schon einmal vorgeschlagen hat (null: noch nie gemerkt)
     niveau: Object.fromEntries(Object.entries(isObj(p.niveau) ? p.niveau : {}).filter(([k, v]) => idOk(k) && ['eA', 'gA'].includes(v)).slice(0, 24)),
     gesehen: Array.isArray(p.gesehen) ? list(p.gesehen, 80) : null,

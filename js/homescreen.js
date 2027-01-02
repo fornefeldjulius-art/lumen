@@ -80,12 +80,19 @@ const merken = m => { ohneSpeicher = m; try { localStorage.setItem(KEY, JSON.str
 
 // Vor der ersten Frage der Einrichtung, nur beim allerersten Profil auf diesem Gerät
 export const vorDerErstenFrage = () => imTab() && !lesen() && store.meta.list.length === 1;
+// Was Lumen ist, in zwei Sätzen: ganz oben auf der allerersten Seite, also hier oder über der ersten Frage (profile.js)
+export function willkommen() {
+  const w = h('div', 'willkommen');
+  w.append(h('h2', null, 'Willkommen bei Lumen'), h('p', null, 'Hier lernst du jeden Tag eine kurze Runde. Die Aufgaben passen zu deiner Klasse und deiner Prüfung.'));
+  return w;
+}
+export const begruesst = () => { const m = lesen(); return !!m && m.ort === 'erst' && store.meta.list.length === 1; }; // stand schon über dem Hinweis
 export function renderHinweis(view, weiter) {
   view.className = 'view setup';
   const box = h('div', 'stack fade-in'), c = h('div', 'card'), b = h('button', 'btn wide', 'Später');
   c.append(...anleitung());
   b.onclick = () => { merken({ tag: dayNum(), ort: 'erst', weg: true, runde: false }); weiter(); };
-  box.append(pageHead(TITEL, { sub: warum() }), c, h('p', 'muted small', SCHON_DA), b);
+  box.append(willkommen(), pageHead(TITEL, { sub: warum() }), c, h('p', 'muted small', SCHON_DA), b);
   view.append(box);
 }
 

@@ -392,6 +392,10 @@ html.dark .toast { background: #E9EEF7; color: #0B1630; }
 
 /* ---------- Einrichtung, Profil ---------- */
 .view.setup { padding-bottom: calc(var(--s7) + var(--safe-b)); }
+.willkommen { display: grid; gap: var(--s2); }
+.willkommen p { margin: 0; }
+.kennen-seite { padding-top: 12vh; }
+.kennen-seite .page-head { gap: var(--s3); }
 .setup-top { display: flex; align-items: center; gap: var(--s4); }
 .setup-top .bar { flex: 1; }
 .choices { display: flex; flex-wrap: wrap; gap: var(--s2); }
