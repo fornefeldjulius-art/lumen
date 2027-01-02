@@ -693,6 +693,10 @@ export function examBoost(id, today = dayNum()) {
   return b;
 }
 
+// Neu oder wieder fällig. Alles andere war vor Kurzem richtig und hat noch Zeit.
+const istDran = x => !S().tasks[x.id] || S().tasks[x.id].due <= dayNum();
+// Gibt es im Stoff der eigenen Klasse gerade noch etwas, das neu oder fällig ist? Sonst wäre eine Bonusrunde nur Wiederholung von heute.
+export const nochDran = () => teilePool(normalPool()).neu.some(t => content.taskList[t.id].some(x => isShort(x) && istDran(x) && !(onTheGo() && isPaperTask(x))));
 function normalPool() {
   return content.topics.filter(t => isUnlocked(t.id) && !t.special && (content.taskList[t.id] || []).length && topicRelevant(t.id) > 0.1);
 }
@@ -728,9 +732,9 @@ export function ohneHoeren(round, nein = false) {
     const platz = Math.max(rest.filter(ist).length, hoechstzahl(minuten) - round.items.length + rest.filter(ist).length - (round.riddle ? 1 : 0)); // nie mehr als die Obergrenze
     headOnly = onTheGo();
     try {
-      const d = deepItems(today, used, Math.min(420, minuten * 24), planTopicsNow(today), { nur: 'lesen' });
+      const d = deepItems(today, used, Math.min(420, minuten * 24), planTopicsNow(today), { nur: 'lesen', sparsam: !!round.knapp });
       if (d) ersatz.push(...d.tasks.slice(0, platz).map(t => ({ id: t.id, kind: 'deep' })));
-      else for (let n = 0, x; n < secs && ersatz.length < platz && (x = refill(used, [...round.items.slice(0, round.idx + k), ...ersatz])); n += estimate(content.tasks[x.id], true)) ersatz.push(x);
+      else for (let n = 0, x; n < secs && ersatz.length < platz && (x = refill(used, [...round.items.slice(0, round.idx + k), ...ersatz], round.items.length - rest.filter(ist).length + ersatz.length)); n += estimate(content.tasks[x.id], true)) ersatz.push(x);
     } finally { headOnly = false; }
     round.items = [...round.items.slice(0, round.idx), ...rest.slice(0, k), ...ersatz, ...rest.slice(k).filter(i => !ist(i))];
   }
@@ -741,7 +745,8 @@ export function ohneHoeren(round, nein = false) {
 // maxSecs passt (10 Minuten am Tag), kommt sie höchstens einmal pro Woche und sonst ein Lesetext, der hineinpasst. maxSecs rechnet mit den festen
 // Zeiten: Wer schnell ist, bekommt mehr kurze Aufgaben dazu, aber keine größere Tiefen-Aufgabe.
 // nur: 'lesen' (statt eines Hörtexts) oder 'hoeren' (im Fokus, aus diesen Themen)
-function deepItems(today, used, maxSecs, plan, { nur = '', themen = [] } = {}) {
+// sparsam: nur, was neu oder fällig ist (wenig Stoff). Zu einem Text kommen dann höchstens so viele andere Fragen dazu, dass es die Mindestzahl wird.
+function deepItems(today, used, maxSecs, plan, { nur = '', themen = [], sparsam = false } = {}) {
   const ohne = new Set(teilePool(normalPool()).alt.map(t => t.id)); // alte Themen: altTief
   const relevantTopics = content.topics.filter(t => isUnlocked(t.id) && !ohne.has(t.id) && topicRelevant(t.id) >= 0.5);
   const text = x => x.text && x.type !== 'write', schreiben = x => x.type === 'write', hoer = x => hoerFrage(x), hat = (ids, f) => relevantTopics.some(t => ids.has(t.id) && content.taskList[t.id].some(f));
@@ -751,7 +756,7 @@ function deepItems(today, used, maxSecs, plan, { nur = '', themen = [] } = {}) {
   const block = (topics, feld, near, mind, max) => {
     const byText = {};
     for (const t of topics) for (const task of content.taskList[t.id]) if (task[feld] && task.type !== 'write' && !used.has(task.id) && (feld === 'text' || hoerFrage(task)) && !(headOnly && isPaperTask(task))) (byText[task[feld]] = byText[task[feld]] || []).push(task);
-    const texts = Object.values(byText).map(l => schneide(l, mind, max)).filter(x => x.tasks.length >= Math.max(2, mind) && (!kurz || x.fest <= maxSecs));
+    const texts = Object.values(byText).filter(l => !sparsam || l.some(istDran)).map(l => schneide(l, mind, max)).filter(x => x.tasks.length >= Math.max(2, mind) && (!kurz || x.fest <= maxSecs));
     if (!texts.length) return null;
     // Texte mit fälligen Fragen vor neuen Texten. Sonst das Fach, das am längsten keinen Text hatte, daraus der am längsten nicht gelesene Text
     const dran = reihum(Object.values(byText).flat());
@@ -768,8 +773,8 @@ function deepItems(today, used, maxSecs, plan, { nur = '', themen = [] } = {}) {
   const listening = (topics = relevantTopics) => block(topics, 'listen', x => nach.has(x.topic) || plan.has(x.topic) || examBoost(x.topic, today) > 1, HOEREN.min, HOEREN.max);
   // Zwei Fragen oder mehr, solange die Zeit reicht: neue und fällige zuerst, gestellt werden sie in der Reihenfolge des Texts
   const schneide = (alle, mind, max) => {
-    const passt = x => !S().tasks[x.id] || S().tasks[x.id].due <= today, wahl = []; let secs = 0;
-    for (const x of [...alle.filter(passt), ...alle.filter(x => !passt(x))]) { const e = Math.max(festeZeit(x, !wahl.length), estimate(x, !wahl.length)); if (wahl.length >= max) break; if (secs + e > maxSecs && wahl.length >= mind) { if (kurz) continue; break; } wahl.push(x); secs += e; }
+    const wahl = []; let secs = 0;
+    for (const x of [...alle.filter(istDran), ...alle.filter(x => !istDran(x))]) { if (sparsam && wahl.length >= mind && !istDran(x)) break; const e = Math.max(festeZeit(x, !wahl.length), estimate(x, !wahl.length)); if (wahl.length >= max) break; if (secs + e > maxSecs && wahl.length >= mind) { if (kurz) continue; break; } wahl.push(x); secs += e; }
     const tasks = alle.filter(x => wahl.includes(x));
     return { alle, tasks, fest: secs, secs: tasks.reduce((a, x, i) => a + estimate(x, !i), 0) };
   };
@@ -782,7 +787,7 @@ function deepItems(today, used, maxSecs, plan, { nur = '', themen = [] } = {}) {
   };
   const writing = () => {
     if (headOnly) return null; // Schreibaufgaben brauchen den Schreibtisch
-    const cands = relevantTopics.flatMap(t => content.taskList[t.id].filter(x => x.type === 'write'));
+    const cands = relevantTopics.flatMap(t => content.taskList[t.id].filter(x => x.type === 'write' && (!sparsam || istDran(x))));
     if (!cands.length || (kurz && cands.some(x => (S().tasks[x.id] || {}).last > today - 7))) return null;
     cands.sort((a, b) => ((S().tasks[a.id] || {}).last ?? -1) - ((S().tasks[b.id] || {}).last ?? -1) + (Math.random() - 0.5));
     const dran = reihum(cands), mine = cands.filter(x => vorn.has(x.topic)), list = mine.length ? mine : cands.filter(x => !dran(x));
@@ -854,14 +859,20 @@ export function buildRound(opts = {}) {
   if (!opts.bonus && !opts.schau && vorschauGilt()) { const r = vorschau.round; vorschau = null; S().round = { ...r, started: Date.now() }; store.save(); return S().round; }
   headOnly = onTheGo();
   try {
-    let r = buildRoundInner(opts);
     // Greift die Obergrenze, bleibt Zeit übrig. Dann noch einmal mit der Zeit bauen, die wirklich gebraucht wird, sonst stimmen die Anteile
     // für Fächer, Fahrplan und Prüfungen nicht.
-    if (r.uebrig > 40) r = buildRoundInner({ ...opts, zeit: r.spent });
     // Wurde die Runde kürzer oder länger als gedacht, passt auch das Viertel für alte Themen nicht mehr genau. Dann noch einmal bauen und die beste
     // nehmen: 0 = passt, 1 = es wäre noch Platz für Altes, 2 = zu viel Altes
     const daneben = x => (x.altZeit > x.spent * ALT_ANTEIL ? 2 : x.altLuecke ? 1 : 0);
-    for (let k = 0, x = r; k < 8 && daneben(r); k++) { x = buildRoundInner({ ...opts, zeit: x.spent - (daneben(x) === 2 ? 15 : 0) }); if (daneben(x) < daneben(r)) r = x; }
+    const baue = o => {
+      let r = buildRoundInner(o);
+      if (r.uebrig > 40) r = buildRoundInner({ ...o, zeit: r.spent });
+      for (let k = 0, x = r; k < 8 && daneben(r); k++) { x = buildRoundInner({ ...o, zeit: x.spent - (daneben(x) === 2 ? 15 : 0) }); if (daneben(x) < daneben(r)) r = x; }
+      return r;
+    };
+    let r = baue(opts);
+    // Zu wenig Stoff für die ganze Zeit: lieber eine kürzere Runde als Aufgaben, die vor Kurzem richtig waren
+    if (r.knapp) r = baue({ ...opts, sparsam: true });
     if (!opts.schau) { S()[opts.bonus ? 'bonus' : 'round'] = r.round; store.save(); }
     return r.round;
   } finally { headOnly = false; }
@@ -884,12 +895,16 @@ function vorschauRunde() {
   return vorschau.round;
 }
 // zeit: Sekunden, nach denen sich die Anteile richten. Weniger als die eingestellte Lernzeit, wenn die Obergrenze greift.
-function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
+// Ergebnis knapp: Es war nicht genug neu oder fällig. Dann baut buildRound noch einmal mit sparsam: nur, was dran ist, mindestens aber MINDESTENS
+// Aufgaben. Mit genug Stoff bleibt es beim ersten Mal, dort ändert sich nichts. Nachgemessen in tools/wenig-stoff.test.mjs.
+const MINDESTENS = 5;
+function buildRoundInner({ bonus = false, zeit = Infinity, sparsam = false } = {}) {
   const today = dayNum();
   const p = S().profile;
   const minuten = bonus ? 5 : (p && p.minutes) || 20, ganz = minuten * 60, budget = Math.min(zeit, ganz), riddle = bonus || kidMode() || !fachChosen('lo') ? null : riddleOfDay(today);
   const platzFrei = () => items.length + (deep ? deep.tasks.length : 0) + (riddle ? 1 : 0) < hoechstzahl(minuten);
   let deep = null; // Tiefen-Aufgabe (nicht in der Bonusrunde, nicht im Fokus)
+  let knapp = false;
   const used = new Set();
   const items = [];
   const perTopic = {};
@@ -932,7 +947,8 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
     for (let l = frisch ? alt.filter(wenig) : []; l.length && platzFrei(); l = l.filter(wenig)) { const t = weighted(l, c => topicRelevant(c.id) * (perTopic[c.id] ? 0.6 : 1)), x = pickTask(t.id, used, { unseen: true, nur: geht }); if (x) nimm(x); else l = l.filter(y => y !== t); }
   };
   if (!bonus && !kidMode() && !focus) {
-    deep = altTief(today, used, altZiel, alt) || deepItems(today, used, Math.min(420, ganz * 0.4), plan);
+    deep = altTief(today, used, altZiel, alt) || deepItems(today, used, Math.min(420, ganz * 0.4), plan, { sparsam });
+    if (deep && deep.tasks.every(t => !istDran(t) && S().tasks[t.id].last > today - 7)) knapp = true;
     if (deep) { spent += deep.secs; fest += deep.tasks.reduce((a, t, i) => a + festeZeit(t, !i), 0); }
   }
   if (deep && deep.kind === 'alt') { altZeit = deep.secs; altZahl = deep.tasks.length; }
@@ -992,8 +1008,12 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
       if (!task || !poolIds.has(task.topic) || r.last == null || r.last < today - 6) continue;
       week.push({ task, score: (r.r ? 0 : 5) + (4 - Math.max(0, r.i)) + Math.random() * 3 });
     }
+    // Gibt es in keinem Schulfach mehr etwas Neues, kommt auch im Wochen-Check nur, was falsch war oder fällig ist. Sonst käme sonntags alles noch einmal.
+    const schulstoff = pool.filter(t => topf(t) !== 'training');
+    if (week.length && !(schulstoff.length ? schulstoff : pool).some(t => content.taskList[t.id].some(x => isShort(x) && !S().tasks[x.id]))) knapp = true;
     if (week.length >= 8) {
       kind = 'week';
+      if (sparsam) week.splice(0, week.length, ...week.filter(x => istDran(x.task)));
       week.sort((a, b) => b.score - a.score);
       // Auch sonntags bekommt Training nicht mehr als seinen Anteil, und kein Fach so viel, dass sich lange Blöcke nicht mehr vermeiden lassen
       const geht = f => teile.size < 2 || (!zuViel(f) && (f !== 'training' || fehlt().get(f) >= 20));
@@ -1043,7 +1063,7 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   if (kind !== 'focus') {
     // Der Rest geht reihum an das Fach, dem am meisten Zeit fehlt. In jedem Fach zuerst Fälliges, dann Schwachstellen, dann Neues.
     // Mit Fahrplan kommen Schwachstellen nur, wenn nicht genug fällig ist.
-    const rec = x => S().tasks[x.id], passt = x => isShort(x) && (!rec(x) || rec(x).due <= today);
+    const rec = x => S().tasks[x.id], passt = x => isShort(x) && istDran(x);
     const stats = new Map(pool.map(t => [t.id, topicStats(t.id, today)]));
     const faecher = new Map([...teile.keys()].map(f => [f, { themen: pool.filter(t => topf(t) === f), due: [], secs: { due: 0, weak: 0, new: 0 }, leer: false }]));
     for (const [id, r] of Object.entries(S().tasks)) {
@@ -1070,31 +1090,34 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
       const t = aus(x.themen, y => weight(y.id), passt);
       return t && [t, 'fill'];
     };
-    const zuFrueh = x => { const t = aus(x.themen, y => weight(y.id), isShort); return t && [t, 'fill']; };
+    // Hatte eigentlich noch Zeit. Mit wenig Stoff nur, was mindestens eine Woche her ist.
+    const zuFrueh = x => { const t = aus(x.themen, y => weight(y.id), y => isShort(y) && (!sparsam || passt(y) || rec(y).last <= today - 7)); return t && [t, 'fill']; };
     // Etwas Neues ist immer dabei, auch wenn viel wartet. Mit Fahrplan sorgt der dafür.
     if (!bonus && kind === 'day' && !lauf) {
       const luft = fehlt();
       for (const [, x] of [...faecher].filter(([f]) => f !== 'training' || teile.size < 2).sort((a, b) => luft.get(b[0]) - luft.get(a[0]))) { const t = neu(x), was = spent; if (t && add(t, 'new')) { x.secs.new += spent - was; break; } }
     }
-    // Erst alles, was passt (neu oder fällig). Reicht das in keinem Fach, kommen Aufgaben, die eigentlich noch Zeit hätten.
-    for (const frueh of [false, true]) {
-      for (const x of faecher.values()) x.leer = false;
-      while (spent < ganz - 25 && platzFrei() && guard++ < 400) {
-        const offen = [...faecher].filter(([, x]) => !x.leer), schule = offen.filter(([f]) => f !== 'training'), luft = fehlt();
-        // Mit Fahrplan entscheidet, was am längsten überfällig ist
-        const rang = ([f, x]) => (lauf && x.due.length ? 1e4 + x.due[0].score : luft.get(f));
-        // Training bekommt mehr als seinen Anteil nur, wenn in keinem Schulfach mehr etwas passt. In den fünf Minuten der Bonusrunde ist sein Anteil
-        // kleiner als eine Aufgabe, dort setzt es aus.
-        const folge = (schule.length ? offen.filter(([f]) => f !== 'training' || (!bonus && luft.get(f) >= 20)) : offen).sort((a, b) => rang(b) - rang(a));
-        if (!folge.length) break;
-        const dran = folge.find(y => !zuViel(y[0])) || offen.find(y => !zuViel(y[0]));
-        // Passt nur noch etwas aus einem Fach, das schon zu oft da ist, kommt dazwischen etwas aus einem anderen zu früh wieder
-        const pause = !dran && [...faecher].filter(([f]) => !zuViel(f)).sort((a, b) => luft.get(b[0]) - luft.get(a[0])).map(y => zuFrueh(y[1])).find(Boolean);
-        if (pause) { add(...pause); continue; }
-        const x = (dran || folge[0])[1], y = frueh ? zuFrueh(x) : wahl(x), was = spent;
-        if (!y) { x.leer = true; continue; }
-        if (add(...y) && y[1] !== 'fill') x.secs[y[1]] += spent - was;
-      }
+    // Alles, was passt (neu oder fällig). Reicht das in keinem Fach mehr, ist die Runde fertig, auch wenn noch Zeit wäre.
+    while (spent < ganz - 25 && platzFrei() && guard++ < 400) {
+      const offen = [...faecher].filter(([, x]) => !x.leer), schule = offen.filter(([f]) => f !== 'training'), luft = fehlt();
+      // Mit Fahrplan entscheidet, was am längsten überfällig ist
+      const rang = ([f, x]) => (lauf && x.due.length ? 1e4 + x.due[0].score : luft.get(f));
+      // Training bekommt mehr als seinen Anteil nur, wenn in keinem Schulfach mehr etwas passt. In den fünf Minuten der Bonusrunde ist sein Anteil
+      // kleiner als eine Aufgabe, dort setzt es aus.
+      const folge = (schule.length ? offen.filter(([f]) => f !== 'training' || (!bonus && luft.get(f) >= 20)) : offen).sort((a, b) => rang(b) - rang(a));
+      if (!folge.length) { knapp = true; break; }
+      const dran = folge.find(y => !zuViel(y[0])) || offen.find(y => !zuViel(y[0]));
+      // Passt nur noch etwas aus einem Fach, das schon zu oft da ist, kommt dazwischen etwas aus einem anderen zu früh wieder
+      const pause = !dran && [...faecher].filter(([f]) => !zuViel(f)).sort((a, b) => luft.get(b[0]) - luft.get(a[0])).map(y => zuFrueh(y[1])).find(Boolean);
+      if (pause) { if (!passt(pause[0])) knapp = true; add(...pause); continue; }
+      const x = (dran || folge[0])[1], y = wahl(x), was = spent;
+      if (!y) { x.leer = true; continue; }
+      if (add(...y) && y[1] !== 'fill') x.secs[y[1]] += spent - was;
+    }
+    // Ganz ohne geht es nicht: Fehlt etwas an fünf Aufgaben, kommt dazu, was am längsten nicht dran war
+    if (sparsam) {
+      const zahl = () => items.length + (deep ? deep.tasks.length : 0), mal = new Map(pool.flatMap(t => content.taskList[t.id]).filter(x => isShort(x) && !used.has(x.id)).map(x => [x, ((rec(x) || {}).last ?? 0) + Math.random() / 2]));
+      for (const x of [...mal.keys()].sort((a, b) => mal.get(a) - mal.get(b))) { if (zahl() >= MINDESTENS) break; add(x, 'fill'); }
     }
   }
   // Fokus auffüllen
@@ -1116,9 +1139,10 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
     riddle: riddle ? { id: riddle.id, done: false, ok: null } : null,
     before: bonus ? {} : snapshotBrightness(),
     started: Date.now(),
+    ...(sparsam && kind !== 'focus' && spent < ganz - 25 && platzFrei() ? { knapp: true } : {}), // kürzer, weil nicht mehr dran ist: Das steht am Ende dabei
   };
   const altRest = focus || altZahl >= altMax ? [] : alt.flatMap(t => content.taskList[t.id]).filter(x => (S().tasks[x.id] || { due: Infinity }).due <= today && !used.has(x.id) && isShort(x) && !(headOnly && isPaperTask(x)));
-  return { round, spent, altZeit, altLuecke: altRest.some(x => estimate(x, true) + 10 < spent * ALT_ANTEIL - altZeit), uebrig: platzFrei() ? 0 : ganz - spent };
+  return { round, spent, knapp, altZeit, altLuecke: altRest.some(x => estimate(x, true) + 10 < spent * ALT_ANTEIL - altZeit), uebrig: platzFrei() ? 0 : ganz - spent };
 }
 
 function interleave(items) { return mixTopics(items); }
@@ -1170,21 +1194,22 @@ function mitBlock(items, block) {
 
 // Offenen Rest der Runde anpassen: Themen, die nicht mehr auf der Karte stehen, fallen weg.
 // „Unterwegs“: Papier-Aufgaben durch Kopf-Aufgaben desselben Themas ersetzen.
-// Für alles, was wegfällt, rücken Aufgaben aus dem jetzigen Stoff nach, sonst wäre der Tag sofort geschafft.
+// Für alles, was wegfällt, rücken Aufgaben aus dem jetzigen Stoff nach, sonst wäre der Tag sofort geschafft. Ist dort nicht genug dran, wird die
+// Runde kürzer, mindestens bleiben es MINDESTENS Aufgaben.
 export function adaptRound(round) {
   if (!round) return false;
   const used = new Set(round.items.map(i => i.id));
   const out = round.items.slice(0, round.idx);
-  let changed = false;
+  let changed = false, zahl = round.items.length;
   for (const it of round.items.slice(round.idx)) {
     const task = content.tasks[it.id];
     const stays = task && onMap(content.byTopic[task.topic]);
     if (stays && (!onTheGo() || !isPaperTask(task))) { out.push(it); continue; }
     changed = true;
-    const alt = stays && it.kind !== 'deep' && !task.text && task.type !== 'write' ? pickTask(task.topic, used, { head: true }) : null;
+    const alt = stays && it.kind !== 'deep' && !task.text && task.type !== 'write' ? pickTask(task.topic, used, { head: true, nur: istDran }) : null;
     if (alt) used.add(alt.id);
-    const next = alt ? { ...it, id: alt.id } : refill(used, out);
-    if (next) out.push(next);
+    const next = alt ? { ...it, id: alt.id } : refill(used, out, zahl - 1);
+    if (next) out.push(next); else { zahl--; round.knapp = true; }
   }
   if (!changed) return false;
   // Gar kein Stoff mehr: Runde leeren. Die Startseite zeigt dann „keine Aufgaben“, ein geschaffter Tag entsteht nicht.
@@ -1193,8 +1218,12 @@ export function adaptRound(round) {
   store.save();
   return true;
 }
-// Eine Ersatz-Aufgabe aus dem jetzigen Stoff: jedes Fach gleich oft, möglichst nicht aus dem Thema direkt davor
-function refill(used, davor) {
+// Eine Ersatz-Aufgabe aus dem jetzigen Stoff: jedes Fach gleich oft, möglichst nicht aus dem Thema direkt davor. Nur, was neu oder fällig ist,
+// außer die Runde hätte sonst weniger als MINDESTENS Aufgaben (zahl: so viele hat sie schon).
+function refill(used, davor, zahl = davor.length) {
+  return ersatzAus(used, davor, istDran) || (zahl < MINDESTENS ? ersatzAus(used, davor) : null);
+}
+function ersatzAus(used, davor, nur) {
   const prev = davor[davor.length - 1], last = prev && content.tasks[prev.id] ? content.tasks[prev.id].topic : '';
   const ende = davor.slice(-MAX_LAUF).map(fachDer), voll = ende.length === MAX_LAUF && ende.every(f => f === ende[0]) ? ende[0] : null;
   let pool = teilePool(normalPool()).neu;
@@ -1203,9 +1232,10 @@ function refill(used, davor) {
     for (const c of pool) summe[topf(c)] = (summe[topf(c)] || 0) + g(c);
     const others = pool.filter(t => t.id !== last), frei = others.filter(t => fachVon(t) !== voll);
     const t = weighted(frei.length ? frei : others.length ? others : pool, c => g(c) / summe[topf(c)] * teile.get(topf(c)));
-    for (let task; (task = pickTask(t.id, used, { head: onTheGo() }));) {
-      used.add(task.id);
-      if (isShort(task)) return { id: task.id, kind: 'fill' };
+    const weg = new Set(used);
+    for (let task; (task = pickTask(t.id, weg, { head: onTheGo(), nur }));) {
+      weg.add(task.id);
+      if (isShort(task)) { used.add(task.id); return { id: task.id, kind: 'fill' }; }
     }
     pool = pool.filter(x => x !== t); // Thema ist leer
   }
@@ -1471,6 +1501,7 @@ export function finishDay(round) {
   };
   const extra = (S().days[round.date] || {}).extra; // Minuten aus einer Generalprobe vom selben Tag
   if (extra) day.extra = extra;
+  if (round.knapp) day.knapp = true; // die Runde war kürzer, weil nicht mehr dran war
   if (round.kind !== 'focus') day.konto = neuesKonto(round); // mit Fokus bleibt die Verteilung außen vor
   S().days[round.date] = day;
   store.save();

@@ -151,6 +151,9 @@ Danach prüfen: `python tools/check_content.py` (meldet Tippfehler im Aufbau).
 - Tagesrunde: `node tools/verteilung.test.mjs` spielt 30 Tage nach und prüft, ob jedes Fach gleich viel Lernzeit bekommt.
 - Wiederholungen: `node tools/wiederholungen.test.mjs` spielt 16 Wochen in Klasse 5, 10 und 12 nach und prüft, ob der Berg klein bleibt (etwa 10 Sekunden,
   ohne Browser). Ab wann Fälliges mehr Zeit bekommt, steht in `STAU` in `js/learn.js`.
+- Wenig Stoff: `node tools/wenig-stoff.test.mjs` spielt 30 Tage in Klasse 5, 7, 10 und 12 nach und prüft, dass die Runde lieber kürzer wird, als Aufgaben zu
+  früh zu wiederholen (unter einer Minute, ohne Browser). `node tools/ui-wenig-stoff.mjs [Bilder-Ordner] [dunkel] [klein]` prüft den Satz am Ende und die Zahl
+  der Themen bei den Fächern.
 - Lernzeit: `node tools/lernzeit.test.mjs` spielt drei Menschen je 21 Tage nach und prüft, ob die Runde so lange dauert, wie es auf dem Start steht
   (gut eine Minute, ohne Browser). `node tools/ui-lernzeit.mjs [Bilder-Ordner] [dunkel] [klein]` prüft dasselbe in der Oberfläche. Startwerte und
   Grenzen stehen oben in `js/tempo.js`, die Obergrenze in `hoechstzahl` in `js/learn.js`.

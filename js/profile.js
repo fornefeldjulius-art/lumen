@@ -42,8 +42,11 @@ export function profile() { return store.state.profile || (store.state.profile =
 export function needsSetup() { return !store.state.profile || !store.state.profile.onboarded; }
 
 // ---------- Was gibt es in dieser Klasse? ----------
-const hatThema = (p, wahl) => content.topics.some(t => !t.special && !t.own && wahl(t) && passtZu(t, p) && (content.taskList[t.id] || []).length);
+const themenZahl = (p, wahl) => content.topics.filter(t => !t.special && !t.own && wahl(t) && passtZu(t, p) && (content.taskList[t.id] || []).length).length;
+const hatThema = (p, wahl) => themenZahl(p, wahl) > 0;
 const hatStoff = (p, f) => hatThema(p, t => matchesSubject(t, f));
+// „Mathe · 1 Thema“, damit man sieht, wie viel es für die eigene Klasse gibt. Ohne Themen nur der Name.
+const fachMitZahl = (p, f) => { const n = themenZahl(p, t => matchesSubject(t, f)); return fachName(f) + (n ? ` · ${n} ${n === 1 ? 'Thema' : 'Themen'}` : ''); };
 // Punkte zum Ankreuzen, zu denen es in dieser Klasse Themen gibt
 const punkte = (p, f) => (DIFFICULTIES[f] || []).filter(([k]) => hatThema(p, t => topicFach(t) === f && (t.skills || []).includes(k)));
 const aufzaehlen = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} und ${l[l.length - 1]}` : l[0] || '');
@@ -289,7 +292,7 @@ export function renderSetup(view, stepArg) {
     const p = R.angleichen(kopie(draft)), klasse = R.inSchule(p) || p.stage === 'grundschule' ? `in Klasse ${R.stoffKlasse(p)}` : 'hier';
     kopf('Welche Fächer willst du lernen?', p.stage === 'studium' ? 'Nur diese Fächer kommen in deine Tagesrunde. Dazu kommen immer die Grundlagen fürs Studium, zum Beispiel Statistik und wissenschaftliches Arbeiten.' : 'Nur diese Fächer kommen in deine Tagesrunde.');
     // Nur Fächer zeigen, für die es Aufgaben gibt (oder die schon gewählt sind)
-    const leer = FAECHER.filter(([f]) => !hatStoff(p, f)), offered = list => list.filter(([f]) => draft.subjects.includes(f) || hatStoff(p, f));
+    const leer = FAECHER.filter(([f]) => !hatStoff(p, f)), offered = list => list.filter(([f]) => draft.subjects.includes(f) || hatStoff(p, f)).map(([f]) => [f, fachMitZahl(p, f)]);
     const training = offered(TRAINING);
     box.append(choice(offered(FAECHER), draft.subjects, v => toggle(draft.subjects, v), true));
     if (leer.length && leer.length < 6) box.append(h('p', 'muted small', `Für ${aufzaehlen(leer.map(f => f[1]))} gibt es ${klasse} noch keine Aufgaben.`));
@@ -554,7 +557,7 @@ export function renderProfile(view) {
   // Abschluss-Ziel und Schwierigkeiten gibt es nur, wo es auch etwas zu wählen gibt
   const schwer = p.subjects.flatMap(f => punkte(p, f).filter(([k]) => (p.difficulties[f] || []).includes(k)).map(x => x[1]));
   box.append(group('Lernen', [
-    line('Fächer', [...p.subjects.map(fachName), ...p.custom].join(', '), 'subjects'),
+    line('Fächer', [...p.subjects.map(f => fachMitZahl(p, f)), ...p.custom].join(', '), 'subjects'),
     R.ziele(p).length ? line('Abschluss-Ziel', p.examTypes.map(z => R.zielName(z, p)).join(', '), 'exams', 'Gerade keins') : null,
     fragtSchwer(p) ? line('Schwierigkeiten', [...new Set(schwer)].join(', '), 'difficulties', 'Nichts angekreuzt') : null,
     line('Tägliche Lernzeit', p.minutes + ' Minuten', 'minutes'),

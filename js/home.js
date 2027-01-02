@@ -2,7 +2,7 @@
 import { store, dayNum, dayKey, keyToNum, weekday } from './store.js';
 import { content } from './content.js';
 import { nextExam, daysLeft } from './exams.js';
-import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState, rundenMinuten } from './learn.js';
+import { kidMode, buildRound, adaptRound, onTheGo, finishDay, previousDay, weekTaskCount, focusState, rundenMinuten, nochDran, reviewCandidates } from './learn.js';
 import { runSession } from './session.js';
 import { weekReview } from './review.js';
 import { focusLine, workDue } from './focus.js';
@@ -59,12 +59,12 @@ function heute(arg) {
 
   let title = kid ? 'Los geht’s ▶' : 'Weiter lernen', sub, action = startDaily;
   if (nurProbe) sub = doneN > 0 ? `Tagesrunde · ${doneN} von ${totalN} geschafft` : 'Tagesrunde · heute freiwillig';
-  else if (done && !day.bonus) { sub = bonusText(); action = startBonus; }
+  else if (done && bonusGeht(day)) { sub = bonusText(); action = startBonus; }
   else if (done) { title = 'Für heute geschafft'; sub = 'Ergebnis ansehen'; action = () => go('ergebnis'); }
   else if (onlyRiddle) sub = 'Nur noch das Tagesrätsel';
   else if (doneN > 0) sub = `${isWeek ? 'Wochen-Check' : kennenRunde() ? 'Kennenlern-Runde' : 'Tagesrunde'} · ${doneN} von ${totalN} geschafft`;
   else {
-    const normal = isWeek ? 'Wochen-Check · Sonntag' : `${kennenRunde() ? 'Kennenlern-Runde' : 'Tagesrunde'} · ca. ${mins} Minuten`;
+    const normal = isWeek ? 'Wochen-Check · Sonntag' : `${kennenRunde() ? 'Kennenlern-Runde' : 'Tagesrunde'} · ca. ${mins} ${mins === 1 ? 'Minute' : 'Minuten'}`;
     sub = frei ? 'Hat heute Zeit bis nach der Prüfung' : normal;
     if (frei) { const um = new Date(); um.setHours(FREI_BIS, 0, 1, 0); setTimeout(() => { if (btn.isConnected) btn.lastChild.textContent = normal; }, um.getTime() - Date.now()); } // Seite bleibt offen
   }
@@ -110,7 +110,7 @@ function goalRing(doneN, totalN, mins, complete) {
   svg.append(mk('ring-bg')); if (frac > 0) svg.append(mk('ring-fg', (frac * L).toFixed(1))); // bei 0 % kein Punkt
   const wrap = h('span', 'ring-wrap'); wrap.append(svg, h('span', 'ring-pct', Math.round(frac * 100) + ' %'));
   const txt = h('span', 'row-text');
-  txt.append(h('span', 'eyebrow', 'Tagesziel'), h('b', null, complete ? 'Geschafft' : `${mins} Minuten`), h('span', 'muted small', complete ? 'Zum Ergebnis' : totalN ? `${doneN} von ${totalN}` : 'Noch offen'));
+  txt.append(h('span', 'eyebrow', 'Tagesziel'), h('b', null, complete ? 'Geschafft' : `${mins} ${mins === 1 ? 'Minute' : 'Minuten'}`), h('span', 'muted small', complete ? 'Zum Ergebnis' : totalN ? `${doneN} von ${totalN}` : 'Noch offen'));
   c.append(wrap, txt);
   if (complete) c.onclick = () => go('ergebnis'); else c.setAttribute('role', 'group');
   c.setAttribute('aria-label', `Tagesziel: ${Math.round(frac * 100)} Prozent${complete ? ', Ergebnis ansehen' : ''}`);
@@ -210,6 +210,8 @@ function noTasks() {
 // ---------- Bonusrunde (einmal am Tag, freiwillig) ----------
 // state.bonus merkt sich die Runde wie state.round. Nach einer Pause geht es bei derselben Aufgabe weiter.
 const bonusHeute = () => { const b = store.state.bonus; return b && b.date === dayKey() ? b : null; };
+// Nach einer kurzen Runde (day.knapp) nur, wenn wieder etwas da ist, zum Beispiel neuer eigener Stoff
+const bonusGeht = day => !day.bonus && (!day.knapp || !!bonusHeute() || nochDran());
 function bonusText() {
   const b = bonusHeute();
   return b && b.idx ? `Bonusrunde · ${b.idx} von ${b.items.length} geschafft` : 'Bonusrunde · 5 Minuten, freiwillig';
@@ -290,11 +292,12 @@ function resultView(key, day) {
   if (weekday(today) === 0) box.append(weekLine(today));
   if (day.riddle != null) box.append(h('p', 'muted center small', day.riddle ? 'Tagesrätsel gelöst.' : 'Das Tagesrätsel war heute knifflig. Jetzt kennst du die Lösung.'));
 
+  if (day.knapp && !nochDran()) box.append(knappKarte());
   const hinweis = hinweisKarte('ergebnis', exportProgress); if (hinweis) box.append(hinweis);
   const ok = h('button', 'btn primary wide', 'Fertig');
   ok.onclick = () => go('heute');
   box.append(ok);
-  if (!day.bonus) {
+  if (bonusGeht(day)) {
     const bo = h('button', 'link', bonusText());
     bo.onclick = startBonus;
     const w = h('div', 'center'); w.append(bo); box.append(w);
@@ -302,6 +305,19 @@ function resultView(key, day) {
   const lq = kidMode() ? null : laterQuestion(dayNum());
   if (lq) box.append(laterCard(lq));
   view.append(box);
+}
+
+// Die Runde war kürzer, weil nicht mehr dran war: sagen, warum, und wie mehr dazukommt. Ist inzwischen etwas da, steht dort die Bonusrunde.
+function knappKarte() {
+  const c = h('div', 'card stack-s knapp');
+  const own = h('button', 'btn wide', 'Eigenen Stoff anlegen'); own.onclick = () => go('stoff');
+  c.append(h('p', null, 'Mehr ist heute nicht dran. Morgen kommen die nächsten Wiederholungen.'), own);
+  // Nur, wenn es aus früheren Klassen noch Themen gibt
+  if (profile().subjects.some(f => reviewCandidates(f).some(g => g.topics.some(t => !store.state.review.includes(t.id))))) {
+    const w = h('button', 'btn wide', 'Themen zum Wiederholen dazunehmen'); w.onclick = () => go('wiederholen');
+    c.append(w);
+  }
+  return c;
 }
 
 // Nach der Kennenlern-Runde: was dabei herauskam, ohne Punkte und Prozente

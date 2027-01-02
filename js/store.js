@@ -425,6 +425,7 @@ export function sanitizeState(st, strict = false) {
     if (!dateOk(k) || !isObj(d)) continue;
     const pct = o => (isObj(o) ? Object.fromEntries(Object.entries(o).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {});
     out.days[k] = { done: !!d.done, total: num(d.total, 0, 500), correct: num(d.correct, 0, 500), secs: num(d.secs, 0, 180), span: num(d.span, 0, 30), minutes: fixMinutes(d), riddle: d.riddle == null ? null : !!d.riddle, kind: str(d.kind, 10), before: pct(d.before), after: pct(d.after), bonus: !!d.bonus };
+    if (d.knapp) out.days[k].knapp = true;
     if (isObj(d.stufen)) out.days[k].stufen = Object.fromEntries(Object.entries(d.stufen).filter(([a, v]) => idOk(a) && [1, 2, 3].includes(v)).slice(0, 10));
     if (isObj(d.extra)) { const x = Object.entries(d.extra).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, 0, 200)]); if (x.length) out.days[k].extra = Object.fromEntries(x); }
     if (isObj(d.konto)) out.days[k].konto = Object.fromEntries(Object.entries(d.konto).filter(([a]) => idOk(a)).slice(0, 60).map(([a, v]) => [a, num(v, -3600, 3600)]));
@@ -434,6 +435,7 @@ export function sanitizeState(st, strict = false) {
     items: r.items.filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, kind: str(x.kind, 12) })),
     results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 1000), nach: num(x.nach, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
     riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok, secs: num(r.riddle.secs, 0, 1000) } : null,
+    ...(r.knapp ? { knapp: true } : {}),
     before: isObj(r.before) ? Object.fromEntries(Object.entries(r.before).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {},
     ...(isObj(r.hoer) && idOk(r.hoer.id) && isObj(r.hoer.a) ? { hoer: { id: r.hoer.id, n: num(r.hoer.n, 0, 99), a: Object.fromEntries(Object.entries(r.hoer.a).filter(([a]) => idOk(a)).slice(0, 10).map(([a, v]) => [a, Array.isArray(v) ? [!!v[0], v[1] == null ? null : num(v[1], 0, 20)] : typeof v === 'string' ? str(v, 20) : num(v, 0, 20)])) } } : {}),
   } : null);
