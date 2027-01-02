@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was haben Pflanzenzellen, Tierzellen aber nicht?",
    "options": [
-    "Zellwand, Chloroplasten und große Vakuole",
-    "Zellkern",
-    "Zellmembran",
-    "Mitochondrien"
+    "Zellwand und Chloroplasten",
+    "Zellkern und Zellmembran",
+    "Zellplasma und Mitochondrien",
+    "Zellkern und Zellplasma"
    ],
    "answer": 0,
-   "explain": "Die feste Zellwand und die Chloroplasten gibt es nur bei Pflanzenzellen."
+   "explain": "Dazu kommt eine große Vakuole. Tierzellen haben weder eine feste Zellwand noch Chloroplasten."
   },
   {
    "id": "nbz04",
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was ist ein Gewebe?",
    "options": [
-    "ein Verband gleichartiger Zellen mit gleicher Aufgabe",
-    "ein einzelnes Organ",
-    "eine Zelle ohne Kern",
-    "ein Teil des Zellkerns"
+    "viele gleichartige Zellen mit einer Aufgabe",
+    "mehrere Organe, die zusammenarbeiten",
+    "eine einzelne Zelle mit vielen Aufgaben",
+    "die Hülle, die eine Zelle umgibt"
    ],
    "answer": 0,
    "explain": "Zelle → Gewebe → Organ → Organsystem → Lebewesen."
@@ -230,9 +230,9 @@
    "q": "Alle Zellen eines Menschen sehen gleich aus.",
    "answer": false,
    "reasons": [
-    "Zellen sind auf ihre Aufgabe spezialisiert, z. B. Nerven-, Muskel- oder Blutzellen.",
-    "Alle Zellen sind rund.",
-    "Der Mensch hat nur eine Zelle."
+    "Zellen sind auf ihre Aufgabe spezialisiert.",
+    "Zellen sehen bei jedem Menschen anders aus.",
+    "Nur die Zellen von Kindern sehen gleich aus."
    ],
    "reason": 0,
    "explain": "Spezialisierte Zellen haben verschiedene Formen: lange Nervenzellen, scheibenförmige rote Blutkörperchen."
@@ -245,12 +245,12 @@
    "q": "Viren sind Zellen.",
    "answer": false,
    "reasons": [
-    "Viren haben keinen eigenen Stoffwechsel und vermehren sich nur in fremden Zellen.",
-    "Viren sind die größten Zellen.",
-    "Viren sind Pflanzenzellen."
+    "Viren haben keinen eigenen Stoffwechsel.",
+    "Viren haben einen Zellkern, aber keine Hülle.",
+    "Viren sind viel größer als eine Zelle."
    ],
    "reason": 0,
-   "explain": "Viren bestehen nur aus Erbgut und einer Hülle. Darum helfen Antibiotika nicht gegen Viren."
+   "explain": "Sie vermehren sich nur in fremden Zellen und bestehen nur aus Erbgut und einer Hülle. Darum helfen Antibiotika nicht gegen Viren."
   },
   {
    "id": "nbz17",
@@ -259,13 +259,13 @@
    "modus": "kopf",
    "q": "Wofür braucht die Pflanze die große Vakuole?",
    "options": [
-    "Sie speichert Zellsaft und hält die Zelle prall.",
+    "Sie speichert Zellsaft.",
     "Sie bildet Chlorophyll.",
-    "Sie teilt die Zelle.",
-    "Sie enthält die DNA."
+    "Sie steuert die Zelle.",
+    "Sie macht Traubenzucker."
    ],
    "answer": 0,
-   "explain": "Ist die Vakuole gut gefüllt, steht die Pflanze aufrecht. Fehlt Wasser, welkt sie."
+   "explain": "So bleibt die Zelle prall. Ist die Vakuole gut gefüllt, steht die Pflanze aufrecht. Fehlt Wasser, welkt sie."
   },
   {
    "id": "nbz18",

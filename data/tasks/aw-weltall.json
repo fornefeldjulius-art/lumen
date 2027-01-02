@@ -83,13 +83,13 @@
    "modus": "kopf",
    "q": "Was ist ein Lichtjahr?",
    "options": [
-    "die Strecke, die Licht in einem Jahr zurücklegt",
-    "eine Zeitangabe",
-    "das Alter eines Sterns",
-    "ein sehr heller Tag"
+    "eine Strecke",
+    "eine Zeitspanne",
+    "eine Geschwindigkeit",
+    "eine Helligkeit"
    ],
    "answer": 0,
-   "explain": "Etwa 9,5 Billionen Kilometer."
+   "explain": "So weit kommt das Licht in einem Jahr: etwa 9,5 Billionen Kilometer."
   },
   {
    "id": "awa07",
@@ -128,13 +128,13 @@
    "modus": "kopf",
    "q": "Warum gibt es Mondphasen?",
    "options": [
-    "Wir sehen je nach Stellung unterschiedlich viel vom beleuchteten Teil des Mondes.",
-    "Die Erde wirft einen Schatten auf den Mond.",
-    "Der Mond leuchtet unterschiedlich stark.",
-    "Wolken verdecken ihn."
+    "Wir sehen verschieden viel von der hellen Seite.",
+    "Die Erde wirft ihren Schatten auf einen Teil des Mondes.",
+    "Der Mond leuchtet an manchen Tagen stärker als an anderen.",
+    "Der Mond dreht uns jede Nacht eine andere Seite zu."
    ],
    "answer": 0,
-   "explain": "Der Erdschatten erklärt nur Mondfinsternisse."
+   "explain": "Das hängt von der Stellung von Sonne, Erde und Mond ab. Der Erdschatten erklärt nur Mondfinsternisse."
   },
   {
    "id": "awa10",
@@ -158,13 +158,13 @@
    "modus": "kopf",
    "q": "Was ist ein Schwarzes Loch?",
    "options": [
-    "ein Bereich, aus dem wegen extremer Schwerkraft nicht einmal Licht entkommt",
-    "ein dunkler Planet",
-    "ein Loch in der Erde",
-    "ein Stern ohne Licht, der kalt ist"
+    "ein Bereich, aus dem kein Licht entkommt",
+    "ein Bereich im All, in dem es keine Sterne gibt",
+    "ein Stern, der ausgebrannt und abgekühlt ist",
+    "ein Riss, durch den man in andere Galaxien kommt"
    ],
    "answer": 0,
-   "explain": "2019 gelang das erste Foto eines Schwarzen Lochs."
+   "explain": "Grund ist die extreme Schwerkraft. 2019 gelang das erste Foto eines Schwarzen Lochs."
   },
   {
    "id": "awa12",
@@ -219,10 +219,10 @@
    "modus": "kopf",
    "q": "Was verursacht Ebbe und Flut?",
    "options": [
-    "vor allem die Anziehungskraft des Mondes",
-    "der Wind",
-    "die Erdrotation allein",
-    "die Sonne allein"
+    "vor allem die Anziehung des Mondes",
+    "vor allem der Wind über dem Meer",
+    "vor allem die Wärme der Sonne",
+    "vor allem die Strömungen im Meer"
    ],
    "answer": 0,
    "explain": "Die Sonne verstärkt den Effekt bei Springflut."
@@ -292,12 +292,12 @@
    "q": "Im Weltall kann man Explosionen hören.",
    "answer": false,
    "reasons": [
-    "Schall braucht ein Medium wie Luft, im All ist fast Vakuum.",
-    "Im All ist es besonders laut.",
-    "Nur große Explosionen hört man."
+    "Im All fehlt die Luft für den Schall.",
+    "Explosionen gibt es im All gar nicht.",
+    "Der Schall ist im All zu schnell für das Ohr."
    ],
    "reason": 0,
-   "explain": "Science-Fiction-Filme sind da ungenau."
+   "explain": "Schall braucht ein Medium, im All ist fast Vakuum. Science-Fiction-Filme sind da ungenau."
   },
   {
    "id": "awa20",

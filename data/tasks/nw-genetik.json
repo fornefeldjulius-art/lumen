@@ -53,13 +53,13 @@
    "modus": "kopf",
    "q": "Was ist ein Gen?",
    "options": [
-    "ein Abschnitt der DNA mit der Information für ein Merkmal oder Protein",
+    "ein Abschnitt der DNA",
     "ein ganzes Chromosom",
-    "eine Zelle",
-    "ein Organ"
+    "ein Teil des Zellplasmas",
+    "eine Zelle im Blut"
    ],
    "answer": 0,
-   "explain": "Der Mensch hat etwa 20.000 Gene."
+   "explain": "Es trägt die Information für ein Merkmal oder Protein. Der Mensch hat etwa 20.000 Gene."
   },
   {
    "id": "nbg05",
@@ -113,10 +113,10 @@
    "modus": "kopf",
    "q": "Was ist eine Mutation?",
    "options": [
-    "eine Veränderung der Erbinformation",
-    "eine Zellteilung",
-    "eine Impfung",
-    "ein Organ"
+    "eine Änderung im Erbgut",
+    "eine Teilung der Zelle",
+    "eine Paarung zweier Arten",
+    "eine Anpassung durch Übung"
    ],
    "answer": 0,
    "explain": "Mutationen können schaden, nützen oder keine Wirkung haben."
@@ -143,13 +143,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „natürliche Selektion“?",
    "options": [
-    "Besser angepasste Lebewesen überleben häufiger und haben mehr Nachkommen.",
-    "Die Natur wählt zufällig Farben aus.",
-    "Menschen züchten Tiere.",
-    "Alle Lebewesen verändern sich absichtlich."
+    "Gut Angepasste haben mehr Nachkommen.",
+    "Lebewesen passen sich durch Übung selbst an.",
+    "Menschen wählen Tiere für die Zucht aus.",
+    "Die stärksten Tiere töten die schwächeren."
    ],
    "answer": 0,
-   "explain": "So verbreiten sich günstige Merkmale über viele Generationen."
+   "explain": "Sie überleben häufiger. So verbreiten sich günstige Merkmale über viele Generationen."
   },
   {
    "id": "nbg11",
@@ -158,10 +158,10 @@
    "modus": "kopf",
    "q": "Warum werden manche Bakterien gegen Antibiotika resistent?",
    "options": [
-    "Zufällig resistente Bakterien überleben und vermehren sich.",
-    "Bakterien lernen bewusst.",
-    "Antibiotika machen Bakterien stärker.",
-    "Resistenz entsteht nur im Labor."
+    "Zufällig resistente überleben und vermehren sich.",
+    "Sie gewöhnen sich nach und nach an das Mittel.",
+    "Der Mensch wird gegen das Mittel immun.",
+    "Das Antibiotikum verändert gezielt ihre Gene."
    ],
    "answer": 0,
    "explain": "Ein Beispiel für Selektion, das man in Echtzeit beobachten kann."
@@ -188,10 +188,10 @@
    "modus": "kopf",
    "q": "Was ist Trisomie 21?",
    "options": [
-    "Das Chromosom 21 ist dreimal statt zweimal vorhanden.",
-    "Es fehlen 21 Chromosomen.",
-    "Eine Krankheit durch Viren.",
-    "Eine Verletzung des Rückenmarks."
+    "Das Chromosom 21 ist dreimal da.",
+    "Das Chromosom 21 fehlt ganz.",
+    "Es gibt 21 Chromosomen zu viel.",
+    "Alle Chromosomen sind dreimal da."
    ],
    "answer": 0,
    "explain": "Trisomie 21 ist auch als Down-Syndrom bekannt."
@@ -245,12 +245,12 @@
    "q": "Giraffen haben lange Hälse, weil ihre Vorfahren sich gestreckt und das vererbt haben.",
    "answer": false,
    "reasons": [
-    "Nach Darwin hatten Tiere mit zufällig längeren Hälsen Vorteile und mehr Nachkommen.",
-    "Das stimmt, so funktioniert Evolution.",
-    "Giraffen haben gar keine langen Hälse."
+    "Zufällig längere Hälse brachten mehr Nachkommen.",
+    "Die Hälse wuchsen erst durch die Haltung im Zoo.",
+    "Die Hälse sind durch Kreuzung mit anderen Tieren entstanden."
    ],
    "reason": 0,
-   "explain": "Die Idee der Vererbung erworbener Eigenschaften stammt von Lamarck und gilt als widerlegt."
+   "explain": "So erklärt es Darwin. Die Idee der Vererbung erworbener Eigenschaften stammt von Lamarck und gilt als widerlegt."
   },
   {
    "id": "nbg17",
@@ -288,10 +288,10 @@
    "modus": "kopf",
    "q": "Was sind Fossilien?",
    "options": [
-    "versteinerte Reste oder Spuren früherer Lebewesen",
-    "heutige Tiere im Zoo",
-    "Steine ohne Bedeutung",
-    "Pflanzensamen"
+    "versteinerte Reste früherer Lebewesen",
+    "Steine, die durch Vulkane entstanden sind",
+    "Tiere, die es heute nur noch selten gibt",
+    "Werkzeuge von Menschen aus der Steinzeit"
    ],
    "answer": 0,
    "explain": "Fossilien sind wichtige Belege für die Evolution."

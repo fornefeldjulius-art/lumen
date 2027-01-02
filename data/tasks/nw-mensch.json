@@ -188,13 +188,13 @@
    "modus": "kopf",
    "q": "Was bewirkt eine Impfung?",
    "options": [
-    "Das Immunsystem bildet Gedächtniszellen, ohne krank zu werden.",
-    "Sie tötet alle Bakterien im Körper.",
-    "Sie ersetzt das Immunsystem.",
-    "Sie wirkt nur gegen Schmerzen."
+    "Der Körper bildet Gedächtniszellen.",
+    "Die Krankheitserreger werden sofort getötet.",
+    "Der Körper bekommt ein Antibiotikum.",
+    "Die Zahl der roten Blutkörperchen steigt."
    ],
    "answer": 0,
-   "explain": "Bei einer echten Infektion reagiert der Körper dann viel schneller."
+   "explain": "Man wird dabei nicht krank. Bei einer echten Infektion reagiert der Körper dann viel schneller."
   },
   {
    "id": "nbm14",
@@ -260,9 +260,9 @@
    "q": "Antibiotika helfen gegen eine Grippe durch Viren.",
    "answer": false,
    "reasons": [
-    "Antibiotika wirken nur gegen Bakterien, nicht gegen Viren.",
-    "Antibiotika helfen gegen jede Krankheit.",
-    "Grippe wird von Pilzen ausgelöst."
+    "Antibiotika wirken nur gegen Bakterien.",
+    "Antibiotika wirken nur vor dem Ausbruch.",
+    "Antibiotika wirken nur zusammen mit einer Impfung."
    ],
    "reason": 0,
    "explain": "Unnötige Antibiotika fördern resistente Bakterien."
@@ -295,12 +295,12 @@
    "q": "Rauchen schadet vor allem der Lunge und dem Kreislauf.",
    "answer": true,
    "reasons": [
-    "Teer und Schadstoffe verkleben die Lunge, Nikotin verengt die Blutgefäße.",
-    "Rauchen stärkt die Lunge.",
-    "Rauchen betrifft nur die Zähne."
+    "Teer verklebt die Lunge.",
+    "Nikotin erweitert die Blutgefäße zu stark.",
+    "Der Rauch kühlt die Lunge zu sehr ab."
    ],
    "reason": 0,
-   "explain": "Rauchen ist eine der häufigsten vermeidbaren Krankheitsursachen."
+   "explain": "Nikotin verengt außerdem die Blutgefäße. Rauchen ist eine der häufigsten vermeidbaren Krankheitsursachen."
   }
  ]
 }

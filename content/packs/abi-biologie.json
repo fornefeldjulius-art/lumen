@@ -200,13 +200,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie ist die Zellmembran nach dem Flüssig-Mosaik-Modell aufgebaut?",
      "optionen": [
-      "Phospholipid-Doppelschicht mit eingelagerten, beweglichen Proteinen",
-      "starre Cellulosewand",
-      "einschichtige Proteinlage",
-      "Doppelschicht aus DNA"
+      "Doppelschicht aus Lipiden mit beweglichen Proteinen",
+      "Doppelschicht aus Proteinen mit eingelagerten Zuckern",
+      "einfache Lipidschicht mit fest verankerten Proteinen",
+      "festes Gitter aus Cellulosefasern"
      ],
-     "loesung": "Phospholipid-Doppelschicht mit eingelagerten, beweglichen Proteinen",
-     "erklaerung": "Hydrophile Köpfe außen, hydrophobe Schwänze innen."
+     "loesung": "Doppelschicht aus Lipiden mit beweglichen Proteinen",
+     "erklaerung": "Es sind Phospholipide: hydrophile Köpfe außen, hydrophobe Schwänze innen."
     },
     {
      "id": "abze-011",
@@ -216,13 +216,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Osmose?",
      "optionen": [
-      "Diffusion von Wasser durch eine selektiv permeable Membran hin zur höheren Konzentration gelöster Teilchen",
-      "Transport von Ionen unter ATP-Verbrauch",
-      "Aufnahme großer Partikel durch Einstülpung",
-      "Diffusion von Zucker durch jede Membran"
+      "Wasser diffundiert durch eine selektiv permeable Membran.",
+      "Gelöste Teilchen diffundieren durch eine Membran ins reine Wasser.",
+      "Ionen werden mit ATP durch eine Membran gepumpt.",
+      "Wasser wird mit ATP in die Zelle gepumpt."
      ],
-     "loesung": "Diffusion von Wasser durch eine selektiv permeable Membran hin zur höheren Konzentration gelöster Teilchen",
-     "erklaerung": "Wasser folgt dem Konzentrationsgefälle der gelösten Stoffe."
+     "loesung": "Wasser diffundiert durch eine selektiv permeable Membran.",
+     "erklaerung": "Es strömt dorthin, wo mehr gelöste Teilchen sind."
     },
     {
      "id": "abze-012",
@@ -232,13 +232,13 @@
      "hilfsmittel": "mit",
      "frage": "Was passiert mit einer Pflanzenzelle in einer stark konzentrierten Salzlösung?",
      "optionen": [
-      "Plasmolyse: Wasser strömt aus, der Protoplast löst sich von der Zellwand",
-      "Die Zelle platzt.",
-      "Nichts.",
-      "Die Zellwand löst sich auf."
+      "Der Protoplast löst sich von der Zellwand.",
+      "Die Zelle nimmt Wasser auf und wird praller.",
+      "Die Zelle nimmt Wasser auf, bis sie platzt.",
+      "Die Zellwand löst sich in der Salzlösung auf."
      ],
-     "loesung": "Plasmolyse: Wasser strömt aus, der Protoplast löst sich von der Zellwand",
-     "erklaerung": "Die Außenlösung ist hypertonisch."
+     "loesung": "Der Protoplast löst sich von der Zellwand.",
+     "erklaerung": "Das heißt Plasmolyse: Wasser strömt aus, denn die Außenlösung ist hypertonisch."
     },
     {
      "id": "abze-013",
@@ -248,13 +248,13 @@
      "hilfsmittel": "mit",
      "frage": "Was kennzeichnet aktiven Transport?",
      "optionen": [
-      "Transport gegen ein Konzentrationsgefälle unter Energieverbrauch (ATP)",
-      "Transport ohne Energie entlang des Gefälles",
-      "Diffusion durch Lipide",
-      "Osmose"
+      "Er läuft gegen ein Konzentrationsgefälle.",
+      "Er läuft ohne Energie entlang des Konzentrationsgefälles.",
+      "Er braucht ein Kanalprotein, aber keine Energie.",
+      "Er transportiert ausschließlich Wasser."
      ],
-     "loesung": "Transport gegen ein Konzentrationsgefälle unter Energieverbrauch (ATP)",
-     "erklaerung": "Beispiel: Natrium-Kalium-Pumpe."
+     "loesung": "Er läuft gegen ein Konzentrationsgefälle.",
+     "erklaerung": "Dafür braucht die Zelle Energie (ATP). Beispiel: Natrium-Kalium-Pumpe."
     },
     {
      "id": "abze-014",
@@ -264,13 +264,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Beobachtung stützt die Endosymbiontentheorie?",
      "optionen": [
-      "Mitochondrien und Chloroplasten haben eigene ringförmige DNA und eine Doppelmembran.",
-      "Ribosomen sind in allen Zellen gleich.",
-      "Pflanzen haben Zellwände.",
-      "Lysosomen enthalten Enzyme."
+      "Mitochondrien haben eigene ringförmige DNA.",
+      "Mitochondrien kommen nur in Pflanzenzellen vor.",
+      "Der Zellkern ist von einer Doppelmembran umgeben.",
+      "Alle Zellen besitzen Ribosomen und eine Zellmembran."
      ],
-     "loesung": "Mitochondrien und Chloroplasten haben eigene ringförmige DNA und eine Doppelmembran.",
-     "erklaerung": "Sie stammen vermutlich von aufgenommenen Prokaryoten ab."
+     "loesung": "Mitochondrien haben eigene ringförmige DNA.",
+     "erklaerung": "Auch Chloroplasten haben eigene DNA, und beide haben eine Doppelmembran. Sie stammen vermutlich von aufgenommenen Prokaryoten ab."
     },
     {
      "id": "abze-015",
@@ -280,13 +280,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Struktur haben Pflanzenzellen, aber Tierzellen nicht?",
      "optionen": [
-      "Zellwand aus Cellulose",
+      "Zellwand",
       "Zellmembran",
       "Mitochondrien",
       "Ribosomen"
      ],
-     "loesung": "Zellwand aus Cellulose",
-     "erklaerung": "Dazu Chloroplasten und meist eine große Zentralvakuole."
+     "loesung": "Zellwand",
+     "erklaerung": "Sie besteht aus Cellulose. Dazu kommen Chloroplasten und meist eine große Zentralvakuole."
     },
     {
      "id": "abze-016",
@@ -296,13 +296,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Endocytose?",
      "optionen": [
-      "Aufnahme von Stoffen durch Einstülpen der Membran und Vesikelbildung",
-      "Abgabe von Stoffen nach außen",
-      "Zellteilung",
-      "Diffusion von Gasen"
+      "Stoffaufnahme durch Einstülpen der Membran",
+      "Stoffabgabe durch Verschmelzen von Vesikeln mit der Membran",
+      "Stoffaufnahme durch Poren in der Membran ohne Energie",
+      "Verdauung von Stoffen in den Lysosomen"
      ],
-     "loesung": "Aufnahme von Stoffen durch Einstülpen der Membran und Vesikelbildung",
-     "erklaerung": "Gegenstück: Exocytose."
+     "loesung": "Stoffaufnahme durch Einstülpen der Membran",
+     "erklaerung": "Dabei bildet sich ein Vesikel. Gegenstück: Exocytose."
     },
     {
      "id": "abze-017",
@@ -322,13 +322,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum braucht man für Ribosomen ein Elektronenmikroskop?",
      "optionen": [
-      "Sie sind kleiner als die Auflösungsgrenze des Lichtmikroskops (etwa 0,2 µm).",
-      "Sie sind durchsichtig.",
-      "Sie bewegen sich zu schnell.",
-      "Sie existieren nur in toten Zellen."
+      "Sie sind für ein Lichtmikroskop zu klein.",
+      "Sie sind durchsichtig und lassen sich nicht anfärben.",
+      "Sie zerfallen, sobald Licht auf sie trifft.",
+      "Sie liegen verborgen im Inneren des Zellkerns."
      ],
-     "loesung": "Sie sind kleiner als die Auflösungsgrenze des Lichtmikroskops (etwa 0,2 µm).",
-     "erklaerung": "Ribosomen sind etwa 20–30 nm groß."
+     "loesung": "Sie sind für ein Lichtmikroskop zu klein.",
+     "erklaerung": "Ribosomen sind etwa 20–30 nm groß, die Auflösungsgrenze des Lichtmikroskops liegt bei etwa 0,2 µm."
     },
     {
      "id": "abze-019",
@@ -338,13 +338,13 @@
      "hilfsmittel": "mit",
      "frage": "Bakterien besitzen Ribosomen.",
      "optionen": [
-      "Jede Zelle braucht Ribosomen für die Proteinbiosynthese.",
-      "Ribosomen gibt es nur in Eukaryoten.",
-      "Bakterien stellen keine Proteine her."
+      "Jede Zelle muss Proteine herstellen.",
+      "Jede Zelle besitzt auch Mitochondrien.",
+      "Ribosomen speichern die DNA der Bakterien."
      ],
-     "begruendung": "Jede Zelle braucht Ribosomen für die Proteinbiosynthese.",
+     "begruendung": "Jede Zelle muss Proteine herstellen.",
      "loesung": true,
-     "erklaerung": "Prokaryoten haben kleinere 70S-Ribosomen."
+     "erklaerung": "Dafür braucht sie Ribosomen. Prokaryoten haben kleinere 70S-Ribosomen."
     },
     {
      "id": "abze-020",
@@ -354,13 +354,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Diffusion?",
      "optionen": [
-      "die Ausbreitung von Teilchen vom Ort höherer zum Ort niedrigerer Konzentration durch Eigenbewegung",
-      "Transport unter ATP-Verbrauch",
-      "Bewegung nur von Wasser",
-      "Aufnahme durch Einstülpung"
+      "Teilchen breiten sich durch Eigenbewegung aus.",
+      "Teilchen werden mit ATP durch eine Membran gepumpt.",
+      "Nur Wasser wandert durch eine Membran.",
+      "Teilchen wandern zum Ort der höheren Konzentration."
      ],
-     "loesung": "die Ausbreitung von Teilchen vom Ort höherer zum Ort niedrigerer Konzentration durch Eigenbewegung",
-     "erklaerung": "Sie läuft ohne Energiezufuhr ab."
+     "loesung": "Teilchen breiten sich durch Eigenbewegung aus.",
+     "erklaerung": "Sie wandern vom Ort höherer zum Ort niedrigerer Konzentration, ohne Energiezufuhr."
     }
    ]
   },
@@ -380,13 +380,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie lautet die Summengleichung der Fotosynthese?",
      "optionen": [
-      "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (mit Lichtenergie)",
+      "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
       "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
       "6 O₂ + 6 H₂O → C₆H₁₂O₆ + 6 CO₂",
       "CO₂ + O₂ → C₆H₁₂O₆"
      ],
-     "loesung": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (mit Lichtenergie)",
-     "erklaerung": "Die Zellatmung ist die Umkehrung in der Bilanz."
+     "loesung": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+     "erklaerung": "Dafür braucht die Pflanze Lichtenergie. Die Zellatmung ist die Umkehrung in der Bilanz."
     },
     {
      "id": "abst-002",
@@ -396,13 +396,13 @@
      "hilfsmittel": "mit",
      "frage": "Woher stammt der bei der Fotosynthese freigesetzte Sauerstoff?",
      "optionen": [
-      "aus der Spaltung von Wasser (Fotolyse)",
-      "aus CO₂",
-      "aus Glucose",
+      "aus dem Wasser",
+      "aus dem Kohlenstoffdioxid",
+      "aus der Glucose",
       "aus der Luft"
      ],
-     "loesung": "aus der Spaltung von Wasser (Fotolyse)",
-     "erklaerung": "Nachgewiesen mit markiertem Sauerstoff."
+     "loesung": "aus dem Wasser",
+     "erklaerung": "Wasser wird dabei gespalten (Fotolyse). Nachgewiesen mit markiertem Sauerstoff."
     },
     {
      "id": "abst-003",
@@ -477,9 +477,9 @@
      "frage": "Wo findet der Citratzyklus statt?",
      "optionen": [
       "in der Mitochondrienmatrix",
-      "im Cytoplasma",
-      "in der Zellmembran",
-      "im Golgi-Apparat"
+      "im Cytoplasma der Zelle",
+      "in der inneren Mitochondrienmembran",
+      "im Stroma der Chloroplasten"
      ],
      "loesung": "in der Mitochondrienmatrix",
      "erklaerung": "Dort wird der Kohlenstoff zu CO₂ oxidiert."
@@ -492,13 +492,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Rolle spielt Sauerstoff in der Zellatmung?",
      "optionen": [
-      "Er ist der Endakzeptor der Elektronen in der Atmungskette und wird zu Wasser reduziert.",
-      "Er wird zu CO₂.",
-      "Er spaltet Glucose.",
-      "Er liefert Wasserstoff."
+      "Er nimmt am Ende die Elektronen auf.",
+      "Er verbindet sich mit Kohlenstoff zu CO₂.",
+      "Er spaltet die Glucose in der Glykolyse.",
+      "Er liefert den Wasserstoff für die Atmungskette."
      ],
-     "loesung": "Er ist der Endakzeptor der Elektronen in der Atmungskette und wird zu Wasser reduziert.",
-     "erklaerung": "Ohne O₂ kommt die Atmungskette zum Erliegen."
+     "loesung": "Er nimmt am Ende die Elektronen auf.",
+     "erklaerung": "Er ist der Endakzeptor der Atmungskette und wird zu Wasser reduziert. Ohne O₂ kommt sie zum Erliegen."
     },
     {
      "id": "abst-009",
@@ -534,13 +534,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das aktive Zentrum eines Enzyms?",
      "optionen": [
-      "der Bereich, in dem das Substrat bindet und umgesetzt wird",
-      "der Ort der DNA-Speicherung",
-      "das Produkt der Reaktion",
-      "ein Cofaktor"
+      "der Bereich, in dem das Substrat bindet",
+      "der Bereich, in dem ein Hemmstoff allosterisch bindet",
+      "der Teil des Substrats, der umgesetzt wird",
+      "der Ort in der Zelle, an dem das Enzym gebildet wird"
      ],
-     "loesung": "der Bereich, in dem das Substrat bindet und umgesetzt wird",
-     "erklaerung": "Schlüssel-Schloss- bzw. Induced-fit-Modell."
+     "loesung": "der Bereich, in dem das Substrat bindet",
+     "erklaerung": "Dort wird es auch umgesetzt. Schlüssel-Schloss- bzw. Induced-fit-Modell."
     },
     {
      "id": "abst-012",
@@ -550,13 +550,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum sinkt die Enzymaktivität bei sehr hohen Temperaturen?",
      "optionen": [
-      "Das Enzym denaturiert: Seine räumliche Struktur geht verloren.",
-      "Das Substrat verdampft.",
-      "Das Enzym teilt sich.",
-      "Die Reaktion wird exotherm."
+      "Das Enzym verliert seine räumliche Struktur.",
+      "Die Teilchen bewegen sich langsamer.",
+      "Das Enzym wird bei der Reaktion verbraucht.",
+      "Das Substrat besetzt alle aktiven Zentren."
      ],
-     "loesung": "Das Enzym denaturiert: Seine räumliche Struktur geht verloren.",
-     "erklaerung": "Bis zum Temperaturoptimum steigt die Aktivität (RGT-Regel), danach fällt sie stark."
+     "loesung": "Das Enzym verliert seine räumliche Struktur.",
+     "erklaerung": "Es denaturiert. Bis zum Temperaturoptimum steigt die Aktivität (RGT-Regel), danach fällt sie stark."
     },
     {
      "id": "abst-013",
@@ -598,13 +598,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gibt der limitierende Faktor bei der Fotosynthese an?",
      "optionen": [
-      "der Faktor im Minimum, der die Fotosyntheserate begrenzt",
-      "der Faktor, der am häufigsten vorkommt",
-      "immer die Temperatur",
-      "die Menge an Glucose"
+      "welcher Faktor die Fotosynthese begrenzt",
+      "welcher Faktor am häufigsten vorkommt",
+      "wann die Fotosynthese am Tag beginnt",
+      "wie viel Glucose eine Pflanze am Tag bildet"
      ],
-     "loesung": "der Faktor im Minimum, der die Fotosyntheserate begrenzt",
-     "erklaerung": "Licht, CO₂ oder Temperatur können begrenzen."
+     "loesung": "welcher Faktor die Fotosynthese begrenzt",
+     "erklaerung": "Es ist der Faktor im Minimum. Licht, CO₂ oder Temperatur können begrenzen."
     },
     {
      "id": "abst-016",
@@ -615,9 +615,9 @@
      "frage": "Wo arbeitet die ATP-Synthase in den Mitochondrien?",
      "optionen": [
       "in der inneren Mitochondrienmembran",
-      "in der äußeren Membran",
-      "im Cytoplasma",
-      "im Zellkern"
+      "in der äußeren Mitochondrienmembran",
+      "in der Mitochondrienmatrix",
+      "im Zwischenmembranraum"
      ],
      "loesung": "in der inneren Mitochondrienmembran",
      "erklaerung": "Ein Protonengradient treibt sie an (Chemiosmose)."
@@ -630,13 +630,13 @@
      "hilfsmittel": "mit",
      "frage": "Pflanzen betreiben nur Fotosynthese und keine Zellatmung.",
      "optionen": [
-      "Auch Pflanzen veratmen Zucker in ihren Mitochondrien.",
-      "Pflanzen haben keine Mitochondrien.",
-      "Zellatmung gibt es nur bei Tieren."
+      "Auch Pflanzen veratmen Zucker.",
+      "Pflanzen machen nur nachts Fotosynthese.",
+      "Pflanzen betreiben nur Zellatmung."
      ],
-     "begruendung": "Auch Pflanzen veratmen Zucker in ihren Mitochondrien.",
+     "begruendung": "Auch Pflanzen veratmen Zucker.",
      "loesung": false,
-     "erklaerung": "Tagsüber überwiegt meist die Fotosynthese."
+     "erklaerung": "Das geschieht in ihren Mitochondrien. Tagsüber überwiegt meist die Fotosynthese."
     },
     {
      "id": "abst-018",
@@ -646,13 +646,13 @@
      "hilfsmittel": "mit",
      "frage": "Welcher Stoff ist der universelle Energieträger der Zelle?",
      "optionen": [
-      "ATP (Adenosintriphosphat)",
+      "ATP",
       "DNA",
       "Glucose",
-      "Wasser"
+      "NADH"
      ],
-     "loesung": "ATP (Adenosintriphosphat)",
-     "erklaerung": "Energie wird bei der Abspaltung von Phosphat frei."
+     "loesung": "ATP",
+     "erklaerung": "Ausgeschrieben: Adenosintriphosphat. Energie wird bei der Abspaltung von Phosphat frei."
     },
     {
      "id": "abst-019",
@@ -662,13 +662,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung hat eine Erhöhung der CO₂-Konzentration auf die Fotosyntheserate bei viel Licht?",
      "optionen": [
-      "Sie steigt, bis ein anderer Faktor begrenzt.",
-      "Sie sinkt sofort auf 0.",
-      "Sie bleibt immer gleich.",
-      "Die Pflanze stirbt."
+      "Sie steigt bis zu einer Grenze.",
+      "Sie steigt ohne Grenze weiter an.",
+      "Sie bleibt gleich, nur Licht zählt.",
+      "Sie sinkt, weil CO₂ hemmend wirkt."
      ],
-     "loesung": "Sie steigt, bis ein anderer Faktor begrenzt.",
-     "erklaerung": "CO₂ ist oft der limitierende Faktor."
+     "loesung": "Sie steigt bis zu einer Grenze.",
+     "erklaerung": "CO₂ ist oft der limitierende Faktor. Ab einer bestimmten Menge begrenzt ein anderer."
     },
     {
      "id": "abst-020",
@@ -678,13 +678,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat Chlorophyll?",
      "optionen": [
-      "Es absorbiert Lichtenergie, vor allem im roten und blauen Bereich.",
-      "Es speichert Glucose.",
-      "Es transportiert Wasser.",
-      "Es bildet die Zellwand."
+      "Es nimmt Lichtenergie auf.",
+      "Es speichert die gebildete Glucose.",
+      "Es bindet das CO₂ aus der Luft.",
+      "Es gibt grünes Licht als Energie ab."
      ],
-     "loesung": "Es absorbiert Lichtenergie, vor allem im roten und blauen Bereich.",
-     "erklaerung": "Grünes Licht wird kaum absorbiert und reflektiert."
+     "loesung": "Es nimmt Lichtenergie auf.",
+     "erklaerung": "Es absorbiert vor allem rotes und blaues Licht. Grünes Licht wird kaum absorbiert und reflektiert."
     }
    ]
   },
@@ -840,13 +840,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „semikonservative Replikation“?",
      "optionen": [
-      "Jede neue DNA besteht aus einem alten und einem neuen Strang.",
-      "Die alte DNA bleibt ganz erhalten.",
-      "Beide Stränge werden neu gebildet.",
-      "Nur jede zweite Base wird kopiert."
+      "Jede neue DNA enthält einen alten Strang.",
+      "Die alte DNA bleibt ganz erhalten, eine neue entsteht daneben.",
+      "Beide Stränge der neuen DNA werden neu gebildet.",
+      "Nur die Hälfte der DNA wird kopiert."
      ],
-     "loesung": "Jede neue DNA besteht aus einem alten und einem neuen Strang.",
-     "erklaerung": "Nachgewiesen im Meselson-Stahl-Experiment."
+     "loesung": "Jede neue DNA enthält einen alten Strang.",
+     "erklaerung": "Der zweite Strang ist neu. Nachgewiesen im Meselson-Stahl-Experiment."
     },
     {
      "id": "abge-012",
@@ -872,13 +872,13 @@
      "hilfsmittel": "mit",
      "frage": "Was geschieht bei der Translation?",
      "optionen": [
-      "Die Basenfolge der mRNA wird an Ribosomen in eine Aminosäurekette übersetzt.",
-      "DNA wird abgelesen.",
-      "Proteine werden abgebaut.",
-      "Chromosomen werden kopiert."
+      "Aus mRNA wird eine Aminosäurekette.",
+      "Aus DNA wird eine Kopie in Form von mRNA.",
+      "Aus einer DNA werden zwei gleiche DNA-Moleküle.",
+      "Aus einem Protein werden einzelne Aminosäuren."
      ],
-     "loesung": "Die Basenfolge der mRNA wird an Ribosomen in eine Aminosäurekette übersetzt.",
-     "erklaerung": "tRNA bringt passende Aminosäuren (Codon–Anticodon)."
+     "loesung": "Aus mRNA wird eine Aminosäurekette.",
+     "erklaerung": "Das passiert an den Ribosomen. tRNA bringt passende Aminosäuren (Codon–Anticodon)."
     },
     {
      "id": "abge-014",
@@ -914,13 +914,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Mutation verändert meist das ganze folgende Protein?",
      "optionen": [
-      "eine Rasterschubmutation (Insertion oder Deletion einer Base)",
-      "eine stumme Mutation",
-      "eine Missense-Mutation",
+      "die Rasterschubmutation",
+      "die stumme Mutation",
+      "die Missense-Mutation",
       "eine Mutation im Intron"
      ],
-     "loesung": "eine Rasterschubmutation (Insertion oder Deletion einer Base)",
-     "erklaerung": "Das Leseraster verschiebt sich."
+     "loesung": "die Rasterschubmutation",
+     "erklaerung": "Dabei wird eine Base eingefügt oder entfernt (Insertion oder Deletion). Das Leseraster verschiebt sich."
     },
     {
      "id": "abge-017",
@@ -946,13 +946,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die dritte Mendelsche Regel?",
      "optionen": [
-      "Unabhängige Neukombination der Gene (bei Genen auf verschiedenen Chromosomen)",
-      "Uniformität der F1",
-      "Spaltung in der F2",
-      "Vererbung erworbener Eigenschaften"
+      "die unabhängige Neukombination",
+      "die Uniformität der ersten Tochtergeneration",
+      "die Spaltung in der zweiten Tochtergeneration",
+      "die Vererbung erworbener Eigenschaften"
      ],
-     "loesung": "Unabhängige Neukombination der Gene (bei Genen auf verschiedenen Chromosomen)",
-     "erklaerung": "Dihybrider Erbgang: 9 : 3 : 3 : 1."
+     "loesung": "die unabhängige Neukombination",
+     "erklaerung": "Sie gilt für Gene auf verschiedenen Chromosomen. Dihybrider Erbgang: 9 : 3 : 3 : 1."
     },
     {
      "id": "abge-019",
@@ -962,13 +962,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Ergebnis der Meiose?",
      "optionen": [
-      "vier haploide Zellen mit neu kombinierten Chromosomen",
-      "zwei identische diploide Zellen",
-      "eine diploide Zelle",
+      "vier haploide Zellen",
+      "zwei diploide Zellen",
+      "zwei haploide Zellen",
       "vier diploide Zellen"
      ],
-     "loesung": "vier haploide Zellen mit neu kombinierten Chromosomen",
-     "erklaerung": "Crossing-over sorgt für Rekombination."
+     "loesung": "vier haploide Zellen",
+     "erklaerung": "Ihre Chromosomen sind neu kombiniert. Crossing-over sorgt zusätzlich für Rekombination."
     },
     {
      "id": "abge-020",
@@ -978,13 +978,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Genotyp und Phänotyp?",
      "optionen": [
-      "Genotyp: Erbanlagen. Phänotyp: das Erscheinungsbild.",
-      "Es gibt keinen Unterschied.",
-      "Genotyp: Aussehen. Phänotyp: Gene.",
-      "Phänotyp gibt es nur bei Pflanzen."
+      "Genotyp: Erbanlagen. Phänotyp: Aussehen.",
+      "Genotyp: Aussehen. Phänotyp: Erbanlagen.",
+      "Genotyp: Gene der Mutter. Phänotyp: Gene des Vaters.",
+      "Genotyp: dominante Gene. Phänotyp: rezessive Gene."
      ],
-     "loesung": "Genotyp: Erbanlagen. Phänotyp: das Erscheinungsbild.",
-     "erklaerung": "Der Phänotyp entsteht aus Genotyp und Umwelt."
+     "loesung": "Genotyp: Erbanlagen. Phänotyp: Aussehen.",
+     "erklaerung": "Der Phänotyp ist das gesamte Erscheinungsbild. Er entsteht aus Genotyp und Umwelt."
     },
     {
      "id": "abge-021",
@@ -994,13 +994,13 @@
      "hilfsmittel": "mit",
      "frage": "Wozu dient CRISPR/Cas9?",
      "optionen": [
-      "zum gezielten Schneiden und Verändern von DNA an bestimmten Stellen",
-      "zum Vervielfältigen von DNA",
-      "zum Färben von Chromosomen",
-      "zum Zählen von Zellen"
+      "zum gezielten Verändern von DNA",
+      "zum Vervielfältigen kleiner DNA-Mengen",
+      "zum Sortieren von DNA-Stücken nach ihrer Größe",
+      "zum Ablesen der Basenfolge einer DNA"
      ],
-     "loesung": "zum gezielten Schneiden und Verändern von DNA an bestimmten Stellen",
-     "erklaerung": "Eine Leit-RNA führt Cas9 an die Zielsequenz."
+     "loesung": "zum gezielten Verändern von DNA",
+     "erklaerung": "Cas9 schneidet die DNA an einer bestimmten Stelle. Eine Leit-RNA führt es dorthin."
     },
     {
      "id": "abge-022",
@@ -1010,13 +1010,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Temperaturstufe trennt bei der PCR die DNA-Stränge?",
      "optionen": [
-      "etwa 95 °C (Denaturierung)",
-      "etwa 37 °C",
-      "etwa 0 °C",
-      "etwa 150 °C"
+      "etwa 95 °C",
+      "etwa 55 °C",
+      "etwa 72 °C",
+      "etwa 37 °C"
      ],
-     "loesung": "etwa 95 °C (Denaturierung)",
-     "erklaerung": "Danach Anlagerung der Primer (Annealing) und Verlängerung (Elongation)."
+     "loesung": "etwa 95 °C",
+     "erklaerung": "Das heißt Denaturierung. Danach folgen bei etwa 55 °C die Anlagerung der Primer (Annealing) und bei etwa 72 °C die Verlängerung (Elongation)."
     }
    ]
   },
@@ -1048,13 +1048,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Ionenbewegung verursacht die Depolarisation beim Aktionspotenzial?",
      "optionen": [
-      "Einstrom von Na⁺-Ionen durch spannungsgesteuerte Kanäle",
+      "Einstrom von Na⁺-Ionen",
       "Ausstrom von K⁺-Ionen",
       "Einstrom von Cl⁻-Ionen",
       "Ausstrom von Na⁺-Ionen"
      ],
-     "loesung": "Einstrom von Na⁺-Ionen durch spannungsgesteuerte Kanäle",
-     "erklaerung": "Die Repolarisation folgt durch K⁺-Ausstrom."
+     "loesung": "Einstrom von Na⁺-Ionen",
+     "erklaerung": "Spannungsgesteuerte Kanäle öffnen sich. Die Repolarisation folgt durch K⁺-Ausstrom."
     },
     {
      "id": "abne-003",
@@ -1064,13 +1064,13 @@
      "hilfsmittel": "mit",
      "frage": "Was leistet die Natrium-Kalium-Pumpe?",
      "optionen": [
-      "Sie transportiert 3 Na⁺ hinaus und 2 K⁺ hinein und hält die Ionengradienten aufrecht (ATP).",
-      "Sie erzeugt allein das Aktionspotenzial.",
-      "Sie lässt Ionen frei diffundieren.",
-      "Sie schüttet Transmitter aus."
+      "Sie transportiert 3 Na⁺ hinaus und 2 K⁺ hinein.",
+      "Sie transportiert 3 Na⁺ hinein und 2 K⁺ hinaus.",
+      "Sie lässt Na⁺ und K⁺ ohne Energie durch Kanäle strömen.",
+      "Sie löst am Axonhügel das Aktionspotenzial aus."
      ],
-     "loesung": "Sie transportiert 3 Na⁺ hinaus und 2 K⁺ hinein und hält die Ionengradienten aufrecht (ATP).",
-     "erklaerung": "Aktiver Transport."
+     "loesung": "Sie transportiert 3 Na⁺ hinaus und 2 K⁺ hinein.",
+     "erklaerung": "So bleiben die Ionengradienten erhalten. Das ist aktiver Transport und kostet ATP."
     },
     {
      "id": "abne-004",
@@ -1080,13 +1080,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet das Alles-oder-Nichts-Prinzip?",
      "optionen": [
-      "Ein Aktionspotenzial entsteht nur bei Überschreiten des Schwellenwerts und dann immer gleich stark.",
-      "Stärkere Reize erzeugen höhere Aktionspotenziale.",
-      "Es entstehen nie Aktionspotenziale.",
-      "Alle Nerven feuern gleichzeitig."
+      "Ab dem Schwellenwert ist jedes Aktionspotenzial gleich stark.",
+      "Je stärker der Reiz ist, desto höher wird das Aktionspotenzial.",
+      "Entweder feuern alle Nervenzellen gleichzeitig oder gar keine.",
+      "Jeder noch so kleine Reiz löst ein Aktionspotenzial aus."
      ],
-     "loesung": "Ein Aktionspotenzial entsteht nur bei Überschreiten des Schwellenwerts und dann immer gleich stark.",
-     "erklaerung": "Reizstärke wird über die Frequenz codiert."
+     "loesung": "Ab dem Schwellenwert ist jedes Aktionspotenzial gleich stark.",
+     "erklaerung": "Unterhalb des Schwellenwerts entsteht keines. Die Reizstärke wird über die Frequenz codiert."
     },
     {
      "id": "abne-005",
@@ -1096,13 +1096,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum ist die Erregungsleitung bei myelinisierten Axonen schneller?",
      "optionen": [
-      "Die Erregung springt von Schnürring zu Schnürring (saltatorische Leitung).",
-      "Myelin leitet Strom wie ein Kabel ohne Verluste.",
-      "Die Axone sind kürzer.",
-      "Es gibt keine Ionenkanäle."
+      "Die Erregung springt von Schnürring zu Schnürring.",
+      "Das Myelin bildet zusätzliche Aktionspotenziale.",
+      "Die Ionen fließen durch das Myelin schneller nach außen.",
+      "Myelinisierte Axone sind dünner und kürzer."
      ],
-     "loesung": "Die Erregung springt von Schnürring zu Schnürring (saltatorische Leitung).",
-     "erklaerung": "Ranviersche Schnürringe."
+     "loesung": "Die Erregung springt von Schnürring zu Schnürring.",
+     "erklaerung": "Das heißt saltatorische Leitung, an den Ranvierschen Schnürringen."
     },
     {
      "id": "abne-006",
@@ -1112,13 +1112,13 @@
      "hilfsmittel": "mit",
      "frage": "Was löst die Transmitterausschüttung an der Synapse aus?",
      "optionen": [
-      "Einstrom von Ca²⁺-Ionen in die Endknöpfchen",
-      "Einstrom von K⁺",
-      "Abbau von ATP im Zellkern",
-      "Ausstrom von Na⁺"
+      "Einstrom von Ca²⁺-Ionen",
+      "Ausstrom von Ca²⁺-Ionen",
+      "Einstrom von Cl⁻-Ionen",
+      "Ausstrom von K⁺-Ionen"
      ],
-     "loesung": "Einstrom von Ca²⁺-Ionen in die Endknöpfchen",
-     "erklaerung": "Vesikel verschmelzen mit der präsynaptischen Membran (Exocytose)."
+     "loesung": "Einstrom von Ca²⁺-Ionen",
+     "erklaerung": "Sie strömen ins Endknöpfchen. Vesikel verschmelzen dann mit der präsynaptischen Membran (Exocytose)."
     },
     {
      "id": "abne-007",
@@ -1128,13 +1128,13 @@
      "hilfsmittel": "mit",
      "frage": "Was macht die Acetylcholinesterase?",
      "optionen": [
-      "Sie spaltet Acetylcholin im synaptischen Spalt und beendet so das Signal.",
-      "Sie bildet Acetylcholin.",
-      "Sie öffnet Na⁺-Kanäle.",
-      "Sie bildet Myelin."
+      "Sie spaltet Acetylcholin im synaptischen Spalt.",
+      "Sie bildet Acetylcholin im Endknöpfchen neu.",
+      "Sie transportiert Acetylcholin über den synaptischen Spalt.",
+      "Sie öffnet die Na⁺-Kanäle der Zielzelle."
      ],
-     "loesung": "Sie spaltet Acetylcholin im synaptischen Spalt und beendet so das Signal.",
-     "erklaerung": "Hemmstoffe dieses Enzyms führen zu Dauererregung."
+     "loesung": "Sie spaltet Acetylcholin im synaptischen Spalt.",
+     "erklaerung": "So endet das Signal. Hemmstoffe dieses Enzyms führen zu Dauererregung."
     },
     {
      "id": "abne-008",
@@ -1144,13 +1144,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie wirkt Curare?",
      "optionen": [
-      "Es blockiert Acetylcholin-Rezeptoren an der motorischen Endplatte und lähmt.",
-      "Es hemmt die Acetylcholinesterase.",
-      "Es verstärkt die Transmitterausschüttung.",
-      "Es öffnet Ca²⁺-Kanäle."
+      "Es blockiert die Acetylcholin-Rezeptoren.",
+      "Es hemmt das Enzym Acetylcholinesterase.",
+      "Es verstärkt die Ausschüttung von Acetylcholin.",
+      "Es öffnet die Ca²⁺-Kanäle im Endknöpfchen."
      ],
-     "loesung": "Es blockiert Acetylcholin-Rezeptoren an der motorischen Endplatte und lähmt.",
-     "erklaerung": "Kompetitive Hemmung am Rezeptor."
+     "loesung": "Es blockiert die Acetylcholin-Rezeptoren.",
+     "erklaerung": "Es besetzt die Rezeptoren an der motorischen Endplatte (kompetitive Hemmung) und lähmt so."
     },
     {
      "id": "abne-009",
@@ -1160,13 +1160,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist räumliche Summation?",
      "optionen": [
-      "Gleichzeitige Signale mehrerer Synapsen addieren sich am Axonhügel.",
-      "Ein Signal wiederholt sich schnell.",
-      "Signale werden im Raum gespeichert.",
-      "Synapsen verschmelzen."
+      "Signale mehrerer Synapsen addieren sich.",
+      "Signale einer Synapse folgen schnell aufeinander.",
+      "Ein Signal verteilt sich auf mehrere Zellen.",
+      "Erregende Signale werden in hemmende umgewandelt."
      ],
-     "loesung": "Gleichzeitige Signale mehrerer Synapsen addieren sich am Axonhügel.",
-     "erklaerung": "Zeitliche Summation: schnell nacheinander eintreffende Signale einer Synapse."
+     "loesung": "Signale mehrerer Synapsen addieren sich.",
+     "erklaerung": "Sie treffen gleichzeitig ein und addieren sich am Axonhügel. Zeitliche Summation: schnell nacheinander eintreffende Signale einer Synapse."
     },
     {
      "id": "abne-010",
@@ -1176,13 +1176,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein IPSP?",
      "optionen": [
-      "ein hemmendes postsynaptisches Potenzial (Hyperpolarisation)",
+      "ein hemmendes Potenzial",
       "ein erregendes Potenzial",
       "ein Aktionspotenzial",
       "ein Ruhepotenzial"
      ],
-     "loesung": "ein hemmendes postsynaptisches Potenzial (Hyperpolarisation)",
-     "erklaerung": "Oft durch Cl⁻-Einstrom."
+     "loesung": "ein hemmendes Potenzial",
+     "erklaerung": "Inhibitorisches postsynaptisches Potenzial: Die Zelle wird hyperpolarisiert, oft durch Cl⁻-Einstrom."
     },
     {
      "id": "abne-011",
@@ -1192,13 +1192,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Refraktärzeit?",
      "optionen": [
-      "kurze Zeit nach einem Aktionspotenzial, in der kein neues ausgelöst werden kann",
-      "die Zeit bis zum Reiz",
-      "die Länge eines Axons",
-      "die Ausschüttung von Transmittern"
+      "die Zeit, in der kein neues Aktionspotenzial entsteht",
+      "die Zeit, die ein Transmitter für den Spalt braucht",
+      "die Zeit vom Reiz bis zur Reaktion des Muskels",
+      "die Zeit, in der das Aktionspotenzial am höchsten ist"
      ],
-     "loesung": "kurze Zeit nach einem Aktionspotenzial, in der kein neues ausgelöst werden kann",
-     "erklaerung": "Sie sorgt für die Richtung der Erregungsleitung."
+     "loesung": "die Zeit, in der kein neues Aktionspotenzial entsteht",
+     "erklaerung": "Sie folgt direkt auf ein Aktionspotenzial und sorgt für die Richtung der Erregungsleitung."
     },
     {
      "id": "abne-012",
@@ -1247,13 +1247,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie wirkt das Insektizid E 605 (Parathion)?",
      "optionen": [
-      "Es hemmt die Acetylcholinesterase, Acetylcholin bleibt im Spalt: Dauererregung.",
-      "Es blockiert Na⁺-Kanäle.",
-      "Es verhindert die Ca²⁺-Ausschüttung.",
-      "Es löst Myelin auf."
+      "Es hemmt die Acetylcholinesterase.",
+      "Es blockiert die Acetylcholin-Rezeptoren.",
+      "Es verhindert den Einstrom von Ca²⁺-Ionen.",
+      "Es löst die Myelinscheide der Axone auf."
      ],
-     "loesung": "Es hemmt die Acetylcholinesterase, Acetylcholin bleibt im Spalt: Dauererregung.",
-     "erklaerung": "Lebensgefährlich auch für Menschen."
+     "loesung": "Es hemmt die Acetylcholinesterase.",
+     "erklaerung": "Acetylcholin bleibt im Spalt, es kommt zur Dauererregung. Lebensgefährlich auch für Menschen."
     },
     {
      "id": "abne-015",
@@ -1279,13 +1279,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Rezeptorpotenzial?",
      "optionen": [
-      "eine abgestufte Potenzialänderung einer Sinneszelle, die von der Reizstärke abhängt",
-      "ein Alles-oder-Nichts-Signal",
-      "die Ausschüttung von Hormonen",
-      "das Ruhepotenzial"
+      "eine Spannungsänderung je nach Reizstärke",
+      "eine Spannungsänderung nach dem Alles-oder-Nichts-Prinzip",
+      "eine Spannung, die nur ohne Reiz entsteht",
+      "eine Spannung, die Hormone im Blut auslösen"
      ],
-     "loesung": "eine abgestufte Potenzialänderung einer Sinneszelle, die von der Reizstärke abhängt",
-     "erklaerung": "Es wird in Aktionspotenziale umgesetzt."
+     "loesung": "eine Spannungsänderung je nach Reizstärke",
+     "erklaerung": "Je stärker der Reiz, desto größer ist sie. Sie wird dann in Aktionspotenziale umgesetzt."
     },
     {
      "id": "abne-017",
@@ -1295,13 +1295,13 @@
      "hilfsmittel": "mit",
      "frage": "Eine chemische Synapse leitet Signale in beide Richtungen.",
      "optionen": [
-      "Transmitter werden nur präsynaptisch ausgeschüttet, Rezeptoren sitzen postsynaptisch.",
-      "Synapsen sind immer elektrisch.",
-      "Die Richtung ist zufällig."
+      "Die Rezeptoren sitzen nur auf einer Seite.",
+      "Die Signale laufen nur vom Muskel zum Gehirn.",
+      "Die Richtung hängt von der Stärke des Reizes ab."
      ],
-     "begruendung": "Transmitter werden nur präsynaptisch ausgeschüttet, Rezeptoren sitzen postsynaptisch.",
+     "begruendung": "Die Rezeptoren sitzen nur auf einer Seite.",
      "loesung": false,
-     "erklaerung": "Die Signalübertragung ist gerichtet."
+     "erklaerung": "Transmitter werden nur präsynaptisch ausgeschüttet, Rezeptoren sitzen postsynaptisch. Die Signalübertragung ist gerichtet."
     },
     {
      "id": "abne-018",
@@ -1311,13 +1311,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt Langzeitpotenzierung?",
      "optionen": [
-      "eine dauerhafte Verstärkung synaptischer Übertragung nach häufiger Aktivierung, Grundlage von Lernen",
-      "das Absterben von Neuronen",
-      "die Leitung im Rückenmark",
-      "die Wirkung von Curare"
+      "Oft genutzte Synapsen werden dauerhaft stärker.",
+      "Selten genutzte Synapsen bilden mehr Transmitter.",
+      "Die Axone werden durch Übung immer länger.",
+      "Aktionspotenziale werden durch Übung höher."
      ],
-     "loesung": "eine dauerhafte Verstärkung synaptischer Übertragung nach häufiger Aktivierung, Grundlage von Lernen",
-     "erklaerung": "Synaptische Plastizität."
+     "loesung": "Oft genutzte Synapsen werden dauerhaft stärker.",
+     "erklaerung": "Das gilt als Grundlage von Lernen und ist eine Form der synaptischen Plastizität."
     },
     {
      "id": "abne-019",
@@ -1327,13 +1327,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Ladung hat das Zellinnere im Ruhezustand?",
      "optionen": [
-      "negativ gegenüber außen",
+      "negativ",
       "positiv",
       "neutral",
       "wechselnd"
      ],
-     "loesung": "negativ gegenüber außen",
-     "erklaerung": "Etwa −70 mV."
+     "loesung": "negativ",
+     "erklaerung": "Gemessen wird gegenüber der Außenseite: etwa −70 mV."
     },
     {
      "id": "abne-020",
@@ -1405,12 +1405,12 @@
      "hilfsmittel": "mit",
      "frage": "Was sind abiotische Faktoren?",
      "optionen": [
-      "unbelebte Umweltfaktoren wie Temperatur, Licht, Wasser",
-      "Lebewesen in der Umgebung",
-      "Krankheiten",
-      "Fressfeinde"
+      "unbelebte Faktoren wie Temperatur und Licht",
+      "belebte Faktoren wie Fressfeinde und Parasiten",
+      "vom Menschen verursachte Faktoren wie Lärm und Müll",
+      "Faktoren im Körper wie Alter und Gene"
      ],
-     "loesung": "unbelebte Umweltfaktoren wie Temperatur, Licht, Wasser",
+     "loesung": "unbelebte Faktoren wie Temperatur und Licht",
      "erklaerung": "Biotische Faktoren: Konkurrenz, Räuber, Parasiten …"
     },
     {
@@ -1421,13 +1421,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt eine Toleranzkurve?",
      "optionen": [
-      "die Aktivität oder Häufigkeit einer Art in Abhängigkeit von einem Umweltfaktor mit Optimum und Pessima",
-      "den Verlauf eines Jahres",
-      "die Nahrungskette",
-      "die Zahl der Gene"
+      "wie gut eine Art mit einem Umweltfaktor zurechtkommt",
+      "wie sich die Zahl der Räuber und der Beute zeitlich ändert",
+      "wie viele Arten in einem Lebensraum zusammen vorkommen",
+      "wie schnell eine Population wächst"
      ],
-     "loesung": "die Aktivität oder Häufigkeit einer Art in Abhängigkeit von einem Umweltfaktor mit Optimum und Pessima",
-     "erklaerung": "Stenök: enger Toleranzbereich. Euryök: weiter Bereich."
+     "loesung": "wie gut eine Art mit einem Umweltfaktor zurechtkommt",
+     "erklaerung": "Sie zeigt das Optimum und die beiden Pessima. Stenök: enger Toleranzbereich. Euryök: weiter Bereich."
     },
     {
      "id": "aboe-006",
@@ -1437,12 +1437,12 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt das Konkurrenzausschlussprinzip?",
      "optionen": [
-      "Zwei Arten mit gleicher ökologischer Nische können nicht dauerhaft nebeneinander bestehen.",
-      "Konkurrenz gibt es nur innerhalb einer Art.",
-      "Alle Arten konkurrieren gleich stark.",
-      "Räuber verdrängen Beute."
+      "Zwei Arten können nicht dauerhaft dieselbe Nische besetzen.",
+      "Zwei Arten können nicht dauerhaft im selben Gebiet leben.",
+      "Räuber verdrängen ihre Beute mit der Zeit vollständig.",
+      "Konkurrenz gibt es nur zwischen Tieren einer Art."
      ],
-     "loesung": "Zwei Arten mit gleicher ökologischer Nische können nicht dauerhaft nebeneinander bestehen.",
+     "loesung": "Zwei Arten können nicht dauerhaft dieselbe Nische besetzen.",
      "erklaerung": "Folge: Nischendifferenzierung."
     },
     {
@@ -1453,13 +1453,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine ökologische Nische?",
      "optionen": [
-      "die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt (ihr „Beruf“)",
-      "der Wohnort einer Art",
-      "eine Höhle",
-      "ein Nahrungsnetz"
+      "alle Beziehungen einer Art zu ihrer Umwelt",
+      "der Ort, an dem eine Art lebt und sich fortpflanzt",
+      "ein Gebiet, in dem keine Fressfeinde vorkommen",
+      "alle Arten, die im selben Gebiet leben"
      ],
-     "loesung": "die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt (ihr „Beruf“)",
-     "erklaerung": "Nicht nur der Ort, sondern die Ansprüche und Rolle."
+     "loesung": "alle Beziehungen einer Art zu ihrer Umwelt",
+     "erklaerung": "Man nennt sie auch den „Beruf“ der Art: nicht nur der Ort, sondern die Ansprüche und Rolle."
     },
     {
      "id": "aboe-008",
@@ -1469,13 +1469,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sagt die erste Lotka-Volterra-Regel?",
      "optionen": [
-      "Räuber- und Beutepopulation schwanken periodisch, die Räuberkurve folgt phasenverschoben.",
-      "Beide Populationen bleiben konstant.",
-      "Die Räuber sterben immer aus.",
-      "Die Beute wächst unbegrenzt."
+      "Räuber und Beute schwanken zeitversetzt.",
+      "Räuber und Beute nehmen gleichzeitig zu und ab.",
+      "Räuber rotten ihre Beute auf Dauer aus.",
+      "Die Zahl der Beutetiere bleibt konstant."
      ],
-     "loesung": "Räuber- und Beutepopulation schwanken periodisch, die Räuberkurve folgt phasenverschoben.",
-     "erklaerung": "Modellhafte Annahme, in der Natur oft überlagert."
+     "loesung": "Räuber und Beute schwanken zeitversetzt.",
+     "erklaerung": "Die Räuberkurve folgt der Beutekurve. Das ist eine modellhafte Annahme, in der Natur oft überlagert."
     },
     {
      "id": "aboe-009",
@@ -1501,13 +1501,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verläuft logistisches Wachstum einer Population?",
      "optionen": [
-      "erst fast exponentiell, dann abflachend bis zur Kapazitätsgrenze K",
-      "immer exponentiell",
-      "linear",
-      "erst fallend, dann steigend"
+      "Es flacht ab, bis die Kapazitätsgrenze erreicht ist.",
+      "Es wird immer schneller, solange die Population lebt.",
+      "Es bleibt in jedem Jahr genau gleich stark.",
+      "Es beginnt mit einem Rückgang und steigt danach an."
      ],
-     "loesung": "erst fast exponentiell, dann abflachend bis zur Kapazitätsgrenze K",
-     "erklaerung": "Begrenzte Ressourcen bremsen das Wachstum."
+     "loesung": "Es flacht ab, bis die Kapazitätsgrenze erreicht ist.",
+     "erklaerung": "Anfangs wächst die Population fast exponentiell, dann bremsen begrenzte Ressourcen das Wachstum bis zur Grenze K."
     },
     {
      "id": "aboe-011",
@@ -1517,13 +1517,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Destruenten?",
      "optionen": [
-      "Organismen, die tote Biomasse zu anorganischen Stoffen abbauen",
-      "Pflanzen",
-      "Pflanzenfresser",
-      "Spitzenräuber"
+      "Lebewesen, die tote Biomasse abbauen",
+      "Lebewesen, die andere Tiere jagen und fressen",
+      "Lebewesen, die aus Licht Nährstoffe aufbauen",
+      "Lebewesen, die nur Pflanzen fressen"
      ],
-     "loesung": "Organismen, die tote Biomasse zu anorganischen Stoffen abbauen",
-     "erklaerung": "Bakterien und Pilze schließen den Stoffkreislauf."
+     "loesung": "Lebewesen, die tote Biomasse abbauen",
+     "erklaerung": "Übrig bleiben anorganische Stoffe. Bakterien und Pilze schließen so den Stoffkreislauf."
     },
     {
      "id": "aboe-012",
@@ -1549,12 +1549,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Sukzession?",
      "optionen": [
-      "die zeitliche Abfolge von Lebensgemeinschaften an einem Standort",
-      "die Wanderung von Vögeln",
-      "eine Form der Fotosynthese",
-      "ein Räuber-Beute-Zyklus"
+      "die Abfolge von Lebensgemeinschaften an einem Ort",
+      "die Abfolge von Räubern und Beute in einer Nahrungskette",
+      "die jährliche Wanderung von Tieren in andere Gebiete",
+      "die Verdrängung einer Art durch eine andere"
      ],
-     "loesung": "die zeitliche Abfolge von Lebensgemeinschaften an einem Standort",
+     "loesung": "die Abfolge von Lebensgemeinschaften an einem Ort",
      "erklaerung": "Beispiel: Wiese → Gebüsch → Wald."
     },
     {
@@ -1565,13 +1565,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Rolle spielen Produzenten im Ökosystem?",
      "optionen": [
-      "Sie bauen mit Sonnenenergie organische Stoffe aus anorganischen auf.",
-      "Sie fressen Pflanzen.",
-      "Sie zersetzen Abfall.",
-      "Sie verbrauchen nur Sauerstoff."
+      "Sie bauen organische Stoffe auf.",
+      "Sie bauen tote organische Stoffe ab.",
+      "Sie geben Energie an die Sonne zurück.",
+      "Sie ernähren sich von anderen Lebewesen."
      ],
-     "loesung": "Sie bauen mit Sonnenenergie organische Stoffe aus anorganischen auf.",
-     "erklaerung": "Grüne Pflanzen, Algen, Cyanobakterien."
+     "loesung": "Sie bauen organische Stoffe auf.",
+     "erklaerung": "Sie nutzen dafür Sonnenenergie und anorganische Stoffe. Grüne Pflanzen, Algen, Cyanobakterien."
     },
     {
      "id": "aboe-015",
@@ -1581,13 +1581,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verstärkt der Mensch den Treibhauseffekt?",
      "optionen": [
-      "durch zusätzliche Treibhausgase wie CO₂ aus fossilen Brennstoffen und Methan",
-      "durch mehr Ozon in der Stratosphäre",
-      "durch Erdbeben",
-      "durch Fotosynthese"
+      "durch CO₂ aus fossilen Brennstoffen",
+      "durch Löcher in der Ozonschicht",
+      "durch Abwärme aus Heizungen und Motoren",
+      "durch radioaktive Stoffe aus Kraftwerken"
      ],
-     "loesung": "durch zusätzliche Treibhausgase wie CO₂ aus fossilen Brennstoffen und Methan",
-     "erklaerung": "Mehr Wärmestrahlung wird in der Atmosphäre zurückgehalten."
+     "loesung": "durch CO₂ aus fossilen Brennstoffen",
+     "erklaerung": "Auch Methan trägt dazu bei. Mehr Wärmestrahlung wird in der Atmosphäre zurückgehalten."
     },
     {
      "id": "aboe-016",
@@ -1597,12 +1597,12 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Neobiota?",
      "optionen": [
-      "Arten, die durch den Menschen in neue Gebiete gelangt sind",
-      "ausgestorbene Arten",
-      "neu entdeckte Tiefseearten",
-      "Pflanzen ohne Chlorophyll"
+      "vom Menschen in neue Gebiete gebrachte Arten",
+      "Arten, die erst vor Kurzem entdeckt wurden",
+      "Arten, die durch Züchtung im Labor entstanden sind",
+      "Arten, die aus einem Gebiet verschwunden sind"
      ],
-     "loesung": "Arten, die durch den Menschen in neue Gebiete gelangt sind",
+     "loesung": "vom Menschen in neue Gebiete gebrachte Arten",
      "erklaerung": "Manche werden invasiv und verdrängen heimische Arten."
     },
     {
@@ -1639,13 +1639,13 @@
      "hilfsmittel": "mit",
      "frage": "In einer Nahrungspyramide nimmt die Biomasse meist von unten nach oben zu.",
      "optionen": [
-      "Auf jeder Stufe geht ein Großteil der Energie verloren, die Biomasse nimmt nach oben ab.",
-      "Räuber sind immer schwerer als Pflanzen.",
-      "Energie wird auf jeder Stufe mehr."
+      "Auf jeder Stufe geht Energie verloren.",
+      "Auf jeder Stufe leben gleich viele Tiere.",
+      "Räuber fressen mehr, als sie wirklich brauchen."
      ],
-     "begruendung": "Auf jeder Stufe geht ein Großteil der Energie verloren, die Biomasse nimmt nach oben ab.",
+     "begruendung": "Auf jeder Stufe geht Energie verloren.",
      "loesung": false,
-     "erklaerung": "Grund: Atmung, Wärme, nicht verwertbare Teile."
+     "erklaerung": "Die Biomasse nimmt deshalb nach oben ab. Grund: Atmung, Wärme, nicht verwertbare Teile."
     },
     {
      "id": "aboe-020",
@@ -1655,12 +1655,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Nahrungskette?",
      "optionen": [
-      "eine Folge von Lebewesen, bei der jedes das vorherige frisst",
-      "ein Kreislauf von Wasser",
-      "eine Gruppe gleicher Arten",
-      "eine Pflanzengesellschaft"
+      "eine Folge von Lebewesen, die einander fressen",
+      "alle Lebewesen, die denselben Lebensraum bewohnen",
+      "mehrere Arten, die um dieselbe Nahrung konkurrieren",
+      "der Weg der Nährstoffe durch einen Körper"
      ],
-     "loesung": "eine Folge von Lebewesen, bei der jedes das vorherige frisst",
+     "loesung": "eine Folge von Lebewesen, die einander fressen",
      "erklaerung": "Beispiel: Gras → Hase → Fuchs."
     }
    ]
@@ -1734,13 +1734,13 @@
      "hilfsmittel": "mit",
      "frage": "Was behauptete Lamarck?",
      "optionen": [
-      "Erworbene Eigenschaften werden vererbt (Gebrauch und Nichtgebrauch).",
-      "Selektion wirkt auf zufällige Variation.",
-      "Arten sind unveränderlich.",
-      "Mutationen entstehen durch Strahlung."
+      "Erworbene Eigenschaften werden vererbt.",
+      "Arten haben sich seit der Schöpfung nicht verändert.",
+      "Die am besten Angepassten haben mehr Nachkommen.",
+      "Neue Arten entstehen durch zufällige Mutationen."
      ],
-     "loesung": "Erworbene Eigenschaften werden vererbt (Gebrauch und Nichtgebrauch).",
-     "erklaerung": "Diese Annahme gilt als widerlegt."
+     "loesung": "Erworbene Eigenschaften werden vererbt.",
+     "erklaerung": "Gebrauch stärkt Organe, Nichtgebrauch schwächt sie. Diese Annahme gilt als widerlegt."
     },
     {
      "id": "abev-006",
@@ -1750,13 +1750,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind homologe Organe?",
      "optionen": [
-      "Organe mit gleichem Grundbauplan durch gemeinsame Abstammung, aber oft unterschiedlicher Funktion",
+      "Organe mit gleichem Grundbauplan",
       "Organe mit gleicher Funktion, aber verschiedener Herkunft",
-      "nur identische Organe",
-      "Organe, die keine Funktion mehr haben"
+      "Organe, die ihre Funktion verloren haben",
+      "Organe, die nur bei einer Art vorkommen"
      ],
-     "loesung": "Organe mit gleichem Grundbauplan durch gemeinsame Abstammung, aber oft unterschiedlicher Funktion",
-     "erklaerung": "Beispiel: Vorderbeine von Wirbeltieren."
+     "loesung": "Organe mit gleichem Grundbauplan",
+     "erklaerung": "Der Grund ist die gemeinsame Abstammung, die Funktion kann verschieden sein. Beispiel: Vorderbeine von Wirbeltieren."
     },
     {
      "id": "abev-007",
@@ -1766,13 +1766,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind analoge Organe?",
      "optionen": [
-      "Organe mit gleicher Funktion, aber unterschiedlicher Herkunft (Konvergenz)",
-      "Organe mit gemeinsamer Abstammung",
-      "Rudimente",
-      "Atavismen"
+      "Organe mit gleicher Funktion, aber verschiedener Herkunft",
+      "Organe mit gleichem Grundbauplan, aber verschiedener Funktion",
+      "Organe, die zurückgebildet sind und kaum noch gebraucht werden",
+      "Organe, die bei einzelnen Tieren wieder auftauchen"
      ],
-     "loesung": "Organe mit gleicher Funktion, aber unterschiedlicher Herkunft (Konvergenz)",
-     "erklaerung": "Beispiel: Flügel von Vogel und Insekt."
+     "loesung": "Organe mit gleicher Funktion, aber verschiedener Herkunft",
+     "erklaerung": "Das nennt man Konvergenz. Beispiel: Flügel von Vogel und Insekt."
     },
     {
      "id": "abev-008",
@@ -1782,13 +1782,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Gendrift?",
      "optionen": [
-      "zufällige Veränderung von Allelhäufigkeiten, besonders in kleinen Populationen",
-      "gerichtete Selektion",
-      "Wanderung von Genen in Bakterien",
-      "Mutation durch Strahlung"
+      "eine zufällige Änderung der Allelhäufigkeit",
+      "eine Änderung durch bessere Anpassung an die Umwelt",
+      "das Einwandern von Tieren aus einer anderen Population",
+      "eine Veränderung der DNA durch Strahlung"
      ],
-     "loesung": "zufällige Veränderung von Allelhäufigkeiten, besonders in kleinen Populationen",
-     "erklaerung": "Beispiel: Gründereffekt."
+     "loesung": "eine zufällige Änderung der Allelhäufigkeit",
+     "erklaerung": "Sie wirkt besonders in kleinen Populationen. Beispiel: Gründereffekt."
     },
     {
      "id": "abev-009",
@@ -1798,12 +1798,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist allopatrische Artbildung?",
      "optionen": [
-      "Artbildung nach geografischer Trennung von Populationen",
-      "Artbildung im selben Gebiet",
-      "Kreuzung zweier Arten",
-      "Aussterben einer Art"
+      "Artbildung nach räumlicher Trennung",
+      "Artbildung im selben Gebiet ohne Trennung",
+      "Artbildung durch Kreuzung zweier Arten",
+      "Artbildung durch gezielte Züchtung"
      ],
-     "loesung": "Artbildung nach geografischer Trennung von Populationen",
+     "loesung": "Artbildung nach räumlicher Trennung",
      "erklaerung": "Beispiel: Populationen auf verschiedenen Inseln."
     },
     {
@@ -1814,13 +1814,13 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt die adaptive Radiation der Darwinfinken?",
      "optionen": [
-      "Aus einer Stammart entstanden viele an unterschiedliche Nischen angepasste Arten.",
-      "Alle Finken sind gleich.",
-      "Finken stammen von Fischen ab.",
-      "Finken haben sich nicht verändert."
+      "Aus einer Stammart wurden viele Arten.",
+      "Viele Arten verschmolzen zu einer einzigen Art.",
+      "Eine Art blieb auf allen Inseln unverändert.",
+      "Verschiedene Arten wurden einander immer ähnlicher."
      ],
-     "loesung": "Aus einer Stammart entstanden viele an unterschiedliche Nischen angepasste Arten.",
-     "erklaerung": "Unterschiedliche Schnabelformen für unterschiedliche Nahrung."
+     "loesung": "Aus einer Stammart wurden viele Arten.",
+     "erklaerung": "Jede ist an eine andere Nische angepasst. Unterschiedliche Schnabelformen passen zu unterschiedlicher Nahrung."
     },
     {
      "id": "abev-011",
@@ -1830,13 +1830,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Faktoren nennt die synthetische Evolutionstheorie?",
      "optionen": [
-      "Mutation, Rekombination, Selektion, Gendrift, Isolation",
-      "nur Selektion",
-      "Gebrauch und Nichtgebrauch",
-      "Zufall allein"
+      "Mutation, Selektion, Gendrift und Isolation",
+      "Gebrauch, Nichtgebrauch und Vererbung des Erworbenen",
+      "nur Selektion, denn Zufall spielt keine Rolle",
+      "Schöpfung, Katastrophen und neue Besiedlung"
      ],
-     "loesung": "Mutation, Rekombination, Selektion, Gendrift, Isolation",
-     "erklaerung": "Sie verbindet Darwin mit der Genetik."
+     "loesung": "Mutation, Selektion, Gendrift und Isolation",
+     "erklaerung": "Auch die Rekombination gehört dazu. Die Theorie verbindet Darwin mit der Genetik."
     },
     {
      "id": "abev-012",
@@ -1846,13 +1846,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Präadaptation?",
      "optionen": [
-      "ein Merkmal, das sich später unter neuen Bedingungen als vorteilhaft erweist",
-      "eine Anpassung, die gezielt entsteht",
-      "ein Rudiment",
-      "eine Mutation ohne Wirkung"
+      "ein Merkmal, das erst später nützlich wird",
+      "ein Merkmal, das gezielt für später entsteht",
+      "ein Merkmal, das seine Funktion verloren hat",
+      "ein Merkmal, das ein Tier durch Übung erwirbt"
      ],
-     "loesung": "ein Merkmal, das sich später unter neuen Bedingungen als vorteilhaft erweist",
-     "erklaerung": "Evolution plant nicht voraus."
+     "loesung": "ein Merkmal, das erst später nützlich wird",
+     "erklaerung": "Es erweist sich unter neuen Bedingungen als vorteilhaft. Evolution plant nicht voraus."
     },
     {
      "id": "abev-013",
@@ -1862,13 +1862,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Rudimente?",
      "optionen": [
-      "zurückgebildete Organe ohne oder mit veränderter Funktion",
-      "neu entstandene Organe",
-      "analoge Organe",
-      "Fossilien"
+      "Organe, die zurückgebildet sind",
+      "Organe, die neu entstanden sind",
+      "Organe, die die gleiche Funktion haben",
+      "Organe, die versteinert sind"
      ],
-     "loesung": "zurückgebildete Organe ohne oder mit veränderter Funktion",
-     "erklaerung": "Beispiel: Steißbein des Menschen."
+     "loesung": "Organe, die zurückgebildet sind",
+     "erklaerung": "Sie haben keine oder eine veränderte Funktion. Beispiel: Steißbein des Menschen."
     },
     {
      "id": "abev-014",
@@ -1894,13 +1894,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Selektionsform verschiebt den Mittelwert eines Merkmals?",
      "optionen": [
-      "gerichtete (transformierende) Selektion",
+      "gerichtete Selektion",
       "stabilisierende Selektion",
       "disruptive Selektion",
-      "Gendrift"
+      "balancierende Selektion"
      ],
-     "loesung": "gerichtete (transformierende) Selektion",
-     "erklaerung": "Stabilisierend: Extreme werden benachteiligt."
+     "loesung": "gerichtete Selektion",
+     "erklaerung": "Sie heißt auch transformierende Selektion. Stabilisierend: Extreme werden benachteiligt."
     },
     {
      "id": "abev-016",
@@ -1910,13 +1910,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Brückentier (Mosaikform)?",
      "optionen": [
-      "ein Fossil mit Merkmalen zweier Gruppen, z. B. Archaeopteryx",
-      "ein heute lebendes Säugetier",
-      "eine Kreuzung im Labor",
-      "ein Haustier"
+      "ein Lebewesen mit Merkmalen zweier Gruppen",
+      "ein Tier, das aus der Kreuzung zweier Arten entsteht",
+      "ein Tier, das über eine Landbrücke eingewandert ist",
+      "das älteste bekannte Fossil einer Tiergruppe"
      ],
-     "loesung": "ein Fossil mit Merkmalen zweier Gruppen, z. B. Archaeopteryx",
-     "erklaerung": "Archaeopteryx: Reptil- und Vogelmerkmale."
+     "loesung": "ein Lebewesen mit Merkmalen zweier Gruppen",
+     "erklaerung": "Beispiel: Archaeopteryx mit Reptil- und Vogelmerkmalen."
     },
     {
      "id": "abev-017",
@@ -1926,13 +1926,13 @@
      "hilfsmittel": "mit",
      "frage": "Individuen passen sich durch Evolution im Laufe ihres Lebens genetisch an.",
      "optionen": [
-      "Evolution verändert Populationen über Generationen, nicht einzelne Individuen.",
-      "Gene ändern sich gezielt bei Bedarf.",
-      "Individuen evolvieren täglich."
+      "Evolution verändert Populationen.",
+      "Evolution verändert nur Jungtiere.",
+      "Evolution verändert nur das Verhalten."
      ],
-     "begruendung": "Evolution verändert Populationen über Generationen, nicht einzelne Individuen.",
+     "begruendung": "Evolution verändert Populationen.",
      "loesung": false,
-     "erklaerung": "Die Selektion wirkt auf vorhandene Variation."
+     "erklaerung": "Das geschieht über Generationen, nicht bei einzelnen Individuen. Die Selektion wirkt auf vorhandene Variation."
     },
     {
      "id": "abev-018",
@@ -1942,13 +1942,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist sexuelle Selektion?",
      "optionen": [
-      "Selektion durch Partnerwahl oder Konkurrenz um Partner",
-      "Selektion durch das Klima",
-      "Selektion durch Fressfeinde",
-      "Vermehrung ohne Partner"
+      "Auslese bei der Partnerwahl",
+      "Auslese durch das Klima",
+      "Auslese durch Fressfeinde",
+      "Auslese durch Krankheiten"
      ],
-     "loesung": "Selektion durch Partnerwahl oder Konkurrenz um Partner",
-     "erklaerung": "Beispiel: Pfauenschwanz."
+     "loesung": "Auslese bei der Partnerwahl",
+     "erklaerung": "Auch der Kampf um Partner gehört dazu. Beispiel: Pfauenschwanz."
     },
     {
      "id": "abev-019",
@@ -1969,12 +1969,12 @@
      "hilfsmittel": "mit",
      "frage": "Welche Belege für die Evolution gibt es?",
      "optionen": [
-      "Fossilien, Homologien, molekulare Ähnlichkeiten (DNA)",
-      "nur Fossilien",
-      "nur Beobachtungen im Zoo",
-      "keine"
+      "Fossilien, Homologien und DNA-Vergleiche",
+      "nur Fossilien, denn nur sie sind alt genug",
+      "nur Züchtungen von Haustieren und Pflanzen",
+      "Analogien, weil sie auf Verwandtschaft beruhen"
      ],
-     "loesung": "Fossilien, Homologien, molekulare Ähnlichkeiten (DNA)",
+     "loesung": "Fossilien, Homologien und DNA-Vergleiche",
      "erklaerung": "Je ähnlicher die DNA, desto näher verwandt."
     }
    ]

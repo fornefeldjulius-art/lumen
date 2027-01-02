@@ -144,13 +144,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Isotope?",
      "optionen": [
-      "Atome eines Elements mit gleicher Protonen-, aber verschiedener Neutronenzahl",
+      "Atome eines Elements mit verschiedener Neutronenzahl",
       "Atome mit verschiedener Protonenzahl",
-      "geladene Atome",
-      "Moleküle aus gleichen Atomen"
+      "Atome mit verschiedener Elektronenzahl",
+      "Atome mit gleicher Masse, aber aus verschiedenen Elementen"
      ],
-     "loesung": "Atome eines Elements mit gleicher Protonen-, aber verschiedener Neutronenzahl",
-     "erklaerung": "Beispiel: C-12 und C-14."
+     "loesung": "Atome eines Elements mit verschiedener Neutronenzahl",
+     "erklaerung": "Sie haben gleich viele Protonen. Beispiel: C-12 und C-14."
     },
     {
      "id": "acat-012",
@@ -160,13 +160,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie ändert sich die Elektronegativität im Periodensystem?",
      "optionen": [
-      "Sie nimmt in einer Periode nach rechts zu und in einer Gruppe nach unten ab.",
-      "Sie ist für alle Elemente gleich.",
-      "Sie nimmt nach links zu.",
-      "Sie nimmt nach unten zu."
+      "Sie nimmt in einer Periode nach rechts zu.",
+      "Sie nimmt in einer Periode nach links zu.",
+      "Sie nimmt in einer Gruppe nach unten zu.",
+      "Sie ist in einer Periode überall gleich."
      ],
-     "loesung": "Sie nimmt in einer Periode nach rechts zu und in einer Gruppe nach unten ab.",
-     "erklaerung": "Fluor hat die höchste Elektronegativität."
+     "loesung": "Sie nimmt in einer Periode nach rechts zu.",
+     "erklaerung": "In einer Gruppe nimmt sie nach unten ab. Fluor hat die höchste Elektronegativität."
     },
     {
      "id": "acat-013",
@@ -224,13 +224,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum ist die erste Ionisierungsenergie von Edelgasen besonders hoch?",
      "optionen": [
-      "Sie haben eine voll besetzte, stabile Außenschale.",
-      "Sie haben keine Elektronen.",
-      "Sie sind Metalle.",
-      "Sie sind radioaktiv."
+      "Ihre Außenschale ist voll besetzt.",
+      "Ihre Außenschale ist genau halb besetzt.",
+      "Sie haben besonders viele Neutronen.",
+      "Sie nehmen leicht weitere Elektronen auf."
      ],
-     "loesung": "Sie haben eine voll besetzte, stabile Außenschale.",
-     "erklaerung": "Edelgaskonfiguration."
+     "loesung": "Ihre Außenschale ist voll besetzt.",
+     "erklaerung": "Diese Edelgaskonfiguration ist besonders stabil."
     },
     {
      "id": "acat-017",
@@ -256,13 +256,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Elementgruppe heißt Halogene?",
      "optionen": [
-      "die VII. Hauptgruppe (z. B. Fluor, Chlor)",
+      "die VII. Hauptgruppe",
       "die I. Hauptgruppe",
-      "die Edelgase",
-      "die Übergangsmetalle"
+      "die VIII. Hauptgruppe",
+      "die II. Hauptgruppe"
      ],
-     "loesung": "die VII. Hauptgruppe (z. B. Fluor, Chlor)",
-     "erklaerung": "Halogene bilden mit Metallen Salze."
+     "loesung": "die VII. Hauptgruppe",
+     "erklaerung": "Dazu gehören Fluor, Chlor, Brom und Iod. Halogene bilden mit Metallen Salze."
     },
     {
      "id": "acat-019",
@@ -272,13 +272,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie viele Elektronen passen maximal in ein Orbital?",
      "optionen": [
-      "2 (mit entgegengesetztem Spin)",
+      "2",
       "8",
       "1",
       "18"
      ],
-     "loesung": "2 (mit entgegengesetztem Spin)",
-     "erklaerung": "Pauli-Prinzip."
+     "loesung": "2",
+     "erklaerung": "Sie haben entgegengesetzten Spin (Pauli-Prinzip)."
     },
     {
      "id": "acat-020",
@@ -504,13 +504,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum hat Wasser einen ungewöhnlich hohen Siedepunkt?",
      "optionen": [
-      "wegen Wasserstoffbrückenbindungen zwischen den Molekülen",
-      "wegen Ionenbindungen",
-      "weil es so schwer ist",
-      "wegen Metallbindungen"
+      "wegen der Wasserstoffbrücken",
+      "wegen der Ionenbindungen im Molekül",
+      "wegen der hohen Masse der Moleküle",
+      "wegen der starken Van-der-Waals-Kräfte"
      ],
-     "loesung": "wegen Wasserstoffbrückenbindungen zwischen den Molekülen",
-     "erklaerung": "H₂S siedet trotz größerer Masse viel niedriger."
+     "loesung": "wegen der Wasserstoffbrücken",
+     "erklaerung": "Sie wirken zwischen den Molekülen. H₂S siedet trotz größerer Masse viel niedriger."
     },
     {
      "id": "acbi-012",
@@ -520,13 +520,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Dipolmolekül?",
      "optionen": [
-      "ein Molekül mit getrennten Ladungsschwerpunkten (δ+ und δ−)",
-      "ein Molekül aus zwei Atomen",
-      "ein geladenes Ion",
-      "ein Metall"
+      "ein Molekül mit getrennten Ladungsschwerpunkten",
+      "ein Molekül, das ein Elektron abgegeben hat",
+      "ein Molekül, das aus genau zwei Atomen besteht",
+      "ein Molekül, in dem alle Bindungen unpolar sind"
      ],
-     "loesung": "ein Molekül mit getrennten Ladungsschwerpunkten (δ+ und δ−)",
-     "erklaerung": "CO₂ hat polare Bindungen, ist aber kein Dipol (linear, symmetrisch)."
+     "loesung": "ein Molekül mit getrennten Ladungsschwerpunkten",
+     "erklaerung": "Eine Seite ist δ+, die andere δ−. CO₂ hat polare Bindungen, ist aber kein Dipol (linear, symmetrisch)."
     },
     {
      "id": "acbi-013",
@@ -536,13 +536,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum ist CO₂ kein Dipol, obwohl die C=O-Bindungen polar sind?",
      "optionen": [
-      "Das Molekül ist linear, die Ladungsschwerpunkte fallen zusammen.",
+      "Die Ladungsschwerpunkte fallen zusammen.",
       "C und O haben die gleiche Elektronegativität.",
-      "CO₂ ist ein Ion.",
-      "CO₂ hat keine Bindungen."
+      "Das Molekül ist gewinkelt wie bei Wasser.",
+      "Die O-Atome haben keine freien Elektronenpaare."
      ],
-     "loesung": "Das Molekül ist linear, die Ladungsschwerpunkte fallen zusammen.",
-     "erklaerung": "Molekülgeometrie entscheidet."
+     "loesung": "Die Ladungsschwerpunkte fallen zusammen.",
+     "erklaerung": "Das Molekül ist linear gebaut. Die Molekülgeometrie entscheidet."
     },
     {
      "id": "acbi-014",
@@ -552,13 +552,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Kräfte wirken zwischen unpolaren Molekülen wie Methan?",
      "optionen": [
-      "Van-der-Waals-Kräfte (London-Kräfte)",
+      "Van-der-Waals-Kräfte",
       "Ionenbindungen",
       "Wasserstoffbrücken",
-      "Metallbindungen"
+      "Dipol-Dipol-Kräfte"
      ],
-     "loesung": "Van-der-Waals-Kräfte (London-Kräfte)",
-     "erklaerung": "Sie nehmen mit der Molekülgröße zu."
+     "loesung": "Van-der-Waals-Kräfte",
+     "erklaerung": "Genauer heißen sie London-Kräfte. Sie nehmen mit der Molekülgröße zu."
     },
     {
      "id": "acbi-015",
@@ -584,13 +584,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie viele Elektronen bilden eine Doppelbindung?",
      "optionen": [
-      "4 (zwei Elektronenpaare)",
+      "4",
       "2",
       "6",
       "8"
      ],
-     "loesung": "4 (zwei Elektronenpaare)",
-     "erklaerung": "Einfachbindung: 1 Paar, Dreifachbindung: 3 Paare."
+     "loesung": "4",
+     "erklaerung": "Das sind zwei Elektronenpaare. Einfachbindung: 1 Paar, Dreifachbindung: 3 Paare."
     },
     {
      "id": "acbi-017",
@@ -616,13 +616,13 @@
      "hilfsmittel": "mit",
      "frage": "Was erklärt die Verformbarkeit von Metallen?",
      "optionen": [
-      "Die Atomrümpfe sind von einem beweglichen Elektronengas umgeben und können gegeneinander gleiten.",
-      "Metalle bestehen aus Molekülen.",
-      "Metalle haben Ionenbindungen.",
-      "Metalle sind flüssig."
+      "Die Atomrümpfe können gegeneinander gleiten.",
+      "Die Atomrümpfe werden durch Ionenbindungen gehalten.",
+      "Die Moleküle sind nur schwach miteinander verbunden.",
+      "Die Elektronen sitzen fest zwischen zwei Atomen."
      ],
-     "loesung": "Die Atomrümpfe sind von einem beweglichen Elektronengas umgeben und können gegeneinander gleiten.",
-     "erklaerung": "Elektronengasmodell."
+     "loesung": "Die Atomrümpfe können gegeneinander gleiten.",
+     "erklaerung": "Sie sind von einem beweglichen Elektronengas umgeben, das sie weiter zusammenhält (Elektronengasmodell)."
     },
     {
      "id": "acbi-019",
@@ -632,13 +632,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Oktettregel?",
      "optionen": [
-      "Atome streben acht Valenzelektronen (Edelgaskonfiguration) an.",
-      "Jedes Atom hat acht Protonen.",
-      "Moleküle haben acht Atome.",
-      "Bindungen sind acht pm lang."
+      "Atome streben acht Außenelektronen an.",
+      "Atome gehen höchstens acht Bindungen ein.",
+      "Atome haben in jeder Schale acht Elektronen.",
+      "Moleküle sind erst ab acht Atomen stabil."
      ],
-     "loesung": "Atome streben acht Valenzelektronen (Edelgaskonfiguration) an.",
-     "erklaerung": "Wasserstoff strebt zwei Elektronen an."
+     "loesung": "Atome streben acht Außenelektronen an.",
+     "erklaerung": "Das ist die Edelgaskonfiguration. Wasserstoff strebt zwei Elektronen an."
     },
     {
      "id": "acbi-020",
@@ -648,13 +648,13 @@
      "hilfsmittel": "mit",
      "frage": "Je größer der Unterschied der Elektronegativität, desto polarer die Bindung.",
      "optionen": [
-      "Das Elektronenpaar wird stärker zum elektronegativeren Atom gezogen.",
-      "Die Elektronegativität spielt keine Rolle.",
-      "Nur Metalle sind polar."
+      "Ein Atom zieht die Elektronen stärker an.",
+      "Beide Atome geben gleich viele Elektronen ab.",
+      "Die Atome rücken dadurch weiter auseinander."
      ],
-     "begruendung": "Das Elektronenpaar wird stärker zum elektronegativeren Atom gezogen.",
+     "begruendung": "Ein Atom zieht die Elektronen stärker an.",
      "loesung": true,
-     "erklaerung": "Ab etwa 1,7 spricht man meist von Ionenbindung."
+     "erklaerung": "Das Elektronenpaar liegt näher am elektronegativeren Atom. Ab etwa 1,7 spricht man meist von Ionenbindung."
     }
    ]
   },
@@ -746,13 +746,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bewirkt ein Katalysator?",
      "optionen": [
-      "Er senkt die Aktivierungsenergie und beschleunigt die Einstellung des Gleichgewichts, ohne die Lage zu verändern.",
+      "Er senkt die Aktivierungsenergie.",
       "Er verschiebt das Gleichgewicht zu den Produkten.",
-      "Er wird bei der Reaktion verbraucht.",
-      "Er erhöht die Aktivierungsenergie."
+      "Er erhöht die Energie, die bei der Reaktion frei wird.",
+      "Er wird bei der Reaktion nach und nach verbraucht."
      ],
-     "loesung": "Er senkt die Aktivierungsenergie und beschleunigt die Einstellung des Gleichgewichts, ohne die Lage zu verändern.",
-     "erklaerung": "Hin- und Rückreaktion werden gleich beschleunigt."
+     "loesung": "Er senkt die Aktivierungsenergie.",
+     "erklaerung": "Das Gleichgewicht stellt sich schneller ein, seine Lage bleibt gleich. Hin- und Rückreaktion werden gleich beschleunigt."
     },
     {
      "id": "acgg-008",
@@ -778,13 +778,13 @@
      "hilfsmittel": "mit",
      "frage": "N₂ + 3 H₂ ⇌ 2 NH₃ ist exotherm. Wie wirkt eine Druckerhöhung?",
      "optionen": [
-      "Mehr Ammoniak: Das Gleichgewicht verschiebt sich zur Seite mit weniger Gasteilchen.",
-      "Weniger Ammoniak",
-      "keine Wirkung",
-      "Die Reaktion stoppt."
+      "Es entsteht mehr Ammoniak.",
+      "Es entsteht weniger Ammoniak.",
+      "Die Ausbeute bleibt genau gleich.",
+      "Es entsteht mehr Stickstoff und Wasserstoff."
      ],
-     "loesung": "Mehr Ammoniak: Das Gleichgewicht verschiebt sich zur Seite mit weniger Gasteilchen.",
-     "erklaerung": "4 Gasteilchen links, 2 rechts."
+     "loesung": "Es entsteht mehr Ammoniak.",
+     "erklaerung": "Das Gleichgewicht verschiebt sich zur Seite mit weniger Gasteilchen: 4 links, 2 rechts."
     },
     {
      "id": "acgg-010",
@@ -794,13 +794,13 @@
      "hilfsmittel": "mit",
      "frage": "N₂ + 3 H₂ ⇌ 2 NH₃ ist exotherm. Wie wirkt eine Temperaturerhöhung auf die Lage?",
      "optionen": [
-      "Weniger Ammoniak: Die endotherme Rückreaktion wird begünstigt.",
-      "Mehr Ammoniak",
-      "keine Wirkung auf die Lage",
-      "Der Druck sinkt auf null."
+      "Es entsteht weniger Ammoniak.",
+      "Es entsteht mehr Ammoniak.",
+      "Die Lage bleibt gleich, nur das Tempo steigt.",
+      "Es entsteht nur noch Ammoniak."
      ],
-     "loesung": "Weniger Ammoniak: Die endotherme Rückreaktion wird begünstigt.",
-     "erklaerung": "Darum braucht das Haber-Bosch-Verfahren einen Kompromiss mit Katalysator."
+     "loesung": "Es entsteht weniger Ammoniak.",
+     "erklaerung": "Die endotherme Rückreaktion wird begünstigt. Darum braucht das Haber-Bosch-Verfahren einen Kompromiss mit Katalysator."
     },
     {
      "id": "acgg-011",
@@ -810,13 +810,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gilt im dynamischen Gleichgewicht?",
      "optionen": [
-      "Hin- und Rückreaktion laufen gleich schnell, die Konzentrationen bleiben konstant.",
-      "Alle Reaktionen sind beendet.",
-      "Nur die Hinreaktion läuft.",
-      "Die Konzentrationen sind alle gleich groß."
+      "Hin- und Rückreaktion laufen gleich schnell.",
+      "Hin- und Rückreaktion sind beide zum Stillstand gekommen.",
+      "Edukte und Produkte liegen in gleicher Menge vor.",
+      "Nur noch die Hinreaktion läuft weiter."
      ],
-     "loesung": "Hin- und Rückreaktion laufen gleich schnell, die Konzentrationen bleiben konstant.",
-     "erklaerung": "Konstant heißt nicht gleich."
+     "loesung": "Hin- und Rückreaktion laufen gleich schnell.",
+     "erklaerung": "Die Konzentrationen bleiben dabei konstant. Konstant heißt nicht gleich."
     },
     {
      "id": "acgg-012",
@@ -826,13 +826,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet ein sehr großer Wert der Gleichgewichtskonstante K?",
      "optionen": [
-      "Das Gleichgewicht liegt weit auf der Seite der Produkte.",
-      "Es liegt auf der Seite der Edukte.",
-      "Die Reaktion ist sehr schnell.",
-      "Die Reaktion ist endotherm."
+      "Es liegen fast nur Produkte vor.",
+      "Es liegen fast nur Edukte vor.",
+      "Die Reaktion läuft sehr schnell ab.",
+      "Die Reaktion gibt sehr viel Wärme ab."
      ],
-     "loesung": "Das Gleichgewicht liegt weit auf der Seite der Produkte.",
-     "erklaerung": "K sagt nichts über die Geschwindigkeit."
+     "loesung": "Es liegen fast nur Produkte vor.",
+     "erklaerung": "Das Gleichgewicht liegt weit rechts. K sagt nichts über die Geschwindigkeit."
     },
     {
      "id": "acgg-013",
@@ -842,13 +842,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verschiebt sich das Gleichgewicht, wenn man ein Produkt ständig entfernt?",
      "optionen": [
-      "zu den Produkten; die Reaktion läuft weiter",
+      "zu den Produkten",
       "zu den Edukten",
-      "gar nicht",
-      "Die Reaktion kehrt sich um."
+      "gar nicht, K ist ja konstant",
+      "erst zu den Produkten, dann zu den Edukten"
      ],
-     "loesung": "zu den Produkten; die Reaktion läuft weiter",
-     "erklaerung": "Technisch genutzt, z. B. Abdestillieren."
+     "loesung": "zu den Produkten",
+     "erklaerung": "Die Reaktion läuft weiter und bildet das Produkt nach. Technisch genutzt, z. B. Abdestillieren."
     },
     {
      "id": "acgg-014",
@@ -858,13 +858,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Faktoren erhöhen die Reaktionsgeschwindigkeit?",
      "optionen": [
-      "höhere Temperatur, höhere Konzentration, größere Oberfläche, Katalysator",
-      "niedrigere Temperatur",
-      "kleinere Oberfläche",
-      "Verdünnung"
+      "höhere Temperatur und größere Oberfläche",
+      "niedrigere Temperatur und höhere Konzentration",
+      "höhere Temperatur und stärkere Verdünnung",
+      "größere Stücke und ein Katalysator"
      ],
-     "loesung": "höhere Temperatur, höhere Konzentration, größere Oberfläche, Katalysator",
-     "erklaerung": "Mehr wirksame Zusammenstöße (Stoßtheorie)."
+     "loesung": "höhere Temperatur und größere Oberfläche",
+     "erklaerung": "Auch höhere Konzentration und ein Katalysator beschleunigen. Es gibt dann mehr wirksame Zusammenstöße (Stoßtheorie)."
     },
     {
      "id": "acgg-015",
@@ -890,12 +890,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Aktivierungsenergie?",
      "optionen": [
-      "die Energie, die zum Starten einer Reaktion mindestens nötig ist",
-      "die bei der Reaktion frei werdende Energie",
-      "die Energie der Produkte",
-      "die Bindungsenergie im Atomkern"
+      "die nötige Energie, damit eine Reaktion startet",
+      "die Energie, die bei einer Reaktion insgesamt frei wird",
+      "die Energie, die in den Produkten gespeichert ist",
+      "die Energie, die ein Katalysator abgibt"
      ],
-     "loesung": "die Energie, die zum Starten einer Reaktion mindestens nötig ist",
+     "loesung": "die nötige Energie, damit eine Reaktion startet",
      "erklaerung": "Ein Katalysator senkt sie."
     },
     {
@@ -906,13 +906,13 @@
      "hilfsmittel": "mit",
      "frage": "Ein Katalysator erhöht die Ausbeute im Gleichgewicht.",
      "optionen": [
-      "Er beschleunigt nur die Einstellung, die Lage bleibt gleich.",
-      "Er verschiebt das Gleichgewicht immer nach rechts.",
-      "Er wird verbraucht."
+      "Er ändert nur das Tempo.",
+      "Er senkt die Ausbeute sogar.",
+      "Er wirkt nur auf die Rückreaktion."
      ],
-     "begruendung": "Er beschleunigt nur die Einstellung, die Lage bleibt gleich.",
+     "begruendung": "Er ändert nur das Tempo.",
      "loesung": false,
-     "erklaerung": "Hin- und Rückreaktion werden gleichermaßen beschleunigt."
+     "erklaerung": "Die Lage des Gleichgewichts bleibt gleich. Hin- und Rückreaktion werden gleichermaßen beschleunigt."
     },
     {
      "id": "acgg-018",
@@ -922,13 +922,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie wirkt eine Volumenvergrößerung (Druckabnahme) auf H₂ + I₂ ⇌ 2 HI (alles gasförmig)?",
      "optionen": [
-      "keine Verschiebung, weil auf beiden Seiten gleich viele Gasteilchen stehen",
-      "mehr HI",
-      "weniger HI",
-      "Die Reaktion stoppt."
+      "Die Lage ändert sich nicht.",
+      "Es entsteht mehr HI.",
+      "Es entsteht mehr H₂ und I₂.",
+      "Die Reaktion kommt ganz zum Stillstand."
      ],
-     "loesung": "keine Verschiebung, weil auf beiden Seiten gleich viele Gasteilchen stehen",
-     "erklaerung": "2 Teilchen links, 2 rechts."
+     "loesung": "Die Lage ändert sich nicht.",
+     "erklaerung": "Auf beiden Seiten stehen gleich viele Gasteilchen: 2 links, 2 rechts."
     },
     {
      "id": "acgg-019",
@@ -954,13 +954,13 @@
      "hilfsmittel": "mit",
      "frage": "Wovon hängt der Wert der Gleichgewichtskonstante K ab?",
      "optionen": [
-      "nur von der Temperatur (für eine gegebene Reaktion)",
+      "von der Temperatur",
       "von der Konzentration",
       "vom Druck",
       "vom Katalysator"
      ],
-     "loesung": "nur von der Temperatur (für eine gegebene Reaktion)",
-     "erklaerung": "Konzentrations- und Druckänderungen verschieben die Lage, nicht K."
+     "loesung": "von der Temperatur",
+     "erklaerung": "Das gilt für eine gegebene Reaktion. Konzentrations- und Druckänderungen verschieben die Lage, nicht K."
     }
    ]
   },
@@ -1148,13 +1148,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Puffer?",
      "optionen": [
-      "eine Lösung, deren pH-Wert sich bei Zugabe von Säure oder Base nur wenig ändert",
-      "eine starke Säure",
-      "ein Indikator",
-      "destilliertes Wasser"
+      "eine Lösung, die ihren pH-Wert fast behält",
+      "eine Lösung, die immer genau den pH-Wert 7 hat",
+      "eine Lösung, die bei Säure die Farbe wechselt",
+      "eine besonders stark konzentrierte Säure"
      ],
-     "loesung": "eine Lösung, deren pH-Wert sich bei Zugabe von Säure oder Base nur wenig ändert",
-     "erklaerung": "Meist schwache Säure und ihre korrespondierende Base."
+     "loesung": "eine Lösung, die ihren pH-Wert fast behält",
+     "erklaerung": "Sie fängt Zugaben von Säure oder Base ab. Meist besteht sie aus einer schwachen Säure und ihrer korrespondierenden Base."
     },
     {
      "id": "acsb-014",
@@ -1212,12 +1212,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Ampholyt?",
      "optionen": [
-      "ein Teilchen, das als Säure und als Base reagieren kann",
-      "ein starker Elektrolyt",
-      "ein Salz",
-      "ein Metall"
+      "ein Teilchen, das Säure und Base sein kann",
+      "ein Teilchen, das weder Säure noch Base sein kann",
+      "ein Salz aus einer starken Säure und einer Base",
+      "ein Stoff, der in Wasser vollständig zerfällt"
      ],
-     "loesung": "ein Teilchen, das als Säure und als Base reagieren kann",
+     "loesung": "ein Teilchen, das Säure und Base sein kann",
      "erklaerung": "Beispiel: Wasser, Hydrogencarbonat."
     },
     {
@@ -1228,13 +1228,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Äquivalenzpunkt einer Titration?",
      "optionen": [
-      "der Punkt, an dem Säure und Base in äquivalenten Stoffmengen vorliegen",
-      "der Punkt mit pH 0",
-      "der Anfang der Titration",
-      "der Punkt der höchsten Temperatur"
+      "Säure und Base haben sich genau ausgeglichen.",
+      "Der Indikator beginnt gerade, sich zu verfärben.",
+      "Die Lösung hat in jedem Fall den pH-Wert 7.",
+      "Die Hälfte der Säure ist verbraucht."
      ],
-     "loesung": "der Punkt, an dem Säure und Base in äquivalenten Stoffmengen vorliegen",
-     "erklaerung": "Bei starker Säure und starker Base liegt er bei pH 7."
+     "loesung": "Säure und Base haben sich genau ausgeglichen.",
+     "erklaerung": "Beide liegen in äquivalenten Stoffmengen vor. Nur bei starker Säure und starker Base liegt er bei pH 7."
     },
     {
      "id": "acsb-019",
@@ -1244,13 +1244,13 @@
      "hilfsmittel": "mit",
      "frage": "Eine Lösung mit pH 2 ist doppelt so sauer wie eine mit pH 4.",
      "optionen": [
-      "Sie hat eine 100-fach höhere H₃O⁺-Konzentration.",
-      "Der pH-Wert ist linear.",
-      "Beide sind gleich sauer."
+      "Sie ist hundertmal so sauer.",
+      "Sie ist genau halb so sauer.",
+      "Sie ist zwanzigmal so sauer."
      ],
-     "begruendung": "Sie hat eine 100-fach höhere H₃O⁺-Konzentration.",
+     "begruendung": "Sie ist hundertmal so sauer.",
      "loesung": false,
-     "erklaerung": "Die pH-Skala ist logarithmisch."
+     "erklaerung": "Ihre H₃O⁺-Konzentration ist 100-fach höher. Die pH-Skala ist logarithmisch."
     },
     {
      "id": "acsb-020",
@@ -1454,13 +1454,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Aufgabe hat die Salzbrücke?",
      "optionen": [
-      "Ladungsausgleich durch Ionenwanderung zwischen den Halbzellen",
-      "Elektronen leiten",
-      "die Spannung erhöhen",
-      "Wasser trennen"
+      "Sie gleicht die Ladungen aus.",
+      "Sie leitet die Elektronen zur Kathode.",
+      "Sie erhöht die Spannung der Zelle.",
+      "Sie liefert das Metall für die Anode."
      ],
-     "loesung": "Ladungsausgleich durch Ionenwanderung zwischen den Halbzellen",
-     "erklaerung": "Ohne sie kommt der Stromfluss zum Erliegen."
+     "loesung": "Sie gleicht die Ladungen aus.",
+     "erklaerung": "Dazu wandern Ionen zwischen den Halbzellen. Ohne sie kommt der Stromfluss zum Erliegen."
     },
     {
      "id": "acre-014",
@@ -1502,13 +1502,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum schützt eine Zinkschicht Eisen vor Rost?",
      "optionen": [
-      "Zink ist unedler und wird statt des Eisens oxidiert (Opferanode).",
-      "Zink ist edler als Eisen.",
-      "Zink reagiert nicht mit Sauerstoff.",
-      "Zink macht Eisen magnetisch."
+      "Zink wird anstelle des Eisens oxidiert.",
+      "Zink ist edler als Eisen und reagiert deshalb nicht.",
+      "Zink nimmt dem Eisen den Sauerstoff wieder ab.",
+      "Zink bildet mit Eisen ein rostfreies Salz."
      ],
-     "loesung": "Zink ist unedler und wird statt des Eisens oxidiert (Opferanode).",
-     "erklaerung": "Feuerverzinken."
+     "loesung": "Zink wird anstelle des Eisens oxidiert.",
+     "erklaerung": "Zink ist unedler als Eisen und wirkt als Opferanode. Das nutzt man beim Feuerverzinken."
     },
     {
      "id": "acre-017",
@@ -1518,13 +1518,13 @@
      "hilfsmittel": "mit",
      "frage": "Was passiert in einer Wasserstoff-Brennstoffzelle?",
      "optionen": [
-      "Wasserstoff und Sauerstoff reagieren kontrolliert zu Wasser und liefern elektrische Energie.",
-      "Wasser wird in Wasserstoff gespalten.",
-      "Kohle wird verbrannt.",
-      "Uran wird gespalten."
+      "Wasserstoff und Sauerstoff reagieren zu Wasser.",
+      "Wasser wird in Wasserstoff und Sauerstoff zerlegt.",
+      "Wasserstoff verbrennt mit heißer Flamme zu Helium.",
+      "Wasserstoff wird unter hohem Druck gespeichert."
      ],
-     "loesung": "Wasserstoff und Sauerstoff reagieren kontrolliert zu Wasser und liefern elektrische Energie.",
-     "erklaerung": "Umkehrung der Wasserelektrolyse."
+     "loesung": "Wasserstoff und Sauerstoff reagieren zu Wasser.",
+     "erklaerung": "Die Reaktion läuft kontrolliert ab und liefert elektrische Energie. Sie ist die Umkehrung der Wasserelektrolyse."
     },
     {
      "id": "acre-018",
@@ -1534,13 +1534,13 @@
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet einen Akkumulator von einer Batterie (Primärzelle)?",
      "optionen": [
-      "Ein Akku kann durch Elektrolyse wieder aufgeladen werden.",
-      "Ein Akku hat keine Elektroden.",
-      "Batterien liefern keine Spannung.",
-      "Es gibt keinen Unterschied."
+      "Man kann ihn wieder aufladen.",
+      "Er liefert Wechselstrom statt Gleichstrom.",
+      "Er braucht keinen Elektrolyten.",
+      "In ihm läuft keine Redoxreaktion ab."
      ],
-     "loesung": "Ein Akku kann durch Elektrolyse wieder aufgeladen werden.",
-     "erklaerung": "Beispiel: Lithium-Ionen-Akku."
+     "loesung": "Man kann ihn wieder aufladen.",
+     "erklaerung": "Beim Laden läuft eine Elektrolyse ab. Beispiel: Lithium-Ionen-Akku."
     },
     {
      "id": "acre-019",
@@ -1577,11 +1577,11 @@
      "hilfsmittel": "mit",
      "frage": "Bei einer Redoxreaktion laufen Oxidation und Reduktion immer gleichzeitig ab.",
      "optionen": [
-      "Die abgegebenen Elektronen müssen von einem anderen Teilchen aufgenommen werden.",
-      "Oxidation geht auch ohne Reduktion.",
-      "Redoxreaktionen gibt es nur in Batterien."
+      "Ein Teilchen gibt Elektronen ab, ein anderes nimmt sie auf.",
+      "Ein Teilchen gibt Protonen ab, ein anderes nimmt sie auf.",
+      "Jedes Teilchen gibt Elektronen ab und nimmt sie danach selbst wieder auf."
      ],
-     "begruendung": "Die abgegebenen Elektronen müssen von einem anderen Teilchen aufgenommen werden.",
+     "begruendung": "Ein Teilchen gibt Elektronen ab, ein anderes nimmt sie auf.",
      "loesung": true,
      "erklaerung": "Elektronenübertragung."
     }
@@ -1768,13 +1768,13 @@
      "hilfsmittel": "mit",
      "frage": "Was entsteht bei der Veresterung?",
      "optionen": [
-      "ein Ester und Wasser aus Alkohol und Carbonsäure",
-      "Alkohol und Säure aus Ester",
-      "nur Wasser",
-      "ein Alken"
+      "ein Ester und Wasser",
+      "ein Alkohol und eine Säure",
+      "ein Salz und Wasser",
+      "ein Alken und Wasserstoff"
      ],
-     "loesung": "ein Ester und Wasser aus Alkohol und Carbonsäure",
-     "erklaerung": "Kondensationsreaktion, säurekatalysiert, Gleichgewichtsreaktion."
+     "loesung": "ein Ester und Wasser",
+     "erklaerung": "Die Ausgangsstoffe sind Alkohol und Carbonsäure. Kondensationsreaktion, säurekatalysiert, Gleichgewichtsreaktion."
     },
     {
      "id": "acor-013",
@@ -1784,13 +1784,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Isomere?",
      "optionen": [
-      "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur",
-      "gleiche Stoffe mit verschiedener Masse",
+      "Stoffe mit gleicher Summenformel",
       "Atome mit verschiedener Neutronenzahl",
-      "Moleküle aus nur einem Element"
+      "Stoffe mit gleicher funktioneller Gruppe",
+      "Stoffe, die sich um eine CH₂-Gruppe unterscheiden"
      ],
-     "loesung": "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur",
-     "erklaerung": "Beispiel: Butan und 2-Methylpropan."
+     "loesung": "Stoffe mit gleicher Summenformel",
+     "erklaerung": "Ihre Struktur ist verschieden. Beispiel: Butan und 2-Methylpropan."
     },
     {
      "id": "acor-014",
@@ -1801,9 +1801,9 @@
      "frage": "Wie heißt das Produkt der Oxidation von Ethanol (über Ethanal)?",
      "optionen": [
       "Essigsäure (Ethansäure)",
-      "Methan",
-      "Glucose",
-      "Ethen"
+      "Ameisensäure (Methansäure)",
+      "Propionsäure (Propansäure)",
+      "Milchsäure"
      ],
      "loesung": "Essigsäure (Ethansäure)",
      "erklaerung": "Primärer Alkohol → Aldehyd → Carbonsäure."
@@ -1816,13 +1816,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Polyethen?",
      "optionen": [
-      "ein Kunststoff aus vielen verknüpften Ethen-Einheiten (Polymerisation)",
-      "ein Alkohol",
-      "ein Zucker",
-      "ein Metall"
+      "ein Kunststoff aus Ethen",
+      "ein Alkohol aus Ethanol",
+      "ein Ester aus Ethansäure",
+      "ein Gas wie Ethan"
      ],
-     "loesung": "ein Kunststoff aus vielen verknüpften Ethen-Einheiten (Polymerisation)",
-     "erklaerung": "Thermoplast: wird beim Erwärmen weich."
+     "loesung": "ein Kunststoff aus Ethen",
+     "erklaerung": "Viele Ethen-Einheiten verknüpfen sich (Polymerisation). Es ist ein Thermoplast: Es wird beim Erwärmen weich."
     },
     {
      "id": "acor-016",
@@ -1896,12 +1896,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine homologe Reihe?",
      "optionen": [
-      "eine Reihe von Verbindungen, die sich jeweils um eine CH₂-Gruppe unterscheiden",
-      "Stoffe mit gleicher Masse",
-      "Isotope eines Elements",
-      "Salze einer Säure"
+      "Stoffe, die sich um je eine CH₂-Gruppe unterscheiden",
+      "Stoffe mit gleicher Summenformel, aber anderer Struktur",
+      "Stoffe mit gleicher Molekülmasse, aber anderen Atomen",
+      "Stoffe, die aus demselben Alkohol entstehen"
      ],
-     "loesung": "eine Reihe von Verbindungen, die sich jeweils um eine CH₂-Gruppe unterscheiden",
+     "loesung": "Stoffe, die sich um je eine CH₂-Gruppe unterscheiden",
      "erklaerung": "Beispiel: Methan, Ethan, Propan …"
     }
    ]

@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "Was ist eine lineare Erörterung?",
    "options": [
-    "Man begründet nur eine Position und steigert die Argumente.",
-    "Man wägt Pro und Contra ab.",
-    "Man fasst einen Text zusammen.",
-    "Man schreibt eine Geschichte."
+    "Man begründet nur eine Position.",
+    "Man wägt Pro und Kontra gegeneinander ab.",
+    "Man untersucht die Argumente eines Textes.",
+    "Man zählt Argumente ohne eigene Meinung auf."
    ],
    "answer": 0,
-   "explain": "Die dialektische (antithetische) Erörterung wägt beide Seiten ab."
+   "explain": "Die Argumente steigern sich. Die dialektische (antithetische) Erörterung wägt beide Seiten ab."
   },
   {
    "id": "ade02",
@@ -38,10 +38,10 @@
    "modus": "kopf",
    "q": "Was ist eine Synthese in der dialektischen Erörterung?",
    "options": [
-    "eine abwägende Lösung oder ein Kompromiss am Schluss",
-    "das erste Argument",
-    "ein Zitat",
-    "eine Gegenthese"
+    "eine abwägende Lösung am Schluss",
+    "eine Gegenmeinung zur ersten These",
+    "eine Zusammenfassung aller Beispiele",
+    "eine neue These ohne Begründung"
    ],
    "answer": 0,
    "explain": "These – Antithese – Synthese."
@@ -68,10 +68,10 @@
    "modus": "kopf",
    "q": "Was ist ein Autoritätsargument?",
    "options": [
-    "Man stützt sich auf die Aussage einer Fachperson oder Institution.",
+    "Man beruft sich auf eine Fachperson.",
     "Man beruft sich auf eigene Erfahrung.",
-    "Man nutzt Statistiken.",
-    "Man stellt eine Frage."
+    "Man beruft sich auf Zahlen und Statistiken.",
+    "Man beruft sich auf Werte und Normen."
    ],
    "answer": 0,
    "explain": "Weitere Typen: Faktenargument, normatives Argument, Analogie."
@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was ist ein normatives Argument?",
    "options": [
-    "Es beruft sich auf Werte oder Normen wie Gerechtigkeit.",
-    "Es nutzt Zahlen.",
-    "Es zitiert Experten.",
-    "Es erzählt eine Geschichte."
+    "Es beruft sich auf Werte wie Gerechtigkeit.",
+    "Es beruft sich auf Zahlen und Messungen.",
+    "Es beruft sich auf die Meinung von Fachleuten.",
+    "Es beruft sich auf einen ähnlichen Fall."
    ],
    "answer": 0,
    "explain": "Beispiel: „Bildung ist ein Menschenrecht.“"
@@ -98,10 +98,10 @@
    "modus": "kopf",
    "q": "Was ist eine Texterörterung?",
    "options": [
-    "Man setzt sich mit der Argumentation eines vorgegebenen Textes auseinander.",
-    "Man erörtert ein Thema ohne Text.",
-    "Man schreibt eine Inhaltsangabe.",
-    "Man interpretiert ein Gedicht."
+    "Man prüft die Argumente eines Textes.",
+    "Man erörtert eine Frage ganz ohne Text.",
+    "Man fasst einen Text nur zusammen.",
+    "Man untersucht ein Gedicht und deutet es."
    ],
    "answer": 0,
    "explain": "Erst Analyse der Textargumentation, dann eigene Stellungnahme."
@@ -113,10 +113,10 @@
    "modus": "kopf",
    "q": "Welche Funktion hat die Einleitung einer Erörterung?",
    "options": [
-    "zum Thema hinführen und die Leitfrage nennen",
-    "alle Argumente aufzählen",
-    "das Fazit ziehen",
-    "den Autor kritisieren"
+    "Sie nennt Thema und Leitfrage.",
+    "Sie nennt das stärkste Argument.",
+    "Sie zieht ein begründetes Fazit.",
+    "Sie fasst alle Argumente zusammen."
    ],
    "answer": 0,
    "explain": "Möglich: aktueller Anlass, Zitat, Definition."
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was ist ein Scheinargument?",
    "options": [
-    "eine Aussage, die nur wie ein Argument wirkt, aber nichts begründet",
-    "ein starkes Faktenargument",
-    "eine Statistik",
-    "eine Fußnote"
+    "Es klingt nur wie eine Begründung.",
+    "Es ist richtig, aber schwer zu verstehen.",
+    "Es spricht für die Gegenseite.",
+    "Es stützt sich auf ein Beispiel."
    ],
    "answer": 0,
    "explain": "Beispiel: „Das war schon immer so.“"
@@ -143,10 +143,10 @@
    "modus": "kopf",
    "q": "Was bedeutet „entkräften“?",
    "options": [
-    "ein Gegenargument mit Gründen abschwächen oder widerlegen",
-    "ein Argument wiederholen",
-    "ein Argument ignorieren",
-    "ein Argument verstärken"
+    "ein Gegenargument abschwächen",
+    "ein eigenes Argument wiederholen",
+    "ein Gegenargument übergehen",
+    "ein eigenes Argument weglassen"
    ],
    "answer": 0,
    "explain": "Typische Wendungen: „Zwar … aber …“, „Dem lässt sich entgegenhalten …“"
@@ -173,13 +173,13 @@
    "modus": "kopf",
    "q": "Was steht im Schluss einer Erörterung?",
    "options": [
-    "ein begründetes Fazit, gegebenenfalls ein Ausblick",
-    "ein neues Hauptargument",
-    "eine Inhaltsangabe",
-    "nur ein Zitat"
+    "ein gut begründetes Fazit",
+    "das stärkste Argument",
+    "eine kurze Inhaltsangabe",
+    "ein neues Gegenargument"
    ],
    "answer": 0,
-   "explain": "Keine neuen Argumente mehr im Schluss."
+   "explain": "Auch ein Ausblick ist möglich, aber keine neuen Argumente."
   },
   {
    "id": "ade13",
@@ -203,10 +203,10 @@
    "modus": "kopf",
    "q": "Was ist ein Faktenargument?",
    "options": [
-    "Es stützt sich auf überprüfbare Tatsachen oder Zahlen.",
-    "Es beruft sich auf Gefühle.",
-    "Es ist eine Vermutung.",
-    "Es ist ein Zitat ohne Quelle."
+    "Es stützt sich auf überprüfbare Tatsachen.",
+    "Es stützt sich auf Werte und Normen.",
+    "Es stützt sich auf persönliche Erlebnisse.",
+    "Es stützt sich auf einen Vergleich mit etwas Ähnlichem."
    ],
    "answer": 0,
    "explain": "Am überzeugendsten, wenn die Quelle genannt wird."
@@ -233,10 +233,10 @@
    "modus": "kopf",
    "q": "Wann ist eine dialektische Erörterung sinnvoll?",
    "options": [
-    "bei einer Entscheidungsfrage mit Pro und Contra",
-    "bei einer Gedichtanalyse",
-    "bei einer Inhaltsangabe",
-    "bei einem Bericht"
+    "bei einer Frage mit Pro und Kontra",
+    "bei einer Frage mit nur einer richtigen Antwort",
+    "bei einem Gedicht mit mehreren Strophen",
+    "bei einem Bericht über ein Ereignis"
    ],
    "answer": 0,
    "explain": "Beispiel: „Sollte das Wahlalter auf 16 gesenkt werden?“"
@@ -304,12 +304,12 @@
    "q": "Im Schluss einer Erörterung darf man ein ganz neues starkes Argument bringen.",
    "answer": false,
    "reasons": [
-    "Neue Argumente gehören in den Hauptteil, der Schluss zieht ein Fazit.",
-    "Der Schluss ist nur für neue Argumente da.",
-    "Eine Erörterung hat keinen Schluss."
+    "Der Schluss zieht nur noch ein Fazit.",
+    "Neue Argumente gehören in die Einleitung.",
+    "Neue Argumente braucht man nur bei einer Rede."
    ],
    "reason": 0,
-   "explain": "Im Schluss: Ergebnis, Abwägung, eventuell Ausblick."
+   "explain": "Neue Argumente gehören in den Hauptteil. Im Schluss: Ergebnis, Abwägung, eventuell Ausblick."
   }
  ]
 }

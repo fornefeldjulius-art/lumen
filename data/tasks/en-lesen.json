@@ -212,12 +212,12 @@
    "q": "In Toronto, the teachers move from room to room.",
    "answer": false,
    "reasons": [
-    "Lena writes that the students move from room to room (Z. 13–14).",
-    "Lena writes that nobody changes rooms.",
-    "The text doesn't say anything about this."
+    "The students move from room to room.",
+    "Everybody stays in the same room all day.",
+    "Teachers and students move together."
    ],
    "reason": 0,
-   "explain": "“the other way round” means: the opposite of Germany.",
+   "explain": "See Z. 13–14. “the other way round” means: the opposite of Germany.",
    "text": "el-toronto"
   },
   {
@@ -303,9 +303,9 @@
    "modus": "kopf",
    "q": "What gave Josh the idea for the group?",
    "options": [
-    "a documentary about plastic in the ocean",
-    "a school project",
-    "a holiday in Canada",
+    "a documentary about plastic",
+    "a school project about the sea",
+    "a holiday on a dirty beach",
     "an advert in the newspaper"
    ],
    "answer": 0,
@@ -320,12 +320,12 @@
    "q": "Everybody thinks beach clean-ups are the best solution.",
    "answer": false,
    "reasons": [
-    "Some people say clean-ups only treat the symptoms (Z. 24–25).",
-    "The text says that nobody likes clean-ups.",
-    "The text doesn't mention other opinions."
+    "Some say they only treat the symptoms.",
+    "Some say they are too expensive for the city.",
+    "Some say they are dangerous for young people."
    ],
    "reason": 0,
-   "explain": "“Not everyone is impressed” introduces a different opinion.",
+   "explain": "See Z. 24–25. “Not everyone is impressed” introduces a different opinion.",
    "text": "el-beach"
   },
   {
@@ -368,8 +368,8 @@
    "q": "How do goods get to Iqaluit?",
    "options": [
     "by plane, and by ship in summer",
-    "by lorry on a long road",
-    "only by train",
+    "by lorry on a long road in winter",
+    "only by train from the south",
     "by ship all year round"
    ],
    "answer": 0,
@@ -454,12 +454,12 @@
    "q": "The writer found a job on the first day.",
    "answer": false,
    "reasons": [
-    "Nobody called for two weeks, and the writer almost gave up (Z. 9).",
-    "The bakery owner called the same evening.",
-    "The text doesn't say."
+    "Nobody called for two weeks.",
+    "The writer stopped looking after one day.",
+    "The writer found the job after one week."
    ],
    "reason": 0,
-   "explain": "Look for time words like “after two weeks”.",
+   "explain": "The writer almost gave up (Z. 9). Look for time words like “after two weeks”.",
    "text": "el-job"
   },
   {

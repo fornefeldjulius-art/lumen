@@ -249,12 +249,12 @@
    "q": "„Manche Katzen sind schwarz.“ Daraus folgt: „Alle schwarzen Tiere sind Katzen.“",
    "answer": false,
    "reasons": [
-    "Aus „manche A sind B“ folgt nicht „alle B sind A“.",
-    "Doch, das bedeutet dasselbe.",
-    "Weil Katzen nie schwarz sind."
+    "„Manche“ heißt nicht „alle“, auch nicht umgekehrt.",
+    "Man müsste erst wissen, wie viele Katzen es gibt.",
+    "Es gibt in Wirklichkeit gar keine schwarzen Katzen."
    ],
    "reason": 0,
-   "explain": "Es gibt auch schwarze Hunde, Raben und Pferde."
+   "explain": "Aus „manche A sind B“ folgt nicht „alle B sind A“. Es gibt auch schwarze Hunde, Raben und Pferde."
   },
   {
    "id": "lm18",

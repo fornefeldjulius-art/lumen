@@ -542,13 +542,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist die Projektion als Anwendung des Skalarprodukts?",
      "optionen": [
-      "die Länge des Schattens von a auf b, berechnet mit (a · b) : |b|",
-      "das Kreuzprodukt von a und b",
-      "die Summe a + b",
+      "die Länge des Schattens von a auf b",
+      "die Länge des Vektors a + b",
+      "der Flächeninhalt zwischen a und b",
       "der Winkel zwischen a und b in Grad"
      ],
-     "loesung": "die Länge des Schattens von a auf b, berechnet mit (a · b) : |b|",
-     "erklaerung": "Das Skalarprodukt misst, wie weit a in Richtung b zeigt."
+     "loesung": "die Länge des Schattens von a auf b",
+     "erklaerung": "Man berechnet sie mit (a · b) : |b|. Das Skalarprodukt misst, wie weit a in Richtung b zeigt."
     },
     {
      "id": "agsk-020",
@@ -720,9 +720,9 @@
      "frage": "Mit welcher Formel berechnest du den Winkel zwischen zwei Vektoren?",
      "optionen": [
       "cos(α) = (a · b) : (|a| · |b|)",
-      "sin(α) = a · b",
-      "tan(α) = |a| : |b|",
-      "α = a · b"
+      "cos(α) = (|a| · |b|) : (a · b)",
+      "sin(α) = (a · b) : (|a| · |b|)",
+      "cos(α) = a · b"
      ],
      "loesung": "cos(α) = (a · b) : (|a| · |b|)",
      "erklaerung": "Das Skalarprodukt verbindet Längen und Winkel."
@@ -735,13 +735,13 @@
      "hilfsmittel": "ohne",
      "frage": "Warum steht bei Gerade und Ebene sin statt cos in der Formel?",
      "optionen": [
-      "Weil der Normalenvektor senkrecht zur Ebene steht und man den Ergänzungswinkel zu 90° braucht.",
-      "Weil Ebenen keine Winkel haben.",
-      "Das ist ein Druckfehler.",
-      "Weil man immer sin nimmt."
+      "Der Normalenvektor steht senkrecht zur Ebene.",
+      "Der Richtungsvektor steht senkrecht zur Ebene.",
+      "Der Sinus ist immer kleiner als der Kosinus.",
+      "Der Winkel ist immer größer als 90°."
      ],
-     "loesung": "Weil der Normalenvektor senkrecht zur Ebene steht und man den Ergänzungswinkel zu 90° braucht.",
-     "erklaerung": "Der Winkel zwischen u und n ergänzt den gesuchten Winkel zu 90°."
+     "loesung": "Der Normalenvektor steht senkrecht zur Ebene.",
+     "erklaerung": "Deshalb braucht man den Ergänzungswinkel: Der Winkel zwischen u und n ergänzt den gesuchten Winkel zu 90°."
     },
     {
      "id": "agwi-013",
@@ -784,11 +784,11 @@
      "hilfsmittel": "ohne",
      "frage": "Der Schnittwinkel zweier Geraden ist immer höchstens 90°.",
      "optionen": [
-      "Man nimmt den kleineren der beiden Winkel, daher der Betrag im Zähler.",
-      "Geraden schneiden sich immer rechtwinklig.",
-      "Winkel über 90° gibt es nicht."
+      "Man nimmt den kleineren der zwei Winkel.",
+      "Zwei Geraden schneiden sich immer im rechten Winkel.",
+      "Der Kosinus ist für größere Winkel nicht definiert."
      ],
-     "begruendung": "Man nimmt den kleineren der beiden Winkel, daher der Betrag im Zähler.",
+     "begruendung": "Man nimmt den kleineren der zwei Winkel.",
      "loesung": true,
      "erklaerung": "Darum steht |u · v| in der Formel."
     },
@@ -856,9 +856,9 @@
      "frage": "Mit welcher Formel berechnest du den Winkel zwischen zwei Vektoren a und b?",
      "optionen": [
       "cos α = (a · b) : (|a| · |b|)",
-      "sin α = a · b",
-      "tan α = |a| : |b|",
-      "α = a · b"
+      "cos α = (|a| · |b|) : (a · b)",
+      "sin α = (a · b) : (|a| · |b|)",
+      "cos α = a · b"
      ],
      "loesung": "cos α = (a · b) : (|a| · |b|)",
      "erklaerung": "Skalarprodukt geteilt durch das Produkt der Beträge.",
@@ -912,13 +912,13 @@
      "hilfsmittel": "ohne",
      "frage": "Du hast a · b = 6, |a| = 2 und |b| = 6 berechnet. Welcher Schritt kommt als Nächstes?",
      "optionen": [
-      "cos α = 6 : 12 = 0,5 bilden, also α = 60°",
-      "α = 6° ablesen",
+      "cos α = 6 : 12 bilden",
+      "cos α = 12 : 6 bilden",
       "cos α = 6 · 12 bilden",
-      "α = 2 · 6 = 12°"
+      "α = 6 : 12 = 0,5° ablesen"
      ],
-     "loesung": "cos α = 6 : 12 = 0,5 bilden, also α = 60°",
-     "erklaerung": "Skalarprodukt durch Produkt der Beträge.",
+     "loesung": "cos α = 6 : 12 bilden",
+     "erklaerung": "Skalarprodukt durch Produkt der Beträge: cos α = 0,5, also α = 60°.",
      "tags": [
       "kopfvariante"
      ]
@@ -1045,12 +1045,12 @@
      "hilfsmittel": "ohne",
      "frage": "Liegt P(3 | 5 | 8) auf g: x = (1 | 1 | 1) + t · (1 | 2 | 3)?",
      "optionen": [
-      "Nein, die dritte Koordinate passt nicht.",
-      "Ja, für t = 2.",
-      "Ja, für t = 3.",
-      "Ja, für alle t."
+      "Nein, die z-Koordinate passt nicht.",
+      "Ja, für t = 2 passen alle Koordinaten.",
+      "Nein, die y-Koordinate passt nicht.",
+      "Ja, für t = 3 passen alle Koordinaten."
      ],
-     "loesung": "Nein, die dritte Koordinate passt nicht.",
+     "loesung": "Nein, die z-Koordinate passt nicht.",
      "erklaerung": "Aus x und y folgt t = 2, dann wäre z = 1 + 6 = 7, nicht 8."
     },
     {
@@ -1061,13 +1061,13 @@
      "hilfsmittel": "ohne",
      "frage": "Wie heißt p in g: x = p + t · u?",
      "optionen": [
-      "Stützvektor (Ortsvektor eines Punktes)",
-      "Richtungsvektor",
-      "Normalenvektor",
-      "Parameter"
+      "der Stützvektor der Geraden",
+      "der Richtungsvektor der Geraden",
+      "ein Normalenvektor der Geraden",
+      "ein Spannvektor der Ebene"
      ],
-     "loesung": "Stützvektor (Ortsvektor eines Punktes)",
-     "erklaerung": "u ist der Richtungsvektor, t der Parameter."
+     "loesung": "der Stützvektor der Geraden",
+     "erklaerung": "Er ist der Ortsvektor eines Punktes der Geraden. u ist der Richtungsvektor, t der Parameter."
     },
     {
      "id": "agge-011",
@@ -1093,13 +1093,13 @@
      "hilfsmittel": "ohne",
      "frage": "Eine Gerade im Raum hat genau eine Parameterdarstellung.",
      "optionen": [
-      "Jeder Punkt der Geraden kann Stützvektor sein, jedes Vielfache von u Richtungsvektor.",
-      "Es gibt nur eine einzige.",
-      "Geraden haben keine Parameterdarstellung."
+      "Man kann jeden ihrer Punkte als Stützpunkt nehmen.",
+      "Man kann sie auch als Koordinatengleichung schreiben.",
+      "Sie hat genau zwei, eine für jede Richtung."
      ],
-     "begruendung": "Jeder Punkt der Geraden kann Stützvektor sein, jedes Vielfache von u Richtungsvektor.",
+     "begruendung": "Man kann jeden ihrer Punkte als Stützpunkt nehmen.",
      "loesung": false,
-     "erklaerung": "Darum sehen Lösungen oft anders aus und sind trotzdem richtig."
+     "erklaerung": "Auch jedes Vielfache von u (außer 0 · u) ist ein Richtungsvektor. Darum sehen Lösungen oft anders aus und sind trotzdem richtig."
     },
     {
      "id": "agge-013",
@@ -1414,13 +1414,13 @@
      "hilfsmittel": "ohne",
      "frage": "Die Ebene 3x + 2y = 6 ist parallel zur z-Achse.",
      "optionen": [
-      "Der Normalenvektor (3 | 2 | 0) ist senkrecht zur z-Achse, z ist frei wählbar.",
-      "Weil 6 durch 3 teilbar ist.",
-      "Weil sie durch den Ursprung geht."
+      "Ihr Normalenvektor ist senkrecht zur z-Achse.",
+      "Ihr Normalenvektor ist parallel zur z-Achse.",
+      "Sie geht durch den Ursprung des Koordinatensystems."
      ],
-     "begruendung": "Der Normalenvektor (3 | 2 | 0) ist senkrecht zur z-Achse, z ist frei wählbar.",
+     "begruendung": "Ihr Normalenvektor ist senkrecht zur z-Achse.",
      "loesung": true,
-     "erklaerung": "Fehlt eine Variable, ist die Ebene parallel zu dieser Achse."
+     "erklaerung": "n = (3 | 2 | 0), z ist frei wählbar. Fehlt eine Variable, ist die Ebene parallel zu dieser Achse."
     },
     {
      "id": "ageb-015",
@@ -1701,12 +1701,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was gilt für a × b?",
      "optionen": [
-      "Der Vektor steht senkrecht auf a und auf b.",
-      "Er ist parallel zu a.",
-      "Er ist eine Zahl.",
-      "Er ist immer der Nullvektor."
+      "Es steht senkrecht auf a und b.",
+      "Es ist parallel zu a und b.",
+      "Es ist eine Zahl und kein Vektor.",
+      "Es liegt in der Ebene von a und b."
      ],
-     "loesung": "Der Vektor steht senkrecht auf a und auf b.",
+     "loesung": "Es steht senkrecht auf a und b.",
      "erklaerung": "Deshalb ist das Kreuzprodukt ideal, um Normalenvektoren zu bestimmen."
     },
     {
@@ -2009,11 +2009,11 @@
      "hilfsmittel": "ohne",
      "frage": "Zwei Geraden in der x-y-Ebene können windschief sein.",
      "optionen": [
-      "Windschief sein können nur Geraden im Raum, die nicht in einer Ebene liegen.",
-      "Alle Geraden sind windschief.",
-      "Windschief heißt parallel."
+      "Windschiefe Geraden liegen nie in einer Ebene.",
+      "In der x-y-Ebene sind alle Geraden parallel.",
+      "Windschiefe Geraden schneiden sich in einem Punkt."
      ],
-     "begruendung": "Windschief sein können nur Geraden im Raum, die nicht in einer Ebene liegen.",
+     "begruendung": "Windschiefe Geraden liegen nie in einer Ebene.",
      "loesung": false,
      "erklaerung": "In einer Ebene schneiden sich nicht parallele Geraden immer."
     },
@@ -2099,12 +2099,12 @@
      "hilfsmittel": "ohne",
      "frage": "Stehen die Ebenen x + 2y − z = 0 und 2x − y = 5 senkrecht aufeinander?",
      "optionen": [
-      "Ja, die Normalenvektoren sind orthogonal.",
-      "Nein, sie sind parallel.",
-      "Nein, sie sind identisch.",
-      "Das kann man nicht prüfen."
+      "Ja, ihre Normalenvektoren sind orthogonal.",
+      "Nein, ihre Normalenvektoren sind parallel.",
+      "Nein, ihre Normalenvektoren bilden einen Winkel von 45°.",
+      "Ja, ihre Normalenvektoren sind gleich lang."
      ],
-     "loesung": "Ja, die Normalenvektoren sind orthogonal.",
+     "loesung": "Ja, ihre Normalenvektoren sind orthogonal.",
      "erklaerung": "(1 | 2 | −1) · (2 | −1 | 0) = 2 − 2 + 0 = 0."
     },
     {
@@ -2288,12 +2288,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist die Hessesche Normalform?",
      "optionen": [
-      "eine Koordinatenform, bei der der Normalenvektor die Länge 1 hat",
-      "eine Parameterform mit drei Vektoren",
-      "die Gleichung einer Geraden",
-      "die Formel für das Kreuzprodukt"
+      "Ebenengleichung mit Normalenvektor der Länge 1",
+      "Ebenengleichung mit Normalenvektor parallel zur Ebene",
+      "Ebenengleichung mit Stützvektor der Länge 1",
+      "Ebenengleichung mit drei Spannvektoren"
      ],
-     "loesung": "eine Koordinatenform, bei der der Normalenvektor die Länge 1 hat",
+     "loesung": "Ebenengleichung mit Normalenvektor der Länge 1",
      "erklaerung": "Setzt man einen Punkt ein, erhält man direkt seinen (vorzeichenbehafteten) Abstand."
     },
     {
@@ -2345,13 +2345,13 @@
      "hilfsmittel": "ohne",
      "frage": "Wie berechnet man den Abstand zweier windschiefer Geraden?",
      "optionen": [
-      "über eine Hilfsebene durch die eine Gerade, parallel zur anderen, und den Abstand Punkt–Ebene",
-      "als Abstand der Stützpunkte",
-      "über das Skalarprodukt der Richtungsvektoren",
-      "gar nicht"
+      "über eine Ebene durch die eine, parallel zur anderen",
+      "über den Abstand der beiden Stützpunkte voneinander",
+      "über den Schnittpunkt der beiden Geraden",
+      "über das Skalarprodukt der Richtungsvektoren"
      ],
-     "loesung": "über eine Hilfsebene durch die eine Gerade, parallel zur anderen, und den Abstand Punkt–Ebene",
-     "erklaerung": "Der Normalenvektor der Hilfsebene ist das Kreuzprodukt der Richtungsvektoren."
+     "loesung": "über eine Ebene durch die eine, parallel zur anderen",
+     "erklaerung": "Dann rechnet man Abstand Punkt–Ebene. Der Normalenvektor der Hilfsebene ist das Kreuzprodukt der Richtungsvektoren."
     },
     {
      "id": "agab-017",
@@ -2393,13 +2393,13 @@
      "hilfsmittel": "ohne",
      "frage": "Warum teilt man in der Abstandsformel durch |n|?",
      "optionen": [
-      "damit der Normalenvektor wie ein Einheitsvektor wirkt und Längen richtig herauskommen",
-      "damit das Ergebnis negativ wird",
-      "weil |n| immer 1 ist",
-      "damit der Punkt in der Ebene liegt"
+      "damit der Normalenvektor die Länge 1 bekommt",
+      "damit der Abstand nie negativ werden kann",
+      "damit der Punkt auf der Ebene liegt",
+      "damit der Normalenvektor senkrecht steht"
      ],
-     "loesung": "damit der Normalenvektor wie ein Einheitsvektor wirkt und Längen richtig herauskommen",
-     "erklaerung": "Hessesche Normalform: Normalenvektor der Länge 1."
+     "loesung": "damit der Normalenvektor die Länge 1 bekommt",
+     "erklaerung": "Nur so kommen Längen richtig heraus (Hessesche Normalform)."
     }
    ]
   },
@@ -2676,13 +2676,13 @@
      "hilfsmittel": "ohne",
      "frage": "Ein Gleichungssystem mit 3 Unbekannten führt auf die Zeile 0 = 0, sonst keine Widersprüche. Was folgt meist?",
      "optionen": [
-      "Es hat unendlich viele Lösungen (ein Parameter bleibt frei).",
-      "Es hat keine Lösung.",
+      "Es hat unendlich viele Lösungen.",
+      "Es hat überhaupt keine Lösung.",
       "Es hat genau eine Lösung.",
-      "Alle Variablen sind 0."
+      "Alle Unbekannten sind gleich 0."
      ],
-     "loesung": "Es hat unendlich viele Lösungen (ein Parameter bleibt frei).",
-     "erklaerung": "Eine Gleichung war überflüssig, eine Variable kann frei gewählt werden."
+     "loesung": "Es hat unendlich viele Lösungen.",
+     "erklaerung": "Eine Gleichung war überflüssig, eine Variable kann frei gewählt werden (Parameter)."
     },
     {
      "id": "aglg-022",
@@ -3043,13 +3043,13 @@
      "hilfsmittel": "ohne",
      "frage": "Für Matrizen gilt immer A · B = B · A.",
      "optionen": [
-      "Die Matrizenmultiplikation ist im Allgemeinen nicht kommutativ.",
-      "Weil man Zahlen vertauschen darf.",
-      "Das gilt nur für 3 × 3-Matrizen."
+      "Die Reihenfolge ändert meist das Ergebnis.",
+      "Das gilt nur für quadratische Matrizen.",
+      "Man darf Matrizen gar nicht multiplizieren."
      ],
-     "begruendung": "Die Matrizenmultiplikation ist im Allgemeinen nicht kommutativ.",
+     "begruendung": "Die Reihenfolge ändert meist das Ergebnis.",
      "loesung": false,
-     "erklaerung": "Bei Übergangsprozessen kommt es auf die Reihenfolge der Schritte an."
+     "erklaerung": "Die Matrizenmultiplikation ist nicht kommutativ. Bei Übergangsprozessen kommt es auf die Reihenfolge der Schritte an."
     },
     {
      "id": "agma-016",

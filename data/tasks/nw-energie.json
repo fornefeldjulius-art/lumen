@@ -121,13 +121,13 @@
    "modus": "kopf",
    "q": "Was besagt der Energieerhaltungssatz?",
    "options": [
-    "Energie geht nicht verloren, sie wird nur umgewandelt.",
-    "Energie verschwindet mit der Zeit.",
-    "Energie entsteht beim Laufen neu.",
-    "Nur Strom ist Energie."
+    "Energie geht nicht verloren.",
+    "Energie wird mit der Zeit weniger.",
+    "Energie lässt sich neu erzeugen.",
+    "Energie gibt es nur als Strom und Wärme."
    ],
    "answer": 0,
-   "explain": "Oft wird ein Teil in nicht nutzbare Wärme umgewandelt."
+   "explain": "Sie wird nur umgewandelt, oft ein Teil in nicht nutzbare Wärme."
   },
   {
    "id": "npn12",
@@ -136,13 +136,13 @@
    "modus": "kopf",
    "q": "Welche Energieform hat ein fahrendes Auto?",
    "options": [
-    "Bewegungsenergie (kinetische Energie)",
+    "Bewegungsenergie",
     "Lageenergie",
-    "Kernenergie",
-    "Schallenergie"
+    "Spannenergie",
+    "Kernenergie"
    ],
    "answer": 0,
-   "explain": "Je schneller, desto mehr. Die Bewegungsenergie wächst mit dem Quadrat der Geschwindigkeit."
+   "explain": "Sie heißt auch kinetische Energie. Je schneller, desto mehr: Sie wächst mit dem Quadrat der Geschwindigkeit."
   },
   {
    "id": "npn13",
@@ -196,13 +196,13 @@
    "modus": "kopf",
    "q": "Was beschreibt der Wirkungsgrad?",
    "options": [
-    "wie viel Prozent der eingesetzten Energie nutzbar ankommen",
-    "wie schnell ein Gerät ist",
-    "wie laut ein Motor ist",
-    "wie groß ein Kraftwerk ist"
+    "welcher Teil der Energie genutzt wird",
+    "wie viel Energie ein Gerät pro Sekunde braucht",
+    "wie schnell eine Maschine arbeitet",
+    "wie viel Strom ein Kraftwerk liefert"
    ],
    "answer": 0,
-   "explain": "Ein Elektromotor hat einen viel höheren Wirkungsgrad als ein Verbrennungsmotor."
+   "explain": "Man gibt ihn in Prozent an. Ein Elektromotor hat einen viel höheren Wirkungsgrad als ein Verbrennungsmotor."
   },
   {
    "id": "npn17",
@@ -211,13 +211,13 @@
    "modus": "kopf",
    "q": "Was ist 1 kWh?",
    "options": [
-    "die Energie, die ein Gerät mit 1.000 W in einer Stunde umsetzt",
-    "die Leistung eines Föhns",
-    "eine Spannung",
-    "eine Kraft"
+    "eine bestimmte Menge Energie",
+    "die Leistung eines Geräts",
+    "die Spannung in der Steckdose",
+    "die Stärke des Stroms"
    ],
    "answer": 0,
-   "explain": "Darauf basiert die Stromrechnung."
+   "explain": "Ein Gerät mit 1.000 W setzt sie in einer Stunde um. Darauf basiert die Stromrechnung."
   },
   {
    "id": "npn18",

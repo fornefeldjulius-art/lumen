@@ -23,13 +23,13 @@
    "modus": "kopf",
    "q": "Wer zersetzt tote Lebewesen wieder zu Mineralstoffen?",
    "options": [
-    "Destruenten wie Bakterien und Pilze",
+    "Destruenten",
     "Produzenten",
-    "Pflanzenfresser",
-    "Raubtiere"
+    "Konsumenten",
+    "Parasiten"
    ],
    "answer": 0,
-   "explain": "Destruenten schließen den Stoffkreislauf."
+   "explain": "Dazu gehören Bakterien und Pilze. Destruenten schließen den Stoffkreislauf."
   },
   {
    "id": "nbo03",
@@ -53,13 +53,13 @@
    "modus": "kopf",
    "q": "Welche Ausgangsstoffe braucht die Fotosynthese?",
    "options": [
-    "Kohlenstoffdioxid und Wasser (mit Licht)",
-    "Sauerstoff und Zucker",
-    "Stickstoff und Salz",
-    "nur Erde"
+    "Kohlenstoffdioxid und Wasser",
+    "Sauerstoff und Traubenzucker",
+    "Sauerstoff und Wasser",
+    "Stickstoff und Mineralstoffe"
    ],
    "answer": 0,
-   "explain": "Aus CO₂ und Wasser entstehen mit Lichtenergie Traubenzucker und Sauerstoff."
+   "explain": "Dazu braucht sie Licht. Aus CO₂ und Wasser entstehen Traubenzucker und Sauerstoff."
   },
   {
    "id": "nbo05",
@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was ist ein Ökosystem?",
    "options": [
-    "Lebensraum und alle Lebewesen darin mit ihren Beziehungen",
-    "nur die Tiere eines Waldes",
-    "ein einzelner Baum",
-    "ein Labor"
+    "ein Lebensraum mit allen Lebewesen darin",
+    "alle Tiere, die in einem Gebiet leben",
+    "ein Gebiet, das der Mensch geschützt hat",
+    "ein Lebensraum ohne seine Bewohner"
    ],
    "answer": 0,
    "explain": "Biotop (Lebensraum) + Biozönose (Lebensgemeinschaft) = Ökosystem."
@@ -98,13 +98,13 @@
    "modus": "kopf",
    "q": "Was sind abiotische Faktoren?",
    "options": [
-    "unbelebte Einflüsse wie Licht, Temperatur, Wasser",
-    "Raubtiere",
-    "Konkurrenz um Nahrung",
-    "Parasiten"
+    "unbelebte Einflüsse wie Licht",
+    "Lebewesen wie Räuber und Beute",
+    "Krankheiten wie ein Pilzbefall",
+    "Beziehungen wie Konkurrenz um Futter"
    ],
    "answer": 0,
-   "explain": "Biotische Faktoren sind Einflüsse durch Lebewesen."
+   "explain": "Auch Temperatur und Wasser zählen dazu. Biotische Faktoren sind Einflüsse durch Lebewesen."
   },
   {
    "id": "nbo08",
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was ist ein Parasit?",
    "options": [
-    "ein Lebewesen, das auf Kosten eines Wirts lebt",
-    "ein Pflanzenfresser",
-    "ein Zersetzer",
-    "ein Produzent"
+    "Er lebt auf Kosten eines Wirts.",
+    "Er lebt mit einem Partner zum Vorteil beider.",
+    "Er jagt und frisst andere Tiere.",
+    "Er ernährt sich von toten Lebewesen."
    ],
    "answer": 0,
    "explain": "Beispiele: Zecke, Bandwurm, Mistel."
@@ -158,10 +158,10 @@
    "modus": "kopf",
    "q": "Warum gibt es in einer Nahrungspyramide oben wenige Tiere?",
    "options": [
-    "Auf jeder Stufe geht ein Großteil der Energie verloren.",
-    "Raubtiere sind langsam.",
-    "Oben ist es zu kalt.",
-    "Pflanzen fressen Raubtiere."
+    "Auf jeder Stufe geht Energie verloren.",
+    "Große Tiere leben nicht so lange.",
+    "Große Tiere werden häufiger gejagt.",
+    "Oben finden die Tiere zu wenig Platz."
    ],
    "answer": 0,
    "explain": "Nur etwa 10 % der Energie gelangen jeweils zur nächsten Stufe."
@@ -173,13 +173,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Artenvielfalt“?",
    "options": [
-    "die Vielzahl unterschiedlicher Arten in einem Gebiet",
-    "viele Tiere einer Art",
-    "große Tiere",
-    "nur Pflanzenarten"
+    "viele verschiedene Arten in einem Gebiet",
+    "viele Tiere einer einzigen Art in einem Gebiet",
+    "eine Art, die in vielen Gebieten vorkommt",
+    "viele verschiedene Formen derselben Art"
    ],
    "answer": 0,
-   "explain": "Fachwort: Biodiversität. Sie macht Ökosysteme stabiler."
+   "explain": "Sie ist ein Teil der Biodiversität und macht Ökosysteme stabiler."
   },
   {
    "id": "nbo13",
@@ -260,12 +260,12 @@
    "q": "Wenn in einem See zu viel Dünger landet, kann den Fischen der Sauerstoff ausgehen.",
    "answer": true,
    "reasons": [
-    "Algen wachsen stark, sterben ab und beim Abbau wird viel Sauerstoff verbraucht.",
-    "Dünger ist giftig für Wasser.",
-    "Fische fressen den Dünger."
+    "Der Abbau toter Algen verbraucht Sauerstoff.",
+    "Der Dünger verbindet sich direkt mit dem Sauerstoff.",
+    "Die Fische atmen wegen des Düngers schneller."
    ],
    "reason": 0,
-   "explain": "Das nennt man Eutrophierung, im Extremfall „kippt“ der See."
+   "explain": "Durch den Dünger wachsen die Algen stark und sterben dann ab. Das nennt man Eutrophierung, im Extremfall „kippt“ der See."
   },
   {
    "id": "nbo18",
@@ -275,12 +275,12 @@
    "q": "Pflanzen atmen nur nachts.",
    "answer": false,
    "reasons": [
-    "Pflanzen atmen immer. Tagsüber überwiegt aber die Fotosynthese.",
-    "Pflanzen atmen gar nicht.",
-    "Pflanzen atmen nur im Winter."
+    "Pflanzen atmen Tag und Nacht.",
+    "Pflanzen atmen nur am Tag, wenn es hell ist.",
+    "Pflanzen atmen nicht, sie machen Fotosynthese."
    ],
    "reason": 0,
-   "explain": "Zellatmung findet in allen lebenden Zellen ständig statt."
+   "explain": "Tagsüber überwiegt aber die Fotosynthese. Zellatmung findet in allen lebenden Zellen ständig statt."
   },
   {
    "id": "nbo19",
@@ -304,10 +304,10 @@
    "modus": "kopf",
    "q": "Was beschreibt die ökologische Nische?",
    "options": [
-    "die Rolle einer Art und ihre Ansprüche im Ökosystem",
-    "eine kleine Höhle",
-    "den Platz im Zoo",
-    "den Nistplatz eines Vogels allein"
+    "welche Rolle eine Art im Ökosystem hat",
+    "an welchem Ort eine Art ihre Jungen aufzieht",
+    "wie viele Tiere einer Art in einem Gebiet leben",
+    "wo sich eine Art vor ihren Feinden versteckt"
    ],
    "answer": 0,
    "explain": "Zwei Arten mit gleicher Nische können auf Dauer nicht nebeneinander bestehen."

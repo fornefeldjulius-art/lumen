@@ -132,9 +132,9 @@
    "q": "Was braucht ein Stromkreis, damit Strom fließt?",
    "options": [
     "eine Spannungsquelle und einen geschlossenen Kreis",
-    "nur ein Kabel",
-    "nur eine Lampe",
-    "einen offenen Schalter"
+    "eine Spannungsquelle und einen geöffneten Schalter",
+    "eine Lampe und ein Kabel mit zwei Enden",
+    "einen Schalter und einen Widerstand"
    ],
    "answer": 0,
    "explain": "Ist der Kreis unterbrochen, fließt kein Strom."
@@ -191,13 +191,13 @@
    "modus": "kopf",
    "q": "Was beschreibt das ohmsche Gesetz?",
    "options": [
-    "U = R · I: Spannung und Stromstärke sind proportional.",
+    "U = R · I",
     "P = U · I",
     "F = m · a",
-    "E = m · c²"
+    "Q = I · t"
    ],
    "answer": 0,
-   "explain": "Gilt bei konstanter Temperatur für viele Leiter."
+   "explain": "Spannung und Stromstärke sind proportional. Gilt bei konstanter Temperatur für viele Leiter."
   },
   {
    "id": "npe17",
@@ -206,10 +206,10 @@
    "modus": "kopf",
    "q": "Warum ist eine Sicherung im Haus wichtig?",
    "options": [
-    "Sie unterbricht den Strom bei zu großer Stromstärke.",
-    "Sie erhöht die Spannung.",
-    "Sie spart Strom.",
-    "Sie macht Licht heller."
+    "Sie schaltet bei zu viel Strom ab.",
+    "Sie speichert Strom für einen Stromausfall.",
+    "Sie hält die Spannung immer gleich.",
+    "Sie schützt vor Einbrechern."
    ],
    "answer": 0,
    "explain": "So verhindert sie überhitzte Kabel und Brände."

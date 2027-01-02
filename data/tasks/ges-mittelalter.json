@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was war das Lehnswesen?",
    "options": [
-    "Ein Herr verlieh Land, dafür schuldete der Vasall Treue und Dienst.",
-    "ein Bankensystem",
-    "eine Schulform",
-    "eine Kirchensteuer"
+    "Für geliehenes Land schuldete man Treue und Dienst.",
+    "Für Geld durfte man ein Handwerk in der Stadt ausüben.",
+    "Für Arbeit auf dem Feld bekam man am Monatsende Lohn.",
+    "Für Spenden an die Kirche wurden Sünden erlassen."
    ],
    "answer": 0,
-   "explain": "Der König war oberster Lehnsherr."
+   "explain": "Der Herr verlieh das Land, der Empfänger hieß Vasall. Der König war oberster Lehnsherr."
   },
   {
    "id": "gmi04",
@@ -68,10 +68,10 @@
    "modus": "kopf",
    "q": "Was waren die Kreuzzüge?",
    "options": [
-    "Kriegszüge christlicher Heere ins Heilige Land",
-    "Handelsreisen nach Amerika",
-    "Wanderungen nach Rom",
-    "Ritterturniere"
+    "Kriegszüge von Christen ins Heilige Land",
+    "Pilgerreisen von Christen nach Rom",
+    "Eroberungszüge der Wikinger an den Küsten",
+    "Kriege zwischen Katholiken und Protestanten"
    ],
    "answer": 0,
    "explain": "Sie fanden vom 11. bis 13. Jahrhundert statt."
@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was war die Hanse?",
    "options": [
-    "ein Bund von Kaufleuten und Städten im Norden",
-    "ein Ritterorden",
-    "eine Krankheit",
-    "eine Burgform"
+    "ein Bund von Kaufleuten und Städten",
+    "ein Orden von Rittern im Osten",
+    "ein Verband der Handwerker einer Stadt",
+    "ein Bündnis von Fürsten gegen den Kaiser"
    ],
    "answer": 0,
    "explain": "Lübeck war eine der wichtigsten Hansestädte."
@@ -113,13 +113,13 @@
    "modus": "kopf",
    "q": "Was bedeutete „Stadtluft macht frei“?",
    "options": [
-    "Wer ein Jahr in der Stadt lebte, wurde von seinem Grundherrn frei.",
-    "In Städten gab es frische Luft.",
-    "In Städten zahlte man keine Steuern.",
-    "Städte hatten keine Mauern."
+    "Wer ein Jahr dort lebte, wurde frei.",
+    "Wer dort geboren wurde, zahlte keine Steuern.",
+    "Wer dort wohnte, musste nicht in den Krieg.",
+    "Wer dort arbeitete, hatte sonntags frei."
    ],
    "answer": 0,
-   "explain": "Städte boten Freiheit von der Grundherrschaft."
+   "explain": "Der Grundherr verlor dann sein Recht an ihm. Städte boten Freiheit von der Grundherrschaft."
   },
   {
    "id": "gmi09",
@@ -143,13 +143,13 @@
    "modus": "kopf",
    "q": "Was war eine Zunft?",
    "options": [
-    "ein Zusammenschluss von Handwerkern eines Berufs",
-    "ein Turnier",
-    "eine Kirche",
-    "eine Bauernfamilie"
+    "ein Verband von Handwerkern",
+    "ein Bund von Handelsstädten",
+    "eine Gemeinschaft von Mönchen",
+    "eine Versammlung von Bauern"
    ],
    "answer": 0,
-   "explain": "Zünfte regelten Preise, Ausbildung und Qualität."
+   "explain": "Alle übten denselben Beruf aus. Zünfte regelten Preise, Ausbildung und Qualität."
   },
   {
    "id": "gmi11",
@@ -158,13 +158,13 @@
    "modus": "kopf",
    "q": "Was regelte das Wormser Konkordat von 1122?",
    "options": [
-    "den Streit zwischen Kaiser und Papst um die Einsetzung von Bischöfen",
-    "den Bau des Kölner Doms",
-    "das Ende der Pest",
-    "die Entdeckung Amerikas"
+    "wer Bischöfe einsetzen darf",
+    "wer den Kaiser wählen darf",
+    "wann ein Kreuzzug beginnt",
+    "welche Religion im Reich gilt"
    ],
    "answer": 0,
-   "explain": "Den Konflikt nennt man Investiturstreit."
+   "explain": "Darüber stritten Kaiser und Papst. Den Konflikt nennt man Investiturstreit."
   },
   {
    "id": "gmi12",
@@ -173,10 +173,10 @@
    "modus": "kopf",
    "q": "Was erfand Johannes Gutenberg um 1450?",
    "options": [
-    "den Buchdruck mit beweglichen Lettern",
-    "das Fernrohr",
-    "das Schießpulver",
-    "die Brille"
+    "den Druck mit beweglichen Lettern",
+    "die Herstellung von Papier aus Lumpen",
+    "das Schreiben mit Feder und Tinte",
+    "die erste gedruckte Zeitung"
    ],
    "answer": 0,
    "explain": "Bücher wurden dadurch viel günstiger, Wissen verbreitete sich schneller."
@@ -204,12 +204,12 @@
    "q": "Wie heißt der Kaiser mit dem Beinamen „Rotbart“?",
    "options": [
     "Friedrich I. Barbarossa",
-    "Karl der Große",
-    "Otto I.",
-    "Heinrich IV."
+    "Karl IV. von Luxemburg",
+    "Otto I. der Große",
+    "Friedrich II. von Hohenstaufen"
    ],
    "answer": 0,
-   "explain": "Er ertrank 1190 auf dem Kreuzzug."
+   "explain": "„Barbarossa“ ist italienisch für Rotbart. Er ertrank 1190 auf dem Kreuzzug."
   },
   {
    "id": "gmi15",

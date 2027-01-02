@@ -637,13 +637,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was hat jede Silbe?",
      "optionen": [
-      "mindestens einen Selbstlaut (a, e, i, o, u, ä, ö, ü)",
-      "immer drei Buchstaben",
-      "einen großen Buchstaben",
-      "ein Komma"
+      "mindestens einen Selbstlaut",
+      "mindestens drei Buchstaben",
+      "mindestens zwei Mitlaute",
+      "mindestens einen großen Buchstaben"
      ],
-     "loesung": "mindestens einen Selbstlaut (a, e, i, o, u, ä, ö, ü)",
-     "erklaerung": "Ohne Selbstlaut keine Silbe."
+     "loesung": "mindestens einen Selbstlaut",
+     "erklaerung": "Das sind a, e, i, o, u, ä, ö und ü. Ohne Selbstlaut keine Silbe."
     },
     {
      "id": "gdsi-019",
@@ -1125,9 +1125,9 @@
      "text": "t-igel",
      "optionen": [
       "Er hat viele Stacheln und eine spitze Nase.",
-      "Er hat lange Ohren.",
-      "Er hat Flügel.",
-      "Er ist ganz groß."
+      "Er hat lange Ohren und einen kurzen Schwanz.",
+      "Er hat ein weiches Fell und runde Augen.",
+      "Er ist groß und hat eine lange Nase."
      ],
      "loesung": "Er hat viele Stacheln und eine spitze Nase.",
      "erklaerung": "Zeile 4."
@@ -1176,9 +1176,9 @@
      "text": "t-ausflug",
      "optionen": [
       "zu einem Bauernhof",
-      "in den Zoo",
-      "ins Museum",
-      "ans Meer"
+      "in einen Tierpark",
+      "in ein Museum",
+      "auf eine Burg"
      ],
      "loesung": "zu einem Bauernhof",
      "erklaerung": "Zeile 1."
@@ -1261,9 +1261,9 @@
      "text": "t-ausflug",
      "optionen": [
       "ein Glas frische Milch",
-      "ein Ei",
-      "ein Eis",
-      "einen Apfel"
+      "ein Stück Kuchen",
+      "ein gekochtes Ei",
+      "einen Apfel vom Baum"
      ],
      "loesung": "ein Glas frische Milch",
      "erklaerung": "Zeile 6."
@@ -1327,12 +1327,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was hilft dir, einen Text gut zu verstehen?",
      "optionen": [
-      "langsam lesen und bei Fragen im Text nachschauen",
-      "ganz schnell lesen",
-      "nur die Überschrift lesen",
-      "die Wörter raten"
+      "langsam lesen und im Text nachschauen",
+      "schnell lesen und dann die Antwort raten",
+      "nur den ersten und den letzten Satz lesen",
+      "nur die Bilder zum Text anschauen"
      ],
-     "loesung": "langsam lesen und bei Fragen im Text nachschauen",
+     "loesung": "langsam lesen und im Text nachschauen",
      "erklaerung": "Antworten stehen oft im Text."
     },
     {
@@ -1343,13 +1343,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist eine Überschrift?",
      "optionen": [
-      "der Name des Textes, der oben steht",
-      "der letzte Satz",
-      "ein Bild",
-      "eine Seitenzahl"
+      "Sie ist der Name des Textes.",
+      "Sie ist der letzte Satz des Textes.",
+      "Sie ist die Zahl auf der Seite.",
+      "Sie erklärt die schweren Wörter."
      ],
-     "loesung": "der Name des Textes, der oben steht",
-     "erklaerung": "Sie verrät oft, worum es geht."
+     "loesung": "Sie ist der Name des Textes.",
+     "erklaerung": "Sie steht oben. Sie verrät oft, worum es geht."
     },
     {
      "id": "gdte-019",
@@ -1578,9 +1578,9 @@
      "frage": "Woran erkennst du ein Nomen?",
      "optionen": [
       "Man kann „der“, „die“ oder „das“ davorsetzen.",
-      "Es endet immer auf -en.",
-      "Es ist immer kurz.",
-      "Es ist eine Farbe."
+      "Man kann es steigern: groß, größer, am größten.",
+      "Man kann „ich“ oder „du“ davorsetzen.",
+      "Es sagt, was jemand tut."
      ],
      "loesung": "Man kann „der“, „die“ oder „das“ davorsetzen.",
      "erklaerung": "der Tisch, die Tasse, das Haus."
@@ -3020,9 +3020,9 @@
      "frage": "Welche Fragewörter kennst du?",
      "optionen": [
       "wer, wie, was, wo, wann, warum",
-      "und, oder, aber",
-      "der, die, das",
-      "groß, klein, dick"
+      "und, oder, aber, denn, weil, dass",
+      "ich, du, er, sie, es, wir",
+      "der, die, das, ein, eine"
      ],
      "loesung": "wer, wie, was, wo, wann, warum",
      "erklaerung": "W-Fragen beginnen mit W."
@@ -3794,12 +3794,12 @@
      "hilfsmittel": "ohne",
      "frage": "Warum hilft die Wortfamilie beim Schreiben?",
      "optionen": [
-      "Der Wortstamm wird in allen Wörtern gleich geschrieben.",
-      "Weil alle Wörter gleich lang sind.",
-      "Weil sich alle Wörter reimen.",
-      "Sie hilft nicht."
+      "Der Stamm wird überall gleich geschrieben.",
+      "Alle Wörter einer Familie sind gleich lang.",
+      "Alle Wörter einer Familie reimen sich.",
+      "Alle Wörter einer Familie schreibt man groß."
      ],
-     "loesung": "Der Wortstamm wird in allen Wörtern gleich geschrieben.",
+     "loesung": "Der Stamm wird überall gleich geschrieben.",
      "erklaerung": "fahren → Fahrrad: immer „fahr“ mit h."
     },
     {

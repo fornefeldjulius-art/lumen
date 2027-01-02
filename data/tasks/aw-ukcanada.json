@@ -98,13 +98,13 @@
    "modus": "kopf",
    "q": "Wie heißt das Parlamentsgebäude in London?",
    "options": [
-    "Palace of Westminster (Houses of Parliament)",
+    "Palace of Westminster",
     "Buckingham Palace",
-    "Tower of London",
+    "Windsor Castle",
     "10 Downing Street"
    ],
    "answer": 0,
-   "explain": "Am Palace of Westminster steht der Uhrturm mit der Glocke Big Ben."
+   "explain": "Man sagt auch Houses of Parliament. Dort steht der Uhrturm mit der Glocke Big Ben."
   },
   {
    "id": "au08",
@@ -113,13 +113,13 @@
    "modus": "kopf",
    "q": "Wer wohnt in 10 Downing Street?",
    "options": [
-    "der Premierminister / die Premierministerin",
-    "der König",
+    "der Premierminister des Landes",
+    "der König mit seiner Familie",
     "der Bürgermeister von London",
-    "der Präsident"
+    "der Präsident des Parlaments"
    ],
    "answer": 0,
-   "explain": "Dort ist der Amtssitz des britischen Regierungschefs."
+   "explain": "Oder die Premierministerin: Dort ist der Amtssitz des britischen Regierungschefs."
   },
   {
    "id": "au09",
@@ -200,9 +200,9 @@
    "q": "Welche Sprache wird in Wales neben Englisch gesprochen?",
    "options": [
     "Walisisch (Welsh)",
-    "Französisch",
-    "Irisch",
-    "Norwegisch"
+    "Schottisch-Gälisch",
+    "Irisch (Gaeilge)",
+    "Kornisch"
    ],
    "answer": 0,
    "explain": "Viele Schilder in Wales sind zweisprachig."
@@ -216,8 +216,8 @@
    "options": [
     "der Ärmelkanal (English Channel)",
     "die Irische See",
-    "die Ostsee",
-    "der Pazifik"
+    "die Nordsee (North Sea)",
+    "die Straße von Gibraltar"
    ],
    "answer": 0,
    "explain": "Unter dem Kanal fährt der Zug durch den Eurotunnel."
@@ -275,9 +275,9 @@
    "q": "Welche Währung hat das Vereinigte Königreich?",
    "options": [
     "Pfund Sterling",
+    "Britischer Dollar",
     "Euro",
-    "Dollar",
-    "Krone"
+    "Englische Krone"
    ],
    "answer": 0,
    "explain": "1 pound = 100 pence."
@@ -289,13 +289,13 @@
    "modus": "kopf",
    "q": "Was ist das „Commonwealth of Nations“?",
    "options": [
-    "ein Verbund von Staaten, meist frühere britische Kolonien",
-    "die britische Armee",
-    "eine Bank in London",
-    "eine Partei in Kanada"
+    "ein Bund von meist früheren Kolonien",
+    "ein Militärbündnis mit den USA",
+    "eine Zollgrenze zwischen England und Schottland",
+    "die Regionalparlamente von Wales und Schottland"
    ],
    "answer": 0,
-   "explain": "Dazu gehören zum Beispiel Kanada, Indien und Australien."
+   "explain": "Die Mitglieder gehörten fast alle zum Britischen Reich, zum Beispiel Kanada, Indien und Australien."
   },
   {
    "id": "au21",

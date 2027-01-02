@@ -204,13 +204,13 @@
    "modus": "kopf",
    "q": "Was ist beim Fußball Abseits vereinfacht?",
    "options": [
-    "Ein Angreifer ist beim Abspiel näher an der Torlinie als der vorletzte Abwehrspieler.",
-    "Ein Spieler steht außerhalb des Spielfelds.",
-    "Ein Spieler berührt den Ball mit der Hand.",
-    "Der Ball geht ins Aus."
+    "Ein Angreifer steht beim Pass zu nah am Tor.",
+    "Ein Spieler steht beim Einwurf im Spielfeld.",
+    "Ein Spieler bekommt den Ball vom eigenen Torwart.",
+    "Ein Angreifer läuft nach dem Pass hinter die Abwehr."
    ],
    "answer": 0,
-   "explain": "Eine der am meisten diskutierten Regeln."
+   "explain": "Genauer: Er ist beim Abspiel näher an der Torlinie als der Ball und der vorletzte Gegenspieler. Eine der am meisten diskutierten Regeln."
   },
   {
    "id": "asp15",
@@ -276,12 +276,12 @@
    "q": "Bei Olympia gibt es nur Sommerspiele.",
    "answer": false,
    "reasons": [
-    "Es gibt auch Winterspiele, z. B. mit Skispringen und Eishockey.",
-    "Olympia gibt es nur im Winter.",
-    "Olympia findet jedes Jahr statt."
+    "Es gibt auch Winterspiele.",
+    "Es gibt auch Herbstspiele.",
+    "Sommerspiele gibt es nicht mehr."
    ],
    "reason": 0,
-   "explain": "Winterspiele gibt es alle vier Jahre, zum Beispiel 2026 in Mailand und Cortina und 2030 in den französischen Alpen.",
+   "explain": "Dort gibt es zum Beispiel Skispringen und Eishockey. Winterspiele finden alle vier Jahre statt, zum Beispiel 2026 in Mailand und Cortina und 2030 in den französischen Alpen.",
    "geprueft": "2027-01"
   },
   {

@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "Wofür verwendet der Staat Steuern?",
    "options": [
-    "für Schulen, Straßen, Polizei und soziale Leistungen",
-    "nur für Politikergehälter",
-    "für private Urlaube",
-    "gar nicht"
+    "für Schulen, Straßen und Polizei",
+    "vor allem für die Gehälter der Politiker",
+    "um Kredite an Bürger zu vergeben",
+    "um Firmen die Löhne zu bezahlen"
    ],
    "answer": 0,
-   "explain": "Der Bundeshaushalt hat ein Volumen von mehreren Hundert Milliarden Euro."
+   "explain": "Dazu kommen soziale Leistungen. Der Bundeshaushalt hat ein Volumen von mehreren Hundert Milliarden Euro."
   },
   {
    "id": "wst02",
@@ -23,13 +23,13 @@
    "modus": "kopf",
    "q": "Was ist das Bruttoinlandsprodukt (BIP)?",
    "options": [
-    "der Wert aller in einem Jahr im Inland hergestellten Waren und Dienstleistungen",
-    "das Gehalt eines Kanzlers",
-    "die Zahl der Einwohner",
-    "die Staatsschulden"
+    "der Wert aller im Land erzeugten Leistungen",
+    "das Geld, das der Staat in einem Jahr einnimmt",
+    "das gesamte Vermögen der Menschen im Land",
+    "der Wert aller Waren, die ins Ausland gehen"
    ],
    "answer": 0,
-   "explain": "Es misst die Wirtschaftsleistung eines Landes."
+   "explain": "Gezählt werden Waren und Dienstleistungen eines Jahres. Das BIP misst die Wirtschaftsleistung eines Landes."
   },
   {
    "id": "wst03",
@@ -54,13 +54,13 @@
    "modus": "kopf",
    "q": "Was ist Kindergeld?",
    "options": [
-    "eine monatliche Zahlung des Staates an Eltern",
-    "ein Taschengeld vom Lehrer",
-    "eine Steuer für Kinder",
-    "ein Kredit"
+    "Geld vom Staat für Eltern",
+    "Geld, das Eltern ihren Kindern geben",
+    "Geld vom Staat für die Kita",
+    "Geld, das Großeltern für Enkel sparen"
    ],
    "answer": 0,
-   "explain": "Es soll Familien finanziell entlasten."
+   "explain": "Es kommt jeden Monat und soll Familien finanziell entlasten."
   },
   {
    "id": "wst05",
@@ -69,13 +69,13 @@
    "modus": "kopf",
    "q": "Was macht die Bundesagentur für Arbeit?",
    "options": [
-    "Sie vermittelt Arbeit und zahlt Arbeitslosengeld.",
-    "Sie erhebt Steuern.",
-    "Sie baut Straßen.",
-    "Sie macht Gesetze."
+    "Sie hilft bei der Suche nach Arbeit.",
+    "Sie legt die Löhne in den Betrieben fest.",
+    "Sie vertritt Beschäftigte bei einem Streik.",
+    "Sie prüft, ob Firmen ihre Steuern zahlen."
    ],
    "answer": 0,
-   "explain": "Hauptsitz ist Nürnberg."
+   "explain": "Sie vermittelt Stellen und zahlt Arbeitslosengeld. Hauptsitz ist Nürnberg."
   },
   {
    "id": "wst06",
@@ -84,10 +84,10 @@
    "modus": "kopf",
    "q": "Was bedeutet Konjunktur?",
    "options": [
-    "die Schwankungen der Wirtschaftslage über die Zeit",
-    "ein Verb im Deutschen",
-    "die Zahl der Feiertage",
-    "eine Steuerart"
+    "das Auf und Ab der Wirtschaft",
+    "das Wachstum der Bevölkerung",
+    "der Handel mit anderen Ländern",
+    "der Anstieg der Preise"
    ],
    "answer": 0,
    "explain": "Phasen: Aufschwung, Boom, Abschwung, Rezession."
@@ -114,13 +114,13 @@
    "modus": "kopf",
    "q": "Was ist die Umsatzsteuer (Mehrwertsteuer)?",
    "options": [
-    "eine Steuer, die beim Kauf von Waren und Dienstleistungen anfällt",
-    "eine Steuer auf Lohn",
-    "eine Steuer auf Hunde",
-    "eine Steuer nur für Firmen"
+    "eine Steuer auf alles, was man kauft",
+    "eine Steuer auf den Gewinn einer Firma",
+    "eine Steuer auf den Lohn der Beschäftigten",
+    "eine Steuer auf Waren aus dem Ausland"
    ],
    "answer": 0,
-   "explain": "Am Ende tragen sie die Verbraucher."
+   "explain": "Das gilt für Waren und Dienstleistungen, mit wenigen Ausnahmen. Am Ende tragen sie die Verbraucher."
   },
   {
    "id": "wst09",
@@ -129,10 +129,10 @@
    "modus": "kopf",
    "q": "Was sind Subventionen?",
    "options": [
-    "finanzielle Hilfen des Staates für bestimmte Bereiche",
-    "Strafen für Firmen",
-    "Steuern auf Importe",
-    "Spenden von Bürgern"
+    "Geld vom Staat für bestimmte Bereiche",
+    "Geld, das Firmen als Strafe zahlen müssen",
+    "Steuern auf Waren aus anderen Ländern",
+    "Kredite, die der Staat bei Banken aufnimmt"
    ],
    "answer": 0,
    "explain": "Beispiel: Förderung erneuerbarer Energien."
@@ -144,13 +144,13 @@
    "modus": "kopf",
    "q": "Was ist die „Schuldenbremse“?",
    "options": [
-    "eine Regel im Grundgesetz, die neue Staatsschulden begrenzt",
-    "ein Bremssystem im Auto",
-    "ein Verbot von Krediten für Bürger",
-    "eine Steuer für Banken"
+    "eine Grenze für neue Staatsschulden",
+    "ein Verbot, private Kredite aufzunehmen",
+    "ein Plan, alle Staatsschulden zu erlassen",
+    "eine Hilfe für Menschen mit Schulden"
    ],
    "answer": 0,
-   "explain": "Ausnahmen gibt es zum Beispiel bei Notlagen.",
+   "explain": "Sie steht im Grundgesetz. Ausnahmen gibt es zum Beispiel bei Notlagen.",
    "geprueft": "2027-01"
   },
   {
@@ -160,13 +160,13 @@
    "modus": "kopf",
    "q": "Was ist Grundsicherungsgeld?",
    "options": [
-    "Geld vom Staat für Menschen ohne ausreichendes Einkommen",
-    "ein Lottogewinn",
-    "eine Steuer",
-    "ein Gehalt für Politiker"
+    "Geld für Menschen mit zu wenig Einkommen",
+    "Geld für alle, unabhängig vom Einkommen",
+    "Geld für Eltern in den ersten Monaten nach der Geburt",
+    "Geld für Menschen, die in Rente gehen"
    ],
    "answer": 0,
-   "explain": "Bis Ende Juni 2026 hieß es Bürgergeld, bis Ende 2022 Arbeitslosengeld II („Hartz IV“).",
+   "explain": "Es kommt vom Staat. Bis Ende Juni 2026 hieß es Bürgergeld, bis Ende 2022 Arbeitslosengeld II („Hartz IV“).",
    "geprueft": "2027-01"
   },
   {
@@ -176,13 +176,13 @@
    "modus": "kopf",
    "q": "Wer bekommt BAföG?",
    "options": [
-    "Schüler und Studierende, deren Familie die Ausbildung nicht ausreichend finanzieren kann",
-    "nur Rentner",
-    "nur Unternehmen",
-    "jeder Erwachsene"
+    "Studierende aus Familien mit wenig Geld",
+    "Studierende mit besonders guten Noten",
+    "alle Auszubildenden ab dem ersten Lehrjahr",
+    "Eltern, deren Kinder noch zur Schule gehen"
    ],
    "answer": 0,
-   "explain": "Bei Studierenden ist die Hälfte meist ein zinsloses Darlehen.",
+   "explain": "Auch manche Schüler bekommen es, wenn die Familie die Ausbildung nicht ausreichend bezahlen kann. Bei Studierenden ist die Hälfte meist ein zinsloses Darlehen.",
    "geprueft": "2027-01"
   },
   {
@@ -233,12 +233,12 @@
    "q": "Der Staat kann in einer Krise die Wirtschaft durch höhere Ausgaben stützen.",
    "answer": true,
    "reasons": [
-    "Mehr Nachfrage durch staatliche Aufträge kann Arbeitsplätze sichern.",
-    "Der Staat darf nie eingreifen.",
-    "Staatsausgaben schaden immer."
+    "Staatliche Aufträge sichern Arbeitsplätze.",
+    "Der Staat kann die Preise dann selbst festlegen.",
+    "Der Staat nimmt dadurch sofort mehr Steuern ein."
    ],
    "reason": 0,
-   "explain": "Das nennt man antizyklische Wirtschaftspolitik."
+   "explain": "Sie erhöhen die Nachfrage. Das nennt man antizyklische Wirtschaftspolitik."
   },
   {
    "id": "wst16",
@@ -297,13 +297,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Steuerhinterziehung“?",
    "options": [
-    "Steuern absichtlich nicht oder zu wenig zahlen",
-    "Steuern pünktlich zahlen",
-    "eine Steuerberatung",
-    "eine Steuerrückzahlung"
+    "Steuern absichtlich nicht zahlen",
+    "Steuern aus Versehen zu spät zahlen",
+    "sich zu viel gezahlte Steuern zurückholen",
+    "Steuern mit erlaubten Tricks sparen"
    ],
    "answer": 0,
-   "explain": "Das ist eine Straftat."
+   "explain": "Auch zu wenig anzugeben zählt dazu. Das ist eine Straftat."
   }
  ]
 }

@@ -8,10 +8,10 @@
    "modus": "kopf",
    "q": "Wie nennt man die Zeit, aus der es keine schriftlichen Quellen gibt?",
    "options": [
-    "Vorgeschichte (Ur- und Frühgeschichte)",
-    "Mittelalter",
-    "Neuzeit",
-    "Antike"
+    "die Ur- oder Vorgeschichte",
+    "die Antike und das Altertum",
+    "das Früh- und Hochmittelalter",
+    "die Frühe Neuzeit"
    ],
    "answer": 0,
    "explain": "Mit der Erfindung der Schrift beginnt die Geschichte im engeren Sinn."
@@ -23,13 +23,13 @@
    "modus": "kopf",
    "q": "Was änderte sich in der Jungsteinzeit grundlegend?",
    "options": [
-    "Menschen wurden sesshaft und betrieben Ackerbau und Viehzucht.",
-    "Menschen erfanden das Auto.",
-    "Menschen zogen nur noch umher.",
-    "Es gab die ersten Städte mit Fabriken."
+    "Die Menschen wurden sesshaft.",
+    "Die Menschen lernten, Feuer zu machen.",
+    "Die Menschen zogen als Jäger umher.",
+    "Die Menschen erfanden die Schrift."
    ],
    "answer": 0,
-   "explain": "Man spricht von der neolithischen Revolution."
+   "explain": "Sie betrieben Ackerbau und Viehzucht. Man spricht von der neolithischen Revolution."
   },
   {
    "id": "gan03",
@@ -53,13 +53,13 @@
    "modus": "kopf",
    "q": "Wozu dienten die Pyramiden von Gizeh?",
    "options": [
-    "als Grabmäler für Pharaonen",
-    "als Wohnhäuser",
+    "als Grabmäler",
+    "als Tempel",
     "als Kornspeicher",
     "als Sternwarten"
    ],
    "answer": 0,
-   "explain": "Die Cheops-Pyramide ist über 4.500 Jahre alt."
+   "explain": "Dort wurden Pharaonen bestattet. Die Cheops-Pyramide ist über 4.500 Jahre alt."
   },
   {
    "id": "gan05",
@@ -158,13 +158,13 @@
    "modus": "kopf",
    "q": "Was war die Varusschlacht?",
    "options": [
-    "eine Niederlage römischer Legionen gegen Germanen im Jahr 9 n. Chr.",
-    "ein Sieg Roms über Karthago",
-    "eine Seeschlacht der Griechen",
-    "eine Schlacht im Mittelalter"
+    "eine Niederlage der Römer gegen die Germanen",
+    "ein Sieg der Römer über die Stadt Karthago",
+    "ein Sieg der Römer über die Gallier unter Caesar",
+    "eine Niederlage der Griechen gegen die Perser"
    ],
    "answer": 0,
-   "explain": "Danach gab Rom die Eroberung Germaniens bis zur Elbe auf."
+   "explain": "Im Jahr 9 n. Chr. wurden römische Legionen geschlagen. Danach gab Rom die Eroberung Germaniens bis zur Elbe auf."
   },
   {
    "id": "gan12",
@@ -204,12 +204,12 @@
    "q": "Welche römische Stadt liegt im heutigen NRW?",
    "options": [
     "Köln (Colonia)",
-    "Pompeji",
-    "Karthago",
-    "Athen"
+    "Trier (Augusta Treverorum)",
+    "Mainz (Mogontiacum)",
+    "Augsburg (Augusta)"
    ],
    "answer": 0,
-   "explain": "Der Name Köln kommt von „Colonia“."
+   "explain": "Aus „Colonia“ wurde der Name Köln. Die anderen drei waren auch römische Städte, liegen aber nicht in NRW."
   },
   {
    "id": "gan15",
@@ -273,13 +273,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Romanisierung“?",
    "options": [
-    "die Übernahme römischer Sprache, Kultur und Lebensweise in eroberten Gebieten",
-    "der Bau von Pyramiden",
-    "die Rückkehr zur Steinzeit",
+    "die Übernahme römischer Sprache und Kultur",
+    "die Ausbreitung des Christentums in ganz Europa",
+    "der Aufstieg Roms vom Dorf zur Großstadt",
     "die Teilung des Römischen Reiches"
    ],
    "answer": 0,
-   "explain": "Straßen, Bäder und Städte nach römischem Vorbild entstanden."
+   "explain": "Das geschah in den eroberten Gebieten: Straßen, Bäder und Städte nach römischem Vorbild entstanden."
   }
  ]
 }

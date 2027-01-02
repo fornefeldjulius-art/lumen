@@ -23,13 +23,13 @@
    "modus": "kopf",
    "q": "Was ist ein CO₂-Preis?",
    "options": [
-    "ein Preis für den Ausstoß von Treibhausgasen",
-    "ein Preis für Sauerstoff",
-    "eine Steuer auf Wasser",
-    "ein Rabatt für Autos"
+    "ein Preis für klimaschädliche Abgase",
+    "eine Belohnung für gesparten Strom",
+    "ein Preis für Sauerstoff in Flaschen",
+    "eine Strafe für Firmen ohne Filteranlage"
    ],
    "answer": 0,
-   "explain": "Er soll klimaschädliches Verhalten teurer machen."
+   "explain": "Wer Treibhausgase ausstößt, zahlt dafür. Das soll klimaschädliches Verhalten teurer machen."
   },
   {
    "id": "wna03",
@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was sind externe Kosten?",
    "options": [
-    "Kosten, die nicht der Verursacher, sondern die Allgemeinheit trägt",
-    "Kosten im Ausland",
-    "Kosten für Werbung",
-    "Kosten für Mitarbeiter"
+    "Kosten, die die Allgemeinheit trägt",
+    "Kosten, die im Ausland entstehen",
+    "Kosten für Firmen, die man beauftragt",
+    "Kosten, die eine Firma nicht geplant hat"
    ],
    "answer": 0,
-   "explain": "Beispiel: Gesundheitsschäden durch Abgase."
+   "explain": "Der Verursacher bezahlt sie nicht. Beispiel: Gesundheitsschäden durch Abgase."
   },
   {
    "id": "wna04",
@@ -53,10 +53,10 @@
    "modus": "kopf",
    "q": "Was bedeutet „Fast Fashion“?",
    "options": [
-    "sehr billige Mode, die schnell produziert und weggeworfen wird",
-    "langlebige Kleidung",
-    "Sportkleidung",
-    "Second-Hand-Mode"
+    "billige Mode, die nur kurz getragen wird",
+    "Mode, die man im Internet schnell geliefert bekommt",
+    "Sportkleidung, die besonders schnell trocknet",
+    "Mode, die aus alten Stoffen neu genäht wird"
    ],
    "answer": 0,
    "explain": "Sie verbraucht viele Ressourcen und hat oft schlechte Arbeitsbedingungen."
@@ -68,13 +68,13 @@
    "modus": "kopf",
    "q": "Was ist ein Lieferkettengesetz?",
    "options": [
-    "Unternehmen müssen auf Menschenrechte und Umwelt bei ihren Zulieferern achten.",
-    "ein Gesetz über Paketdienste",
-    "ein Verbot von Importen",
-    "ein Gesetz über Ketten im Fahrradhandel"
+    "Es schützt Menschen und Umwelt bei Zulieferern.",
+    "Es regelt, wie schnell Pakete geliefert werden.",
+    "Es verbietet den Import von Waren aus armen Ländern.",
+    "Es legt fest, wie viel Lkw-Fahrer verdienen."
    ],
    "answer": 0,
-   "explain": "In Deutschland gilt es seit 2023 für große Unternehmen.",
+   "explain": "Unternehmen müssen auf Menschenrechte und Umwelt achten. In Deutschland gilt es seit 2023 für große Unternehmen.",
    "geprueft": "2027-01"
   },
   {
@@ -99,13 +99,13 @@
    "modus": "kopf",
    "q": "Was ist der Emissionshandel?",
    "options": [
-    "Firmen brauchen Zertifikate für CO₂ und können sie handeln.",
-    "ein Markt für Elektroautos",
-    "ein Tausch von Mitarbeitern",
-    "ein Börsenspiel"
+    "Firmen handeln mit Rechten für CO₂-Ausstoß.",
+    "Firmen handeln mit Strom aus Wind und Sonne.",
+    "Firmen verkaufen ihre alten Maschinen ins Ausland.",
+    "Firmen zahlen für jede Tonne CO₂ eine feste Steuer."
    ],
    "answer": 0,
-   "explain": "Die Menge der Zertifikate wird schrittweise verringert."
+   "explain": "Dafür brauchen sie Zertifikate. Deren Menge wird schrittweise verringert."
   },
   {
    "id": "wna08",
@@ -114,13 +114,13 @@
    "modus": "kopf",
    "q": "Was ist das Drei-Säulen-Modell der Nachhaltigkeit?",
    "options": [
-    "Ökologie, Ökonomie und Soziales sollen im Gleichgewicht sein.",
-    "Kirche, Staat und Armee",
-    "Arbeit, Schule und Freizeit",
-    "Geld, Gold und Aktien"
+    "Ökologie, Ökonomie und Soziales",
+    "Wasser, Boden und Luft",
+    "Vermeiden, Verwerten und Entsorgen",
+    "Staat, Firmen und Verbraucher"
    ],
    "answer": 0,
-   "explain": "Nur Umwelt oder nur Wirtschaft reicht nicht."
+   "explain": "Alle drei sollen im Gleichgewicht sein. Nur Umwelt oder nur Wirtschaft reicht nicht."
   },
   {
    "id": "wna09",
@@ -129,13 +129,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Sharing Economy“?",
    "options": [
-    "Dinge werden geteilt statt gekauft, z. B. Carsharing.",
-    "alle Firmen teilen Gewinne",
-    "Aktien werden geteilt",
-    "Steuern werden geteilt"
+    "Man teilt Dinge, statt sie zu kaufen.",
+    "Man teilt den Gewinn mit den Beschäftigten.",
+    "Man empfiehlt Produkte in sozialen Medien.",
+    "Man kauft gemeinsam große Mengen billiger ein."
    ],
    "answer": 0,
-   "explain": "Spart Ressourcen, wenn Dinge besser ausgelastet werden."
+   "explain": "Ein Beispiel ist Carsharing. Das spart Ressourcen, wenn Dinge besser ausgelastet werden."
   },
   {
    "id": "wna10",
@@ -159,10 +159,10 @@
    "modus": "kopf",
    "q": "Was ist der Rebound-Effekt?",
    "options": [
-    "Einsparungen werden durch Mehrverbrauch wieder aufgefressen.",
-    "ein Sprung beim Basketball",
-    "ein Preisrückgang",
-    "eine Rückgabe"
+    "Mehrverbrauch frisst die Einsparung auf.",
+    "Die Preise fallen nach einem Anstieg wieder.",
+    "Alte Geräte verbrauchen mit der Zeit mehr Strom.",
+    "Gebrauchte Dinge werden an den Händler zurückgegeben."
    ],
    "answer": 0,
    "explain": "Beispiel: Sparsameres Auto, dafür fährt man mehr."
@@ -174,10 +174,10 @@
    "modus": "kopf",
    "q": "Was bedeutet „Ressourcen“?",
    "options": [
-    "natürliche Rohstoffe und Mittel wie Wasser, Holz, Metalle",
-    "nur Geld",
-    "nur Arbeitskräfte",
-    "nur Computerprogramme"
+    "Rohstoffe wie Wasser und Holz",
+    "Abfälle, die man verwerten kann",
+    "Produkte, die fertig im Laden stehen",
+    "Schulden, die man zurückzahlen muss"
    ],
    "answer": 0,
    "explain": "Viele Ressourcen sind begrenzt."
@@ -216,12 +216,12 @@
    "q": "Recycling ist immer besser als Müll zu vermeiden.",
    "answer": false,
    "reasons": [
-    "Vermeiden kommt vor Wiederverwenden und Recycling.",
-    "Recycling braucht keine Energie.",
-    "Müll vermeiden ist unmöglich."
+    "Vermeiden kommt vor Recycling.",
+    "Recycling ist in Deutschland verboten.",
+    "Recycling lohnt sich nur bei Glas."
    ],
    "reason": 0,
-   "explain": "Abfallhierarchie: vermeiden, wiederverwenden, recyceln, verwerten, beseitigen."
+   "explain": "Dazwischen steht das Wiederverwenden. Abfallhierarchie: vermeiden, wiederverwenden, recyceln, verwerten, beseitigen."
   },
   {
    "id": "wna15",
@@ -256,13 +256,13 @@
    "modus": "kopf",
    "q": "Was bedeutet das Fairtrade-Siegel?",
    "options": [
-    "Produzenten erhalten Mindestpreise und bessere Bedingungen.",
-    "Das Produkt ist besonders billig.",
-    "Das Produkt kommt aus Deutschland.",
-    "Das Produkt ist vegan."
+    "Die Bauern bekommen einen Mindestpreis.",
+    "Die Ware ist ohne Chemie angebaut worden.",
+    "Die Ware kommt aus der eigenen Region.",
+    "Die Ware ist für alle besonders günstig."
    ],
    "answer": 0,
-   "explain": "Typisch bei Kaffee, Kakao, Bananen."
+   "explain": "Auch die Arbeitsbedingungen sollen besser sein. Typisch bei Kaffee, Kakao, Bananen."
   },
   {
    "id": "wna18",
@@ -271,13 +271,13 @@
    "modus": "kopf",
    "q": "Warum ist Wachstum allein kein gutes Maß für Wohlstand?",
    "options": [
-    "Es zeigt nicht, wie verteilt der Wohlstand ist und welche Umweltschäden entstehen.",
-    "Weil Wachstum immer schlecht ist.",
-    "Weil man es nicht messen kann.",
-    "Weil es nur Firmen betrifft."
+    "Es zeigt nicht, wie der Wohlstand verteilt ist.",
+    "Es zeigt nur, wie zufrieden die Menschen sind.",
+    "Es lässt sich in keinem Land genau berechnen.",
+    "Es zählt nur das, was ins Ausland verkauft wird."
    ],
    "answer": 0,
-   "explain": "Darum gibt es ergänzende Messgrößen wie den Index der menschlichen Entwicklung."
+   "explain": "Auch Umweltschäden sieht man daran nicht. Darum gibt es ergänzende Messgrößen wie den Index der menschlichen Entwicklung."
   },
   {
    "id": "wna19",
@@ -286,10 +286,10 @@
    "modus": "kopf",
    "q": "Was ist Upcycling?",
    "options": [
-    "aus Abfall oder alten Dingen etwas Neues, Wertvolleres machen",
-    "Müll verbrennen",
-    "neue Dinge kaufen",
-    "Dinge nach oben tragen"
+    "aus Altem etwas Wertvolleres machen",
+    "alte Dinge zum Wertstoffhof bringen",
+    "aus altem Papier wieder neues Papier machen",
+    "alte Geräte gegen neuere Modelle tauschen"
    ],
    "answer": 0,
    "explain": "Beispiel: aus alten Jeans eine Tasche nähen."
@@ -301,13 +301,13 @@
    "modus": "kopf",
    "q": "Was ist ein Vorteil von Second-Hand-Kleidung?",
    "options": [
-    "Sie spart Ressourcen, weil vorhandene Kleidung länger genutzt wird.",
-    "Sie ist immer neu.",
-    "Sie hat ein Garantie-Siegel.",
-    "Sie wird extra produziert."
+    "Die Kleidung wird länger genutzt.",
+    "Die Kleidung ist aus Bio-Baumwolle.",
+    "Man darf die Kleidung immer zurückgeben.",
+    "Die Kleidung wird fair hergestellt."
    ],
    "answer": 0,
-   "explain": "Auch Tauschbörsen sind eine gute Möglichkeit."
+   "explain": "Das spart Ressourcen. Auch Tauschbörsen sind eine gute Möglichkeit."
   }
  ]
 }

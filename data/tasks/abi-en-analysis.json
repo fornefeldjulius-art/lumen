@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "What is an omniscient narrator?",
    "options": [
-    "a narrator who knows the thoughts and feelings of all characters",
-    "a first-person narrator",
-    "a narrator who only describes actions",
-    "the author speaking directly"
+    "a narrator who knows everybody's thoughts",
+    "a narrator who is a character in the story",
+    "a narrator who only describes what can be seen",
+    "a narrator who knows one character's thoughts"
    ],
    "answer": 0,
-   "explain": "Opposite: limited point of view (only one character's thoughts)."
+   "explain": "Opposite: limited point of view."
   },
   {
    "id": "aea02",
@@ -23,10 +23,10 @@
    "modus": "kopf",
    "q": "What is a metaphor?",
    "options": [
-    "an implicit comparison without \"like\" or \"as\"",
-    "a comparison with \"like\"",
-    "an exaggeration",
-    "the repetition of sounds"
+    "a comparison without \"like\" or \"as\"",
+    "a comparison with \"like\" or \"as\"",
+    "an exaggeration that sounds funny",
+    "a word that imitates a sound"
    ],
    "answer": 0,
    "explain": "Example: \"Time is a thief.\""
@@ -68,13 +68,13 @@
    "modus": "kopf",
    "q": "What is the function of a rhetorical question?",
    "options": [
-    "to make the audience think or to stress a point",
-    "to get information",
-    "to end a text",
-    "to describe a setting"
+    "to make the audience think",
+    "to get new information",
+    "to start a dialogue on stage",
+    "to describe the setting"
    ],
    "answer": 0,
-   "explain": "Example: \"Do we really want to destroy our planet?\""
+   "explain": "It can also stress a point. Example: \"Do we really want to destroy our planet?\""
   },
   {
    "id": "aea06",
@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "What is irony?",
    "options": [
-    "saying the opposite of what is meant",
-    "a long description",
-    "a happy ending",
-    "a list of arguments"
+    "saying the opposite of what you mean",
+    "saying the same thing twice in a row",
+    "saying something in a more polite way",
+    "making something bigger than it is"
    ],
    "answer": 0,
    "explain": "Often used for criticism or humour."
@@ -98,13 +98,13 @@
    "modus": "kopf",
    "q": "What is the \"setting\" of a story?",
    "options": [
-    "the time and place where it happens",
-    "the main character",
-    "the climax",
+    "the time and place",
+    "the main conflict",
+    "the characters",
     "the narrator"
    ],
    "answer": 0,
-   "explain": "The setting often creates atmosphere."
+   "explain": "It is where and when the story happens. The setting often creates atmosphere."
   },
   {
    "id": "aea08",
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "What is an anaphora?",
    "options": [
-    "the repetition of words at the beginning of successive sentences",
-    "the end of a story",
-    "a reference to another text",
-    "a type of rhyme"
+    "sentences that begin with the same words",
+    "sentences that end with the same words",
+    "words that begin with the same sound",
+    "words that have opposite meanings"
    ],
    "answer": 0,
    "explain": "Example: \"We shall fight on the beaches, we shall fight on the landing grounds …\" (Churchill)"
@@ -173,13 +173,13 @@
    "modus": "kopf",
    "q": "What is a \"tone\" of a text?",
    "options": [
-    "the attitude of the writer towards the subject",
-    "the length of the text",
-    "the font size",
-    "the number of paragraphs"
+    "the writer's attitude to the topic",
+    "the main idea of the whole text",
+    "the way the text is divided into paragraphs",
+    "the type of text"
    ],
    "answer": 0,
-   "explain": "Tone can be ironic, critical, humorous, neutral …"
+   "explain": "It can be ironic, critical, humorous, neutral …"
   },
   {
    "id": "aea13",
@@ -188,10 +188,10 @@
    "modus": "kopf",
    "q": "What is a \"climax\" in a story?",
    "options": [
-    "the turning point with the highest tension",
-    "the introduction",
-    "the title",
-    "a minor character"
+    "the moment of highest tension",
+    "the introduction of the characters",
+    "the solution at the end of the story",
+    "the first hint at a problem"
    ],
    "answer": 0,
    "explain": "Afterwards comes the falling action or resolution."
@@ -203,10 +203,10 @@
    "modus": "kopf",
    "q": "What is an \"open ending\"?",
    "options": [
-    "an ending that leaves questions unanswered",
-    "a happy ending",
-    "an ending with a wedding",
-    "the first sentence"
+    "It leaves questions unanswered.",
+    "It explains what the story means.",
+    "It is happy for all the characters.",
+    "It takes you back to the beginning."
    ],
    "answer": 0,
    "explain": "Typical of short stories."
@@ -248,10 +248,10 @@
    "modus": "kopf",
    "q": "What is an \"unreliable narrator\"?",
    "options": [
-    "a narrator whose account the reader cannot fully trust",
-    "a narrator who is always right",
-    "an omniscient narrator",
-    "the author of the preface"
+    "a narrator you cannot fully trust",
+    "a narrator who knows everything",
+    "a narrator who never says \"I\"",
+    "a narrator who leaves the story early"
    ],
    "answer": 0,
    "explain": "Example: narrators who lie, forget or misunderstand."
@@ -304,12 +304,12 @@
    "q": "In an analysis, you should mainly retell the story.",
    "answer": false,
    "reasons": [
-    "You should examine how the text creates meaning, not retell it.",
-    "Retelling is the main task.",
-    "An analysis has no rules."
+    "You should examine how the text works.",
+    "You should mainly give your own opinion.",
+    "You should only list the stylistic devices."
    ],
    "reason": 0,
-   "explain": "Keep the summary short and focus on analysis."
+   "explain": "You show how the text creates meaning. Keep the summary short and focus on analysis."
   }
  ]
 }

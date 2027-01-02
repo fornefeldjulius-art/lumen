@@ -238,13 +238,13 @@
    "modus": "kopf",
    "q": "Where do they meet?",
    "options": [
-    "at the bike rental at Stanley Park",
+    "at the bike rental",
     "at the aquarium",
     "at Mia's house",
     "at the bus station"
    ],
    "answer": 0,
-   "explain": "The plan changed: not the aquarium, but the bike rental. Typical trap!",
+   "explain": "It is at Stanley Park. The plan changed: not the aquarium, but the bike rental. Typical trap!",
    "listen": "eh-voicemail"
   },
   {
@@ -336,12 +336,12 @@
    "q": "Sunday will be worse than Saturday.",
    "answer": false,
    "reasons": [
-    "Sunday will be brighter, with sunshine and only a few showers.",
-    "On Sunday it will snow everywhere.",
-    "The forecast doesn't mention Sunday."
+    "There will be more sunshine on Sunday.",
+    "Both days will be exactly the same.",
+    "It will only be windier on Sunday."
    ],
    "reason": 0,
-   "explain": "“brighter everywhere” means better weather.",
+   "explain": "There will be only a few showers. “brighter everywhere” means better weather.",
    "listen": "eh-weather"
   },
   {
@@ -383,13 +383,13 @@
    "modus": "kopf",
    "q": "Why is feeding animals dangerous?",
    "options": [
-    "Animals that get used to human food become dangerous.",
-    "The food is too expensive.",
-    "It is not allowed on the radio.",
-    "The animals get ill from cold food."
+    "They get used to human food.",
+    "They eat the plastic bags, too.",
+    "They get ill from cold food.",
+    "They stop looking for water."
    ],
    "answer": 0,
-   "explain": "Sometimes the animals even have to be moved or killed.",
+   "explain": "Then the animals become dangerous. Sometimes they even have to be moved or killed.",
    "listen": "eh-ranger"
   },
   {

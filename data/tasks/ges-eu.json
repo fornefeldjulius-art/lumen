@@ -54,13 +54,13 @@
    "modus": "kopf",
    "q": "Wer wählt das Europäische Parlament?",
    "options": [
-    "die Bürgerinnen und Bürger der EU direkt",
-    "die Regierungen",
-    "der Europäische Rat",
-    "die Kommission"
+    "die Bürgerinnen und Bürger der EU",
+    "die Parlamente der Mitgliedstaaten",
+    "die Regierungen der Mitgliedstaaten",
+    "die Kommission in Brüssel"
    ],
    "answer": 0,
-   "explain": "Europawahl ist alle fünf Jahre. In Deutschland darf man ab 16 wählen.",
+   "explain": "Sie wählen direkt, alle fünf Jahre. In Deutschland darf man ab 16 wählen.",
    "geprueft": "2027-01"
   },
   {
@@ -70,10 +70,10 @@
    "modus": "kopf",
    "q": "Was ist der Schengen-Raum?",
    "options": [
-    "ein Gebiet ohne regelmäßige Grenzkontrollen zwischen den Mitgliedern",
-    "eine Wirtschaftszone in Asien",
-    "ein Militärbündnis",
-    "eine Universität"
+    "ein Gebiet ohne ständige Grenzkontrollen",
+    "ein Gebiet, in dem man mit Euro bezahlt",
+    "ein Gebiet ohne Zölle auf Waren aus Asien",
+    "ein Gebiet, in dem überall dieselben Steuern gelten"
    ],
    "answer": 0,
    "explain": "Benannt nach dem Ort Schengen in Luxemburg."
@@ -85,10 +85,10 @@
    "modus": "kopf",
    "q": "Welche Organe machen in der EU Gesetze (meist gemeinsam)?",
    "options": [
-    "das Europäische Parlament und der Rat der EU",
-    "nur die Kommission",
-    "der Europäische Gerichtshof",
-    "die Europäische Zentralbank"
+    "das Parlament und der Rat der EU",
+    "die Kommission und der Gerichtshof",
+    "der Europäische Rat und die Zentralbank",
+    "die Regierungen ohne das Parlament"
    ],
    "answer": 0,
    "explain": "Die Kommission schlägt Gesetze vor."
@@ -100,13 +100,13 @@
    "modus": "kopf",
    "q": "Was bedeutet der Binnenmarkt?",
    "options": [
-    "freier Verkehr von Waren, Personen, Dienstleistungen und Kapital",
-    "ein Markt nur für Lebensmittel",
-    "Zölle zwischen allen Ländern",
-    "ein Wochenmarkt in Brüssel"
+    "freier Verkehr von Waren und Personen",
+    "gemeinsame Zölle zwischen den Mitgliedern",
+    "gleiche Preise in allen Mitgliedstaaten",
+    "ein Markt nur für Lebensmittel aus der EU"
    ],
    "answer": 0,
-   "explain": "Die „vier Freiheiten“ des Binnenmarkts."
+   "explain": "Auch Dienstleistungen und Kapital sind frei: die „vier Freiheiten“ des Binnenmarkts."
   },
   {
    "id": "geu08",
@@ -176,13 +176,13 @@
    "modus": "kopf",
    "q": "Was ist Erasmus+?",
    "options": [
-    "ein EU-Programm für Austausch in Schule, Ausbildung und Studium",
-    "eine Partei",
-    "eine Währung",
-    "ein Gericht"
+    "ein Programm für Austausch und Auslandsaufenthalte",
+    "ein Programm für Forschung im Weltraum",
+    "ein Programm für Bauern in armen Regionen",
+    "ein Preis für die beste Schule in Europa"
    ],
    "answer": 0,
-   "explain": "Benannt nach dem Gelehrten Erasmus von Rotterdam."
+   "explain": "Es gilt für Schule, Ausbildung und Studium in der EU. Benannt nach dem Gelehrten Erasmus von Rotterdam."
   },
   {
    "id": "geu13",
@@ -191,10 +191,10 @@
    "modus": "kopf",
    "q": "Was regelt die Datenschutz-Grundverordnung (DSGVO)?",
    "options": [
-    "den Schutz persönlicher Daten in der EU",
-    "die Größe von Bananen",
-    "die Höhe von Steuern",
-    "das Wahlalter"
+    "den Umgang mit persönlichen Daten",
+    "die Kosten für das Telefonieren im Ausland",
+    "das Urheberrecht an Bildern und Musik",
+    "den Schutz vor Viren auf dem Computer"
    ],
    "answer": 0,
    "explain": "Seit 2018 gilt sie in allen Mitgliedstaaten."
@@ -206,13 +206,13 @@
    "modus": "kopf",
    "q": "Was ist die Hymne der EU?",
    "options": [
-    "die „Ode an die Freude“ von Beethoven",
-    "das Deutschlandlied",
-    "God Save the King",
-    "die Marseillaise"
+    "die „Ode an die Freude“",
+    "die „Kleine Nachtmusik“",
+    "die „Marseillaise“",
+    "die „Vier Jahreszeiten“"
    ],
    "answer": 0,
-   "explain": "Aus der 9. Sinfonie Ludwig van Beethovens."
+   "explain": "Sie stammt aus der 9. Sinfonie von Ludwig van Beethoven."
   },
   {
    "id": "geu15",
@@ -248,12 +248,12 @@
    "q": "Alle EU-Staaten haben den Euro.",
    "answer": false,
    "reasons": [
-    "Einige Staaten wie Dänemark, Schweden oder Polen haben eigene Währungen.",
-    "Der Euro gilt weltweit.",
-    "Die EU hat keine Währung."
+    "Dänemark und Polen haben eigene Währungen.",
+    "Deutschland und Frankreich haben eigene Währungen.",
+    "Der Euro gilt nur in den Gründerstaaten der EU."
    ],
    "reason": 0,
-   "explain": "Bulgarien führte den Euro am 1. Januar 2026 ein, als 21. EU-Staat.",
+   "explain": "Auch Schweden gehört dazu. Bulgarien führte den Euro am 1. Januar 2026 ein, als 21. EU-Staat.",
    "geprueft": "2027-01"
   },
   {
@@ -275,9 +275,9 @@
    "q": "EU-Recht hat Vorrang vor nationalem Recht.",
    "answer": true,
    "reasons": [
-    "In Bereichen, in denen die EU zuständig ist, geht EU-Recht vor.",
-    "EU-Recht gilt nur in Brüssel.",
-    "Nationale Gesetze gehen immer vor."
+    "Das gilt dort, wo die EU zuständig ist.",
+    "Das gilt nur für Länder mit dem Euro.",
+    "Das gilt, weil die EU ein eigener Staat ist."
    ],
    "reason": 0,
    "explain": "Das hat der Europäische Gerichtshof festgestellt."
@@ -289,10 +289,10 @@
    "modus": "kopf",
    "q": "Wer ist ein Gründungsmitglied der Europäischen Gemeinschaft (1957)?",
    "options": [
-    "Deutschland (Bundesrepublik)",
-    "Spanien",
-    "Schweden",
-    "Polen"
+    "die Bundesrepublik",
+    "Großbritannien",
+    "Österreich",
+    "Spanien"
    ],
    "answer": 0,
    "explain": "Gründer: Belgien, Deutschland, Frankreich, Italien, Luxemburg, Niederlande."
@@ -304,13 +304,13 @@
    "modus": "kopf",
    "q": "Was bedeutet Subsidiarität?",
    "options": [
-    "Die EU handelt nur, wenn Aufgaben auf unterer Ebene nicht gut gelöst werden können.",
-    "Die EU entscheidet immer alles.",
-    "Länder dürfen nichts selbst regeln.",
-    "Städte sind wichtiger als Staaten."
+    "Die EU regelt nur, was Länder nicht allein schaffen.",
+    "Die EU regelt alles, damit überall dasselbe gilt.",
+    "Reiche Länder zahlen mehr als arme Länder.",
+    "Jedes Land kann jedes Gesetz verhindern."
    ],
    "answer": 0,
-   "explain": "Entscheidungen sollen möglichst bürgernah fallen."
+   "explain": "Auch Städte und Regionen gehen vor. Entscheidungen sollen möglichst bürgernah fallen."
   }
  ]
 }

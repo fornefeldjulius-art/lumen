@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "Was ist der Unterschied zwischen Wetter und Klima?",
    "options": [
-    "Wetter ist kurzfristig, Klima der Durchschnitt über viele Jahre.",
-    "Es gibt keinen Unterschied.",
-    "Klima ist nur die Temperatur.",
-    "Wetter gibt es nur im Sommer."
+    "Klima ist der Durchschnitt vieler Jahre.",
+    "Klima ist das Wetter in einem ganzen Land.",
+    "Klima ist die Vorhersage für die nächste Woche.",
+    "Klima ist nur die Temperatur, Wetter auch der Regen."
    ],
    "answer": 0,
-   "explain": "Klima beschreibt typische Werte über mindestens 30 Jahre."
+   "explain": "Wetter ist dagegen kurzfristig. Klima beschreibt typische Werte über mindestens 30 Jahre."
   },
   {
    "id": "gkl02",
@@ -39,9 +39,9 @@
    "q": "Was zeigt ein Klimadiagramm?",
    "options": [
     "Temperatur und Niederschlag im Jahresverlauf",
-    "die Bevölkerung einer Stadt",
-    "die Höhe von Bergen",
-    "die Zeitzonen"
+    "Temperatur und Wind an einem Tag",
+    "Regen und Sonnenstunden einer Woche",
+    "die Temperatur verschiedener Länder"
    ],
    "answer": 0,
    "explain": "Temperatur als Linie, Niederschlag als Säulen."
@@ -54,9 +54,9 @@
    "q": "Welches Gas trägt am meisten zum menschengemachten Treibhauseffekt bei?",
    "options": [
     "Kohlenstoffdioxid (CO₂)",
-    "Sauerstoff",
-    "Stickstoff",
-    "Helium"
+    "Kohlenstoffmonoxid (CO)",
+    "Wasserstoff (H₂)",
+    "Ozon (O₃)"
    ],
    "answer": 0,
    "explain": "Daneben spielen Methan und Lachgas eine Rolle."
@@ -68,13 +68,13 @@
    "modus": "kopf",
    "q": "Was ist der natürliche Treibhauseffekt?",
    "options": [
-    "Gase in der Atmosphäre halten Wärme zurück, sonst wäre es sehr kalt.",
-    "ein Effekt in Gewächshäusern allein",
-    "die Erwärmung durch Vulkane",
-    "Wärme aus dem Erdkern"
+    "Gase in der Luft halten Wärme zurück.",
+    "Gase aus Autos erwärmen die Erde.",
+    "Die Ozonschicht lässt zu viel Sonne durch.",
+    "Wärme steigt aus dem Inneren der Erde auf."
    ],
    "answer": 0,
-   "explain": "Ohne ihn läge die Durchschnittstemperatur bei etwa −18 °C."
+   "explain": "Ohne ihn wäre es sehr kalt: Die Durchschnittstemperatur läge bei etwa −18 °C."
   },
   {
    "id": "gkl06",
@@ -83,13 +83,13 @@
    "modus": "kopf",
    "q": "Was ist eine Folge des Klimawandels?",
    "options": [
-    "häufigere Hitzewellen und steigender Meeresspiegel",
-    "mehr Gletscher",
-    "kältere Sommer überall",
-    "weniger Extremwetter"
+    "Der Meeresspiegel steigt.",
+    "Die Gletscher werden größer.",
+    "Die Nordsee wird flacher.",
+    "Die Meere werden kälter."
    ],
    "answer": 0,
-   "explain": "Schmelzendes Eis und die Ausdehnung von Wasser lassen den Meeresspiegel steigen."
+   "explain": "Auch Hitzewellen werden häufiger. Schmelzendes Eis und die Ausdehnung von Wasser lassen den Meeresspiegel steigen."
   },
   {
    "id": "gkl07",
@@ -98,10 +98,10 @@
    "modus": "kopf",
    "q": "Was wurde im Pariser Klimaabkommen 2015 vereinbart?",
    "options": [
-    "die Erderwärmung auf deutlich unter 2 °C zu begrenzen",
-    "alle Autos zu verbieten",
-    "Kohle weltweit zu fördern",
-    "das Klima nicht zu beachten"
+    "die Erwärmung auf deutlich unter 2 °C zu begrenzen",
+    "ab 2030 keine Autos mit Benzinmotor mehr zu verkaufen",
+    "die Erwärmung bis 2050 ganz rückgängig zu machen",
+    "alle Kohlekraftwerke sofort zu schließen"
    ],
    "answer": 0,
    "explain": "Angestrebt werden 1,5 °C gegenüber vorindustrieller Zeit."
@@ -128,13 +128,13 @@
    "modus": "kopf",
    "q": "Warum ist es in der Sahara tagsüber heiß und nachts kalt?",
    "options": [
-    "Ohne Wolken und Feuchtigkeit kann die Wärme nachts ungehindert abstrahlen.",
-    "Die Sonne scheint nachts dort.",
-    "Der Sand speichert Kälte.",
-    "Wegen der Meeresnähe."
+    "Ohne Wolken entweicht die Wärme nachts.",
+    "Der Wind vom Meer kühlt sie nachts ab.",
+    "Nachts zieht der Sand die Kälte aus der Erde.",
+    "Nachts regnet es dort besonders viel."
    ],
    "answer": 0,
-   "explain": "Temperaturunterschiede von 30 °C an einem Tag sind möglich."
+   "explain": "Es fehlt auch Feuchtigkeit in der Luft. Temperaturunterschiede von 30 °C an einem Tag sind möglich."
   },
   {
    "id": "gkl10",
@@ -158,13 +158,13 @@
    "modus": "kopf",
    "q": "Was ist der Golfstrom?",
    "options": [
-    "eine warme Meeresströmung, die Westeuropa mildes Klima bringt",
-    "ein Fluss in Amerika",
-    "ein Wind in der Wüste",
-    "ein Gletscher"
+    "eine warme Meeresströmung",
+    "ein warmer Wind aus Afrika",
+    "eine kalte Meeresströmung",
+    "ein Fluss in Nordamerika"
    ],
    "answer": 0,
-   "explain": "Ohne ihn wären die Winter in Nordwesteuropa deutlich kälter."
+   "explain": "Sie bringt Westeuropa mildes Klima. Ohne sie wären die Winter in Nordwesteuropa deutlich kälter."
   },
   {
    "id": "gkl12",
@@ -188,13 +188,13 @@
    "modus": "kopf",
    "q": "Was sind Kipppunkte im Klimasystem?",
    "options": [
-    "Schwellen, ab denen sich Veränderungen selbst verstärken und kaum umkehrbar sind",
-    "die höchsten Punkte der Alpen",
-    "Wetterstationen",
-    "Zeitpunkte von Gewittern"
+    "Schwellen, ab denen es kaum noch ein Zurück gibt",
+    "Tage, an denen ein neuer Hitzerekord gemessen wird",
+    "Orte, an denen besonders viel Müll ins Meer gelangt",
+    "Grenzwerte, die Staaten für CO₂ festlegen"
    ],
    "answer": 0,
-   "explain": "Beispiele: Abschmelzen des Grönlandeises, Auftauen des Permafrosts."
+   "explain": "Die Veränderung verstärkt sich dann selbst. Beispiele: Abschmelzen des Grönlandeises, Auftauen des Permafrosts."
   },
   {
    "id": "gkl14",
@@ -203,13 +203,13 @@
    "modus": "kopf",
    "q": "Was ist der CO₂-Fußabdruck?",
    "options": [
-    "die Menge Treibhausgase, die eine Person oder ein Produkt verursacht",
-    "ein Fußabdruck im Schnee",
-    "eine Messung des Luftdrucks",
-    "eine Klimazone"
+    "die Menge Treibhausgase, die jemand verursacht",
+    "die Fläche, die jemand zum Wohnen verbraucht",
+    "die Strecke, die jemand im Jahr zu Fuß geht",
+    "die Menge CO₂, die ein Baum aufnimmt"
    ],
    "answer": 0,
-   "explain": "In Deutschland liegt er bei etwa 10 Tonnen pro Person und Jahr.",
+   "explain": "Auch ein Produkt hat einen. In Deutschland liegt er bei etwa 10 Tonnen pro Person und Jahr.",
    "geprueft": "2027-01"
   },
   {
@@ -286,12 +286,12 @@
    "q": "Ein einzelner kalter Winter beweist, dass es keinen Klimawandel gibt.",
    "answer": false,
    "reasons": [
-    "Klima ist ein langjähriger Durchschnitt, einzelne Wetterlagen sagen darüber wenig.",
-    "Ja, ein Winter reicht als Beweis.",
-    "Klima und Wetter sind dasselbe."
+    "Klima ist ein langjähriger Durchschnitt.",
+    "Erst zwei kalte Winter wären ein Beweis.",
+    "Kalte Winter gibt es nur wegen des Klimawandels."
    ],
    "reason": 0,
-   "explain": "Entscheidend sind Trends über Jahrzehnte."
+   "explain": "Einzelne Wetterlagen sagen darüber wenig. Entscheidend sind Trends über Jahrzehnte."
   },
   {
    "id": "gkl20",
@@ -300,13 +300,13 @@
    "modus": "kopf",
    "q": "Warum verstärkt schmelzendes Meereis die Erwärmung?",
    "options": [
-    "Dunkles Wasser nimmt mehr Sonnenwärme auf als helles Eis.",
-    "Eis erzeugt Wärme.",
-    "Wasser ist leichter als Eis.",
-    "Eis hält CO₂ fest."
+    "Dunkles Wasser nimmt mehr Wärme auf.",
+    "Beim Schmelzen gibt das Eis Wärme ab.",
+    "Im Eis ist sehr viel CO₂ gespeichert.",
+    "Dunkles Wasser wirft mehr Licht zurück."
    ],
    "answer": 0,
-   "explain": "Das nennt man Eis-Albedo-Rückkopplung."
+   "explain": "Helles Eis wirft das Sonnenlicht zurück. Das nennt man Eis-Albedo-Rückkopplung."
   }
  ]
 }

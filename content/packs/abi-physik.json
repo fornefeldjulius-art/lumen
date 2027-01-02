@@ -256,13 +256,13 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt das erste Newtonsche Gesetz?",
      "optionen": [
-      "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine resultierende Kraft wirkt.",
-      "F = m · a",
-      "actio = reactio",
-      "Energie bleibt erhalten"
+      "Ohne resultierende Kraft ändert sich die Bewegung nicht.",
+      "Die Kraft ist das Produkt aus Masse und Beschleunigung.",
+      "Jede Kraft erzeugt eine gleich große Gegenkraft.",
+      "Ohne Antrieb kommt jeder Körper von selbst zur Ruhe."
      ],
-     "loesung": "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine resultierende Kraft wirkt.",
-     "erklaerung": "Trägheitsprinzip."
+     "loesung": "Ohne resultierende Kraft ändert sich die Bewegung nicht.",
+     "erklaerung": "Trägheitsprinzip: Ein Körper bleibt in Ruhe oder in gleichförmiger Bewegung."
     },
     {
      "id": "apme-019",
@@ -272,13 +272,13 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt das dritte Newtonsche Gesetz?",
      "optionen": [
-      "Übt A eine Kraft auf B aus, übt B eine gleich große, entgegengesetzte Kraft auf A aus.",
-      "Kräfte addieren sich nie.",
-      "Schwere Körper fallen schneller.",
-      "Energie ist Kraft mal Zeit."
+      "Zu jeder Kraft gibt es eine gleich große Gegenkraft.",
+      "Kraft und Gegenkraft wirken am selben Körper und heben sich auf.",
+      "Der schwerere Körper übt immer die größere Kraft aus.",
+      "Die Kraft ist das Produkt aus Masse und Beschleunigung."
      ],
-     "loesung": "Übt A eine Kraft auf B aus, übt B eine gleich große, entgegengesetzte Kraft auf A aus.",
-     "erklaerung": "Wechselwirkungsprinzip."
+     "loesung": "Zu jeder Kraft gibt es eine gleich große Gegenkraft.",
+     "erklaerung": "Übt A eine Kraft auf B aus, wirkt B entgegengesetzt auf A (Wechselwirkungsprinzip)."
     },
     {
      "id": "apme-020",
@@ -448,13 +448,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verlaufen die Feldlinien zwischen den Platten eines geladenen Plattenkondensators?",
      "optionen": [
-      "parallel und gleichmäßig von Plus nach Minus (homogenes Feld)",
-      "kreisförmig",
-      "von Minus nach Plus und gebogen",
-      "gar nicht"
+      "parallel von Plus nach Minus",
+      "parallel von Minus nach Plus",
+      "kreisförmig um jede Platte",
+      "strahlenförmig von der Mitte aus"
      ],
-     "loesung": "parallel und gleichmäßig von Plus nach Minus (homogenes Feld)",
-     "erklaerung": "Außerhalb ist das Feld nahezu null."
+     "loesung": "parallel von Plus nach Minus",
+     "erklaerung": "Das Feld ist homogen, außerhalb ist es nahezu null."
     },
     {
      "id": "apfe-012",
@@ -464,12 +464,12 @@
      "hilfsmittel": "mit",
      "frage": "Welche Richtung hat die Lorentzkraft?",
      "optionen": [
-      "senkrecht zur Bewegungsrichtung und zum Magnetfeld",
-      "parallel zur Bewegung",
-      "entlang der Feldlinien",
-      "immer nach unten"
+      "senkrecht zu Bewegung und Magnetfeld",
+      "parallel zur Richtung der Bewegung",
+      "parallel zu den Feldlinien des Magnetfelds",
+      "entgegengesetzt zur Richtung der Bewegung"
      ],
-     "loesung": "senkrecht zur Bewegungsrichtung und zum Magnetfeld",
+     "loesung": "senkrecht zu Bewegung und Magnetfeld",
      "erklaerung": "Drei-Finger-Regel (UVW)."
     },
     {
@@ -480,12 +480,12 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt die Lenzsche Regel?",
      "optionen": [
-      "Der Induktionsstrom ist so gerichtet, dass er seiner Ursache entgegenwirkt.",
-      "Der Strom verstärkt immer die Ursache.",
-      "Induktion gibt es nur bei Gleichstrom.",
-      "Magnetfelder erzeugen nie Strom."
+      "Der Induktionsstrom wirkt seiner Ursache entgegen.",
+      "Der Induktionsstrom verstärkt seine eigene Ursache.",
+      "Der Induktionsstrom fließt nur, wenn das Magnetfeld konstant ist.",
+      "Die induzierte Spannung ist bei jeder Spule gleich groß."
      ],
-     "loesung": "Der Induktionsstrom ist so gerichtet, dass er seiner Ursache entgegenwirkt.",
+     "loesung": "Der Induktionsstrom wirkt seiner Ursache entgegen.",
      "erklaerung": "Folge der Energieerhaltung."
     },
     {
@@ -496,12 +496,12 @@
      "hilfsmittel": "mit",
      "frage": "Wann wird in einer Spule eine Spannung induziert?",
      "optionen": [
-      "wenn sich der magnetische Fluss durch die Spule ändert",
-      "nur wenn ein konstantes Magnetfeld vorhanden ist",
-      "wenn sie erwärmt wird",
-      "nie"
+      "wenn sich der magnetische Fluss ändert",
+      "wenn sie in einem konstanten Magnetfeld ruht",
+      "wenn sie viele Windungen hat",
+      "wenn sie aus Kupfer besteht"
      ],
-     "loesung": "wenn sich der magnetische Fluss durch die Spule ändert",
+     "loesung": "wenn sich der magnetische Fluss ändert",
      "erklaerung": "U_ind = −N · ΔΦ/Δt."
     },
     {
@@ -528,12 +528,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Feld in der Physik?",
      "optionen": [
-      "ein Raumbereich, in dem auf geeignete Körper Kräfte wirken",
-      "eine Fläche auf dem Acker",
-      "ein elektrischer Leiter",
-      "eine Spule"
+      "ein Bereich, in dem Kräfte auf Körper wirken",
+      "eine Fläche, auf der Ladungen gespeichert werden",
+      "die Kraft, die zwischen zwei Körpern wirkt",
+      "die Energie, die in einem Körper steckt"
      ],
-     "loesung": "ein Raumbereich, in dem auf geeignete Körper Kräfte wirken",
+     "loesung": "ein Bereich, in dem Kräfte auf Körper wirken",
      "erklaerung": "Feldstärke = Kraft pro Probeladung bzw. Probemasse."
     },
     {
@@ -763,13 +763,13 @@
      "hilfsmittel": "mit",
      "frage": "Wann tritt bei zwei Wellen konstruktive Interferenz auf?",
      "optionen": [
-      "bei einem Gangunterschied von einem ganzzahligen Vielfachen der Wellenlänge",
-      "bei einem Gangunterschied von λ/2",
-      "nie",
-      "nur bei Schall"
+      "wenn der Gangunterschied ein Vielfaches von λ ist",
+      "wenn der Gangunterschied die Hälfte von λ beträgt",
+      "wenn beide Wellen verschiedene Frequenzen haben",
+      "wenn der Gangunterschied ein Viertel von λ beträgt"
      ],
-     "loesung": "bei einem Gangunterschied von einem ganzzahligen Vielfachen der Wellenlänge",
-     "erklaerung": "Destruktiv: Gangunterschied (k + ½) · λ."
+     "loesung": "wenn der Gangunterschied ein Vielfaches von λ ist",
+     "erklaerung": "Es muss ein ganzzahliges Vielfaches der Wellenlänge sein. Destruktiv: Gangunterschied (k + ½) · λ."
     },
     {
      "id": "apwe-013",
@@ -779,13 +779,13 @@
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet Longitudinal- von Transversalwellen?",
      "optionen": [
-      "Longitudinal: Schwingung in Ausbreitungsrichtung. Transversal: senkrecht dazu.",
-      "Es gibt keinen Unterschied.",
-      "Longitudinalwellen sind immer Licht.",
-      "Transversalwellen gibt es nur im Wasser."
+      "Longitudinalwellen schwingen in Ausbreitungsrichtung.",
+      "Longitudinalwellen schwingen senkrecht zur Ausbreitungsrichtung.",
+      "Longitudinalwellen breiten sich auch im Vakuum aus.",
+      "Longitudinalwellen haben keine Wellenlänge."
      ],
-     "loesung": "Longitudinal: Schwingung in Ausbreitungsrichtung. Transversal: senkrecht dazu.",
-     "erklaerung": "Schall in Luft: longitudinal. Licht: transversal."
+     "loesung": "Longitudinalwellen schwingen in Ausbreitungsrichtung.",
+     "erklaerung": "Transversalwellen schwingen senkrecht dazu. Schall in Luft: longitudinal. Licht: transversal."
     },
     {
      "id": "apwe-014",
@@ -827,13 +827,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt der Doppler-Effekt?",
      "optionen": [
-      "die Frequenzänderung bei Bewegung von Sender oder Empfänger",
-      "die Reflexion an Wänden",
-      "die Brechung an Glas",
-      "die Dämpfung einer Schwingung"
+      "die Frequenzänderung durch Bewegung",
+      "die Ablenkung einer Welle an einer Kante",
+      "die Frequenzänderung beim Übergang in Wasser",
+      "die Abnahme der Lautstärke mit dem Abstand"
      ],
-     "loesung": "die Frequenzänderung bei Bewegung von Sender oder Empfänger",
-     "erklaerung": "Ein näherkommender Krankenwagen klingt höher."
+     "loesung": "die Frequenzänderung durch Bewegung",
+     "erklaerung": "Sender oder Empfänger bewegen sich. Ein näherkommender Krankenwagen klingt höher."
     },
     {
      "id": "apwe-017",
@@ -843,13 +843,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine stehende Welle?",
      "optionen": [
-      "die Überlagerung zweier gegenläufiger Wellen gleicher Frequenz mit festen Knoten und Bäuchen",
-      "eine Welle, die sich nicht bewegt, weil sie gedämpft ist",
-      "eine Welle im Vakuum",
-      "eine Schallwelle in Wasser"
+      "eine Welle mit festen Knoten und Bäuchen",
+      "eine Welle, die durch Reibung zur Ruhe gekommen ist",
+      "eine Welle, die sich senkrecht nach oben ausbreitet",
+      "eine Welle, die nur im Vakuum vorkommt"
      ],
-     "loesung": "die Überlagerung zweier gegenläufiger Wellen gleicher Frequenz mit festen Knoten und Bäuchen",
-     "erklaerung": "Beispiel: Gitarrensaite."
+     "loesung": "eine Welle mit festen Knoten und Bäuchen",
+     "erklaerung": "Sie entsteht, wenn sich zwei gegenläufige Wellen gleicher Frequenz überlagern. Beispiel: Gitarrensaite."
     },
     {
      "id": "apwe-018",
@@ -859,13 +859,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Resonanz?",
      "optionen": [
-      "starkes Mitschwingen, wenn die Erregerfrequenz der Eigenfrequenz entspricht",
-      "das Abklingen einer Schwingung",
-      "eine Reflexion",
-      "eine Brechung"
+      "starkes Mitschwingen bei passender Frequenz",
+      "Abklingen einer Schwingung durch Reibung",
+      "Zurückwerfen einer Welle an einer festen Wand",
+      "Auslöschen zweier Wellen bei gleicher Frequenz"
      ],
-     "loesung": "starkes Mitschwingen, wenn die Erregerfrequenz der Eigenfrequenz entspricht",
-     "erklaerung": "Kann Brücken gefährden."
+     "loesung": "starkes Mitschwingen bei passender Frequenz",
+     "erklaerung": "Die Erregerfrequenz entspricht der Eigenfrequenz. Resonanz kann Brücken gefährden."
     },
     {
      "id": "apwe-019",
@@ -1029,13 +1029,13 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt der Fotoeffekt?",
      "optionen": [
-      "Licht gibt Energie in Portionen (Photonen) ab.",
-      "Licht ist nur eine Welle.",
-      "Elektronen sind Wellen ohne Masse.",
-      "Metalle leuchten."
+      "Licht gibt Energie in Portionen ab.",
+      "Licht verhält sich nur wie eine Welle.",
+      "Helleres Licht hat energiereichere Photonen.",
+      "Elektronen lösen sich bei jeder Lichtfarbe."
      ],
-     "loesung": "Licht gibt Energie in Portionen (Photonen) ab.",
-     "erklaerung": "Einstein erhielt dafür 1921 den Nobelpreis."
+     "loesung": "Licht gibt Energie in Portionen ab.",
+     "erklaerung": "Diese Portionen heißen Photonen. Einstein erhielt für die Erklärung den Nobelpreis für 1921."
     },
     {
      "id": "apqu-010",
@@ -1045,13 +1045,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die de-Broglie-Wellenlänge?",
      "optionen": [
-      "die Wellenlänge, die einem Teilchen mit Impuls p zugeordnet wird: λ = h / p",
-      "die Wellenlänge des Lichts",
-      "die Größe eines Atoms",
-      "die Geschwindigkeit eines Elektrons"
+      "die Wellenlänge eines Teilchens mit Impuls",
+      "die Wellenlänge des Lichts, das ein Atom aussendet",
+      "die kürzeste Wellenlänge, die es geben kann",
+      "den Abstand zwischen zwei Atomen im Gitter"
      ],
-     "loesung": "die Wellenlänge, die einem Teilchen mit Impuls p zugeordnet wird: λ = h / p",
-     "erklaerung": "Elektronen zeigen Interferenz."
+     "loesung": "die Wellenlänge eines Teilchens mit Impuls",
+     "erklaerung": "λ = h / p. Elektronen zeigen deshalb Interferenz."
     },
     {
      "id": "apqu-011",
@@ -1061,12 +1061,12 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt die Heisenbergsche Unbestimmtheitsrelation?",
      "optionen": [
-      "Ort und Impuls eines Quantenobjekts sind nicht gleichzeitig beliebig genau bestimmt.",
-      "Messgeräte sind ungenau.",
-      "Elektronen haben keinen Ort.",
-      "Licht ist unendlich schnell."
+      "Ort und Impuls sind nicht zugleich beliebig genau bestimmt.",
+      "Ort und Impuls lassen sich mit besseren Geräten beliebig genau messen.",
+      "Der Ort eines Quantenobjekts ist grundsätzlich nicht messbar.",
+      "Die Energie eines Quantenobjekts bleibt nicht erhalten."
      ],
-     "loesung": "Ort und Impuls eines Quantenobjekts sind nicht gleichzeitig beliebig genau bestimmt.",
+     "loesung": "Ort und Impuls sind nicht zugleich beliebig genau bestimmt.",
      "erklaerung": "Δx · Δp ≥ h/(4π)."
     },
     {
@@ -1077,12 +1077,12 @@
      "hilfsmittel": "mit",
      "frage": "Was beobachtet man, wenn Elektronen einzeln durch einen Doppelspalt fliegen?",
      "optionen": [
-      "Nach vielen Elektronen entsteht trotzdem ein Interferenzmuster.",
-      "Es entstehen nur zwei Streifen.",
-      "Die Elektronen verschwinden.",
-      "Es entsteht gar kein Muster."
+      "Mit der Zeit entsteht ein Interferenzmuster.",
+      "Mit der Zeit entstehen genau zwei helle Streifen.",
+      "Jedes einzelne Elektron erzeugt ein ganzes Muster.",
+      "Die Treffer verteilen sich völlig gleichmäßig."
      ],
-     "loesung": "Nach vielen Elektronen entsteht trotzdem ein Interferenzmuster.",
+     "loesung": "Mit der Zeit entsteht ein Interferenzmuster.",
      "erklaerung": "Wahrscheinlichkeitsdeutung der Quantenphysik."
     },
     {
@@ -1109,13 +1109,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Welle-Teilchen-Dualismus?",
      "optionen": [
-      "Quantenobjekte zeigen je nach Experiment Wellen- oder Teilcheneigenschaften.",
-      "Wellen und Teilchen sind dasselbe.",
-      "Nur Licht ist eine Welle.",
-      "Nur Elektronen sind Teilchen."
+      "Quantenobjekte zeigen Wellen- und Teilcheneigenschaften.",
+      "Quantenobjekte bestehen aus einem Teilchen und einer Welle.",
+      "Licht ist eine Welle, Elektronen sind dagegen Teilchen.",
+      "Teilchen verwandeln sich mit der Zeit in Wellen."
      ],
-     "loesung": "Quantenobjekte zeigen je nach Experiment Wellen- oder Teilcheneigenschaften.",
-     "erklaerung": "Beides sind Modelle für dasselbe Objekt."
+     "loesung": "Quantenobjekte zeigen Wellen- und Teilcheneigenschaften.",
+     "erklaerung": "Was man sieht, hängt vom Experiment ab. Beides sind Modelle für dasselbe Objekt."
     },
     {
      "id": "apqu-015",
@@ -1125,13 +1125,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Einheit hat das Plancksche Wirkungsquantum h?",
      "optionen": [
-      "Js (Joule mal Sekunde)",
-      "J/s (Watt)",
+      "Js",
+      "J/s",
       "eV/m",
       "N/m"
      ],
-     "loesung": "Js (Joule mal Sekunde)",
-     "erklaerung": "h ≈ 6,626 · 10⁻³⁴ Js."
+     "loesung": "Js",
+     "erklaerung": "Joule mal Sekunde: h ≈ 6,626 · 10⁻³⁴ Js."
     },
     {
      "id": "apqu-016",
@@ -1141,13 +1141,13 @@
      "hilfsmittel": "mit",
      "frage": "Mit sehr hellem rotem Licht kann man immer Elektronen aus jedem Metall lösen.",
      "optionen": [
-      "Unterhalb der Grenzfrequenz löst auch helles Licht keine Elektronen.",
-      "Helles Licht hat immer genug Energie.",
-      "Rotes Licht hat die höchste Energie."
+      "Ein rotes Photon hat oft zu wenig Energie.",
+      "Rotes Licht hat eine zu kleine Wellenlänge.",
+      "Rotes Licht wird von Metallen immer verschluckt."
      ],
-     "begruendung": "Unterhalb der Grenzfrequenz löst auch helles Licht keine Elektronen.",
+     "begruendung": "Ein rotes Photon hat oft zu wenig Energie.",
      "loesung": false,
-     "erklaerung": "Entscheidend ist die Energie des einzelnen Photons."
+     "erklaerung": "Unterhalb der Grenzfrequenz löst auch helles Licht keine Elektronen. Entscheidend ist die Energie des einzelnen Photons."
     },
     {
      "id": "apqu-017",
@@ -1157,13 +1157,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Austrittsarbeit?",
      "optionen": [
-      "die Mindestenergie, um ein Elektron aus dem Metall zu lösen",
-      "die Energie eines Photons",
-      "die Spannung einer Batterie",
-      "die Arbeit beim Heben eines Körpers"
+      "die Energie, um ein Elektron herauszulösen",
+      "die Energie, die ein Photon mindestens hat",
+      "die Energie, die ein Elektron nach dem Austritt hat",
+      "die Arbeit, um ein Metall zu schmelzen"
      ],
-     "loesung": "die Mindestenergie, um ein Elektron aus dem Metall zu lösen",
-     "erklaerung": "Sie hängt vom Metall ab."
+     "loesung": "die Energie, um ein Elektron herauszulösen",
+     "erklaerung": "Gemeint ist die Mindestenergie. Sie hängt vom Metall ab."
     },
     {
      "id": "apqu-018",
@@ -1333,13 +1333,13 @@
      "hilfsmittel": "mit",
      "frage": "Was passiert beim β⁻-Zerfall im Kern?",
      "optionen": [
-      "Ein Neutron wandelt sich in ein Proton um, ein Elektron (und ein Antineutrino) wird ausgesandt.",
+      "Ein Neutron wird zu einem Proton.",
       "Ein Proton wird zu einem Neutron.",
       "Ein Heliumkern wird ausgesandt.",
       "Der Kern spaltet sich in zwei Teile."
      ],
-     "loesung": "Ein Neutron wandelt sich in ein Proton um, ein Elektron (und ein Antineutrino) wird ausgesandt.",
-     "erklaerung": "Die Ordnungszahl steigt um 1."
+     "loesung": "Ein Neutron wird zu einem Proton.",
+     "erklaerung": "Dabei wird ein Elektron (und ein Antineutrino) ausgesandt. Die Ordnungszahl steigt um 1."
     },
     {
      "id": "apke-009",
@@ -1375,13 +1375,13 @@
      "hilfsmittel": "mit",
      "frage": "Woher stammt die Energie der Sonne?",
      "optionen": [
-      "aus der Kernfusion von Wasserstoff zu Helium",
-      "aus Kernspaltung von Uran",
-      "aus Verbrennung",
-      "aus Reibung"
+      "aus der Fusion von Wasserstoff",
+      "aus der Spaltung von Uran",
+      "aus der Verbrennung von Wasserstoff",
+      "aus dem Zerfall von Helium"
      ],
-     "loesung": "aus der Kernfusion von Wasserstoff zu Helium",
-     "erklaerung": "Massendefekt: E = Δm · c²."
+     "loesung": "aus der Fusion von Wasserstoff",
+     "erklaerung": "Wasserstoffkerne verschmelzen zu Helium. Massendefekt: E = Δm · c²."
     },
     {
      "id": "apke-012",
@@ -1391,13 +1391,13 @@
      "hilfsmittel": "mit",
      "frage": "Was erklärt das Bohrsche Atommodell?",
      "optionen": [
-      "die Linienspektren durch diskrete Energieniveaus der Elektronen",
-      "die Radioaktivität",
-      "die Kernfusion",
-      "die Gravitation"
+      "die Linien im Spektrum",
+      "die Radioaktivität schwerer Kerne",
+      "die Kernfusion in der Sonne",
+      "den Massendefekt"
      ],
-     "loesung": "die Linienspektren durch diskrete Energieniveaus der Elektronen",
-     "erklaerung": "Photonenenergie = Differenz zweier Niveaus."
+     "loesung": "die Linien im Spektrum",
+     "erklaerung": "Es sind die Linienspektren: Die Elektronen haben feste (diskrete) Energieniveaus. Photonenenergie = Differenz zweier Niveaus."
     },
     {
      "id": "apke-013",
@@ -1407,12 +1407,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Massendefekt?",
      "optionen": [
-      "Die Masse eines Kerns ist kleiner als die Summe der Massen seiner Nukleonen.",
-      "Kerne haben keine Masse.",
-      "Elektronen sind schwerer als Protonen.",
-      "Neutronen verlieren Masse."
+      "Ein Kern ist leichter als seine Nukleonen zusammen.",
+      "Ein Kern ist schwerer als seine Nukleonen zusammen.",
+      "Ein Kern verliert beim Erhitzen einen Teil seiner Masse.",
+      "Ein Proton ist etwas leichter als ein Neutron."
      ],
-     "loesung": "Die Masse eines Kerns ist kleiner als die Summe der Massen seiner Nukleonen.",
+     "loesung": "Ein Kern ist leichter als seine Nukleonen zusammen.",
      "erklaerung": "Die fehlende Masse entspricht der Bindungsenergie."
     },
     {
@@ -1423,13 +1423,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Einheit der Aktivität?",
      "optionen": [
-      "Becquerel (1 Zerfall pro Sekunde)",
+      "Becquerel",
       "Sievert",
       "Gray",
       "Joule"
      ],
-     "loesung": "Becquerel (1 Zerfall pro Sekunde)",
-     "erklaerung": "Sievert: Äquivalentdosis."
+     "loesung": "Becquerel",
+     "erklaerung": "1 Becquerel = 1 Zerfall pro Sekunde. Sievert: Äquivalentdosis."
     },
     {
      "id": "apke-015",
@@ -1439,13 +1439,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum setzen Kernspaltung schwerer Kerne und Kernfusion leichter Kerne Energie frei?",
      "optionen": [
-      "Weil die Bindungsenergie pro Nukleon zum Eisen hin zunimmt.",
-      "Weil Masse dabei entsteht.",
-      "Weil Elektronen freigesetzt werden.",
-      "Weil Neutronen schneller werden."
+      "Die Nukleonen sind danach stärker gebunden.",
+      "Die Nukleonen sind danach schwächer gebunden.",
+      "Die Zahl der Nukleonen nimmt dabei zu.",
+      "Die Gesamtmasse nimmt dabei zu."
      ],
-     "loesung": "Weil die Bindungsenergie pro Nukleon zum Eisen hin zunimmt.",
-     "erklaerung": "Maximum der Bindungsenergie pro Nukleon bei Eisen/Nickel."
+     "loesung": "Die Nukleonen sind danach stärker gebunden.",
+     "erklaerung": "Die Bindungsenergie pro Nukleon nimmt zum Eisen hin zu und hat dort (bei Eisen/Nickel) ihr Maximum."
     },
     {
      "id": "apke-016",
@@ -1455,13 +1455,13 @@
      "hilfsmittel": "mit",
      "frage": "Was löst eine Kettenreaktion bei der Spaltung von U-235 aus?",
      "optionen": [
-      "die bei jeder Spaltung freigesetzten Neutronen",
-      "die Wärme",
-      "die Elektronen",
-      "die γ-Strahlung"
+      "die frei werdenden Neutronen",
+      "die frei werdende Wärme",
+      "die frei werdenden Elektronen",
+      "die ausgesandte γ-Strahlung"
      ],
-     "loesung": "die bei jeder Spaltung freigesetzten Neutronen",
-     "erklaerung": "Im Reaktor wird sie mit Steuerstäben kontrolliert."
+     "loesung": "die frei werdenden Neutronen",
+     "erklaerung": "Jede Spaltung setzt neue Neutronen frei. Im Reaktor wird die Kettenreaktion mit Steuerstäben kontrolliert."
     },
     {
      "id": "apke-017",
@@ -1482,13 +1482,13 @@
      "hilfsmittel": "mit",
      "frage": "Man kann vorhersagen, wann ein einzelner radioaktiver Kern zerfällt.",
      "optionen": [
-      "Der Zerfall ist zufällig; nur für viele Kerne gilt die Halbwertszeit statistisch.",
-      "Jeder Kern zerfällt genau nach einer Halbwertszeit.",
-      "Kerne zerfallen nie."
+      "Der Zerfall ist zufällig.",
+      "Er zerfällt genau nach einer Halbwertszeit.",
+      "Er zerfällt erst, wenn er erwärmt wird."
      ],
-     "begruendung": "Der Zerfall ist zufällig; nur für viele Kerne gilt die Halbwertszeit statistisch.",
+     "begruendung": "Der Zerfall ist zufällig.",
      "loesung": false,
-     "erklaerung": "Zufallsprozess."
+     "erklaerung": "Nur für viele Kerne gilt die Halbwertszeit statistisch."
     },
     {
      "id": "apke-019",
@@ -1499,8 +1499,8 @@
      "frage": "Woraus besteht ein Atomkern?",
      "optionen": [
       "aus Protonen und Neutronen",
-      "aus Elektronen",
-      "aus Photonen",
+      "aus Protonen und Elektronen",
+      "aus Neutronen und Elektronen",
       "nur aus Protonen"
      ],
      "loesung": "aus Protonen und Neutronen",
@@ -1514,13 +1514,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Isotope in der Kernphysik?",
      "optionen": [
-      "Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl",
+      "Kerne eines Elements mit verschiedener Neutronenzahl",
       "Kerne mit verschiedener Protonenzahl",
-      "Elektronen in verschiedenen Schalen",
-      "zerfallene Kerne"
+      "Atome mit verschiedener Elektronenzahl",
+      "Kerne mit gleicher Neutronenzahl"
      ],
-     "loesung": "Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl",
-     "erklaerung": "Beispiel: U-235 und U-238."
+     "loesung": "Kerne eines Elements mit verschiedener Neutronenzahl",
+     "erklaerung": "Die Protonenzahl ist gleich. Beispiel: U-235 und U-238."
     }
    ]
   }

@@ -24,12 +24,12 @@
    "q": "Alle Blips sind Zorks. Daraus folgt: Alle Zorks sind Blips.",
    "answer": false,
    "reasons": [
-    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
-    "Das ist dasselbe.",
-    "Das folgt immer."
+    "„Alle“ gilt nur in eine Richtung.",
+    "Dafür müsste es mehr Zorks als Blips geben.",
+    "Kein Zorks kann ein Blips sein."
    ],
    "reason": 0,
-   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+   "explain": "Aus „alle A sind B“ folgt nicht die Umkehrung. Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
   },
   {
    "id": "lsc03",
@@ -40,8 +40,8 @@
    "answer": true,
    "reasons": [
     "Die Blips, die Zorks sind, können keine Mempel sein.",
-    "Daraus folgt gar nichts.",
-    "Alle Blips sind Mempel."
+    "Kein Blips kann ein Mempel sein, das gilt hier für alle.",
+    "Alle Zorks sind auch Blips."
    ],
    "reason": 0,
    "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
@@ -54,12 +54,12 @@
    "q": "Kein Blips ist Zorks. Einige Mempel sind Zorks. Daraus folgt: Kein Mempel ist Blips.",
    "answer": false,
    "reasons": [
-    "Nur die Mempel, die Zorks sind, sind sicher keine Blips. Über die anderen weiß man nichts.",
-    "Das folgt immer.",
-    "Alle Mempel sind Blips."
+    "Über die Mempel, die keine Zorks sind, weiß man nichts.",
+    "Die Mempel, die Zorks sind, sind auf jeden Fall auch Blips.",
+    "Alle Mempel sind auch Blips."
    ],
    "reason": 0,
-   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+   "explain": "Nur die Mempel, die Zorks sind, sind sicher keine Blips. Vorsicht bei „einige“: Es gilt nicht für alle."
   },
   {
    "id": "lsc05",
@@ -84,12 +84,12 @@
    "q": "Alle Tarbs sind Lunis. Daraus folgt: Alle Lunis sind Tarbs.",
    "answer": false,
    "reasons": [
-    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
-    "Das ist dasselbe.",
-    "Das folgt immer."
+    "„Alle“ gilt nur in eine Richtung.",
+    "Dafür müsste es mehr Lunis als Tarbs geben.",
+    "Kein Lunis kann ein Tarbs sein."
    ],
    "reason": 0,
-   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+   "explain": "Aus „alle A sind B“ folgt nicht die Umkehrung. Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
   },
   {
    "id": "lsc07",
@@ -100,8 +100,8 @@
    "answer": true,
    "reasons": [
     "Die Tarbs, die Lunis sind, können keine Quaxe sein.",
-    "Daraus folgt gar nichts.",
-    "Alle Tarbs sind Quaxe."
+    "Kein Tarbs kann ein Quaxe sein, das gilt hier für alle.",
+    "Alle Lunis sind auch Tarbs."
    ],
    "reason": 0,
    "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
@@ -114,12 +114,12 @@
    "q": "Kein Tarbs ist Lunis. Einige Quaxe sind Lunis. Daraus folgt: Kein Quaxe ist Tarbs.",
    "answer": false,
    "reasons": [
-    "Nur die Quaxe, die Lunis sind, sind sicher keine Tarbs. Über die anderen weiß man nichts.",
-    "Das folgt immer.",
-    "Alle Quaxe sind Tarbs."
+    "Über die Quaxe, die keine Lunis sind, weiß man nichts.",
+    "Die Quaxe, die Lunis sind, sind auf jeden Fall auch Tarbs.",
+    "Alle Quaxe sind auch Tarbs."
    ],
    "reason": 0,
-   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+   "explain": "Nur die Quaxe, die Lunis sind, sind sicher keine Tarbs. Vorsicht bei „einige“: Es gilt nicht für alle."
   },
   {
    "id": "lsc09",
@@ -144,12 +144,12 @@
    "q": "Alle Fimpen sind Grolle. Daraus folgt: Alle Grolle sind Fimpen.",
    "answer": false,
    "reasons": [
-    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
-    "Das ist dasselbe.",
-    "Das folgt immer."
+    "„Alle“ gilt nur in eine Richtung.",
+    "Dafür müsste es mehr Grolle als Fimpen geben.",
+    "Kein Grolle kann ein Fimpen sein."
    ],
    "reason": 0,
-   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+   "explain": "Aus „alle A sind B“ folgt nicht die Umkehrung. Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
   },
   {
    "id": "lsc11",
@@ -160,8 +160,8 @@
    "answer": true,
    "reasons": [
     "Die Fimpen, die Grolle sind, können keine Wuzen sein.",
-    "Daraus folgt gar nichts.",
-    "Alle Fimpen sind Wuzen."
+    "Kein Fimpen kann ein Wuzen sein, das gilt hier für alle.",
+    "Alle Grolle sind auch Fimpen."
    ],
    "reason": 0,
    "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
@@ -174,12 +174,12 @@
    "q": "Kein Fimpen ist Grolle. Einige Wuzen sind Grolle. Daraus folgt: Kein Wuzen ist Fimpen.",
    "answer": false,
    "reasons": [
-    "Nur die Wuzen, die Grolle sind, sind sicher keine Fimpen. Über die anderen weiß man nichts.",
-    "Das folgt immer.",
-    "Alle Wuzen sind Fimpen."
+    "Über die Wuzen, die keine Grolle sind, weiß man nichts.",
+    "Die Wuzen, die Grolle sind, sind auf jeden Fall auch Fimpen.",
+    "Alle Wuzen sind auch Fimpen."
    ],
    "reason": 0,
-   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+   "explain": "Nur die Wuzen, die Grolle sind, sind sicher keine Fimpen. Vorsicht bei „einige“: Es gilt nicht für alle."
   },
   {
    "id": "lsc13",
@@ -204,12 +204,12 @@
    "q": "Alle Pondos sind Kebbel. Daraus folgt: Alle Kebbel sind Pondos.",
    "answer": false,
    "reasons": [
-    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
-    "Das ist dasselbe.",
-    "Das folgt immer."
+    "„Alle“ gilt nur in eine Richtung.",
+    "Dafür müsste es mehr Kebbel als Pondos geben.",
+    "Kein Kebbel kann ein Pondos sein."
    ],
    "reason": 0,
-   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+   "explain": "Aus „alle A sind B“ folgt nicht die Umkehrung. Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
   },
   {
    "id": "lsc15",
@@ -220,8 +220,8 @@
    "answer": true,
    "reasons": [
     "Die Pondos, die Kebbel sind, können keine Sarne sein.",
-    "Daraus folgt gar nichts.",
-    "Alle Pondos sind Sarne."
+    "Kein Pondos kann ein Sarne sein, das gilt hier für alle.",
+    "Alle Kebbel sind auch Pondos."
    ],
    "reason": 0,
    "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
@@ -234,12 +234,12 @@
    "q": "Kein Pondos ist Kebbel. Einige Sarne sind Kebbel. Daraus folgt: Kein Sarne ist Pondos.",
    "answer": false,
    "reasons": [
-    "Nur die Sarne, die Kebbel sind, sind sicher keine Pondos. Über die anderen weiß man nichts.",
-    "Das folgt immer.",
-    "Alle Sarne sind Pondos."
+    "Über die Sarne, die keine Kebbel sind, weiß man nichts.",
+    "Die Sarne, die Kebbel sind, sind auf jeden Fall auch Pondos.",
+    "Alle Sarne sind auch Pondos."
    ],
    "reason": 0,
-   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+   "explain": "Nur die Sarne, die Kebbel sind, sind sicher keine Pondos. Vorsicht bei „einige“: Es gilt nicht für alle."
   },
   {
    "id": "lsc17",
@@ -264,12 +264,12 @@
    "q": "Alle Ruffen sind Daxe. Daraus folgt: Alle Daxe sind Ruffen.",
    "answer": false,
    "reasons": [
-    "Aus „alle A sind B“ folgt nicht die Umkehrung.",
-    "Das ist dasselbe.",
-    "Das folgt immer."
+    "„Alle“ gilt nur in eine Richtung.",
+    "Dafür müsste es mehr Daxe als Ruffen geben.",
+    "Kein Daxe kann ein Ruffen sein."
    ],
    "reason": 0,
-   "explain": "Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
+   "explain": "Aus „alle A sind B“ folgt nicht die Umkehrung. Beispiel: Alle Hunde sind Tiere, aber nicht alle Tiere sind Hunde."
   },
   {
    "id": "lsc19",
@@ -280,8 +280,8 @@
    "answer": true,
    "reasons": [
     "Die Ruffen, die Daxe sind, können keine Molle sein.",
-    "Daraus folgt gar nichts.",
-    "Alle Ruffen sind Molle."
+    "Kein Ruffen kann ein Molle sein, das gilt hier für alle.",
+    "Alle Daxe sind auch Ruffen."
    ],
    "reason": 0,
    "explain": "Die Teilmenge, die zu B gehört, ist sicher nicht C."
@@ -294,12 +294,12 @@
    "q": "Kein Ruffen ist Daxe. Einige Molle sind Daxe. Daraus folgt: Kein Molle ist Ruffen.",
    "answer": false,
    "reasons": [
-    "Nur die Molle, die Daxe sind, sind sicher keine Ruffen. Über die anderen weiß man nichts.",
-    "Das folgt immer.",
-    "Alle Molle sind Ruffen."
+    "Über die Molle, die keine Daxe sind, weiß man nichts.",
+    "Die Molle, die Daxe sind, sind auf jeden Fall auch Ruffen.",
+    "Alle Molle sind auch Ruffen."
    ],
    "reason": 0,
-   "explain": "Vorsicht bei „einige“: Es gilt nicht für alle."
+   "explain": "Nur die Molle, die Daxe sind, sind sicher keine Ruffen. Vorsicht bei „einige“: Es gilt nicht für alle."
   }
  ]
 }

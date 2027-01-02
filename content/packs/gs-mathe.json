@@ -2284,13 +2284,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist beim schriftlichen Addieren wichtig?",
      "optionen": [
-      "Einer unter Einer, Zehner unter Zehner schreiben",
-      "von links anfangen",
-      "Zahlen nebeneinander schreiben",
-      "den Übertrag weglassen"
+      "Einer genau unter Einer schreiben",
+      "die größere Zahl immer unten schreiben",
+      "links bei den Hundertern anfangen",
+      "die Zahlen nebeneinander schreiben"
      ],
-     "loesung": "Einer unter Einer, Zehner unter Zehner schreiben",
-     "erklaerung": "Die Stellen müssen genau untereinander stehen."
+     "loesung": "Einer genau unter Einer schreiben",
+     "erklaerung": "Und Zehner unter Zehner: Die Stellen müssen genau untereinander stehen."
     },
     {
      "id": "gsch-017",
@@ -2300,13 +2300,13 @@
      "hilfsmittel": "ohne",
      "frage": "Womit prüfst du eine Minusaufgabe?",
      "optionen": [
-      "mit der Plusaufgabe (Umkehraufgabe)",
-      "mit einer Malaufgabe",
-      "gar nicht",
-      "mit Raten"
+      "mit einer Plusaufgabe zur Probe",
+      "mit einer Malaufgabe zur Probe",
+      "mit einer Geteiltaufgabe zur Probe",
+      "mit vertauschten Zahlen als Probe"
      ],
-     "loesung": "mit der Plusaufgabe (Umkehraufgabe)",
-     "erklaerung": "842 − 357 = 485, Probe: 485 + 357 = 842."
+     "loesung": "mit einer Plusaufgabe zur Probe",
+     "erklaerung": "Das ist die Umkehraufgabe. 842 − 357 = 485, Probe: 485 + 357 = 842."
     },
     {
      "id": "gsch-018",
@@ -3287,12 +3287,12 @@
      "hilfsmittel": "ohne",
      "frage": "Womit misst man die Länge eines Heftes?",
      "optionen": [
-      "mit dem Lineal in cm",
-      "mit der Waage",
-      "mit der Uhr",
-      "in Litern"
+      "mit einem Lineal in cm",
+      "mit einer Waage in kg",
+      "mit einer Uhr in Minuten",
+      "mit einem Becher in Litern"
      ],
-     "loesung": "mit dem Lineal in cm",
+     "loesung": "mit einem Lineal in cm",
      "erklaerung": "Kurze Längen misst man in cm."
     },
     {
@@ -3320,9 +3320,9 @@
      "frage": "Was ist ungefähr 1 km lang?",
      "optionen": [
       "ein Weg von etwa 12 Minuten zu Fuß",
-      "ein Bleistift",
-      "ein Klassenzimmer",
-      "eine Tür"
+      "der Weg von der Tür bis zum Fenster",
+      "die Länge eines langen Autos",
+      "die Höhe von einem Haus"
      ],
      "loesung": "ein Weg von etwa 12 Minuten zu Fuß",
      "erklaerung": "1 km = 1000 m."
@@ -3411,9 +3411,9 @@
      "frage": "Was ist ungefähr 1 cm breit?",
      "optionen": [
       "ein Fingernagel",
-      "ein Fuß",
-      "eine Hand",
-      "ein Arm"
+      "ein Schulheft",
+      "eine Handfläche",
+      "ein Turnschuh"
      ],
      "loesung": "ein Fingernagel",
      "erklaerung": "Stützpunkt: 1 cm ≈ Breite eines Fingernagels."
@@ -3849,9 +3849,9 @@
      "frage": "Welche Einheit passt für das Gewicht eines Elefanten?",
      "optionen": [
       "t (Tonnen)",
-      "g",
-      "mg",
-      "cm"
+      "g (Gramm)",
+      "mg (Milligramm)",
+      "cm (Zentimeter)"
      ],
      "loesung": "t (Tonnen)",
      "erklaerung": "1 t = 1000 kg."
@@ -4172,12 +4172,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was unterscheidet ein Rechteck von einem Quadrat?",
      "optionen": [
-      "Beim Rechteck sind nicht unbedingt alle Seiten gleich lang.",
-      "Ein Rechteck hat 5 Ecken.",
-      "Ein Rechteck ist rund.",
-      "Es gibt keinen Unterschied."
+      "Beim Rechteck können die Seiten verschieden lang sein.",
+      "Beim Rechteck sind immer alle vier Seiten gleich lang.",
+      "Ein Rechteck hat mehr Ecken als ein Quadrat.",
+      "Ein Rechteck hat keine rechten Winkel."
      ],
-     "loesung": "Beim Rechteck sind nicht unbedingt alle Seiten gleich lang.",
+     "loesung": "Beim Rechteck können die Seiten verschieden lang sein.",
      "erklaerung": "Beide haben 4 rechte Winkel."
     },
     {
@@ -4407,12 +4407,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist eine Spiegelachse?",
      "optionen": [
-      "eine Linie, an der man eine Figur spiegeln oder falten kann",
-      "ein Spiegel im Bad",
-      "eine gebogene Linie",
-      "ein Punkt"
+      "eine Linie, an der man falten kann",
+      "eine Linie, die außen um eine Figur geht",
+      "die längste Seite einer Figur",
+      "ein Punkt in der Mitte einer Figur"
      ],
-     "loesung": "eine Linie, an der man eine Figur spiegeln oder falten kann",
+     "loesung": "eine Linie, an der man falten kann",
      "erklaerung": "Beide Seiten sehen gleich aus, nur gespiegelt."
     },
     {
@@ -4486,9 +4486,9 @@
      "frage": "Wo liegt beim Spiegeln ein Punkt, der 3 Kästchen links von der Achse liegt?",
      "optionen": [
       "3 Kästchen rechts von der Achse",
-      "direkt auf der Achse",
-      "6 Kästchen rechts",
-      "3 Kästchen oberhalb"
+      "3 Kästchen links von der Achse",
+      "6 Kästchen rechts von der Achse",
+      "genau auf der Achse"
      ],
      "loesung": "3 Kästchen rechts von der Achse",
      "erklaerung": "Gleicher Abstand auf der anderen Seite."
@@ -4502,9 +4502,9 @@
      "frage": "Hat ein Kreis Spiegelachsen?",
      "optionen": [
       "ja, unendlich viele",
-      "nein, keine",
-      "genau eine",
-      "genau vier"
+      "nein, gar keine",
+      "ja, genau eine",
+      "ja, genau vier"
      ],
      "loesung": "ja, unendlich viele",
      "erklaerung": "Jede Gerade durch den Mittelpunkt ist eine Spiegelachse."
@@ -5082,12 +5082,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was zeigt ein Säulendiagramm?",
      "optionen": [
-      "Anzahlen als unterschiedlich hohe Säulen",
-      "eine Landkarte",
-      "eine Uhrzeit",
-      "eine Rechenaufgabe"
+      "Anzahlen als hohe und niedrige Säulen",
+      "den Weg von einem Ort zu einem anderen",
+      "Wörter in der Reihenfolge des Alphabets",
+      "die Uhrzeit mit zwei Zeigern"
      ],
-     "loesung": "Anzahlen als unterschiedlich hohe Säulen",
+     "loesung": "Anzahlen als hohe und niedrige Säulen",
      "erklaerung": "Je höher die Säule, desto mehr."
     },
     {
@@ -5119,9 +5119,9 @@
      "frage": "Was ist eine Strichliste?",
      "optionen": [
       "eine Liste, in der man mit Strichen zählt",
-      "eine Einkaufsliste",
-      "eine Uhr",
-      "ein Lineal"
+      "eine Liste, in der alles durchgestrichen ist",
+      "eine Liste mit Zahlen in der richtigen Reihenfolge",
+      "ein Blatt mit Linien zum Schreiben"
      ],
      "loesung": "eine Liste, in der man mit Strichen zählt",
      "erklaerung": "Fünf Striche werden gebündelt."

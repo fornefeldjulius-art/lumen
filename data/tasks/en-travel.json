@@ -9,9 +9,9 @@
    "q": "Wie heißt die U-Bahn in London?",
    "options": [
     "the Tube / the Underground",
-    "the U-train",
-    "the metro line",
-    "the deep bus"
+    "the Metro / the City Line",
+    "the Subway / the City Train",
+    "the Tram / the Streetcar"
    ],
    "answer": 0,
    "explain": "In Toronto und Montreal sagt man subway bzw. métro."
@@ -172,13 +172,13 @@
    "modus": "kopf",
    "q": "„to check in“ bedeutet …",
    "options": [
-    "einchecken / sich anmelden",
-    "nachsehen",
-    "bezahlen",
-    "abreisen"
+    "sich anmelden",
+    "sich umsehen",
+    "abreisen",
+    "das Gepäck abholen"
    ],
    "answer": 0,
-   "explain": "Das Gegenteil im Hotel: to check out."
+   "explain": "Man sagt auch „einchecken“. Das Gegenteil im Hotel: to check out."
   },
   {
    "id": "et13",
@@ -199,10 +199,10 @@
    "modus": "kopf",
    "q": "Ein „B&B“ ist …",
    "options": [
-    "eine Pension mit Übernachtung und Frühstück",
-    "ein Bus- und Bahnticket",
-    "eine Bar",
-    "ein Geldautomat"
+    "eine Pension mit Frühstück",
+    "ein Hotel mit Vollpension",
+    "ein Ticket für Bus und Bahn",
+    "eine Bar mit Livemusik"
    ],
    "answer": 0,
    "explain": "B&B = bed and breakfast."
@@ -229,13 +229,13 @@
    "modus": "kopf",
    "q": "„Mind the gap“ in der Londoner U-Bahn heißt …",
    "options": [
-    "Achte auf den Spalt (zwischen Zug und Bahnsteig)",
-    "Denk an die Pause",
+    "Achte auf den Spalt",
     "Halte Abstand zum Fahrer",
-    "Merk dir die Haltestelle"
+    "Bitte zurücktreten",
+    "Achte auf deine Tasche"
    ],
    "answer": 0,
-   "explain": "to mind = auf etwas aufpassen."
+   "explain": "Gemeint ist der Spalt zwischen Zug und Bahnsteig. to mind = auf etwas aufpassen."
   },
   {
    "id": "et17",

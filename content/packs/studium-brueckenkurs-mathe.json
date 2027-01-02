@@ -100,13 +100,13 @@
      "hilfsmittel": "ohne",
      "frage": "Ein Ergebnis sagt: Ein Mensch läuft mit 45 m/s. Was folgt?",
      "optionen": [
-      "Das Ergebnis ist unplausibel; ein Rechen- oder Einheitenfehler ist wahrscheinlich.",
+      "Das ist viel zu schnell.",
       "Das ist eine normale Gehgeschwindigkeit.",
-      "Man muss nur runden.",
-      "Die Einheit ist egal."
+      "Das ist etwas zu langsam für einen Menschen.",
+      "Das ist so schnell wie ein guter Sprinter."
      ],
-     "loesung": "Das Ergebnis ist unplausibel; ein Rechen- oder Einheitenfehler ist wahrscheinlich.",
-     "erklaerung": "45 m/s sind 162 km/h. Menschen gehen etwa 1,4 m/s."
+     "loesung": "Das ist viel zu schnell.",
+     "erklaerung": "Ein Rechen- oder Einheitenfehler ist wahrscheinlich: 45 m/s sind 162 km/h. Menschen gehen etwa 1,4 m/s."
     },
     {
      "id": "bkak-006",
@@ -229,12 +229,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet „notwendig“ in „Gerade zu sein ist notwendig dafür, durch 4 teilbar zu sein“?",
      "optionen": [
-      "Ohne gerade zu sein, kann eine Zahl nicht durch 4 teilbar sein.",
+      "Jede durch 4 teilbare Zahl ist gerade.",
       "Jede gerade Zahl ist durch 4 teilbar.",
-      "Das ist hinreichend.",
-      "Es gibt keinen Zusammenhang."
+      "Manche ungeraden Zahlen sind durch 4 teilbar.",
+      "Keine durch 4 teilbare Zahl ist gerade."
      ],
-     "loesung": "Ohne gerade zu sein, kann eine Zahl nicht durch 4 teilbar sein.",
+     "loesung": "Jede durch 4 teilbare Zahl ist gerade.",
      "erklaerung": "B ist notwendig für A, wenn A ⇒ B gilt."
     },
     {
@@ -256,12 +256,12 @@
      "hilfsmittel": "ohne",
      "frage": "Welche Größenordnung hat die Einwohnerzahl Deutschlands?",
      "optionen": [
-      "etwa 10⁸ (gut 80 Millionen)",
+      "etwa 10⁸",
       "etwa 10⁶",
       "etwa 10¹⁰",
       "etwa 10⁴"
      ],
-     "loesung": "etwa 10⁸ (gut 80 Millionen)",
+     "loesung": "etwa 10⁸",
      "erklaerung": "Gut 80 Millionen sind etwa 8 · 10⁷. Das liegt nah an 10⁸.",
      "geprueft": "2027-01"
     },
@@ -273,13 +273,13 @@
      "hilfsmittel": "ohne",
      "frage": "Ein Prüfling erhält bei der Fläche eines Kreises mit r = 2 cm das Ergebnis 12,6 cm. Was ist falsch?",
      "optionen": [
-      "Die Einheit: Fläche wird in cm² angegeben (und π · 4 ≈ 12,6 cm² stimmt).",
-      "Der Zahlenwert ist viel zu groß.",
-      "Kreise haben keine Fläche.",
-      "Nichts."
+      "Die Einheit ist falsch.",
+      "Der Zahlenwert ist falsch.",
+      "Die Formel ist falsch.",
+      "Der Radius ist falsch."
      ],
-     "loesung": "Die Einheit: Fläche wird in cm² angegeben (und π · 4 ≈ 12,6 cm² stimmt).",
-     "erklaerung": "Einheiten sind Teil des Ergebnisses."
+     "loesung": "Die Einheit ist falsch.",
+     "erklaerung": "Eine Fläche wird in cm² angegeben: π · 4 ≈ 12,6 cm². Einheiten sind Teil des Ergebnisses."
     },
     {
      "id": "bkak-018",
@@ -1355,13 +1355,13 @@
      "hilfsmittel": "ohne",
      "frage": "Warum muss man bei Wurzelgleichungen eine Probe machen?",
      "optionen": [
-      "Quadrieren ist keine Äquivalenzumformung; es können Scheinlösungen entstehen.",
-      "weil Wurzeln immer negativ sind",
-      "weil man sich oft verrechnet",
-      "muss man nicht"
+      "Beim Quadrieren können Scheinlösungen entstehen.",
+      "Beim Quadrieren können Lösungen verloren gehen.",
+      "Beim Wurzelziehen werden alle Zahlen gerundet.",
+      "Wurzelgleichungen haben immer zwei Lösungen."
      ],
-     "loesung": "Quadrieren ist keine Äquivalenzumformung; es können Scheinlösungen entstehen.",
-     "erklaerung": "x = 2 im Beispiel oben ist eine Scheinlösung."
+     "loesung": "Beim Quadrieren können Scheinlösungen entstehen.",
+     "erklaerung": "Beispiel: √x = −2. Quadrieren ergibt x = 4, aber √4 = 2. Also ist x = 4 eine Scheinlösung."
     },
     {
      "id": "bkgl-014",
@@ -1586,13 +1586,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet |a − b| geometrisch?",
      "optionen": [
-      "den Abstand von a und b auf dem Zahlenstrahl",
+      "den Abstand von a und b",
       "die Summe von a und b",
-      "das Produkt",
-      "den Mittelwert"
+      "die Mitte zwischen a und b",
+      "den Abstand von a zur Null"
      ],
-     "loesung": "den Abstand von a und b auf dem Zahlenstrahl",
-     "erklaerung": "Darum ist |a − b| = |b − a|."
+     "loesung": "den Abstand von a und b",
+     "erklaerung": "Gemeint ist der Abstand auf dem Zahlenstrahl. Darum ist |a − b| = |b − a|."
     },
     {
      "id": "bkug-010",
@@ -1978,13 +1978,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was gilt im Thaleskreis?",
      "optionen": [
-      "Ein Dreieck über dem Durchmesser mit dritter Ecke auf dem Kreis ist rechtwinklig.",
+      "Der Winkel über dem Durchmesser ist 90°.",
+      "Der Winkel über dem Durchmesser ist 60°.",
       "Alle Dreiecke im Kreis sind gleichseitig.",
-      "Der Umfang ist immer 2π.",
-      "Die Winkelsumme ist 360°."
+      "Der Winkel über dem Durchmesser ist beliebig."
      ],
-     "loesung": "Ein Dreieck über dem Durchmesser mit dritter Ecke auf dem Kreis ist rechtwinklig.",
-     "erklaerung": "Satz des Thales."
+     "loesung": "Der Winkel über dem Durchmesser ist 90°.",
+     "erklaerung": "Die dritte Ecke des Dreiecks liegt dabei auf dem Kreis (Satz des Thales)."
     },
     {
      "id": "bkge-017",
@@ -2345,13 +2345,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist der Einheitskreis?",
      "optionen": [
-      "ein Kreis mit Radius 1 um den Ursprung; ein Punkt darauf hat die Koordinaten (cos x | sin x)",
-      "ein Kreis mit Umfang 1",
-      "ein Kreis mit Fläche 1",
-      "ein Kreis um (1 | 1)"
+      "ein Kreis mit Radius 1 um den Ursprung",
+      "ein Kreis mit Umfang 1 um den Ursprung",
+      "ein Kreis mit Radius 1 um (1 | 1)",
+      "ein Kreis mit Flächeninhalt 1 um den Ursprung"
      ],
-     "loesung": "ein Kreis mit Radius 1 um den Ursprung; ein Punkt darauf hat die Koordinaten (cos x | sin x)",
-     "erklaerung": "Damit lassen sich sin und cos für alle Winkel definieren."
+     "loesung": "ein Kreis mit Radius 1 um den Ursprung",
+     "erklaerung": "Ein Punkt darauf hat die Koordinaten (cos x | sin x). Damit lassen sich sin und cos für alle Winkel definieren."
     },
     {
      "id": "bktr-019",
@@ -2647,12 +2647,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist eine Funktion?",
      "optionen": [
-      "eine Zuordnung, die jedem x aus dem Definitionsbereich genau ein y zuordnet",
-      "jede Gleichung mit x und y",
-      "eine Gerade",
-      "eine Tabelle mit Zahlen"
+      "Zu jedem x gehört genau ein y.",
+      "Zu jedem y gehört genau ein x.",
+      "Zu jedem x gehören mehrere y.",
+      "Der Graph ist eine gerade Linie."
      ],
-     "loesung": "eine Zuordnung, die jedem x aus dem Definitionsbereich genau ein y zuordnet",
+     "loesung": "Zu jedem x gehört genau ein y.",
      "erklaerung": "Ein Kreis ist deshalb kein Funktionsgraph."
     },
     {
@@ -3170,13 +3170,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was besagt der Hauptsatz der Differenzial- und Integralrechnung?",
      "optionen": [
-      "Das Integral von a bis b über f ist F(b) − F(a) für jede Stammfunktion F.",
-      "Jede Funktion ist integrierbar.",
-      "Ableitung und Integral sind dasselbe.",
-      "Integrale sind immer positiv."
+      "Das Integral von a bis b ist F(b) − F(a).",
+      "Das Integral von a bis b ist F(a) − F(b).",
+      "Das Integral von a bis b ist f(b) − f(a).",
+      "Das Integral von a bis b ist F(b) + F(a)."
      ],
-     "loesung": "Das Integral von a bis b über f ist F(b) − F(a) für jede Stammfunktion F.",
-     "erklaerung": "Integrieren kehrt das Ableiten um."
+     "loesung": "Das Integral von a bis b ist F(b) − F(a).",
+     "erklaerung": "F ist irgendeine Stammfunktion von f. Integrieren kehrt das Ableiten um."
     },
     {
      "id": "bkin-015",
@@ -3198,9 +3198,9 @@
      "frage": "Welche Fläche hat das Integral von 0 bis 2 über (−3) dx?",
      "optionen": [
       "Das Integral ist −6, die Fläche 6.",
-      "Fläche −6",
-      "Fläche 0",
-      "Fläche 3"
+      "Das Integral ist 6, die Fläche −6.",
+      "Das Integral ist −6, die Fläche −6.",
+      "Das Integral ist −3, die Fläche 3."
      ],
      "loesung": "Das Integral ist −6, die Fläche 6.",
      "erklaerung": "Unter der x-Achse ist das Integral negativ."
@@ -3291,8 +3291,8 @@
      "frage": "Was gibt ein bestimmtes Integral anschaulich an?",
      "optionen": [
       "die orientierte Fläche zwischen Graph und x-Achse",
-      "die Steigung des Graphen",
-      "die Nullstellen",
+      "die Steigung des Graphen an einer Stelle",
+      "die Länge des Graphen zwischen zwei Punkten",
       "den höchsten Funktionswert"
      ],
      "loesung": "die orientierte Fläche zwischen Graph und x-Achse",
@@ -3565,12 +3565,12 @@
      "hilfsmittel": "ohne",
      "frage": "Wann hat ein quadratisches LGS genau eine Lösung?",
      "optionen": [
-      "wenn die Determinante der Koeffizientenmatrix ≠ 0 ist",
-      "wenn alle Einträge positiv sind",
-      "wenn b = 0 ist",
-      "immer"
+      "wenn die Determinante nicht 0 ist",
+      "wenn die Determinante 0 ist",
+      "wenn alle rechten Seiten 0 sind",
+      "wenn alle Koeffizienten positiv sind"
      ],
-     "loesung": "wenn die Determinante der Koeffizientenmatrix ≠ 0 ist",
+     "loesung": "wenn die Determinante nicht 0 ist",
      "erklaerung": "det ≠ 0 ⇔ Matrix invertierbar."
     },
     {
@@ -3784,13 +3784,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet lineare Unabhängigkeit dreier Vektoren im ℝ³?",
      "optionen": [
-      "Keiner lässt sich als Linearkombination der anderen schreiben; sie spannen den Raum auf.",
-      "Sie sind alle gleich lang.",
-      "Sie stehen paarweise senkrecht.",
-      "Ihr Skalarprodukt ist 1."
+      "Keiner lässt sich aus den anderen bilden.",
+      "Alle drei stehen senkrecht aufeinander.",
+      "Alle drei sind verschieden lang.",
+      "Alle drei liegen in einer Ebene."
      ],
-     "loesung": "Keiner lässt sich als Linearkombination der anderen schreiben; sie spannen den Raum auf.",
-     "erklaerung": "Prüfung z. B. über die Determinante ≠ 0."
+     "loesung": "Keiner lässt sich aus den anderen bilden.",
+     "erklaerung": "Keiner ist eine Linearkombination der anderen, sie spannen den Raum auf. Prüfung z. B. über die Determinante ≠ 0."
     },
     {
      "id": "bkve-017",
@@ -4033,13 +4033,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was misst der Korrelationskoeffizient r?",
      "optionen": [
-      "die Stärke eines linearen Zusammenhangs zweier Merkmale (−1 bis 1)",
-      "die Ursache eines Zusammenhangs",
-      "den Mittelwert",
-      "die Anzahl der Daten"
+      "wie stark ein linearer Zusammenhang ist",
+      "was die Ursache eines Zusammenhangs ist",
+      "wie steil die Ausgleichsgerade ist",
+      "wie weit die Werte vom Mittelwert abweichen"
      ],
-     "loesung": "die Stärke eines linearen Zusammenhangs zweier Merkmale (−1 bis 1)",
-     "erklaerung": "Korrelation ist keine Kausalität."
+     "loesung": "wie stark ein linearer Zusammenhang ist",
+     "erklaerung": "r liegt zwischen −1 und 1. Korrelation ist keine Kausalität."
     },
     {
      "id": "bkst-018",
@@ -4049,11 +4049,11 @@
      "hilfsmittel": "ohne",
      "frage": "Eine hohe Korrelation beweist, dass ein Merkmal das andere verursacht.",
      "optionen": [
-      "Korrelation zeigt nur einen Zusammenhang, keine Ursache.",
-      "Korrelation ist immer kausal.",
-      "Korrelation gibt es nur bei Zufall."
+      "Sie zeigt nur einen Zusammenhang.",
+      "Erst eine negative Korrelation beweist es.",
+      "Sie zeigt nur, dass beide Merkmale gleich groß sind."
      ],
-     "begruendung": "Korrelation zeigt nur einen Zusammenhang, keine Ursache.",
+     "begruendung": "Sie zeigt nur einen Zusammenhang.",
      "loesung": false,
      "erklaerung": "Beispiel: Eisverkauf und Sonnenbrand hängen beide vom Wetter ab."
     },

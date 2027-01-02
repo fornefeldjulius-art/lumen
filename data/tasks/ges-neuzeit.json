@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was bedeutet Absolutismus?",
    "options": [
-    "Ein Herrscher regiert mit unbeschränkter Macht.",
-    "Das Volk wählt das Parlament.",
-    "Die Kirche regiert allein.",
-    "Es gibt keinen Herrscher."
+    "Ein Herrscher hat die ganze Macht.",
+    "Das Volk wählt den Herrscher auf Zeit.",
+    "Adel und König regieren gemeinsam.",
+    "Die Kirche bestimmt die Gesetze im Land."
    ],
    "answer": 0,
    "explain": "Bekanntes Beispiel: Ludwig XIV., der „Sonnenkönig“."
@@ -98,13 +98,13 @@
    "modus": "kopf",
    "q": "Wofür steht die Aufklärung?",
    "options": [
-    "für den Gebrauch der eigenen Vernunft statt blindem Glauben an Autoritäten",
-    "für mehr Licht in Kirchen",
-    "für die Rückkehr zum Mittelalter",
-    "für absolute Herrscher"
+    "für den Gebrauch der eigenen Vernunft",
+    "für den festen Glauben an die Bibel",
+    "für die Treue zum König und zum Adel",
+    "für die Rückkehr zur Kunst der Antike"
    ],
    "answer": 0,
-   "explain": "Immanuel Kant: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“"
+   "explain": "Man sollte Autoritäten nicht blind glauben. Immanuel Kant: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“"
   },
   {
    "id": "gne08",
@@ -114,9 +114,9 @@
    "q": "Mit welchem Ereignis begann 1789 die Französische Revolution?",
    "options": [
     "mit dem Sturm auf die Bastille",
+    "mit der Hinrichtung des Königs",
     "mit der Krönung Napoleons",
-    "mit dem Bau von Versailles",
-    "mit der Entdeckung Amerikas"
+    "mit der Schlacht bei Waterloo"
    ],
    "answer": 0,
    "explain": "Der 14. Juli ist bis heute Nationalfeiertag in Frankreich."
@@ -173,13 +173,13 @@
    "modus": "kopf",
    "q": "Wer umsegelte als Erster mit seiner Flotte die Welt (Expedition 1519–1522)?",
    "options": [
-    "die Expedition von Ferdinand Magellan",
-    "Kolumbus",
-    "James Cook",
-    "Marco Polo"
+    "die Flotte von Ferdinand Magellan",
+    "die Flotte von Christoph Kolumbus",
+    "die Flotte von Vasco da Gama",
+    "die Flotte von James Cook"
    ],
    "answer": 0,
-   "explain": "Magellan selbst starb unterwegs, sein Schiff kehrte zurück."
+   "explain": "Magellan selbst starb unterwegs. Nur eins von fünf Schiffen kehrte zurück."
   },
   {
    "id": "gne13",
@@ -188,13 +188,13 @@
    "modus": "kopf",
    "q": "Was waren die Folgen der Entdeckungen für die Bewohner Amerikas?",
    "options": [
-    "Eroberung, Krankheiten und Versklavung, viele Menschen starben",
-    "sie wurden reicher",
-    "nichts änderte sich",
-    "sie eroberten Europa"
+    "Viele starben an Krankheiten und Gewalt.",
+    "Viele wurden durch den Handel wohlhabend.",
+    "Die meisten zogen freiwillig nach Europa.",
+    "Sie behielten ihr Land und ihre Herrscher."
    ],
    "answer": 0,
-   "explain": "Eingeschleppte Krankheiten wie Pocken töteten Millionen."
+   "explain": "Dazu kamen Eroberung und Versklavung. Eingeschleppte Krankheiten wie Pocken töteten Millionen."
   },
   {
    "id": "gne14",
@@ -203,13 +203,13 @@
    "modus": "kopf",
    "q": "Was regelte der Augsburger Religionsfrieden 1555?",
    "options": [
-    "Der Landesherr bestimmte die Konfession seiner Untertanen.",
-    "Alle mussten katholisch werden.",
-    "Die Reformation wurde verboten.",
-    "Kirche und Staat wurden getrennt."
+    "Der Landesherr bestimmte die Konfession.",
+    "Jeder durfte seine Konfession frei wählen.",
+    "Der Kaiser bestimmte die Konfession aller.",
+    "Alle Länder mussten katholisch bleiben."
    ],
    "answer": 0,
-   "explain": "Grundsatz: „Wessen Land, dessen Religion“ (cuius regio, eius religio)."
+   "explain": "Sie galt dann auch für die Untertanen: „Wessen Land, dessen Religion“ (cuius regio, eius religio)."
   },
   {
    "id": "gne15",
@@ -273,13 +273,13 @@
    "modus": "kopf",
    "q": "Was war die Renaissance?",
    "options": [
-    "die „Wiedergeburt“ antiker Kunst und Wissenschaft ab etwa 1400",
-    "eine Krankheit",
-    "ein Krieg",
-    "eine Kirchenspaltung"
+    "die „Wiedergeburt“ der Antike",
+    "die Erneuerung der Kirche durch Luther",
+    "die Entdeckung neuer Erdteile",
+    "die Zeit der absoluten Könige"
    ],
    "answer": 0,
-   "explain": "Berühmte Künstler: Leonardo da Vinci, Michelangelo."
+   "explain": "Ab etwa 1400 entdeckte man antike Kunst und Wissenschaft neu. Berühmte Künstler: Leonardo da Vinci, Michelangelo."
   }
  ]
 }

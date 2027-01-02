@@ -166,9 +166,9 @@
      "hoertext": "h-camp",
      "optionen": [
       "an advert for a summer camp",
-      "a news report",
-      "a weather forecast",
-      "a phone call"
+      "a report about a summer camp",
+      "a letter from a camper",
+      "a weather forecast for July"
      ],
      "loesung": "an advert for a summer camp",
      "erklaerung": "Adverts try to persuade listeners."
@@ -216,13 +216,13 @@
      "frage": "What did the camper like best?",
      "hoertext": "h-camp",
      "optionen": [
-      "sleeping under the stars and making new friends",
-      "the food",
-      "using her phone all day",
-      "the long bus journey"
+      "sleeping under the stars",
+      "canoeing on the lake",
+      "learning to build a fire",
+      "the food at the camp"
      ],
-     "loesung": "sleeping under the stars and making new friends",
-     "erklaerung": "Listen carefully to the second speaker."
+     "loesung": "sleeping under the stars",
+     "erklaerung": "She also liked making new friends. Listen carefully to the second speaker."
     },
     {
      "id": "meli-011",
@@ -250,12 +250,12 @@
      "frage": "How much does the camp cost?",
      "hoertext": "h-camp",
      "optionen": [
-      "900 Canadian dollars including meals",
+      "900 Canadian dollars with meals",
       "900 Canadian dollars without meals",
-      "90 Canadian dollars",
-      "1,900 US dollars"
+      "900 US dollars with all meals included",
+      "90 Canadian dollars per day"
      ],
-     "loesung": "900 Canadian dollars including meals",
+     "loesung": "900 Canadian dollars with meals",
      "erklaerung": "“nine hundred Canadian dollars, including all meals”."
     },
     {
@@ -267,12 +267,12 @@
      "frage": "Where does Chloe volunteer?",
      "hoertext": "h-volunteer",
      "optionen": [
-      "at a beach clean-up group in Sydney",
-      "at an animal hospital",
-      "in a school canteen",
-      "at a surf school"
+      "with a beach clean-up group",
+      "at a hospital for turtles",
+      "at a surf school for children",
+      "at a school canteen in Sydney"
      ],
-     "loesung": "at a beach clean-up group in Sydney",
+     "loesung": "with a beach clean-up group",
      "erklaerung": "Global understanding."
     },
     {
@@ -285,9 +285,9 @@
      "hoertext": "h-volunteer",
      "optionen": [
       "She saw a turtle with plastic around its neck.",
-      "Her parents made her do it.",
-      "She wanted to win a prize.",
-      "Her school offered credits."
+      "Her teacher told her about the plastic in the ocean.",
+      "Her friends were already members of the group.",
+      "She wanted to meet people at the beach."
      ],
      "loesung": "She saw a turtle with plastic around its neck.",
      "erklaerung": "Listen for the reason."
@@ -302,9 +302,9 @@
      "hoertext": "h-volunteer",
      "optionen": [
       "every second Sunday",
-      "every Sunday",
-      "twice a week",
-      "once a year"
+      "every Sunday morning",
+      "twice every Sunday",
+      "every second Saturday"
      ],
      "loesung": "every second Sunday",
      "erklaerung": "“Every second Sunday” = alle zwei Wochen sonntags."
@@ -374,13 +374,13 @@
      "hilfsmittel": "mit",
      "frage": "Why should you be careful with numbers in listening tasks?",
      "optionen": [
-      "Similar numbers (fifteen/fifty, 3:30/3:00) are often used as distractors.",
-      "Numbers are never important.",
-      "Numbers are always said twice.",
-      "Numbers are only in adverts."
+      "Similar numbers are often used to trick you.",
+      "The speakers often make mistakes with numbers.",
+      "Numbers are only mentioned at the very end.",
+      "Numbers are pronounced differently in tests."
      ],
-     "loesung": "Similar numbers (fifteen/fifty, 3:30/3:00) are often used as distractors.",
-     "erklaerung": "Write numbers down immediately as digits."
+     "loesung": "Similar numbers are often used to trick you.",
+     "erklaerung": "Examples are fifteen/fifty or 3:30/3:00. Write numbers down immediately as digits."
     },
     {
      "id": "meli-020",
@@ -418,12 +418,12 @@
      "frage": "What problem did Priya notice?",
      "text": "t-inventors",
      "optionen": [
-      "A lot of food was thrown away in her school canteen.",
-      "Her school had no canteen.",
-      "Students were always hungry.",
-      "The canteen was too expensive."
+      "A lot of food was thrown away.",
+      "The food was not healthy enough.",
+      "The queue was too long at lunchtime.",
+      "Many students could not pay for lunch."
      ],
-     "loesung": "A lot of food was thrown away in her school canteen.",
+     "loesung": "A lot of food was thrown away.",
      "erklaerung": "ll. 1–2."
     },
     {
@@ -452,13 +452,13 @@
      "frage": "How does the app work?",
      "text": "t-inventors",
      "optionen": [
-      "Students tap a button in the morning so the cooks know how many will eat.",
-      "It orders food from restaurants.",
-      "It counts the calories in each meal.",
-      "It sends photos of food to parents."
+      "It tells the cooks how many students will eat.",
+      "It tells the students what is for lunch today.",
+      "It tells parents what their children have eaten.",
+      "It lets students pay for their lunch by phone."
      ],
-     "loesung": "Students tap a button in the morning so the cooks know how many will eat.",
-     "erklaerung": "ll. 3–6."
+     "loesung": "It tells the cooks how many students will eat.",
+     "erklaerung": "Students tap a button in the morning, ll. 3–6."
     },
     {
      "id": "merd-004",
@@ -470,9 +470,9 @@
      "text": "t-inventors",
      "optionen": [
       "Food waste had dropped by almost half.",
-      "The canteen closed.",
-      "Food waste doubled.",
-      "The app stopped working."
+      "Twice as many students ate in the canteen.",
+      "Food waste had disappeared completely.",
+      "The food had become cheaper."
      ],
      "loesung": "Food waste had dropped by almost half.",
      "erklaerung": "ll. 6–7."
@@ -486,13 +486,13 @@
      "frage": "What did Priya’s idea win?",
      "text": "t-inventors",
      "optionen": [
-      "a national competition for young inventors",
-      "a cooking contest",
-      "a football trophy",
-      "nothing"
+      "a competition for young inventors",
+      "a competition for school canteens",
+      "a prize for the best school in the country",
+      "a cooking contest for teenagers"
      ],
-     "loesung": "a national competition for young inventors",
-     "erklaerung": "ll. 7–8."
+     "loesung": "a competition for young inventors",
+     "erklaerung": "It was a national competition, ll. 7–8."
     },
     {
      "id": "merd-006",
@@ -503,13 +503,13 @@
      "frage": "What does Priya mean by “We just needed to ask the right question”?",
      "text": "t-inventors",
      "optionen": [
-      "Good ideas come from understanding the problem, not from expensive technology.",
-      "They needed to ask the teacher for permission.",
-      "The app asks students many questions.",
-      "She did not know the answer."
+      "Understanding the problem was the key.",
+      "The teachers had asked the wrong questions.",
+      "The students had too many questions about it.",
+      "She should have asked for more money."
      ],
-     "loesung": "Good ideas come from understanding the problem, not from expensive technology.",
-     "erklaerung": "Inferring meaning from a quotation."
+     "loesung": "Understanding the problem was the key.",
+     "erklaerung": "Good ideas do not need expensive technology. You infer this meaning from the quotation."
     },
     {
      "id": "merd-007",
@@ -520,12 +520,12 @@
      "frage": "What is Priya’s next project about?",
      "text": "t-inventors",
      "optionen": [
-      "why so many school uniforms are thrown away",
-      "building a new canteen",
-      "selling the app",
-      "growing vegetables"
+      "why school uniforms are thrown away",
+      "how school uniforms can be made cheaper",
+      "how other schools can use her app",
+      "why students do not like their uniforms"
      ],
-     "loesung": "why so many school uniforms are thrown away",
+     "loesung": "why school uniforms are thrown away",
      "erklaerung": "ll. 10–11."
     },
     {
@@ -554,8 +554,8 @@
      "text": "t-inventors",
      "optionen": [
       "creative",
-      "lazy",
-      "rude",
+      "impatient",
+      "careless",
       "shy"
      ],
      "loesung": "creative",
@@ -609,12 +609,12 @@
      "hilfsmittel": "mit",
      "frage": "What does “not in the text” mean in a true/false/not given task?",
      "optionen": [
-      "The text gives no information about it.",
-      "The statement is false.",
-      "The statement is true.",
-      "The text is missing."
+      "The text does not say anything about it.",
+      "The text says the opposite of the statement.",
+      "The text says it, but in other words.",
+      "The statement is wrong in real life."
      ],
-     "loesung": "The text gives no information about it.",
+     "loesung": "The text does not say anything about it.",
      "erklaerung": "Do not use your own knowledge to answer."
     },
     {
@@ -641,12 +641,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a headline?",
      "optionen": [
-      "the title of a newspaper or magazine article",
-      "the last line of a text",
-      "a footnote",
-      "a picture"
+      "the title of an article",
+      "the first paragraph of an article",
+      "the text under a picture",
+      "the name of a newspaper"
      ],
-     "loesung": "the title of a newspaper or magazine article",
+     "loesung": "the title of an article",
      "erklaerung": "Headlines summarize the main idea."
     },
     {
@@ -674,12 +674,12 @@
      "hilfsmittel": "mit",
      "frage": "Why should you underline key words in the questions?",
      "optionen": [
-      "to find the matching information in the text quickly",
-      "to make the page look nice",
-      "because teachers like colours",
-      "to count the words"
+      "to find the right place in the text faster",
+      "to learn new words for the next test",
+      "to show the teacher that you have read them",
+      "to remember the questions after the test"
      ],
-     "loesung": "to find the matching information in the text quickly",
+     "loesung": "to find the right place in the text faster",
      "erklaerung": "Key words often appear in the text in a similar form."
     },
     {
@@ -690,13 +690,13 @@
      "hilfsmittel": "mit",
      "frage": "In reading tasks, you always have to answer in complete sentences.",
      "optionen": [
-      "Often short answers or key words are enough; follow the instructions.",
-      "Always write a paragraph.",
-      "Never write anything."
+      "Key words are often enough.",
+      "You should always write a paragraph.",
+      "You should only answer with yes or no."
      ],
-     "begruendung": "Often short answers or key words are enough; follow the instructions.",
+     "begruendung": "Key words are often enough.",
      "loesung": false,
-     "erklaerung": "Read the task: “Answer in note form” means key words."
+     "erklaerung": "Follow the instructions: “Answer in note form” means key words."
     },
     {
      "id": "merd-018",
@@ -723,13 +723,13 @@
      "frage": "In the article, what does “bin” (l. 11) mean?",
      "text": "t-inventors",
      "optionen": [
-      "rubbish container (Mülleimer)",
-      "a box for books",
-      "a cupboard",
-      "a school bag"
+      "rubbish container",
+      "second-hand shop",
+      "washing machine",
+      "school cupboard"
      ],
-     "loesung": "rubbish container (Mülleimer)",
-     "erklaerung": "British English: bin; American English: trash can."
+     "loesung": "rubbish container",
+     "erklaerung": "In German: Mülleimer. British English: bin; American English: trash can."
     },
     {
      "id": "merd-020",
@@ -740,12 +740,12 @@
      "frage": "What is the main purpose of the article?",
      "text": "t-inventors",
      "optionen": [
-      "to inform readers about a young inventor and her idea",
-      "to sell an app",
-      "to complain about school food",
-      "to tell a fairy tale"
+      "to inform readers about a young inventor",
+      "to persuade readers to buy a new app",
+      "to complain about the food in schools",
+      "to explain how to program an app"
      ],
-     "loesung": "to inform readers about a young inventor and her idea",
+     "loesung": "to inform readers about a young inventor",
      "erklaerung": "Magazine articles often inform and entertain."
     }
    ],
@@ -807,9 +807,9 @@
      "frage": "Which phrase starts a formal email?",
      "optionen": [
       "I am writing to enquire about …",
-      "What’s up?",
-      "Guess what!",
-      "Hey there!"
+      "Just a quick question about …",
+      "How are things with you?",
+      "Guess what happened to me yesterday!"
      ],
      "loesung": "I am writing to enquire about …",
      "erklaerung": "Formal: clear purpose in the first sentence."
@@ -839,9 +839,9 @@
      "frage": "Which phrase ends a formal letter politely?",
      "optionen": [
       "I look forward to hearing from you.",
-      "Write back soon, ok?",
-      "Bye!",
-      "Hugs and kisses"
+      "Write back soon and take care!",
+      "Can’t wait to hear from you!",
+      "That’s all for now, bye!"
      ],
      "loesung": "I look forward to hearing from you.",
      "erklaerung": "Followed by “Yours sincerely/faithfully,” and your name."
@@ -854,12 +854,12 @@
      "hilfsmittel": "mit",
      "frage": "What should you do if a writing task lists several points to include?",
      "optionen": [
-      "cover every point in its own paragraph or sentence",
-      "choose only your favourite point",
-      "write a poem",
-      "ignore the points"
+      "write something about every point",
+      "write a lot about the easiest point",
+      "choose the two most interesting points",
+      "copy the points into your text"
      ],
-     "loesung": "cover every point in its own paragraph or sentence",
+     "loesung": "write something about every point",
      "erklaerung": "Missing points cost marks."
     },
     {
@@ -897,9 +897,9 @@
      "frage": "Which sentence is a polite request?",
      "optionen": [
       "Would it be possible to change my booking?",
-      "Change my booking now.",
-      "You must change my booking.",
-      "I want a change."
+      "You need to change my booking today.",
+      "Why didn’t you change my booking?",
+      "I want you to change my booking."
      ],
      "loesung": "Would it be possible to change my booking?",
      "erklaerung": "Modal verbs make requests polite."
@@ -912,12 +912,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a subject line in an email?",
      "optionen": [
-      "a short summary of what the email is about",
-      "the greeting",
-      "the signature",
-      "the first paragraph"
+      "It says what the email is about.",
+      "It says who has written the email.",
+      "It is the first sentence of the email.",
+      "It says hello to the reader."
      ],
-     "loesung": "a short summary of what the email is about",
+     "loesung": "It says what the email is about.",
      "erklaerung": "Example: “Question about the summer camp”."
     },
     {
@@ -929,9 +929,9 @@
      "frage": "Which phrase can you use to ask for information?",
      "optionen": [
       "Could you tell me …?",
-      "Tell me!",
-      "I know already.",
-      "Never mind."
+      "You must tell me …",
+      "Let me tell you …",
+      "I already know that …"
      ],
      "loesung": "Could you tell me …?",
      "erklaerung": "Also: I would like to know …"
@@ -944,12 +944,12 @@
      "hilfsmittel": "mit",
      "frage": "Which phrase introduces a complaint politely?",
      "optionen": [
-      "I am writing to complain about the poor service I received.",
-      "Your service is rubbish!",
-      "You idiots!",
-      "Whatever, fix it."
+      "I am writing to complain about the poor service.",
+      "Your service was rubbish and I want my money back now!",
+      "I am writing to thank you for the excellent service.",
+      "Why is your service always so terrible?"
      ],
-     "loesung": "I am writing to complain about the poor service I received.",
+     "loesung": "I am writing to complain about the poor service.",
      "erklaerung": "Stay polite even when complaining."
     },
     {
@@ -976,13 +976,13 @@
      "hilfsmittel": "mit",
      "frage": "In formal letters you should use contractions like “I’m” and “don’t”.",
      "optionen": [
-      "Formal letters use full forms like “I am” and “do not”.",
-      "Contractions are always more polite.",
-      "Contractions are required."
+      "Formal letters use full forms.",
+      "Contractions are only used for numbers.",
+      "Contractions are wrong in every text."
      ],
-     "begruendung": "Formal letters use full forms like “I am” and “do not”.",
+     "begruendung": "Formal letters use full forms.",
      "loesung": false,
-     "erklaerung": "In informal emails, contractions are fine."
+     "erklaerung": "Write “I am” and “do not”. In informal emails, contractions are fine."
     },
     {
      "id": "mewm-015",
@@ -992,13 +992,13 @@
      "hilfsmittel": "mit",
      "frage": "What do you write in the first paragraph of a reply to a friend?",
      "optionen": [
-      "thanks for their message and a reaction to their news",
-      "your address",
-      "a list of complaints",
-      "the weather forecast only"
+      "a reaction to your friend’s news",
+      "the reason why you have to stop now",
+      "your full name, age and address",
+      "a summary of your friend’s email"
      ],
-     "loesung": "thanks for their message and a reaction to their news",
-     "erklaerung": "Then answer their questions."
+     "loesung": "a reaction to your friend’s news",
+     "erklaerung": "You can also say thank you for the message. Then answer their questions."
     },
     {
      "id": "mewm-016",
@@ -1009,9 +1009,9 @@
      "frage": "Which phrase can you use to give advice in an email to a friend?",
      "optionen": [
       "If I were you, I would …",
-      "You must do this now.",
-      "I don’t care.",
-      "That’s your problem."
+      "I would like to apologise for …",
+      "I am looking forward to …",
+      "I can’t stand it when …"
      ],
      "loesung": "If I were you, I would …",
      "erklaerung": "Friendly advice: Why don’t you …? / You could …"
@@ -1024,12 +1024,12 @@
      "hilfsmittel": "mit",
      "frage": "What does “P.S.” mean at the end of an email?",
      "optionen": [
-      "something added after the main message",
-      "please sign",
-      "private secret",
-      "the subject"
+      "something you add after the end",
+      "a greeting before your name",
+      "a person who gets a copy",
+      "a file that you attach"
      ],
-     "loesung": "something added after the main message",
+     "loesung": "something you add after the end",
      "erklaerung": "From Latin: post scriptum."
     },
     {
@@ -1077,9 +1077,9 @@
      "frage": "Which phrase can you use to apologise in an email?",
      "optionen": [
       "I am sorry for not replying sooner.",
-      "Sorry not sorry.",
-      "It is your fault.",
-      "Whatever."
+      "I am sorry, but that is your own fault.",
+      "I am sorry to hear that you are ill.",
+      "I would be sorry to miss the party."
      ],
      "loesung": "I am sorry for not replying sooner.",
      "erklaerung": "Also: I apologise for any inconvenience (formal)."
@@ -1150,13 +1150,13 @@
      "hilfsmittel": "mit",
      "frage": "What is typical of a report?",
      "optionen": [
-      "facts in a clear order, answering who, what, where, when and why",
-      "personal feelings and jokes",
-      "rhymes",
-      "dialogues only"
+      "facts in a clear order",
+      "feelings and personal opinions",
+      "a surprising ending",
+      "arguments for and against"
      ],
-     "loesung": "facts in a clear order, answering who, what, where, when and why",
-     "erklaerung": "Reports are objective."
+     "loesung": "facts in a clear order",
+     "erklaerung": "It answers who, what, where, when and why. Reports are objective."
     },
     {
      "id": "mewt-005",
@@ -1182,13 +1182,13 @@
      "hilfsmittel": "mit",
      "frage": "What makes a story exciting?",
      "optionen": [
-      "a clear conflict, suspense and vivid descriptions",
-      "a list of facts",
-      "no characters",
-      "only one sentence"
+      "a conflict and some suspense",
+      "many facts about the setting",
+      "a summary at the beginning",
+      "long descriptions of every character"
      ],
-     "loesung": "a clear conflict, suspense and vivid descriptions",
-     "erklaerung": "Show feelings with actions: Her hands were shaking."
+     "loesung": "a conflict and some suspense",
+     "erklaerung": "Vivid descriptions help too. Show feelings with actions: Her hands were shaking."
     },
     {
      "id": "mewt-007",
@@ -1198,12 +1198,12 @@
      "hilfsmittel": "mit",
      "frage": "Which sentence creates suspense?",
      "optionen": [
-      "Suddenly, the lights went out and someone screamed.",
-      "It was a normal day.",
-      "I went home and ate dinner.",
-      "The weather was fine."
+      "Suddenly, the lights went out.",
+      "In the evening, they turned off the lights.",
+      "The house had large windows and a garden.",
+      "After dinner, they watched a film."
      ],
-     "loesung": "Suddenly, the lights went out and someone screamed.",
+     "loesung": "Suddenly, the lights went out.",
      "erklaerung": "Words like “suddenly” and short sentences build tension."
     },
     {
@@ -1241,12 +1241,12 @@
      "hilfsmittel": "mit",
      "frage": "Which conclusion is strongest?",
      "optionen": [
-      "All in all, a later school start would help students learn better, so schools should try it.",
-      "That’s it.",
-      "I don’t know.",
-      "Some people think this, some think that."
+      "All in all, schools should try a later start.",
+      "All in all, there are many different opinions on this.",
+      "Another good argument is that buses are less crowded.",
+      "That is all I can say about this topic."
      ],
-     "loesung": "All in all, a later school start would help students learn better, so schools should try it.",
+     "loesung": "All in all, schools should try a later start.",
      "erklaerung": "Repeat your opinion and give a final thought."
     },
     {
@@ -1257,12 +1257,12 @@
      "hilfsmittel": "mit",
      "frage": "What does “show, don’t tell” mean in creative writing?",
      "optionen": [
-      "describe actions and details instead of naming feelings directly",
-      "use only dialogue",
-      "write very short texts",
-      "tell the reader the ending first"
+      "describe actions instead of naming feelings",
+      "use pictures instead of a written text",
+      "tell the reader the most important facts first",
+      "write only what the characters say"
      ],
-     "loesung": "describe actions and details instead of naming feelings directly",
+     "loesung": "describe actions instead of naming feelings",
      "erklaerung": "“Her knees were shaking” instead of “She was afraid”."
     },
     {
@@ -1275,8 +1275,8 @@
      "optionen": [
       "fascinating",
       "good",
-      "ok",
-      "thing"
+      "fine",
+      "okay"
      ],
      "loesung": "fascinating",
      "erklaerung": "Varied vocabulary improves your mark."
@@ -1290,8 +1290,8 @@
      "frage": "In an opinion text, you should give reasons for your opinion.",
      "optionen": [
       "Opinions without reasons are not convincing.",
-      "Reasons are not allowed.",
-      "Only facts are allowed, no opinions."
+      "Reasons turn your opinion into a proven fact.",
+      "Without reasons, the text has no introduction."
      ],
      "begruendung": "Opinions without reasons are not convincing.",
      "loesung": true,
@@ -1305,13 +1305,13 @@
      "hilfsmittel": "mit",
      "frage": "What belongs in the first sentence of a report for the school website?",
      "optionen": [
-      "the most important facts: what happened, when and where",
-      "a joke",
-      "your opinion of the teachers",
-      "a poem"
+      "what happened, when and where",
+      "how you felt about the event",
+      "why everybody should come next time",
+      "who helped to write the report"
      ],
-     "loesung": "the most important facts: what happened, when and where",
-     "erklaerung": "Readers want the key facts first."
+     "loesung": "what happened, when and where",
+     "erklaerung": "These are the most important facts. Readers want the key facts first."
     },
     {
      "id": "mewt-014",
@@ -1347,13 +1347,13 @@
      "hilfsmittel": "mit",
      "frage": "How do you continue a story given in an exam?",
      "optionen": [
-      "keep the characters, setting and style and develop the conflict",
-      "start a completely new story",
-      "write a summary",
-      "change the names of all characters"
+      "keep the characters and the style",
+      "explain what the story means",
+      "start again with new characters",
+      "retell the beginning in your own words"
      ],
-     "loesung": "keep the characters, setting and style and develop the conflict",
-     "erklaerung": "Your continuation must fit the beginning."
+     "loesung": "keep the characters and the style",
+     "erklaerung": "Keep the setting too and develop the conflict. Your continuation must fit the beginning."
     },
     {
      "id": "mewt-017",
@@ -1460,13 +1460,13 @@
      "frage": "What will the guests do in the mornings?",
      "text": "t-austausch",
      "optionen": [
-      "go to lessons with their host brothers or sisters",
-      "go on trips",
-      "sleep late",
-      "work in a factory"
+      "go to lessons",
+      "visit museums",
+      "stay with the host parents",
+      "practise German in a course"
      ],
-     "loesung": "go to lessons with their host brothers or sisters",
-     "erklaerung": "Z. 2 f."
+     "loesung": "go to lessons",
+     "erklaerung": "They go with their host brothers or sisters, Z. 2 f."
     },
     {
      "id": "memd2-003",
@@ -1477,12 +1477,12 @@
      "frage": "Which afternoon trip is mentioned?",
      "text": "t-austausch",
      "optionen": [
-      "a visit to the chocolate museum",
-      "a football match",
-      "a boat trip",
-      "a concert"
+      "to the chocolate museum",
+      "to the town hall",
+      "to the swimming pool",
+      "to a football stadium"
      ],
-     "loesung": "a visit to the chocolate museum",
+     "loesung": "to the chocolate museum",
      "erklaerung": "Z. 4."
     },
     {
@@ -1511,13 +1511,13 @@
      "frage": "What is different from many British schools, according to the text?",
      "text": "t-austausch",
      "optionen": [
-      "School often ends at lunchtime and there is no school uniform.",
-      "School starts at 10 a.m.",
-      "Lessons are in English.",
-      "There is no homework."
+      "There is no school uniform.",
+      "There is no lunch break.",
+      "School starts later in the morning.",
+      "Lessons last until the late afternoon."
      ],
-     "loesung": "School often ends at lunchtime and there is no school uniform.",
-     "erklaerung": "Z. 6–8."
+     "loesung": "There is no school uniform.",
+     "erklaerung": "School also often ends at lunchtime, Z. 6–8."
     },
     {
      "id": "memd2-006",
@@ -1527,13 +1527,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the main aim of a mediation task?",
      "optionen": [
-      "to pass on the important information in English for a certain person and purpose",
-      "to translate every word",
-      "to write your own opinion",
-      "to correct the German text"
+      "to pass on the important information",
+      "to translate the text word for word",
+      "to give your own opinion on the text",
+      "to explain the grammar of the text"
      ],
-     "loesung": "to pass on the important information in English for a certain person and purpose",
-     "erklaerung": "Select, summarise, adapt."
+     "loesung": "to pass on the important information",
+     "erklaerung": "You write for a certain person and purpose: Select, summarise, adapt."
     },
     {
      "id": "memd2-007",
@@ -1559,13 +1559,13 @@
      "hilfsmittel": "mit",
      "frage": "How can you explain “Taschengeld” if you don’t know the word “pocket money”?",
      "optionen": [
-      "money that you can spend on yourself, e.g. for snacks or souvenirs",
-      "bag money",
-      "school money",
-      "Euro"
+      "money you can spend on yourself",
+      "money that you carry in a bag",
+      "money that you have to pay at school",
+      "money that you earn with a job"
      ],
-     "loesung": "money that you can spend on yourself, e.g. for snacks or souvenirs",
-     "erklaerung": "Paraphrasing helps when you lack a word."
+     "loesung": "money you can spend on yourself",
+     "erklaerung": "For example for snacks or souvenirs. Paraphrasing helps when you lack a word."
     },
     {
      "id": "memd2-009",
@@ -1592,12 +1592,12 @@
      "hilfsmittel": "mit",
      "frage": "Which sentence starts a mediation email well?",
      "optionen": [
-      "Hi Ella, you asked me about the exchange, so here are the most important facts.",
-      "In the German text it says …",
-      "Bei unserem Austausch …",
-      "The author of the text claims that …"
+      "Hi Ella, here is the information about the exchange.",
+      "The German text is about an exchange with a school in Leeds.",
+      "Dear Sir or Madam, I am writing to you about the exchange.",
+      "In line 1, the author says that there is an exchange."
      ],
-     "loesung": "Hi Ella, you asked me about the exchange, so here are the most important facts.",
+     "loesung": "Hi Ella, here is the information about the exchange.",
      "erklaerung": "Refer to the situation, not to “the text”."
     },
     {
@@ -1625,9 +1625,9 @@
      "frage": "How do you explain “Gastgeschwister”?",
      "optionen": [
       "the children of your host family",
-      "brothers who are guests",
-      "German teachers",
-      "exchange students from Spain"
+      "guests who are brothers or sisters",
+      "the other students in the group",
+      "friends you meet at a party"
      ],
      "loesung": "the children of your host family",
      "erklaerung": "Explain the meaning, not the word parts."
@@ -1681,13 +1681,13 @@
      "hilfsmittel": "mit",
      "frage": "How would you explain that German school “often ends at lunchtime”?",
      "optionen": [
-      "Lessons usually finish around 1 p.m., so we have the afternoon free.",
-      "School is closed at lunch.",
-      "We eat lunch at school all day.",
-      "School ends at midnight."
+      "We usually finish at about 1 p.m.",
+      "We are not allowed to eat at school.",
+      "We have lunch and then go back to lessons.",
+      "School is closed between 12 and 1 p.m."
      ],
-     "loesung": "Lessons usually finish around 1 p.m., so we have the afternoon free.",
-     "erklaerung": "Add a short explanation for the reader."
+     "loesung": "We usually finish at about 1 p.m.",
+     "erklaerung": "So we often have the afternoon free. Add a short explanation for the reader."
     },
     {
      "id": "memd2-017",
@@ -1802,13 +1802,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the currency of the UK?",
      "optionen": [
-      "the pound sterling (£)",
+      "the pound sterling",
+      "the British dollar",
       "the euro",
-      "the dollar",
-      "the franc"
+      "the English crown"
      ],
-     "loesung": "the pound sterling (£)",
-     "erklaerung": "The UK never introduced the euro."
+     "loesung": "the pound sterling",
+     "erklaerung": "Its symbol is £. The UK never introduced the euro."
     },
     {
      "id": "meuu-003",
@@ -1851,13 +1851,13 @@
      "hilfsmittel": "mit",
      "frage": "What is “Big Ben”?",
      "optionen": [
-      "the great bell in the clock tower of the Houses of Parliament in London",
-      "a famous football player",
-      "a London bus",
-      "a river"
+      "the great bell in a famous London tower",
+      "a large wheel on the River Thames in London",
+      "the palace where the King lives in London",
+      "a famous bridge over the River Thames"
      ],
-     "loesung": "the great bell in the clock tower of the Houses of Parliament in London",
-     "erklaerung": "The tower itself has been called the Elizabeth Tower since 2012."
+     "loesung": "the great bell in a famous London tower",
+     "erklaerung": "The tower belongs to the Houses of Parliament. It has been called the Elizabeth Tower since 2012."
     },
     {
      "id": "meuu-006",
@@ -1867,12 +1867,12 @@
      "hilfsmittel": "mit",
      "frage": "What is the NHS?",
      "optionen": [
-      "the British public health service",
-      "a TV channel",
-      "a school exam",
-      "a political party"
+      "the public health service",
+      "the public television channel",
+      "the national railway company",
+      "the exam at the end of Year 11"
      ],
-     "loesung": "the British public health service",
+     "loesung": "the public health service",
      "erklaerung": "National Health Service, founded in 1948."
     },
     {
@@ -2081,12 +2081,12 @@
      "hilfsmittel": "mit",
      "frage": "What was the Brexit referendum about (2016)?",
      "optionen": [
-      "whether the UK should leave the European Union",
-      "whether Scotland should join the USA",
-      "whether the UK should use the euro",
-      "whether London should be the capital"
+      "leaving the European Union",
+      "leaving the Commonwealth",
+      "introducing the euro",
+      "Scottish independence"
      ],
-     "loesung": "whether the UK should leave the European Union",
+     "loesung": "leaving the European Union",
      "erklaerung": "The UK left the EU on 31 January 2020."
     },
     {
@@ -2214,13 +2214,13 @@
      "hilfsmittel": "mit",
      "frage": "How big is Canada compared to other countries?",
      "optionen": [
-      "It is the second-largest country in the world by area.",
-      "It is smaller than Germany.",
-      "It is the smallest country in North America.",
-      "It is the largest country in Europe."
+      "It is the second-largest country in the world.",
+      "It is the largest country in the world.",
+      "It is about half as large as the USA.",
+      "It is only slightly larger than Australia."
      ],
-     "loesung": "It is the second-largest country in the world by area.",
-     "erklaerung": "Only Russia is larger."
+     "loesung": "It is the second-largest country in the world.",
+     "erklaerung": "That is by area. Only Russia is larger."
     },
     {
      "id": "meca-007",
@@ -2246,13 +2246,13 @@
      "hilfsmittel": "mit",
      "frage": "What is Uluru?",
      "optionen": [
-      "a huge sandstone rock in central Australia, sacred to Aboriginal people",
-      "a beach in Sydney",
-      "a type of kangaroo",
-      "a city on the coast"
+      "a huge rock in central Australia",
+      "a large lake in southern Australia",
+      "a long beach on the east coast",
+      "a rainforest in the north"
      ],
-     "loesung": "a huge sandstone rock in central Australia, sacred to Aboriginal people",
-     "erklaerung": "Climbing Uluru has been banned since 2019."
+     "loesung": "a huge rock in central Australia",
+     "erklaerung": "It is made of sandstone and sacred to Aboriginal people. Climbing Uluru has been banned since 2019."
     },
     {
      "id": "meca-009",
@@ -2262,13 +2262,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the Great Barrier Reef?",
      "optionen": [
-      "the world’s largest coral reef system, off the coast of Queensland",
-      "a desert",
-      "a mountain range",
-      "a famous bridge"
+      "a huge coral reef off Australia",
+      "a group of islands near New Zealand",
+      "a mountain range in the west of Canada",
+      "a long wall against floods in Australia"
      ],
-     "loesung": "the world’s largest coral reef system, off the coast of Queensland",
-     "erklaerung": "It is threatened by rising sea temperatures."
+     "loesung": "a huge coral reef off Australia",
+     "erklaerung": "It is the largest in the world and lies off the coast of Queensland. It is threatened by rising sea temperatures."
     },
     {
      "id": "meca-010",
@@ -2279,9 +2279,9 @@
      "frage": "Who are the Indigenous peoples of Australia?",
      "optionen": [
       "Aboriginal and Torres Strait Islander peoples",
-      "First Nations and Inuit",
-      "Māori",
-      "Native Americans"
+      "First Nations, Inuit and Métis from the north",
+      "the Māori, who came from Polynesia by boat",
+      "the Navajo, Sioux and Cherokee"
      ],
      "loesung": "Aboriginal and Torres Strait Islander peoples",
      "erklaerung": "Their cultures are among the oldest living cultures in the world."
@@ -2294,13 +2294,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the Outback?",
      "optionen": [
-      "the large, dry and sparsely populated interior of Australia",
-      "a famous restaurant",
-      "a beach",
-      "the capital"
+      "the dry interior of Australia",
+      "the green coast of Australia",
+      "the area around the capital",
+      "the suburbs of large cities"
      ],
-     "loesung": "the large, dry and sparsely populated interior of Australia",
-     "erklaerung": "Most Australians live near the coast."
+     "loesung": "the dry interior of Australia",
+     "erklaerung": "It is large, and very few people live there. Most Australians live near the coast."
     },
     {
      "id": "meca-012",
@@ -2337,13 +2337,13 @@
      "hilfsmittel": "mit",
      "frage": "Why is Australia Day (26 January) controversial?",
      "optionen": [
-      "Many Indigenous Australians see it as the start of colonisation and call it “Invasion Day”.",
-      "Because it is in winter.",
-      "Because nobody knows when it is.",
-      "Because it is a religious holiday."
+      "For many Indigenous people it marks the start of colonisation.",
+      "Many Australians would like to celebrate the King’s birthday instead.",
+      "Many people think that the parades cost too much money.",
+      "It is a holiday in some states but not in others."
      ],
-     "loesung": "Many Indigenous Australians see it as the start of colonisation and call it “Invasion Day”.",
-     "erklaerung": "There is a debate about changing the date."
+     "loesung": "For many Indigenous people it marks the start of colonisation.",
+     "erklaerung": "Some call it “Invasion Day”. There is a debate about changing the date."
     },
     {
      "id": "meca-014",
@@ -2369,13 +2369,13 @@
      "hilfsmittel": "mit",
      "frage": "Canada is part of the USA.",
      "optionen": [
-      "Canada is an independent country north of the USA.",
-      "Canada is a US state.",
-      "Canada belongs to Australia."
+      "Canada is an independent country.",
+      "Canada is a part of the United Kingdom.",
+      "The USA is a part of Canada."
      ],
-     "begruendung": "Canada is an independent country north of the USA.",
+     "begruendung": "Canada is an independent country.",
      "loesung": false,
-     "erklaerung": "Canada has its own government in Ottawa."
+     "erklaerung": "It lies north of the USA and has its own government in Ottawa."
     },
     {
      "id": "meca-016",
@@ -2385,13 +2385,13 @@
      "hilfsmittel": "mit",
      "frage": "Why do Australia and Canada have the British monarch as head of state?",
      "optionen": [
-      "Both were British colonies and are members of the Commonwealth.",
-      "Because they were conquered by Germany.",
-      "Because they use the pound.",
-      "Because they are part of the UK."
+      "Both were British colonies.",
+      "Both are still ruled from London.",
+      "Both voted for the monarch in 1901.",
+      "Both are part of the United Kingdom."
      ],
-     "loesung": "Both were British colonies and are members of the Commonwealth.",
-     "erklaerung": "Both are independent constitutional monarchies.",
+     "loesung": "Both were British colonies.",
+     "erklaerung": "They are members of the Commonwealth and independent constitutional monarchies.",
      "geprueft": "2027-01"
     },
     {
@@ -2444,12 +2444,12 @@
      "hilfsmittel": "mit",
      "frage": "What does the term “multicultural society” describe in Canada and Australia?",
      "optionen": [
-      "many people from different cultural backgrounds live together",
-      "everyone has the same culture",
-      "nobody speaks English",
-      "only tourists live there"
+      "People from many cultures live together.",
+      "People from many cultures live separately.",
+      "People have to give up their old culture.",
+      "People learn several languages at school."
      ],
-     "loesung": "many people from different cultural backgrounds live together",
+     "loesung": "People from many cultures live together.",
      "erklaerung": "Immigration has shaped both countries."
     }
    ],

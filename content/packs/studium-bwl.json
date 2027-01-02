@@ -199,13 +199,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Stakeholder?",
      "optionen": [
-      "alle Gruppen mit Interessen am Unternehmen, z. B. Mitarbeitende, Kunden, Lieferanten, Staat",
-      "nur die Eigentümer",
-      "nur die Banken",
-      "nur die Konkurrenz"
+      "alle, die ein Interesse am Unternehmen haben",
+      "alle, denen ein Teil des Unternehmens gehört",
+      "alle, die im Unternehmen etwas zu sagen haben",
+      "alle, die dem Unternehmen Geld schulden"
      ],
-     "loesung": "alle Gruppen mit Interessen am Unternehmen, z. B. Mitarbeitende, Kunden, Lieferanten, Staat",
-     "erklaerung": "Shareholder sind die Anteilseigner."
+     "loesung": "alle, die ein Interesse am Unternehmen haben",
+     "erklaerung": "Zum Beispiel Mitarbeitende, Kunden, Lieferanten, Staat. Shareholder sind die Anteilseigner."
     },
     {
      "id": "bwgb-013",
@@ -231,13 +231,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Zielkonflikt bei Unternehmenszielen?",
      "optionen": [
-      "Das Erreichen eines Ziels erschwert ein anderes, z. B. Kostensenkung gegen Umweltschutz.",
+      "Ein Ziel erschwert das andere.",
       "Zwei Ziele fördern sich gegenseitig.",
-      "Ein Ziel ist unwichtig.",
-      "Es gibt keine Ziele."
+      "Zwei Abteilungen haben dasselbe Ziel.",
+      "Ein Ziel wurde nicht erreicht."
      ],
-     "loesung": "Das Erreichen eines Ziels erschwert ein anderes, z. B. Kostensenkung gegen Umweltschutz.",
-     "erklaerung": "Fördern sich Ziele, spricht man von Zielharmonie."
+     "loesung": "Ein Ziel erschwert das andere.",
+     "erklaerung": "Beispiel: Kostensenkung gegen Umweltschutz. Fördern sich Ziele, spricht man von Zielharmonie."
     },
     {
      "id": "bwgb-015",
@@ -270,13 +270,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Betrieb und Unternehmen (häufige Lehrbuchsicht)?",
      "optionen": [
-      "Der Betrieb ist die örtliche Produktionsstätte, das Unternehmen die rechtlich-wirtschaftliche Einheit.",
-      "Es gibt nie einen Unterschied.",
-      "Ein Unternehmen ist immer kleiner als ein Betrieb.",
-      "Betriebe gibt es nur im Staat."
+      "Der Betrieb ist der Ort, an dem produziert wird.",
+      "Der Betrieb ist die rechtliche Einheit mit eigenem Namen.",
+      "Der Betrieb gehört dem Staat, das Unternehmen Privatleuten.",
+      "Der Betrieb hat weniger als zehn Beschäftigte."
      ],
-     "loesung": "Der Betrieb ist die örtliche Produktionsstätte, das Unternehmen die rechtlich-wirtschaftliche Einheit.",
-     "erklaerung": "Ein Unternehmen kann mehrere Betriebe haben."
+     "loesung": "Der Betrieb ist der Ort, an dem produziert wird.",
+     "erklaerung": "Das Unternehmen ist die rechtlich-wirtschaftliche Einheit. Es kann mehrere Betriebe haben."
     },
     {
      "id": "bwgb-017",
@@ -286,12 +286,12 @@
      "hilfsmittel": "mit",
      "frage": "Was misst die Rentabilität?",
      "optionen": [
-      "das Verhältnis von Gewinn zu eingesetztem Kapital oder Umsatz",
-      "die Menge pro Arbeitsstunde",
-      "die Zahl der Mitarbeitenden",
-      "den Marktanteil"
+      "Gewinn im Verhältnis zum Kapital oder Umsatz",
+      "hergestellte Menge im Verhältnis zur Arbeitszeit",
+      "Umsatz im Verhältnis zum gesamten Markt",
+      "Ertrag im Verhältnis zum Aufwand"
      ],
-     "loesung": "das Verhältnis von Gewinn zu eingesetztem Kapital oder Umsatz",
+     "loesung": "Gewinn im Verhältnis zum Kapital oder Umsatz",
      "erklaerung": "Produktivität: mengenmäßig. Wirtschaftlichkeit: wertmäßig. Rentabilität: Gewinn im Verhältnis."
     },
     {
@@ -303,9 +303,9 @@
      "frage": "Was ist das Ziel eines erwerbswirtschaftlichen Unternehmens meist?",
      "optionen": [
       "langfristig Gewinn erzielen",
-      "möglichst viele Verluste",
-      "nur Steuern zahlen",
-      "Kosten erhöhen"
+      "möglichst vielen Menschen helfen",
+      "jeden Preis der Konkurrenz unterbieten",
+      "immer mehr Filialen eröffnen"
      ],
      "loesung": "langfristig Gewinn erzielen",
      "erklaerung": "Non-Profit-Organisationen verfolgen andere Ziele."
@@ -318,13 +318,13 @@
      "hilfsmittel": "mit",
      "frage": "Eine hohe Produktivität bedeutet automatisch einen hohen Gewinn.",
      "optionen": [
-      "Produktivität ist mengenmäßig; Preise und Kosten entscheiden über den Gewinn.",
-      "Produktivität ist dasselbe wie Gewinn.",
-      "Gewinn hängt nur von der Menge ab."
+      "Auch Preise und Kosten entscheiden.",
+      "Nur die Zahl der Maschinen entscheidet.",
+      "Hohe Produktivität senkt immer den Gewinn."
      ],
-     "begruendung": "Produktivität ist mengenmäßig; Preise und Kosten entscheiden über den Gewinn.",
+     "begruendung": "Auch Preise und Kosten entscheiden.",
      "loesung": false,
-     "erklaerung": "Viel produzieren nützt nichts, wenn es nicht verkauft wird."
+     "erklaerung": "Produktivität misst nur Mengen. Viel produzieren nützt nichts, wenn es nicht verkauft wird."
     },
     {
      "id": "bwgb-020",
@@ -334,13 +334,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Wertschöpfung?",
      "optionen": [
-      "der Wert der erzeugten Leistungen minus der Vorleistungen anderer Unternehmen",
-      "der gesamte Umsatz",
-      "nur der Gewinn",
-      "die Summe aller Löhne ohne Vorleistungen"
+      "der Wert, den das Unternehmen selbst hinzufügt",
+      "der gesamte Umsatz, den das Unternehmen erzielt",
+      "der Gewinn, der nach Steuern übrig bleibt",
+      "der Wert aller Maschinen und Gebäude"
      ],
-     "loesung": "der Wert der erzeugten Leistungen minus der Vorleistungen anderer Unternehmen",
-     "erklaerung": "Die Summe der Wertschöpfung aller Unternehmen fließt ins BIP ein."
+     "loesung": "der Wert, den das Unternehmen selbst hinzufügt",
+     "erklaerung": "Man zieht die Vorleistungen anderer Unternehmen ab. Die Summe der Wertschöpfung aller Unternehmen fließt ins BIP ein."
     }
    ]
   },
@@ -360,13 +360,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie haftet ein Einzelunternehmer?",
      "optionen": [
-      "unbeschränkt mit seinem gesamten Privatvermögen",
+      "auch mit seinem Privatvermögen",
       "nur mit dem Geschäftsvermögen",
-      "gar nicht",
+      "nur mit seiner Einlage",
       "nur bis 25.000 €"
      ],
-     "loesung": "unbeschränkt mit seinem gesamten Privatvermögen",
-     "erklaerung": "Dafür entscheidet er allein."
+     "loesung": "auch mit seinem Privatvermögen",
+     "erklaerung": "Er haftet unbeschränkt. Dafür entscheidet er allein."
     },
     {
      "id": "bwrf-002",
@@ -410,12 +410,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine UG (haftungsbeschränkt)?",
      "optionen": [
-      "eine „Mini-GmbH“, die schon mit 1 € Stammkapital gegründet werden kann",
-      "eine Aktiengesellschaft",
-      "eine Personengesellschaft ohne Haftungsgrenze",
-      "ein Verein"
+      "eine „Mini-GmbH“ ab 1 € Stammkapital",
+      "eine kleine Aktiengesellschaft ohne Börse",
+      "eine OHG, bei der niemand privat haftet",
+      "ein Einzelunternehmen mit einer Versicherung"
      ],
-     "loesung": "eine „Mini-GmbH“, die schon mit 1 € Stammkapital gegründet werden kann",
+     "loesung": "eine „Mini-GmbH“ ab 1 € Stammkapital",
      "erklaerung": "Sie muss 25 % des Jahresüberschusses in eine Rücklage stellen, bis 25.000 € erreicht sind.",
      "geprueft": "2027-01"
     },
@@ -427,13 +427,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie haften die Gesellschafter einer OHG?",
      "optionen": [
-      "unbeschränkt, unmittelbar und gesamtschuldnerisch",
-      "nur mit ihrer Einlage",
-      "gar nicht",
-      "nur der älteste Gesellschafter"
+      "unbeschränkt und gesamtschuldnerisch",
+      "beschränkt auf ihre eigene Einlage",
+      "jeder nur für seinen Anteil am Gewinn",
+      "nur mit dem Vermögen der Gesellschaft"
      ],
-     "loesung": "unbeschränkt, unmittelbar und gesamtschuldnerisch",
-     "erklaerung": "Gläubiger können sich an jeden Gesellschafter wenden."
+     "loesung": "unbeschränkt und gesamtschuldnerisch",
+     "erklaerung": "Sie haften auch unmittelbar: Gläubiger können sich an jeden Gesellschafter wenden."
     },
     {
      "id": "bwrf-006",
@@ -443,13 +443,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Kommanditist in einer KG?",
      "optionen": [
-      "ein Teilhafter, der nur bis zur Höhe seiner Einlage haftet",
-      "ein Vollhafter",
-      "der Geschäftsführer",
-      "ein Angestellter"
+      "Er haftet nur mit seiner Einlage.",
+      "Er haftet mit seinem Privatvermögen.",
+      "Er führt allein die Geschäfte.",
+      "Er leiht der KG Geld gegen Zinsen."
      ],
-     "loesung": "ein Teilhafter, der nur bis zur Höhe seiner Einlage haftet",
-     "erklaerung": "Der Komplementär haftet unbeschränkt."
+     "loesung": "Er haftet nur mit seiner Einlage.",
+     "erklaerung": "Man nennt ihn Teilhafter. Der Komplementär haftet unbeschränkt."
     },
     {
      "id": "bwrf-007",
@@ -615,12 +615,12 @@
      "hilfsmittel": "mit",
      "frage": "Wer leitet eine GmbH?",
      "optionen": [
-      "der Geschäftsführer bzw. die Geschäftsführerin",
-      "der Aufsichtsrat",
-      "die Hauptversammlung",
-      "der Kommanditist"
+      "eine Geschäftsführerin oder ein Geschäftsführer",
+      "der Vorstand, den die Hauptversammlung gewählt hat",
+      "der Aufsichtsrat aus drei Mitgliedern",
+      "der Kommanditist mit der größten Einlage"
      ],
-     "loesung": "der Geschäftsführer bzw. die Geschäftsführerin",
+     "loesung": "eine Geschäftsführerin oder ein Geschäftsführer",
      "erklaerung": "Die Gesellschafterversammlung bestellt die Geschäftsführung."
     },
     {
@@ -631,13 +631,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum wählen viele Gründer eine GmbH statt eines Einzelunternehmens?",
      "optionen": [
-      "wegen der Haftungsbeschränkung auf das Gesellschaftsvermögen",
-      "weil sie kein Kapital braucht",
-      "weil sie keine Steuern zahlt",
-      "weil sie keine Buchführung braucht"
+      "wegen der beschränkten Haftung",
+      "weil man kein Startkapital braucht",
+      "weil man weniger Papierkram hat",
+      "weil man keine Gewerbesteuer zahlt"
      ],
-     "loesung": "wegen der Haftungsbeschränkung auf das Gesellschaftsvermögen",
-     "erklaerung": "Nachteil: höherer Gründungsaufwand und Mindestkapital."
+     "loesung": "wegen der beschränkten Haftung",
+     "erklaerung": "Es haftet nur das Gesellschaftsvermögen. Nachteil: höherer Gründungsaufwand und Mindestkapital."
     },
     {
      "id": "bwrf-017",
@@ -647,13 +647,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine GbR?",
      "optionen": [
-      "eine Gesellschaft bürgerlichen Rechts, oft für kleine Zusammenschlüsse",
-      "eine Aktiengesellschaft",
-      "eine Behörde",
-      "eine Bank"
+      "ein einfacher Zusammenschluss mehrerer Personen",
+      "eine Gesellschaft, bei der niemand privat haftet",
+      "eine Firma, die einer Gemeinde gehört",
+      "eine Firma mit nur einem Inhaber"
      ],
-     "loesung": "eine Gesellschaft bürgerlichen Rechts, oft für kleine Zusammenschlüsse",
-     "erklaerung": "Gesellschafter haften persönlich und unbeschränkt."
+     "loesung": "ein einfacher Zusammenschluss mehrerer Personen",
+     "erklaerung": "Gesellschaft bürgerlichen Rechts, oft für kleine Vorhaben. Gesellschafter haften persönlich und unbeschränkt."
     },
     {
      "id": "bwrf-018",
@@ -893,12 +893,12 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Fixkosten?",
      "optionen": [
-      "Kosten, die unabhängig von der produzierten Menge anfallen",
-      "Kosten, die mit der Menge steigen",
-      "Kosten nur für Material",
-      "einmalige Strafen"
+      "Kosten, die nicht von der Menge abhängen",
+      "Kosten, die mit der Menge gleichmäßig steigen",
+      "Kosten, die nur einmal bei der Gründung anfallen",
+      "Kosten, die man nicht senken kann"
      ],
-     "loesung": "Kosten, die unabhängig von der produzierten Menge anfallen",
+     "loesung": "Kosten, die nicht von der Menge abhängen",
      "erklaerung": "Beispiele: Miete, Versicherungen, Gehälter der Verwaltung."
     },
     {
@@ -909,12 +909,12 @@
      "hilfsmittel": "mit",
      "frage": "Welche Kosten sind typischerweise variabel?",
      "optionen": [
-      "Materialkosten für jedes produzierte Stück",
-      "Miete der Halle",
-      "Gehalt der Geschäftsführung",
-      "Versicherung"
+      "das Material für jedes Stück",
+      "die Miete für die Halle",
+      "das Gehalt der Geschäftsführung",
+      "die Versicherung für das Gebäude"
      ],
-     "loesung": "Materialkosten für jedes produzierte Stück",
+     "loesung": "das Material für jedes Stück",
      "erklaerung": "Variable Kosten steigen mit der Produktionsmenge."
     },
     {
@@ -925,13 +925,13 @@
      "hilfsmittel": "mit",
      "frage": "Was passiert mit den fixen Stückkosten, wenn die Menge steigt?",
      "optionen": [
-      "Sie sinken (Fixkostendegression).",
+      "Sie sinken.",
       "Sie steigen.",
       "Sie bleiben gleich.",
-      "Sie werden negativ."
+      "Sie steigen sprunghaft."
      ],
-     "loesung": "Sie sinken (Fixkostendegression).",
-     "erklaerung": "Die Fixkosten verteilen sich auf mehr Stück."
+     "loesung": "Sie sinken.",
+     "erklaerung": "Die Fixkosten verteilen sich auf mehr Stück. Das heißt Fixkostendegression."
     },
     {
      "id": "bwko-016",
@@ -941,12 +941,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Einzel- und Gemeinkosten?",
      "optionen": [
-      "Einzelkosten lassen sich einem Produkt direkt zurechnen, Gemeinkosten nicht.",
-      "Einzelkosten fallen nur einmal an.",
-      "Gemeinkosten sind immer variabel.",
-      "Es gibt keinen Unterschied."
+      "Nur Einzelkosten kann man einem Produkt direkt zurechnen.",
+      "Nur Gemeinkosten kann man einem Produkt direkt zurechnen.",
+      "Einzelkosten fallen einmal an, Gemeinkosten jeden Monat.",
+      "Einzelkosten sind fix, Gemeinkosten sind variabel."
      ],
-     "loesung": "Einzelkosten lassen sich einem Produkt direkt zurechnen, Gemeinkosten nicht.",
+     "loesung": "Nur Einzelkosten kann man einem Produkt direkt zurechnen.",
      "erklaerung": "Gemeinkosten werden über Zuschläge verteilt."
     },
     {
@@ -957,13 +957,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Break-even-Point?",
      "optionen": [
-      "die Menge, bei der Erlöse und Kosten gleich sind (Gewinn = 0)",
-      "die maximale Produktionsmenge",
-      "der höchste Preis",
-      "der Punkt mit dem größten Verlust"
+      "die Menge, bei der der Gewinn null ist",
+      "die Menge, bei der der Gewinn am größten ist",
+      "die Menge, die eine Maschine höchstens schafft",
+      "der Preis, den Kunden höchstens zahlen"
      ],
-     "loesung": "die Menge, bei der Erlöse und Kosten gleich sind (Gewinn = 0)",
-     "erklaerung": "Darüber beginnt die Gewinnzone."
+     "loesung": "die Menge, bei der der Gewinn null ist",
+     "erklaerung": "Erlöse und Kosten sind dort gleich. Darüber beginnt die Gewinnzone."
     },
     {
      "id": "bwko-018",
@@ -1010,13 +1010,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind sprungfixe Kosten?",
      "optionen": [
-      "Fixkosten, die ab einer bestimmten Menge sprunghaft steigen, z. B. eine zweite Maschine",
-      "Kosten, die täglich schwanken",
-      "variable Kosten pro Stück",
-      "Kosten ohne Beleg"
+      "Sie steigen ab einer bestimmten Menge plötzlich.",
+      "Sie steigen mit jedem Stück um denselben Betrag.",
+      "Sie ändern sich jeden Monat ohne festen Grund.",
+      "Sie fallen weg, sobald man mehr produziert."
      ],
-     "loesung": "Fixkosten, die ab einer bestimmten Menge sprunghaft steigen, z. B. eine zweite Maschine",
-     "erklaerung": "Innerhalb eines Bereichs bleiben sie konstant."
+     "loesung": "Sie steigen ab einer bestimmten Menge plötzlich.",
+     "erklaerung": "Beispiel: eine zweite Maschine. Innerhalb eines Bereichs bleiben sie konstant."
     }
    ]
   },
@@ -1223,13 +1223,13 @@
      "hilfsmittel": "mit",
      "frage": "Was deckt der Deckungsbeitrag?",
      "optionen": [
-      "zuerst die Fixkosten, danach entsteht Gewinn",
-      "nur die variablen Kosten",
-      "nur Steuern",
-      "die Gehälter der Kunden"
+      "zuerst die Fixkosten",
+      "zuerst den Gewinn",
+      "die variablen Kosten",
+      "nur die Steuern"
      ],
-     "loesung": "zuerst die Fixkosten, danach entsteht Gewinn",
-     "erklaerung": "Daher der Name."
+     "loesung": "zuerst die Fixkosten",
+     "erklaerung": "Danach entsteht Gewinn. Daher der Name."
     },
     {
      "id": "bwka-015",
@@ -1239,12 +1239,12 @@
      "hilfsmittel": "mit",
      "frage": "Sollte ein Produkt mit positivem Deckungsbeitrag kurzfristig im Sortiment bleiben?",
      "optionen": [
-      "Ja, kurzfristig, denn es trägt zur Deckung der Fixkosten bei.",
-      "Nein, nur Produkte mit Gewinn bleiben.",
-      "Nein, der Deckungsbeitrag ist egal.",
-      "Nur wenn der Preis über 100 € liegt."
+      "Ja, es hilft, die Fixkosten zu decken.",
+      "Nein, nur Produkte mit Gewinn dürfen bleiben.",
+      "Nein, denn es deckt die variablen Kosten nicht.",
+      "Ja, denn es bringt auf jeden Fall Gewinn."
      ],
-     "loesung": "Ja, kurzfristig, denn es trägt zur Deckung der Fixkosten bei.",
+     "loesung": "Ja, es hilft, die Fixkosten zu decken.",
      "erklaerung": "Langfristig müssen alle Kosten gedeckt sein."
     },
     {
@@ -1271,13 +1271,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Teilkostenrechnung?",
      "optionen": [
-      "eine Rechnung, die nur variable Kosten den Produkten zurechnet (z. B. Deckungsbeitragsrechnung)",
-      "eine Rechnung nur für halbe Produkte",
-      "eine Vollkostenrechnung",
-      "eine Steuerrechnung"
+      "Nur variable Kosten werden den Produkten zugerechnet.",
+      "Alle Kosten werden vollständig den Produkten zugerechnet.",
+      "Nur die Hälfte aller Kosten wird in der Rechnung erfasst.",
+      "Nur die Kosten einer Abteilung werden berechnet."
      ],
-     "loesung": "eine Rechnung, die nur variable Kosten den Produkten zurechnet (z. B. Deckungsbeitragsrechnung)",
-     "erklaerung": "Die Fixkosten werden als Block abgezogen."
+     "loesung": "Nur variable Kosten werden den Produkten zugerechnet.",
+     "erklaerung": "Ein Beispiel ist die Deckungsbeitragsrechnung. Die Fixkosten werden als Block abgezogen."
     },
     {
      "id": "bwka-018",
@@ -1356,13 +1356,13 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt die Passivseite der Bilanz?",
      "optionen": [
-      "die Mittelherkunft: Eigen- und Fremdkapital",
-      "das Vermögen",
-      "die Umsätze",
-      "die Produkte"
+      "woher das Kapital kommt",
+      "wofür das Kapital verwendet wird",
+      "wie hoch Umsatz und Aufwand waren",
+      "welche Produkte am Lager liegen"
      ],
-     "loesung": "die Mittelherkunft: Eigen- und Fremdkapital",
-     "erklaerung": "Aktiva = Passiva."
+     "loesung": "woher das Kapital kommt",
+     "erklaerung": "Sie zeigt Eigen- und Fremdkapital, also die Mittelherkunft. Aktiva = Passiva."
     },
     {
      "id": "bwbi-003",
@@ -1607,13 +1607,13 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt die goldene Bilanzregel?",
      "optionen": [
-      "Langfristiges Vermögen soll durch langfristiges Kapital finanziert sein.",
-      "Gold muss in der Bilanz stehen.",
-      "Eigenkapital muss 100 % sein.",
-      "Kurzfristige Kredite finanzieren Gebäude."
+      "Was lange genutzt wird, wird langfristig finanziert.",
+      "Das Eigenkapital ist immer größer als das Fremdkapital.",
+      "Gebäude bezahlt man mit kurzfristigen Krediten.",
+      "Ein Teil des Vermögens liegt immer in Gold."
      ],
-     "loesung": "Langfristiges Vermögen soll durch langfristiges Kapital finanziert sein.",
-     "erklaerung": "Fristenkongruenz."
+     "loesung": "Was lange genutzt wird, wird langfristig finanziert.",
+     "erklaerung": "Langfristiges Vermögen braucht langfristiges Kapital (Fristenkongruenz)."
     },
     {
      "id": "bwbi-018",
@@ -1623,13 +1623,13 @@
      "hilfsmittel": "mit",
      "frage": "Ein Gewinn erhöht das Eigenkapital.",
      "optionen": [
-      "Der Jahresüberschuss fließt ins Eigenkapital, sofern er nicht ausgeschüttet wird.",
-      "Gewinn erhöht nur das Fremdkapital.",
-      "Gewinn hat mit der Bilanz nichts zu tun."
+      "Der Jahresüberschuss gehört den Eigentümern.",
+      "Der Jahresüberschuss wird an die Bank gezahlt.",
+      "Der Jahresüberschuss senkt die Umsatzsteuer."
      ],
-     "begruendung": "Der Jahresüberschuss fließt ins Eigenkapital, sofern er nicht ausgeschüttet wird.",
+     "begruendung": "Der Jahresüberschuss gehört den Eigentümern.",
      "loesung": true,
-     "erklaerung": "Verluste mindern das Eigenkapital."
+     "erklaerung": "Er fließt ins Eigenkapital, sofern er nicht ausgeschüttet wird. Verluste mindern das Eigenkapital."
     },
     {
      "id": "bwbi-019",
@@ -1655,12 +1655,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Inventar?",
      "optionen": [
-      "ein ausführliches Bestandsverzeichnis aller Vermögensteile und Schulden",
-      "die Bilanz in Kurzform",
-      "die GuV",
-      "ein Kassenbuch"
+      "eine Liste aller Vermögensteile und Schulden",
+      "eine Übersicht über Aufwände und Erträge",
+      "eine Kurzfassung der Bilanz für die Bank",
+      "die körperliche Zählung der Waren im Lager"
      ],
-     "loesung": "ein ausführliches Bestandsverzeichnis aller Vermögensteile und Schulden",
+     "loesung": "eine Liste aller Vermögensteile und Schulden",
      "erklaerung": "Grundlage ist die Inventur (körperliche Bestandsaufnahme)."
     }
    ]
@@ -1824,13 +1824,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Bilanz und GuV?",
      "optionen": [
-      "Die Bilanz zeigt Bestände an einem Stichtag, die GuV Aufwände und Erträge eines Zeitraums.",
-      "Es gibt keinen Unterschied.",
-      "Die GuV zeigt nur Vermögen.",
-      "Die Bilanz zeigt nur den Umsatz."
+      "Nur die Bilanz zeigt Bestände an einem Stichtag.",
+      "Nur die GuV zeigt das Vermögen und die Schulden.",
+      "Nur die Bilanz zeigt den Umsatz eines ganzen Jahres.",
+      "Nur die GuV muss am Jahresende erstellt werden."
      ],
-     "loesung": "Die Bilanz zeigt Bestände an einem Stichtag, die GuV Aufwände und Erträge eines Zeitraums.",
-     "erklaerung": "Bestandsgröße gegen Stromgröße."
+     "loesung": "Nur die Bilanz zeigt Bestände an einem Stichtag.",
+     "erklaerung": "Die GuV zeigt Aufwände und Erträge eines Zeitraums. Bestandsgröße gegen Stromgröße."
     },
     {
      "id": "bwgv-012",
@@ -1930,13 +1930,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Leverage-Effekt?",
      "optionen": [
-      "Steigerung der Eigenkapitalrendite durch zusätzliches Fremdkapital, solange die Gesamtkapitalrendite über dem Fremdkapitalzins liegt",
-      "Senkung der Steuern",
-      "Erhöhung der Mitarbeiterzahl",
-      "Verlust durch Zinsen immer"
+      "Mehr Fremdkapital erhöht die Rendite auf das Eigenkapital.",
+      "Mehr Eigenkapital erhöht die Rendite auf das Fremdkapital.",
+      "Mehr Fremdkapital senkt in jedem Fall das Risiko.",
+      "Mehr Umsatz senkt die Fixkosten pro Stück."
      ],
-     "loesung": "Steigerung der Eigenkapitalrendite durch zusätzliches Fremdkapital, solange die Gesamtkapitalrendite über dem Fremdkapitalzins liegt",
-     "erklaerung": "Kehrt sich um, wenn der Zins höher ist als die Rendite."
+     "loesung": "Mehr Fremdkapital erhöht die Rendite auf das Eigenkapital.",
+     "erklaerung": "Das gilt nur, solange die Gesamtkapitalrendite über dem Fremdkapitalzins liegt. Ist der Zins höher, kehrt sich der Effekt um."
     },
     {
      "id": "bwgv-018",
@@ -1946,13 +1946,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Cashflow vereinfacht?",
      "optionen": [
-      "Jahresüberschuss plus Abschreibungen (und andere nicht zahlungswirksame Aufwendungen)",
-      "nur der Umsatz",
-      "das Eigenkapital",
-      "die Bilanzsumme"
+      "Jahresüberschuss plus Abschreibungen",
+      "Jahresüberschuss minus Abschreibungen",
+      "Umsatz minus Steuern",
+      "Eigenkapital plus Fremdkapital"
      ],
-     "loesung": "Jahresüberschuss plus Abschreibungen (und andere nicht zahlungswirksame Aufwendungen)",
-     "erklaerung": "Zeigt die Innenfinanzierungskraft."
+     "loesung": "Jahresüberschuss plus Abschreibungen",
+     "erklaerung": "Auch andere nicht zahlungswirksame Aufwendungen zählt man dazu. Er zeigt die Innenfinanzierungskraft."
     },
     {
      "id": "bwgv-019",
@@ -1962,13 +1962,13 @@
      "hilfsmittel": "mit",
      "frage": "Ein hoher Umsatz bedeutet immer einen hohen Gewinn.",
      "optionen": [
-      "Gewinn = Erträge − Aufwendungen; hohe Kosten können ihn aufzehren.",
-      "Umsatz und Gewinn sind dasselbe.",
-      "Kosten spielen keine Rolle."
+      "Hohe Kosten können ihn aufzehren.",
+      "Hoher Umsatz senkt immer den Gewinn.",
+      "Gewinn entsteht nur durch Zinsen."
      ],
-     "begruendung": "Gewinn = Erträge − Aufwendungen; hohe Kosten können ihn aufzehren.",
+     "begruendung": "Hohe Kosten können ihn aufzehren.",
      "loesung": false,
-     "erklaerung": "Umsatzrendite beachten."
+     "erklaerung": "Gewinn = Erträge − Aufwendungen. Umsatzrendite beachten."
     },
     {
      "id": "bwgv-020",
@@ -2255,12 +2255,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Saldo eines Kontos?",
      "optionen": [
-      "der Unterschiedsbetrag zwischen Soll- und Habenseite",
-      "die Summe beider Seiten",
-      "der Anfangsbestand",
-      "die Kontonummer"
+      "der Unterschied zwischen Soll und Haben",
+      "die Summe aus Soll und Haben",
+      "der Bestand zu Beginn des Jahres",
+      "die letzte Buchung auf dem Konto"
      ],
-     "loesung": "der Unterschiedsbetrag zwischen Soll- und Habenseite",
+     "loesung": "der Unterschied zwischen Soll und Haben",
      "erklaerung": "Er steht auf der wertmäßig kleineren Seite."
     },
     {
@@ -2271,13 +2271,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Aktivtausch?",
      "optionen": [
-      "Ein Aktivposten nimmt zu, ein anderer ab; die Bilanzsumme bleibt gleich.",
-      "Aktiva und Passiva nehmen zu.",
-      "Nur das Eigenkapital ändert sich.",
-      "Die Bilanz wird gelöscht."
+      "Ein Aktivposten nimmt zu, ein anderer ab.",
+      "Ein Aktivposten und ein Passivposten nehmen zu.",
+      "Ein Passivposten nimmt zu, ein anderer ab.",
+      "Ein Aktivposten und ein Passivposten nehmen ab."
      ],
-     "loesung": "Ein Aktivposten nimmt zu, ein anderer ab; die Bilanzsumme bleibt gleich.",
-     "erklaerung": "Beispiel: Kasse an Bank."
+     "loesung": "Ein Aktivposten nimmt zu, ein anderer ab.",
+     "erklaerung": "Die Bilanzsumme bleibt gleich. Beispiel: Kasse an Bank."
     },
     {
      "id": "bwbu-016",
@@ -2303,13 +2303,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Beleg in der Buchführung?",
      "optionen": [
-      "ein Nachweis für jeden Geschäftsvorfall, z. B. Rechnung oder Kontoauszug",
-      "ein Konto",
-      "die Bilanz",
-      "ein Vertrag mit der Bank"
+      "der Nachweis für einen Geschäftsvorfall",
+      "die Eintragung auf zwei Konten",
+      "die Zusammenfassung aller Konten am Jahresende",
+      "die Erlaubnis, eine Buchung zu ändern"
      ],
-     "loesung": "ein Nachweis für jeden Geschäftsvorfall, z. B. Rechnung oder Kontoauszug",
-     "erklaerung": "Grundsatz: Keine Buchung ohne Beleg."
+     "loesung": "der Nachweis für einen Geschäftsvorfall",
+     "erklaerung": "Zum Beispiel eine Rechnung oder ein Kontoauszug. Grundsatz: Keine Buchung ohne Beleg."
     },
     {
      "id": "bwbu-018",
@@ -2335,13 +2335,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet der Grundsatz der doppelten Buchführung?",
      "optionen": [
-      "Jeder Geschäftsvorfall wird auf mindestens zwei Konten gebucht, einmal im Soll und einmal im Haben.",
-      "Jede Buchung wird zweimal gemacht.",
-      "Es gibt zwei Buchhalter.",
-      "Alles wird doppelt bezahlt."
+      "Jeder Vorgang wird im Soll und im Haben gebucht.",
+      "Jeder Vorgang wird zur Sicherheit zweimal gebucht.",
+      "Jede Buchung wird von zwei Personen geprüft.",
+      "Es gibt ein Buch für die Firma und eins fürs Finanzamt."
      ],
-     "loesung": "Jeder Geschäftsvorfall wird auf mindestens zwei Konten gebucht, einmal im Soll und einmal im Haben.",
-     "erklaerung": "Daher stimmt die Summe von Soll und Haben immer überein."
+     "loesung": "Jeder Vorgang wird im Soll und im Haben gebucht.",
+     "erklaerung": "Er steht also auf mindestens zwei Konten. Daher stimmt die Summe von Soll und Haben immer überein."
     },
     {
      "id": "bwbu-020",
@@ -2539,13 +2539,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Penetrationsstrategie?",
      "optionen": [
-      "niedriger Einführungspreis, um schnell Marktanteile zu gewinnen",
-      "hoher Einführungspreis",
-      "Werbung ohne Preis",
-      "nur Verkauf im Ausland"
+      "ein niedriger Preis zur Einführung",
+      "ein hoher Preis zur Einführung",
+      "ein Preis, der sich täglich ändert",
+      "ein Preis genau wie bei der Konkurrenz"
      ],
-     "loesung": "niedriger Einführungspreis, um schnell Marktanteile zu gewinnen",
-     "erklaerung": "Später werden die Preise oft erhöht."
+     "loesung": "ein niedriger Preis zur Einführung",
+     "erklaerung": "So gewinnt man schnell Marktanteile. Später werden die Preise oft erhöht."
     },
     {
      "id": "bwma-010",
@@ -2555,13 +2555,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Primärforschung?",
      "optionen": [
-      "eigene Erhebung neuer Daten, z. B. Befragung oder Beobachtung",
-      "Auswertung vorhandener Statistiken",
-      "Lesen von Zeitungen",
-      "Werbung schalten"
+      "neue Daten selbst erheben",
+      "vorhandene Statistiken auswerten",
+      "Berichte der Konkurrenz lesen",
+      "die wichtigsten Kunden zuerst beliefern"
      ],
-     "loesung": "eigene Erhebung neuer Daten, z. B. Befragung oder Beobachtung",
-     "erklaerung": "Sekundärforschung nutzt vorhandene Daten."
+     "loesung": "neue Daten selbst erheben",
+     "erklaerung": "Zum Beispiel durch Befragung oder Beobachtung. Sekundärforschung nutzt vorhandene Daten."
     },
     {
      "id": "bwma-011",
@@ -2658,12 +2658,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Zielgruppe?",
      "optionen": [
-      "die Gruppe von Personen, die ein Unternehmen mit einem Angebot erreichen will",
-      "alle Menschen weltweit",
-      "die eigenen Mitarbeitenden",
-      "die Konkurrenz"
+      "die Menschen, die ein Angebot erreichen soll",
+      "die Menschen, die ein Produkt schon gekauft haben",
+      "die Beschäftigten, die ein Ziel erreichen sollen",
+      "die Firmen, mit denen man konkurriert"
      ],
-     "loesung": "die Gruppe von Personen, die ein Unternehmen mit einem Angebot erreichen will",
+     "loesung": "die Menschen, die ein Angebot erreichen soll",
      "erklaerung": "Sie wird z. B. nach Alter, Einkommen oder Lebensstil beschrieben."
     },
     {
@@ -2674,12 +2674,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Marktsegmentierung?",
      "optionen": [
-      "die Aufteilung eines Gesamtmarkts in möglichst einheitliche Käufergruppen",
-      "das Zerschneiden von Produkten",
-      "die Senkung aller Preise",
-      "die Auflösung eines Unternehmens"
+      "den Markt in ähnliche Käufergruppen aufteilen",
+      "den Markt unter mehreren Anbietern aufteilen",
+      "ein Produkt in kleineren Packungen verkaufen",
+      "eine Firma in mehrere Abteilungen gliedern"
      ],
-     "loesung": "die Aufteilung eines Gesamtmarkts in möglichst einheitliche Käufergruppen",
+     "loesung": "den Markt in ähnliche Käufergruppen aufteilen",
      "erklaerung": "Grundlage für gezielte Marketingmaßnahmen."
     },
     {
@@ -2690,13 +2690,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein USP?",
      "optionen": [
-      "ein Alleinstellungsmerkmal, das ein Angebot von der Konkurrenz abhebt",
-      "ein Versandunternehmen",
-      "ein Preisnachlass",
-      "eine Steuer"
+      "Er hebt ein Angebot von der Konkurrenz ab.",
+      "Er ist der niedrigste Preis in einem Markt.",
+      "Er gibt an, wie viele Stück verkauft werden.",
+      "Er ist ein Rabatt für die ersten Käufer."
      ],
-     "loesung": "ein Alleinstellungsmerkmal, das ein Angebot von der Konkurrenz abhebt",
-     "erklaerung": "Unique Selling Proposition."
+     "loesung": "Er hebt ein Angebot von der Konkurrenz ab.",
+     "erklaerung": "Man nennt ihn Alleinstellungsmerkmal. Unique Selling Proposition."
     },
     {
      "id": "bwma-019",
@@ -2706,13 +2706,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Corporate Identity?",
      "optionen": [
-      "das einheitliche Selbstbild eines Unternehmens nach innen und außen (Auftreten, Werte, Design)",
-      "die Steuernummer",
-      "das Logo allein",
-      "die Rechtsform"
+      "das einheitliche Auftreten eines Unternehmens",
+      "das Logo und die Farben eines Unternehmens",
+      "die Rechtsform und der Sitz eines Unternehmens",
+      "die Ausweise der Beschäftigten eines Unternehmens"
      ],
-     "loesung": "das einheitliche Selbstbild eines Unternehmens nach innen und außen (Auftreten, Werte, Design)",
-     "erklaerung": "Corporate Design ist ein Teil davon."
+     "loesung": "das einheitliche Auftreten eines Unternehmens",
+     "erklaerung": "Dazu gehören Werte, Verhalten und Design, nach innen und außen. Corporate Design ist nur ein Teil davon."
     },
     {
      "id": "bwma-020",
@@ -2722,13 +2722,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Preisdifferenzierung?",
      "optionen": [
-      "das gleiche Produkt zu unterschiedlichen Preisen für verschiedene Gruppen, Zeiten oder Orte",
-      "gleiche Preise überall",
-      "Senkung aller Preise auf null",
-      "Preisabsprache mit der Konkurrenz"
+      "verschiedene Preise für das gleiche Produkt",
+      "gleiche Preise für verschiedene Produkte",
+      "verschiedene Preise für verschiedene Produkte",
+      "gleiche Preise bei allen Anbietern"
      ],
-     "loesung": "das gleiche Produkt zu unterschiedlichen Preisen für verschiedene Gruppen, Zeiten oder Orte",
-     "erklaerung": "Beispiel: Studierendenrabatt, Frühbucherpreise."
+     "loesung": "verschiedene Preise für das gleiche Produkt",
+     "erklaerung": "Der Preis hängt von Gruppe, Zeit oder Ort ab. Beispiel: Studierendenrabatt, Frühbucherpreise."
     }
    ]
   },
@@ -2919,13 +2919,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet ein positiver Kapitalwert?",
      "optionen": [
-      "Die Investition verzinst sich besser als der Kalkulationszins.",
+      "Die Investition lohnt sich.",
       "Die Investition macht Verlust.",
-      "Der Zins ist 0.",
-      "Die Investition ist abgeschrieben."
+      "Die Investition bringt genau den Zins.",
+      "Die Investition ist schon bezahlt."
      ],
-     "loesung": "Die Investition verzinst sich besser als der Kalkulationszins.",
-     "erklaerung": "Kapitalwertmethode: dynamisches Verfahren."
+     "loesung": "Die Investition lohnt sich.",
+     "erklaerung": "Sie verzinst sich besser als der Kalkulationszins. Kapitalwertmethode: dynamisches Verfahren."
     },
     {
      "id": "bwin-014",
@@ -2962,13 +2962,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen statischen und dynamischen Investitionsrechnungen?",
      "optionen": [
-      "Dynamische Verfahren berücksichtigen den Zeitpunkt der Zahlungen (Zinsen), statische nicht.",
-      "Statische sind immer genauer.",
-      "Dynamische rechnen nur ein Jahr.",
-      "Es gibt keinen Unterschied."
+      "Nur dynamische beachten, wann gezahlt wird.",
+      "Nur statische beachten, wann gezahlt wird.",
+      "Nur dynamische vergleichen mehrere Maschinen.",
+      "Nur statische rechnen mit mehreren Jahren."
      ],
-     "loesung": "Dynamische Verfahren berücksichtigen den Zeitpunkt der Zahlungen (Zinsen), statische nicht.",
-     "erklaerung": "Statisch: Kostenvergleich, Amortisation. Dynamisch: Kapitalwert."
+     "loesung": "Nur dynamische beachten, wann gezahlt wird.",
+     "erklaerung": "Dynamische Verfahren rechnen Zinsen ein. Statisch: Kostenvergleich, Amortisation. Dynamisch: Kapitalwert."
     },
     {
      "id": "bwin-016",
@@ -2978,12 +2978,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Abschreibung?",
      "optionen": [
-      "die Verteilung der Anschaffungskosten eines Anlageguts auf seine Nutzungsdauer",
-      "ein Kredit",
-      "ein Gewinn",
-      "eine Steuererstattung"
+      "Anschaffungskosten auf die Nutzungsjahre verteilen",
+      "einen Kredit in gleichen Raten an die Bank zurückzahlen",
+      "eine Rechnung früher bezahlen und Skonto abziehen",
+      "eine alte Maschine an eine andere Firma verkaufen"
      ],
-     "loesung": "die Verteilung der Anschaffungskosten eines Anlageguts auf seine Nutzungsdauer",
+     "loesung": "Anschaffungskosten auf die Nutzungsjahre verteilen",
      "erklaerung": "Bildet den Wertverlust ab."
     },
     {
@@ -2994,12 +2994,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Liquidität?",
      "optionen": [
-      "die Fähigkeit, Zahlungsverpflichtungen fristgerecht zu erfüllen",
-      "der Gewinn",
-      "das Eigenkapital",
-      "der Umsatz"
+      "Man kann Rechnungen pünktlich bezahlen.",
+      "Man macht mehr Gewinn als im Vorjahr.",
+      "Man hat mehr Eigenkapital als Schulden.",
+      "Man kann schnell neue Waren liefern."
      ],
-     "loesung": "die Fähigkeit, Zahlungsverpflichtungen fristgerecht zu erfüllen",
+     "loesung": "Man kann Rechnungen pünktlich bezahlen.",
      "erklaerung": "Zahlungsunfähigkeit ist ein Insolvenzgrund."
     },
     {
@@ -3010,13 +3010,13 @@
      "hilfsmittel": "mit",
      "frage": "Eine kürzere Amortisationsdauer bedeutet ein geringeres Risiko.",
      "optionen": [
-      "Das eingesetzte Kapital fließt schneller zurück.",
-      "Die Dauer sagt nichts aus.",
-      "Längere Dauer ist immer besser."
+      "Das Geld ist schneller wieder da.",
+      "Der Gewinn ist dann immer höher.",
+      "Die Maschine hält dann länger."
      ],
-     "begruendung": "Das eingesetzte Kapital fließt schneller zurück.",
+     "begruendung": "Das Geld ist schneller wieder da.",
      "loesung": true,
-     "erklaerung": "Über die Rentabilität sagt sie aber wenig."
+     "erklaerung": "Das eingesetzte Kapital fließt früher zurück. Über die Rentabilität sagt die Dauer aber wenig."
     },
     {
      "id": "bwin-019",
@@ -3026,12 +3026,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Investition und Finanzierung?",
      "optionen": [
-      "Investition ist die Verwendung von Kapital, Finanzierung die Beschaffung von Kapital.",
-      "Es gibt keinen Unterschied.",
-      "Finanzierung ist immer ein Kauf.",
-      "Investition ist immer ein Kredit."
+      "Finanzierung beschafft Kapital, Investition verwendet es.",
+      "Investition beschafft Kapital, Finanzierung verwendet es.",
+      "Finanzierung ist kurzfristig, Investition ist langfristig.",
+      "Investition betrifft Aktien, Finanzierung betrifft Kredite."
      ],
-     "loesung": "Investition ist die Verwendung von Kapital, Finanzierung die Beschaffung von Kapital.",
+     "loesung": "Finanzierung beschafft Kapital, Investition verwendet es.",
      "erklaerung": "Aktivseite: Investition. Passivseite: Finanzierung."
     },
     {
@@ -3042,13 +3042,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Kontokorrentkredit?",
      "optionen": [
-      "ein Kredit auf dem Geschäftskonto bis zu einem Kreditrahmen, meist kurzfristig und eher teuer",
-      "ein langfristiges Baudarlehen",
-      "eine Aktienausgabe",
-      "ein zinsloser Staatskredit"
+      "das erlaubte Überziehen des Geschäftskontos",
+      "ein langfristiger Kredit für ein Gebäude",
+      "ein Kredit, den der Lieferant gewährt",
+      "ein zinsloser Kredit vom Staat"
      ],
-     "loesung": "ein Kredit auf dem Geschäftskonto bis zu einem Kreditrahmen, meist kurzfristig und eher teuer",
-     "erklaerung": "Dient der kurzfristigen Liquidität."
+     "loesung": "das erlaubte Überziehen des Geschäftskontos",
+     "erklaerung": "Es gibt einen festen Kreditrahmen. Dient der kurzfristigen Liquidität und ist eher teuer."
     }
    ]
   },
@@ -3171,12 +3171,12 @@
      "hilfsmittel": "mit",
      "frage": "Was regelt die Ablauforganisation?",
      "optionen": [
-      "die zeitliche und räumliche Abfolge von Arbeitsprozessen",
-      "die Rechtsform",
-      "die Bilanz",
-      "den Preis"
+      "wie Arbeitsschritte aufeinanderfolgen",
+      "wer wem etwas anweisen darf",
+      "welche Rechtsform das Unternehmen hat",
+      "wann Verträge mit Kunden ablaufen"
      ],
-     "loesung": "die zeitliche und räumliche Abfolge von Arbeitsprozessen",
+     "loesung": "wie Arbeitsschritte aufeinanderfolgen",
      "erklaerung": "Aufbauorganisation: Struktur. Ablauforganisation: Prozesse."
     },
     {
@@ -3187,12 +3187,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Stabsstelle?",
      "optionen": [
-      "eine beratende Stelle ohne Weisungsbefugnis gegenüber der Linie",
-      "die oberste Leitung",
-      "eine Produktionshalle",
-      "eine Abteilung mit allen Rechten"
+      "eine beratende Stelle ohne Weisungsrecht",
+      "die oberste Stelle mit vollem Weisungsrecht",
+      "eine Stelle, die nur für kurze Zeit besteht",
+      "eine Stelle zwischen zwei Abteilungen"
      ],
-     "loesung": "eine beratende Stelle ohne Weisungsbefugnis gegenüber der Linie",
+     "loesung": "eine beratende Stelle ohne Weisungsrecht",
      "erklaerung": "Beispiel: Rechtsabteilung, die die Geschäftsführung berät."
     },
     {
@@ -3203,12 +3203,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Leitungsspanne?",
      "optionen": [
-      "die Zahl der Mitarbeitenden, die einer Führungskraft direkt unterstellt sind",
-      "die Höhe des Gehalts",
-      "die Länge der Hierarchie",
-      "die Arbeitszeit"
+      "wie viele Personen jemand direkt führt",
+      "wie viele Ebenen eine Firma hat",
+      "wie viel eine Führungskraft verdient",
+      "wie lange eine Führungskraft im Amt ist"
      ],
-     "loesung": "die Zahl der Mitarbeitenden, die einer Führungskraft direkt unterstellt sind",
+     "loesung": "wie viele Personen jemand direkt führt",
      "erklaerung": "Große Leitungsspanne → flache Hierarchie."
     },
     {
@@ -3258,13 +3258,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Hygienefaktoren nach Herzberg?",
      "optionen": [
-      "Faktoren, deren Fehlen Unzufriedenheit erzeugt, die aber allein nicht motivieren, z. B. Gehalt, Arbeitsbedingungen",
-      "Faktoren für Sauberkeit im Büro",
-      "Motivatoren wie Anerkennung",
-      "Gesundheitsvorsorge"
+      "Fehlen sie, ist man unzufrieden.",
+      "Sind sie da, arbeitet man begeistert.",
+      "Sie sorgen für Sauberkeit am Arbeitsplatz.",
+      "Sie machen die Arbeit selbst interessant."
      ],
-     "loesung": "Faktoren, deren Fehlen Unzufriedenheit erzeugt, die aber allein nicht motivieren, z. B. Gehalt, Arbeitsbedingungen",
-     "erklaerung": "Motivatoren: Anerkennung, Verantwortung, Arbeitsinhalt."
+     "loesung": "Fehlen sie, ist man unzufrieden.",
+     "erklaerung": "Allein motivieren sie aber nicht. Beispiele: Gehalt, Arbeitsbedingungen. Motivatoren: Anerkennung, Verantwortung, Arbeitsinhalt."
     },
     {
      "id": "bwor-012",
@@ -3290,13 +3290,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen interner und externer Personalbeschaffung?",
      "optionen": [
-      "Intern: Stelle mit vorhandenen Mitarbeitenden besetzen. Extern: neue Personen vom Arbeitsmarkt.",
-      "Es gibt keinen Unterschied.",
-      "Intern heißt immer im Ausland.",
-      "Extern heißt Beförderung."
+      "Intern heißt: mit eigenen Leuten besetzen.",
+      "Intern heißt: ohne den Betriebsrat besetzen.",
+      "Intern heißt: Praktikanten einstellen.",
+      "Intern heißt: über eine Agentur suchen."
      ],
-     "loesung": "Intern: Stelle mit vorhandenen Mitarbeitenden besetzen. Extern: neue Personen vom Arbeitsmarkt.",
-     "erklaerung": "Intern: geringere Kosten, bekannte Personen. Extern: neue Ideen."
+     "loesung": "Intern heißt: mit eigenen Leuten besetzen.",
+     "erklaerung": "Extern heißt: neue Personen vom Arbeitsmarkt. Intern: geringere Kosten, bekannte Personen. Extern: neue Ideen."
     },
     {
      "id": "bwor-014",
@@ -3306,13 +3306,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Organigramm?",
      "optionen": [
-      "eine grafische Darstellung der Aufbauorganisation",
-      "ein Kostenplan",
-      "eine Bilanz",
-      "ein Arbeitsvertrag"
+      "ein Schaubild der Stellen im Unternehmen",
+      "ein Schaubild der Arbeitsschritte in der Fertigung",
+      "ein Plan der Kosten für das nächste Jahr",
+      "eine Liste der Aufgaben einer einzelnen Stelle"
      ],
-     "loesung": "eine grafische Darstellung der Aufbauorganisation",
-     "erklaerung": "Es zeigt Stellen und Weisungswege."
+     "loesung": "ein Schaubild der Stellen im Unternehmen",
+     "erklaerung": "Es stellt die Aufbauorganisation dar: Stellen und Weisungswege."
     },
     {
      "id": "bwor-015",
@@ -3338,13 +3338,13 @@
      "hilfsmittel": "mit",
      "frage": "Welcher Nachteil ist typisch für die Matrixorganisation?",
      "optionen": [
-      "Konflikte durch zwei Vorgesetzte und Abstimmungsaufwand",
-      "zu wenige Informationen",
-      "keine Spezialisierung",
-      "zu flache Hierarchie ohne Leitung"
+      "Konflikte durch zwei Vorgesetzte",
+      "zu lange Wege bis zur Leitung",
+      "zu wenig Fachwissen in den Abteilungen",
+      "ein Chef, der alles allein entscheidet"
      ],
-     "loesung": "Konflikte durch zwei Vorgesetzte und Abstimmungsaufwand",
-     "erklaerung": "Vorteil: Fachwissen und Produktsicht werden verbunden."
+     "loesung": "Konflikte durch zwei Vorgesetzte",
+     "erklaerung": "Auch der Abstimmungsaufwand ist hoch. Vorteil: Fachwissen und Produktsicht werden verbunden."
     },
     {
      "id": "bwor-017",
@@ -3354,12 +3354,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Delegation?",
      "optionen": [
-      "die Übertragung von Aufgaben und Verantwortung auf Mitarbeitende",
-      "die Kündigung",
-      "eine Gehaltserhöhung",
-      "eine Dienstreise"
+      "Aufgaben an Mitarbeitende übertragen",
+      "Mitarbeitende in andere Firmen schicken",
+      "Entscheidungen gemeinsam abstimmen",
+      "Aufgaben der Mitarbeitenden kontrollieren"
      ],
-     "loesung": "die Übertragung von Aufgaben und Verantwortung auf Mitarbeitende",
+     "loesung": "Aufgaben an Mitarbeitende übertragen",
      "erklaerung": "Management by Delegation."
     },
     {
@@ -3370,12 +3370,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Stellenbeschreibung?",
      "optionen": [
-      "die schriftliche Festlegung von Aufgaben, Kompetenzen und Verantwortung einer Stelle",
-      "ein Arbeitszeugnis",
-      "eine Stellenanzeige",
-      "ein Organigramm"
+      "welche Aufgaben und Rechte eine Stelle hat",
+      "wie gut jemand auf einer Stelle gearbeitet hat",
+      "wie man sich auf eine freie Stelle bewirbt",
+      "wie alle Stellen im Betrieb zusammenhängen"
      ],
-     "loesung": "die schriftliche Festlegung von Aufgaben, Kompetenzen und Verantwortung einer Stelle",
+     "loesung": "welche Aufgaben und Rechte eine Stelle hat",
      "erklaerung": "Wichtig für Einarbeitung und Bewertung."
     },
     {
@@ -3386,12 +3386,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Personalentwicklung?",
      "optionen": [
-      "alle Maßnahmen zur Förderung der Qualifikation der Mitarbeitenden",
-      "das Einstellen neuer Personen",
-      "das Kündigen",
-      "das Berechnen der Löhne"
+      "die Fähigkeiten der Mitarbeitenden fördern",
+      "neue Mitarbeitende suchen und einstellen",
+      "die Zahl der Mitarbeitenden erhöhen",
+      "die Löhne der Mitarbeitenden berechnen"
      ],
-     "loesung": "alle Maßnahmen zur Förderung der Qualifikation der Mitarbeitenden",
+     "loesung": "die Fähigkeiten der Mitarbeitenden fördern",
      "erklaerung": "Beispiele: Weiterbildung, Coaching, Jobrotation."
     },
     {
@@ -3402,13 +3402,13 @@
      "hilfsmittel": "mit",
      "frage": "In einer flachen Hierarchie gibt es viele Leitungsebenen.",
      "optionen": [
-      "Flache Hierarchien haben wenige Ebenen und große Leitungsspannen.",
-      "Flach heißt viele Ebenen.",
-      "Hierarchien haben keine Ebenen."
+      "Flach heißt: wenige Ebenen.",
+      "Flach heißt: gar keine Leitung.",
+      "Flach heißt: genau fünf Ebenen."
      ],
-     "begruendung": "Flache Hierarchien haben wenige Ebenen und große Leitungsspannen.",
+     "begruendung": "Flach heißt: wenige Ebenen.",
      "loesung": false,
-     "erklaerung": "Vorteil: kurze Entscheidungswege."
+     "erklaerung": "Die Leitungsspannen sind dafür groß. Vorteil: kurze Entscheidungswege."
     }
    ]
   }

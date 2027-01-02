@@ -54,9 +54,9 @@
    "q": "Was feiern wir am 3. Oktober?",
    "options": [
     "den Tag der Deutschen Einheit",
-    "den Mauerfall",
-    "das Kriegsende",
-    "die Gründung der EU"
+    "die Öffnung der Berliner Mauer",
+    "das Ende des Zweiten Weltkriegs",
+    "das Inkrafttreten des Grundgesetzes"
    ],
    "answer": 0,
    "explain": "Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei."
@@ -83,13 +83,13 @@
    "modus": "kopf",
    "q": "Was war der „Kalte Krieg“?",
    "options": [
-    "der Konflikt zwischen den USA und der Sowjetunion ohne direkten Krieg gegeneinander",
-    "ein Krieg im Winter",
-    "der Zweite Weltkrieg",
-    "ein Handelsstreit mit China"
+    "der Konflikt zwischen den USA und der Sowjetunion",
+    "der Krieg zwischen Deutschland und der Sowjetunion",
+    "der Streit zwischen der Bundesrepublik und Frankreich",
+    "der Krieg der USA in Vietnam"
    ],
    "answer": 0,
-   "explain": "Deutschland lag genau an der Grenze der beiden Blöcke."
+   "explain": "Beide kämpften nie direkt gegeneinander. Deutschland lag genau an der Grenze der beiden Blöcke."
   },
   {
    "id": "gbr07",
@@ -113,13 +113,13 @@
    "modus": "kopf",
    "q": "Wofür steht „Wirtschaftswunder“?",
    "options": [
-    "den schnellen Aufschwung Westdeutschlands in den 1950er-Jahren",
-    "die Inflation 1923",
-    "die Wiedervereinigung",
-    "den Mauerbau"
+    "für den schnellen Aufschwung nach dem Krieg",
+    "für die Einführung des Euro in Deutschland",
+    "für den Aufbau der Industrie im Kaiserreich",
+    "für die Erholung nach der Inflation von 1923"
    ],
    "answer": 0,
-   "explain": "Verbunden mit Ludwig Erhard und der sozialen Marktwirtschaft."
+   "explain": "Er prägte Westdeutschland in den 1950er-Jahren. Verbunden mit Ludwig Erhard und der sozialen Marktwirtschaft."
   },
   {
    "id": "gbr09",
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was war der Marshallplan?",
    "options": [
-    "ein US-Hilfsprogramm zum Wiederaufbau Europas",
-    "ein Plan für den Mauerbau",
-    "ein Militärbündnis",
-    "eine Währungsreform der DDR"
+    "Hilfe der USA für den Wiederaufbau Europas",
+    "ein Bündnis der USA mit Europa gegen die Sowjetunion",
+    "ein Plan der USA für die Teilung Deutschlands",
+    "Hilfe der Sowjetunion für die DDR"
    ],
    "answer": 0,
    "explain": "Westdeutschland erhielt Kredite und Waren."
@@ -173,13 +173,13 @@
    "modus": "kopf",
    "q": "Was geschah am 17. Juni 1953 in der DDR?",
    "options": [
-    "ein Volksaufstand, den sowjetische Panzer niederschlugen",
-    "der Mauerfall",
+    "ein Aufstand des Volkes",
+    "der Bau der Berliner Mauer",
     "die Gründung der DDR",
     "die erste freie Wahl"
    ],
    "answer": 0,
-   "explain": "In Westdeutschland war der 17. Juni lange ein Feiertag."
+   "explain": "Sowjetische Panzer schlugen ihn nieder. In Westdeutschland war der 17. Juni lange ein Feiertag."
   },
   {
    "id": "gbr13",
@@ -273,13 +273,13 @@
    "modus": "kopf",
    "q": "Was symbolisierte das Brandenburger Tor im geteilten Berlin?",
    "options": [
-    "die Teilung Deutschlands, nach 1989 die Einheit",
-    "den Sieg im Ersten Weltkrieg",
-    "den Hafen Berlins",
-    "die Hanse"
+    "die Teilung von Deutschland",
+    "den Sieg über Kaiser Napoleon",
+    "die Macht der Sowjetunion",
+    "den Widerstand gegen Hitler"
    ],
    "answer": 0,
-   "explain": "Es stand direkt an der Mauer im Sperrgebiet."
+   "explain": "Nach 1989 wurde es zum Zeichen der Einheit. Es stand direkt an der Mauer im Sperrgebiet."
   }
  ]
 }

@@ -218,13 +218,13 @@
    "modus": "kopf",
    "q": "Was beschreibt die Kettenregel?",
    "options": [
-    "die Ableitung verketteter Funktionen: (f(g(x)))' = f'(g(x)) · g'(x)",
-    "die Ableitung von Summen",
-    "die Ableitung von Produkten",
-    "das Integrieren"
+    "die Ableitung von f(g(x))",
+    "die Ableitung von f(x) + g(x)",
+    "die Ableitung von f(x) · g(x)",
+    "die Ableitung von f(x) : g(x)"
    ],
    "answer": 0,
-   "explain": "Beispiel: (e^{2x})' = 2e^{2x}."
+   "explain": "(f(g(x)))' = f'(g(x)) · g'(x). Beispiel: (e^{2x})' = 2e^{2x}."
   }
  ]
 }

@@ -601,12 +601,12 @@
      "hilfsmittel": "mit",
      "frage": "Where do you put a comma in conditional sentences?",
      "optionen": [
-      "after the if-clause when it comes first",
-      "always before “if”",
-      "never",
-      "after every verb"
+      "after the if-clause at the beginning",
+      "before every “if” in the sentence",
+      "after the main clause at the beginning",
+      "you never need a comma"
      ],
-     "loesung": "after the if-clause when it comes first",
+     "loesung": "after the if-clause at the beginning",
      "erklaerung": "If it rains, we stay inside. / We stay inside if it rains."
     },
     {
@@ -1193,13 +1193,13 @@
      "hilfsmittel": "mit",
      "frage": "What usually happens to “I” in reported speech, e.g. Tom said, “I am hungry.”?",
      "optionen": [
-      "It becomes “he”: Tom said he was hungry.",
+      "It becomes “he”.",
       "It stays “I”.",
       "It becomes “you”.",
-      "It disappears."
+      "It becomes “we”."
      ],
-     "loesung": "It becomes “he”: Tom said he was hungry.",
-     "erklaerung": "Pronouns change to fit the reporter’s point of view."
+     "loesung": "It becomes “he”.",
+     "erklaerung": "Tom said he was hungry. Pronouns change to fit the reporter’s point of view."
     },
     {
      "id": "mers-012",
@@ -1295,13 +1295,13 @@
      "hilfsmittel": "mit",
      "frage": "When is backshift not necessary?",
      "optionen": [
-      "when the reporting verb is in the present, e.g. “She says she is tired.”",
-      "never",
-      "always with questions",
-      "only with commands"
+      "after a verb in the present",
+      "after a verb in the past",
+      "after a question word",
+      "after a yes/no question"
      ],
-     "loesung": "when the reporting verb is in the present, e.g. “She says she is tired.”",
-     "erklaerung": "Present reporting verb → no tense change."
+     "loesung": "after a verb in the present",
+     "erklaerung": "Example: “She says she is tired.” Present reporting verb → no tense change."
     },
     {
      "id": "mers-017",
@@ -1312,9 +1312,9 @@
      "frage": "Which word introduces a reported yes/no question?",
      "optionen": [
       "if or whether",
-      "that",
-      "what",
-      "to"
+      "that or which",
+      "what or who",
+      "to or for"
      ],
      "loesung": "if or whether",
      "erklaerung": "He asked if/whether I was ready."
@@ -1552,13 +1552,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the difference between defining and non-defining relative clauses?",
      "optionen": [
-      "Defining clauses give necessary information; non-defining clauses add extra information between commas.",
-      "There is no difference.",
-      "Defining clauses always use “whose”.",
-      "Non-defining clauses never have a verb."
+      "Only non-defining clauses can be left out.",
+      "Only defining clauses can be left out.",
+      "Only defining clauses need commas.",
+      "Only non-defining clauses can start with “that”."
      ],
-     "loesung": "Defining clauses give necessary information; non-defining clauses add extra information between commas.",
-     "erklaerung": "Non-defining clauses can be left out without changing the main meaning."
+     "loesung": "Only non-defining clauses can be left out.",
+     "erklaerung": "Defining clauses give necessary information. Non-defining clauses add extra information between commas."
     },
     {
      "id": "merc-013",
@@ -1627,8 +1627,8 @@
      "frage": "You can use “that” in non-defining relative clauses.",
      "optionen": [
       "Non-defining clauses use who or which, not that.",
-      "“that” is always correct.",
-      "Non-defining clauses have no pronoun."
+      "Only defining clauses use who or which, not that.",
+      "You can only use “that” for people."
      ],
      "begruendung": "Non-defining clauses use who or which, not that.",
      "loesung": false,
@@ -1911,13 +1911,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the difference between “He stopped smoking” and “He stopped to smoke”?",
      "optionen": [
-      "He gave up smoking. / He interrupted what he was doing in order to smoke.",
-      "There is no difference.",
-      "Both mean he gave up smoking.",
-      "Both mean he started smoking."
+      "Only “stopped smoking” means that he gave it up.",
+      "Only “stopped to smoke” means that he gave it up.",
+      "Both sentences mean that he does not smoke any more.",
+      "Both sentences mean that he started to smoke."
      ],
-     "loesung": "He gave up smoking. / He interrupted what he was doing in order to smoke.",
-     "erklaerung": "stop + gerund: aufhören; stop + to-infinitive: anhalten, um zu …"
+     "loesung": "Only “stopped smoking” means that he gave it up.",
+     "erklaerung": "“He stopped to smoke” means: He interrupted what he was doing in order to smoke. stop + gerund: aufhören; stop + to-infinitive: anhalten, um zu …"
     },
     {
      "id": "megi-016",
@@ -1987,9 +1987,9 @@
      "frage": "Which sentence uses a gerund as the subject?",
      "optionen": [
       "Swimming is good for your health.",
-      "I want to swim.",
-      "She swims every day.",
-      "He has swum a lot."
+      "She goes swimming on Mondays.",
+      "I would like to swim in the sea.",
+      "He is swimming in the lake now."
      ],
      "loesung": "Swimming is good for your health.",
      "erklaerung": "Gerunds can be the subject of a sentence."
@@ -2361,13 +2361,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a false friend in “I got a good note”?",
      "optionen": [
-      "“note” means Notiz; the correct word is “mark” or “grade”.",
-      "“good” is wrong.",
-      "“got” is wrong.",
-      "Nothing is wrong."
+      "“note” means Notiz, not Note.",
+      "“good” means gut, not gute.",
+      "“got” means bekam, not bekomme.",
+      "“note” means Heft, not Note."
      ],
-     "loesung": "“note” means Notiz; the correct word is “mark” or “grade”.",
-     "erklaerung": "False friends: note ≠ Note, become ≠ bekommen."
+     "loesung": "“note” means Notiz, not Note.",
+     "erklaerung": "The correct word is “mark” or “grade”. False friends: note ≠ Note, become ≠ bekommen."
     },
     {
      "id": "mesc-020",
@@ -2737,9 +2737,9 @@
      "frage": "Which phrase is suitable for a job application?",
      "optionen": [
       "I am writing to apply for the position of …",
-      "Hey, gimme the job!",
-      "Yo, what’s up?",
-      "I want money."
+      "I want this job because I need money.",
+      "Hello, is the job still free?",
+      "I saw your advert and I’m the best!"
      ],
      "loesung": "I am writing to apply for the position of …",
      "erklaerung": "Formal language in applications."
@@ -2753,9 +2753,9 @@
      "frage": "Which question might you hear in a job interview?",
      "optionen": [
       "What are your strengths and weaknesses?",
-      "What’s your favourite pizza?",
-      "Can you lend me money?",
-      "How old is your dog?"
+      "What did you eat for breakfast today?",
+      "Can you lend me some money?",
+      "Who won the match last night?"
      ],
      "loesung": "What are your strengths and weaknesses?",
      "erklaerung": "Prepare answers with examples."
@@ -3112,13 +3112,13 @@
      "hilfsmittel": "mit",
      "frage": "Which sentence is a good argument for protecting the environment?",
      "optionen": [
-      "Cleaner air reduces health problems such as asthma.",
-      "Nature is boring.",
-      "Cars are fast.",
-      "Plastic is cheap."
+      "Cleaner air reduces health problems.",
+      "I like nature more than big cities.",
+      "Everybody should protect the environment.",
+      "Plastic is cheaper than most other materials."
      ],
-     "loesung": "Cleaner air reduces health problems such as asthma.",
-     "erklaerung": "Arguments need reasons and examples."
+     "loesung": "Cleaner air reduces health problems.",
+     "erklaerung": "For example asthma. Arguments need reasons and examples."
     },
     {
      "id": "meen-020",
@@ -3128,12 +3128,12 @@
      "hilfsmittel": "mit",
      "frage": "What does “to recycle” mean?",
      "optionen": [
-      "to process used materials so they can be used again",
-      "to ride a bike",
-      "to throw everything away",
-      "to buy new things"
+      "to use old materials again",
+      "to ride your bike again",
+      "to throw old things away",
+      "to save water and energy"
      ],
-     "loesung": "to process used materials so they can be used again",
+     "loesung": "to use old materials again",
      "erklaerung": "Paper, glass and metal are often recycled."
     }
    ],
@@ -3488,12 +3488,12 @@
      "hilfsmittel": "mit",
      "frage": "What is “fake news”?",
      "optionen": [
-      "false information that is presented as news",
-      "news from yesterday",
-      "news about animals",
-      "a TV channel"
+      "false information presented as news",
+      "news that nobody is interested in",
+      "news that is older than a day",
+      "funny videos about politicians"
      ],
-     "loesung": "false information that is presented as news",
+     "loesung": "false information presented as news",
      "erklaerung": "Always check the source."
     },
     {
@@ -3865,9 +3865,9 @@
      "frage": "How do you politely ask for directions?",
      "optionen": [
       "Excuse me, could you tell me the way to the station?",
-      "Where station?",
-      "Tell me the station now!",
-      "Station where is?"
+      "Hey you, where is the station?",
+      "You must tell me the way to the station.",
+      "I am looking for the station, tell me!"
      ],
      "loesung": "Excuse me, could you tell me the way to the station?",
      "erklaerung": "Polite: Excuse me, could you …?"
@@ -3882,8 +3882,8 @@
      "optionen": [
       "in or to another country",
       "on board a ship",
-      "very wide",
-      "at home"
+      "far from the coast",
+      "in the countryside"
      ],
      "loesung": "in or to another country",
      "erklaerung": "I would like to study abroad."
@@ -4239,12 +4239,12 @@
      "hilfsmittel": "mit",
      "frage": "Which sentence expresses an opinion on society politely?",
      "optionen": [
-      "In my opinion, more should be done to help homeless people.",
-      "Homeless people are stupid.",
-      "Whatever.",
-      "Nobody cares."
+      "In my opinion, homeless people need more help.",
+      "Homeless people should simply find a job like everybody else.",
+      "Everybody knows that the government does nothing at all.",
+      "Why should I care about homeless people?"
      ],
-     "loesung": "In my opinion, more should be done to help homeless people.",
+     "loesung": "In my opinion, homeless people need more help.",
      "erklaerung": "Opinions need respectful language and reasons."
     },
     {
@@ -4255,12 +4255,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a “stereotype”?",
      "optionen": [
-      "a fixed and oversimplified idea about a group of people",
-      "a music system",
-      "a type of letter",
-      "a true fact about everyone"
+      "an oversimplified idea about a group",
+      "a typical member of a large group",
+      "a true fact about all members of a group",
+      "a person who treats everybody the same"
      ],
-     "loesung": "a fixed and oversimplified idea about a group of people",
+     "loesung": "an oversimplified idea about a group",
      "erklaerung": "Stereotypes often lead to prejudice."
     }
    ],

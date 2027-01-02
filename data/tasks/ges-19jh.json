@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was versteht man unter der „sozialen Frage“?",
    "options": [
-    "die schlechten Lebens- und Arbeitsbedingungen der Arbeiter",
-    "eine Frage im Unterricht",
-    "die Wahl des Kaisers",
-    "die Frage nach der Religion"
+    "die Not der Arbeiter",
+    "der Streit um die deutsche Einheit",
+    "die Frage nach dem Wahlrecht für Frauen",
+    "der Streit zwischen Staat und Kirche"
    ],
    "answer": 0,
-   "explain": "Lange Arbeitstage, Kinderarbeit, enge Wohnungen, keine Absicherung."
+   "explain": "Gemeint sind lange Arbeitstage, Kinderarbeit, enge Wohnungen und keine Absicherung."
   },
   {
    "id": "gin04",
@@ -128,13 +128,13 @@
    "modus": "kopf",
    "q": "Was war Kinderarbeit im 19. Jahrhundert?",
    "options": [
-    "Kinder arbeiteten oft viele Stunden in Fabriken und Bergwerken.",
-    "Kinder machten Hausaufgaben.",
-    "Kinder halfen kurz im Haushalt.",
-    "Kinder arbeiteten nur am Wochenende."
+    "Kinder arbeiteten viele Stunden in Fabriken.",
+    "Kinder arbeiteten nur in den Ferien auf dem Feld.",
+    "Kinder lernten ab zehn Jahren einen Beruf.",
+    "Kinder arbeiteten eine Stunde nach der Schule."
    ],
    "answer": 0,
-   "explain": "In Preußen wurde sie 1839 erstmals eingeschränkt."
+   "explain": "Auch in Bergwerken. In Preußen wurde sie 1839 erstmals eingeschränkt."
   },
   {
    "id": "gin10",
@@ -189,9 +189,9 @@
    "q": "Welche Partei entstand als Vertretung der Arbeiter und heißt heute SPD?",
    "options": [
     "die Sozialdemokratische Partei",
-    "die Zentrumspartei",
-    "die Liberale Partei",
-    "die Grüne Partei"
+    "die Kommunistische Partei",
+    "die Sozialistische Einheitspartei",
+    "die Zentrumspartei"
    ],
    "answer": 0,
    "explain": "Ihre Wurzeln reichen bis 1863 zurück."

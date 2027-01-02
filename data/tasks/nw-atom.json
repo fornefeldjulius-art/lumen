@@ -97,9 +97,9 @@
    "q": "Woraus besteht ein Atomkern?",
    "options": [
     "aus Protonen und Neutronen",
-    "aus Elektronen",
-    "nur aus Neutronen",
-    "aus Molekülen"
+    "aus Protonen und Elektronen",
+    "aus Neutronen und Elektronen",
+    "nur aus Elektronen"
    ],
    "answer": 0,
    "explain": "Die Elektronen befinden sich in der Hülle um den Kern."
@@ -186,13 +186,13 @@
    "modus": "kopf",
    "q": "Was ist ein Ion?",
    "options": [
-    "ein geladenes Teilchen mit zu vielen oder zu wenigen Elektronen",
-    "ein neutrales Atom",
-    "ein Molekül aus zwei Atomen",
-    "ein Neutron"
+    "ein geladenes Teilchen",
+    "ein Atom ohne Kern",
+    "ein Teilchen aus zwei Atomen",
+    "ein neutrales Teilchen"
    ],
    "answer": 0,
-   "explain": "Na⁺ hat ein Elektron abgegeben, Cl⁻ eins aufgenommen."
+   "explain": "Es hat zu viele oder zu wenige Elektronen. Na⁺ hat ein Elektron abgegeben, Cl⁻ eins aufgenommen."
   },
   {
    "id": "nca14",
@@ -201,10 +201,10 @@
    "modus": "kopf",
    "q": "Was ist ein Molekül?",
    "options": [
-    "ein Teilchen aus mehreren verbundenen Atomen",
-    "ein einzelnes Proton",
-    "ein Element",
-    "ein Gemisch"
+    "ein Teilchen aus mehreren Atomen",
+    "ein Teilchen im Kern eines Atoms",
+    "ein Gemisch aus mehreren Stoffen",
+    "ein Atom mit elektrischer Ladung"
    ],
    "answer": 0,
    "explain": "Beispiel: H₂O besteht aus zwei Wasserstoff- und einem Sauerstoffatom."
@@ -276,13 +276,13 @@
    "modus": "kopf",
    "q": "Wer ordnete 1869 die Elemente in einem Periodensystem?",
    "options": [
-    "Dmitri Mendelejew (und Lothar Meyer)",
-    "Albert Einstein",
+    "Dmitri Mendelejew",
+    "Ernest Rutherford",
     "Marie Curie",
-    "Isaac Newton"
+    "Antoine Lavoisier"
    ],
    "answer": 0,
-   "explain": "Mendelejew ließ sogar Lücken für noch unbekannte Elemente."
+   "explain": "Unabhängig von ihm kam Lothar Meyer auf eine ähnliche Ordnung. Mendelejew ließ sogar Lücken für noch unbekannte Elemente."
   },
   {
    "id": "nca20",

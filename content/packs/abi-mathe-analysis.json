@@ -384,13 +384,13 @@
      "hilfsmittel": "ohne",
      "frage": "Jede ganzrationale Funktion vom Grad 3 hat mindestens eine Nullstelle.",
      "optionen": [
-      "Ihr Graph kommt von −∞ und geht nach +∞ (oder umgekehrt) und hat keine Lücken.",
-      "Weil jede Funktion eine Nullstelle hat.",
-      "Weil x³ immer positiv ist."
+      "Der Graph geht von −∞ nach +∞ oder umgekehrt.",
+      "Der Graph geht immer durch den Ursprung.",
+      "Der Graph ist immer symmetrisch zur y-Achse."
      ],
-     "begruendung": "Ihr Graph kommt von −∞ und geht nach +∞ (oder umgekehrt) und hat keine Lücken.",
+     "begruendung": "Der Graph geht von −∞ nach +∞ oder umgekehrt.",
      "loesung": true,
-     "erklaerung": "Bei ungeradem Grad haben die beiden Enden verschiedene Vorzeichen, dazwischen muss der Graph die x-Achse schneiden."
+     "erklaerung": "Er hat keine Lücken. Bei ungeradem Grad haben die beiden Enden verschiedene Vorzeichen, dazwischen muss der Graph die x-Achse schneiden."
     },
     {
      "id": "anf-023",
@@ -416,13 +416,13 @@
      "hilfsmittel": "ohne",
      "frage": "Eine ganzrationale Funktion vom Grad 4 kann höchstens 3 Extremstellen haben.",
      "optionen": [
-      "Die Ableitung hat Grad 3 und damit höchstens 3 Nullstellen.",
-      "Weil 4 − 1 = 3 immer gilt.",
-      "Weil sie immer achsensymmetrisch ist."
+      "Die Ableitung hat höchstens 3 Nullstellen.",
+      "Die Funktion hat höchstens 3 Nullstellen.",
+      "Der Graph ist immer achsensymmetrisch."
      ],
-     "begruendung": "Die Ableitung hat Grad 3 und damit höchstens 3 Nullstellen.",
+     "begruendung": "Die Ableitung hat höchstens 3 Nullstellen.",
      "loesung": true,
-     "erklaerung": "Extremstellen sind Nullstellen von f′. Eine Funktion vom Grad n hat höchstens n − 1 Extremstellen."
+     "erklaerung": "Denn sie hat Grad 3. Extremstellen sind Nullstellen von f′. Eine Funktion vom Grad n hat höchstens n − 1 Extremstellen."
     }
    ]
   },
@@ -1347,13 +1347,13 @@
      "hilfsmittel": "ohne",
      "frage": "f(x) = x³ hat bei x = 0 einen Extrempunkt, weil f′(0) = 0 ist.",
      "optionen": [
-      "f′ wechselt bei 0 nicht das Vorzeichen, es ist ein Sattelpunkt.",
-      "f′(0) ist nicht 0.",
-      "x³ hat bei 0 einen Hochpunkt."
+      "f′ wechselt bei 0 nicht das Vorzeichen.",
+      "f′(0) ist in Wirklichkeit nicht gleich 0.",
+      "f ist bei x = 0 gar nicht definiert."
      ],
-     "begruendung": "f′ wechselt bei 0 nicht das Vorzeichen, es ist ein Sattelpunkt.",
+     "begruendung": "f′ wechselt bei 0 nicht das Vorzeichen.",
      "loesung": false,
-     "erklaerung": "f′(x) = 3x² ist links und rechts von 0 positiv: kein Vorzeichenwechsel, also kein Extrempunkt."
+     "erklaerung": "Es ist ein Sattelpunkt: f′(x) = 3x² ist links und rechts von 0 positiv, also kein Extrempunkt."
     },
     {
      "id": "anex-021",
@@ -1410,13 +1410,13 @@
      "hilfsmittel": "ohne",
      "frage": "Du hast f′(x) = 0 gelöst und x = 2 erhalten. Welcher Schritt kommt als Nächstes?",
      "optionen": [
-      "prüfen, ob f″(2) ≠ 0 ist oder f′ bei 2 das Vorzeichen wechselt",
-      "f(2) = 0 setzen",
+      "prüfen, ob f″(2) ≠ 0 ist",
+      "f(2) = 0 setzen und nach x auflösen",
       "f″(x) = 0 lösen",
-      "die Stammfunktion bilden"
+      "f′(2) ausrechnen"
      ],
-     "loesung": "prüfen, ob f″(2) ≠ 0 ist oder f′ bei 2 das Vorzeichen wechselt",
-     "erklaerung": "Erst die hinreichende Bedingung zeigt, ob wirklich ein Extrempunkt vorliegt.",
+     "loesung": "prüfen, ob f″(2) ≠ 0 ist",
+     "erklaerung": "Es geht auch mit dem Vorzeichenwechsel von f′ bei 2. Erst die hinreichende Bedingung zeigt, ob wirklich ein Extrempunkt vorliegt.",
      "tags": [
       "kopfvariante"
      ]
@@ -1505,13 +1505,13 @@
      "hilfsmittel": "ohne",
      "frage": "Wenn f′(x₀) = 0 ist, liegt bei x₀ immer ein Extrempunkt.",
      "optionen": [
-      "Es kann ein Sattelpunkt sein, zum Beispiel bei f(x) = x³ an der Stelle 0.",
-      "f′(x₀) = 0 reicht immer.",
-      "Bei f′(x₀) = 0 liegt immer ein Wendepunkt."
+      "Es kann auch ein Sattelpunkt sein.",
+      "Dafür müsste auch f(x₀) = 0 sein.",
+      "Es muss immer ein Wendepunkt sein."
      ],
-     "begruendung": "Es kann ein Sattelpunkt sein, zum Beispiel bei f(x) = x³ an der Stelle 0.",
+     "begruendung": "Es kann auch ein Sattelpunkt sein.",
      "loesung": false,
-     "erklaerung": "f′(x₀) = 0 ist nur die notwendige Bedingung.",
+     "erklaerung": "Beispiel: f(x) = x³ an der Stelle 0. f′(x₀) = 0 ist nur die notwendige Bedingung.",
      "tags": [
       "kopfvariante"
      ]
@@ -1749,13 +1749,13 @@
      "hilfsmittel": "ohne",
      "frage": "Wenn f″(x₀) = 0 ist, hat f bei x₀ immer einen Wendepunkt.",
      "optionen": [
-      "Gegenbeispiel f(x) = x⁴: f″(0) = 0, aber kein Krümmungswechsel.",
-      "f″ ist nie 0.",
-      "Wendepunkte gibt es nur bei Parabeln."
+      "Gegenbeispiel: f(x) = x⁴ bei x = 0.",
+      "Gegenbeispiel: f(x) = x³ bei x = 0.",
+      "Dafür müsste auch f(x₀) = 0 sein."
      ],
-     "begruendung": "Gegenbeispiel f(x) = x⁴: f″(0) = 0, aber kein Krümmungswechsel.",
+     "begruendung": "Gegenbeispiel: f(x) = x⁴ bei x = 0.",
      "loesung": false,
-     "erklaerung": "Hinreichend ist zusätzlich f‴(x₀) ≠ 0 oder ein Vorzeichenwechsel von f″."
+     "erklaerung": "f″(0) = 0, aber die Krümmung wechselt nicht. Hinreichend ist zusätzlich f‴(x₀) ≠ 0 oder ein Vorzeichenwechsel von f″."
     },
     {
      "id": "anwe-019",
@@ -1765,13 +1765,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was beschreibt ein Wendepunkt im Sachzusammenhang oft?",
      "optionen": [
-      "die Stelle der stärksten Zunahme oder Abnahme",
-      "den größten Bestand",
-      "den Startwert",
-      "eine Nullstelle des Bestands"
+      "die Stelle mit der stärksten Änderung",
+      "die Stelle mit dem größten Bestand",
+      "die Stelle, an der sich nichts ändert",
+      "die Stelle, an der der Bestand null ist"
      ],
-     "loesung": "die Stelle der stärksten Zunahme oder Abnahme",
-     "erklaerung": "An der Wendestelle hat f′ ein Extremum: Dort ändert sich f am stärksten."
+     "loesung": "die Stelle mit der stärksten Änderung",
+     "erklaerung": "Dort nimmt f am stärksten zu oder ab. An der Wendestelle hat f′ ein Extremum."
     },
     {
      "id": "anwe-020",
@@ -1834,13 +1834,13 @@
      "hilfsmittel": "ohne",
      "frage": "Du hast f″(x) = 6x − 12 = 0 gelöst und x = 2 erhalten. Welcher Schritt kommt als Nächstes?",
      "optionen": [
-      "prüfen, ob f‴(2) ≠ 0 ist oder f″ das Vorzeichen wechselt",
-      "f′(2) = 0 setzen",
-      "die Stammfunktion bilden",
-      "x = 2 ist sicher ein Hochpunkt"
+      "prüfen, ob f‴(2) ≠ 0 ist",
+      "f′(2) = 0 setzen und nach x auflösen",
+      "prüfen, ob f″(2) > 0 ist",
+      "die Stammfunktion bilden"
      ],
-     "loesung": "prüfen, ob f‴(2) ≠ 0 ist oder f″ das Vorzeichen wechselt",
-     "erklaerung": "Erst dann ist es sicher ein Wendepunkt.",
+     "loesung": "prüfen, ob f‴(2) ≠ 0 ist",
+     "erklaerung": "Es geht auch mit dem Vorzeichenwechsel von f″ bei 2. Erst dann ist es sicher ein Wendepunkt.",
      "tags": [
       "kopfvariante"
      ]
@@ -2370,11 +2370,11 @@
      "hilfsmittel": "ohne",
      "frage": "Jede ganzrationale Funktion vom Grad 3 hat genau einen Wendepunkt.",
      "optionen": [
-      "f″ ist eine lineare Funktion mit genau einer Nullstelle und Vorzeichenwechsel.",
-      "Weil sie immer zwei Extrempunkte hat.",
-      "Weil sie punktsymmetrisch ist."
+      "f″ ist linear und hat genau eine Nullstelle.",
+      "f hat immer genau zwei Extrempunkte, dazwischen liegt er.",
+      "f″ ist quadratisch und hat eine doppelte Nullstelle."
      ],
-     "begruendung": "f″ ist eine lineare Funktion mit genau einer Nullstelle und Vorzeichenwechsel.",
+     "begruendung": "f″ ist linear und hat genau eine Nullstelle.",
      "loesung": true,
      "erklaerung": "f″(x) = 6ax + 2b mit a ≠ 0 hat genau eine Nullstelle mit Vorzeichenwechsel."
     },
@@ -2406,13 +2406,13 @@
      "hilfsmittel": "ohne",
      "frage": "Zwischen zwei Nullstellen einer differenzierbaren Funktion liegt immer mindestens eine Stelle mit waagerechter Tangente.",
      "optionen": [
-      "Der Graph muss zwischen den Nullstellen umkehren, dort ist f′ = 0.",
-      "Weil jede Funktion symmetrisch ist.",
-      "Weil f′ immer positiv ist."
+      "Der Graph muss dazwischen umkehren.",
+      "Der Graph ist dazwischen eine Gerade.",
+      "Der Graph hat dazwischen einen Wendepunkt."
      ],
-     "begruendung": "Der Graph muss zwischen den Nullstellen umkehren, dort ist f′ = 0.",
+     "begruendung": "Der Graph muss dazwischen umkehren.",
      "loesung": true,
-     "erklaerung": "Das ist der Satz von Rolle: f(a) = f(b) = 0 ergibt eine Stelle mit f′ = 0 dazwischen."
+     "erklaerung": "Dort ist f′ = 0. Das ist der Satz von Rolle: f(a) = f(b) = 0 ergibt eine Stelle mit f′ = 0 dazwischen."
     }
    ]
   },
@@ -3108,13 +3108,13 @@
      "hilfsmittel": "ohne",
      "frage": "f hat im Intervall [−1; 2] eine Nullstelle bei x = 0. Gesucht ist die Fläche zwischen Graph und x-Achse. Welcher Schritt kommt als Nächstes?",
      "optionen": [
-      "das Intervall bei x = 0 teilen und die Teilflächen einzeln berechnen",
+      "das Intervall bei x = 0 teilen",
       "direkt von −1 bis 2 integrieren",
       "nur von 0 bis 2 integrieren",
-      "die Ableitung bilden"
+      "die Ableitung an der Stelle 0 bilden"
      ],
-     "loesung": "das Intervall bei x = 0 teilen und die Teilflächen einzeln berechnen",
-     "erklaerung": "Teile unter der x-Achse würden sonst abgezogen.",
+     "loesung": "das Intervall bei x = 0 teilen",
+     "erklaerung": "Dann berechnet man die Teilflächen einzeln. Teile unter der x-Achse würden sonst abgezogen.",
      "tags": [
       "kopfvariante"
      ]
@@ -3165,13 +3165,13 @@
      "hilfsmittel": "ohne",
      "frage": "Ein bestimmtes Integral ergibt −5. Was bedeutet das für die Fläche?",
      "optionen": [
-      "Die Fläche liegt unter der x-Achse und ist 5 Flächeneinheiten groß.",
-      "Die Fläche ist −5 Flächeneinheiten groß.",
-      "Es gibt keine Fläche.",
-      "Die Fläche ist 25 Flächeneinheiten groß."
+      "Die Fläche ist 5 und liegt unter der x-Achse.",
+      "Die Fläche ist −5 und liegt unter der x-Achse.",
+      "Die Fläche ist 5 und liegt über der x-Achse.",
+      "Die Fläche ist 0, weil sie nicht negativ sein kann."
      ],
-     "loesung": "Die Fläche liegt unter der x-Achse und ist 5 Flächeneinheiten groß.",
-     "erklaerung": "Flächen sind immer positiv; das Vorzeichen zeigt nur die Lage.",
+     "loesung": "Die Fläche ist 5 und liegt unter der x-Achse.",
+     "erklaerung": "Flächen sind immer positiv; das Vorzeichen zeigt nur die Lage. Das gilt, wenn f im Intervall das Vorzeichen nicht wechselt.",
      "tags": [
       "kopfvariante"
      ]
@@ -3184,13 +3184,13 @@
      "hilfsmittel": "ohne",
      "frage": "Schneiden sich zwei Graphen im Intervall, kann man die Fläche zwischen ihnen trotzdem mit einem einzigen Integral über das ganze Intervall berechnen.",
      "optionen": [
-      "An den Schnittstellen wechselt, welcher Graph oben liegt; man muss teilen.",
-      "Ein Integral reicht immer.",
-      "Schnittstellen spielen keine Rolle."
+      "An den Schnittstellen wechselt der obere Graph.",
+      "An den Schnittstellen ist das Integral nicht definiert.",
+      "Man braucht dafür die Ableitung beider Funktionen."
      ],
-     "begruendung": "An den Schnittstellen wechselt, welcher Graph oben liegt; man muss teilen.",
+     "begruendung": "An den Schnittstellen wechselt der obere Graph.",
      "loesung": false,
-     "erklaerung": "Sonst heben sich Teilflächen gegenseitig auf.",
+     "erklaerung": "Deshalb muss man dort teilen. Sonst heben sich Teilflächen gegenseitig auf.",
      "tags": [
       "kopfvariante"
      ]
@@ -3222,12 +3222,12 @@
      "hilfsmittel": "ohne",
      "frage": "Wie prüfst du am schnellsten, welcher Graph zwischen zwei Schnittstellen oben liegt?",
      "optionen": [
-      "einen Wert zwischen den Schnittstellen einsetzen und vergleichen",
-      "die Ableitungen vergleichen",
+      "einen Wert dazwischen einsetzen",
+      "die Nullstellen der beiden Funktionen vergleichen",
       "die Schnittstellen addieren",
-      "immer den ersten Graphen nehmen"
+      "die Funktionswerte an den Schnittstellen vergleichen"
      ],
-     "loesung": "einen Wert zwischen den Schnittstellen einsetzen und vergleichen",
+     "loesung": "einen Wert dazwischen einsetzen",
      "erklaerung": "Ein Testwert reicht, weil sich die Lage zwischen zwei Schnittstellen nicht ändert.",
      "tags": [
       "kopfvariante"
@@ -3957,12 +3957,12 @@
      "hilfsmittel": "ohne",
      "frage": "r(t) ist die Zuflussrate in m³/h. Was beschreibt das Integral von 2 bis 5 über r(t)?",
      "optionen": [
-      "die Wassermenge, die zwischen der 2. und 5. Stunde zufließt",
-      "die Wassermenge nach 5 Stunden",
-      "die Zuflussrate nach 5 Stunden",
-      "die mittlere Zuflussrate"
+      "das Wasser, das in dieser Zeit zufließt",
+      "das Wasser, das nach 5 Stunden im Becken ist",
+      "die Zuflussrate nach genau 5 Stunden",
+      "die mittlere Zuflussrate in dieser Zeit"
      ],
-     "loesung": "die Wassermenge, die zwischen der 2. und 5. Stunde zufließt",
+     "loesung": "das Wasser, das in dieser Zeit zufließt",
      "erklaerung": "Integral der Rate = Änderung des Bestands im Zeitraum."
     },
     {
@@ -3973,12 +3973,12 @@
      "hilfsmittel": "ohne",
      "frage": "Wann ist ein Bestand am größten, wenn seine Änderungsrate r(t) erst positiv und dann negativ ist?",
      "optionen": [
-      "wenn r(t) von + nach − wechselt (r(t) = 0)",
+      "wenn r(t) von + nach − wechselt",
+      "wenn r(t) von − nach + wechselt",
       "wenn r(t) am größten ist",
-      "am Anfang",
       "wenn r(t) am kleinsten ist"
      ],
-     "loesung": "wenn r(t) von + nach − wechselt (r(t) = 0)",
+     "loesung": "wenn r(t) von + nach − wechselt",
      "erklaerung": "Solange r > 0 ist, wächst der Bestand. Er ist am größten, wenn das Wachstum endet."
     },
     {
@@ -4016,13 +4016,13 @@
      "hilfsmittel": "ohne",
      "frage": "Die mittlere Änderungsrate ist die Steigung der Sekante durch zwei Punkte des Graphen.",
      "optionen": [
-      "Sie ist der Differenzenquotient (f(b) − f(a)) : (b − a).",
-      "Sie ist die Steigung der Tangente.",
-      "Sie ist immer null."
+      "Sie ist der Differenzenquotient.",
+      "Sie ist der Grenzwert für h → 0.",
+      "Sie ist die Steigung der Tangente."
      ],
-     "begruendung": "Sie ist der Differenzenquotient (f(b) − f(a)) : (b − a).",
+     "begruendung": "Sie ist der Differenzenquotient.",
      "loesung": true,
-     "erklaerung": "Die momentane Änderungsrate ist dagegen die Tangentensteigung."
+     "erklaerung": "(f(b) − f(a)) : (b − a). Die momentane Änderungsrate ist dagegen die Tangentensteigung."
     },
     {
      "id": "anae-016",
@@ -4312,8 +4312,8 @@
      "frage": "Bei einer Polstelle mit Vorzeichenwechsel gehen die Funktionswerte links und rechts in verschiedene Richtungen (±∞).",
      "optionen": [
       "Das ist bei ungerader Vielfachheit der Nennernullstelle so.",
-      "Polstellen haben nie einen Vorzeichenwechsel.",
-      "Die Funktion ist dort 0."
+      "Dort ist auch der Zähler gleich 0.",
+      "Jede Polstelle hat einen Vorzeichenwechsel, auch bei gerader Vielfachheit."
      ],
      "begruendung": "Das ist bei ungerader Vielfachheit der Nennernullstelle so.",
      "loesung": true,

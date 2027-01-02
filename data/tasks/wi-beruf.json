@@ -39,9 +39,9 @@
    "q": "Was gehört in eine Bewerbung?",
    "options": [
     "Anschreiben, Lebenslauf und Zeugnisse",
-    "nur ein Foto",
-    "Lieblingsfilme",
-    "Passwörter"
+    "Anschreiben, Ausweis und Kontonummer",
+    "Lebenslauf, Impfpass und Zeugnisse der Eltern",
+    "nur das letzte Zeugnis"
    ],
    "answer": 0,
    "explain": "Ein Foto ist in Deutschland freiwillig."
@@ -53,10 +53,10 @@
    "modus": "kopf",
    "q": "Was ist ein Assessment-Center?",
    "options": [
-    "ein Auswahlverfahren mit Tests und Übungen",
-    "ein Einkaufszentrum",
-    "eine Berufsschule",
-    "ein Arbeitsvertrag"
+    "ein Auswahltest mit mehreren Übungen",
+    "eine Beratung zur Wahl des Berufs",
+    "ein Praktikum von mehreren Wochen",
+    "die Abschlussprüfung einer Ausbildung"
    ],
    "answer": 0,
    "explain": "Oft mit Gruppenaufgaben und Präsentationen."
@@ -68,13 +68,13 @@
    "modus": "kopf",
    "q": "Was solltest du im Vorstellungsgespräch tun?",
    "options": [
-    "pünktlich sein und dich über den Betrieb informiert haben",
-    "das Handy benutzen",
-    "zu spät kommen",
-    "keine Fragen stellen"
+    "zeigen, dass du den Betrieb kennst",
+    "Fragen vermeiden, um nicht aufzufallen",
+    "zuerst nach Urlaub und Gehalt fragen",
+    "auswendig gelernte Sätze aufsagen"
    ],
    "answer": 0,
-   "explain": "Eigene Fragen zeigen Interesse."
+   "explain": "Informiere dich vorher und sei pünktlich. Eigene Fragen zeigen Interesse."
   },
   {
    "id": "wbe06",
@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was ist ein Praktikum?",
    "options": [
-    "eine zeitlich begrenzte Mitarbeit, um einen Beruf kennenzulernen",
-    "eine Prüfung",
-    "eine Kündigung",
-    "eine Steuer"
+    "Man lernt einen Beruf für kurze Zeit kennen.",
+    "Man lernt einen Beruf bis zur Abschlussprüfung.",
+    "Man arbeitet neben der Schule für festen Lohn.",
+    "Man besucht die Berufsschule für ein Jahr."
    ],
    "answer": 0,
    "explain": "Das Schülerpraktikum ist oft in Klasse 9 oder 10."
@@ -98,13 +98,13 @@
    "modus": "kopf",
    "q": "Wo findest du Hilfe bei der Berufswahl?",
    "options": [
-    "bei der Berufsberatung der Agentur für Arbeit",
-    "beim Finanzamt",
-    "beim Ordnungsamt",
-    "bei der Polizei"
+    "bei der Agentur für Arbeit",
+    "beim Finanzamt der Stadt",
+    "bei der Industriegewerkschaft",
+    "bei der Verbraucherzentrale"
    ],
    "answer": 0,
-   "explain": "Auch Online-Tests und Berufsmessen helfen."
+   "explain": "Dort gibt es die Berufsberatung. Auch Online-Tests und Berufsmessen helfen."
   },
   {
    "id": "wbe08",
@@ -113,13 +113,13 @@
    "modus": "kopf",
    "q": "Was ist ein Ausbildungsvertrag?",
    "options": [
-    "ein schriftlicher Vertrag über Dauer, Vergütung und Inhalte der Ausbildung",
-    "ein Handyvertrag",
-    "ein Arbeitszeugnis",
-    "eine Prüfung"
+    "ein Vertrag über Dauer, Lohn und Inhalte",
+    "ein Zeugnis über die bestandene Abschlussprüfung",
+    "ein Vertrag zwischen Betrieb und Berufsschule",
+    "die Einladung zu einem Vorstellungsgespräch"
    ],
    "answer": 0,
-   "explain": "Er wird bei der Kammer eingetragen (z. B. IHK, Handwerkskammer)."
+   "explain": "Er wird schriftlich geschlossen und bei der Kammer eingetragen (z. B. IHK, Handwerkskammer)."
   },
   {
    "id": "wbe09",
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was ist ein duales Studium?",
    "options": [
-    "Studium kombiniert mit Ausbildung oder Praxisphasen im Betrieb",
-    "zwei Studiengänge gleichzeitig",
-    "ein Studium nur online",
-    "ein Auslandssemester"
+    "ein Studium mit Arbeit im Betrieb",
+    "zwei Studiengänge zur gleichen Zeit",
+    "ein Studium an zwei Hochschulen",
+    "ein Studium halb online, halb vor Ort"
    ],
    "answer": 0,
    "explain": "Man verdient dabei oft schon Geld."
@@ -143,13 +143,13 @@
    "modus": "kopf",
    "q": "Was sind Soft Skills?",
    "options": [
-    "persönliche Fähigkeiten wie Teamfähigkeit und Zuverlässigkeit",
-    "Computerprogramme",
-    "weiche Kleidung",
-    "Schulnoten"
+    "Stärken wie Teamfähigkeit",
+    "Kenntnisse in einer Fremdsprache",
+    "gute Noten in den Hauptfächern",
+    "Erfahrung mit Computerprogrammen"
    ],
    "answer": 0,
-   "explain": "Arbeitgeber achten sehr darauf."
+   "explain": "Es sind persönliche Fähigkeiten, auch Zuverlässigkeit gehört dazu. Arbeitgeber achten sehr darauf."
   },
   {
    "id": "wbe11",
@@ -174,13 +174,13 @@
    "modus": "kopf",
    "q": "Was ist ein Lebenslauf?",
    "options": [
-    "eine tabellarische Übersicht über Schule, Praktika und Fähigkeiten",
-    "ein Tagebuch",
-    "ein Aufsatz über Hobbys",
-    "ein Zeugnis"
+    "eine Übersicht über Schule und Praktika",
+    "ein Brief, in dem man seine Gründe erklärt",
+    "eine Erzählung über die eigene Kindheit",
+    "eine Beurteilung durch die Klassenleitung"
    ],
    "answer": 0,
-   "explain": "Meist antichronologisch: das Neueste zuerst."
+   "explain": "Meist als Tabelle, auch mit Fähigkeiten. Das Neueste steht zuerst (antichronologisch)."
   },
   {
    "id": "wbe13",
@@ -205,13 +205,13 @@
    "modus": "kopf",
    "q": "Was ist ein Berufskolleg in NRW?",
    "options": [
-    "eine berufsbildende Schule mit Berufsschule und Wegen zu höheren Abschlüssen",
-    "ein Gymnasium",
-    "eine Universität",
-    "ein Ausbildungsbetrieb"
+    "eine Schule für berufliche Bildung",
+    "eine Hochschule für Lehrkräfte",
+    "ein Betrieb, der viele Lehrlinge ausbildet",
+    "eine Schule für die Klassen 5 bis 10"
    ],
    "answer": 0,
-   "explain": "Dort kann man zum Beispiel Fachabitur oder Abitur machen."
+   "explain": "Dazu gehören die Berufsschule und Wege zu höheren Abschlüssen, zum Beispiel Fachabitur oder Abitur."
   },
   {
    "id": "wbe15",
@@ -277,12 +277,12 @@
    "q": "Mit einem guten Realschulabschluss (Fachoberschulreife) kann man nur eine Ausbildung machen, kein Abitur.",
    "answer": false,
    "reasons": [
-    "Mit Qualifikation kann man in die gymnasiale Oberstufe oder ans Berufskolleg wechseln.",
-    "Abitur geht nur am Gymnasium ab Klasse 5.",
-    "Nach Klasse 10 ist Schluss."
+    "Mit Qualifikation ist auch das Abitur möglich.",
+    "Mit diesem Abschluss kann man gleich studieren.",
+    "Mit diesem Abschluss muss man noch ein Jahr warten."
    ],
    "reason": 0,
-   "explain": "In NRW berechtigt die FOR mit Qualifikationsvermerk zur Oberstufe."
+   "explain": "Man wechselt dann in die gymnasiale Oberstufe oder ans Berufskolleg. In NRW berechtigt die FOR mit Qualifikationsvermerk zur Oberstufe."
   },
   {
    "id": "wbe19",
@@ -291,13 +291,13 @@
    "modus": "kopf",
    "q": "Was schreibst du in den Betreff eines Anschreibens?",
    "options": [
-    "Bewerbung um einen Ausbildungsplatz als … (mit Kennziffer)",
-    "Hallo!",
-    "Bitte lesen!!!",
-    "Mein Lebenslauf"
+    "Bewerbung um einen Ausbildungsplatz als …",
+    "Anfrage, ob bei Ihnen noch etwas frei ist",
+    "Mein Lebenslauf und meine Zeugnisse",
+    "Sehr geehrte Damen und Herren"
    ],
    "answer": 0,
-   "explain": "Klar und sachlich."
+   "explain": "Klar und sachlich, wenn es eine gibt, mit Kennziffer."
   },
   {
    "id": "wbe20",

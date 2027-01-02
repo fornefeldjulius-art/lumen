@@ -243,13 +243,13 @@
      "hilfsmittel": "mit",
      "frage": "Der Median wird von Ausreißern stark beeinflusst.",
      "optionen": [
-      "Er hängt nur von der Reihenfolge, nicht von extremen Werten ab.",
-      "Er ist immer gleich dem Mittelwert.",
-      "Er ist der häufigste Wert."
+      "Extreme Werte ändern die Mitte kaum.",
+      "Ausreißer werden vorher immer gelöscht.",
+      "Er ist einfach der häufigste Wert."
      ],
-     "begruendung": "Er hängt nur von der Reihenfolge, nicht von extremen Werten ab.",
+     "begruendung": "Extreme Werte ändern die Mitte kaum.",
      "loesung": false,
-     "erklaerung": "Robuste Lagemaße: Median, getrimmtes Mittel."
+     "erklaerung": "Er hängt nur von der Reihenfolge der Werte ab. Robuste Lagemaße: Median, getrimmtes Mittel."
     },
     {
      "id": "sxla-018",
@@ -269,13 +269,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein getrimmtes Mittel?",
      "optionen": [
-      "der Mittelwert nach Weglassen der extremsten Werte an beiden Enden",
-      "der Median",
-      "der größte Wert",
-      "die Summe aller Werte"
+      "der Mittelwert ohne die extremsten Werte",
+      "der Mittelwert der beiden mittleren Werte",
+      "der Mittelwert, auf eine ganze Zahl gerundet",
+      "der Mittelwert des größten und kleinsten Werts"
      ],
-     "loesung": "der Mittelwert nach Weglassen der extremsten Werte an beiden Enden",
-     "erklaerung": "Robuster als das arithmetische Mittel."
+     "loesung": "der Mittelwert ohne die extremsten Werte",
+     "erklaerung": "Man lässt an beiden Enden gleich viele Werte weg. Robuster als das arithmetische Mittel."
     },
     {
      "id": "sxla-020",
@@ -496,13 +496,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum teilt man bei der Stichprobenvarianz durch n − 1?",
      "optionen": [
-      "um die Varianz der Grundgesamtheit unverzerrt zu schätzen",
-      "weil n zu groß ist",
-      "damit das Ergebnis kleiner wird",
-      "aus Gewohnheit"
+      "damit die Schätzung nicht zu klein ausfällt",
+      "damit die Schätzung nicht zu groß ausfällt",
+      "weil ein Wert als Ausreißer gestrichen wird",
+      "weil die Zählung bei 0 und nicht bei 1 beginnt"
      ],
-     "loesung": "um die Varianz der Grundgesamtheit unverzerrt zu schätzen",
-     "erklaerung": "Bessel-Korrektur."
+     "loesung": "damit die Schätzung nicht zu klein ausfällt",
+     "erklaerung": "So schätzt man die Varianz der Grundgesamtheit unverzerrt (Bessel-Korrektur)."
     },
     {
      "id": "sxst-016",
@@ -854,13 +854,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein diskretes Merkmal?",
      "optionen": [
-      "eines mit abzählbar vielen Ausprägungen, z. B. Anzahl Kinder",
+      "eines mit abzählbaren Werten",
       "eines mit beliebigen Zwischenwerten",
-      "ein geheimes Merkmal",
-      "ein nominales Merkmal"
+      "eines, nach dem man nicht fragen darf",
+      "eines ohne natürliche Rangfolge"
      ],
-     "loesung": "eines mit abzählbar vielen Ausprägungen, z. B. Anzahl Kinder",
-     "erklaerung": "Stetig: Körpergröße, Zeit."
+     "loesung": "eines mit abzählbaren Werten",
+     "erklaerung": "Beispiel: Anzahl der Kinder. Stetig: Körpergröße, Zeit."
     },
     {
      "id": "sxsk-013",
@@ -870,13 +870,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum ist „doppelt so warm“ bei 10 °C → 20 °C nicht sinnvoll?",
      "optionen": [
-      "Die Celsius-Skala hat keinen natürlichen Nullpunkt (Intervallskala).",
-      "Weil 20 °C zu warm ist.",
-      "Weil Temperatur nominal ist.",
-      "Es ist sinnvoll."
+      "Die Celsius-Skala hat keinen natürlichen Nullpunkt.",
+      "Die Celsius-Skala hat keine gleich großen Abstände.",
+      "Die Celsius-Skala gibt nur eine Rangfolge an.",
+      "Die Celsius-Skala gilt nur für Wasser."
      ],
-     "loesung": "Die Celsius-Skala hat keinen natürlichen Nullpunkt (Intervallskala).",
-     "erklaerung": "In Kelvin (Verhältnisskala) wäre ein Vergleich möglich."
+     "loesung": "Die Celsius-Skala hat keinen natürlichen Nullpunkt.",
+     "erklaerung": "Sie ist eine Intervallskala. In Kelvin (Verhältnisskala) wäre ein Vergleich möglich."
     },
     {
      "id": "sxsk-014",
@@ -886,13 +886,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Merkmalsträger?",
      "optionen": [
-      "die Einheit, an der Merkmale erhoben werden, z. B. eine befragte Person",
-      "ein Diagramm",
-      "eine Variable",
-      "ein Mittelwert"
+      "wer oder was untersucht wird",
+      "die Person, die die Daten auswertet",
+      "die Eigenschaft, die gemessen wird",
+      "der Wert, der am häufigsten vorkommt"
      ],
-     "loesung": "die Einheit, an der Merkmale erhoben werden, z. B. eine befragte Person",
-     "erklaerung": "Auch: statistische Einheit."
+     "loesung": "wer oder was untersucht wird",
+     "erklaerung": "Zum Beispiel eine befragte Person. Man sagt auch: statistische Einheit."
     },
     {
      "id": "sxsk-015",
@@ -918,13 +918,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Dummy-Variable?",
      "optionen": [
-      "eine 0/1-codierte Variable für eine Kategorie",
-      "eine falsche Variable",
-      "eine stetige Variable",
-      "ein Ausreißer"
+      "eine Variable mit den Werten 0 und 1",
+      "eine Variable, die nur zum Testen dient",
+      "eine Variable mit beliebigen Zwischenwerten",
+      "eine Variable, deren Werte fehlen"
      ],
-     "loesung": "eine 0/1-codierte Variable für eine Kategorie",
-     "erklaerung": "Wichtig in der Regression."
+     "loesung": "eine Variable mit den Werten 0 und 1",
+     "erklaerung": "Sie steht für eine Kategorie, zum Beispiel 1 = ja. Wichtig in der Regression."
     },
     {
      "id": "sxsk-017",
@@ -934,13 +934,13 @@
      "hilfsmittel": "mit",
      "frage": "Darf man für Schulnoten einen Mittelwert berechnen?",
      "optionen": [
-      "Streng genommen sind Noten ordinal; in der Praxis wird der Mittelwert trotzdem oft verwendet, mit Vorsicht.",
-      "Ja, Noten sind verhältnisskaliert.",
-      "Nein, Noten sind nominal.",
-      "Nur bei Mathe-Noten."
+      "Streng genommen nicht, denn Noten sind ordinal.",
+      "Ja, denn Noten haben einen natürlichen Nullpunkt.",
+      "Nein, denn Noten sind nur Namen ohne Rangfolge.",
+      "Ja, denn zwischen allen Noten liegt derselbe Abstand."
      ],
-     "loesung": "Streng genommen sind Noten ordinal; in der Praxis wird der Mittelwert trotzdem oft verwendet, mit Vorsicht.",
-     "erklaerung": "Ein häufiges Diskussionsthema."
+     "loesung": "Streng genommen nicht, denn Noten sind ordinal.",
+     "erklaerung": "In der Praxis wird der Mittelwert trotzdem oft verwendet, mit Vorsicht. Ein häufiges Diskussionsthema."
     },
     {
      "id": "sxsk-018",
@@ -966,12 +966,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Variable in der Statistik?",
      "optionen": [
-      "ein Merkmal, das bei verschiedenen Einheiten verschiedene Werte annehmen kann",
-      "eine Konstante",
-      "eine Formel",
-      "ein Diagramm"
+      "ein Merkmal mit verschiedenen möglichen Werten",
+      "ein Wert, der für alle Befragten gleich ist",
+      "die Formel, mit der man einen Kennwert berechnet",
+      "die Zahl der befragten Personen"
      ],
-     "loesung": "ein Merkmal, das bei verschiedenen Einheiten verschiedene Werte annehmen kann",
+     "loesung": "ein Merkmal mit verschiedenen möglichen Werten",
      "erklaerung": "z. B. Alter, Note, Wohnort."
     },
     {
@@ -1024,13 +1024,13 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein Boxplot?",
      "optionen": [
-      "Median, Quartile, Spannweite (ohne Ausreißer) und Ausreißer",
-      "nur den Mittelwert",
-      "alle Einzelwerte",
-      "den Zeitverlauf"
+      "Median, Quartile und Ausreißer",
+      "Mittelwert und Standardabweichung",
+      "jeden einzelnen Wert als Punkt",
+      "die Entwicklung eines Werts über die Zeit"
      ],
-     "loesung": "Median, Quartile, Spannweite (ohne Ausreißer) und Ausreißer",
-     "erklaerung": "Gut für Gruppenvergleiche."
+     "loesung": "Median, Quartile und Ausreißer",
+     "erklaerung": "Auch die Spannweite ohne Ausreißer ist zu sehen. Gut für Gruppenvergleiche."
     },
     {
      "id": "sxgr-003",
@@ -1072,12 +1072,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist am Boxplot ein Ausreißer (häufige Konvention)?",
      "optionen": [
-      "ein Wert, der mehr als das 1,5-Fache des IQR außerhalb der Box liegt",
-      "jeder Wert über dem Mittelwert",
-      "der Median",
-      "der kleinste Wert"
+      "ein Wert weiter als 1,5 · IQR von der Box",
+      "jeder Wert, der außerhalb der Box liegt",
+      "ein Wert weiter als 1,5 · IQR vom Mittelwert",
+      "der größte und der kleinste Wert der Daten"
      ],
-     "loesung": "ein Wert, der mehr als das 1,5-Fache des IQR außerhalb der Box liegt",
+     "loesung": "ein Wert weiter als 1,5 · IQR von der Box",
      "erklaerung": "Whisker enden am letzten Wert innerhalb dieser Grenze."
     },
     {
@@ -1088,13 +1088,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Häufigkeitstabelle?",
      "optionen": [
-      "eine Tabelle mit Ausprägungen und ihren absoluten und relativen Häufigkeiten",
-      "eine Liste aller Namen",
-      "eine Regressionsgleichung",
-      "ein Fragebogen"
+      "Ausprägungen und wie oft sie vorkommen",
+      "die Namen aller befragten Personen",
+      "die Mittelwerte mehrerer Gruppen",
+      "die Fragen und ihre Antwortskalen"
      ],
-     "loesung": "eine Tabelle mit Ausprägungen und ihren absoluten und relativen Häufigkeiten",
-     "erklaerung": "Grundlage vieler Diagramme."
+     "loesung": "Ausprägungen und wie oft sie vorkommen",
+     "erklaerung": "Sie enthält absolute und relative Häufigkeiten und ist Grundlage vieler Diagramme."
     },
     {
      "id": "sxgr-007",
@@ -1126,13 +1126,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist bei Achsen in Diagrammen problematisch?",
      "optionen": [
-      "eine abgeschnittene y-Achse, die Unterschiede übertreibt",
-      "beschriftete Achsen",
-      "Einheiten",
-      "eine Legende"
+      "eine y-Achse, die nicht bei 0 beginnt",
+      "eine y-Achse, die bei 0 beginnt",
+      "eine Achse mit Einheit und Beschriftung",
+      "eine x-Achse mit gleichen Abständen"
      ],
-     "loesung": "eine abgeschnittene y-Achse, die Unterschiede übertreibt",
-     "erklaerung": "Achsen sollten ehrlich skaliert sein."
+     "loesung": "eine y-Achse, die nicht bei 0 beginnt",
+     "erklaerung": "Eine abgeschnittene Achse übertreibt Unterschiede. Achsen sollten ehrlich skaliert sein."
     },
     {
      "id": "sxgr-010",
@@ -1142,13 +1142,13 @@
      "hilfsmittel": "mit",
      "frage": "Was erkennst du an einem linksschiefen Histogramm?",
      "optionen": [
-      "einen langen Ausläufer nach links (zu kleinen Werten)",
+      "einen langen Ausläufer nach links",
       "einen langen Ausläufer nach rechts",
-      "zwei gleich hohe Gipfel",
-      "eine Gleichverteilung"
+      "zwei gleich hohe Gipfel am Rand",
+      "den höchsten Balken ganz links"
      ],
-     "loesung": "einen langen Ausläufer nach links (zu kleinen Werten)",
-     "erklaerung": "Mittelwert meist < Median."
+     "loesung": "einen langen Ausläufer nach links",
+     "erklaerung": "Dort liegen die kleinen Werte. Mittelwert meist < Median."
     },
     {
      "id": "sxgr-011",
@@ -1174,13 +1174,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört zu jeder guten Grafik?",
      "optionen": [
-      "Titel, Achsenbeschriftung mit Einheit, Quelle",
-      "3D-Effekte",
-      "möglichst viele Farben",
-      "keine Beschriftung"
+      "Titel, Achsenbeschriftung und Quelle",
+      "mindestens drei verschiedene Farben",
+      "ein räumlicher Effekt für mehr Tiefe",
+      "eine Deutung der Ergebnisse im Titel"
      ],
-     "loesung": "Titel, Achsenbeschriftung mit Einheit, Quelle",
-     "erklaerung": "Lesbarkeit vor Dekoration."
+     "loesung": "Titel, Achsenbeschriftung und Quelle",
+     "erklaerung": "Zur Achse gehört auch die Einheit. Lesbarkeit vor Dekoration."
     },
     {
      "id": "sxgr-013",
@@ -1206,13 +1206,13 @@
      "hilfsmittel": "mit",
      "frage": "Bei Histogrammen mit ungleichen Klassenbreiten zeigt die Balkenhöhe direkt die Häufigkeit.",
      "optionen": [
-      "Dann muss die Fläche (Häufigkeitsdichte) die Häufigkeit zeigen.",
-      "Die Höhe ist immer die Häufigkeit.",
-      "Klassenbreiten sind immer gleich."
+      "Dann zeigt die Fläche die Häufigkeit.",
+      "Dann zeigt die Breite die Häufigkeit.",
+      "Dann darf man kein Histogramm zeichnen."
      ],
-     "begruendung": "Dann muss die Fläche (Häufigkeitsdichte) die Häufigkeit zeigen.",
+     "begruendung": "Dann zeigt die Fläche die Häufigkeit.",
      "loesung": false,
-     "erklaerung": "Dichte = Häufigkeit / Klassenbreite."
+     "erklaerung": "Die Höhe ist die Häufigkeitsdichte: Dichte = Häufigkeit / Klassenbreite."
     },
     {
      "id": "sxgr-015",
@@ -1232,12 +1232,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Stamm-Blatt-Diagramm?",
      "optionen": [
-      "eine Darstellung, bei der Zehnerstellen den Stamm und Einerstellen die Blätter bilden",
-      "ein Baumdiagramm",
-      "ein Kreisdiagramm",
-      "eine Tabelle mit Namen"
+      "Zehner bilden den Stamm, Einer die Blätter.",
+      "Jeder Ast zeigt eine Wahrscheinlichkeit.",
+      "Jedes Blatt steht für eine befragte Person.",
+      "Der Mittelwert steht im Stamm, die Ausreißer außen."
      ],
-     "loesung": "eine Darstellung, bei der Zehnerstellen den Stamm und Einerstellen die Blätter bilden",
+     "loesung": "Zehner bilden den Stamm, Einer die Blätter.",
      "erklaerung": "Zeigt Verteilung und Einzelwerte zugleich."
     },
     {
@@ -1248,12 +1248,12 @@
      "hilfsmittel": "mit",
      "frage": "Warum sind 3D-Kreisdiagramme problematisch?",
      "optionen": [
-      "Die Perspektive verzerrt die Flächen und damit die Anteile.",
-      "Sie sind zu bunt.",
-      "Sie sind schwer zu drucken.",
-      "Sie zeigen keine Anteile."
+      "Die Perspektive verzerrt die Anteile.",
+      "Man kann keine Prozentwerte eintragen.",
+      "Sie zeigen höchstens vier Kategorien.",
+      "Die Anteile ergeben zusammen mehr als 100 %."
      ],
-     "loesung": "Die Perspektive verzerrt die Flächen und damit die Anteile.",
+     "loesung": "Die Perspektive verzerrt die Anteile.",
      "erklaerung": "Lieber 2D oder Balken."
     },
     {
@@ -1264,13 +1264,13 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt die Box in einem Boxplot?",
      "optionen": [
-      "die mittleren 50 % der Daten (von Q1 bis Q3)",
-      "alle Daten",
-      "nur den Mittelwert",
-      "die oberen 25 %"
+      "die mittleren 50 % der Daten",
+      "die oberen 50 % der Daten",
+      "alle Daten ohne Ausreißer",
+      "den Bereich um den Mittelwert"
      ],
-     "loesung": "die mittleren 50 % der Daten (von Q1 bis Q3)",
-     "erklaerung": "Der Strich in der Box ist der Median."
+     "loesung": "die mittleren 50 % der Daten",
+     "erklaerung": "Sie reicht von Q1 bis Q3. Der Strich in der Box ist der Median."
     },
     {
      "id": "sxgr-019",
@@ -1280,12 +1280,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine absolute Häufigkeit?",
      "optionen": [
-      "die Anzahl, wie oft eine Ausprägung vorkommt",
-      "ein Prozentwert",
-      "der Mittelwert",
-      "die Spannweite"
+      "wie oft eine Ausprägung vorkommt",
+      "wie groß der Anteil einer Ausprägung ist",
+      "wie viele verschiedene Werte es gibt",
+      "wie oft man eine Messung wiederholt"
      ],
-     "loesung": "die Anzahl, wie oft eine Ausprägung vorkommt",
+     "loesung": "wie oft eine Ausprägung vorkommt",
      "erklaerung": "Relative Häufigkeit = absolute Häufigkeit / n."
     },
     {
@@ -1467,12 +1467,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Scheinkorrelation?",
      "optionen": [
-      "ein Zusammenhang, der durch eine dritte Variable entsteht",
-      "eine besonders starke Korrelation",
-      "ein Rechenfehler",
-      "eine negative Korrelation"
+      "Beide Merkmale hängen von einem dritten ab.",
+      "Beide Merkmale hängen überhaupt nicht zusammen.",
+      "Die Korrelation wurde falsch berechnet.",
+      "Ein Merkmal ist die Ursache des anderen."
      ],
-     "loesung": "ein Zusammenhang, der durch eine dritte Variable entsteht",
+     "loesung": "Beide Merkmale hängen von einem dritten ab.",
      "erklaerung": "Beispiel: Eisverkauf und Badeunfälle (Hitze)."
     },
     {
@@ -1483,13 +1483,13 @@
      "hilfsmittel": "mit",
      "frage": "Wann verwendet man den Rangkorrelationskoeffizienten nach Spearman?",
      "optionen": [
-      "bei ordinalen Daten oder monotonen, nicht linearen Zusammenhängen",
-      "nur bei nominalen Daten",
-      "immer statt Pearson",
-      "bei Zeitreihen"
+      "bei ordinalen Daten",
+      "bei nominalen Daten",
+      "bei zwei normalverteilten Merkmalen",
+      "wenn der Zusammenhang linear ist"
      ],
-     "loesung": "bei ordinalen Daten oder monotonen, nicht linearen Zusammenhängen",
-     "erklaerung": "Er rechnet mit Rängen statt mit Werten."
+     "loesung": "bei ordinalen Daten",
+     "erklaerung": "Auch bei monotonen, nicht linearen Zusammenhängen. Er rechnet mit Rängen statt mit Werten."
     },
     {
      "id": "sxko-013",
@@ -1499,13 +1499,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet r² = 0,64?",
      "optionen": [
-      "64 % der Varianz von y werden durch den linearen Zusammenhang mit x erklärt.",
-      "64 % der Werte sind richtig.",
-      "Die Korrelation ist 0,64.",
-      "Es gibt keinen Zusammenhang."
+      "x erklärt 64 % der Varianz von y.",
+      "64 % der Punkte liegen auf der Geraden.",
+      "Die Korrelation zwischen x und y ist 0,64.",
+      "Steigt x um 1, dann steigt y um 0,64."
      ],
-     "loesung": "64 % der Varianz von y werden durch den linearen Zusammenhang mit x erklärt.",
-     "erklaerung": "r = ±0,8."
+     "loesung": "x erklärt 64 % der Varianz von y.",
+     "erklaerung": "Gemeint ist der lineare Zusammenhang. Hier ist r = ±0,8."
     },
     {
      "id": "sxko-014",
@@ -1515,13 +1515,13 @@
      "hilfsmittel": "mit",
      "frage": "r = 0 bedeutet, dass es überhaupt keinen Zusammenhang gibt.",
      "optionen": [
-      "Es kann einen nicht linearen Zusammenhang geben (z. B. U-förmig).",
-      "r misst jeden Zusammenhang.",
-      "r ist nie 0."
+      "Der Zusammenhang kann gekrümmt sein.",
+      "Der Zusammenhang ist dann besonders stark.",
+      "Die Korrelation wurde falsch berechnet."
      ],
-     "begruendung": "Es kann einen nicht linearen Zusammenhang geben (z. B. U-förmig).",
+     "begruendung": "Der Zusammenhang kann gekrümmt sein.",
      "loesung": false,
-     "erklaerung": "Immer auch ins Streudiagramm schauen."
+     "erklaerung": "r misst nur lineare Zusammenhänge, eine U-Form erkennt es nicht. Immer auch ins Streudiagramm schauen."
     },
     {
      "id": "sxko-015",
@@ -1547,13 +1547,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Kovarianz?",
      "optionen": [
-      "ein Maß für das gemeinsame Variieren zweier Merkmale, abhängig von deren Einheiten",
-      "ein normiertes Maß zwischen −1 und 1",
-      "die Varianz einer Variable",
-      "ein Mittelwert"
+      "ein Maß, wie zwei Merkmale zusammen schwanken",
+      "ein Maß zwischen −1 und 1 für den Zusammenhang",
+      "ein Maß, wie stark ein einzelnes Merkmal schwankt",
+      "der Mittelwert zweier Varianzen"
      ],
-     "loesung": "ein Maß für das gemeinsame Variieren zweier Merkmale, abhängig von deren Einheiten",
-     "erklaerung": "r ist die standardisierte Kovarianz."
+     "loesung": "ein Maß, wie zwei Merkmale zusammen schwanken",
+     "erklaerung": "Ihr Wert hängt von den Einheiten ab. r ist die standardisierte Kovarianz."
     },
     {
      "id": "sxko-017",
@@ -1563,12 +1563,12 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein positiver Zusammenhang?",
      "optionen": [
-      "Mit steigendem x steigt tendenziell auch y.",
-      "Mit steigendem x sinkt y.",
-      "x und y sind gleich.",
-      "Es gibt keinen Zusammenhang."
+      "Mit x steigt meist auch y.",
+      "Mit x sinkt y meistens.",
+      "x und y haben positive Werte.",
+      "x ist die Ursache von y."
      ],
-     "loesung": "Mit steigendem x steigt tendenziell auch y.",
+     "loesung": "Mit x steigt meist auch y.",
      "erklaerung": "Beispiel: Lernzeit und Punkte."
     },
     {
@@ -1580,9 +1580,9 @@
      "frage": "Ab welchem |r| spricht man nach einer verbreiteten Faustregel (Cohen) von einem starken Zusammenhang?",
      "optionen": [
       "ab etwa 0,5",
-      "ab 0,01",
-      "ab 0,99",
-      "ab 0,1"
+      "ab etwa 0,1",
+      "ab etwa 0,95",
+      "ab etwa 0,2"
      ],
      "loesung": "ab etwa 0,5",
      "erklaerung": "Etwa 0,1 klein, 0,3 mittel, 0,5 groß."
@@ -1812,12 +1812,12 @@
      "hilfsmittel": "mit",
      "frage": "Wie interpretiert man b = 2,5 bei ŷ = 1,2 + 2,5x (x: Lernstunden, y: Punkte)?",
      "optionen": [
-      "Pro zusätzliche Lernstunde steigen die vorhergesagten Punkte um 2,5.",
-      "Man braucht 2,5 Stunden.",
-      "Die Punkte sind 2,5.",
-      "Lernen hat keinen Einfluss."
+      "Eine Lernstunde mehr bringt im Schnitt 2,5 Punkte.",
+      "Ohne zu lernen, bekommt man im Schnitt 2,5 Punkte.",
+      "Für einen Punkt mehr braucht man 2,5 Lernstunden.",
+      "Nach 2,5 Lernstunden ist die volle Punktzahl erreicht."
      ],
-     "loesung": "Pro zusätzliche Lernstunde steigen die vorhergesagten Punkte um 2,5.",
+     "loesung": "Eine Lernstunde mehr bringt im Schnitt 2,5 Punkte.",
      "erklaerung": "Die Steigung ist die mittlere Änderung von y pro Einheit x."
     },
     {
@@ -1829,9 +1829,9 @@
      "frage": "Was ist bei Vorhersagen weit außerhalb des Datenbereichs (Extrapolation) problematisch?",
      "optionen": [
       "Der lineare Zusammenhang muss dort nicht gelten.",
-      "Nichts.",
-      "Die Steigung wird automatisch 0.",
-      "Es gibt dann keine Residuen."
+      "Die Steigung wird dort automatisch 0.",
+      "Die Vorhersage ist dort immer zu hoch.",
+      "Die Residuen werden dort negativ."
      ],
      "loesung": "Der lineare Zusammenhang muss dort nicht gelten.",
      "erklaerung": "Modelle gelten nur im untersuchten Bereich sicher."
@@ -1844,13 +1844,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine multiple Regression?",
      "optionen": [
-      "eine Regression mit mehreren erklärenden Variablen",
-      "eine Regression mit mehreren y",
-      "eine wiederholte Regression",
-      "eine Korrelation"
+      "eine Regression mit mehreren Einflüssen",
+      "eine Regression, die man mehrmals rechnet",
+      "eine Regression mit mehreren Zielgrößen",
+      "eine Regression für mehrere Gruppen"
      ],
-     "loesung": "eine Regression mit mehreren erklärenden Variablen",
-     "erklaerung": "Erlaubt, Einflüsse gegenseitig zu kontrollieren."
+     "loesung": "eine Regression mit mehreren Einflüssen",
+     "erklaerung": "Gemeint sind mehrere erklärende Variablen. So lassen sich Einflüsse gegenseitig kontrollieren."
     },
     {
      "id": "sxre-017",
@@ -1860,13 +1860,13 @@
      "hilfsmittel": "mit",
      "frage": "Eine Regression beweist, dass x die Ursache von y ist.",
      "optionen": [
-      "Sie beschreibt einen Zusammenhang; Kausalität braucht ein geeignetes Design.",
-      "Regression ist immer kausal.",
-      "Regression gibt es nur in Experimenten."
+      "Sie beschreibt nur einen Zusammenhang.",
+      "Sie beweist es nur bei positiver Steigung.",
+      "Sie zeigt, dass y die Ursache von x ist."
      ],
-     "begruendung": "Sie beschreibt einen Zusammenhang; Kausalität braucht ein geeignetes Design.",
+     "begruendung": "Sie beschreibt nur einen Zusammenhang.",
      "loesung": false,
-     "erklaerung": "Gleiches gilt für Korrelationen."
+     "erklaerung": "Kausalität braucht ein geeignetes Design. Gleiches gilt für Korrelationen."
     },
     {
      "id": "sxre-018",
@@ -1876,12 +1876,12 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein Residuenplot ohne Muster?",
      "optionen": [
-      "dass das lineare Modell die Daten angemessen beschreibt",
-      "dass die Daten falsch sind",
-      "dass r = 0 ist",
-      "dass es keine Residuen gibt"
+      "Das lineare Modell passt zu den Daten.",
+      "Zwischen x und y gibt es keinen Zusammenhang.",
+      "Alle Punkte liegen genau auf der Geraden.",
+      "Die Daten enthalten viele Messfehler."
      ],
-     "loesung": "dass das lineare Modell die Daten angemessen beschreibt",
+     "loesung": "Das lineare Modell passt zu den Daten.",
      "erklaerung": "Muster deuten auf Nichtlinearität hin."
     },
     {
@@ -1892,13 +1892,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie hängen Steigung b und Korrelation r zusammen?",
      "optionen": [
-      "b hat dasselbe Vorzeichen wie r: b = r · (s_y / sₓ)",
-      "b ist immer gleich r",
-      "b ist immer positiv",
-      "kein Zusammenhang"
+      "Sie haben dasselbe Vorzeichen.",
+      "Sie haben immer denselben Wert.",
+      "Sie haben immer verschiedene Vorzeichen.",
+      "Sie sind voneinander unabhängig."
      ],
-     "loesung": "b hat dasselbe Vorzeichen wie r: b = r · (s_y / sₓ)",
-     "erklaerung": "Bei standardisierten Variablen ist b = r."
+     "loesung": "Sie haben dasselbe Vorzeichen.",
+     "erklaerung": "b = r · (s_y / sₓ). Bei standardisierten Variablen ist b = r."
     },
     {
      "id": "sxre-020",
@@ -1908,12 +1908,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Residuum?",
      "optionen": [
-      "die Differenz zwischen beobachtetem und vorhergesagtem Wert",
-      "die Steigung",
-      "der Achsenabschnitt",
-      "der Mittelwert von x"
+      "beobachteter minus vorhergesagter Wert",
+      "beobachteter Wert minus Mittelwert",
+      "die Stelle, an der die Gerade die y-Achse schneidet",
+      "der Teil der Daten, der übrig bleibt"
      ],
-     "loesung": "die Differenz zwischen beobachtetem und vorhergesagtem Wert",
+     "loesung": "beobachteter minus vorhergesagter Wert",
      "erklaerung": "e = y − ŷ."
     },
     {
@@ -2205,13 +2205,13 @@
      "hilfsmittel": "mit",
      "frage": "Bei einem seltenen Merkmal ist ein positiver Test fast immer richtig, wenn der Test 99 % sensitiv ist.",
      "optionen": [
-      "Bei geringer Grundrate sind viele positive Ergebnisse falsch positiv.",
-      "Sensitivität allein entscheidet alles.",
-      "Tests sind immer richtig."
+      "Es gibt zu viele gesunde Getestete.",
+      "Der Test erkennt zu wenige Kranke.",
+      "Die Sensitivität müsste dafür kleiner sein."
      ],
-     "begruendung": "Bei geringer Grundrate sind viele positive Ergebnisse falsch positiv.",
+     "begruendung": "Es gibt zu viele gesunde Getestete.",
      "loesung": false,
-     "erklaerung": "Basisraten-Fehler."
+     "erklaerung": "Bei geringer Grundrate sind viele positive Ergebnisse falsch positiv (Basisraten-Fehler)."
     },
     {
      "id": "sxwa-016",
@@ -2221,12 +2221,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Laplace-Experiment?",
      "optionen": [
-      "ein Zufallsexperiment mit gleich wahrscheinlichen Ergebnissen",
-      "ein Experiment mit zwei Ergebnissen",
-      "ein Laborversuch",
-      "eine Umfrage"
+      "Alle Ergebnisse sind gleich wahrscheinlich.",
+      "Es gibt genau zwei mögliche Ergebnisse.",
+      "Das Experiment wird sehr oft wiederholt.",
+      "Die Ergebnisse hängen voneinander ab."
      ],
-     "loesung": "ein Zufallsexperiment mit gleich wahrscheinlichen Ergebnissen",
+     "loesung": "Alle Ergebnisse sind gleich wahrscheinlich.",
      "erklaerung": "P = günstige / mögliche Ergebnisse."
     },
     {
@@ -2269,13 +2269,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „unvereinbar“ und „unabhängig“?",
      "optionen": [
-      "Unvereinbar: können nicht zusammen eintreten. Unabhängig: beeinflussen sich nicht.",
-      "Es gibt keinen Unterschied.",
-      "Unvereinbare Ereignisse sind immer unabhängig.",
-      "Unabhängig heißt, dass sie sich ausschließen."
+      "Nur unvereinbare Ereignisse schließen sich aus.",
+      "Nur unabhängige Ereignisse schließen sich gegenseitig aus.",
+      "Unvereinbare Ereignisse sind zugleich unabhängig.",
+      "Beide Begriffe bedeuten dasselbe."
      ],
-     "loesung": "Unvereinbar: können nicht zusammen eintreten. Unabhängig: beeinflussen sich nicht.",
-     "erklaerung": "Unvereinbare Ereignisse mit positiver Wahrscheinlichkeit sind abhängig."
+     "loesung": "Nur unvereinbare Ereignisse schließen sich aus.",
+     "erklaerung": "Unabhängige Ereignisse beeinflussen sich nicht. Unvereinbare Ereignisse mit positiver Wahrscheinlichkeit sind abhängig."
     }
    ]
   },
@@ -2461,13 +2461,13 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt der zentrale Grenzwertsatz?",
      "optionen": [
-      "Mittelwerte großer Stichproben sind annähernd normalverteilt, auch wenn die Ausgangsverteilung es nicht ist.",
-      "Alle Daten sind normalverteilt.",
-      "Große Stichproben haben keinen Fehler.",
-      "Der Mittelwert ist immer 0."
+      "Mittelwerte großer Stichproben sind etwa normalverteilt.",
+      "Daten aus großen Stichproben sind immer selbst normalverteilt.",
+      "Große Stichproben haben dieselbe Varianz wie kleine.",
+      "Der Mittelwert einer großen Stichprobe ist fehlerfrei."
      ],
-     "loesung": "Mittelwerte großer Stichproben sind annähernd normalverteilt, auch wenn die Ausgangsverteilung es nicht ist.",
-     "erklaerung": "Grundlage vieler Tests und Konfidenzintervalle."
+     "loesung": "Mittelwerte großer Stichproben sind etwa normalverteilt.",
+     "erklaerung": "Das gilt auch, wenn die Ausgangsverteilung es nicht ist. Grundlage vieler Tests und Konfidenzintervalle."
     },
     {
      "id": "sxve-014",
@@ -2477,13 +2477,13 @@
      "hilfsmittel": "mit",
      "frage": "Wann verwendet man die t-Verteilung statt der Normalverteilung?",
      "optionen": [
-      "wenn σ unbekannt ist und aus einer kleinen Stichprobe geschätzt wird",
-      "immer bei großen Stichproben",
-      "bei nominalen Daten",
-      "bei Häufigkeiten"
+      "wenn σ unbekannt und n klein ist",
+      "wenn σ bekannt und n sehr groß ist",
+      "wenn die Daten nominal sind",
+      "wenn man Häufigkeiten vergleicht"
      ],
-     "loesung": "wenn σ unbekannt ist und aus einer kleinen Stichprobe geschätzt wird",
-     "erklaerung": "Für große n nähert sie sich der Normalverteilung."
+     "loesung": "wenn σ unbekannt und n klein ist",
+     "erklaerung": "σ wird dann aus der Stichprobe geschätzt. Für große n nähert sie sich der Normalverteilung."
     },
     {
      "id": "sxve-015",
@@ -2493,12 +2493,12 @@
      "hilfsmittel": "mit",
      "frage": "Welche Form hat die Dichte der Normalverteilung?",
      "optionen": [
-      "eine symmetrische Glockenkurve",
-      "eine Gerade",
-      "eine Treppe",
-      "ein Kreis"
+      "eine symmetrische Glocke",
+      "eine nach rechts auslaufende Kurve",
+      "ein gleich hohes Rechteck",
+      "eine Kurve mit zwei Gipfeln"
      ],
-     "loesung": "eine symmetrische Glockenkurve",
+     "loesung": "eine symmetrische Glocke",
      "erklaerung": "Gaußsche Glockenkurve."
     },
     {
@@ -2509,13 +2509,13 @@
      "hilfsmittel": "mit",
      "frage": "Bei der Standardnormalverteilung ist μ = 0 und σ = 1.",
      "optionen": [
-      "Jede Normalverteilung lässt sich durch z-Transformation darauf zurückführen.",
-      "μ = 1 und σ = 0.",
-      "Sie hat keine Parameter."
+      "So kann man mit einer Tabelle auskommen.",
+      "So wird die Fläche unter der Kurve gleich 0.",
+      "So sind alle Werte immer positiv."
      ],
-     "begruendung": "Jede Normalverteilung lässt sich durch z-Transformation darauf zurückführen.",
+     "begruendung": "So kann man mit einer Tabelle auskommen.",
      "loesung": true,
-     "erklaerung": "Daher genügt eine Tabelle."
+     "erklaerung": "Jede Normalverteilung lässt sich durch z-Transformation darauf zurückführen."
     },
     {
      "id": "sxve-017",
@@ -2551,12 +2551,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Poisson-Verteilung?",
      "optionen": [
-      "eine Verteilung für die Anzahl seltener Ereignisse in einem festen Zeitraum",
-      "eine Verteilung für Körpergrößen",
-      "eine Gleichverteilung",
-      "eine Verteilung für Mittelwerte"
+      "wie oft seltene Ereignisse in fester Zeit eintreten",
+      "wie lange man auf das nächste Ereignis wartet",
+      "wie viele Treffer es bei genau n Versuchen gibt",
+      "wie sich Messwerte um einen Mittelwert verteilen"
      ],
-     "loesung": "eine Verteilung für die Anzahl seltener Ereignisse in einem festen Zeitraum",
+     "loesung": "wie oft seltene Ereignisse in fester Zeit eintreten",
      "erklaerung": "Beispiel: Anrufe pro Stunde."
     },
     {
@@ -2749,13 +2749,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie interpretiert man ein 95-%-Konfidenzintervall korrekt?",
      "optionen": [
-      "Bei vielen Wiederholungen würden etwa 95 % solcher Intervalle den wahren Parameter enthalten.",
-      "Der wahre Wert liegt mit 95 % in genau diesem Intervall und kann sich ändern.",
-      "95 % der Daten liegen im Intervall.",
-      "Das Ergebnis ist zu 95 % richtig."
+      "Etwa 95 % solcher Intervalle enthalten den wahren Wert.",
+      "Etwa 95 % der Daten liegen in genau diesem Intervall.",
+      "Das Ergebnis der Studie ist zu 95 % richtig.",
+      "In 95 % der Fälle ist der Mittelwert gleich 0."
      ],
-     "loesung": "Bei vielen Wiederholungen würden etwa 95 % solcher Intervalle den wahren Parameter enthalten.",
-     "erklaerung": "Feine, aber wichtige Unterscheidung."
+     "loesung": "Etwa 95 % solcher Intervalle enthalten den wahren Wert.",
+     "erklaerung": "Gemeint ist: bei vielen Wiederholungen der Stichprobe. Feine, aber wichtige Unterscheidung."
     },
     {
      "id": "sxsc-013",
@@ -2765,13 +2765,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Stichprobe und Grundgesamtheit?",
      "optionen": [
-      "Die Grundgesamtheit umfasst alle interessierenden Einheiten, die Stichprobe eine Auswahl davon.",
-      "Es gibt keinen Unterschied.",
-      "Die Stichprobe ist größer.",
-      "Die Grundgesamtheit ist immer klein."
+      "Die Stichprobe ist ein Teil der Grundgesamtheit.",
+      "Die Grundgesamtheit ist ein Teil der Stichprobe.",
+      "Die Stichprobe enthält nur freiwillige Personen.",
+      "Die Grundgesamtheit besteht immer aus Menschen."
      ],
-     "loesung": "Die Grundgesamtheit umfasst alle interessierenden Einheiten, die Stichprobe eine Auswahl davon.",
-     "erklaerung": "Von der Stichprobe schließt man auf die Grundgesamtheit."
+     "loesung": "Die Stichprobe ist ein Teil der Grundgesamtheit.",
+     "erklaerung": "Die Grundgesamtheit umfasst alle interessierenden Einheiten. Von der Stichprobe schließt man auf sie."
     },
     {
      "id": "sxsc-014",
@@ -2781,13 +2781,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Punktschätzer?",
      "optionen": [
-      "ein einzelner Wert als Schätzung eines Parameters, z. B. x̄ für μ",
-      "ein Intervall",
-      "ein Diagramm",
-      "ein Test"
+      "ein einzelner Wert als Schätzung",
+      "ein Bereich, in dem der Wert liegt",
+      "ein Punkt in einem Streudiagramm",
+      "eine Person, die Werte schätzt"
      ],
-     "loesung": "ein einzelner Wert als Schätzung eines Parameters, z. B. x̄ für μ",
-     "erklaerung": "Intervallschätzer geben zusätzlich die Unsicherheit an."
+     "loesung": "ein einzelner Wert als Schätzung",
+     "erklaerung": "Zum Beispiel x̄ für μ. Intervallschätzer geben zusätzlich die Unsicherheit an."
     },
     {
      "id": "sxsc-015",
@@ -2813,13 +2813,13 @@
      "hilfsmittel": "mit",
      "frage": "Eine größere Stichprobe macht systematische Fehler (Verzerrungen) automatisch kleiner.",
      "optionen": [
-      "Sie verringert den Zufallsfehler, nicht eine verzerrte Auswahl.",
-      "Große Stichproben sind immer fehlerfrei.",
-      "Verzerrungen gibt es nicht."
+      "Nur der Zufallsfehler wird kleiner.",
+      "Nur die Verzerrung wird kleiner.",
+      "Beide Fehler werden immer größer."
      ],
-     "begruendung": "Sie verringert den Zufallsfehler, nicht eine verzerrte Auswahl.",
+     "begruendung": "Nur der Zufallsfehler wird kleiner.",
      "loesung": false,
-     "erklaerung": "Repräsentativität ist wichtiger als Größe."
+     "erklaerung": "Eine verzerrte Auswahl bleibt verzerrt. Repräsentativität ist wichtiger als Größe."
     },
     {
      "id": "sxsc-017",
@@ -2845,12 +2845,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Stichprobenfehler?",
      "optionen": [
-      "die zufällige Abweichung eines Stichprobenwerts vom wahren Wert",
-      "ein Tippfehler",
-      "eine falsche Frage",
-      "eine absichtliche Fälschung"
+      "eine zufällige Abweichung vom wahren Wert",
+      "ein Fehler beim Eintippen der Daten",
+      "eine Verzerrung durch schlecht gestellte Fragen",
+      "ein Fehler, weil falsche Personen befragt wurden"
      ],
-     "loesung": "die zufällige Abweichung eines Stichprobenwerts vom wahren Wert",
+     "loesung": "eine zufällige Abweichung vom wahren Wert",
      "erklaerung": "Er wird mit wachsendem n kleiner."
     },
     {
@@ -2861,12 +2861,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein erwartungstreuer Schätzer?",
      "optionen": [
-      "ein Schätzer, der im Mittel den wahren Parameter trifft",
-      "ein Schätzer ohne Streuung",
-      "ein besonders großer Schätzer",
-      "ein geratener Wert"
+      "Er trifft im Mittel den wahren Wert.",
+      "Er trifft in jeder Stichprobe den wahren Wert.",
+      "Er hat von allen Schätzern die kleinste Streuung.",
+      "Er liefert immer den Wert, den man erwartet hat."
      ],
-     "loesung": "ein Schätzer, der im Mittel den wahren Parameter trifft",
+     "loesung": "Er trifft im Mittel den wahren Wert.",
      "erklaerung": "Beispiel: s² mit n − 1."
     },
     {
@@ -2997,13 +2997,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Nullhypothese meist?",
      "optionen": [
-      "die Annahme, dass es keinen Effekt oder Unterschied gibt",
-      "die Annahme, die man beweisen will",
-      "das Ergebnis der Studie",
-      "eine Grafik"
+      "Es gibt keinen Unterschied.",
+      "Es gibt einen großen Unterschied.",
+      "Der Mittelwert ist gleich null.",
+      "Die Stichprobe ist zu klein."
      ],
-     "loesung": "die Annahme, dass es keinen Effekt oder Unterschied gibt",
-     "erklaerung": "Man versucht, H₀ mit Daten zu widerlegen."
+     "loesung": "Es gibt keinen Unterschied.",
+     "erklaerung": "Sie nimmt an, dass es keinen Effekt gibt. Man versucht, H₀ mit Daten zu widerlegen."
     },
     {
      "id": "sxte-008",
@@ -3013,13 +3013,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der p-Wert?",
      "optionen": [
-      "die Wahrscheinlichkeit, unter H₀ ein mindestens so extremes Ergebnis zu erhalten",
-      "die Wahrscheinlichkeit, dass H₀ wahr ist",
-      "die Effektstärke",
-      "die Stichprobengröße"
+      "wie wahrscheinlich so extreme Daten unter H₀ sind",
+      "wie wahrscheinlich es ist, dass H₀ wahr ist",
+      "wie groß der gefundene Unterschied ist",
+      "wie wahrscheinlich sich das Ergebnis wiederholt"
      ],
-     "loesung": "die Wahrscheinlichkeit, unter H₀ ein mindestens so extremes Ergebnis zu erhalten",
-     "erklaerung": "Häufige Fehlinterpretation: „Wahrscheinlichkeit, dass H₀ stimmt“."
+     "loesung": "wie wahrscheinlich so extreme Daten unter H₀ sind",
+     "erklaerung": "Genauer: die Wahrscheinlichkeit, unter H₀ ein mindestens so extremes Ergebnis zu erhalten. Häufige Fehlinterpretation: „Wahrscheinlichkeit, dass H₀ stimmt“."
     },
     {
      "id": "sxte-009",
@@ -3077,13 +3077,13 @@
      "hilfsmittel": "mit",
      "frage": "Welcher Test prüft den Zusammenhang zweier nominaler Merkmale?",
      "optionen": [
-      "Chi-Quadrat-Unabhängigkeitstest",
-      "t-Test",
+      "Chi-Quadrat-Test",
+      "t-Test für zwei Gruppen",
       "Varianzanalyse",
       "Pearson-Korrelation"
      ],
-     "loesung": "Chi-Quadrat-Unabhängigkeitstest",
-     "erklaerung": "Basis ist eine Kreuztabelle."
+     "loesung": "Chi-Quadrat-Test",
+     "erklaerung": "Genauer: der Chi-Quadrat-Unabhängigkeitstest. Basis ist eine Kreuztabelle."
     },
     {
      "id": "sxte-013",
@@ -3093,13 +3093,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen statistischer und praktischer Bedeutsamkeit?",
      "optionen": [
-      "Ein signifikanter Effekt kann sehr klein und praktisch unwichtig sein.",
-      "Es gibt keinen Unterschied.",
-      "Signifikant heißt immer wichtig.",
-      "Praktische Bedeutung gibt es nicht."
+      "Auch winzige Effekte können signifikant sein.",
+      "Nur große Effekte können signifikant sein.",
+      "Signifikante Effekte sind auch praktisch wichtig.",
+      "Praktisch wichtige Effekte sind stets signifikant."
      ],
-     "loesung": "Ein signifikanter Effekt kann sehr klein und praktisch unwichtig sein.",
-     "erklaerung": "Darum Effektstärken berichten."
+     "loesung": "Auch winzige Effekte können signifikant sein.",
+     "erklaerung": "Ein signifikanter Effekt kann praktisch unwichtig sein. Darum Effektstärken berichten."
     },
     {
      "id": "sxte-014",
@@ -3109,13 +3109,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Effektstärke (z. B. Cohens d)?",
      "optionen": [
-      "ein standardisiertes Maß für die Größe eines Unterschieds",
-      "der p-Wert",
-      "die Stichprobengröße",
-      "die Anzahl der Tests"
+      "wie groß ein Unterschied ist",
+      "wie sicher ein Unterschied ist",
+      "wie viele Personen man braucht",
+      "wie oft ein Effekt auftritt"
      ],
-     "loesung": "ein standardisiertes Maß für die Größe eines Unterschieds",
-     "erklaerung": "d ≈ 0,2 klein, 0,5 mittel, 0,8 groß."
+     "loesung": "wie groß ein Unterschied ist",
+     "erklaerung": "Das Maß ist standardisiert: d ≈ 0,2 klein, 0,5 mittel, 0,8 groß."
     },
     {
      "id": "sxte-015",
@@ -3125,13 +3125,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Problem beim multiplen Testen?",
      "optionen": [
-      "Die Wahrscheinlichkeit für mindestens einen Fehler 1. Art steigt.",
-      "Tests werden ungenauer.",
-      "Die Daten werden falsch.",
-      "Es gibt kein Problem."
+      "Falscher Alarm wird wahrscheinlicher.",
+      "Echte Effekte werden immer kleiner.",
+      "Die Stichprobe wird mit jedem Test kleiner.",
+      "Jeder weitere Test braucht ein größeres α."
      ],
-     "loesung": "Die Wahrscheinlichkeit für mindestens einen Fehler 1. Art steigt.",
-     "erklaerung": "Korrektur z. B. nach Bonferroni."
+     "loesung": "Falscher Alarm wird wahrscheinlicher.",
+     "erklaerung": "Die Wahrscheinlichkeit für mindestens einen Fehler 1. Art steigt. Korrektur z. B. nach Bonferroni."
     },
     {
      "id": "sxte-016",
@@ -3157,13 +3157,13 @@
      "hilfsmittel": "mit",
      "frage": "Wann testet man einseitig?",
      "optionen": [
-      "wenn vorab eine gerichtete Hypothese begründet ist (z. B. „größer als“)",
-      "wenn das Ergebnis knapp ist",
-      "immer",
-      "nie"
+      "wenn die Richtung vorher begründet ist",
+      "wenn das zweiseitige Ergebnis knapp nicht reicht",
+      "wenn man nur eine Gruppe befragt hat",
+      "wenn die Stichprobe sehr klein ist"
      ],
-     "loesung": "wenn vorab eine gerichtete Hypothese begründet ist (z. B. „größer als“)",
-     "erklaerung": "Die Richtung muss vor der Datenanalyse feststehen."
+     "loesung": "wenn die Richtung vorher begründet ist",
+     "erklaerung": "Zum Beispiel: „größer als“. Die Richtung muss vor der Datenanalyse feststehen."
     },
     {
      "id": "sxte-018",
@@ -3173,12 +3173,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Teststärke (Power)?",
      "optionen": [
-      "die Wahrscheinlichkeit, einen tatsächlich vorhandenen Effekt zu entdecken",
-      "der p-Wert",
-      "α",
-      "die Effektstärke"
+      "die Chance, einen echten Effekt zu finden",
+      "die Chance, H₀ fälschlich zu verwerfen",
+      "die Größe des gefundenen Effekts",
+      "die Zahl der Personen in der Stichprobe"
      ],
-     "loesung": "die Wahrscheinlichkeit, einen tatsächlich vorhandenen Effekt zu entdecken",
+     "loesung": "die Chance, einen echten Effekt zu finden",
      "erklaerung": "Steigt mit n und Effektgröße."
     },
     {
@@ -3189,13 +3189,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Signifikanzniveau α?",
      "optionen": [
-      "die vorher festgelegte maximale Wahrscheinlichkeit für einen Fehler 1. Art",
-      "der p-Wert",
-      "die Effektstärke",
-      "die Teststärke"
+      "das erlaubte Risiko für einen Fehler 1. Art",
+      "das Risiko, einen echten Effekt zu übersehen",
+      "die berechnete Wahrscheinlichkeit aus den Daten",
+      "der kleinste Unterschied, der wichtig ist"
      ],
-     "loesung": "die vorher festgelegte maximale Wahrscheinlichkeit für einen Fehler 1. Art",
-     "erklaerung": "Üblich: 5 % oder 1 %."
+     "loesung": "das erlaubte Risiko für einen Fehler 1. Art",
+     "erklaerung": "Man legt es vorher fest. Üblich: 5 % oder 1 %."
     },
     {
      "id": "sxte-020",

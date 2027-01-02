@@ -2121,9 +2121,9 @@
      "frage": "Welche Seite ist im rechtwinkligen Dreieck die Hypotenuse?",
      "optionen": [
       "die Seite gegenüber dem rechten Winkel",
-      "die kürzeste Seite",
-      "die Seite neben α",
-      "jede Seite"
+      "eine der Seiten am rechten Winkel",
+      "die Seite gegenüber dem Winkel α",
+      "die kürzeste der drei Seiten"
      ],
      "loesung": "die Seite gegenüber dem rechten Winkel",
      "erklaerung": "Sie ist immer die längste Seite."
@@ -2697,12 +2697,12 @@
      "hilfsmittel": "ohne",
      "frage": "Wann sind zwei Figuren ähnlich?",
      "optionen": [
-      "wenn sie gleiche Winkel und Seitenlängen im gleichen Verhältnis haben",
-      "wenn sie gleich groß sind",
-      "wenn sie dieselbe Farbe haben",
-      "wenn sie denselben Umfang haben"
+      "wenn Winkel und Seitenverhältnisse gleich sind",
+      "wenn sie denselben Umfang haben, aber verschieden aussehen",
+      "wenn sie gleich große Flächen haben, aber verschieden aussehen",
+      "wenn sie gleich viele Ecken haben"
      ],
-     "loesung": "wenn sie gleiche Winkel und Seitenlängen im gleichen Verhältnis haben",
+     "loesung": "wenn Winkel und Seitenverhältnisse gleich sind",
      "erklaerung": "Ähnliche Figuren entstehen durch Vergrößern oder Verkleinern."
     },
     {
@@ -2729,11 +2729,11 @@
      "hilfsmittel": "ohne",
      "frage": "Alle Quadrate sind zueinander ähnlich.",
      "optionen": [
-      "Alle Winkel sind 90°, alle Seiten stehen im Verhältnis 1 : 1.",
-      "Weil sie gleich groß sind.",
-      "Quadrate sind nie ähnlich."
+      "Alle Winkel sind 90°, alle Seiten gleich lang.",
+      "Alle Quadrate haben denselben Flächeninhalt.",
+      "Alle Vierecke sind zueinander ähnlich, also auch Quadrate."
      ],
-     "begruendung": "Alle Winkel sind 90°, alle Seiten stehen im Verhältnis 1 : 1.",
+     "begruendung": "Alle Winkel sind 90°, alle Seiten gleich lang.",
      "loesung": true,
      "erklaerung": "Dasselbe gilt für alle Kreise und alle gleichseitigen Dreiecke."
     },
@@ -2756,13 +2756,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet ein Maßstab von 1 : 100?",
      "optionen": [
-      "1 cm auf dem Plan entspricht 100 cm (1 m) in Wirklichkeit.",
-      "1 m entspricht 100 km.",
-      "100 cm entsprechen 1 mm.",
-      "Der Plan ist 100-mal größer."
+      "1 cm auf dem Plan ist in Wirklichkeit 1 m.",
+      "1 cm auf dem Plan ist in Wirklichkeit 100 m.",
+      "1 m auf dem Plan ist in Wirklichkeit 1 cm.",
+      "Der Plan ist 100-mal so groß wie die Wirklichkeit."
      ],
-     "loesung": "1 cm auf dem Plan entspricht 100 cm (1 m) in Wirklichkeit.",
-     "erklaerung": "Bei 5 : 1 dagegen ist die Abbildung vergrößert."
+     "loesung": "1 cm auf dem Plan ist in Wirklichkeit 1 m.",
+     "erklaerung": "Denn 100 cm sind 1 m. Bei 5 : 1 dagegen ist die Abbildung vergrößert."
     },
     {
      "id": "mae-017",
@@ -3010,13 +3010,13 @@
      "hilfsmittel": "ohne",
      "frage": "Welche Lösung hat 3(x + 2) = 3x + 6?",
      "optionen": [
-      "unendlich viele (jede Zahl)",
-      "keine Lösung",
-      "x = 2",
-      "x = 0"
+      "unendlich viele",
+      "gar keine",
+      "genau eine: x = 2",
+      "genau eine: x = 0"
      ],
-     "loesung": "unendlich viele (jede Zahl)",
-     "erklaerung": "Beide Seiten sind gleich: 3x + 6 = 3x + 6."
+     "loesung": "unendlich viele",
+     "erklaerung": "Jede Zahl passt. Beide Seiten sind gleich: 3x + 6 = 3x + 6."
     },
     {
      "id": "mgl-016",
@@ -3296,12 +3296,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist die Lösung eines linearen Gleichungssystems mit zwei Variablen grafisch?",
      "optionen": [
-      "der Schnittpunkt der beiden Geraden",
-      "der y-Achsenabschnitt",
-      "die Steigung",
-      "der Ursprung"
+      "der Schnittpunkt der Geraden",
+      "der Schnittpunkt mit der y-Achse",
+      "die Steigung der beiden Geraden",
+      "die Nullstelle der ersten Geraden"
      ],
-     "loesung": "der Schnittpunkt der beiden Geraden",
+     "loesung": "der Schnittpunkt der Geraden",
      "erklaerung": "Ein Zahlenpaar (x | y), das beide Gleichungen erfüllt."
     },
     {
@@ -3312,13 +3312,13 @@
      "hilfsmittel": "ohne",
      "frage": "Ein lineares Gleichungssystem mit zwei Variablen hat immer genau eine Lösung.",
      "optionen": [
-      "Es kann auch keine oder unendlich viele Lösungen haben.",
-      "Es hat immer zwei Lösungen.",
-      "Es hat nie eine Lösung."
+      "Parallele Geraden haben keinen Schnittpunkt.",
+      "Zwei Geraden schneiden sich immer zweimal.",
+      "Für jede Variable gibt es eine eigene Lösung."
      ],
-     "begruendung": "Es kann auch keine oder unendlich viele Lösungen haben.",
+     "begruendung": "Parallele Geraden haben keinen Schnittpunkt.",
      "loesung": false,
-     "erklaerung": "Parallele oder identische Geraden sind die Sonderfälle."
+     "erklaerung": "Dann gibt es keine Lösung, bei identischen Geraden unendlich viele."
     },
     {
      "id": "mlg-018",
@@ -3348,12 +3348,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was bedeutet es, wenn beim Lösen eines LGS die Gleichung 0 = 0 entsteht?",
      "optionen": [
-      "Es gibt unendlich viele Lösungen (die Geraden sind identisch).",
-      "Es gibt keine Lösung.",
-      "x = 0 und y = 0.",
-      "Man hat sich verrechnet."
+      "Es gibt unendlich viele Lösungen.",
+      "Es gibt überhaupt keine Lösung.",
+      "Die Lösung ist x = 0 und y = 0.",
+      "Man hat sich auf dem Weg verrechnet."
      ],
-     "loesung": "Es gibt unendlich viele Lösungen (die Geraden sind identisch).",
+     "loesung": "Es gibt unendlich viele Lösungen.",
      "erklaerung": "Beide Gleichungen beschreiben dieselbe Gerade."
     },
     {
@@ -4377,9 +4377,9 @@
      "frage": "Welches Ereignis ist unmöglich?",
      "optionen": [
       "mit einem normalen Würfel eine 7 würfeln",
-      "eine 1 würfeln",
-      "eine Zahl unter 7 würfeln",
-      "eine gerade Zahl würfeln"
+      "mit einem normalen Würfel zweimal eine 6 würfeln",
+      "mit einem normalen Würfel eine Zahl unter 7 würfeln",
+      "mit einem normalen Würfel eine 1 würfeln"
      ],
      "loesung": "mit einem normalen Würfel eine 7 würfeln",
      "erklaerung": "Unmöglich: Wahrscheinlichkeit 0. Sicher: Wahrscheinlichkeit 1."
@@ -4408,13 +4408,13 @@
      "hilfsmittel": "ohne",
      "frage": "Nach fünfmal Kopf ist beim sechsten Münzwurf Zahl wahrscheinlicher.",
      "optionen": [
-      "Die Münze hat kein Gedächtnis, P bleibt 0,5.",
-      "Zahl ist dann sicher.",
-      "Kopf ist dann unmöglich."
+      "Die Münze hat kein Gedächtnis.",
+      "Kopf ist jetzt wahrscheinlicher, es läuft gerade gut.",
+      "Erst nach zehnmal Kopf wird Zahl wahrscheinlicher."
      ],
-     "begruendung": "Die Münze hat kein Gedächtnis, P bleibt 0,5.",
+     "begruendung": "Die Münze hat kein Gedächtnis.",
      "loesung": false,
-     "erklaerung": "Das ist der sogenannte Spielerfehlschluss."
+     "erklaerung": "P bleibt 0,5. Das ist der sogenannte Spielerfehlschluss."
     },
     {
      "id": "mwk-013",
@@ -4424,13 +4424,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was sagt das Gesetz der großen Zahlen?",
      "optionen": [
-      "Bei vielen Versuchen nähert sich die relative Häufigkeit der Wahrscheinlichkeit.",
-      "Große Zahlen sind wahrscheinlicher.",
-      "Nach vielen Würfen kommt jede Zahl gleich oft.",
-      "Bei wenigen Versuchen ist alles sicher."
+      "Die Häufigkeit nähert sich der Wahrscheinlichkeit.",
+      "Nach vielen Würfen kommt jede Zahl genau gleich oft.",
+      "Kam lange keine 6, dann ist sie bald fällig.",
+      "Je größer eine Zahl ist, desto öfter kommt sie."
      ],
-     "loesung": "Bei vielen Versuchen nähert sich die relative Häufigkeit der Wahrscheinlichkeit.",
-     "erklaerung": "Nach 10 Würfen kann viel abweichen, nach 10.000 kaum."
+     "loesung": "Die Häufigkeit nähert sich der Wahrscheinlichkeit.",
+     "erklaerung": "Gemeint ist die relative Häufigkeit bei vielen Versuchen. Nach 10 Würfen kann viel abweichen, nach 10.000 kaum."
     },
     {
      "id": "mwk-014",
@@ -4499,12 +4499,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was ist ein Laplace-Experiment?",
      "optionen": [
-      "ein Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind",
-      "ein Experiment mit nur zwei Ergebnissen",
-      "ein Experiment, das immer gleich ausgeht",
-      "ein Experiment im Labor"
+      "Alle Ergebnisse sind gleich wahrscheinlich.",
+      "Es gibt genau zwei mögliche Ergebnisse.",
+      "Man weiß das Ergebnis schon vorher.",
+      "Das Ergebnis hängt vom Versuch davor ab."
      ],
-     "loesung": "ein Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind",
+     "loesung": "Alle Ergebnisse sind gleich wahrscheinlich.",
      "erklaerung": "Beispiele: fairer Würfel, faire Münze."
     },
     {
@@ -4697,13 +4697,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was ändert sich beim Ziehen ohne Zurücklegen?",
      "optionen": [
-      "Die Wahrscheinlichkeiten auf der zweiten Stufe ändern sich.",
-      "Nichts.",
-      "Die erste Stufe wird unmöglich.",
-      "Alle Wahrscheinlichkeiten werden 0,5."
+      "Auf der zweiten Stufe ändern sich die Brüche.",
+      "Auf der ersten Stufe ändern sich die Brüche.",
+      "Auf beiden Stufen stehen dieselben Brüche.",
+      "Auf der zweiten Stufe sind alle Farben gleich wahrscheinlich."
      ],
-     "loesung": "Die Wahrscheinlichkeiten auf der zweiten Stufe ändern sich.",
-     "erklaerung": "Es ist eine Kugel weniger in der Urne."
+     "loesung": "Auf der zweiten Stufe ändern sich die Brüche.",
+     "erklaerung": "Die Wahrscheinlichkeiten sind anders, denn es ist eine Kugel weniger in der Urne."
     },
     {
      "id": "mbd-014",
@@ -4714,8 +4714,8 @@
      "frage": "In einem Baumdiagramm ergeben die Wahrscheinlichkeiten aller Pfadenden zusammen 1.",
      "optionen": [
       "Eines der Ergebnisse tritt sicher ein.",
-      "Sie ergeben immer 0,5.",
-      "Das gilt nur bei Münzen."
+      "Alle Pfade sind gleich wahrscheinlich.",
+      "Auf jeder Stufe gibt es genau zwei Äste."
      ],
      "begruendung": "Eines der Ergebnisse tritt sicher ein.",
      "loesung": true,
@@ -5022,12 +5022,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was zeigt ein Boxplot?",
      "optionen": [
-      "Minimum, unteres Quartil, Median, oberes Quartil und Maximum",
-      "nur den Mittelwert",
-      "alle Einzelwerte",
-      "die Wahrscheinlichkeit"
+      "Minimum, Quartile, Median und Maximum",
+      "Mittelwert, Summe und Anzahl der Werte",
+      "jeden einzelnen Wert der Datenreihe",
+      "die Häufigkeit jedes einzelnen Werts"
      ],
-     "loesung": "Minimum, unteres Quartil, Median, oberes Quartil und Maximum",
+     "loesung": "Minimum, Quartile, Median und Maximum",
      "erklaerung": "Die Box enthält die mittleren 50 % der Daten."
     },
     {

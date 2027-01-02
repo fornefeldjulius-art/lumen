@@ -207,12 +207,12 @@
    "q": "In einem Zeitungsartikel zeigt der Konjunktiv I, dass eine Aussage von jemand anderem stammt.",
    "answer": true,
    "reasons": [
-    "Er markiert Aussagen als wiedergegeben, nicht als eigene Meinung.",
-    "Er zeigt, dass die Aussage gelogen ist.",
-    "Er zeigt, dass etwas in der Zukunft passiert."
+    "Er zeigt, dass man nur wiedergibt.",
+    "Er zeigt, dass die Aussage falsch ist.",
+    "Er zeigt, dass etwas erst in der Zukunft passiert."
    ],
    "reason": 0,
-   "explain": "So bleibt der Text sachlich und neutral. Das ist auch bei der Textanalyse in der ZAP wichtig."
+   "explain": "Es ist also nicht die eigene Meinung. So bleibt der Text sachlich und neutral. Das ist auch bei der Textanalyse in der ZAP wichtig."
   },
   {
    "id": "dj16",

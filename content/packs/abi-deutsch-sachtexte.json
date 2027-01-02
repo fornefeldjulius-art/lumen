@@ -180,7 +180,7 @@
      "frage": "Welcher Fehlschluss liegt vor? „Du bist doch selbst ständig am Handy, also ist dein Argument wertlos.“",
      "optionen": [
       "Angriff auf die Person (ad hominem)",
-      "Strohmann (verzerrte Gegenposition)",
+      "Strohmann",
       "falsches Dilemma",
       "Dammbruchargument"
      ],
@@ -198,13 +198,13 @@
      "hilfsmittel": "mit",
      "frage": "Welcher Fehlschluss liegt vor? „Wer ein Tempolimit will, will den Leuten das Autofahren verbieten.“",
      "optionen": [
-      "Strohmann (verzerrte Gegenposition)",
+      "Strohmann",
       "falsches Dilemma",
       "Dammbruchargument",
       "Zirkelschluss"
      ],
-     "loesung": "Strohmann (verzerrte Gegenposition)",
-     "erklaerung": "Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
+     "loesung": "Strohmann",
+     "erklaerung": "Die Gegenposition wird verzerrt dargestellt. Fehlschlüsse wirken überzeugend, halten einer Prüfung aber nicht stand.",
      "tags": [
       "fehlschluss"
      ]
@@ -257,7 +257,7 @@
      "optionen": [
       "Zirkelschluss",
       "Angriff auf die Person (ad hominem)",
-      "Strohmann (verzerrte Gegenposition)",
+      "Strohmann",
       "falsches Dilemma"
      ],
      "loesung": "Zirkelschluss",
@@ -275,7 +275,7 @@
      "frage": "Welcher Fehlschluss liegt vor? „Mein Cousin raucht und ist gesund, also ist Rauchen harmlos.“",
      "optionen": [
       "unzulässige Verallgemeinerung",
-      "Strohmann (verzerrte Gegenposition)",
+      "Strohmann",
       "falsches Dilemma",
       "Dammbruchargument"
      ],
@@ -339,13 +339,13 @@
      "hilfsmittel": "mit",
      "frage": "Was leistet im Toulmin-Schema die Schlussregel?",
      "optionen": [
-      "Sie verbindet die Daten mit der Behauptung und rechtfertigt den Schluss.",
-      "Sie ist die Behauptung selbst.",
-      "Sie ist das Gegenargument.",
-      "Sie ist die Einleitung."
+      "Sie verbindet die Daten mit der Behauptung.",
+      "Sie nennt die Ausnahmen von der Behauptung.",
+      "Sie ist die Behauptung, die man beweisen will.",
+      "Sie liefert die Daten, auf die man sich stützt."
      ],
-     "loesung": "Sie verbindet die Daten mit der Behauptung und rechtfertigt den Schluss.",
-     "erklaerung": "Schema: Daten → (Schlussregel) → Behauptung."
+     "loesung": "Sie verbindet die Daten mit der Behauptung.",
+     "erklaerung": "Sie rechtfertigt den Schluss. Schema: Daten → (Schlussregel) → Behauptung."
     },
     {
      "id": "adar-016",
@@ -355,13 +355,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Konzession in einer Argumentation?",
      "optionen": [
-      "das Einräumen eines Gegenarguments, bevor man es entkräftet",
-      "das Ende der Argumentation",
-      "eine Statistik",
-      "ein Zitat"
+      "Man räumt ein Gegenargument ein.",
+      "Man wiederholt am Ende die eigene These.",
+      "Man übergeht ein Gegenargument mit Absicht.",
+      "Man belegt ein Argument mit einer Zahl."
      ],
-     "loesung": "das Einräumen eines Gegenarguments, bevor man es entkräftet",
-     "erklaerung": "Typisch: „Zwar …, aber …“. Es wirkt fair und stärkt die eigene Position."
+     "loesung": "Man räumt ein Gegenargument ein.",
+     "erklaerung": "Danach entkräftet man es: „Zwar …, aber …“. Das wirkt fair und stärkt die eigene Position."
     },
     {
      "id": "adar-017",
@@ -371,13 +371,13 @@
      "hilfsmittel": "mit",
      "frage": "Ein Argument ist automatisch stark, wenn eine bekannte Person es vertritt.",
      "optionen": [
-      "Autorität ersetzt keine Begründung, sie muss fachlich passen.",
-      "Bekannte Personen haben immer recht.",
-      "Nur Fakten sind Argumente."
+      "Die Person muss auch fachlich passen.",
+      "Die Person muss auch sympathisch sein.",
+      "Die Person muss das Argument selbst erfunden haben."
      ],
-     "begruendung": "Autorität ersetzt keine Begründung, sie muss fachlich passen.",
+     "begruendung": "Die Person muss auch fachlich passen.",
      "loesung": false,
-     "erklaerung": "Prüfe: Ist die Person in genau dieser Frage Expertin oder Experte?"
+     "erklaerung": "Autorität ersetzt keine Begründung. Prüfe: Ist die Person in genau dieser Frage Expertin oder Experte?"
     },
     {
      "id": "adar-018",
@@ -387,13 +387,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie entkräftest du ein Gegenargument am wirkungsvollsten?",
      "optionen": [
-      "indem du seine Voraussetzung oder seine Reichweite mit Gründen infrage stellst",
-      "indem du es ignorierst",
-      "indem du lauter schreibst",
-      "indem du die Person kritisierst"
+      "indem du zeigst, wo es nicht gilt",
+      "indem du deine eigene These noch einmal wiederholst",
+      "indem du die Person kritisierst, die es vertritt",
+      "indem du ein anderes Thema ansprichst"
      ],
-     "loesung": "indem du seine Voraussetzung oder seine Reichweite mit Gründen infrage stellst",
-     "erklaerung": "Beispiel: „Das gilt nur für …, nicht aber für …“"
+     "loesung": "indem du zeigst, wo es nicht gilt",
+     "erklaerung": "Man stellt seine Voraussetzung oder Reichweite mit Gründen infrage. Beispiel: „Das gilt nur für …, nicht aber für …“"
     },
     {
      "id": "adar-019",
@@ -403,12 +403,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein „argumentum ad populum“?",
      "optionen": [
-      "die Berufung darauf, dass viele etwas glauben oder tun",
-      "ein besonders gut belegtes Argument",
-      "ein Argument mit Statistik",
-      "ein Gegenargument"
+      "Viele glauben es, also soll es stimmen.",
+      "Eine Fachperson sagt es, also soll es stimmen.",
+      "Es war schon immer so, also soll es so bleiben.",
+      "Niemand hat es widerlegt, also soll es stimmen."
      ],
-     "loesung": "die Berufung darauf, dass viele etwas glauben oder tun",
+     "loesung": "Viele glauben es, also soll es stimmen.",
      "erklaerung": "Beispiel: „Alle machen das, also ist es richtig.“"
     },
     {
@@ -457,13 +457,13 @@
      "frage": "Welche Hauptthese vertritt der Text?",
      "text": "t-handy",
      "optionen": [
-      "Statt Handyverbote braucht es gemeinsame Regeln und Unterricht in Medienkompetenz.",
-      "Handys sollten in Schulen ganz verboten werden.",
-      "Handys lenken nicht ab.",
-      "Schulen sollten mehr Schließfächer kaufen."
+      "Gemeinsame Regeln sind besser als Verbote.",
+      "Handys sollten an Schulen ganz verboten werden.",
+      "Handys lenken im Unterricht niemanden ab.",
+      "Eltern sollten die Bildschirmzeit begrenzen."
      ],
-     "loesung": "Statt Handyverbote braucht es gemeinsame Regeln und Unterricht in Medienkompetenz.",
-     "erklaerung": "Die These steht in Z. 11–14 und wird im Appell zugespitzt."
+     "loesung": "Gemeinsame Regeln sind besser als Verbote.",
+     "erklaerung": "Dazu gehört Unterricht in Medienkompetenz. Die These steht in Z. 11–14 und wird im Appell zugespitzt."
     },
     {
      "id": "adsa-003",
@@ -491,13 +491,13 @@
      "frage": "Welche Funktion hat „Natürlich lenken Benachrichtigungen ab …“ (Z. 4 f.)?",
      "text": "t-handy",
      "optionen": [
-      "eine Konzession: Ein Gegenargument wird eingeräumt und dann mit „Aber“ entkräftet.",
-      "die Hauptthese des Autors",
-      "ein Fazit",
-      "eine Ironie"
+      "Der Autor räumt ein Gegenargument ein.",
+      "Der Autor nennt hier seine Hauptthese.",
+      "Der Autor fasst den Text zusammen.",
+      "Der Autor macht sich über Studien lustig."
      ],
-     "loesung": "eine Konzession: Ein Gegenargument wird eingeräumt und dann mit „Aber“ entkräftet.",
-     "erklaerung": "Einräumen wirkt fair und macht die Entkräftung glaubwürdiger."
+     "loesung": "Der Autor räumt ein Gegenargument ein.",
+     "erklaerung": "Das ist eine Konzession. Mit „Aber“ wird das Gegenargument dann entkräftet, das wirkt fair und glaubwürdig."
     },
     {
      "id": "adsa-005",
@@ -508,13 +508,13 @@
      "frage": "Welche Wirkung hat der Anfang (Z. 1 f.: „Endlich Ruhe, sagen die einen. Endlich Kontrolle, sagen die anderen.“)?",
      "text": "t-handy",
      "optionen": [
-      "Anapher und Parallelismus stellen die Befürworter knapp und leicht distanziert vor.",
-      "Er beschreibt die Meinung des Autors.",
-      "Er enthält eine Statistik.",
-      "Er ist eine Regieanweisung."
+      "Die Befürworter werden knapp und distanziert vorgestellt.",
+      "Der Autor stellt damit seine eigene Meinung an den Anfang.",
+      "Der Autor beschreibt damit eine Szene aus seiner Schulzeit.",
+      "Der Autor belegt damit, dass Verbote wirken."
      ],
-     "loesung": "Anapher und Parallelismus stellen die Befürworter knapp und leicht distanziert vor.",
-     "erklaerung": "Der Text beginnt mit der Gegenposition, um sie dann zu hinterfragen."
+     "loesung": "Die Befürworter werden knapp und distanziert vorgestellt.",
+     "erklaerung": "Mittel sind Anapher und Parallelismus. Der Text beginnt mit der Gegenposition, um sie dann zu hinterfragen."
     },
     {
      "id": "adsa-006",
@@ -525,13 +525,13 @@
      "frage": "Was lässt sich an dem Beleg „das zeigen zahlreiche Studien“ (Z. 5) kritisieren?",
      "text": "t-handy",
      "optionen": [
-      "Die Quelle bleibt unbestimmt, der Beleg ist nicht überprüfbar.",
-      "Er ist zu genau.",
-      "Er widerspricht der These.",
-      "Er enthält einen Rechenfehler."
+      "Man kann ihn nicht überprüfen.",
+      "Er widerspricht der These des Autors.",
+      "Er nennt zu viele Einzelheiten.",
+      "Er stammt von einer einzelnen Person."
      ],
-     "loesung": "Die Quelle bleibt unbestimmt, der Beleg ist nicht überprüfbar.",
-     "erklaerung": "Ein starkes Faktenargument nennt Quelle und Zahlen."
+     "loesung": "Man kann ihn nicht überprüfen.",
+     "erklaerung": "Die Quelle bleibt unbestimmt. Ein starkes Faktenargument nennt Quelle und Zahlen."
     },
     {
      "id": "adsa-007",
@@ -542,13 +542,13 @@
      "frage": "Welche Funktion haben die Fragen in Z. 2 f. und Z. 6 f.?",
      "text": "t-handy",
      "optionen": [
-      "Rhetorische Fragen lenken den Leser zur Position des Autors.",
-      "Der Autor will eine Antwort per Brief.",
-      "Sie sind Interviewfragen.",
-      "Sie zeigen, dass der Autor unsicher ist."
+      "Sie lenken zur Position des Autors.",
+      "Sie zeigen, dass der Autor noch unsicher ist.",
+      "Sie fordern die Leser auf, einen Brief zu schreiben.",
+      "Sie fassen die Ergebnisse einer Umfrage zusammen."
      ],
-     "loesung": "Rhetorische Fragen lenken den Leser zur Position des Autors.",
-     "erklaerung": "Die erwartete Antwort steckt schon in der Frage."
+     "loesung": "Sie lenken zur Position des Autors.",
+     "erklaerung": "Es sind rhetorische Fragen: Die erwartete Antwort steckt schon in der Frage."
     },
     {
      "id": "adsa-008",
@@ -559,13 +559,13 @@
      "frage": "Welches Mittel liegt in „nicht als Feind, sondern als Lernaufgabe“ (Z. 14) vor, und wie wirkt es?",
      "text": "t-handy",
      "optionen": [
-      "Antithese: Der Schluss stellt zwei Sichtweisen gegenüber und macht die eigene einprägsam.",
-      "Alliteration: Der Satz klingt schön.",
-      "Euphemismus: Etwas wird beschönigt.",
-      "Ellipse: Ein Satz ist unvollständig."
+      "Antithese: Die eigene Sichtweise prägt sich ein.",
+      "Euphemismus: Ein Nachteil des Handys wird beschönigt.",
+      "Klimax: Die Gefahr durch das Handy steigert sich.",
+      "Ellipse: Der Satz bricht ab und lässt etwas offen."
      ],
-     "loesung": "Antithese: Der Schluss stellt zwei Sichtweisen gegenüber und macht die eigene einprägsam.",
-     "erklaerung": "Starke Schlusssätze arbeiten oft mit Gegensätzen."
+     "loesung": "Antithese: Die eigene Sichtweise prägt sich ein.",
+     "erklaerung": "Der Schluss stellt zwei Sichtweisen gegenüber. Starke Schlusssätze arbeiten oft mit Gegensätzen."
     },
     {
      "id": "adsa-009",
@@ -642,13 +642,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört zur Analyse einer Rede?",
      "optionen": [
-      "Redesituation, Anlass, Adressaten, Intention, Aufbau und rhetorische Mittel",
-      "nur die Länge der Rede",
-      "nur der Lebenslauf des Redners",
-      "nur die Zahl der Zuhörer"
+      "Anlass, Adressaten, Aufbau und Mittel",
+      "Handlung, Figuren, Ort und Zeit der Rede",
+      "Strophen, Reimschema und Metrum der Rede",
+      "Lebenslauf des Redners und Länge der Rede"
      ],
-     "loesung": "Redesituation, Anlass, Adressaten, Intention, Aufbau und rhetorische Mittel",
-     "erklaerung": "Die Redesituation erklärt oft die Wahl der Mittel."
+     "loesung": "Anlass, Adressaten, Aufbau und Mittel",
+     "erklaerung": "Dazu gehören auch Redesituation und Intention. Die Redesituation erklärt oft die Wahl der Mittel."
     },
     {
      "id": "adsa-013",
@@ -674,12 +674,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Intention eines Textes?",
      "optionen": [
-      "die Absicht, die der Verfasser beim Leser erreichen will",
-      "die Zahl der Absätze",
-      "das Thema in einem Wort",
-      "die Zeitform des Textes"
+      "was der Verfasser beim Leser erreichen will",
+      "worum es in dem Text geht",
+      "wie der Text beim Leser ankommt",
+      "welche Mittel der Verfasser benutzt"
      ],
-     "loesung": "die Absicht, die der Verfasser beim Leser erreichen will",
+     "loesung": "was der Verfasser beim Leser erreichen will",
      "erklaerung": "Beispiele: informieren, überzeugen, unterhalten, kritisieren."
     },
     {
@@ -719,13 +719,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Thema und These?",
      "optionen": [
-      "Das Thema ist der Gegenstand, die These die Behauptung des Verfassers dazu.",
-      "Es gibt keinen Unterschied.",
-      "Die These ist immer die Überschrift.",
-      "Das Thema ist immer eine Frage."
+      "Die These ist eine Behauptung zum Thema.",
+      "Das Thema ist eine Behauptung zur These.",
+      "Die These ist das Thema in einem einzigen Wort.",
+      "Das Thema ist das Argument, das die These stützt."
      ],
-     "loesung": "Das Thema ist der Gegenstand, die These die Behauptung des Verfassers dazu.",
-     "erklaerung": "Thema: Handyverbote. These: Statt Verboten braucht es Medienbildung."
+     "loesung": "Die These ist eine Behauptung zum Thema.",
+     "erklaerung": "Das Thema ist nur der Gegenstand. Thema: Handyverbote. These: Statt Verboten braucht es Medienbildung."
     },
     {
      "id": "adsa-018",
@@ -735,13 +735,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Leitartikel?",
      "optionen": [
-      "ein meinungsbetonter Beitrag zu einem wichtigen Thema an hervorgehobener Stelle, oft mit der Linie der Redaktion",
-      "ein sachlicher Polizeibericht",
-      "eine Anzeige",
-      "ein Interview"
+      "ein Meinungsbeitrag an wichtiger Stelle",
+      "ein sachlicher Bericht über ein aktuelles Ereignis",
+      "ein Gespräch mit einer bekannten Person",
+      "eine Anleitung, wie man Artikel schreibt"
      ],
-     "loesung": "ein meinungsbetonter Beitrag zu einem wichtigen Thema an hervorgehobener Stelle, oft mit der Linie der Redaktion",
-     "erklaerung": "Er ähnelt dem Kommentar, ist aber meist länger und prominent platziert."
+     "loesung": "ein Meinungsbeitrag an wichtiger Stelle",
+     "erklaerung": "Oft zeigt er die Linie der Redaktion. Er ähnelt dem Kommentar, ist aber meist länger und prominent platziert."
     },
     {
      "id": "adsa-019",
@@ -751,13 +751,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat eine Einleitung mit einem überraschenden Beispiel in einem Sachtext?",
      "optionen": [
-      "Sie weckt Interesse und führt anschaulich zum Thema hin.",
-      "Sie ersetzt die These.",
-      "Sie beweist die These.",
-      "Sie fasst den Text zusammen."
+      "Sie weckt Interesse und führt zum Thema hin.",
+      "Sie beweist schon die These.",
+      "Sie fasst den ganzen Text zusammen.",
+      "Sie entkräftet ein Gegenargument."
      ],
-     "loesung": "Sie weckt Interesse und führt anschaulich zum Thema hin.",
-     "erklaerung": "Häufig in Reportagen und Essays."
+     "loesung": "Sie weckt Interesse und führt zum Thema hin.",
+     "erklaerung": "Ein anschauliches Beispiel findet man häufig in Reportagen und Essays."
     },
     {
      "id": "adsa-020",
@@ -767,12 +767,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Essay?",
      "optionen": [
-      "ein gedanklich offener, oft persönlicher Versuch über ein Thema mit eigenem Stil",
-      "eine streng sachliche Nachricht",
-      "ein Gesetzestext",
-      "eine Gebrauchsanweisung"
+      "ein persönlicher, offener Text über ein Thema",
+      "ein streng sachlicher Text ohne eigene Meinung",
+      "eine kurze Erzählung mit überraschendem Ende",
+      "ein Text, der nach festem Schema Pro und Contra ordnet"
      ],
-     "loesung": "ein gedanklich offener, oft persönlicher Versuch über ein Thema mit eigenem Stil",
+     "loesung": "ein persönlicher, offener Text über ein Thema",
      "erklaerung": "Typisch: Abschweifungen, Fragen, pointierte Formulierungen."
     }
    ]
@@ -808,12 +808,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Ziel einer dialektischen Erörterung?",
      "optionen": [
-      "Pro und Contra abwägen und zu einem begründeten Urteil kommen",
-      "nur die eigene Meinung wiederholen",
-      "eine Geschichte erzählen",
-      "den Text nacherzählen"
+      "nach Pro und Contra begründet urteilen",
+      "nur Gründe für die eigene Meinung sammeln",
+      "den Inhalt eines Textes neutral wiedergeben",
+      "beide Seiten nennen und die Frage offenlassen"
      ],
-     "loesung": "Pro und Contra abwägen und zu einem begründeten Urteil kommen",
+     "loesung": "nach Pro und Contra begründet urteilen",
      "erklaerung": "Auch eine Synthese oder ein Kompromiss kann das Ergebnis sein."
     },
     {
@@ -863,13 +863,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört in den Schluss einer Erörterung?",
      "optionen": [
-      "ein begründetes Fazit, eventuell ein Ausblick",
-      "ein neues Hauptargument",
+      "ein begründetes Fazit",
+      "das stärkste neue Argument",
       "eine Inhaltsangabe des Textes",
-      "eine Liste aller Stilmittel"
+      "die Definition der Begriffe"
      ],
-     "loesung": "ein begründetes Fazit, eventuell ein Ausblick",
-     "erklaerung": "Keine neuen Argumente im Schluss."
+     "loesung": "ein begründetes Fazit",
+     "erklaerung": "Ein Ausblick ist möglich, neue Argumente nicht."
     },
     {
      "id": "ader2-006",
@@ -879,13 +879,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie prüfst du ein Argument des Ausgangstextes?",
      "optionen": [
-      "Ist es richtig, relevant für die These und ausreichend belegt?",
-      "Ist es lang genug?",
-      "Kommt es am Anfang vor?",
-      "Steht es im Präsens?"
+      "Ist es richtig und gut belegt?",
+      "Steht es am Anfang des Textes?",
+      "Ist es länger als die anderen Argumente?",
+      "Stimmt es mit meiner Meinung überein?"
      ],
-     "loesung": "Ist es richtig, relevant für die These und ausreichend belegt?",
-     "erklaerung": "Kriterien: Wahrheit, Relevanz, Belegqualität, Reichweite."
+     "loesung": "Ist es richtig und gut belegt?",
+     "erklaerung": "Auch wichtig: Passt es zur These? Kriterien: Wahrheit, Relevanz, Belegqualität, Reichweite."
     },
     {
      "id": "ader2-007",
@@ -895,13 +895,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Einleitung passt zu einer Erörterung über Handyverbote?",
      "optionen": [
-      "Ein aktueller Anlass führt zur Frage, ob Verbote das richtige Mittel sind.",
-      "Ich finde Handys gut.",
-      "Zuerst die Inhaltsangabe des Romans.",
-      "Es war einmal ein Handy."
+      "Ein aktueller Anlass führt zur Leitfrage.",
+      "Ein Argument für das Verbot wird ausführlich erklärt.",
+      "Das Ergebnis der Erörterung steht im ersten Satz.",
+      "Alle Argumente werden kurz aufgezählt."
      ],
-     "loesung": "Ein aktueller Anlass führt zur Frage, ob Verbote das richtige Mittel sind.",
-     "erklaerung": "Hinführung + Leitfrage."
+     "loesung": "Ein aktueller Anlass führt zur Leitfrage.",
+     "erklaerung": "Zum Beispiel: Sind Verbote das richtige Mittel?"
     },
     {
      "id": "ader2-008",
@@ -937,13 +937,13 @@
      "hilfsmittel": "mit",
      "frage": "Ein Prüfling stimmt dem Text in allem zu und wiederholt nur dessen Argumente. Was fehlt?",
      "optionen": [
-      "eine eigenständige Prüfung und eigene Argumente",
-      "eine Inhaltsangabe",
-      "Zitate",
-      "nichts"
+      "eine eigene Prüfung",
+      "eine genaue Inhaltsangabe",
+      "eine Analyse der Stilmittel",
+      "ein Lob für den Verfasser"
      ],
-     "loesung": "eine eigenständige Prüfung und eigene Argumente",
-     "erklaerung": "Erörtern heißt prüfen und abwägen, nicht nachsprechen."
+     "loesung": "eine eigene Prüfung",
+     "erklaerung": "Auch eigene Argumente fehlen. Erörtern heißt prüfen und abwägen, nicht nachsprechen."
     },
     {
      "id": "ader2-011",
@@ -980,12 +980,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Synthese?",
      "optionen": [
-      "eine abwägende Lösung, die Teile beider Positionen verbindet",
-      "das erste Argument",
-      "eine Gegenthese",
-      "ein Zitat"
+      "eine Lösung, die beide Positionen verbindet",
+      "eine Gegenthese, die der ersten These widerspricht",
+      "eine Entscheidung für die stärkere der zwei Positionen",
+      "eine Wiederholung der wichtigsten Argumente"
      ],
-     "loesung": "eine abwägende Lösung, die Teile beider Positionen verbindet",
+     "loesung": "eine Lösung, die beide Positionen verbindet",
      "erklaerung": "These – Antithese – Synthese."
     },
     {
@@ -996,13 +996,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie viele Argumente braucht eine gute Erörterung?",
      "optionen": [
-      "so viele, wie zur Abwägung nötig sind; Qualität geht vor Menge",
-      "genau zehn",
-      "eins reicht immer",
-      "keine"
+      "so viele, wie man zum Abwägen braucht",
+      "genau drei dafür und genau drei dagegen",
+      "möglichst viele, auch wenn sie nur kurz genannt werden",
+      "eines, wenn es besonders lang ausgeführt ist"
      ],
-     "loesung": "so viele, wie zur Abwägung nötig sind; Qualität geht vor Menge",
-     "erklaerung": "Zwei bis drei gut ausgeführte Argumente pro Seite sind oft besser als viele dünne."
+     "loesung": "so viele, wie man zum Abwägen braucht",
+     "erklaerung": "Qualität geht vor Menge. Zwei bis drei gut ausgeführte Argumente pro Seite sind oft besser als viele dünne."
     },
     {
      "id": "ader2-014",
@@ -1012,12 +1012,12 @@
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit einem Argument um, dem du teilweise zustimmst?",
      "optionen": [
-      "Die berechtigte Seite anerkennen und die Grenzen benennen",
-      "Es ganz weglassen.",
-      "Ihm voll zustimmen.",
-      "Es lächerlich machen."
+      "Zustimmen und die Grenzen benennen",
+      "Ihm der Einfachheit halber ganz zustimmen",
+      "Es ganz ablehnen, damit die Meinung klar bleibt",
+      "Es weglassen, weil es nicht eindeutig ist"
      ],
-     "loesung": "Die berechtigte Seite anerkennen und die Grenzen benennen",
+     "loesung": "Zustimmen und die Grenzen benennen",
      "erklaerung": "Differenzierung zeigt Urteilsvermögen."
     },
     {
@@ -1044,12 +1044,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein „Totschlagargument“?",
      "optionen": [
-      "eine Behauptung, die jede Diskussion beenden soll, ohne etwas zu begründen",
-      "ein besonders gut belegtes Argument",
-      "ein Argument über Krimis",
-      "ein Gegenargument"
+      "Es soll die Diskussion ohne Gründe beenden.",
+      "Es ist so gut belegt, dass niemand widerspricht.",
+      "Es greift die Person statt der Sache an.",
+      "Es übertreibt die Folgen einer Entscheidung."
      ],
-     "loesung": "eine Behauptung, die jede Diskussion beenden soll, ohne etwas zu begründen",
+     "loesung": "Es soll die Diskussion ohne Gründe beenden.",
      "erklaerung": "Beispiel: „Das war schon immer so.“"
     },
     {
@@ -1079,12 +1079,12 @@
      "hilfsmittel": "mit",
      "frage": "Was macht ein Beispiel in einer Erörterung überzeugend?",
      "optionen": [
-      "Es ist konkret, passend und stützt genau das genannte Argument.",
-      "Es ist möglichst lang.",
-      "Es stammt immer aus dem eigenen Leben.",
-      "Es widerspricht dem Argument."
+      "Es ist konkret und passt zum Argument.",
+      "Es stammt aus dem eigenen Leben.",
+      "Es ist länger als das Argument selbst.",
+      "Es ist den Lesern schon gut bekannt."
      ],
-     "loesung": "Es ist konkret, passend und stützt genau das genannte Argument.",
+     "loesung": "Es ist konkret und passt zum Argument.",
      "erklaerung": "Ein gutes Beispiel macht ein abstraktes Argument nachvollziehbar."
     },
     {
@@ -1095,13 +1095,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie unterscheidet sich eine freie Erörterung von einer Texterörterung?",
      "optionen": [
-      "Die freie Erörterung geht von einer Frage aus, die Texterörterung von der Argumentation eines vorliegenden Textes.",
-      "Die freie Erörterung hat keine Argumente.",
-      "Die Texterörterung ist immer kürzer.",
-      "Es gibt keinen Unterschied."
+      "Die Texterörterung geht von einem Text aus.",
+      "Die freie Erörterung kommt ohne Argumente aus.",
+      "Die Texterörterung verzichtet auf die eigene Meinung.",
+      "Die freie Erörterung braucht keine Einleitung."
      ],
-     "loesung": "Die freie Erörterung geht von einer Frage aus, die Texterörterung von der Argumentation eines vorliegenden Textes.",
-     "erklaerung": "Bei der Texterörterung musst du den Text erst analysieren."
+     "loesung": "Die Texterörterung geht von einem Text aus.",
+     "erklaerung": "Die freie Erörterung geht von einer Frage aus. Bei der Texterörterung musst du den Text und seine Argumentation erst analysieren."
     },
     {
      "id": "ader2-020",
@@ -1226,12 +1226,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Anglizismus?",
      "optionen": [
-      "ein Wort oder eine Wendung aus dem Englischen im Deutschen",
-      "ein altes deutsches Wort",
-      "ein Fachbegriff aus dem Lateinischen",
-      "ein Dialektwort"
+      "ein aus dem Englischen übernommenes Wort",
+      "ein deutsches Wort, das im Englischen benutzt wird",
+      "ein Fachbegriff aus dem Lateinischen oder Griechischen",
+      "ein Wort, das nur Jugendliche benutzen"
      ],
-     "loesung": "ein Wort oder eine Wendung aus dem Englischen im Deutschen",
+     "loesung": "ein aus dem Englischen übernommenes Wort",
      "erklaerung": "Beispiele: Meeting, downloaden, Feedback."
     },
     {
@@ -1269,13 +1269,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat Jugendsprache vor allem?",
      "optionen": [
-      "Abgrenzung von Erwachsenen und Stärkung der Gruppenidentität",
-      "Verständigung mit Behörden",
-      "Ersatz der Schriftsprache",
-      "Werbung für Produkte"
+      "Abgrenzung von Erwachsenen",
+      "Verständigung zwischen den Generationen",
+      "möglichst genaue Beschreibung von Fachwissen",
+      "Erhalt alter Wörter"
      ],
-     "loesung": "Abgrenzung von Erwachsenen und Stärkung der Gruppenidentität",
-     "erklaerung": "Viele Ausdrücke verschwinden schnell wieder oder wandern in die Alltagssprache."
+     "loesung": "Abgrenzung von Erwachsenen",
+     "erklaerung": "Sie stärkt das Gefühl, zur Gruppe zu gehören. Viele Ausdrücke verschwinden schnell wieder oder wandern in die Alltagssprache."
     },
     {
      "id": "adsw-009",
@@ -1285,13 +1285,13 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt die Sapir-Whorf-Hypothese?",
      "optionen": [
-      "Die Sprache beeinflusst, wie Menschen die Welt wahrnehmen und denken.",
-      "Alle Sprachen haben dieselben Wörter.",
+      "Die Sprache beeinflusst, wie Menschen denken.",
+      "Denken ist von Sprache ganz unabhängig.",
       "Kinder lernen Sprache nur durch Nachahmung.",
-      "Sprache verändert sich nie."
+      "Alle Sprachen stammen von einer Ursprache ab."
      ],
-     "loesung": "Die Sprache beeinflusst, wie Menschen die Welt wahrnehmen und denken.",
-     "erklaerung": "In der starken Form gilt sie als widerlegt, die schwache Form wird diskutiert."
+     "loesung": "Die Sprache beeinflusst, wie Menschen denken.",
+     "erklaerung": "Sie prägt, wie Menschen die Welt wahrnehmen. In der starken Form gilt die Hypothese als widerlegt, die schwache Form wird diskutiert."
     },
     {
      "id": "adsw-010",
@@ -1340,12 +1340,12 @@
      "hilfsmittel": "mit",
      "frage": "Was meint Sprachökonomie?",
      "optionen": [
-      "die Tendenz, mit möglichst wenig Aufwand zu kommunizieren",
-      "Sprache als Wirtschaftsfach",
-      "teure Sprachkurse",
-      "Fremdwörter aus der Wirtschaft"
+      "mit möglichst wenig Aufwand sprechen",
+      "möglichst viele Fachwörter benutzen",
+      "die Sprache von Werbung und Wirtschaft",
+      "auf Fremdwörter verzichten"
      ],
-     "loesung": "die Tendenz, mit möglichst wenig Aufwand zu kommunizieren",
+     "loesung": "mit möglichst wenig Aufwand sprechen",
      "erklaerung": "Beispiele: Kurzwörter wie „Uni“, „Kita“, Abkürzungen im Chat."
     },
     {
@@ -1356,12 +1356,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Ethnolekt wie „Kiezdeutsch“?",
      "optionen": [
-      "eine Sprechweise, die in mehrsprachigen Wohnvierteln entsteht",
-      "ein Fehler im Deutschen",
-      "eine Fachsprache",
-      "ein alter Dialekt"
+      "eine Sprechweise aus mehrsprachigen Vierteln",
+      "ein alter Dialekt aus einer ländlichen Region",
+      "eine Fachsprache, die man im Beruf lernt",
+      "ein Deutsch mit zufälligen Fehlern"
      ],
-     "loesung": "eine Sprechweise, die in mehrsprachigen Wohnvierteln entsteht",
+     "loesung": "eine Sprechweise aus mehrsprachigen Vierteln",
      "erklaerung": "Sprachwissenschaftlich gilt sie als eigene Varietät mit Regeln."
     },
     {
@@ -1372,12 +1372,12 @@
      "hilfsmittel": "mit",
      "frage": "Welche Position vertritt Sprachpurismus?",
      "optionen": [
-      "Fremdwörter sollen möglichst durch deutsche Wörter ersetzt werden.",
-      "Alle Sprachen sollen gemischt werden.",
-      "Dialekte sollen Standard werden.",
-      "Rechtschreibung ist unwichtig."
+      "Fremdwörter sollen durch deutsche Wörter ersetzt werden.",
+      "Dialekte sollen in der Schule gelehrt werden.",
+      "Sprache soll für alle leicht verständlich sein.",
+      "Die Rechtschreibung soll vereinfacht werden."
      ],
-     "loesung": "Fremdwörter sollen möglichst durch deutsche Wörter ersetzt werden.",
+     "loesung": "Fremdwörter sollen durch deutsche Wörter ersetzt werden.",
      "erklaerung": "Kritiker halten dagegen, dass Entlehnungen Sprachen immer bereichert haben."
     },
     {
@@ -1388,13 +1388,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Formen geschlechtergerechter Sprache werden diskutiert?",
      "optionen": [
-      "Doppelnennung, neutrale Formen wie „Studierende“, Sonderzeichen wie der Genderstern",
-      "nur das generische Maskulinum",
-      "nur englische Wörter",
-      "Kleinschreibung aller Nomen"
+      "neutrale Formen wie „Studierende“",
+      "Verkleinerungsformen wie „Lehrerchen“",
+      "Kurzwörter wie „Uni“ oder „Kita“",
+      "englische Berufsnamen wie „Manager“"
      ],
-     "loesung": "Doppelnennung, neutrale Formen wie „Studierende“, Sonderzeichen wie der Genderstern",
-     "erklaerung": "Die Debatte ist kontrovers. In der Erörterung zählt eine sachliche Abwägung."
+     "loesung": "neutrale Formen wie „Studierende“",
+     "erklaerung": "Dazu kommen die Doppelnennung und Sonderzeichen wie der Genderstern. Die Debatte ist kontrovers. In der Erörterung zählt eine sachliche Abwägung."
     },
     {
      "id": "adsw-016",
@@ -1404,13 +1404,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Leichte Sprache?",
      "optionen": [
-      "eine stark vereinfachte Sprachform mit festen Regeln, z. B. für Menschen mit Lernschwierigkeiten",
-      "Umgangssprache",
-      "Jugendsprache",
-      "eine Fremdsprache"
+      "stark vereinfachte Sprache mit festen Regeln",
+      "lockere Sprache, wie man sie unter Freunden benutzt",
+      "Sprache ohne Fremdwörter für den Deutschunterricht",
+      "die Sprache, die kleine Kinder von selbst sprechen"
      ],
-     "loesung": "eine stark vereinfachte Sprachform mit festen Regeln, z. B. für Menschen mit Lernschwierigkeiten",
-     "erklaerung": "Kurze Sätze, bekannte Wörter, eine Aussage pro Satz."
+     "loesung": "stark vereinfachte Sprache mit festen Regeln",
+     "erklaerung": "Sie hilft zum Beispiel Menschen mit Lernschwierigkeiten. Kurze Sätze, bekannte Wörter, eine Aussage pro Satz."
     },
     {
      "id": "adsw-017",
@@ -1420,13 +1420,13 @@
      "hilfsmittel": "mit",
      "frage": "Sprachwandel ist ein Zeichen von Sprachverfall.",
      "optionen": [
-      "Wandel ist normal, jede lebende Sprache verändert sich.",
-      "Ja, Sprache sollte nie verändert werden.",
-      "Nur Englisch wandelt sich."
+      "Jede lebende Sprache verändert sich.",
+      "Nur tote Sprachen verändern sich noch.",
+      "Die deutsche Sprache verändert sich nicht."
      ],
-     "begruendung": "Wandel ist normal, jede lebende Sprache verändert sich.",
+     "begruendung": "Jede lebende Sprache verändert sich.",
      "loesung": false,
-     "erklaerung": "Ob Wandel als Verlust oder Bereicherung gilt, ist eine Wertung, keine Tatsache."
+     "erklaerung": "Wandel ist normal. Ob er als Verlust oder Bereicherung gilt, ist eine Wertung, keine Tatsache."
     },
     {
      "id": "adsw-018",
@@ -1446,13 +1446,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Code-Switching?",
      "optionen": [
-      "der Wechsel zwischen Sprachen oder Varietäten innerhalb eines Gesprächs",
-      "ein Computerfehler",
-      "eine Rechtschreibregel",
-      "das Verschlüsseln von Nachrichten"
+      "der Wechsel der Sprache im Gespräch",
+      "das Übersetzen eines Textes Wort für Wort",
+      "das Verschlüsseln einer geheimen Nachricht",
+      "die Vermischung zweier Dialekte zu einem neuen"
      ],
-     "loesung": "der Wechsel zwischen Sprachen oder Varietäten innerhalb eines Gesprächs",
-     "erklaerung": "Typisch für mehrsprachige Sprecher, oft bewusst eingesetzt."
+     "loesung": "der Wechsel der Sprache im Gespräch",
+     "erklaerung": "Auch der Wechsel zwischen Varietäten zählt dazu. Typisch für mehrsprachige Sprecher, oft bewusst eingesetzt."
     },
     {
      "id": "adsw-020",
@@ -1676,12 +1676,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Metakommunikation?",
      "optionen": [
-      "Kommunikation über die Kommunikation selbst",
-      "Kommunikation per Videochat",
-      "eine sehr lange Rede",
-      "Kommunikation ohne Worte"
+      "Gespräch über das Gespräch",
+      "Gespräch ohne Worte, nur mit Gesten",
+      "Gespräch über Dritte, die nicht da sind",
+      "Gespräch über ein Medium wie das Telefon"
      ],
-     "loesung": "Kommunikation über die Kommunikation selbst",
+     "loesung": "Gespräch über das Gespräch",
      "erklaerung": "Beispiel: „Ich habe das Gefühl, wir reden aneinander vorbei.“"
     },
     {
@@ -1719,13 +1719,13 @@
      "hilfsmittel": "mit",
      "frage": "Was zeigt ein Gespräch, in dem eine Person ständig unterbricht und das Thema bestimmt?",
      "optionen": [
-      "eine asymmetrische, dominante Gesprächsführung",
-      "ein symmetrisches Gespräch",
-      "eine Metakommunikation",
-      "einen Monolog"
+      "ein Machtgefälle zwischen den beiden",
+      "eine symmetrische Beziehung",
+      "eine gelungene Ich-Botschaft",
+      "eine besonders gute Zuhörerin"
      ],
-     "loesung": "eine asymmetrische, dominante Gesprächsführung",
-     "erklaerung": "Gesprächsanteile und Rederechte zeigen Machtverhältnisse."
+     "loesung": "ein Machtgefälle zwischen den beiden",
+     "erklaerung": "Die Gesprächsführung ist asymmetrisch. Gesprächsanteile und Rederechte zeigen Machtverhältnisse."
     },
     {
      "id": "adko-013",
@@ -1735,13 +1735,13 @@
      "hilfsmittel": "mit",
      "frage": "Woraus besteht das einfache Sender-Empfänger-Modell?",
      "optionen": [
-      "Sender, Nachricht (codiert), Kanal, Empfänger (decodiert)",
-      "Autor, Verlag, Leser",
-      "Frage, Antwort, Pause",
-      "These, Argument, Beleg"
+      "Sender, Nachricht, Kanal, Empfänger",
+      "Sachinhalt, Appell, Beziehung, Selbstkundgabe",
+      "Autor, Erzähler, Figur, Leser",
+      "These, Argument, Beleg, Beispiel"
      ],
-     "loesung": "Sender, Nachricht (codiert), Kanal, Empfänger (decodiert)",
-     "erklaerung": "Störungen können an jeder Stelle auftreten."
+     "loesung": "Sender, Nachricht, Kanal, Empfänger",
+     "erklaerung": "Der Sender codiert die Nachricht, der Empfänger decodiert sie. Störungen können an jeder Stelle auftreten."
     },
     {
      "id": "adko-014",
@@ -1767,13 +1767,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie analysierst du eine Kommunikationsstörung in einem literarischen Dialog?",
      "optionen": [
-      "Modell wählen, Äußerungen am Text zuordnen und erklären, warum Botschaft und Verständnis auseinanderfallen",
-      "nur das Modell beschreiben",
-      "nur den Dialog nacherzählen",
-      "die Figuren bewerten"
+      "Man erklärt Äußerungen am Text mit einem Modell.",
+      "Man stellt das Modell ausführlich vor und nennt den Autor.",
+      "Man erzählt den Dialog in eigenen Worten nach.",
+      "Man entscheidet, welche Figur im Recht ist."
      ],
-     "loesung": "Modell wählen, Äußerungen am Text zuordnen und erklären, warum Botschaft und Verständnis auseinanderfallen",
-     "erklaerung": "Das Modell ist Werkzeug, die Textbelege tragen die Analyse."
+     "loesung": "Man erklärt Äußerungen am Text mit einem Modell.",
+     "erklaerung": "Gezeigt wird, warum Botschaft und Verständnis auseinanderfallen. Das Modell ist Werkzeug, die Textbelege tragen die Analyse."
     },
     {
      "id": "adko-016",
@@ -1793,12 +1793,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „komplementäre“ Kommunikation?",
      "optionen": [
-      "Die Partner stehen in einem ungleichen, sich ergänzenden Verhältnis.",
-      "Beide sind völlig gleichberechtigt.",
-      "Es wird nur gelobt.",
-      "Es wird nicht gesprochen."
+      "Die Partner sind ungleich und ergänzen sich.",
+      "Die Partner sind gleichberechtigt und ähneln sich.",
+      "Die Partner machen sich gegenseitig Komplimente.",
+      "Die Partner reden ständig aneinander vorbei."
      ],
-     "loesung": "Die Partner stehen in einem ungleichen, sich ergänzenden Verhältnis.",
+     "loesung": "Die Partner sind ungleich und ergänzen sich.",
      "erklaerung": "Beispiel: Ärztin und Patient. Symmetrisch: zwei Freunde."
     },
     {
@@ -1809,13 +1809,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Ich-Botschaft?",
      "optionen": [
-      "eine Äußerung, die eigene Gefühle beschreibt, statt den anderen anzuklagen",
-      "ein Vorwurf in der Du-Form",
-      "eine Nachricht per SMS",
-      "eine Frage"
+      "eine Äußerung über die eigenen Gefühle",
+      "eine Äußerung, die dem anderen einen Rat gibt",
+      "ein Vorwurf, der mit „Ich finde, du …“ beginnt",
+      "eine Äußerung, in der man sich selbst lobt"
      ],
-     "loesung": "eine Äußerung, die eigene Gefühle beschreibt, statt den anderen anzuklagen",
-     "erklaerung": "Beispiel: „Ich ärgere mich, wenn …“ statt „Du bist immer …“"
+     "loesung": "eine Äußerung über die eigenen Gefühle",
+     "erklaerung": "So klagt man den anderen nicht an. Beispiel: „Ich ärgere mich, wenn …“ statt „Du bist immer …“"
     },
     {
      "id": "adko-019",
@@ -1825,13 +1825,13 @@
      "hilfsmittel": "mit",
      "frage": "Was meint Watzlawick mit „Interpunktion“ in einem Streit?",
      "optionen": [
-      "Jeder setzt den Anfang des Konflikts anders und sieht sich nur als Reagierenden.",
-      "die richtige Zeichensetzung im Chat",
-      "das Ende eines Gesprächs",
-      "eine höfliche Anrede"
+      "Jeder sieht sich nur als Reagierenden.",
+      "Jeder betont andere Wörter im selben Satz.",
+      "Jeder will im Streit das letzte Wort haben.",
+      "Jeder macht an anderen Stellen Pausen."
      ],
-     "loesung": "Jeder setzt den Anfang des Konflikts anders und sieht sich nur als Reagierenden.",
-     "erklaerung": "Beispiel: „Ich schweige, weil du nörgelst.“ – „Ich nörgle, weil du schweigst.“"
+     "loesung": "Jeder sieht sich nur als Reagierenden.",
+     "erklaerung": "Jeder setzt den Anfang des Konflikts anders. Beispiel: „Ich schweige, weil du nörgelst.“ – „Ich nörgle, weil du schweigst.“"
     },
     {
      "id": "adko-020",
@@ -1975,12 +1975,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Montage im Film?",
      "optionen": [
-      "das Zusammenfügen einzelner Einstellungen zu einer Abfolge mit eigener Wirkung",
-      "das Aufstellen der Kamera",
-      "die Filmmusik",
-      "der Abspann"
+      "das Zusammenfügen einzelner Einstellungen",
+      "das Aufbauen der Kulissen vor dem Dreh",
+      "das Filmen einer Szene ohne Unterbrechung",
+      "das Hinzufügen von Musik und Geräuschen"
      ],
-     "loesung": "das Zusammenfügen einzelner Einstellungen zu einer Abfolge mit eigener Wirkung",
+     "loesung": "das Zusammenfügen einzelner Einstellungen",
      "erklaerung": "Schnittfrequenz und Abfolge erzeugen Tempo und Bedeutung."
     },
     {
@@ -1991,13 +1991,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Leitmedium?",
      "optionen": [
-      "ein Medium, das in einer Zeit die öffentliche Meinungsbildung besonders prägt",
-      "ein Kabel für den Fernseher",
-      "ein Schulbuch",
-      "eine Fernbedienung"
+      "ein Medium, das die Meinung besonders prägt",
+      "ein Medium, das vom Staat bezahlt wird",
+      "ein Medium, das nur Nachrichten bringt",
+      "das Medium, das am ältesten ist"
      ],
-     "loesung": "ein Medium, das in einer Zeit die öffentliche Meinungsbildung besonders prägt",
-     "erklaerung": "Früher Zeitung, dann Fernsehen, heute zunehmend digitale Plattformen."
+     "loesung": "ein Medium, das die Meinung besonders prägt",
+     "erklaerung": "Das gilt für eine bestimmte Zeit. Früher Zeitung, dann Fernsehen, heute zunehmend digitale Plattformen."
     },
     {
      "id": "adme-008",
@@ -2007,13 +2007,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Erfindung um 1450 veränderte die Verbreitung von Texten grundlegend?",
      "optionen": [
-      "der Buchdruck mit beweglichen Lettern (Gutenberg)",
-      "das Radio",
-      "die Schreibmaschine",
-      "das Telefon"
+      "der Buchdruck",
+      "die Zeitung",
+      "die Telegrafie",
+      "das Papier"
      ],
-     "loesung": "der Buchdruck mit beweglichen Lettern (Gutenberg)",
-     "erklaerung": "Medienwandel verändert Sprache und Öffentlichkeit."
+     "loesung": "der Buchdruck",
+     "erklaerung": "Gutenberg druckte mit beweglichen Lettern. Medienwandel verändert Sprache und Öffentlichkeit."
     },
     {
      "id": "adme-009",
@@ -2023,13 +2023,13 @@
      "hilfsmittel": "mit",
      "frage": "Welches Argument nennen Kritiker gegen personalisierte Nachrichtenfeeds?",
      "optionen": [
-      "Sie können einseitige Sichtweisen verstärken und Gegenpositionen ausblenden.",
-      "Sie sind zu teuer.",
-      "Sie zeigen zu viele Meinungen.",
-      "Sie haben keine Algorithmen."
+      "Sie blenden andere Meinungen aus.",
+      "Sie zeigen zu viele verschiedene Meinungen.",
+      "Sie zeigen Nachrichten erst Tage später.",
+      "Sie zeigen allen Menschen dasselbe."
      ],
-     "loesung": "Sie können einseitige Sichtweisen verstärken und Gegenpositionen ausblenden.",
-     "erklaerung": "Befürworter betonen dagegen die Relevanz und Zeitersparnis."
+     "loesung": "Sie blenden andere Meinungen aus.",
+     "erklaerung": "Einseitige Sichtweisen können sich so verstärken. Befürworter betonen dagegen die Relevanz und Zeitersparnis."
     },
     {
      "id": "adme-010",
@@ -2071,13 +2071,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie analysierst du einen Filmausschnitt?",
      "optionen": [
-      "Handlung, Figuren und filmische Mittel (Kamera, Schnitt, Ton, Licht) mit Zeitangaben belegen und ihre Wirkung deuten",
-      "nur die Handlung nacherzählen",
-      "nur die Schauspieler aufzählen",
-      "nur die Musik bewerten"
+      "Handlung und filmische Mittel belegen und deuten",
+      "die Handlung möglichst genau nacherzählen",
+      "die Leistung der Schauspieler bewerten",
+      "den Film mit der Buchvorlage vergleichen"
      ],
-     "loesung": "Handlung, Figuren und filmische Mittel (Kamera, Schnitt, Ton, Licht) mit Zeitangaben belegen und ihre Wirkung deuten",
-     "erklaerung": "Zeitangaben (Min. 12:30) ersetzen beim Film die Zeilenangaben."
+     "loesung": "Handlung und filmische Mittel belegen und deuten",
+     "erklaerung": "Zu den Mitteln gehören Kamera, Schnitt, Ton und Licht. Zeitangaben (Min. 12:30) ersetzen beim Film die Zeilenangaben."
     },
     {
      "id": "adme-013",
@@ -2097,13 +2097,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Emoji aus sprachwissenschaftlicher Sicht?",
      "optionen": [
-      "ein Bildzeichen, das Gefühle oder Bedeutungen ergänzt oder ersetzt",
-      "ein Satzzeichen ohne Funktion",
-      "ein Rechtschreibfehler",
-      "ein Fremdwort"
+      "ein Bildzeichen, das Gefühle ausdrückt",
+      "ein Satzzeichen, das das Satzende markiert",
+      "ein Buchstabe aus einer anderen Schrift",
+      "eine Abkürzung für ein langes Wort"
      ],
-     "loesung": "ein Bildzeichen, das Gefühle oder Bedeutungen ergänzt oder ersetzt",
-     "erklaerung": "Es übernimmt Aufgaben von Mimik und Gestik."
+     "loesung": "ein Bildzeichen, das Gefühle ausdrückt",
+     "erklaerung": "Es ergänzt oder ersetzt Bedeutungen und übernimmt Aufgaben von Mimik und Gestik."
     },
     {
      "id": "adme-015",
@@ -2113,13 +2113,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Frage passt zur Medienkritik?",
      "optionen": [
-      "Wer verbreitet die Information, mit welchem Interesse und auf welcher Grundlage?",
-      "Wie viele Likes hat der Beitrag?",
-      "Welche Farbe hat das Logo?",
-      "Wie lang ist das Video?"
+      "Wer verbreitet die Information und mit welchem Interesse?",
+      "Wie viele Menschen haben den Beitrag geteilt?",
+      "Wie lange dauert es, den Beitrag zu lesen?",
+      "Gefällt mir, wie der Beitrag gestaltet ist?"
      ],
-     "loesung": "Wer verbreitet die Information, mit welchem Interesse und auf welcher Grundlage?",
-     "erklaerung": "Reichweite sagt nichts über Richtigkeit."
+     "loesung": "Wer verbreitet die Information und mit welchem Interesse?",
+     "erklaerung": "Auch wichtig: Worauf stützt sie sich? Reichweite sagt nichts über Richtigkeit."
     },
     {
      "id": "adme-016",
@@ -2129,13 +2129,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Influencer?",
      "optionen": [
-      "eine Person, die über soziale Medien Meinungen und Kaufentscheidungen beeinflusst",
-      "ein Computervirus",
-      "ein Nachrichtensprecher im Radio",
-      "ein Programm zur Textverarbeitung"
+      "Er beeinflusst Menschen über soziale Medien.",
+      "Er programmiert Apps für soziale Medien.",
+      "Er löscht verbotene Beiträge in sozialen Medien.",
+      "Er berät Firmen bei der Auswahl von Personal."
      ],
-     "loesung": "eine Person, die über soziale Medien Meinungen und Kaufentscheidungen beeinflusst",
-     "erklaerung": "Werbung muss dabei gekennzeichnet werden."
+     "loesung": "Er beeinflusst Menschen über soziale Medien.",
+     "erklaerung": "Es geht um Meinungen und Kaufentscheidungen. Werbung muss dabei gekennzeichnet werden."
     },
     {
      "id": "adme-017",
@@ -2145,12 +2145,12 @@
      "hilfsmittel": "mit",
      "frage": "Wozu dient Musik im Film oft?",
      "optionen": [
-      "Sie lenkt Stimmung und Gefühle der Zuschauer.",
-      "Sie ersetzt die Handlung.",
-      "Sie zeigt den Drehort.",
-      "Sie hat keine Funktion."
+      "Sie lenkt die Gefühle der Zuschauer.",
+      "Sie zeigt, wann eine neue Szene gedreht wurde.",
+      "Sie überdeckt Fehler in den Dialogen.",
+      "Sie erklärt, was die Figuren sagen."
      ],
-     "loesung": "Sie lenkt Stimmung und Gefühle der Zuschauer.",
+     "loesung": "Sie lenkt die Gefühle der Zuschauer.",
      "erklaerung": "Diegetische Musik hören auch die Figuren, nicht-diegetische nur das Publikum."
     },
     {
@@ -2161,13 +2161,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen diegetischem und nicht-diegetischem Ton?",
      "optionen": [
-      "Diegetischen Ton hören auch die Figuren, nicht-diegetischen nur das Publikum.",
-      "Diegetischer Ton ist immer Musik.",
-      "Es gibt keinen Unterschied.",
-      "Nicht-diegetisch heißt ohne Ton."
+      "Diegetischen Ton hören auch die Figuren.",
+      "Diegetischen Ton hört nur das Publikum.",
+      "Diegetischer Ton wird erst später aufgenommen.",
+      "Diegetischer Ton besteht nur aus Musik."
      ],
-     "loesung": "Diegetischen Ton hören auch die Figuren, nicht-diegetischen nur das Publikum.",
-     "erklaerung": "Beispiel: Radio im Auto (diegetisch) gegenüber Filmmusik (nicht-diegetisch)."
+     "loesung": "Diegetischen Ton hören auch die Figuren.",
+     "erklaerung": "Nicht-diegetischen Ton hört nur das Publikum. Beispiel: Radio im Auto (diegetisch) gegenüber Filmmusik (nicht-diegetisch)."
     },
     {
      "id": "adme-019",
@@ -2193,12 +2193,12 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt der Begriff „Aufmerksamkeitsökonomie“?",
      "optionen": [
-      "Aufmerksamkeit ist knapp, Medien konkurrieren mit allen Mitteln darum.",
-      "Medien sparen Strom.",
-      "Zeitungen werden billiger.",
-      "Nur Werbung ist wichtig."
+      "Medien konkurrieren um knappe Aufmerksamkeit.",
+      "Medien sparen Geld, indem sie Personal abbauen.",
+      "Leser zahlen für Artikel, die sie aufmerksam lesen.",
+      "Medien berichten aufmerksam über die Wirtschaft."
      ],
-     "loesung": "Aufmerksamkeit ist knapp, Medien konkurrieren mit allen Mitteln darum.",
+     "loesung": "Medien konkurrieren um knappe Aufmerksamkeit.",
      "erklaerung": "Folgen: Zuspitzung, Emotionalisierung, Clickbait."
     }
    ]
@@ -2220,12 +2220,12 @@
      "frage": "Welche Aussage lässt sich aus M1 ablesen?",
      "text": "t-schlaf",
      "optionen": [
-      "An Schultagen schläft die Mehrheit der Befragten weniger als 8 Stunden.",
-      "Am Wochenende schlafen die meisten zu wenig.",
-      "Alle Schüler schlafen genug.",
-      "Die Umfrage betrifft ganz Deutschland."
+      "An Schultagen schlafen die meisten unter 8 Stunden.",
+      "Am Wochenende schlafen die meisten unter 8 Stunden.",
+      "In ganz Deutschland schlafen 61 % der Jugendlichen zu wenig.",
+      "Jugendliche brauchen acht bis zehn Stunden Schlaf."
      ],
-     "loesung": "An Schultagen schläft die Mehrheit der Befragten weniger als 8 Stunden.",
+     "loesung": "An Schultagen schlafen die meisten unter 8 Stunden.",
      "erklaerung": "61 % gegenüber 18 % am Wochenende."
     },
     {
@@ -2254,13 +2254,13 @@
      "frage": "Was zeigt M3 für eine Argumentation für einen späteren Schulbeginn?",
      "text": "t-schlaf",
      "optionen": [
-      "Es stützt sie teilweise: weniger Verspätungen, aber kein klarer Effekt auf Noten.",
-      "Es beweist, dass die Noten stark steigen.",
-      "Es widerlegt jeden Nutzen.",
-      "Es hat mit dem Thema nichts zu tun."
+      "Es stützt sie nur teilweise.",
+      "Es beweist, dass die Noten steigen.",
+      "Es widerlegt jeden Nutzen für Schulen.",
+      "Es zeigt, wie viel Jugendliche schlafen."
      ],
-     "loesung": "Es stützt sie teilweise: weniger Verspätungen, aber kein klarer Effekt auf Noten.",
-     "erklaerung": "Materialien genau lesen und nicht überdehnen."
+     "loesung": "Es stützt sie nur teilweise.",
+     "erklaerung": "Es gibt weniger Verspätungen, aber keinen klaren Effekt auf Noten. Materialien genau lesen und nicht überdehnen."
     },
     {
      "id": "admt-004",
@@ -2271,13 +2271,13 @@
      "frage": "Warum ist M1 als Beleg nur begrenzt aussagekräftig?",
      "text": "t-schlaf",
      "optionen": [
-      "Es ist eine Umfrage an nur einer Schule und lässt sich nicht verallgemeinern.",
-      "Weil Prozentzahlen nie stimmen.",
-      "Weil 400 Befragte zu viele sind.",
-      "Weil es eine Ärztin sagt."
+      "Es wurde nur eine Schule befragt.",
+      "Es wurden zu viele Personen befragt.",
+      "Es ist die Meinung einer einzelnen Ärztin.",
+      "Es nennt keine Zahlen zum Wochenende."
      ],
-     "loesung": "Es ist eine Umfrage an nur einer Schule und lässt sich nicht verallgemeinern.",
-     "erklaerung": "Reichweite eines Materials immer kritisch prüfen."
+     "loesung": "Es wurde nur eine Schule befragt.",
+     "erklaerung": "Das lässt sich nicht verallgemeinern. Reichweite eines Materials immer kritisch prüfen."
     },
     {
      "id": "admt-005",
@@ -2289,9 +2289,9 @@
      "text": "t-schlaf",
      "optionen": [
       "Laut einer Schulärztin brauchen Jugendliche „etwa acht bis zehn Stunden Schlaf“ (M2).",
-      "Jugendliche brauchen zehn Stunden Schlaf.",
-      "M2 sagt Schlaf ist gut.",
-      "„Jugendliche brauchen Schlaf“ (Zeitung)."
+      "Jugendliche brauchen „etwa acht bis zehn Stunden Schlaf“, das weiß man ja.",
+      "Laut einer Umfrage brauchen Jugendliche „acht bis zehn Stunden Schlaf“ (M1).",
+      "In M2 steht etwas darüber, wie viel Jugendliche schlafen sollten."
      ],
      "loesung": "Laut einer Schulärztin brauchen Jugendliche „etwa acht bis zehn Stunden Schlaf“ (M2).",
      "erklaerung": "Quelle mit Materialangabe nennen."
@@ -2319,13 +2319,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen informierendem und argumentierendem materialgestütztem Schreiben?",
      "optionen": [
-      "Informierend: sachlich darstellen. Argumentierend: eine Position begründen.",
-      "Es gibt keinen Unterschied.",
-      "Informierend heißt erzählen.",
-      "Argumentierend heißt zusammenfassen."
+      "Nur beim Argumentieren vertritt man eine Position.",
+      "Nur beim Informieren muss man Materialien benutzen.",
+      "Nur beim Argumentieren braucht man eine Einleitung.",
+      "Nur beim Informieren darf man die eigene Meinung sagen."
      ],
-     "loesung": "Informierend: sachlich darstellen. Argumentierend: eine Position begründen.",
-     "erklaerung": "Beide Formen sind Aufgabenarten im Abitur."
+     "loesung": "Nur beim Argumentieren vertritt man eine Position.",
+     "erklaerung": "Informierend heißt: sachlich darstellen. Beide Formen sind Aufgabenarten im Abitur."
     },
     {
      "id": "admt-008",
@@ -2335,12 +2335,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet Adressatenbezug?",
      "optionen": [
-      "Sprache, Inhalt und Form an die Leserinnen und Leser anpassen",
-      "den Adressaten im Briefkopf nennen",
-      "nur in der Du-Form schreiben",
-      "einen Absender angeben"
+      "Sprache und Inhalt passen zu den Lesern.",
+      "Die Leser werden in jedem Absatz direkt angesprochen.",
+      "Name und Anschrift stehen oben im Briefkopf.",
+      "Der Text enthält die Meinung der Leser."
      ],
-     "loesung": "Sprache, Inhalt und Form an die Leserinnen und Leser anpassen",
+     "loesung": "Sprache und Inhalt passen zu den Lesern.",
      "erklaerung": "Ein Artikel für die Schülerzeitung klingt anders als ein Brief an die Schulleitung."
     },
     {
@@ -2367,13 +2367,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist bei der Verwendung von Zahlen aus Materialien wichtig?",
      "optionen": [
-      "Zahlen korrekt übernehmen, Quelle nennen und richtig deuten",
-      "Zahlen runden, bis sie passen",
-      "Zahlen ohne Quelle nennen",
-      "nur die größte Zahl verwenden"
+      "sie richtig übernehmen und die Quelle nennen",
+      "sie so runden, dass sie zur eigenen These passen",
+      "möglichst viele davon in einem Satz unterbringen",
+      "nur die höchsten Werte nennen, das wirkt stärker"
      ],
-     "loesung": "Zahlen korrekt übernehmen, Quelle nennen und richtig deuten",
-     "erklaerung": "Prozent ist nicht gleich Prozentpunkte, eine Schule ist nicht ganz Deutschland."
+     "loesung": "sie richtig übernehmen und die Quelle nennen",
+     "erklaerung": "Und sie richtig deuten: Prozent ist nicht gleich Prozentpunkte, eine Schule ist nicht ganz Deutschland."
     },
     {
      "id": "admt-011",
@@ -2409,13 +2409,13 @@
      "hilfsmittel": "mit",
      "frage": "Darf eigenes Wissen im materialgestützten Text vorkommen?",
      "optionen": [
-      "Ja, wenn es zur Aufgabe passt und sachlich richtig ist.",
-      "Nein, nur Materialien zählen.",
-      "Nur in der Einleitung.",
-      "Nur ohne Begründung."
+      "Ja, wenn es zur Aufgabe passt.",
+      "Nein, nur die Materialien zählen.",
+      "Ja, aber nur in der Einleitung.",
+      "Ja, es soll sogar den größten Teil ausmachen."
      ],
-     "loesung": "Ja, wenn es zur Aufgabe passt und sachlich richtig ist.",
-     "erklaerung": "Eigenes Wissen ergänzt die Materialien, ersetzt sie aber nicht."
+     "loesung": "Ja, wenn es zur Aufgabe passt.",
+     "erklaerung": "Es muss auch sachlich richtig sein. Eigenes Wissen ergänzt die Materialien, ersetzt sie aber nicht."
     },
     {
      "id": "admt-014",
@@ -2452,13 +2452,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit widersprüchlichen Materialien um?",
      "optionen": [
-      "Den Widerspruch benennen und abwägen, welches Material verlässlicher ist",
-      "Das störende Material weglassen.",
-      "Beide wörtlich abschreiben.",
-      "Einen Mittelwert erfinden."
+      "Den Widerspruch nennen und abwägen",
+      "Das Material weglassen, das nicht passt",
+      "Dem neueren Material einfach glauben",
+      "Beide zitieren und nichts dazu sagen"
      ],
-     "loesung": "Den Widerspruch benennen und abwägen, welches Material verlässlicher ist",
-     "erklaerung": "Gerade Widersprüche zeigen Urteilsvermögen."
+     "loesung": "Den Widerspruch nennen und abwägen",
+     "erklaerung": "Welches Material ist verlässlicher? Gerade Widersprüche zeigen Urteilsvermögen."
     },
     {
      "id": "admt-016",
@@ -2468,13 +2468,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört in einen Schreibplan?",
      "optionen": [
-      "Gliederung, Kernaussagen und die Zuordnung der Materialien",
-      "der fertige Text",
-      "nur die Überschrift",
-      "die Note"
+      "Gliederung und Zuordnung der Materialien",
+      "der ausformulierte Text in Reinschrift",
+      "eine wörtliche Abschrift der Materialien",
+      "die Zeit, die man pro Seite braucht"
      ],
-     "loesung": "Gliederung, Kernaussagen und die Zuordnung der Materialien",
-     "erklaerung": "Ein Plan verhindert, dass Materialien nur aneinandergereiht werden."
+     "loesung": "Gliederung und Zuordnung der Materialien",
+     "erklaerung": "Man notiert auch die Kernaussagen. Ein Plan verhindert, dass Materialien nur aneinandergereiht werden."
     },
     {
      "id": "admt-017",
@@ -2504,9 +2504,9 @@
      "frage": "Wie leitest du ein Material elegant in deinen Text ein?",
      "optionen": [
       "Eine Umfrage an einer Schule zeigt, dass … (M1).",
-      "M1: …",
-      "Jetzt kommt Material 1.",
-      "Siehe Anhang."
+      "Material 1 ist eine Umfrage und sagt Folgendes: …",
+      "Als Nächstes möchte ich auf M1 eingehen.",
+      "M1: 61 %, 18 %, 400 Befragte."
      ],
      "loesung": "Eine Umfrage an einer Schule zeigt, dass … (M1).",
      "erklaerung": "Materialien in Sätze einbauen statt aufzählen."
@@ -2519,13 +2519,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein typischer Fehler beim argumentierenden materialgestützten Schreiben?",
      "optionen": [
-      "Materialien nur nacheinander zusammenzufassen, ohne sie für eine Position zu nutzen",
-      "Materialangaben zu nennen",
-      "eine Position zu vertreten",
-      "Gegenargumente zu nennen"
+      "Man fasst die Materialien nur zusammen.",
+      "Man nennt auch Argumente der Gegenseite.",
+      "Man vertritt deutlich eine eigene Position.",
+      "Man gibt zu jedem Zitat das Material an."
      ],
-     "loesung": "Materialien nur nacheinander zusammenzufassen, ohne sie für eine Position zu nutzen",
-     "erklaerung": "Jedes Material muss eine Funktion für die eigene Argumentation haben."
+     "loesung": "Man fasst die Materialien nur zusammen.",
+     "erklaerung": "Sie werden dann nicht für eine Position genutzt. Jedes Material muss eine Funktion für die eigene Argumentation haben."
     },
     {
      "id": "admt-020",
@@ -2535,13 +2535,13 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört an den Schluss eines informierenden Textes?",
      "optionen": [
-      "eine kurze Bündelung oder ein Ausblick, ohne neue Informationen",
-      "eine lange Liste neuer Fakten",
-      "die Note",
-      "die Aufgabenstellung"
+      "eine kurze Zusammenfassung ohne neue Inhalte",
+      "das wichtigste neue Argument",
+      "ein Appell, die Meinung zu ändern",
+      "eine Liste der Materialien"
      ],
-     "loesung": "eine kurze Bündelung oder ein Ausblick, ohne neue Informationen",
-     "erklaerung": "Der Schluss rundet ab und bleibt sachlich."
+     "loesung": "eine kurze Zusammenfassung ohne neue Inhalte",
+     "erklaerung": "Auch ein Ausblick ist möglich. Der Schluss rundet ab und bleibt sachlich."
     }
    ]
   }

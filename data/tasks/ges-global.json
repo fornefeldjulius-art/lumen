@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "Was bedeutet Globalisierung?",
    "options": [
-    "die weltweite Verflechtung von Wirtschaft, Politik und Kultur",
-    "das Rundsein der Erde",
-    "eine Weltkarte",
-    "der Bau von Globen"
+    "Die Welt ist immer enger verflochten.",
+    "Die Erde wird immer wärmer.",
+    "Alle Länder benutzen dieselbe Währung.",
+    "Die Länder schließen ihre Grenzen."
    ],
    "answer": 0,
-   "explain": "Waren, Informationen und Menschen bewegen sich über Grenzen hinweg."
+   "explain": "Das gilt für Wirtschaft, Politik und Kultur. Waren, Informationen und Menschen bewegen sich über Grenzen hinweg."
   },
   {
    "id": "ggl02",
@@ -23,10 +23,10 @@
    "modus": "kopf",
    "q": "Woher kommen viele T-Shirts, die bei uns verkauft werden?",
    "options": [
-    "aus asiatischen Ländern wie Bangladesch",
-    "aus der Antarktis",
-    "meist aus Deutschland",
-    "aus dem Mittelmeer"
+    "aus Ländern wie Bangladesch",
+    "aus Ländern wie Schweden",
+    "aus Ländern wie Kanada",
+    "meist aus Deutschland selbst"
    ],
    "answer": 0,
    "explain": "Niedrige Löhne machen die Produktion dort billig."
@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was ist ein Schwellenland?",
    "options": [
-    "ein Land auf dem Weg vom Entwicklungs- zum Industrieland",
-    "ein Land ohne Grenzen",
-    "ein sehr kleines Land",
-    "ein Land in Europa"
+    "ein Land auf dem Weg zum Industrieland",
+    "ein Land, in dem viele Menschen hungern",
+    "ein Land, das an zwei Kontinenten liegt",
+    "ein Land mit besonders alter Industrie"
    ],
    "answer": 0,
-   "explain": "Beispiele: Brasilien, Indien, Mexiko."
+   "explain": "Früher zählte es zu den Entwicklungsländern. Beispiele: Brasilien, Indien, Mexiko."
   },
   {
    "id": "ggl04",
@@ -53,13 +53,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Fairer Handel“?",
    "options": [
-    "Produzenten erhalten faire Preise und bessere Arbeitsbedingungen.",
-    "Alle Waren sind kostenlos.",
-    "Nur reiche Länder handeln.",
-    "Preise werden ausgelost."
+    "Die Erzeuger bekommen gerechte Preise.",
+    "Die Käufer bekommen besonders niedrige Preise.",
+    "Alle Länder zahlen dieselben Zölle.",
+    "Die Waren werden nur in Europa hergestellt."
    ],
    "answer": 0,
-   "explain": "Erkennbar an Siegeln wie Fairtrade."
+   "explain": "Auch die Arbeitsbedingungen sind besser. Erkennbar an Siegeln wie Fairtrade."
   },
   {
    "id": "ggl05",
@@ -99,13 +99,13 @@
    "modus": "kopf",
    "q": "Was sind Push- und Pull-Faktoren?",
    "options": [
-    "Gründe, warum Menschen ein Land verlassen oder in ein anderes ziehen",
-    "Kräfte in der Physik",
-    "Arten von Handel",
-    "Wetterlagen"
+    "Gründe für Wanderungen von Menschen",
+    "Gründe für steigende und fallende Preise",
+    "Gründe für hohe und niedrige Geburtenraten",
+    "Gründe für den Anstieg des Meeresspiegels"
    ],
    "answer": 0,
-   "explain": "Push: Krieg, Armut. Pull: Arbeit, Sicherheit."
+   "explain": "Push-Faktoren treiben Menschen weg (Krieg, Armut). Pull-Faktoren ziehen sie an (Arbeit, Sicherheit)."
   },
   {
    "id": "ggl08",
@@ -129,13 +129,13 @@
    "modus": "kopf",
    "q": "Warum werden Container für den Welthandel so wichtig?",
    "options": [
-    "Sie machen den Transport schnell, sicher und günstig.",
-    "Sie sind besonders schön.",
-    "Man kann darin wohnen.",
-    "Sie ersetzen Flugzeuge vollständig."
+    "Sie machen den Transport günstig.",
+    "Sie machen die Schiffe schneller.",
+    "Sie halten alle Waren kühl.",
+    "Sie ersparen den Zoll."
    ],
    "answer": 0,
-   "explain": "Über 80 % des Welthandels laufen über Schiffe.",
+   "explain": "Man kann sie schnell und sicher umladen. Über 80 % des Welthandels laufen über Schiffe.",
    "geprueft": "2027-01"
   },
   {
@@ -145,10 +145,10 @@
    "modus": "kopf",
    "q": "Was ist Urbanisierung?",
    "options": [
-    "das Wachstum der Städte und des städtischen Lebens",
-    "das Wachstum von Wäldern",
-    "die Gründung von Dörfern",
-    "die Abwanderung aus Städten"
+    "Immer mehr Menschen leben in Städten.",
+    "Immer mehr Menschen ziehen aufs Land.",
+    "Immer mehr Städte bekommen Parks.",
+    "Immer mehr Menschen ziehen ins Ausland."
    ],
    "answer": 0,
    "explain": "Heute lebt über die Hälfte der Menschen in Städten."
@@ -161,9 +161,9 @@
    "q": "Was ist ein „Global Player“?",
    "options": [
     "ein Unternehmen, das weltweit tätig ist",
-    "ein Fußballspieler",
-    "ein Computerspiel",
-    "ein Weltreisender"
+    "ein Sportler, der in mehreren Ländern spielt",
+    "ein Land, das viele Waren einführt",
+    "eine Organisation wie die UNO"
    ],
    "answer": 0,
    "explain": "Beispiele: große Autohersteller, Technologiekonzerne."
@@ -190,13 +190,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Nachhaltigkeit“?",
    "options": [
-    "so zu leben und zu wirtschaften, dass auch künftige Generationen gut leben können",
-    "möglichst viel zu verbrauchen",
-    "nur an heute zu denken",
-    "alles wegzuwerfen"
+    "so zu leben, dass es auch später noch für alle reicht",
+    "so zu sparen, dass man später viel Geld hat",
+    "so zu bauen, dass Häuser möglichst lange halten",
+    "so zu wirtschaften, dass der Gewinn jedes Jahr steigt"
    ],
    "answer": 0,
-   "explain": "Der Begriff stammt ursprünglich aus der Forstwirtschaft."
+   "explain": "Auch künftige Generationen sollen gut leben können. Der Begriff stammt ursprünglich aus der Forstwirtschaft."
   },
   {
    "id": "ggl14",
@@ -264,12 +264,12 @@
    "q": "Globalisierung hat nur Vorteile.",
    "answer": false,
    "reasons": [
-    "Es gibt Gewinner und Verlierer, z. B. schlechte Arbeitsbedingungen oder Umweltschäden.",
-    "Globalisierung hat nur Nachteile.",
-    "Globalisierung gibt es nicht."
+    "Es gibt Gewinner und Verlierer.",
+    "Sie hat nur für reiche Länder Nachteile.",
+    "Sie hat für alle Länder nur Nachteile."
    ],
    "reason": 0,
-   "explain": "In Prüfungen solltest du immer beide Seiten abwägen."
+   "explain": "Nachteile sind zum Beispiel schlechte Arbeitsbedingungen oder Umweltschäden. In Prüfungen solltest du immer beide Seiten abwägen."
   },
   {
    "id": "ggl18",
@@ -308,10 +308,10 @@
    "modus": "kopf",
    "q": "Was ist ein Freihandelsabkommen?",
    "options": [
-    "ein Vertrag, der Zölle und Handelshemmnisse abbaut",
-    "ein Verbot von Handel",
-    "eine neue Währung",
-    "eine Grenze aus Stacheldraht"
+    "ein Vertrag über den Abbau von Zöllen",
+    "ein Vertrag über eine gemeinsame Währung",
+    "ein Vertrag über gegenseitigen Schutz im Krieg",
+    "ein Vertrag über höhere Zölle für andere"
    ],
    "answer": 0,
    "explain": "Beispiel: Abkommen zwischen der EU und Kanada (CETA)."

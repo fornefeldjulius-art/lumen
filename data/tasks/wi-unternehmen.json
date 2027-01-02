@@ -39,10 +39,10 @@
    "modus": "kopf",
    "q": "Wer haftet bei einem Einzelunternehmen?",
    "options": [
-    "der Inhaber mit seinem gesamten Vermögen",
-    "niemand",
-    "nur die Bank",
-    "der Staat"
+    "der Inhaber mit seinem ganzen Vermögen",
+    "der Inhaber, aber höchstens mit 25.000 €",
+    "nur die Firma, das Privatvermögen ist sicher",
+    "die Bank, die den Kredit gegeben hat"
    ],
    "answer": 0,
    "explain": "Darum ist ein Einzelunternehmen einfach zu gründen, aber riskanter."
@@ -54,13 +54,13 @@
    "modus": "kopf",
    "q": "Was ist ein Businessplan?",
    "options": [
-    "eine Planung der Geschäftsidee mit Zahlen, Markt und Finanzierung",
-    "ein Arbeitsvertrag",
-    "ein Steuerbescheid",
-    "eine Werbeanzeige"
+    "der Plan für eine Geschäftsidee",
+    "der Arbeitsplan für die Beschäftigten",
+    "die Abrechnung am Ende des Jahres",
+    "der Vertrag zwischen zwei Firmen"
    ],
    "answer": 0,
-   "explain": "Banken verlangen ihn meist vor einem Kredit."
+   "explain": "Darin stehen Zahlen, Markt und Finanzierung. Banken verlangen ihn meist vor einem Kredit."
   },
   {
    "id": "wun05",
@@ -69,10 +69,10 @@
    "modus": "kopf",
    "q": "Was ist ein Start-up?",
    "options": [
-    "ein junges Unternehmen mit innovativer Idee",
-    "ein alter Großkonzern",
-    "eine Behörde",
-    "ein Verein"
+    "ein junges Unternehmen mit neuer Idee",
+    "ein Familienbetrieb mit langer Tradition",
+    "die erste Filiale einer großen Kette",
+    "ein Verein, der junge Menschen fördert"
    ],
    "answer": 0,
    "explain": "Viele Start-ups wachsen schnell und brauchen dafür Investoren."
@@ -99,10 +99,10 @@
    "modus": "kopf",
    "q": "Was ist eine Aktiengesellschaft (AG)?",
    "options": [
-    "ein Unternehmen, dessen Kapital in Aktien aufgeteilt ist",
-    "eine Firma eines einzelnen Handwerkers",
-    "eine Bank des Staates",
-    "ein Verein ohne Gewinn"
+    "Ihr Kapital ist in Aktien aufgeteilt.",
+    "Sie gehört einer einzigen Person.",
+    "Sie gehört dem Staat und verkauft Aktien.",
+    "Sie darf keinen Gewinn machen."
    ],
    "answer": 0,
    "explain": "Aktionäre sind Miteigentümer und erhalten eventuell Dividenden."
@@ -129,13 +129,13 @@
    "modus": "kopf",
    "q": "Was ist der Unterschied zwischen Umsatz und Gewinn?",
    "options": [
-    "Umsatz sind alle Einnahmen, Gewinn bleibt nach Abzug der Kosten.",
-    "Es gibt keinen Unterschied.",
-    "Gewinn ist immer größer.",
-    "Umsatz ist das Gehalt."
+    "Gewinn ist Umsatz minus Kosten.",
+    "Umsatz ist Gewinn minus Kosten.",
+    "Gewinn ist Umsatz plus Steuern.",
+    "Umsatz ist der Gewinn eines ganzen Jahres."
    ],
    "answer": 0,
-   "explain": "Ein hoher Umsatz bedeutet nicht automatisch Gewinn."
+   "explain": "Umsatz sind alle Einnahmen aus dem Verkauf. Ein hoher Umsatz bedeutet nicht automatisch Gewinn."
   },
   {
    "id": "wun10",
@@ -144,10 +144,10 @@
    "modus": "kopf",
    "q": "Was ist ein Kunde?",
    "options": [
-    "jemand, der Waren oder Dienstleistungen kauft",
+    "jemand, der etwas kauft",
     "jemand, der Ware herstellt",
-    "ein Mitarbeiter",
-    "ein Konkurrent"
+    "jemand, der Ware an Läden liefert",
+    "jemand, der in der Firma arbeitet"
    ],
    "answer": 0,
    "explain": "Ohne Kunden kein Unternehmen."
@@ -159,13 +159,13 @@
    "modus": "kopf",
    "q": "Was ist ein Betriebsrat?",
    "options": [
-    "die gewählte Vertretung der Beschäftigten im Betrieb",
-    "der Chef der Firma",
-    "ein Kunde",
-    "eine Steuerbehörde"
+    "die Vertretung der Beschäftigten",
+    "die Leitung einer großen Firma",
+    "die Versammlung der Aktionäre",
+    "die Behörde für Arbeitsschutz"
    ],
    "answer": 0,
-   "explain": "Er hat Mitbestimmungsrechte, z. B. bei Arbeitszeiten."
+   "explain": "Die Beschäftigten wählen ihn. Er hat Mitbestimmungsrechte, z. B. bei Arbeitszeiten."
   },
   {
    "id": "wun12",
@@ -174,13 +174,13 @@
    "modus": "kopf",
    "q": "Was ist Corporate Social Responsibility?",
    "options": [
-    "Verantwortung von Unternehmen für Gesellschaft und Umwelt",
-    "ein Steuertrick",
-    "eine Werbekampagne allein",
-    "eine Rechtsform"
+    "Firmen übernehmen Verantwortung für die Gesellschaft.",
+    "Firmen verlangen von ihren Kunden mehr Rücksicht.",
+    "Firmen werben in sozialen Medien für ihre Produkte.",
+    "Firmen teilen ihren Gewinn unter den Beschäftigten auf."
    ],
    "answer": 0,
-   "explain": "Zum Beispiel faire Lieferketten oder Klimaschutz."
+   "explain": "Auch für die Umwelt. Zum Beispiel durch faire Lieferketten oder Klimaschutz."
   },
   {
    "id": "wun13",
@@ -258,12 +258,12 @@
    "q": "Eine Firma mit hohem Umsatz macht immer Gewinn.",
    "answer": false,
    "reasons": [
-    "Sind die Kosten höher als der Umsatz, entsteht Verlust.",
-    "Umsatz ist dasselbe wie Gewinn.",
-    "Firmen haben keine Kosten."
+    "Die Kosten können höher sein.",
+    "Umsatz und Gewinn sind dasselbe.",
+    "Gewinn gibt es nur ohne Umsatz."
    ],
    "reason": 0,
-   "explain": "Gewinn = Umsatz − Kosten."
+   "explain": "Dann entsteht Verlust. Gewinn = Umsatz − Kosten."
   },
   {
    "id": "wun19",
@@ -272,10 +272,10 @@
    "modus": "kopf",
    "q": "Was ist ein Lieferant?",
    "options": [
-    "ein Unternehmen, das Waren oder Teile an andere Firmen liefert",
-    "ein Kunde im Laden",
-    "ein Paketbote allein",
-    "eine Bank"
+    "Er versorgt andere Firmen mit Waren.",
+    "Er kauft Waren für sich selbst ein.",
+    "Er leiht anderen Firmen Geld für Waren.",
+    "Er verkauft Waren im Laden an Kunden."
    ],
    "answer": 0,
    "explain": "Zum Beispiel liefert ein Reifenhersteller an Autobauer."

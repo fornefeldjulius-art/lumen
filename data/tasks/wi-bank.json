@@ -72,10 +72,10 @@
    "modus": "kopf",
    "q": "Was sind Zinsen beim Sparen?",
    "options": [
-    "eine Vergütung der Bank für das geliehene Geld",
-    "eine Gebühr für die Bank",
-    "eine Steuer",
-    "ein Geschenk ohne Grund"
+    "Geld, das die Bank dir dafür zahlt",
+    "Geld, das du der Bank für das Konto zahlst",
+    "Geld, das der Staat jedem Sparer schenkt",
+    "Geld, das du der Bank zurückzahlen musst"
    ],
    "answer": 0,
    "explain": "Die Bank arbeitet mit dem Geld und gibt einen Teil des Ertrags weiter."
@@ -102,13 +102,13 @@
    "modus": "kopf",
    "q": "Was ist ein Kredit?",
    "options": [
-    "geliehenes Geld, das mit Zinsen zurückgezahlt wird",
-    "geschenktes Geld",
-    "ein Sparbuch",
-    "eine Versicherung"
+    "Geld, das man sich leiht",
+    "Geld, das man gespart hat",
+    "Geld, das man geschenkt bekommt",
+    "Geld, das man in Aktien anlegt"
    ],
    "answer": 0,
-   "explain": "Je länger die Laufzeit, desto mehr Zinsen zahlt man insgesamt."
+   "explain": "Man zahlt es mit Zinsen zurück. Je länger die Laufzeit, desto mehr Zinsen zahlt man insgesamt."
   },
   {
    "id": "wba10",
@@ -147,13 +147,13 @@
    "modus": "kopf",
    "q": "Was bedeutet Diversifikation bei Geldanlagen?",
    "options": [
-    "das Risiko auf viele verschiedene Anlagen verteilen",
-    "alles in eine Aktie stecken",
-    "Geld unter dem Kopfkissen",
-    "nur Bargeld halten"
+    "das Geld auf viele Anlagen verteilen",
+    "alles in die beste Aktie stecken",
+    "das Geld jeden Monat neu anlegen",
+    "das Geld möglichst lange liegen lassen"
    ],
    "answer": 0,
-   "explain": "„Lege nicht alle Eier in einen Korb.“"
+   "explain": "So verteilt sich das Risiko. „Lege nicht alle Eier in einen Korb.“"
   },
   {
    "id": "wba13",
@@ -162,13 +162,13 @@
    "modus": "kopf",
    "q": "Was ist die SCHUFA?",
    "options": [
-    "eine Auskunftei, die Informationen über Zahlungsverhalten sammelt",
-    "eine Bank",
-    "eine Schule",
-    "eine Versicherung"
+    "Sie sammelt Daten, ob jemand zuverlässig zahlt.",
+    "Sie verleiht Geld an Menschen mit wenig Einkommen.",
+    "Sie berät Menschen, die Schulden haben.",
+    "Sie versichert Kredite gegen Ausfall."
    ],
    "answer": 0,
-   "explain": "Sie gibt Banken Auskunft, ob jemand zuverlässig zahlt."
+   "explain": "Sie ist eine Auskunftei und gibt Banken Auskunft."
   },
   {
    "id": "wba14",
@@ -177,13 +177,13 @@
    "modus": "kopf",
    "q": "Was ist eine PIN?",
    "options": [
-    "eine geheime Zahl zum Bezahlen und Geldabheben",
-    "die Kontonummer",
-    "ein Ausweis",
-    "ein Kredit"
+    "eine geheime Zahl für die Karte",
+    "die Nummer, die vorn auf der Karte steht",
+    "die Nummer, unter der dein Konto läuft",
+    "ein Code, den jeder Händler kennt"
    ],
    "answer": 0,
-   "explain": "Niemals weitergeben oder aufschreiben."
+   "explain": "Man braucht sie zum Bezahlen und Geldabheben. Niemals weitergeben oder aufschreiben."
   },
   {
    "id": "wba15",
@@ -192,13 +192,13 @@
    "modus": "kopf",
    "q": "Woran erkennt man eine Phishing-Mail meist?",
    "options": [
-    "Sie fordert dringend zur Eingabe von Zugangsdaten über einen Link auf.",
-    "Sie kommt von Freunden mit Fotos.",
-    "Sie enthält keine Links.",
-    "Sie ist auf Papier gedruckt."
+    "Sie will, dass du über einen Link Daten eingibst.",
+    "Sie kommt von einem Absender, den du schon kennst.",
+    "Sie nennt deine Kundennummer und lässt dir viel Zeit.",
+    "Sie spricht dich mit deinem richtigen Namen an."
    ],
    "answer": 0,
-   "explain": "Banken fragen nie per Mail nach PIN oder Passwort."
+   "explain": "Meist drängt sie dich dabei zur Eile. Banken fragen nie per Mail nach PIN oder Passwort."
   },
   {
    "id": "wba16",
@@ -208,9 +208,9 @@
    "q": "Was ist die IBAN?",
    "options": [
     "die internationale Kontonummer",
-    "eine Geheimzahl",
-    "ein Kreditvertrag",
-    "eine Kartennummer"
+    "die Nummer der Bankkarte",
+    "die geheime Zahl für die Karte",
+    "die Nummer einer Überweisung"
    ],
    "answer": 0,
    "explain": "In Deutschland beginnt sie mit DE und hat 22 Zeichen."
@@ -222,13 +222,13 @@
    "modus": "kopf",
    "q": "Was ist ein Effektivzins?",
    "options": [
-    "der Zins inklusive aller Kosten eines Kredits pro Jahr",
-    "der Zins für Sparbücher",
-    "der niedrigste Zins der Welt",
-    "ein Zins ohne Gebühren"
+    "der Zins mit allen Kosten",
+    "der Zins ohne die Gebühren",
+    "der Zins, den man für Erspartes bekommt",
+    "der Zins nur für den ersten Monat"
    ],
    "answer": 0,
-   "explain": "Zum Vergleichen von Krediten immer den Effektivzins nehmen."
+   "explain": "Er gilt für ein Jahr und zeigt, was ein Kredit wirklich kostet. Zum Vergleichen immer den Effektivzins nehmen."
   },
   {
    "id": "wba18",

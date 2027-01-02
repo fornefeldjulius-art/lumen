@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Wer wählt den Bundestag?",
    "options": [
-    "die wahlberechtigten Bürgerinnen und Bürger",
-    "der Bundespräsident",
-    "die Bundesländer",
-    "die Parteien allein"
+    "die Bürgerinnen und Bürger",
+    "die Landtage der Bundesländer",
+    "die Mitglieder der Parteien",
+    "der Bundespräsident"
    ],
    "answer": 0,
-   "explain": "Bundestagswahlen finden normalerweise alle vier Jahre statt.",
+   "explain": "Gemeint sind alle, die wahlberechtigt sind. Bundestagswahlen finden normalerweise alle vier Jahre statt.",
    "geprueft": "2027-01"
   },
   {
@@ -69,13 +69,13 @@
    "modus": "kopf",
    "q": "Was bedeutet Gewaltenteilung?",
    "options": [
-    "Gesetzgebung, Regierung und Rechtsprechung sind getrennt.",
-    "Die Polizei teilt sich auf.",
-    "Jedes Bundesland hat eine Armee.",
-    "Es gibt mehrere Kanzler."
+    "Die Macht im Staat ist auf drei Bereiche verteilt.",
+    "Die Macht im Staat liegt allein beim Parlament.",
+    "Die Regierung besteht aus mehreren Parteien.",
+    "Die Polizei ist Aufgabe der Bundesländer."
    ],
    "answer": 0,
-   "explain": "Legislative, Exekutive, Judikative kontrollieren sich gegenseitig."
+   "explain": "Gesetzgebung, Regierung und Rechtsprechung sind getrennt: Legislative, Exekutive, Judikative kontrollieren sich gegenseitig."
   },
   {
    "id": "gde06",
@@ -84,13 +84,13 @@
    "modus": "kopf",
    "q": "Welche Gewalt ist der Bundestag?",
    "options": [
-    "die Legislative (Gesetzgebung)",
+    "die Legislative",
     "die Exekutive",
     "die Judikative",
     "die vierte Gewalt"
    ],
    "answer": 0,
-   "explain": "Die Bundesregierung ist Exekutive, die Gerichte sind Judikative."
+   "explain": "Das ist die Gesetzgebung. Die Bundesregierung ist Exekutive, die Gerichte sind Judikative."
   },
   {
    "id": "gde07",
@@ -99,13 +99,13 @@
    "modus": "kopf",
    "q": "Welche Aufgabe hat der Bundesrat?",
    "options": [
-    "Über ihn wirken die Länder an der Gesetzgebung mit.",
-    "Er wählt den Kanzler.",
-    "Er spricht Urteile.",
-    "Er führt die Bundeswehr."
+    "Er wirkt an Gesetzen mit.",
+    "Er wählt den Bundeskanzler.",
+    "Er prüft Gesetze als Gericht.",
+    "Er berät den Bundespräsidenten."
    ],
    "answer": 0,
-   "explain": "Im Bundesrat sitzen Mitglieder der Landesregierungen."
+   "explain": "Über ihn sind die Länder beteiligt: Im Bundesrat sitzen Mitglieder der Landesregierungen."
   },
   {
    "id": "gde08",
@@ -129,13 +129,13 @@
    "modus": "kopf",
    "q": "Was prüft das Bundesverfassungsgericht?",
    "options": [
-    "ob Gesetze und staatliches Handeln mit dem Grundgesetz vereinbar sind",
-    "ob Steuern bezahlt wurden",
-    "ob Wahlplakate schön sind",
-    "ob Schulen genug Lehrkräfte haben"
+    "ob Gesetze zum Grundgesetz passen",
+    "ob Steuern richtig bezahlt wurden",
+    "ob Minister gut gearbeitet haben",
+    "ob Urteile hart genug sind"
    ],
    "answer": 0,
-   "explain": "Es sitzt in Karlsruhe."
+   "explain": "Auch anderes Handeln des Staates wird geprüft. Das Gericht sitzt in Karlsruhe."
   },
   {
    "id": "gde10",
@@ -176,10 +176,10 @@
    "modus": "kopf",
    "q": "Was ist eine Koalition?",
    "options": [
-    "ein Bündnis mehrerer Parteien, die zusammen regieren",
-    "ein Wahlplakat",
-    "eine Partei ohne Mitglieder",
-    "ein Gericht"
+    "Mehrere Parteien regieren zusammen.",
+    "Mehrere Parteien kritisieren die Regierung.",
+    "Mehrere Länder schließen einen Vertrag.",
+    "Mehrere Abgeordnete gründen eine Partei."
    ],
    "answer": 0,
    "explain": "Meist braucht eine Regierung eine Mehrheit im Bundestag."
@@ -191,13 +191,13 @@
    "modus": "kopf",
    "q": "Was bedeutet die Fünf-Prozent-Hürde?",
    "options": [
-    "Parteien brauchen mindestens 5 % der Zweitstimmen für den Einzug in den Bundestag.",
-    "Nur 5 % dürfen wählen.",
-    "Eine Partei darf höchstens 5 % haben.",
-    "Gesetze brauchen 5 % Zustimmung."
+    "Unter 5 % kommt eine Partei meist nicht ins Parlament.",
+    "Mit weniger als 5 % wird eine Partei verboten.",
+    "Mindestens 5 % der Menschen müssen zur Wahl gehen.",
+    "Eine Partei braucht 5 % mehr Stimmen als die anderen."
    ],
    "answer": 0,
-   "explain": "Sie soll eine Zersplitterung des Parlaments verhindern.",
+   "explain": "Gezählt werden die Zweitstimmen bei der Bundestagswahl. Die Hürde soll eine Zersplitterung des Parlaments verhindern.",
    "geprueft": "2027-01"
   },
   {
@@ -222,13 +222,13 @@
    "modus": "kopf",
    "q": "Welche Aufgabe hat die Opposition?",
    "options": [
-    "die Regierung kontrollieren und kritisieren",
-    "Gesetze unterschreiben",
-    "die Polizei führen",
-    "den Kanzler stellen"
+    "die Regierung kontrollieren",
+    "die Gesetze unterschreiben",
+    "die Minister auswählen",
+    "die Gerichte überwachen"
    ],
    "answer": 0,
-   "explain": "Ohne Opposition keine lebendige Demokratie."
+   "explain": "Sie kritisiert auch und zeigt andere Wege. Ohne Opposition keine lebendige Demokratie."
   },
   {
    "id": "gde16",
@@ -237,10 +237,10 @@
    "modus": "kopf",
    "q": "Was ist ein konstruktives Misstrauensvotum?",
    "options": [
-    "Der Bundestag wählt einen neuen Kanzler und stürzt damit den alten.",
+    "Der Bundestag ersetzt den Kanzler durch einen neuen.",
     "Das Volk stimmt über den Kanzler ab.",
     "Der Bundespräsident entlässt den Kanzler.",
-    "Der Bundesrat löst den Bundestag auf."
+    "Der Bundestag stürzt den Kanzler, ohne einen neuen zu wählen."
    ],
    "answer": 0,
    "explain": "Das gab es erfolgreich einmal: 1982 (Kohl löste Schmidt ab).",
@@ -304,12 +304,12 @@
    "q": "Die Grundrechte gelten für alle Menschen in Deutschland, manche nur für Deutsche.",
    "answer": true,
    "reasons": [
-    "Die meisten sind Menschenrechte, einige (z. B. Versammlungsfreiheit nach Art. 8) sind „Deutschenrechte“.",
-    "Grundrechte gelten nur für Erwachsene.",
-    "Grundrechte gibt es nicht mehr."
+    "Einige Grundrechte sind „Deutschenrechte“.",
+    "Ausländer haben in Deutschland gar keine Grundrechte.",
+    "Manche Grundrechte gelten erst nach der Schulzeit."
    ],
    "reason": 0,
-   "explain": "Beispiel Menschenrecht: Würde, Glaubensfreiheit, Gleichheit vor dem Gesetz."
+   "explain": "Ein Beispiel ist die Versammlungsfreiheit nach Art. 8. Die meisten sind aber Menschenrechte: Würde, Glaubensfreiheit, Gleichheit vor dem Gesetz."
   }
  ]
 }

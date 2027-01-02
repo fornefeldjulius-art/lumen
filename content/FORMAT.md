@@ -18,6 +18,11 @@ Nach jeder Änderung: `node scripts/check-content.js` (0 Fehler nötig). Ein ein
 Das Skript meldet auch schiefe Texte: „Jahr(en)“ oder „Tag(e)“, zwei Punkte hintereinander, „In welchem Jahr:“ und „steigt von 20 auf 18“.
 Erlaubt sind „Schulleiter(in)“ und „Freiwillige(r)“. Jede Frage ist ein ganzer Satz und allein verständlich, denn Aufgaben kommen gemischt.
 
+**Auswahlfragen:** Die richtige Antwort darf nicht an ihrer Länge zu erkennen sein. In jedem Paket ist sie bei höchstens 35 % der Fragen die längste und
+bei höchstens 10 % mehr als anderthalbmal so lang wie die längste falsche, sonst meldet das Skript einen Fehler. Also: richtige Antwort kurz, der Rest
+kommt in die Erklärung. Falsche Antworten sind echte Verwechslungen, eindeutig falsch und etwa gleich lang. Achtung beim Kürzen: Kurze Antworten kann man
+auch eintippen („Freie Antwort“). Gibt es zwei richtige Wörter, bleiben beide stehen, zum Beispiel „eigentlich / tatsächlich“.
+
 ## Paket
 
 ```json

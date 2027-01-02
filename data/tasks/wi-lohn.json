@@ -67,13 +67,13 @@
    "modus": "kopf",
    "q": "Was ist der Nettolohn?",
    "options": [
-    "der ausgezahlte Lohn nach Steuern und Sozialabgaben",
-    "der Lohn vor Abzügen",
-    "nur das Trinkgeld",
-    "die Rente"
+    "der Lohn nach allen Abzügen",
+    "der Lohn vor allen Abzügen",
+    "der Lohn für Überstunden",
+    "der Lohn ohne Urlaubsgeld"
    ],
    "answer": 0,
-   "explain": "Brutto minus Abzüge = Netto."
+   "explain": "Abgezogen werden Steuern und Sozialabgaben: Brutto minus Abzüge = Netto."
   },
   {
    "id": "wlo07",
@@ -97,13 +97,13 @@
    "modus": "kopf",
    "q": "Was ist ein Tarifvertrag?",
    "options": [
-    "ein Vertrag zwischen Gewerkschaften und Arbeitgebern über Lohn und Arbeitsbedingungen",
-    "ein Handyvertrag",
-    "ein Mietvertrag",
-    "ein Kaufvertrag"
+    "ein Vertrag mit einer Gewerkschaft über Löhne",
+    "ein Vertrag zwischen Chef und einzelnem Angestellten",
+    "ein Gesetz, das den Lohn für alle Berufe festlegt",
+    "ein Vertrag über die Gebühren für Handy und Internet"
    ],
    "answer": 0,
-   "explain": "Er gilt für viele Beschäftigte einer Branche."
+   "explain": "Die andere Seite sind die Arbeitgeber. Er regelt auch die Arbeitsbedingungen und gilt für viele Beschäftigte einer Branche."
   },
   {
    "id": "wlo09",
@@ -144,10 +144,10 @@
    "modus": "kopf",
    "q": "Was ist das Prinzip der Rentenversicherung (Generationenvertrag)?",
    "options": [
-    "Die heutigen Beschäftigten zahlen die Renten der heutigen Rentner.",
-    "Jeder spart nur für sich.",
-    "Der Staat druckt Geld für Renten.",
-    "Rentner zahlen für Kinder."
+    "Die Beschäftigten zahlen die Renten von heute.",
+    "Jeder spart auf einem eigenen Konto für seine Rente.",
+    "Jede Familie sorgt selbst für ihre Großeltern.",
+    "Die Rentner zahlen die Ausbildung der Jungen."
    ],
    "answer": 0,
    "explain": "Durch mehr Ältere und weniger Junge kommt das System unter Druck."
@@ -159,13 +159,13 @@
    "modus": "kopf",
    "q": "Wofür zahlt man Lohnsteuer?",
    "options": [
-    "Sie ist eine Form der Einkommensteuer auf Arbeitslohn.",
-    "für die Straßenreinigung allein",
-    "für den Arbeitgeber",
-    "nur für Minijobs"
+    "für den eigenen Arbeitslohn",
+    "für jeden Einkauf im Laden",
+    "für die eigene Krankenkasse",
+    "für das Geld auf dem Sparkonto"
    ],
    "answer": 0,
-   "explain": "Steuern finanzieren Schulen, Straßen, Polizei und mehr."
+   "explain": "Sie ist eine Form der Einkommensteuer. Steuern finanzieren Schulen, Straßen, Polizei und mehr."
   },
   {
    "id": "wlo13",
@@ -174,13 +174,13 @@
    "modus": "kopf",
    "q": "Was ist eine Gewerkschaft?",
    "options": [
-    "ein Zusammenschluss von Arbeitnehmern zur Vertretung ihrer Interessen",
-    "ein Arbeitgeberverband",
-    "eine Bank",
-    "eine Partei"
+    "ein Zusammenschluss von Beschäftigten",
+    "ein Zusammenschluss von Arbeitgebern",
+    "eine Behörde, die Arbeit vermittelt",
+    "eine Abteilung in einer großen Firma"
    ],
    "answer": 0,
-   "explain": "Bekannte Gewerkschaften: IG Metall, ver.di, GEW."
+   "explain": "Sie vertritt die Interessen der Arbeitnehmer. Bekannte Gewerkschaften: IG Metall, ver.di, GEW."
   },
   {
    "id": "wlo14",
@@ -205,13 +205,13 @@
    "modus": "kopf",
    "q": "Was ist ein Arbeitsvertrag?",
    "options": [
-    "eine Vereinbarung über Arbeit, Lohn und Arbeitszeit",
-    "ein Mietvertrag",
-    "ein Zeugnis",
-    "eine Kündigung"
+    "eine Vereinbarung über Arbeit und Lohn",
+    "eine Beurteilung der Arbeit durch den Chef",
+    "eine Bewerbung um eine freie Stelle",
+    "eine Liste der Regeln für alle Betriebe"
    ],
    "answer": 0,
-   "explain": "Er sollte schriftlich festgehalten werden."
+   "explain": "Er sollte schriftlich festgehalten werden. Auch die Arbeitszeit steht darin."
   },
   {
    "id": "wlo16",
@@ -278,12 +278,12 @@
    "q": "Wer einen Minijob hat, muss nie Abgaben zahlen.",
    "answer": false,
    "reasons": [
-    "Bei Minijobs gibt es Pauschalabgaben (vor allem vom Arbeitgeber) und Rentenversicherungspflicht mit Befreiungsmöglichkeit.",
-    "Minijobs sind komplett abgabenfrei für alle.",
-    "Minijobs sind verboten."
+    "Auch im Minijob fallen Abgaben an.",
+    "Im Minijob zahlt man so viel wie in Vollzeit.",
+    "Im Minijob zahlt man erst ab dem zweiten Jahr."
    ],
    "reason": 0,
-   "explain": "Für Beschäftigte bleibt das Geld meist brutto gleich netto.",
+   "explain": "Es gibt Pauschalabgaben (vor allem vom Arbeitgeber) und eine Rentenversicherungspflicht, von der man sich befreien lassen kann. Für Beschäftigte bleibt das Geld meist brutto gleich netto.",
    "geprueft": "2027-01"
   },
   {

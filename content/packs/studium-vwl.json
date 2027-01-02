@@ -24,13 +24,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Grundproblem der Wirtschaft?",
      "optionen": [
-      "Knappheit: Bedürfnisse sind größer als die verfügbaren Güter.",
-      "Es gibt zu viele Güter.",
-      "Menschen haben keine Bedürfnisse.",
-      "Geld ist unbegrenzt."
+      "Die Güter reichen nicht für alle Bedürfnisse.",
+      "Der Staat gibt mehr Geld aus, als er einnimmt.",
+      "Die Unternehmen stellen mehr her, als sie verkaufen.",
+      "Das Geld verliert mit der Zeit an Wert."
      ],
-     "loesung": "Knappheit: Bedürfnisse sind größer als die verfügbaren Güter.",
-     "erklaerung": "Darum muss man wählen."
+     "loesung": "Die Güter reichen nicht für alle Bedürfnisse.",
+     "erklaerung": "Das nennt man Knappheit. Darum muss man wählen."
     },
     {
      "id": "vwgb-002",
@@ -40,12 +40,12 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Opportunitätskosten?",
      "optionen": [
-      "der entgangene Nutzen der besten nicht gewählten Alternative",
-      "die Kosten für Gelegenheitsjobs",
-      "die Fixkosten",
-      "Steuern"
+      "der Nutzen der besten nicht gewählten Alternative",
+      "alle Kosten, die bei einer Entscheidung bar bezahlt werden",
+      "Kosten, die unabhängig von der Menge anfallen",
+      "Kosten, die schon entstanden und verloren sind"
      ],
-     "loesung": "der entgangene Nutzen der besten nicht gewählten Alternative",
+     "loesung": "der Nutzen der besten nicht gewählten Alternative",
      "erklaerung": "Beispiel: Studieren statt Arbeiten kostet den entgangenen Lohn."
     },
     {
@@ -119,9 +119,9 @@
      "frage": "Welche Sektoren hat der einfache Wirtschaftskreislauf?",
      "optionen": [
       "private Haushalte und Unternehmen",
-      "Staat und Ausland",
-      "Banken und Börse",
-      "nur Unternehmen"
+      "Unternehmen und Staat",
+      "Banken und private Haushalte",
+      "Inland und Ausland"
      ],
      "loesung": "private Haushalte und Unternehmen",
      "erklaerung": "Erweitert: Staat, Banken (Vermögensänderung), Ausland."
@@ -134,13 +134,13 @@
      "hilfsmittel": "mit",
      "frage": "Was fließt im einfachen Wirtschaftskreislauf von Haushalten zu Unternehmen (Güterstrom)?",
      "optionen": [
-      "Produktionsfaktoren wie Arbeit",
-      "Konsumgüter",
-      "Löhne",
-      "Steuern"
+      "die Arbeitskraft der Menschen",
+      "Waren und Dienstleistungen",
+      "Löhne und andere Einkommen",
+      "Ausgaben für den täglichen Konsum"
      ],
-     "loesung": "Produktionsfaktoren wie Arbeit",
-     "erklaerung": "Geldstrom in Gegenrichtung: Einkommen."
+     "loesung": "die Arbeitskraft der Menschen",
+     "erklaerung": "Arbeit ist ein Produktionsfaktor. Geldstrom in Gegenrichtung: Einkommen."
     },
     {
      "id": "vwgb-008",
@@ -193,13 +193,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Arbeitsteilung?",
      "optionen": [
-      "die Zerlegung der Produktion in Teilaufgaben, die von Spezialisten erledigt werden",
-      "gleiche Arbeit für alle",
-      "Teilzeitarbeit",
-      "Arbeit ohne Lohn"
+      "Jeder übernimmt nur einen Teil der Produktion.",
+      "Mehrere Personen teilen sich eine volle Stelle.",
+      "Der Lohn wird gleichmäßig auf alle aufgeteilt.",
+      "Jeder stellt ein Produkt von Anfang bis Ende her."
      ],
-     "loesung": "die Zerlegung der Produktion in Teilaufgaben, die von Spezialisten erledigt werden",
-     "erklaerung": "Steigert Produktivität, schafft aber Abhängigkeiten."
+     "loesung": "Jeder übernimmt nur einen Teil der Produktion.",
+     "erklaerung": "Spezialisten erledigen die Teilaufgaben. Das steigert die Produktivität, schafft aber Abhängigkeiten."
     },
     {
      "id": "vwgb-011",
@@ -209,13 +209,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Mikroökonomie?",
      "optionen": [
-      "die Lehre vom Verhalten einzelner Haushalte und Unternehmen auf Märkten",
-      "die Lehre von der ganzen Volkswirtschaft",
-      "die Lehre vom Geld allein",
-      "die Lehre von kleinen Ländern"
+      "die Lehre von einzelnen Haushalten und Unternehmen",
+      "die Lehre von der gesamten Wirtschaft eines Landes",
+      "die Lehre von der Buchführung in kleinen Betrieben",
+      "die Lehre vom Handel zwischen verschiedenen Ländern"
      ],
-     "loesung": "die Lehre vom Verhalten einzelner Haushalte und Unternehmen auf Märkten",
-     "erklaerung": "Makroökonomie betrachtet Gesamtgrößen wie BIP und Inflation."
+     "loesung": "die Lehre von einzelnen Haushalten und Unternehmen",
+     "erklaerung": "Sie untersucht ihr Verhalten auf Märkten. Makroökonomie betrachtet Gesamtgrößen wie BIP und Inflation."
     },
     {
      "id": "vwgb-012",
@@ -225,13 +225,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Makroökonomie?",
      "optionen": [
-      "die Betrachtung gesamtwirtschaftlicher Größen wie BIP, Inflation und Arbeitslosigkeit",
-      "das Verhalten einzelner Käufer",
-      "die Kostenrechnung eines Betriebs",
-      "die Buchführung"
+      "die Lehre von der gesamten Wirtschaft",
+      "die Lehre vom Verhalten einzelner Käufer",
+      "die Lehre von den Kosten in Großbetrieben",
+      "die Lehre vom Preis auf einem einzelnen Markt"
      ],
-     "loesung": "die Betrachtung gesamtwirtschaftlicher Größen wie BIP, Inflation und Arbeitslosigkeit",
-     "erklaerung": "Mikro: einzelne Märkte."
+     "loesung": "die Lehre von der gesamten Wirtschaft",
+     "erklaerung": "Sie betrachtet Größen wie BIP, Inflation und Arbeitslosigkeit. Mikro: einzelne Märkte."
     },
     {
      "id": "vwgb-013",
@@ -241,13 +241,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Homo oeconomicus?",
      "optionen": [
-      "ein Modellmensch, der rational und eigennützig seinen Nutzen maximiert",
-      "ein Wirtschaftsminister",
-      "ein Unternehmen",
-      "ein realer Durchschnittsmensch"
+      "ein Modellmensch, der nur seinen Nutzen maximiert",
+      "ein Durchschnittsmensch, wie ihn Umfragen beschreiben",
+      "ein Unternehmer, der auf Umwelt und Soziales achtet",
+      "ein Mensch, der beim Kaufen seinen Gefühlen folgt"
      ],
-     "loesung": "ein Modellmensch, der rational und eigennützig seinen Nutzen maximiert",
-     "erklaerung": "Die Verhaltensökonomie zeigt Abweichungen davon."
+     "loesung": "ein Modellmensch, der nur seinen Nutzen maximiert",
+     "erklaerung": "Er entscheidet immer rational und eigennützig. Die Verhaltensökonomie zeigt Abweichungen davon."
     },
     {
      "id": "vwgb-014",
@@ -257,13 +257,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die soziale Marktwirtschaft?",
      "optionen": [
-      "eine Marktwirtschaft mit staatlichem Rahmen für Wettbewerb und sozialen Ausgleich",
-      "eine Planwirtschaft",
-      "eine Wirtschaft ohne Staat",
-      "eine Wirtschaft ohne Geld"
+      "Wettbewerb mit sozialem Ausgleich",
+      "staatliche Planung mit festen Preisen",
+      "Wettbewerb ohne Eingriffe des Staates",
+      "gleiche Einkommen für alle Beschäftigten"
      ],
-     "loesung": "eine Marktwirtschaft mit staatlichem Rahmen für Wettbewerb und sozialen Ausgleich",
-     "erklaerung": "In der Bundesrepublik u. a. mit Ludwig Erhard verbunden."
+     "loesung": "Wettbewerb mit sozialem Ausgleich",
+     "erklaerung": "Der Staat setzt den Rahmen. In der Bundesrepublik u. a. mit Ludwig Erhard verbunden."
     },
     {
      "id": "vwgb-015",
@@ -296,13 +296,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die Produktionsmöglichkeitenkurve?",
      "optionen": [
-      "alle effizienten Kombinationen zweier Güter, die mit gegebenen Ressourcen hergestellt werden können",
-      "die Nachfrage nach einem Gut",
-      "den Preis eines Gutes",
-      "die Inflation"
+      "welche Mengen zweier Güter höchstens möglich sind",
+      "welche Menge eines Gutes die Käufer bei jedem Preis wollen",
+      "wie die Kosten mit der hergestellten Menge steigen",
+      "wie sich die Produktion im Lauf der Jahre entwickelt"
      ],
-     "loesung": "alle effizienten Kombinationen zweier Güter, die mit gegebenen Ressourcen hergestellt werden können",
-     "erklaerung": "Mehr vom einen Gut bedeutet weniger vom anderen."
+     "loesung": "welche Mengen zweier Güter höchstens möglich sind",
+     "erklaerung": "Auf der Kurve werden die gegebenen Ressourcen voll genutzt. Mehr vom einen Gut bedeutet weniger vom anderen."
     },
     {
      "id": "vwgb-017",
@@ -312,13 +312,13 @@
      "hilfsmittel": "mit",
      "frage": "Freie Güter wie Luft haben auf Märkten normalerweise einen Preis.",
      "optionen": [
-      "Sie sind nicht knapp, daher bildet sich kein Preis.",
-      "Alle Güter haben einen Preis.",
-      "Luft wird an der Börse gehandelt."
+      "Es ist genug davon für alle da.",
+      "Der Staat bezahlt sie für alle Bürger.",
+      "Man braucht sie nicht zum Leben."
      ],
-     "begruendung": "Sie sind nicht knapp, daher bildet sich kein Preis.",
+     "begruendung": "Es ist genug davon für alle da.",
      "loesung": false,
-     "erklaerung": "Saubere Luft kann aber knapp werden."
+     "erklaerung": "Sie sind nicht knapp, daher bildet sich kein Preis. Saubere Luft kann aber knapp werden."
     },
     {
      "id": "vwgb-018",
@@ -328,12 +328,12 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Bedürfnisse im Sinne der VWL?",
      "optionen": [
-      "Mangelempfindungen mit dem Wunsch, sie zu beseitigen",
-      "Geldbeträge",
-      "Produkte",
-      "Gesetze"
+      "ein Mangel, den man beseitigen möchte",
+      "die Menge, die man am Markt wirklich kauft",
+      "das Geld, das man zum Ausgeben hat",
+      "die Waren, die ein Haushalt besitzt"
      ],
-     "loesung": "Mangelempfindungen mit dem Wunsch, sie zu beseitigen",
+     "loesung": "ein Mangel, den man beseitigen möchte",
      "erklaerung": "Mit Kaufkraft werden sie zum Bedarf, am Markt zur Nachfrage."
     },
     {
@@ -358,12 +358,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ökonomische Effizienz (Pareto-Effizienz)?",
      "optionen": [
-      "Niemand kann besser gestellt werden, ohne dass ein anderer schlechter gestellt wird.",
-      "Alle haben gleich viel.",
-      "Der Staat bestimmt alles.",
-      "Die Preise sind null."
+      "Keiner gewinnt mehr, ohne dass ein anderer verliert.",
+      "Alle haben am Ende genau gleich viel Einkommen und Güter.",
+      "Jeder Mensch bekommt genau das, was er braucht.",
+      "Die Unternehmen machen den höchsten möglichen Gewinn."
      ],
-     "loesung": "Niemand kann besser gestellt werden, ohne dass ein anderer schlechter gestellt wird.",
+     "loesung": "Keiner gewinnt mehr, ohne dass ein anderer verliert.",
      "erklaerung": "Effizienz sagt nichts über Gerechtigkeit aus."
     }
    ]
@@ -384,13 +384,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verläuft eine normale Nachfragekurve?",
      "optionen": [
-      "fallend: je höher der Preis, desto geringer die Nachfrage",
+      "fallend",
       "steigend",
       "waagerecht",
       "senkrecht"
      ],
-     "loesung": "fallend: je höher der Preis, desto geringer die Nachfrage",
-     "erklaerung": "Gesetz der Nachfrage."
+     "loesung": "fallend",
+     "erklaerung": "Je höher der Preis, desto geringer die Nachfrage (Gesetz der Nachfrage)."
     },
     {
      "id": "vwan-002",
@@ -400,13 +400,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verläuft eine normale Angebotskurve?",
      "optionen": [
-      "steigend: je höher der Preis, desto größer das Angebot",
+      "steigend",
       "fallend",
       "waagerecht",
-      "kreisförmig"
+      "senkrecht"
      ],
-     "loesung": "steigend: je höher der Preis, desto größer das Angebot",
-     "erklaerung": "Höhere Preise lohnen mehr Produktion."
+     "loesung": "steigend",
+     "erklaerung": "Je höher der Preis, desto größer das Angebot. Höhere Preise lohnen mehr Produktion."
     },
     {
      "id": "vwan-003",
@@ -608,12 +608,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Zahlungsbereitschaft?",
      "optionen": [
-      "der höchste Preis, den ein Käufer für ein Gut zu zahlen bereit ist",
-      "der Marktpreis",
-      "der niedrigste Preis",
-      "das Einkommen"
+      "der höchste Preis, den jemand zahlen würde",
+      "der Preis, den jemand am Ende wirklich zahlt",
+      "die Fähigkeit, Schulden pünktlich zu zahlen",
+      "der Preis, den ein Verkäufer mindestens haben will"
      ],
-     "loesung": "der höchste Preis, den ein Käufer für ein Gut zu zahlen bereit ist",
+     "loesung": "der höchste Preis, den jemand zahlen würde",
      "erklaerung": "Grundlage der Nachfragekurve."
     },
     {
@@ -624,12 +624,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Giffen-Gut?",
      "optionen": [
-      "ein seltenes Gut, dessen Nachfrage bei steigendem Preis steigt",
-      "ein Luxusgut",
-      "ein freies Gut",
-      "ein Komplementärgut"
+      "Es wird mehr gekauft, wenn es teurer wird.",
+      "Es wird mehr gekauft, wenn das Einkommen steigt.",
+      "Es wird nur zusammen mit einem anderen Gut gekauft.",
+      "Es ist in unbegrenzter Menge kostenlos da."
      ],
-     "loesung": "ein seltenes Gut, dessen Nachfrage bei steigendem Preis steigt",
+     "loesung": "Es wird mehr gekauft, wenn es teurer wird.",
      "erklaerung": "Ausnahme vom Gesetz der Nachfrage, empirisch sehr selten."
     },
     {
@@ -682,13 +682,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie wirkt sich eine erwartete Preiserhöhung in der Zukunft auf die heutige Nachfrage aus?",
      "optionen": [
-      "Sie steigt heute tendenziell (Vorzieheffekt).",
-      "Sie sinkt immer.",
-      "Sie bleibt immer gleich.",
-      "Sie verschwindet."
+      "Sie steigt meist schon heute.",
+      "Sie sinkt meist schon heute.",
+      "Sie ändert sich erst in der Zukunft.",
+      "Sie bleibt gleich, nur das Angebot steigt."
      ],
-     "loesung": "Sie steigt heute tendenziell (Vorzieheffekt).",
-     "erklaerung": "Erwartungen verschieben die Nachfragekurve."
+     "loesung": "Sie steigt meist schon heute.",
+     "erklaerung": "Das heißt Vorzieheffekt. Erwartungen verschieben die Nachfragekurve."
     }
    ]
   },
@@ -840,13 +840,13 @@
      "hilfsmittel": "mit",
      "frage": "Was passiert bei einem Preis über dem Gleichgewichtspreis?",
      "optionen": [
-      "Es entsteht ein Angebotsüberhang, der Preis sinkt tendenziell.",
-      "Es entsteht ein Nachfrageüberhang.",
-      "Nichts.",
-      "Der Preis steigt weiter."
+      "Das Angebot ist größer als die Nachfrage.",
+      "Die Nachfrage ist größer als das Angebot.",
+      "Angebot und Nachfrage sind gleich groß.",
+      "Der Preis steigt von selbst immer weiter an."
      ],
-     "loesung": "Es entsteht ein Angebotsüberhang, der Preis sinkt tendenziell.",
-     "erklaerung": "Der Markt räumt sich durch Preisanpassung."
+     "loesung": "Das Angebot ist größer als die Nachfrage.",
+     "erklaerung": "Bei diesem Angebotsüberhang sinkt der Preis tendenziell. Der Markt räumt sich durch Preisanpassung."
     },
     {
      "id": "vwgg-012",
@@ -856,13 +856,13 @@
      "hilfsmittel": "mit",
      "frage": "Wozu führt ein wirksamer Höchstpreis (unter dem Gleichgewicht)?",
      "optionen": [
-      "zu einem Nachfrageüberhang (Knappheit, Schlangen, Schwarzmarkt)",
+      "zu einem Nachfrageüberhang",
       "zu einem Angebotsüberhang",
-      "zu höheren Preisen",
-      "zu keinem Effekt"
+      "zu einem höheren Marktpreis",
+      "zu einer größeren verkauften Menge"
      ],
-     "loesung": "zu einem Nachfrageüberhang (Knappheit, Schlangen, Schwarzmarkt)",
-     "erklaerung": "Beispiel: Mietpreisbremse wird so diskutiert."
+     "loesung": "zu einem Nachfrageüberhang",
+     "erklaerung": "Die Folge sind Knappheit, Schlangen oder ein Schwarzmarkt. Als Beispiel wird oft die Mietpreisbremse genannt."
     },
     {
      "id": "vwgg-013",
@@ -888,13 +888,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Konsumentenrente?",
      "optionen": [
-      "die Differenz zwischen Zahlungsbereitschaft und tatsächlichem Preis, summiert über alle Käufer",
-      "der Gewinn der Unternehmen",
-      "die Rente von Konsumenten",
-      "die Mehrwertsteuer"
+      "was Käufer weniger zahlen, als sie zahlen würden",
+      "was Verkäufer mehr bekommen, als sie mindestens verlangen",
+      "was Haushalte im Alter vom Staat bekommen",
+      "was Käufer insgesamt für ein Gut ausgeben"
      ],
-     "loesung": "die Differenz zwischen Zahlungsbereitschaft und tatsächlichem Preis, summiert über alle Käufer",
-     "erklaerung": "Produzentenrente: Preis minus Mindestpreis der Anbieter."
+     "loesung": "was Käufer weniger zahlen, als sie zahlen würden",
+     "erklaerung": "Es ist die Zahlungsbereitschaft minus Preis, summiert über alle Käufer. Produzentenrente: Preis minus Mindestpreis der Anbieter."
     },
     {
      "id": "vwgg-015",
@@ -915,13 +915,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie wirkt eine Mengensteuer auf den Anbieter im Modell?",
      "optionen": [
-      "Die Angebotskurve verschiebt sich nach oben (links); der Preis steigt, die Menge sinkt.",
-      "Die Nachfragekurve verschwindet.",
-      "Der Preis sinkt immer.",
-      "Es ändert sich nichts."
+      "Der Preis steigt und die Menge sinkt.",
+      "Der Preis sinkt und die Menge steigt.",
+      "Der Preis steigt und die Menge bleibt gleich.",
+      "Der Preis bleibt gleich und die Menge sinkt."
      ],
-     "loesung": "Die Angebotskurve verschiebt sich nach oben (links); der Preis steigt, die Menge sinkt.",
-     "erklaerung": "Die Last teilen sich Käufer und Verkäufer je nach Elastizität."
+     "loesung": "Der Preis steigt und die Menge sinkt.",
+     "erklaerung": "Die Angebotskurve verschiebt sich nach oben (links). Die Last teilen sich Käufer und Verkäufer je nach Elastizität."
     },
     {
      "id": "vwgg-017",
@@ -947,13 +947,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Wohlfahrtsverlust (Deadweight Loss)?",
      "optionen": [
-      "der Verlust an Konsumenten- und Produzentenrente, wenn die Menge vom Gleichgewicht abweicht",
-      "der Gewinn des Staates",
-      "die Inflation",
-      "die Arbeitslosigkeit"
+      "Nutzen, der Käufern und Verkäufern entgeht",
+      "Steuern, die dem Staat durch Betrug entgehen",
+      "Gewinn, der von Verkäufern zu Käufern wandert",
+      "Geld, das durch Inflation an Wert verliert"
      ],
-     "loesung": "der Verlust an Konsumenten- und Produzentenrente, wenn die Menge vom Gleichgewicht abweicht",
-     "erklaerung": "Entsteht z. B. durch Steuern oder Höchstpreise."
+     "loesung": "Nutzen, der Käufern und Verkäufern entgeht",
+     "erklaerung": "Konsumenten- und Produzentenrente gehen verloren, wenn die Menge vom Gleichgewicht abweicht, z. B. durch Steuern oder Höchstpreise."
     },
     {
      "id": "vwgg-019",
@@ -1117,13 +1117,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet |ε| > 1?",
      "optionen": [
-      "Die Nachfrage ist elastisch: die Menge reagiert stärker als der Preis.",
-      "Die Nachfrage ist unelastisch.",
-      "Die Nachfrage reagiert gar nicht.",
-      "Der Preis ist negativ."
+      "Die Menge reagiert stärker als der Preis.",
+      "Die Menge reagiert schwächer als der Preis.",
+      "Menge und Preis ändern sich gleich stark.",
+      "Die Menge reagiert überhaupt nicht."
      ],
-     "loesung": "Die Nachfrage ist elastisch: die Menge reagiert stärker als der Preis.",
-     "erklaerung": "|ε| < 1: unelastisch."
+     "loesung": "Die Menge reagiert stärker als der Preis.",
+     "erklaerung": "Die Nachfrage ist dann elastisch. |ε| < 1: unelastisch."
     },
     {
      "id": "vwel-010",
@@ -1149,13 +1149,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie verändert sich der Umsatz bei elastischer Nachfrage, wenn der Preis steigt?",
      "optionen": [
-      "Er sinkt, weil die Menge stärker zurückgeht.",
+      "Er sinkt.",
       "Er steigt.",
-      "Er bleibt immer gleich.",
-      "Er verdoppelt sich."
+      "Er bleibt gleich.",
+      "Er steigt erst und fällt dann."
      ],
-     "loesung": "Er sinkt, weil die Menge stärker zurückgeht.",
-     "erklaerung": "Bei unelastischer Nachfrage steigt der Umsatz."
+     "loesung": "Er sinkt.",
+     "erklaerung": "Die Menge geht stärker zurück, als der Preis steigt. Bei unelastischer Nachfrage steigt der Umsatz."
     },
     {
      "id": "vwel-012",
@@ -1165,12 +1165,12 @@
      "hilfsmittel": "mit",
      "frage": "Was misst die Kreuzpreiselastizität?",
      "optionen": [
-      "wie die Nachfrage nach Gut A auf eine Preisänderung bei Gut B reagiert",
-      "wie das Angebot auf Steuern reagiert",
-      "die Elastizität eines Kreuzes",
-      "die Einkommensänderung"
+      "wie der Preis von B die Nachfrage nach A ändert",
+      "wie das Einkommen die Nachfrage nach A ändert",
+      "wie der Preis von A die Nachfrage nach A ändert",
+      "wie der Preis von A das Angebot von A ändert"
      ],
-     "loesung": "wie die Nachfrage nach Gut A auf eine Preisänderung bei Gut B reagiert",
+     "loesung": "wie der Preis von B die Nachfrage nach A ändert",
      "erklaerung": "Positiv: Substitute. Negativ: Komplemente."
     },
     {
@@ -1181,12 +1181,12 @@
      "hilfsmittel": "mit",
      "frage": "Was misst die Einkommenselastizität?",
      "optionen": [
-      "wie die Nachfrage auf Einkommensänderungen reagiert",
-      "wie Preise auf Löhne reagieren",
-      "die Steuerlast",
-      "die Inflation"
+      "wie die Nachfrage auf das Einkommen reagiert",
+      "wie die Nachfrage auf den eigenen Preis reagiert",
+      "wie die Löhne auf höhere Preise reagieren",
+      "wie das Angebot auf höhere Löhne reagiert"
      ],
-     "loesung": "wie die Nachfrage auf Einkommensänderungen reagiert",
+     "loesung": "wie die Nachfrage auf das Einkommen reagiert",
      "erklaerung": "Negativ bei inferioren Gütern, über 1 bei Luxusgütern."
     },
     {
@@ -1240,13 +1240,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum besteuert der Staat gern Güter mit unelastischer Nachfrage (z. B. Tabak)?",
      "optionen": [
-      "Die Menge geht kaum zurück, daher bleiben die Steuereinnahmen hoch.",
-      "Weil sie billig sind.",
-      "Weil niemand sie kauft.",
-      "Weil die Elastizität 0 immer gut ist."
+      "Die Menge geht kaum zurück.",
+      "Die Menge geht besonders stark zurück.",
+      "Die Hersteller zahlen die Steuer allein.",
+      "Der Preis ändert sich durch die Steuer nicht."
      ],
-     "loesung": "Die Menge geht kaum zurück, daher bleiben die Steuereinnahmen hoch.",
-     "erklaerung": "Lenkungs- und Einnahmeziel können sich widersprechen."
+     "loesung": "Die Menge geht kaum zurück.",
+     "erklaerung": "Daher bleiben die Steuereinnahmen hoch. Lenkungs- und Einnahmeziel können sich widersprechen."
     },
     {
      "id": "vwel-018",
@@ -1388,13 +1388,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Merkmale eines vollkommenen Marktes?",
      "optionen": [
-      "homogene Güter, vollständige Information, keine Präferenzen, schnelle Reaktion",
-      "ein Anbieter",
-      "unterschiedliche Preise für gleiche Güter",
-      "geheime Preise"
+      "gleiche Güter und volle Information",
+      "viele Marken und starke Werbung",
+      "ein Anbieter und viele Nachfrager",
+      "verschiedene Preise für dasselbe Gut"
      ],
-     "loesung": "homogene Güter, vollständige Information, keine Präferenzen, schnelle Reaktion",
-     "erklaerung": "Ein Modell, real kaum erfüllt; Börsen kommen ihm nahe."
+     "loesung": "gleiche Güter und volle Information",
+     "erklaerung": "Dazu keine Vorlieben und schnelle Reaktion. Ein Modell, real kaum erfüllt; Börsen kommen ihm nahe."
     },
     {
      "id": "vwmf-006",
@@ -1404,12 +1404,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Kartell?",
      "optionen": [
-      "eine Absprache zwischen Unternehmen, um den Wettbewerb zu beschränken",
-      "eine Fusion",
-      "ein Staatsbetrieb",
-      "eine Gewerkschaft"
+      "Unternehmen sprechen sich gegen den Wettbewerb ab.",
+      "Unternehmen schließen sich zu einer neuen Firma zusammen.",
+      "Ein Unternehmen beherrscht den ganzen Markt allein.",
+      "Unternehmen gründen einen Verband für ihre Branche."
      ],
-     "loesung": "eine Absprache zwischen Unternehmen, um den Wettbewerb zu beschränken",
+     "loesung": "Unternehmen sprechen sich gegen den Wettbewerb ab.",
      "erklaerung": "In Deutschland grundsätzlich verboten (GWB)."
     },
     {
@@ -1436,13 +1436,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum setzt ein Monopolist im Modell einen höheren Preis als bei vollkommenem Wettbewerb?",
      "optionen": [
-      "Er maximiert seinen Gewinn, indem er die Menge verknappt (Grenzerlös = Grenzkosten).",
-      "Weil er muss.",
-      "Weil der Staat es verlangt.",
-      "Weil er keine Kosten hat."
+      "Mit weniger Menge macht er mehr Gewinn.",
+      "Er will möglichst viele Stück verkaufen.",
+      "Er hat im Modell höhere Kosten pro Stück.",
+      "Der Staat schreibt ihm den Preis vor."
      ],
-     "loesung": "Er maximiert seinen Gewinn, indem er die Menge verknappt (Grenzerlös = Grenzkosten).",
-     "erklaerung": "Folge: Wohlfahrtsverlust."
+     "loesung": "Mit weniger Menge macht er mehr Gewinn.",
+     "erklaerung": "Er verknappt die Menge, bis Grenzerlös = Grenzkosten gilt. Folge: Wohlfahrtsverlust."
     },
     {
      "id": "vwmf-009",
@@ -1452,13 +1452,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein natürliches Monopol?",
      "optionen": [
-      "ein Markt, in dem ein einziger Anbieter am günstigsten produziert, z. B. Stromnetze",
-      "ein Markt für Naturprodukte",
-      "ein verbotenes Kartell",
-      "ein Polypol"
+      "Ein einziger Anbieter ist am günstigsten.",
+      "Ein Anbieter hat die bekannteste Marke von allen.",
+      "Ein Anbieter hat alle anderen aufgekauft.",
+      "Ein Gesetz verbietet weitere Anbieter."
      ],
-     "loesung": "ein Markt, in dem ein einziger Anbieter am günstigsten produziert, z. B. Stromnetze",
-     "erklaerung": "Hohe Fixkosten, sinkende Durchschnittskosten."
+     "loesung": "Ein einziger Anbieter ist am günstigsten.",
+     "erklaerung": "Beispiel: Stromnetze. Hohe Fixkosten, sinkende Durchschnittskosten."
     },
     {
      "id": "vwmf-010",
@@ -1484,12 +1484,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Preisführer im Oligopol?",
      "optionen": [
-      "ein Anbieter, dessen Preisänderungen die anderen folgen",
-      "der billigste Anbieter immer",
-      "eine Behörde",
-      "ein Kunde"
+      "Die anderen folgen seinen Preisen.",
+      "Er hat immer die niedrigsten Preise.",
+      "Er muss seine Preise genehmigen lassen.",
+      "Er passt sich den Preisen der anderen an."
      ],
-     "loesung": "ein Anbieter, dessen Preisänderungen die anderen folgen",
+     "loesung": "Die anderen folgen seinen Preisen.",
      "erklaerung": "Stillschweigende Abstimmung ist schwer nachzuweisen."
     },
     {
@@ -1516,13 +1516,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat Wettbewerb?",
      "optionen": [
-      "Er sorgt für niedrige Preise, Innovation und effiziente Verteilung von Ressourcen.",
-      "Er erhöht immer die Preise.",
-      "Er verhindert neue Produkte.",
-      "Er schafft Monopole."
+      "Er sorgt für niedrige Preise und neue Ideen.",
+      "Er sorgt dafür, dass alle Anbieter gleich groß sind.",
+      "Er garantiert jedem Anbieter einen festen Gewinn.",
+      "Er sorgt dafür, dass die Preise gleich bleiben."
      ],
-     "loesung": "Er sorgt für niedrige Preise, Innovation und effiziente Verteilung von Ressourcen.",
-     "erklaerung": "Darum schützt der Staat den Wettbewerb."
+     "loesung": "Er sorgt für niedrige Preise und neue Ideen.",
+     "erklaerung": "Ressourcen werden besser verteilt, Innovation lohnt sich. Darum schützt der Staat den Wettbewerb."
     },
     {
      "id": "vwmf-014",
@@ -1532,12 +1532,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Markt?",
      "optionen": [
-      "der Ort des Zusammentreffens von Angebot und Nachfrage",
-      "nur ein Wochenmarkt",
-      "ein Geschäft",
-      "eine Fabrik"
+      "Dort treffen Angebot und Nachfrage aufeinander.",
+      "Dort legt der Staat die Preise für Waren fest.",
+      "Dort werden Waren aus Rohstoffen hergestellt.",
+      "Dort lagern Händler Waren, bevor sie sie verkaufen."
      ],
-     "loesung": "der Ort des Zusammentreffens von Angebot und Nachfrage",
+     "loesung": "Dort treffen Angebot und Nachfrage aufeinander.",
      "erklaerung": "Auch virtuell, z. B. Online-Märkte."
     },
     {
@@ -1548,13 +1548,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Markteintrittsbarrieren?",
      "optionen": [
-      "Hindernisse für neue Anbieter, z. B. hohe Investitionen, Patente, Lizenzen",
-      "niedrige Preise",
-      "viele Kunden",
-      "offene Grenzen"
+      "Hindernisse für neue Anbieter",
+      "Vorteile für die ersten Käufer",
+      "zu hohe Preise für die Kunden",
+      "Regeln für den Ausstieg aus einem Markt"
      ],
-     "loesung": "Hindernisse für neue Anbieter, z. B. hohe Investitionen, Patente, Lizenzen",
-     "erklaerung": "Sie schützen bestehende Anbieter."
+     "loesung": "Hindernisse für neue Anbieter",
+     "erklaerung": "Zum Beispiel hohe Investitionen, Patente oder Lizenzen. Sie schützen bestehende Anbieter."
     },
     {
      "id": "vwmf-016",
@@ -1564,13 +1564,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist monopolistische Konkurrenz?",
      "optionen": [
-      "viele Anbieter mit leicht unterschiedlichen Produkten, die einen kleinen Preisspielraum haben",
-      "ein Anbieter ohne Konkurrenz",
-      "ein staatliches Monopol",
-      "ein Kartell"
+      "viele Anbieter mit leicht verschiedenen Produkten",
+      "viele Anbieter mit völlig gleichen Produkten",
+      "wenige große Anbieter, die sich gegenseitig beobachten",
+      "zwei Monopolisten, die um dieselben Kunden kämpfen"
      ],
-     "loesung": "viele Anbieter mit leicht unterschiedlichen Produkten, die einen kleinen Preisspielraum haben",
-     "erklaerung": "Beispiel: Restaurants, Friseure."
+     "loesung": "viele Anbieter mit leicht verschiedenen Produkten",
+     "erklaerung": "Jeder hat einen kleinen Preisspielraum. Beispiel: Restaurants, Friseure."
     },
     {
      "id": "vwmf-017",
@@ -1580,12 +1580,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „homogene Güter“?",
      "optionen": [
-      "gleichartige Güter, die aus Käufersicht austauschbar sind",
-      "Güter aus dem gleichen Land",
-      "Luxusgüter",
-      "Güter mit Marke"
+      "Güter, die für Käufer austauschbar sind",
+      "Güter, die sich gegenseitig ergänzen",
+      "Güter, die aus demselben Land stammen",
+      "Güter, die alle gleich viel kosten"
      ],
-     "loesung": "gleichartige Güter, die aus Käufersicht austauschbar sind",
+     "loesung": "Güter, die für Käufer austauschbar sind",
      "erklaerung": "Beispiel: Strom, Weizen einer Sorte."
     },
     {
@@ -1596,13 +1596,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Angebotsmonopol mit staatlicher Grundlage?",
      "optionen": [
-      "ein durch Gesetz geschütztes Monopol, z. B. früher das Postmonopol",
-      "ein Kartell",
-      "ein Polypol",
-      "eine Börse"
+      "ein durch Gesetz geschütztes Monopol",
+      "eine Absprache mehrerer Staatsbetriebe",
+      "ein Markt mit staatlichem Höchstpreis",
+      "ein Monopol durch niedrige Kosten"
      ],
-     "loesung": "ein durch Gesetz geschütztes Monopol, z. B. früher das Postmonopol",
-     "erklaerung": "Heute vielfach liberalisiert."
+     "loesung": "ein durch Gesetz geschütztes Monopol",
+     "erklaerung": "Ein Beispiel war früher das Postmonopol. Heute vielfach liberalisiert."
     },
     {
      "id": "vwmf-019",
@@ -1612,13 +1612,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Patent im Wettbewerb?",
      "optionen": [
-      "ein zeitlich begrenztes Schutzrecht für eine Erfindung, das ein vorübergehendes Monopol schafft",
-      "ein Kartellvertrag",
-      "eine Steuer",
-      "eine Werbung"
+      "ein Schutz für eine Erfindung auf Zeit",
+      "ein Schutz für einen Markennamen ohne Ende",
+      "eine Erlaubnis, sich mit anderen abzusprechen",
+      "eine Förderung des Staates für neue Firmen"
      ],
-     "loesung": "ein zeitlich begrenztes Schutzrecht für eine Erfindung, das ein vorübergehendes Monopol schafft",
-     "erklaerung": "Es soll Anreize für Innovation schaffen."
+     "loesung": "ein Schutz für eine Erfindung auf Zeit",
+     "erklaerung": "Es schafft ein vorübergehendes Monopol und soll so Anreize für Innovation schaffen."
     },
     {
      "id": "vwmf-020",
@@ -1628,13 +1628,13 @@
      "hilfsmittel": "mit",
      "frage": "Preisabsprachen zwischen Konkurrenten sind in Deutschland grundsätzlich verboten.",
      "optionen": [
-      "Sie schränken den Wettbewerb ein und werden vom Kartellamt mit Bußgeldern belegt.",
-      "Sie sind immer erlaubt.",
-      "Sie sind nur im Ausland verboten."
+      "Sie schalten den Wettbewerb aus.",
+      "Sie machen die Produkte zu billig.",
+      "Sie schaden nur den Herstellern selbst."
      ],
-     "begruendung": "Sie schränken den Wettbewerb ein und werden vom Kartellamt mit Bußgeldern belegt.",
+     "begruendung": "Sie schalten den Wettbewerb aus.",
      "loesung": true,
-     "erklaerung": "Gesetz gegen Wettbewerbsbeschränkungen (GWB)."
+     "erklaerung": "Das Kartellamt verhängt dafür Bußgelder. Gesetz gegen Wettbewerbsbeschränkungen (GWB)."
     }
    ]
   },
@@ -1812,12 +1812,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Leitzins?",
      "optionen": [
-      "ein Zinssatz der Zentralbank, zu dem Banken dort Geld leihen oder anlegen können",
-      "der Zins für Sparbücher",
-      "der Zins für Kreditkarten",
-      "die Inflationsrate"
+      "der Zins, zu dem Banken bei der Zentralbank Geld leihen oder anlegen",
+      "der Zins, den Banken ihren Kunden für Erspartes auf dem Tagesgeldkonto zahlen",
+      "der Zins, den der Staat für seine Schulden im Durchschnitt zahlt",
+      "der höchste Zins, den Banken für einen Kredit verlangen dürfen"
      ],
-     "loesung": "ein Zinssatz der Zentralbank, zu dem Banken dort Geld leihen oder anlegen können",
+     "loesung": "der Zins, zu dem Banken bei der Zentralbank Geld leihen oder anlegen",
      "erklaerung": "Die EZB hat drei Leitzinsen. Seit 2024 steuert sie vor allem über den Einlagesatz: den Zins für Geld, das Banken bei ihr anlegen.",
      "geprueft": "2027-01"
     },
@@ -1845,13 +1845,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Deflation und warum gilt sie als gefährlich?",
      "optionen": [
-      "ein anhaltend sinkendes Preisniveau; Käufe werden aufgeschoben, was die Wirtschaft schwächen kann",
-      "steigende Preise, die immer gut sind",
-      "eine Währungsreform",
-      "eine Steuer"
+      "sinkende Preise, weil Käufe aufgeschoben werden",
+      "steigende Preise, weil Ersparnisse an Wert verlieren",
+      "sinkende Löhne, weil die Gewerkschaften streiken",
+      "sinkende Zinsen, weil Banken keine Kredite mehr geben"
      ],
-     "loesung": "ein anhaltend sinkendes Preisniveau; Käufe werden aufgeschoben, was die Wirtschaft schwächen kann",
-     "erklaerung": "Abwärtsspirale aus Preisen, Gewinnen und Löhnen."
+     "loesung": "sinkende Preise, weil Käufe aufgeschoben werden",
+     "erklaerung": "Das Preisniveau sinkt anhaltend, und das kann die Wirtschaft schwächen: eine Abwärtsspirale aus Preisen, Gewinnen und Löhnen."
     },
     {
      "id": "vwge-014",
@@ -1884,13 +1884,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Stagflation?",
      "optionen": [
-      "Stagnation der Wirtschaft bei gleichzeitig hoher Inflation",
-      "Wachstum ohne Inflation",
-      "sinkende Preise",
-      "Vollbeschäftigung"
+      "Stillstand mit hoher Inflation",
+      "starkes Wachstum mit hoher Inflation",
+      "Stillstand mit sinkenden Preisen",
+      "starkes Wachstum mit sinkenden Preisen"
      ],
-     "loesung": "Stagnation der Wirtschaft bei gleichzeitig hoher Inflation",
-     "erklaerung": "Bekannt aus den Ölkrisen der 1970er."
+     "loesung": "Stillstand mit hoher Inflation",
+     "erklaerung": "Die Wirtschaft stagniert, die Preise steigen trotzdem. Bekannt aus den Ölkrisen der 1970er."
     },
     {
      "id": "vwge-016",
@@ -1917,9 +1917,9 @@
      "frage": "Wo hat die Europäische Zentralbank ihren Sitz?",
      "optionen": [
       "in Frankfurt am Main",
-      "in Brüssel",
-      "in Berlin",
-      "in Paris"
+      "in Brüssel in Belgien",
+      "in Luxemburg-Stadt",
+      "in Straßburg im Elsass"
      ],
      "loesung": "in Frankfurt am Main",
      "erklaerung": "Die Deutsche Bundesbank ist Teil des Eurosystems."
@@ -1932,13 +1932,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Verbraucherpreisindex (VPI)?",
      "optionen": [
-      "ein Maß für die Preisentwicklung eines typischen Warenkorbs privater Haushalte",
-      "die Summe aller Löhne",
-      "der Leitzins",
-      "der Aktienindex"
+      "die Preise eines typischen Warenkorbs",
+      "die Ausgaben aller Haushalte in einem Jahr",
+      "die Preise, die Hersteller vom Handel verlangen",
+      "die Löhne im Vergleich zum Vorjahr"
      ],
-     "loesung": "ein Maß für die Preisentwicklung eines typischen Warenkorbs privater Haushalte",
-     "erklaerung": "Grundlage zur Messung der Inflation."
+     "loesung": "die Preise eines typischen Warenkorbs",
+     "erklaerung": "Der Index zeigt, wie sie sich für private Haushalte entwickeln. Er ist die Grundlage zur Messung der Inflation."
     },
     {
      "id": "vwge-019",
@@ -1948,13 +1948,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Buchgeld (Giralgeld)?",
      "optionen": [
-      "Guthaben auf Bankkonten, über das man per Überweisung oder Karte verfügen kann",
-      "Münzen",
-      "Geld in Büchern",
-      "Gold"
+      "Guthaben auf einem Bankkonto",
+      "Scheine und Münzen im Umlauf",
+      "Goldreserven der Zentralbank",
+      "Aktien und Anleihen in einem Depot"
      ],
-     "loesung": "Guthaben auf Bankkonten, über das man per Überweisung oder Karte verfügen kann",
-     "erklaerung": "Der größte Teil der Geldmenge ist Buchgeld."
+     "loesung": "Guthaben auf einem Bankkonto",
+     "erklaerung": "Man verfügt darüber per Überweisung oder Karte. Der größte Teil der Geldmenge ist Buchgeld."
     },
     {
      "id": "vwge-020",
@@ -2100,13 +2100,13 @@
      "hilfsmittel": "mit",
      "frage": "Was misst das Bruttoinlandsprodukt?",
      "optionen": [
-      "den Wert aller im Inland in einem Zeitraum produzierten Endprodukte und Dienstleistungen",
-      "das Vermögen aller Bürger",
-      "nur die Exporte",
-      "die Staatsschulden"
+      "den Wert der im Inland erzeugten Endprodukte",
+      "den Wert des Vermögens aller Menschen im Inland",
+      "den Wert der ins Ausland verkauften Waren",
+      "die Einnahmen des Staates aus allen Steuern"
      ],
-     "loesung": "den Wert aller im Inland in einem Zeitraum produzierten Endprodukte und Dienstleistungen",
-     "erklaerung": "Vorleistungen werden nicht doppelt gezählt."
+     "loesung": "den Wert der im Inland erzeugten Endprodukte",
+     "erklaerung": "Auch Dienstleistungen zählen, immer für einen Zeitraum. Vorleistungen werden nicht doppelt gezählt."
     },
     {
      "id": "vwbi-010",
@@ -2132,13 +2132,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen BIP und Bruttonationaleinkommen (BNE)?",
      "optionen": [
-      "Das BNE zählt Einkommen von Inländern, auch aus dem Ausland; das BIP die Produktion im Inland.",
-      "Es gibt keinen Unterschied.",
-      "Das BNE misst nur Exporte.",
-      "Das BIP zählt nur Staatsausgaben."
+      "Das BNE zählt Einkommen der Inländer, auch aus dem Ausland.",
+      "Das BNE zählt nur die Produktion im Inland, auch die von Ausländern.",
+      "Das BNE zählt das Einkommen vor Steuern, das BIP das nach Steuern.",
+      "Das BNE zählt nur die Löhne, das BIP auch die Gewinne."
      ],
-     "loesung": "Das BNE zählt Einkommen von Inländern, auch aus dem Ausland; das BIP die Produktion im Inland.",
-     "erklaerung": "Inlands- gegen Inländerkonzept."
+     "loesung": "Das BNE zählt Einkommen der Inländer, auch aus dem Ausland.",
+     "erklaerung": "Das BIP zählt die Produktion im Inland: Inlands- gegen Inländerkonzept."
     },
     {
      "id": "vwbi-012",
@@ -2148,13 +2148,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Kritik gibt es am BIP als Wohlstandsmaß?",
      "optionen": [
-      "Es erfasst z. B. keine Hausarbeit, keine Umweltschäden und keine Verteilung.",
-      "Es ist zu genau.",
-      "Es misst nur das Glück.",
-      "Es zählt keine Waren."
+      "Es erfasst keine Umweltschäden.",
+      "Es erfasst keine Dienstleistungen.",
+      "Es lässt sich nur alle zehn Jahre messen.",
+      "Es zählt nur, was der Staat ausgibt."
      ],
-     "loesung": "Es erfasst z. B. keine Hausarbeit, keine Umweltschäden und keine Verteilung.",
-     "erklaerung": "Alternativen: Human Development Index, Nationaler Wohlfahrtsindex."
+     "loesung": "Es erfasst keine Umweltschäden.",
+     "erklaerung": "Auch Hausarbeit und die Verteilung fehlen. Alternativen: Human Development Index, Nationaler Wohlfahrtsindex."
     },
     {
      "id": "vwbi-013",
@@ -2219,11 +2219,11 @@
      "hilfsmittel": "mit",
      "frage": "Wenn das nominale BIP steigt, wächst die Wirtschaft auf jeden Fall real.",
      "optionen": [
-      "Der Anstieg kann allein durch Preissteigerungen entstehen.",
-      "Nominal und real sind gleich.",
-      "Das BIP steigt nie."
+      "Vielleicht sind nur die Preise gestiegen.",
+      "Vielleicht ist nur die Einwohnerzahl gesunken.",
+      "Das nominale BIP kann gar nicht steigen."
      ],
-     "begruendung": "Der Anstieg kann allein durch Preissteigerungen entstehen.",
+     "begruendung": "Vielleicht sind nur die Preise gestiegen.",
      "loesung": false,
      "erklaerung": "Darum: reales BIP betrachten."
     },
@@ -2278,12 +2278,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Produktionspotenzial?",
      "optionen": [
-      "die Produktion, die bei normaler Auslastung aller Faktoren möglich wäre",
-      "das tatsächliche BIP",
-      "die Summe aller Exporte",
-      "die Staatsschuld"
+      "was bei normaler Auslastung möglich wäre",
+      "was im letzten Jahr tatsächlich hergestellt wurde",
+      "was bei Überstunden in allen Firmen möglich wäre",
+      "was für das nächste Jahr vorhergesagt wird"
      ],
-     "loesung": "die Produktion, die bei normaler Auslastung aller Faktoren möglich wäre",
+     "loesung": "was bei normaler Auslastung möglich wäre",
      "erklaerung": "Die Abweichung heißt Produktionslücke (Output Gap)."
     }
    ]
@@ -2495,13 +2495,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Frühindikator der Konjunktur?",
      "optionen": [
-      "der Auftragseingang der Industrie oder Geschäftsklimaindizes",
-      "die Arbeitslosenquote",
-      "die Zahl der Insolvenzen im Vorjahr",
-      "die Einwohnerzahl"
+      "der Auftragseingang der Industrie",
+      "die Zahl der Arbeitslosen",
+      "die Zahl der Insolvenzen",
+      "die Höhe der Löhne im letzten Jahr"
      ],
-     "loesung": "der Auftragseingang der Industrie oder Geschäftsklimaindizes",
-     "erklaerung": "Die Arbeitslosigkeit reagiert meist verzögert (Spätindikator)."
+     "loesung": "der Auftragseingang der Industrie",
+     "erklaerung": "Auch Umfragen zum Geschäftsklima zählen dazu. Die Arbeitslosigkeit reagiert meist verzögert (Spätindikator)."
     },
     {
      "id": "vwko-012",
@@ -2511,13 +2511,13 @@
      "hilfsmittel": "mit",
      "frage": "Was beschreibt die Phillips-Kurve (ursprüngliche Form)?",
      "optionen": [
-      "einen Zielkonflikt zwischen niedriger Inflation und niedriger Arbeitslosigkeit",
-      "den Zusammenhang zwischen BIP und Steuern",
-      "die Nachfrage nach Geld",
-      "den Wechselkurs"
+      "Weniger Arbeitslosigkeit geht mit mehr Inflation einher.",
+      "Weniger Arbeitslosigkeit geht mit weniger Inflation einher.",
+      "Höhere Steuersätze führen ab einem Punkt zu weniger Einnahmen.",
+      "Höhere Zinsen führen zu mehr Ersparnissen."
      ],
-     "loesung": "einen Zielkonflikt zwischen niedriger Inflation und niedriger Arbeitslosigkeit",
-     "erklaerung": "Langfristig umstritten."
+     "loesung": "Weniger Arbeitslosigkeit geht mit mehr Inflation einher.",
+     "erklaerung": "Es gibt also einen Zielkonflikt zwischen beiden Zielen. Langfristig ist das umstritten. Phillips selbst verglich zuerst Arbeitslosigkeit und Lohnanstieg."
     },
     {
      "id": "vwko-013",
@@ -2527,13 +2527,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Kurzarbeit?",
      "optionen": [
-      "vorübergehende Verkürzung der Arbeitszeit, ergänzt durch Kurzarbeitergeld",
-      "Teilzeit auf Dauer",
-      "Arbeit ohne Pause",
-      "eine Kündigung"
+      "vorübergehend weniger Arbeitszeit",
+      "eine dauerhafte Stelle mit halber Stundenzahl",
+      "ein befristeter Vertrag für wenige Monate",
+      "kürzere Pausen bei gleicher Arbeitszeit"
      ],
-     "loesung": "vorübergehende Verkürzung der Arbeitszeit, ergänzt durch Kurzarbeitergeld",
-     "erklaerung": "Hilft, Entlassungen in Krisen zu vermeiden."
+     "loesung": "vorübergehend weniger Arbeitszeit",
+     "erklaerung": "Ein Teil des fehlenden Lohns wird durch Kurzarbeitergeld ersetzt. Das hilft, Entlassungen in Krisen zu vermeiden."
     },
     {
      "id": "vwko-014",
@@ -2632,13 +2632,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Vollbeschäftigung im ökonomischen Sinn?",
      "optionen": [
-      "ein Zustand mit nur geringer, vor allem friktioneller Arbeitslosigkeit",
-      "null Arbeitslose",
-      "alle arbeiten 60 Stunden",
-      "nur Staatsangestellte"
+      "Es gibt nur noch geringe Arbeitslosigkeit.",
+      "Es gibt keinen einzigen Arbeitslosen mehr.",
+      "Alle Beschäftigten arbeiten in Vollzeit.",
+      "Alle Stellen sind unbefristet besetzt."
      ],
-     "loesung": "ein Zustand mit nur geringer, vor allem friktioneller Arbeitslosigkeit",
-     "erklaerung": "Eine gewisse Sucharbeitslosigkeit gibt es immer."
+     "loesung": "Es gibt nur noch geringe Arbeitslosigkeit.",
+     "erklaerung": "Übrig bleibt vor allem friktionelle Arbeitslosigkeit: Eine gewisse Sucharbeitslosigkeit gibt es immer."
     },
     {
      "id": "vwko-020",
@@ -2648,13 +2648,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Mindestlohn?",
      "optionen": [
-      "eine gesetzliche Untergrenze für den Stundenlohn",
-      "der Durchschnittslohn",
-      "ein Lohn für Minderjährige",
-      "eine Steuer"
+      "eine Untergrenze für den Stundenlohn",
+      "der Lohn, von dem eine Familie leben kann",
+      "der niedrigste Lohn in einem Tarifvertrag",
+      "der Durchschnitt aller Stundenlöhne"
      ],
-     "loesung": "eine gesetzliche Untergrenze für den Stundenlohn",
-     "erklaerung": "In Deutschland seit 2015."
+     "loesung": "eine Untergrenze für den Stundenlohn",
+     "erklaerung": "Sie ist gesetzlich festgelegt, in Deutschland seit 2015."
     }
    ]
   },
@@ -2702,13 +2702,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein negativer externer Effekt?",
      "optionen": [
-      "Kosten, die bei Dritten entstehen und nicht im Preis enthalten sind, z. B. Umweltverschmutzung",
-      "ein Gewinn im Ausland",
-      "eine Steuer",
-      "ein Rabatt"
+      "Kosten, die Unbeteiligte tragen",
+      "Kosten, die im Ausland anfallen",
+      "Verluste, die ein Unternehmen selbst macht",
+      "Kosten für Dienstleister von außen"
      ],
-     "loesung": "Kosten, die bei Dritten entstehen und nicht im Preis enthalten sind, z. B. Umweltverschmutzung",
-     "erklaerung": "Lösung z. B. Steuer (Pigou) oder Emissionshandel."
+     "loesung": "Kosten, die Unbeteiligte tragen",
+     "erklaerung": "Sie sind nicht im Preis enthalten, z. B. bei Umweltverschmutzung. Lösung z. B. Steuer (Pigou) oder Emissionshandel."
     },
     {
      "id": "vwst-003",
@@ -2718,13 +2718,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein positiver externer Effekt?",
      "optionen": [
-      "Nutzen für Dritte, der nicht bezahlt wird, z. B. Impfungen oder Bildung",
-      "Umweltverschmutzung",
-      "Lärm",
-      "Inflation"
+      "Nutzen für Dritte, der nicht bezahlt wird",
+      "Gewinn, den ein Unternehmen im Ausland macht",
+      "Nutzen, den nur der Käufer selbst hat",
+      "Geld, das der Staat an Dritte zahlt"
      ],
-     "loesung": "Nutzen für Dritte, der nicht bezahlt wird, z. B. Impfungen oder Bildung",
-     "erklaerung": "Der Markt stellt davon zu wenig bereit."
+     "loesung": "Nutzen für Dritte, der nicht bezahlt wird",
+     "erklaerung": "Beispiele sind Impfungen oder Bildung. Der Markt stellt davon zu wenig bereit."
     },
     {
      "id": "vwst-004",
@@ -2734,13 +2734,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das Trittbrettfahrerproblem?",
      "optionen": [
-      "Menschen nutzen ein öffentliches Gut, ohne dafür zu zahlen.",
-      "Der Staat verschenkt Fahrkarten.",
-      "Unternehmen bilden Kartelle.",
-      "Der Staat spart."
+      "Man nutzt etwas, ohne dafür zu zahlen.",
+      "Man zahlt für etwas, das man nicht nutzt.",
+      "Man kauft etwas nur, weil andere es haben.",
+      "Man übernutzt etwas, bis nichts mehr da ist."
      ],
-     "loesung": "Menschen nutzen ein öffentliches Gut, ohne dafür zu zahlen.",
-     "erklaerung": "Deshalb finanziert der Staat öffentliche Güter über Steuern."
+     "loesung": "Man nutzt etwas, ohne dafür zu zahlen.",
+     "erklaerung": "Das passiert bei öffentlichen Gütern. Deshalb finanziert der Staat sie über Steuern."
     },
     {
      "id": "vwst-005",
@@ -2773,13 +2773,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist antizyklische Fiskalpolitik?",
      "optionen": [
-      "in der Rezession mehr ausgeben bzw. Steuern senken, im Boom sparen",
-      "im Boom mehr ausgeben",
-      "immer gleich viel ausgeben",
-      "nur die Zinsen ändern"
+      "in der Rezession mehr ausgeben, im Boom sparen",
+      "im Boom mehr ausgeben, in der Rezession sparen",
+      "in jedem Jahr genauso viel ausgeben wie einnehmen",
+      "in Boom und Rezession immer gleich viel ausgeben"
      ],
-     "loesung": "in der Rezession mehr ausgeben bzw. Steuern senken, im Boom sparen",
-     "erklaerung": "Idee von John Maynard Keynes."
+     "loesung": "in der Rezession mehr ausgeben, im Boom sparen",
+     "erklaerung": "In der Rezession kann der Staat auch Steuern senken. Idee von John Maynard Keynes."
     },
     {
      "id": "vwst-007",
@@ -2789,13 +2789,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Multiplikatoreffekt?",
      "optionen": [
-      "Eine zusätzliche Ausgabe erhöht das Einkommen um ein Vielfaches, weil Einkommen erneut ausgegeben wird.",
-      "Steuern verdoppeln sich.",
-      "Preise multiplizieren sich.",
-      "Der Staat druckt Geld."
+      "Eine Ausgabe erhöht das Einkommen um ein Vielfaches.",
+      "Eine Steuersenkung verdoppelt die Einnahmen des Staates.",
+      "Höhere Löhne führen zu immer höheren Preisen.",
+      "Eine Ausgabe des Staates verdrängt private Investitionen."
      ],
-     "loesung": "Eine zusätzliche Ausgabe erhöht das Einkommen um ein Vielfaches, weil Einkommen erneut ausgegeben wird.",
-     "erklaerung": "Je höher die Konsumneigung, desto größer der Multiplikator."
+     "loesung": "Eine Ausgabe erhöht das Einkommen um ein Vielfaches.",
+     "erklaerung": "Denn das zusätzliche Einkommen wird erneut ausgegeben. Je höher die Konsumneigung, desto größer der Multiplikator."
     },
     {
      "id": "vwst-008",
@@ -2838,13 +2838,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen direkten und indirekten Steuern?",
      "optionen": [
-      "Direkte Steuern zahlt der Steuerpflichtige selbst (Einkommensteuer), indirekte werden über Preise weitergegeben (Umsatzsteuer).",
-      "Es gibt keinen Unterschied.",
-      "Direkte Steuern zahlen nur Firmen.",
-      "Indirekte Steuern gibt es nicht."
+      "Indirekte Steuern werden über den Preis weitergegeben.",
+      "Direkte Steuern werden über den Preis weitergegeben.",
+      "Indirekte Steuern zahlen nur Unternehmen aus eigener Tasche.",
+      "Direkte Steuern gehen an den Bund, indirekte an die Gemeinden."
      ],
-     "loesung": "Direkte Steuern zahlt der Steuerpflichtige selbst (Einkommensteuer), indirekte werden über Preise weitergegeben (Umsatzsteuer).",
-     "erklaerung": "Steuerschuldner und Steuerträger fallen bei indirekten Steuern auseinander."
+     "loesung": "Indirekte Steuern werden über den Preis weitergegeben.",
+     "erklaerung": "Beispiel: Umsatzsteuer. Direkte Steuern wie die Einkommensteuer trägt der Steuerpflichtige selbst."
     },
     {
      "id": "vwst-012",
@@ -2854,13 +2854,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Emissionshandel?",
      "optionen": [
-      "Unternehmen brauchen Zertifikate für ihren Ausstoß, die gehandelt werden können",
-      "Handel mit Autos",
-      "Verbot aller Fabriken",
-      "Steuer auf Lebensmittel"
+      "Firmen handeln mit Rechten für ihren Ausstoß.",
+      "Firmen zahlen für jede Tonne Ausstoß eine feste Steuer.",
+      "Firmen verkaufen Strom aus Wind und Sonne an der Börse.",
+      "Firmen mit viel Ausstoß dürfen nicht mehr exportieren."
      ],
-     "loesung": "Unternehmen brauchen Zertifikate für ihren Ausstoß, die gehandelt werden können",
-     "erklaerung": "Die Gesamtmenge wird begrenzt, der Preis bildet sich am Markt."
+     "loesung": "Firmen handeln mit Rechten für ihren Ausstoß.",
+     "erklaerung": "Für ihren Ausstoß brauchen sie Zertifikate. Die Gesamtmenge wird begrenzt, der Preis bildet sich am Markt."
     },
     {
      "id": "vwst-013",
@@ -2870,13 +2870,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sind meritorische Güter?",
      "optionen": [
-      "Güter, deren Konsum der Staat fördert, weil der Markt allein zu wenig bereitstellt, z. B. Bildung",
-      "verbotene Güter",
-      "Luxusgüter",
-      "Güter ohne Nutzen"
+      "Güter, deren Konsum der Staat fördert",
+      "Güter, deren Konsum der Staat erschwert",
+      "Güter, die man sich durch Leistung verdient",
+      "Güter, von denen es genug für alle gibt"
      ],
-     "loesung": "Güter, deren Konsum der Staat fördert, weil der Markt allein zu wenig bereitstellt, z. B. Bildung",
-     "erklaerung": "Gegenstück: demeritorische Güter wie Tabak."
+     "loesung": "Güter, deren Konsum der Staat fördert",
+     "erklaerung": "Der Markt allein stellt zu wenig davon bereit, z. B. Bildung. Gegenstück: demeritorische Güter wie Tabak."
     },
     {
      "id": "vwst-014",
@@ -2886,12 +2886,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Marktversagen?",
      "optionen": [
-      "eine Situation, in der der Markt Ressourcen nicht effizient verteilt",
-      "eine Börsenpanik",
-      "die Schließung eines Supermarkts",
-      "Inflation unter 2 %"
+      "Der Markt verteilt Ressourcen nicht effizient.",
+      "Ein Unternehmen verschwindet vom Markt.",
+      "Ein Produkt findet am Markt keine Käufer.",
+      "Die Kurse an der Börse brechen stark ein."
      ],
-     "loesung": "eine Situation, in der der Markt Ressourcen nicht effizient verteilt",
+     "loesung": "Der Markt verteilt Ressourcen nicht effizient.",
      "erklaerung": "Ursachen: externe Effekte, öffentliche Güter, Marktmacht, Informationsprobleme."
     },
     {
@@ -2902,13 +2902,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist asymmetrische Information?",
      "optionen": [
-      "Eine Marktseite weiß mehr als die andere, z. B. beim Gebrauchtwagenkauf.",
-      "Beide wissen alles.",
-      "Preise sind geheim.",
-      "Es gibt keinen Markt."
+      "Eine Marktseite weiß mehr als die andere.",
+      "Beide Marktseiten wissen gleich wenig.",
+      "Der Staat weiß mehr als die Unternehmen.",
+      "Werbung enthält absichtlich falsche Angaben."
      ],
-     "loesung": "Eine Marktseite weiß mehr als die andere, z. B. beim Gebrauchtwagenkauf.",
-     "erklaerung": "Bekanntes Beispiel: Akerlofs „Market for Lemons“."
+     "loesung": "Eine Marktseite weiß mehr als die andere.",
+     "erklaerung": "Zum Beispiel weiß der Verkäufer eines Gebrauchtwagens mehr. Bekanntes Beispiel: Akerlofs „Market for Lemons“."
     },
     {
      "id": "vwst-016",
@@ -2918,13 +2918,13 @@
      "hilfsmittel": "mit",
      "frage": "Öffentliche Güter werden von privaten Unternehmen meist in ausreichender Menge angeboten.",
      "optionen": [
-      "Weil niemand ausgeschlossen werden kann, lässt sich kaum Geld verlangen.",
-      "Private Firmen lieben öffentliche Güter.",
-      "Öffentliche Güter sind immer rivalisierend."
+      "Wer nicht zahlt, kann sie trotzdem nutzen.",
+      "Private Unternehmen dürfen sie nicht herstellen.",
+      "Öffentliche Güter will fast niemand nutzen."
      ],
-     "begruendung": "Weil niemand ausgeschlossen werden kann, lässt sich kaum Geld verlangen.",
+     "begruendung": "Wer nicht zahlt, kann sie trotzdem nutzen.",
      "loesung": false,
-     "erklaerung": "Darum übernimmt das oft der Staat."
+     "erklaerung": "Niemand lässt sich ausschließen, also lässt sich kaum Geld verlangen. Darum übernimmt das oft der Staat."
     },
     {
      "id": "vwst-017",
@@ -2934,12 +2934,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Subventionierung?",
      "optionen": [
-      "finanzielle Unterstützung von Unternehmen oder Branchen durch den Staat",
-      "eine zusätzliche Steuer",
-      "ein Verbot",
-      "eine Preiserhöhung"
+      "Der Staat unterstützt Firmen mit Geld.",
+      "Der Staat übernimmt Firmen als Eigentümer.",
+      "Der Staat schreibt Firmen die Preise vor.",
+      "Der Staat verlangt von Firmen höhere Steuern."
      ],
-     "loesung": "finanzielle Unterstützung von Unternehmen oder Branchen durch den Staat",
+     "loesung": "Der Staat unterstützt Firmen mit Geld.",
      "erklaerung": "Kann Märkte verzerren."
     },
     {
@@ -2950,13 +2950,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Bundeshaushalt?",
      "optionen": [
-      "der Plan der Einnahmen und Ausgaben des Bundes für ein Jahr",
-      "das Vermögen aller Bürger",
-      "der Haushalt des Bundeskanzlers",
-      "die Bilanz der EZB"
+      "der Plan für Einnahmen und Ausgaben des Bundes",
+      "die Abrechnung aller Steuern von Bund und Gemeinden",
+      "die Summe aller Schulden des Bundes und der Länder",
+      "das Vermögen, das dem Bund insgesamt gehört"
      ],
-     "loesung": "der Plan der Einnahmen und Ausgaben des Bundes für ein Jahr",
-     "erklaerung": "Er wird vom Bundestag beschlossen."
+     "loesung": "der Plan für Einnahmen und Ausgaben des Bundes",
+     "erklaerung": "Er gilt für ein Jahr und wird vom Bundestag beschlossen."
     },
     {
      "id": "vwst-019",
@@ -2966,13 +2966,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist die Schuldenbremse?",
      "optionen": [
-      "eine Regel im Grundgesetz, die die Neuverschuldung von Bund und Ländern begrenzt",
-      "ein Verbot privater Kredite",
-      "eine Steuer auf Schulden",
-      "ein Programm der EZB"
+      "Sie begrenzt neue Schulden des Staates.",
+      "Sie verbietet dem Staat jede Art von Schulden.",
+      "Sie begrenzt Kredite für private Haushalte.",
+      "Sie legt fest, bis wann alte Schulden getilgt sind."
      ],
-     "loesung": "eine Regel im Grundgesetz, die die Neuverschuldung von Bund und Ländern begrenzt",
-     "erklaerung": "Mit Ausnahmen, z. B. bei Notlagen.",
+     "loesung": "Sie begrenzt neue Schulden des Staates.",
+     "erklaerung": "Sie steht im Grundgesetz und gilt für Bund und Länder. Mit Ausnahmen, z. B. bei Notlagen.",
      "geprueft": "2027-01"
     },
     {
@@ -2983,13 +2983,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Pigou-Steuer?",
      "optionen": [
-      "eine Steuer auf Tätigkeiten mit negativen externen Effekten, die diese in den Preis einrechnet",
-      "eine Steuer auf Einkommen",
-      "eine Steuer auf Bildung",
-      "eine Kopfsteuer"
+      "eine Steuer auf schädliche Nebenwirkungen",
+      "eine Steuer, die für alle gleich hoch ist",
+      "eine Steuer auf besonders hohe Einkommen",
+      "eine Steuer auf Waren aus dem Ausland"
      ],
-     "loesung": "eine Steuer auf Tätigkeiten mit negativen externen Effekten, die diese in den Preis einrechnet",
-     "erklaerung": "Beispiel: CO₂-Abgabe."
+     "loesung": "eine Steuer auf schädliche Nebenwirkungen",
+     "erklaerung": "Negative externe Effekte werden so in den Preis eingerechnet. Beispiel: CO₂-Abgabe."
     }
    ]
   },
@@ -3085,13 +3085,13 @@
      "hilfsmittel": "mit",
      "frage": "Was passiert bei einer Abwertung des Euro mit den Exporten der Eurozone?",
      "optionen": [
-      "Sie werden im Ausland billiger und steigen tendenziell.",
-      "Sie werden teurer.",
-      "Sie werden verboten.",
-      "Nichts."
+      "Sie steigen tendenziell.",
+      "Sie sinken tendenziell.",
+      "Sie bleiben in der Regel gleich.",
+      "Sie werden im Ausland teurer."
      ],
-     "loesung": "Sie werden im Ausland billiger und steigen tendenziell.",
-     "erklaerung": "Importe werden dagegen teurer."
+     "loesung": "Sie steigen tendenziell.",
+     "erklaerung": "Denn sie werden im Ausland billiger. Importe werden dagegen teurer."
     },
     {
      "id": "vwah-007",
@@ -3101,13 +3101,13 @@
      "hilfsmittel": "mit",
      "frage": "Was besagt das Prinzip des komparativen Vorteils (Ricardo)?",
      "optionen": [
-      "Länder sollten sich auf Güter spezialisieren, die sie mit den geringsten Opportunitätskosten herstellen.",
-      "Nur das beste Land sollte alles herstellen.",
-      "Handel schadet immer.",
-      "Jedes Land soll alles selbst herstellen."
+      "Jedes Land stellt her, was es relativ am besten kann.",
+      "Jedes Land stellt möglichst alles selbst her, was es braucht.",
+      "Nur das Land mit den niedrigsten Löhnen stellt Waren her.",
+      "Handel lohnt sich nur zwischen gleich starken Ländern."
      ],
-     "loesung": "Länder sollten sich auf Güter spezialisieren, die sie mit den geringsten Opportunitätskosten herstellen.",
-     "erklaerung": "Handel lohnt sich auch ohne absoluten Vorteil."
+     "loesung": "Jedes Land stellt her, was es relativ am besten kann.",
+     "erklaerung": "Es spezialisiert sich auf Güter mit den geringsten Opportunitätskosten. Handel lohnt sich auch ohne absoluten Vorteil."
     },
     {
      "id": "vwah-008",
@@ -3165,13 +3165,13 @@
      "hilfsmittel": "mit",
      "frage": "Was enthält die Leistungsbilanz?",
      "optionen": [
-      "vor allem Handel mit Waren und Dienstleistungen sowie Einkommen",
-      "nur Kapitalanlagen",
-      "nur Staatsschulden",
-      "nur Goldreserven"
+      "Handel mit Waren und Dienstleistungen",
+      "Käufe von Aktien und Firmen im Ausland",
+      "Schulden des Staates bei anderen Ländern",
+      "Einnahmen und Ausgaben des Staates"
      ],
-     "loesung": "vor allem Handel mit Waren und Dienstleistungen sowie Einkommen",
-     "erklaerung": "Teil der Zahlungsbilanz neben der Kapitalbilanz."
+     "loesung": "Handel mit Waren und Dienstleistungen",
+     "erklaerung": "Auch Einkommen aus dem Ausland gehören dazu. Teil der Zahlungsbilanz neben der Kapitalbilanz."
     },
     {
      "id": "vwah-012",
@@ -3181,13 +3181,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Protektionismus?",
      "optionen": [
-      "Schutz der heimischen Wirtschaft vor ausländischer Konkurrenz durch Handelshemmnisse",
-      "Freihandel",
-      "Datenschutz",
-      "Umweltschutz"
+      "Schutz der eigenen Wirtschaft durch Zölle",
+      "Abbau von Zöllen zwischen zwei Ländern",
+      "Schutz der Verbraucher vor gefährlichen Waren",
+      "Schutz von Erfindungen durch ein Patent"
      ],
-     "loesung": "Schutz der heimischen Wirtschaft vor ausländischer Konkurrenz durch Handelshemmnisse",
-     "erklaerung": "Kann Preise erhöhen und Gegenmaßnahmen auslösen."
+     "loesung": "Schutz der eigenen Wirtschaft durch Zölle",
+     "erklaerung": "Auch andere Handelshemmnisse gehören dazu. Sie können Preise erhöhen und Gegenmaßnahmen auslösen."
     },
     {
      "id": "vwah-013",
@@ -3197,13 +3197,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Organisation regelt den Welthandel?",
      "optionen": [
-      "die Welthandelsorganisation (WTO)",
-      "die NATO",
+      "die WTO",
       "die EZB",
+      "die OPEC",
       "die UNESCO"
      ],
-     "loesung": "die Welthandelsorganisation (WTO)",
-     "erklaerung": "Sitz in Genf."
+     "loesung": "die WTO",
+     "erklaerung": "Ausgeschrieben: Welthandelsorganisation. Sitz in Genf."
     },
     {
      "id": "vwah-014",
@@ -3213,13 +3213,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Leistungsbilanzüberschuss?",
      "optionen": [
-      "Ein Land exportiert mehr Waren und Dienstleistungen, als es importiert (vereinfacht).",
-      "Ein Land importiert mehr.",
-      "Ein Land hat keine Schulden.",
-      "Ein Land hat keine Inflation."
+      "Ein Land exportiert mehr, als es importiert.",
+      "Ein Land importiert mehr, als es exportiert.",
+      "Ein Staat nimmt mehr ein, als er ausgibt.",
+      "Ein Land produziert mehr als im Vorjahr."
      ],
-     "loesung": "Ein Land exportiert mehr Waren und Dienstleistungen, als es importiert (vereinfacht).",
-     "erklaerung": "Deutschland hatte lange hohe Überschüsse."
+     "loesung": "Ein Land exportiert mehr, als es importiert.",
+     "erklaerung": "Gemeint sind vereinfacht Waren und Dienstleistungen. Deutschland hatte lange hohe Überschüsse."
     },
     {
      "id": "vwah-015",
@@ -3229,13 +3229,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der EU-Binnenmarkt?",
      "optionen": [
-      "ein gemeinsamer Markt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen",
-      "eine gemeinsame Armee",
-      "eine Steuer für alle EU-Bürger",
-      "nur eine Währung"
+      "ein Markt ohne Grenzen für Waren und Personen",
+      "das Gebiet, in dem man mit dem Euro bezahlt",
+      "ein Abkommen über gleiche Löhne in der EU",
+      "der Handel der EU mit dem Rest der Welt"
      ],
-     "loesung": "ein gemeinsamer Markt mit freiem Verkehr von Waren, Dienstleistungen, Kapital und Personen",
-     "erklaerung": "Die vier Grundfreiheiten."
+     "loesung": "ein Markt ohne Grenzen für Waren und Personen",
+     "erklaerung": "Frei sind auch Dienstleistungen und Kapital. Das sind die vier Grundfreiheiten."
     },
     {
      "id": "vwah-016",
@@ -3246,9 +3246,9 @@
      "frage": "Was ist ein Wechselkurs?",
      "optionen": [
       "der Preis einer Währung in einer anderen Währung",
-      "der Zins einer Bank",
-      "die Inflation",
-      "eine Steuer"
+      "der Zins für Geld in einer anderen Währung",
+      "die Gebühr der Bank für das Umtauschen",
+      "der Unterschied der Preise in zwei Ländern"
      ],
      "loesung": "der Preis einer Währung in einer anderen Währung",
      "erklaerung": "Er bildet sich bei flexiblen Kursen am Devisenmarkt."
@@ -3277,13 +3277,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Aufwertung des Euro?",
      "optionen": [
-      "Der Euro wird im Verhältnis zu anderen Währungen mehr wert.",
-      "Der Euro verliert an Wert.",
-      "Die Zinsen sinken.",
-      "Die Preise sinken immer."
+      "Ein Euro ist mehr fremdes Geld wert.",
+      "Ein Euro ist weniger fremdes Geld wert.",
+      "Für einen Euro bekommt man im Inland mehr.",
+      "Die EZB gibt mehr Euro-Scheine aus."
      ],
-     "loesung": "Der Euro wird im Verhältnis zu anderen Währungen mehr wert.",
-     "erklaerung": "Importe werden billiger, Exporte teurer."
+     "loesung": "Ein Euro ist mehr fremdes Geld wert.",
+     "erklaerung": "Er gewinnt im Verhältnis zu anderen Währungen. Importe werden billiger, Exporte teurer."
     },
     {
      "id": "vwah-019",
@@ -3293,12 +3293,12 @@
      "hilfsmittel": "mit",
      "frage": "Was sind Terms of Trade?",
      "optionen": [
-      "das Verhältnis von Export- zu Importpreisen eines Landes",
-      "die Handelsverträge der EU",
-      "die Zollsätze",
-      "die Wechselkurse allein"
+      "das Verhältnis von Export- zu Importpreisen",
+      "das Verhältnis von Export- zu Importmengen",
+      "die Bedingungen in einem Handelsvertrag",
+      "die Höhe der Zölle im Vergleich zu anderen Ländern"
      ],
-     "loesung": "das Verhältnis von Export- zu Importpreisen eines Landes",
+     "loesung": "das Verhältnis von Export- zu Importpreisen",
      "erklaerung": "Steigen sie, kann ein Land für seine Exporte mehr Importe kaufen."
     },
     {
@@ -3309,13 +3309,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Globalisierung?",
      "optionen": [
-      "die zunehmende weltweite Verflechtung von Wirtschaft, Politik und Kultur",
-      "die Abschottung von Ländern",
-      "eine Weltwährung",
-      "ein Zoll"
+      "die zunehmende weltweite Verflechtung",
+      "die Einführung einer gemeinsamen Währung",
+      "der Zusammenschluss von Staaten in der EU",
+      "die Verlagerung der Arbeit in die Städte"
      ],
-     "loesung": "die zunehmende weltweite Verflechtung von Wirtschaft, Politik und Kultur",
-     "erklaerung": "Treiber: sinkende Transport- und Kommunikationskosten."
+     "loesung": "die zunehmende weltweite Verflechtung",
+     "erklaerung": "Sie betrifft Wirtschaft, Politik und Kultur. Treiber: sinkende Transport- und Kommunikationskosten."
     }
    ]
   }

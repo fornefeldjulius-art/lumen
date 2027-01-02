@@ -73,9 +73,9 @@
    "q": "Was ist ein Haushaltsplan?",
    "options": [
     "eine Übersicht über Einnahmen und Ausgaben",
-    "eine Liste von Hausaufgaben",
-    "ein Putzplan",
-    "ein Bauplan"
+    "eine Liste der Aufgaben im Haushalt",
+    "ein Vertrag über ein Konto bei der Bank",
+    "eine Liste der Dinge, die man sich wünscht"
    ],
    "answer": 0,
    "explain": "So erkennt man, wofür das Geld ausgegeben wird."
@@ -87,13 +87,13 @@
    "modus": "kopf",
    "q": "Was sind Fixkosten?",
    "options": [
-    "Ausgaben, die jeden Monat gleich anfallen, z. B. Miete",
-    "Ausgaben für Geschenke",
-    "einmalige Ausgaben",
-    "Einnahmen"
+    "Ausgaben, die jeden Monat gleich sind",
+    "Ausgaben, die jeden Monat anders ausfallen",
+    "Ausgaben, die man nur einmal im Leben hat",
+    "Ausgaben, die man sich sparen könnte"
    ],
    "answer": 0,
-   "explain": "Variable Kosten schwanken, z. B. Ausgaben für Freizeit."
+   "explain": "Ein Beispiel ist die Miete. Variable Kosten schwanken, z. B. Ausgaben für Freizeit."
   },
   {
    "id": "wge09",
@@ -102,13 +102,13 @@
    "modus": "kopf",
    "q": "Was regelt der „Taschengeldparagraf“?",
    "options": [
-    "Minderjährige dürfen Käufe mit ihrem Taschengeld selbst bezahlen und wirksam abschließen.",
-    "Eltern müssen 50 € zahlen.",
-    "Kinder dürfen nichts kaufen.",
-    "Taschengeld ist steuerpflichtig."
+    "Kinder dürfen mit ihrem Taschengeld selbst einkaufen.",
+    "Eltern müssen ab einem bestimmten Alter Taschengeld zahlen.",
+    "Kinder dürfen mit Erlaubnis der Bank einen Kredit aufnehmen.",
+    "Kinder brauchen für jeden Kauf die Unterschrift der Eltern."
    ],
    "answer": 0,
-   "explain": "§ 110 BGB. Gilt für Dinge, die man mit eigenen Mitteln sofort bezahlt."
+   "explain": "§ 110 BGB. Der Kauf von Minderjährigen ist dann wirksam. Gilt ab 7 Jahren für Dinge, die man mit eigenen Mitteln sofort bezahlt."
   },
   {
    "id": "wge10",
@@ -134,9 +134,9 @@
    "q": "Was ist ein Impulskauf?",
    "options": [
     "ein spontaner Kauf ohne Planung",
-    "ein Kauf im Internet",
-    "ein Kauf auf Raten",
-    "ein Kauf für andere"
+    "ein Kauf, den man in Raten bezahlt",
+    "ein Kauf, den man später umtauscht",
+    "ein Kauf, den man lange geplant hat"
    ],
    "answer": 0,
    "explain": "Tipp: Eine Nacht drüber schlafen."
@@ -148,13 +148,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Inflation“?",
    "options": [
-    "Die Preise steigen allgemein, das Geld verliert an Kaufkraft.",
-    "Die Preise sinken.",
-    "Es gibt mehr Arbeitsplätze.",
-    "Die Zinsen sind null."
+    "Das Geld verliert an Kaufkraft.",
+    "Das Geld gewinnt an Kaufkraft.",
+    "Der Staat erhöht die Steuern.",
+    "Die Banken zahlen höhere Zinsen."
    ],
    "answer": 0,
-   "explain": "Bei 3 % Inflation kostet etwas für 100 € nach einem Jahr etwa 103 €."
+   "explain": "Die Preise steigen allgemein. Bei 3 % Inflation kostet etwas für 100 € nach einem Jahr etwa 103 €."
   },
   {
    "id": "wge13",
@@ -163,10 +163,10 @@
    "modus": "kopf",
    "q": "Wozu dient ein Girokonto?",
    "options": [
-    "für den täglichen Zahlungsverkehr",
-    "nur zum Sparen",
-    "für Aktien",
-    "für Kredite allein"
+    "zum Bezahlen im Alltag",
+    "zum Sparen mit hohen Zinsen",
+    "zum Kaufen und Verkaufen von Aktien",
+    "zum Aufbewahren von Wertsachen"
    ],
    "answer": 0,
    "explain": "Gehalt, Überweisungen, Kartenzahlung."
@@ -178,13 +178,13 @@
    "modus": "kopf",
    "q": "Was ist ein Dispokredit?",
    "options": [
-    "ein teurer Überziehungskredit auf dem Girokonto",
-    "ein Sparbuch",
-    "ein Geschenk der Bank",
-    "eine Versicherung"
+    "ein Kredit über das Girokonto",
+    "ein Kredit ohne Zinsen für Notfälle",
+    "ein Kredit für den Kauf eines Hauses",
+    "ein Konto, auf dem man Geld spart"
    ],
    "answer": 0,
-   "explain": "Dispozinsen sind oft sehr hoch, darum nur kurz nutzen."
+   "explain": "Man gibt mehr aus, als auf dem Konto ist. Dispozinsen sind oft sehr hoch, darum nur kurz nutzen."
   },
   {
    "id": "wge15",
@@ -208,13 +208,13 @@
    "modus": "kopf",
    "q": "Was ist eine Schuldenfalle?",
    "options": [
-    "Man hat mehr Ausgaben und Raten als Einnahmen und kommt nicht mehr heraus.",
-    "ein Sparplan",
-    "eine Versicherung",
-    "ein Spiel"
+    "Man kann seine Raten nicht mehr bezahlen.",
+    "Man hat bei der Bank einen Kredit aufgenommen.",
+    "Man gibt am Monatsende sein ganzes Geld aus.",
+    "Man zahlt eine Rechnung einen Tag zu spät."
    ],
    "answer": 0,
-   "explain": "Typische Ursachen: Handyverträge, Ratenkäufe, Dispo."
+   "explain": "Ausgaben und Raten sind höher als die Einnahmen, und man kommt nicht mehr heraus. Typische Ursachen: Handyverträge, Ratenkäufe, Dispo."
   },
   {
    "id": "wge17",

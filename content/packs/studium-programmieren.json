@@ -273,13 +273,13 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Python ist dynamisch typisiert“?",
      "optionen": [
-      "Der Typ gehört zum Wert; eine Variable kann nacheinander Werte verschiedener Typen haben.",
-      "Variablen müssen immer mit Typ deklariert werden.",
-      "Python hat keine Datentypen.",
-      "Typen ändern sich zufällig."
+      "Eine Variable kann nacheinander verschiedene Typen haben.",
+      "Eine Variable muss immer mit ihrem Typ angelegt werden.",
+      "Python kennt nur einen einzigen Datentyp für alle Werte.",
+      "Python ändert den Typ einer Variable von selbst."
      ],
-     "loesung": "Der Typ gehört zum Wert; eine Variable kann nacheinander Werte verschiedener Typen haben.",
-     "erklaerung": "In Java oder C deklariert man den Typ fest (statische Typisierung)."
+     "loesung": "Eine Variable kann nacheinander verschiedene Typen haben.",
+     "erklaerung": "Der Typ gehört zum Wert, nicht zur Variable. In Java oder C deklariert man den Typ fest (statische Typisierung)."
     },
     {
      "id": "prva-018",
@@ -337,13 +337,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Konstante (Konvention in Python)?",
      "optionen": [
-      "eine Variable in GROSSBUCHSTABEN, deren Wert nicht verändert werden soll",
-      "eine Variable, die Python sperrt",
-      "ein Kommentar",
-      "eine Funktion"
+      "eine Variable, die man nicht ändern soll",
+      "eine Variable, deren Änderung Python verhindert",
+      "eine Variable, die nur ganze Zahlen enthält",
+      "eine Variable, die in jeder Funktion gilt"
      ],
-     "loesung": "eine Variable in GROSSBUCHSTABEN, deren Wert nicht verändert werden soll",
-     "erklaerung": "Beispiel: MWST = 0.19."
+     "loesung": "eine Variable, die man nicht ändern soll",
+     "erklaerung": "Man schreibt sie in GROSSBUCHSTABEN. Beispiel: MWST = 0.19."
     },
     {
      "id": "prva-022",
@@ -683,13 +683,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum gibt print(0.1 + 0.2 == 0.3) in Python False aus?",
      "optionen": [
-      "Kommazahlen werden binär gespeichert und sind oft nicht exakt.",
-      "Python rechnet falsch.",
-      "Der Operator == geht nicht mit Zahlen.",
-      "0.3 ist kein float."
+      "Kommazahlen werden oft nicht exakt gespeichert.",
+      "Python rundet das Ergebnis auf ganze Zahlen.",
+      "Der Operator == vergleicht nur Texte.",
+      "Man muss Kommazahlen in Klammern schreiben."
      ],
-     "loesung": "Kommazahlen werden binär gespeichert und sind oft nicht exakt.",
-     "erklaerung": "Kommazahlen vergleicht man daher mit einer Toleranz."
+     "loesung": "Kommazahlen werden oft nicht exakt gespeichert.",
+     "erklaerung": "Der Grund ist die binäre Speicherung. Kommazahlen vergleicht man daher mit einer Toleranz."
     },
     {
      "id": "prop-020",
@@ -699,13 +699,13 @@
      "hilfsmittel": "mit",
      "frage": "Der Ausdruck 7 % 3 ergibt 2,333…",
      "optionen": [
-      "% liefert den Rest der Division: 7 % 3 = 1.",
-      "% bedeutet Prozent.",
-      "% ist die normale Division."
+      "% liefert nur den Rest der Division.",
+      "% rechnet Prozent aus: 7 % von 3.",
+      "% rundet das Ergebnis auf eine ganze Zahl."
      ],
-     "begruendung": "% liefert den Rest der Division: 7 % 3 = 1.",
+     "begruendung": "% liefert nur den Rest der Division.",
      "loesung": false,
-     "erklaerung": "Division: 7 / 3."
+     "erklaerung": "Also 7 % 3 = 1. Division: 7 / 3."
     }
    ]
   },
@@ -1242,13 +1242,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Endlosschleife?",
      "optionen": [
-      "eine Schleife, deren Abbruchbedingung nie erfüllt wird",
-      "eine sehr schnelle Schleife",
-      "eine Schleife mit break",
-      "eine for-Schleife über eine Liste"
+      "Sie hört nie auf.",
+      "Sie läuft genau einmal.",
+      "Sie ruft sich selbst auf.",
+      "Sie läuft über eine leere Liste."
      ],
-     "loesung": "eine Schleife, deren Abbruchbedingung nie erfüllt wird",
-     "erklaerung": "Beispiel: while True ohne break."
+     "loesung": "Sie hört nie auf.",
+     "erklaerung": "Ihre Abbruchbedingung wird nie erfüllt. Beispiel: while True ohne break."
     },
     {
      "id": "prsc-015",
@@ -1274,13 +1274,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein „Off-by-one“-Fehler?",
      "optionen": [
-      "eine Schleife läuft einmal zu oft oder zu wenig, oft wegen < statt <=",
-      "ein Fehler im Betriebssystem",
-      "eine Division durch null",
-      "ein falscher Variablenname"
+      "Eine Schleife läuft einmal zu oft oder zu wenig.",
+      "Ein Programm teilt an einer Stelle durch null.",
+      "Eine Variable hat einen falsch geschriebenen Namen.",
+      "Ein Programm startet erst beim zweiten Versuch."
      ],
-     "loesung": "eine Schleife läuft einmal zu oft oder zu wenig, oft wegen < statt <=",
-     "erklaerung": "Typisch bei Grenzen von range() oder Listenindizes."
+     "loesung": "Eine Schleife läuft einmal zu oft oder zu wenig.",
+     "erklaerung": "Oft steht < statt <=. Typisch bei Grenzen von range() oder Listenindizes."
     },
     {
      "id": "prsc-017",
@@ -1306,13 +1306,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Akkumulator in einer Schleife?",
      "optionen": [
-      "eine Variable, in der Ergebnisse schrittweise gesammelt werden, z. B. eine Summe",
-      "ein Fehler",
-      "eine Liste von Schleifen",
-      "ein Batteriespeicher"
+      "eine Variable, die Ergebnisse sammelt",
+      "eine Variable, die die Durchläufe steuert",
+      "eine Bedingung, die die Schleife beendet",
+      "eine Liste, über die die Schleife läuft"
      ],
-     "loesung": "eine Variable, in der Ergebnisse schrittweise gesammelt werden, z. B. eine Summe",
-     "erklaerung": "Vor der Schleife wird er mit 0 (Summe) oder 1 (Produkt) belegt."
+     "loesung": "eine Variable, die Ergebnisse sammelt",
+     "erklaerung": "Zum Beispiel eine Summe. Vor der Schleife wird er mit 0 (Summe) oder 1 (Produkt) belegt."
     },
     {
      "id": "prsc-019",
@@ -1492,13 +1492,13 @@
      "hilfsmittel": "mit",
      "frage": "Wozu dienen Funktionen?",
      "optionen": [
-      "Code wiederverwenden, Programme gliedern und Wiederholungen vermeiden",
-      "Programme langsamer machen",
-      "Variablen löschen",
-      "Kommentare ersetzen"
+      "Man kann Code wiederverwenden.",
+      "Das Programm braucht weniger Speicher.",
+      "Fehler werden automatisch gefunden.",
+      "Man braucht keine Variablen mehr."
      ],
-     "loesung": "Code wiederverwenden, Programme gliedern und Wiederholungen vermeiden",
-     "erklaerung": "Prinzip DRY: Don’t Repeat Yourself."
+     "loesung": "Man kann Code wiederverwenden.",
+     "erklaerung": "Sie gliedern Programme und vermeiden Wiederholungen. Prinzip DRY: Don’t Repeat Yourself."
     },
     {
      "id": "prfu-014",
@@ -1508,12 +1508,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Parameter und Argument?",
      "optionen": [
-      "Parameter stehen in der Definition, Argumente sind die beim Aufruf übergebenen Werte.",
-      "Es gibt keinen Unterschied.",
-      "Argumente stehen in der Definition.",
-      "Parameter sind immer Texte."
+      "Parameter stehen in der Definition, Argumente im Aufruf.",
+      "Argumente stehen in der Definition, Parameter im Aufruf.",
+      "Parameter sind Eingaben, Argumente sind Rückgabewerte.",
+      "Parameter sind Zahlen, Argumente sind Texte."
      ],
-     "loesung": "Parameter stehen in der Definition, Argumente sind die beim Aufruf übergebenen Werte.",
+     "loesung": "Parameter stehen in der Definition, Argumente im Aufruf.",
      "erklaerung": "def f(x): … x ist Parameter. f(3): 3 ist Argument."
     },
     {
@@ -1524,13 +1524,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen print und return?",
      "optionen": [
-      "print zeigt etwas an; return gibt einen Wert an den Aufrufer zurück.",
-      "Beide tun dasselbe.",
-      "return zeigt etwas am Bildschirm an.",
-      "print beendet die Funktion."
+      "Nur return gibt einen Wert zurück.",
+      "Nur print gibt einen Wert zurück.",
+      "Nur return zeigt etwas auf dem Bildschirm an.",
+      "Nur print beendet die Funktion."
      ],
-     "loesung": "print zeigt etwas an; return gibt einen Wert an den Aufrufer zurück.",
-     "erklaerung": "Mit dem zurückgegebenen Wert kann man weiterrechnen."
+     "loesung": "Nur return gibt einen Wert zurück.",
+     "erklaerung": "print zeigt etwas an. Mit dem zurückgegebenen Wert kann man weiterrechnen."
     },
     {
      "id": "prfu-016",
@@ -1556,12 +1556,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Gültigkeitsbereich (Scope) einer lokalen Variable?",
      "optionen": [
-      "nur die Funktion, in der sie definiert ist",
-      "das ganze Programm",
-      "alle Dateien",
-      "nur die erste Zeile"
+      "nur die Funktion, in der sie steht",
+      "das ganze Programm ab dieser Zeile",
+      "die Funktion und alle, die sie aufrufen",
+      "nur die Zeile, in der sie steht"
      ],
-     "loesung": "nur die Funktion, in der sie definiert ist",
+     "loesung": "nur die Funktion, in der sie steht",
      "erklaerung": "Außerhalb ist sie nicht sichtbar."
     },
     {
@@ -2234,12 +2234,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Strings sind unveränderlich (immutable)“?",
      "optionen": [
-      "Ein String kann nach dem Erzeugen nicht verändert werden; Methoden liefern neue Strings.",
-      "Strings können nie gelöscht werden.",
-      "Strings dürfen nur Großbuchstaben enthalten.",
-      "Strings sind immer leer."
+      "Methoden ändern sie nicht, sondern liefern neue.",
+      "Eine Variable mit einem String kann keinen neuen Wert bekommen.",
+      "Ein String kann nicht mit anderen verbunden werden.",
+      "Ein String darf nach dem Anlegen nicht ausgegeben werden."
      ],
-     "loesung": "Ein String kann nach dem Erzeugen nicht verändert werden; Methoden liefern neue Strings.",
+     "loesung": "Methoden ändern sie nicht, sondern liefern neue.",
      "erklaerung": "s[0] = \"X\" ergibt einen TypeError."
     },
     {
@@ -2266,13 +2266,13 @@
      "hilfsmittel": "mit",
      "frage": "\"5\" + 5 ergibt in Python 10.",
      "optionen": [
-      "Text und Zahl lassen sich so nicht addieren: TypeError.",
-      "Python wandelt automatisch um.",
-      "Das Ergebnis ist \"55\"."
+      "Text und Zahl kann man nicht addieren.",
+      "Python macht daraus den Text \"55\".",
+      "Python macht daraus die Zahl 55."
      ],
-     "begruendung": "Text und Zahl lassen sich so nicht addieren: TypeError.",
+     "begruendung": "Text und Zahl kann man nicht addieren.",
      "loesung": false,
-     "erklaerung": "Erst umwandeln: int(\"5\") + 5."
+     "erklaerung": "Es kommt ein TypeError. Erst umwandeln: int(\"5\") + 5."
     },
     {
      "id": "prst-020",
@@ -2516,9 +2516,9 @@
      "frage": "Welche Datenstruktur passt am besten für ein Telefonbuch (Name → Nummer)?",
      "optionen": [
       "Dictionary",
-      "Liste",
-      "Menge",
-      "Tupel"
+      "Liste (list)",
+      "Menge (set)",
+      "Tupel (tuple)"
      ],
      "loesung": "Dictionary",
      "erklaerung": "Schneller Zugriff über den Namen als Schlüssel."
@@ -2531,13 +2531,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum ist die Suche „x in menge“ meist schneller als „x in liste“?",
      "optionen": [
-      "Mengen nutzen Hashing und finden Elemente im Schnitt in konstanter Zeit; Listen werden linear durchsucht.",
-      "Mengen sind immer kleiner.",
-      "Listen sind sortiert.",
-      "Es gibt keinen Unterschied."
+      "Mengen finden ein Element direkt.",
+      "Mengen sind immer sortiert.",
+      "Mengen enthalten immer weniger Elemente.",
+      "Mengen werden von hinten durchsucht."
      ],
-     "loesung": "Mengen nutzen Hashing und finden Elemente im Schnitt in konstanter Zeit; Listen werden linear durchsucht.",
-     "erklaerung": "Gleiches gilt für Schlüssel in Dictionaries."
+     "loesung": "Mengen finden ein Element direkt.",
+     "erklaerung": "Sie nutzen Hashing und brauchen im Schnitt konstante Zeit. Listen werden der Reihe nach durchsucht. Gleiches gilt für Schlüssel in Dictionaries."
     },
     {
      "id": "prds-018",
@@ -2796,13 +2796,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Algorithmus?",
      "optionen": [
-      "eine eindeutige, endliche Folge von Schritten zur Lösung eines Problems",
-      "ein Computerprogramm in Python",
-      "eine Datenbank",
-      "ein Fehler"
+      "eine eindeutige Folge von Schritten",
+      "ein fertiges Programm in Python",
+      "eine Sammlung von Daten mit Regeln",
+      "eine Formel mit mehreren Variablen"
      ],
-     "loesung": "eine eindeutige, endliche Folge von Schritten zur Lösung eines Problems",
-     "erklaerung": "Algorithmen kann man auch in Alltagssprache oder Pseudocode aufschreiben."
+     "loesung": "eine eindeutige Folge von Schritten",
+     "erklaerung": "Sie ist endlich und löst ein Problem. Algorithmen kann man auch in Alltagssprache oder Pseudocode aufschreiben."
     },
     {
      "id": "pral-015",
@@ -2827,12 +2827,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet O(n²) für die Laufzeit, wenn n verdoppelt wird?",
      "optionen": [
-      "Die Laufzeit wird etwa vervierfacht.",
-      "Sie verdoppelt sich.",
-      "Sie bleibt gleich.",
-      "Sie halbiert sich."
+      "Sie wird etwa viermal so groß.",
+      "Sie wird etwa doppelt so groß.",
+      "Sie wird etwa achtmal so groß.",
+      "Sie bleibt ungefähr gleich."
      ],
-     "loesung": "Die Laufzeit wird etwa vervierfacht.",
+     "loesung": "Sie wird etwa viermal so groß.",
      "erklaerung": "(2n)² = 4n²."
     },
     {
@@ -2843,13 +2843,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Pseudocode?",
      "optionen": [
-      "eine sprachunabhängige, informelle Beschreibung eines Algorithmus",
-      "fehlerhafter Code",
-      "Maschinencode",
-      "ein Passwort"
+      "ein Algorithmus in einfacher Sprache",
+      "ein Programm mit absichtlichen Fehlern",
+      "ein Programm, das verschlüsselt wurde",
+      "der Code, den der Prozessor ausführt"
      ],
-     "loesung": "eine sprachunabhängige, informelle Beschreibung eines Algorithmus",
-     "erklaerung": "Hilft beim Planen vor dem Programmieren."
+     "loesung": "ein Algorithmus in einfacher Sprache",
+     "erklaerung": "Er hängt von keiner Programmiersprache ab. Hilft beim Planen vor dem Programmieren."
     },
     {
      "id": "pral-018",
@@ -2875,13 +2875,13 @@
      "hilfsmittel": "mit",
      "frage": "Was macht Selectionsort?",
      "optionen": [
-      "Es sucht wiederholt das kleinste Element und setzt es an die nächste Position.",
-      "Es vertauscht nur Nachbarn.",
-      "Es teilt die Liste in Hälften und mischt sie.",
-      "Es sortiert zufällig."
+      "Es sucht immer wieder das kleinste Element.",
+      "Es vertauscht immer wieder zwei Nachbarn.",
+      "Es teilt die Liste immer wieder in zwei Hälften.",
+      "Es fügt jedes Element an der passenden Stelle ein."
      ],
-     "loesung": "Es sucht wiederholt das kleinste Element und setzt es an die nächste Position.",
-     "erklaerung": "Laufzeit O(n²)."
+     "loesung": "Es sucht immer wieder das kleinste Element.",
+     "erklaerung": "Das setzt es an die nächste Position. Laufzeit O(n²)."
     },
     {
      "id": "pral-020",
@@ -2891,12 +2891,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Testfall?",
      "optionen": [
-      "eine Eingabe mit dem erwarteten Ergebnis, um ein Programm zu prüfen",
-      "ein Fehler im Programm",
-      "ein Kommentar",
-      "eine Schleife"
+      "eine Eingabe mit dem erwarteten Ergebnis",
+      "eine Eingabe, die einen Fehler auslöst",
+      "ein Programm, das noch nicht fertig ist",
+      "eine Kopie des Programms zum Ausprobieren"
      ],
-     "loesung": "eine Eingabe mit dem erwarteten Ergebnis, um ein Programm zu prüfen",
+     "loesung": "eine Eingabe mit dem erwarteten Ergebnis",
      "erklaerung": "Wichtig: auch Randfälle wie leere Listen testen."
     }
    ]
@@ -3125,12 +3125,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Debugging?",
      "optionen": [
-      "das systematische Finden und Beheben von Fehlern in Programmen",
-      "das Schreiben von Kommentaren",
-      "das Löschen von Dateien",
-      "das Kaufen neuer Hardware"
+      "Fehler im Programm finden und beheben",
+      "das Programm schneller machen",
+      "das Programm in kleinere Dateien aufteilen",
+      "unnötige Kommentare aus dem Code löschen"
      ],
-     "loesung": "das systematische Finden und Beheben von Fehlern in Programmen",
+     "loesung": "Fehler im Programm finden und beheben",
      "erklaerung": "Werkzeuge: Ausgaben mit print, Debugger mit Haltepunkten."
     },
     {
@@ -3141,13 +3141,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Haltepunkt (Breakpoint)?",
      "optionen": [
-      "eine Stelle, an der der Debugger das Programm anhält, damit man Variablen ansehen kann",
-      "das Ende des Programms",
-      "ein Syntaxfehler",
-      "eine Endlosschleife"
+      "eine Stelle, an der das Programm anhält",
+      "eine Stelle, an der das Programm abstürzt",
+      "eine Stelle, an der eine Schleife endet",
+      "eine Stelle, die Python überspringt"
      ],
-     "loesung": "eine Stelle, an der der Debugger das Programm anhält, damit man Variablen ansehen kann",
-     "erklaerung": "Danach geht man Schritt für Schritt weiter."
+     "loesung": "eine Stelle, an der das Programm anhält",
+     "erklaerung": "Im Debugger kann man sich dann die Variablen ansehen. Danach geht man Schritt für Schritt weiter."
     },
     {
      "id": "prfe-014",
@@ -3157,13 +3157,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist „Rubber Duck Debugging“?",
      "optionen": [
-      "Man erklärt den Code Zeile für Zeile laut – oft fällt dabei der Fehler auf.",
-      "Man löscht den Code und beginnt neu.",
-      "Man lässt eine Ente programmieren.",
-      "Man testet nur am Wochenende."
+      "Man erklärt jemandem den Code Zeile für Zeile.",
+      "Man löscht den Code und schreibt ihn noch einmal neu.",
+      "Man lässt das Programm über Nacht laufen.",
+      "Man gibt jede Variable mit print aus."
      ],
-     "loesung": "Man erklärt den Code Zeile für Zeile laut – oft fällt dabei der Fehler auf.",
-     "erklaerung": "Beim Erklären merkt man, wo die eigene Annahme nicht stimmt."
+     "loesung": "Man erklärt jemandem den Code Zeile für Zeile.",
+     "erklaerung": "Zum Beispiel einer Gummiente. Beim Erklären merkt man, wo die eigene Annahme nicht stimmt."
     },
     {
      "id": "prfe-015",
@@ -3173,13 +3173,13 @@
      "hilfsmittel": "mit",
      "frage": "Was sollte man als Erstes tun, wenn ein Programm eine Fehlermeldung (Traceback) ausgibt?",
      "optionen": [
-      "die letzte Zeile mit Fehlerart und Zeilennummer lesen",
-      "den Computer neu starten",
-      "den ganzen Code löschen",
-      "die Meldung ignorieren"
+      "die letzte Zeile der Meldung lesen",
+      "das Programm noch einmal starten",
+      "die erste Zeile des Programms ändern",
+      "die letzte Änderung sofort löschen"
      ],
-     "loesung": "die letzte Zeile mit Fehlerart und Zeilennummer lesen",
-     "erklaerung": "Die Zeilennummer zeigt, wo der Fehler auftrat."
+     "loesung": "die letzte Zeile der Meldung lesen",
+     "erklaerung": "Dort stehen die Fehlerart und eine Erklärung. Die Zeilennummer darüber zeigt, wo der Fehler auftrat."
     },
     {
      "id": "prfe-016",
@@ -3205,13 +3205,13 @@
      "hilfsmittel": "mit",
      "frage": "Mit try/except sollte man möglichst alle Fehler still verschlucken.",
      "optionen": [
-      "Man fängt gezielt erwartbare Fehler ab und behandelt sie sinnvoll.",
-      "Alle Fehler zu verstecken ist gute Praxis.",
-      "try/except ist verboten."
+      "Man soll nur erwartete Fehler abfangen.",
+      "Man soll Fehler nur am Programmende abfangen.",
+      "Man darf try/except nur einmal benutzen."
      ],
-     "begruendung": "Man fängt gezielt erwartbare Fehler ab und behandelt sie sinnvoll.",
+     "begruendung": "Man soll nur erwartete Fehler abfangen.",
      "loesung": false,
-     "erklaerung": "Ein leeres except: versteckt echte Probleme."
+     "erklaerung": "Und sie sinnvoll behandeln. Ein leeres except: versteckt echte Probleme."
     },
     {
      "id": "prfe-018",
@@ -3221,13 +3221,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Unit-Test?",
      "optionen": [
-      "ein automatischer Test, der eine kleine Einheit (z. B. eine Funktion) prüft",
-      "ein Test der ganzen Firma",
-      "ein Test mit Nutzern",
-      "ein Hardwaretest"
+      "ein Test für einen kleinen Teil des Programms",
+      "ein Test, bei dem Nutzer das fertige Programm ausprobieren",
+      "ein Test, wie schnell ein Programm läuft",
+      "ein Test, ob alle Teile zusammenarbeiten"
      ],
-     "loesung": "ein automatischer Test, der eine kleine Einheit (z. B. eine Funktion) prüft",
-     "erklaerung": "In Python z. B. mit assert, unittest oder pytest."
+     "loesung": "ein Test für einen kleinen Teil des Programms",
+     "erklaerung": "Er läuft automatisch und prüft zum Beispiel eine Funktion. In Python z. B. mit assert, unittest oder pytest."
     },
     {
      "id": "prfe-019",
@@ -3254,13 +3254,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein „Traceback“ in Python?",
      "optionen": [
-      "die Fehlermeldung mit der Aufrufkette bis zur Stelle, an der der Fehler auftrat",
-      "ein Rückgängig-Knopf",
-      "eine Schleife",
-      "ein Kommentar"
+      "die Fehlermeldung mit allen Aufrufen",
+      "eine Liste aller Variablen im Programm",
+      "die Ausgabe des Programms vor dem Fehler",
+      "eine Funktion, die Änderungen zurücknimmt"
      ],
-     "loesung": "die Fehlermeldung mit der Aufrufkette bis zur Stelle, an der der Fehler auftrat",
-     "erklaerung": "Von unten nach oben lesen hilft."
+     "loesung": "die Fehlermeldung mit allen Aufrufen",
+     "erklaerung": "Sie reicht bis zur Stelle, an der der Fehler auftrat. Von unten nach oben lesen hilft."
     }
    ]
   }

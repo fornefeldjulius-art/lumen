@@ -289,13 +289,13 @@
    "modus": "kopf",
    "q": "Was ist ein Sprichwort?",
    "options": [
-    "ein fester Satz mit einer Lebensweisheit, z. B. „Übung macht den Meister“",
-    "ein einzelnes Fremdwort",
-    "ein Zungenbrecher",
-    "ein Gedicht"
+    "ein fester Satz mit einer Lebensweisheit",
+    "ein fester Ausdruck, den man nicht wörtlich nimmt",
+    "ein Satz, den man schnell hintereinander sagt",
+    "ein Satz aus einem berühmten Buch"
    ],
    "answer": 0,
-   "explain": "Redewendungen sind dagegen feste Wortgruppen ohne eigene Lehre."
+   "explain": "Zum Beispiel „Übung macht den Meister“. Redewendungen sind dagegen feste Wortgruppen ohne eigene Lehre."
   },
   {
    "id": "are20",
@@ -305,9 +305,9 @@
    "q": "„Einen Kater haben“ bedeutet, ein Haustier zu besitzen.",
    "answer": false,
    "reasons": [
-    "Es bedeutet, sich nach zu viel Alkohol schlecht zu fühlen.",
-    "Es bedeutet, sich über eine Katze zu freuen.",
-    "Es bedeutet, schlecht zu sehen."
+    "Man fühlt sich nach zu viel Alkohol schlecht.",
+    "Man ist schlecht gelaunt und will allein sein.",
+    "Man hat schlecht geschlafen und ist sehr müde."
    ],
    "reason": 0,
    "explain": "Wörtlich und übertragen unterscheiden: typisch für Leseverstehen."

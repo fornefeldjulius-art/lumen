@@ -255,11 +255,11 @@
      "hilfsmittel": "ohne",
      "frage": "Beim Lotto „6 aus 49“ kommt es auf die Reihenfolge der gezogenen Zahlen an.",
      "optionen": [
-      "Gewonnen wird mit den richtigen Zahlen, egal in welcher Reihenfolge.",
-      "Die Reihenfolge entscheidet über den Gewinn.",
-      "Beim Lotto gibt es keine Reihenfolge."
+      "Es zählt nur, welche Zahlen gezogen werden.",
+      "Es zählt nur die Zahl, die zuerst gezogen wird.",
+      "Die Zahlen werden alle gleichzeitig gezogen."
      ],
-     "begruendung": "Gewonnen wird mit den richtigen Zahlen, egal in welcher Reihenfolge.",
+     "begruendung": "Es zählt nur, welche Zahlen gezogen werden.",
      "loesung": false,
      "erklaerung": "Darum rechnet man mit (49 über 6)."
     },
@@ -491,12 +491,12 @@
      "hilfsmittel": "ohne",
      "frage": "Was besagt die Pfadmultiplikationsregel?",
      "optionen": [
-      "Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten entlang des Pfades.",
-      "Man addiert alle Wahrscheinlichkeiten eines Pfades.",
-      "Alle Pfade sind gleich wahrscheinlich.",
-      "Man multipliziert die Wahrscheinlichkeiten aller Pfade."
+      "Man multipliziert die Wahrscheinlichkeiten entlang des Pfades.",
+      "Man addiert alle Wahrscheinlichkeiten entlang eines Pfades.",
+      "Man multipliziert die Wahrscheinlichkeiten aller Pfade miteinander.",
+      "Man teilt 1 durch die Anzahl der Pfade."
      ],
-     "loesung": "Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten entlang des Pfades.",
+     "loesung": "Man multipliziert die Wahrscheinlichkeiten entlang des Pfades.",
      "erklaerung": "Die Summenregel addiert dann die Wahrscheinlichkeiten mehrerer Pfade."
     },
     {
@@ -507,11 +507,11 @@
      "hilfsmittel": "ohne",
      "frage": "Bei jedem Knoten eines Baumdiagramms ergeben die Wahrscheinlichkeiten der abgehenden Äste zusammen 1.",
      "optionen": [
-      "Von einem Knoten aus tritt sicher genau eines der Ergebnisse ein.",
-      "Weil alle Äste gleich wahrscheinlich sind.",
-      "Das gilt nur bei Münzwürfen."
+      "Genau eines der Ergebnisse tritt ein.",
+      "Alle Äste sind gleich wahrscheinlich.",
+      "Jeder Knoten hat immer zwei Äste."
      ],
-     "begruendung": "Von einem Knoten aus tritt sicher genau eines der Ergebnisse ein.",
+     "begruendung": "Genau eines der Ergebnisse tritt ein.",
      "loesung": true,
      "erklaerung": "Daran kannst du fehlende Astwahrscheinlichkeiten berechnen."
     },
@@ -591,12 +591,12 @@
      "hilfsmittel": "ohne",
      "frage": "Wann addierst du Pfadwahrscheinlichkeiten?",
      "optionen": [
-      "wenn mehrere Pfade zum gesuchten Ereignis gehören",
-      "immer bei zwei Stufen",
-      "nie",
-      "nur ohne Zurücklegen"
+      "wenn mehrere Pfade zum Ereignis gehören",
+      "wenn es mindestens zwei Stufen im Baum gibt",
+      "wenn man ohne Zurücklegen zieht",
+      "wenn ein Pfad mehrere Äste hat"
      ],
-     "loesung": "wenn mehrere Pfade zum gesuchten Ereignis gehören",
+     "loesung": "wenn mehrere Pfade zum Ereignis gehören",
      "erklaerung": "Zweite Pfadregel (Summenregel).",
      "tags": [
       "kopfvariante"
@@ -667,11 +667,11 @@
      "hilfsmittel": "ohne",
      "frage": "Die Wahrscheinlichkeiten an allen Ästen, die von einem Knoten ausgehen, ergeben zusammen 1.",
      "optionen": [
-      "Von jedem Knoten aus tritt sicher genau eines der Ergebnisse ein.",
-      "Sie ergeben zusammen immer 0,5.",
-      "Das gilt nur bei Münzwürfen."
+      "Genau eines der Ergebnisse tritt ein.",
+      "Alle Äste sind gleich wahrscheinlich.",
+      "An jedem Knoten hängen gleich viele Äste."
      ],
-     "begruendung": "Von jedem Knoten aus tritt sicher genau eines der Ergebnisse ein.",
+     "begruendung": "Genau eines der Ergebnisse tritt ein.",
      "loesung": true,
      "erklaerung": "Gute Kontrolle beim Zeichnen.",
      "tags": [
@@ -857,13 +857,13 @@
      "hilfsmittel": "ohne",
      "frage": "P_A(B) und P_B(A) sind immer gleich.",
      "optionen": [
-      "Sie haben dieselbe Schnittmenge, aber verschiedene Bezugsgrößen P(A) und P(B).",
-      "Weil A und B vertauschbar sind.",
-      "Weil bedingte Wahrscheinlichkeiten immer 0,5 sind."
+      "Sie beziehen sich auf verschiedene Grundmengen.",
+      "Sie haben verschiedene Schnittmengen von A und B.",
+      "Gleich sind sie nur, wenn A und B unvereinbar sind."
      ],
-     "begruendung": "Sie haben dieselbe Schnittmenge, aber verschiedene Bezugsgrößen P(A) und P(B).",
+     "begruendung": "Sie beziehen sich auf verschiedene Grundmengen.",
      "loesung": false,
-     "erklaerung": "Typischer Fehler bei medizinischen Tests: P(krank | positiv) ist oft viel kleiner als P(positiv | krank)."
+     "erklaerung": "P_A(B) teilt durch P(A), P_B(A) durch P(B). Typischer Fehler bei medizinischen Tests: P(krank | positiv) ist oft viel kleiner als P(positiv | krank)."
     },
     {
      "id": "stbe-014",
@@ -889,13 +889,13 @@
      "hilfsmittel": "ohne",
      "frage": "Ein Test erkennt eine seltene Krankheit (0,1 %) fast immer. Warum ist ein positiver Test trotzdem oft ein Fehlalarm?",
      "optionen": [
-      "Weil es viel mehr Gesunde gibt, von denen einige falsch positiv getestet werden.",
-      "Weil der Test schlecht ist.",
-      "Weil Kranke nie erkannt werden.",
-      "Weil bedingte Wahrscheinlichkeiten immer klein sind."
+      "Es gibt viel mehr Gesunde als Kranke.",
+      "Der Test erkennt die meisten Kranken nicht.",
+      "Die Krankheit wird vom Test ausgelöst.",
+      "Der Test wird zu selten wiederholt."
      ],
-     "loesung": "Weil es viel mehr Gesunde gibt, von denen einige falsch positiv getestet werden.",
-     "erklaerung": "Die vielen Gesunden erzeugen absolut mehr falsch positive als richtig positive Ergebnisse."
+     "loesung": "Es gibt viel mehr Gesunde als Kranke.",
+     "erklaerung": "Von den vielen Gesunden werden einige falsch positiv getestet. Das sind absolut mehr als die richtig positiven Ergebnisse."
     },
     {
      "id": "stbe-016",
@@ -966,13 +966,13 @@
      "hilfsmittel": "ohne",
      "frage": "In einem Baumdiagramm steht auf dem zweiten Ast die Wahrscheinlichkeit 0,9. Was bedeutet sie?",
      "optionen": [
-      "eine bedingte Wahrscheinlichkeit, unter der Bedingung des ersten Astes",
-      "P(A ∩ B)",
+      "eine bedingte Wahrscheinlichkeit",
+      "die Wahrscheinlichkeit von A und B",
       "die Wahrscheinlichkeit des ganzen Pfades",
-      "P(B) insgesamt"
+      "die Wahrscheinlichkeit von B insgesamt"
      ],
-     "loesung": "eine bedingte Wahrscheinlichkeit, unter der Bedingung des ersten Astes",
-     "erklaerung": "Ab der zweiten Stufe stehen auf den Ästen bedingte Wahrscheinlichkeiten."
+     "loesung": "eine bedingte Wahrscheinlichkeit",
+     "erklaerung": "Sie gilt unter der Bedingung des ersten Astes. Ab der zweiten Stufe stehen auf den Ästen bedingte Wahrscheinlichkeiten."
     }
    ]
   },
@@ -1154,13 +1154,13 @@
      "hilfsmittel": "ohne",
      "frage": "Der Erwartungswert muss ein Wert sein, den X tatsächlich annehmen kann.",
      "optionen": [
-      "Beim Würfel ist E(X) = 3,5, die Augenzahl 3,5 gibt es aber nicht.",
-      "E(X) ist immer der häufigste Wert.",
-      "E(X) ist immer eine ganze Zahl."
+      "Beim Würfel ist er 3,5.",
+      "Er ist immer der häufigste Wert.",
+      "Er ist immer eine ganze Zahl."
      ],
-     "begruendung": "Beim Würfel ist E(X) = 3,5, die Augenzahl 3,5 gibt es aber nicht.",
+     "begruendung": "Beim Würfel ist er 3,5.",
      "loesung": false,
-     "erklaerung": "E(X) ist ein Mittelwert auf lange Sicht."
+     "erklaerung": "Die Augenzahl 3,5 gibt es aber nicht. E(X) ist ein Mittelwert auf lange Sicht."
     },
     {
      "id": "stzg-014",
@@ -1170,13 +1170,13 @@
      "hilfsmittel": "ohne",
      "frage": "Was beschreibt die Standardabweichung σ?",
      "optionen": [
-      "wie stark die Werte im Mittel um den Erwartungswert streuen",
-      "den häufigsten Wert",
-      "die Summe aller Wahrscheinlichkeiten",
-      "den größten Wert"
+      "wie stark die Werte streuen",
+      "welcher Wert am häufigsten ist",
+      "welcher Wert im Mittel zu erwarten ist",
+      "wie weit größter und kleinster Wert auseinanderliegen"
      ],
-     "loesung": "wie stark die Werte im Mittel um den Erwartungswert streuen",
-     "erklaerung": "σ = √V(X)."
+     "loesung": "wie stark die Werte streuen",
+     "erklaerung": "Gemessen wird um den Erwartungswert: σ = √V(X)."
     },
     {
      "id": "stzg-015",
@@ -2099,11 +2099,11 @@
      "hilfsmittel": "ohne",
      "frage": "Bei einer stetigen Zufallsgröße ist P(X = 100) = 0.",
      "optionen": [
-      "Einem einzelnen Punkt entspricht keine Fläche unter der Dichtefunktion.",
-      "Weil 100 kein Erwartungswert ist.",
-      "Weil stetige Größen nur ganze Zahlen annehmen."
+      "Über einem Punkt liegt keine Fläche.",
+      "Der Wert 100 ist viel zu unwahrscheinlich.",
+      "Stetige Größen nehmen nur ganze Zahlen an."
      ],
-     "begruendung": "Einem einzelnen Punkt entspricht keine Fläche unter der Dichtefunktion.",
+     "begruendung": "Über einem Punkt liegt keine Fläche.",
      "loesung": true,
      "erklaerung": "Deshalb ist bei Normalverteilungen P(X ≤ 100) = P(X < 100)."
     },
@@ -2138,13 +2138,13 @@
      "hilfsmittel": "ohne",
      "frage": "Wann darf man eine Binomialverteilung gut durch eine Normalverteilung annähern?",
      "optionen": [
-      "wenn σ = √(n · p · (1 − p)) größer als 3 ist",
-      "wenn n kleiner als 10 ist",
-      "wenn p = 0 ist",
-      "immer"
+      "wenn σ größer als 3 ist",
+      "wenn σ kleiner als 3 ist",
+      "wenn n größer als 10 ist",
+      "wenn p kleiner als 0,1 ist"
      ],
-     "loesung": "wenn σ = √(n · p · (1 − p)) größer als 3 ist",
-     "erklaerung": "Diese Faustregel (Laplace-Bedingung) sorgt für eine glockenförmige Verteilung."
+     "loesung": "wenn σ größer als 3 ist",
+     "erklaerung": "σ = √(n · p · (1 − p)). Diese Faustregel (Laplace-Bedingung) sorgt für eine glockenförmige Verteilung."
     },
     {
      "id": "stno-017",
@@ -2239,12 +2239,12 @@
      "hilfsmittel": "ohne",
      "frage": "Für P(X ≤ x) hast du z = −1 berechnet. Welcher Schritt kommt als Nächstes?",
      "optionen": [
-      "Φ(−1) nachschlagen, also 1 − Φ(1) rechnen",
-      "P = −1 angeben",
-      "z quadrieren",
-      "die Varianz berechnen"
+      "1 − Φ(1) berechnen",
+      "Φ(1) ablesen und fertig",
+      "−Φ(1) berechnen",
+      "1 + Φ(1) berechnen"
      ],
-     "loesung": "Φ(−1) nachschlagen, also 1 − Φ(1) rechnen",
+     "loesung": "1 − Φ(1) berechnen",
      "erklaerung": "Φ(−1) = 1 − Φ(1) ≈ 0,159.",
      "tags": [
       "kopfvariante"
@@ -2476,13 +2476,13 @@
      "hilfsmittel": "ohne",
      "frage": "Warum wählt man bei einem Medikamententest oft ein sehr kleines Signifikanzniveau?",
      "optionen": [
-      "Ein Fehler 1. Art (unwirksames Mittel gilt als wirksam) hätte schwere Folgen.",
-      "Damit der Test billiger wird.",
-      "Damit man häufiger ablehnt.",
-      "Weil 5 % verboten sind."
+      "Ein Fehler 1. Art hätte schwere Folgen.",
+      "Ein Fehler 2. Art wird dadurch unmöglich.",
+      "Man braucht dann weniger Testpersonen.",
+      "H₀ wird dann häufiger abgelehnt."
      ],
-     "loesung": "Ein Fehler 1. Art (unwirksames Mittel gilt als wirksam) hätte schwere Folgen.",
-     "erklaerung": "Welche Fehlerart schlimmer ist, bestimmt die Wahl von α."
+     "loesung": "Ein Fehler 1. Art hätte schwere Folgen.",
+     "erklaerung": "Ein unwirksames Mittel würde als wirksam gelten. Welche Fehlerart schlimmer ist, bestimmt die Wahl von α."
     },
     {
      "id": "stht-016",
@@ -2492,12 +2492,12 @@
      "hilfsmittel": "ohne",
      "frage": "Wie verkleinert man beide Fehlerwahrscheinlichkeiten gleichzeitig?",
      "optionen": [
-      "durch einen größeren Stichprobenumfang",
-      "durch ein größeres α",
-      "durch ein kleineres α",
-      "gar nicht"
+      "durch eine größere Stichprobe",
+      "durch ein größeres Signifikanzniveau",
+      "durch ein kleineres Signifikanzniveau",
+      "durch einen zweiseitigen Test"
      ],
-     "loesung": "durch einen größeren Stichprobenumfang",
+     "loesung": "durch eine größere Stichprobe",
      "erklaerung": "Bei festem n geht das Verkleinern des einen Fehlers zu Lasten des anderen."
     },
     {

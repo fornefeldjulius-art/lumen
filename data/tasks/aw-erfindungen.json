@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Wofür wurde Wilhelm Conrad Röntgen bekannt?",
    "options": [
-    "für die Entdeckung der Röntgenstrahlen",
-    "für das Telefon",
-    "für den Buchdruck",
-    "für den Motor"
+    "für die Röntgenstrahlen",
+    "für die Radioaktivität",
+    "für das erste Mikroskop",
+    "für die Glühlampe"
    ],
    "answer": 0,
    "explain": "Er erhielt 1901 den ersten Physik-Nobelpreis."
@@ -219,9 +219,9 @@
    "q": "Was erfand Johannes Gutenberg?",
    "options": [
     "den Buchdruck mit beweglichen Metalllettern",
-    "das Papier",
-    "die Schrift",
-    "die Brille"
+    "das Papier aus alten Lumpen und Stoffen",
+    "die erste Schreibmaschine",
+    "das Drucken mit Holzplatten"
    ],
    "answer": 0,
    "explain": "Um 1450 in Mainz."
@@ -233,13 +233,13 @@
    "modus": "kopf",
    "q": "Was macht ein Akku?",
    "options": [
-    "Er speichert elektrische Energie und ist wieder aufladbar.",
-    "Er erzeugt Energie aus dem Nichts.",
-    "Er misst Strom.",
-    "Er kühlt Geräte."
+    "Er speichert elektrische Energie.",
+    "Er erzeugt elektrische Energie.",
+    "Er macht aus Sonnenlicht Strom.",
+    "Er verstärkt den Strom im Gerät."
    ],
    "answer": 0,
-   "explain": "Handys nutzen meist Lithium-Ionen-Akkus."
+   "explain": "Und er ist wieder aufladbar. Handys nutzen meist Lithium-Ionen-Akkus."
   },
   {
    "id": "aer17",
@@ -290,9 +290,9 @@
    "q": "Künstliche Intelligenz ist eine Erfindung des 21. Jahrhunderts.",
    "answer": false,
    "reasons": [
-    "Die Forschung begann schon in den 1950er-Jahren.",
-    "KI gibt es erst seit 2020.",
-    "KI gibt es nicht."
+    "Man forscht daran seit den 1950er-Jahren.",
+    "Man forscht daran schon seit dem Mittelalter.",
+    "Man hat sie im 19. Jahrhundert für Maschinen erfunden."
    ],
    "reason": 0,
    "explain": "Der Begriff „Artificial Intelligence“ stammt von 1956."

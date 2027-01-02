@@ -68,13 +68,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Gleichschaltung“?",
    "options": [
-    "Alle Organisationen wurden der NSDAP unterworfen, Gegner ausgeschaltet.",
-    "Alle bekamen gleich viel Geld.",
-    "Alle Uhren wurden gleich gestellt.",
-    "Alle Parteien arbeiteten zusammen."
+    "Alles wurde der NSDAP unterworfen.",
+    "Alle Bürger bekamen die gleichen Rechte.",
+    "Alle Betriebe zahlten den gleichen Lohn.",
+    "Alle Parteien bildeten eine Regierung."
    ],
    "answer": 0,
-   "explain": "Parteien, Gewerkschaften, Presse und Vereine wurden verboten oder kontrolliert."
+   "explain": "Parteien, Gewerkschaften, Presse und Vereine wurden verboten oder kontrolliert, Gegner ausgeschaltet."
   },
   {
    "id": "gns06",
@@ -83,13 +83,13 @@
    "modus": "kopf",
    "q": "Was geschah in der Pogromnacht vom 9. November 1938?",
    "options": [
-    "Synagogen wurden angezündet, jüdische Geschäfte zerstört, Menschen verhaftet und ermordet.",
-    "Die Berliner Mauer fiel.",
-    "Der Krieg begann.",
-    "Hitler wurde gewählt."
+    "Synagogen und jüdische Geschäfte wurden zerstört.",
+    "Der Reichstag wurde in Brand gesetzt.",
+    "Die Nürnberger Gesetze wurden beschlossen.",
+    "Die Wehrmacht marschierte in Polen ein."
    ],
    "answer": 0,
-   "explain": "Sie markierte eine neue Stufe der Verfolgung der Juden."
+   "explain": "Viele Juden wurden verhaftet oder ermordet. Die Nacht markierte eine neue Stufe der Verfolgung."
   },
   {
    "id": "gns07",
@@ -99,9 +99,9 @@
    "q": "Mit welchem Angriff begann der Zweite Weltkrieg?",
    "options": [
     "mit dem Überfall auf Polen am 1. September 1939",
-    "mit dem Angriff auf Pearl Harbor",
-    "mit der Landung in der Normandie",
-    "mit dem Einmarsch in Frankreich 1914"
+    "mit dem Überfall auf die Sowjetunion im Sommer 1941",
+    "mit dem Angriff auf Frankreich im Mai 1940",
+    "mit dem Angriff Japans auf Pearl Harbor"
    ],
    "answer": 0,
    "explain": "Großbritannien und Frankreich erklärten Deutschland daraufhin den Krieg."
@@ -113,13 +113,13 @@
    "modus": "kopf",
    "q": "Was war der Holocaust (die Shoah)?",
    "options": [
-    "der Völkermord an etwa sechs Millionen europäischen Juden",
-    "eine Schlacht im Ersten Weltkrieg",
-    "eine Wirtschaftskrise",
-    "ein Friedensvertrag"
+    "der Völkermord an den europäischen Juden",
+    "die Zerstörung deutscher Städte durch Bomben",
+    "die Vertreibung der Deutschen aus dem Osten",
+    "das Verbot aller Parteien außer der NSDAP"
    ],
    "answer": 0,
-   "explain": "Auch Sinti und Roma, Menschen mit Behinderung und viele andere wurden ermordet."
+   "explain": "Etwa sechs Millionen Juden wurden ermordet. Auch Sinti und Roma, Menschen mit Behinderung und viele andere wurden ermordet."
   },
   {
    "id": "gns09",
@@ -143,13 +143,13 @@
    "modus": "kopf",
    "q": "Wer leistete mit der „Weißen Rose“ Widerstand?",
    "options": [
-    "Sophie und Hans Scholl und weitere Studierende",
-    "Claus von Stauffenberg allein",
-    "Otto von Bismarck",
-    "Konrad Adenauer"
+    "Sophie und Hans Scholl",
+    "Claus von Stauffenberg",
+    "Dietrich Bonhoeffer",
+    "Georg Elser"
    ],
    "answer": 0,
-   "explain": "Sie verteilten Flugblätter und wurden 1943 hingerichtet."
+   "explain": "Dazu gehörten weitere Studierende. Sie verteilten Flugblätter und wurden 1943 hingerichtet. Auch die anderen drei leisteten Widerstand, aber nicht in der „Weißen Rose“."
   },
   {
    "id": "gns11",
@@ -173,13 +173,13 @@
    "modus": "kopf",
    "q": "Warum scheiterte die Weimarer Republik unter anderem?",
    "options": [
-    "Wirtschaftskrise, Feinde der Demokratie, Notverordnungen",
-    "zu viele Kaiser",
-    "zu wenig Parteien",
-    "zu hohe Löhne"
+    "wegen Wirtschaftskrise und Feinden der Demokratie",
+    "wegen eines verlorenen Kriegs gegen Polen",
+    "wegen eines Verbots aller Parteien durch den Kaiser",
+    "wegen des Einmarschs der Alliierten"
    ],
    "answer": 0,
-   "explain": "Viele Ursachen kamen zusammen, die Weltwirtschaftskrise ab 1929 verschärfte alles."
+   "explain": "Auch das Regieren mit Notverordnungen schwächte sie. Die Weltwirtschaftskrise ab 1929 verschärfte alles."
   },
   {
    "id": "gns13",
@@ -188,13 +188,13 @@
    "modus": "kopf",
    "q": "Was war die Propaganda der Nationalsozialisten?",
    "options": [
-    "gezielte Beeinflussung der Menschen durch Medien und Veranstaltungen",
-    "freie Berichterstattung",
-    "ein Sportfest",
-    "eine Wahlkampfpause"
+    "gezielte Beeinflussung der Menschen",
+    "geheime Überwachung durch die Polizei",
+    "freie Berichte über den Krieg",
+    "Werbung für Waren aus Deutschland"
    ],
    "answer": 0,
-   "explain": "Joseph Goebbels leitete das Propagandaministerium."
+   "explain": "Dafür nutzten sie Medien und Veranstaltungen. Joseph Goebbels leitete das Propagandaministerium."
   },
   {
    "id": "gns14",
@@ -273,10 +273,10 @@
    "modus": "kopf",
    "q": "Warum ist die Erinnerung an den Nationalsozialismus bis heute wichtig?",
    "options": [
-    "damit sich Ausgrenzung und Verbrechen nicht wiederholen",
-    "weil es Prüfungsstoff ist",
-    "weil es lange her ist",
-    "weil es nur Deutschland betrifft"
+    "damit so etwas nicht wieder geschieht",
+    "damit man die Jahreszahlen nicht vergisst",
+    "weil die Täter noch gesucht werden",
+    "weil das Gesetz Gedenktage vorschreibt"
    ],
    "answer": 0,
    "explain": "Artikel 1 des Grundgesetzes, „Die Würde des Menschen ist unantastbar“, ist eine direkte Antwort darauf."

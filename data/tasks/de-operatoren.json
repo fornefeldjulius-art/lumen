@@ -23,10 +23,10 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „beschreiben“?",
    "options": [
-    "Sachverhalte sachlich und geordnet in eigenen Worten wiedergeben",
-    "nur Stichworte aufschreiben",
-    "eine Bewertung abgeben",
-    "Zitate sammeln"
+    "etwas sachlich und geordnet darstellen",
+    "etwas bewerten und die Bewertung begründen",
+    "die verborgene Bedeutung herausarbeiten",
+    "die wichtigsten Begriffe nur aufzählen"
    ],
    "answer": 0,
    "explain": "Beschreiben: Was ist da? Wie ist es aufgebaut? Ohne zu deuten."
@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „zusammenfassen“?",
    "options": [
-    "das Wesentliche knapp und in eigenen Worten wiedergeben",
-    "den Text abschreiben",
-    "jedes Detail erzählen",
-    "den Text bewerten"
+    "das Wesentliche knapp wiedergeben",
+    "den Inhalt mit allen Einzelheiten erzählen",
+    "den Text mit einem anderen vergleichen",
+    "die Sprache des Textes untersuchen"
    ],
    "answer": 0,
-   "explain": "Zusammenfassen: im Präsens, sachlich, ohne wörtliche Rede und ohne eigene Meinung."
+   "explain": "Zusammenfassen: im Präsens, sachlich, ohne wörtliche Rede und ohne eigene Meinung. Man benutzt eigene Worte."
   },
   {
    "id": "do04",
@@ -54,9 +54,9 @@
    "q": "Was verlangt der Operator „erklären“?",
    "options": [
     "Gründe und Zusammenhänge verständlich machen",
-    "etwas nur aufzählen",
-    "eine Geschichte erfinden",
-    "einen Text kürzen"
+    "Gründe für die eigene Meinung nennen und gewichten",
+    "einen Sachverhalt ohne Gründe nur nennen",
+    "den Inhalt in eigenen Worten kürzen"
    ],
    "answer": 0,
    "explain": "Erklären beantwortet die Frage „Warum?“ oder „Wie hängt das zusammen?“."
@@ -83,13 +83,13 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „untersuchen“ oder „analysieren“?",
    "options": [
-    "einen Text unter einer Fragestellung genau betrachten und die Ergebnisse darstellen",
-    "den Text auswendig lernen",
-    "den Inhalt in einem Satz nennen",
-    "den Text weiterschreiben"
+    "einen Text gezielt und genau betrachten",
+    "einen Text in eigenen Worten nacherzählen",
+    "zu einem Text die eigene Meinung sagen",
+    "einen Text in eine andere Form umschreiben"
    ],
    "answer": 0,
-   "explain": "Bei einer Analyse geht es um Inhalt, Aufbau und Sprache und ihre Wirkung, immer mit Belegen."
+   "explain": "Man untersucht ihn unter einer Fragestellung und stellt die Ergebnisse dar: Inhalt, Aufbau, Sprache und ihre Wirkung, immer mit Belegen."
   },
   {
    "id": "do07",
@@ -98,10 +98,10 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „deuten“ oder „interpretieren“?",
    "options": [
-    "die Bedeutung eines Textes oder einer Stelle erschließen und mit Belegen begründen",
-    "Fehler im Text suchen",
-    "den Text zusammenfassen",
-    "nur die Textsorte nennen"
+    "die Bedeutung am Text erklären",
+    "den Inhalt Abschnitt für Abschnitt wiedergeben",
+    "die sprachlichen Mittel der Reihe nach nennen",
+    "die Entstehung des Textes beschreiben"
    ],
    "answer": 0,
    "explain": "Deuten: Was ist gemeint? Was steckt hinter dem Gesagten? Deutungen werden immer am Text belegt."
@@ -114,9 +114,9 @@
    "q": "Was verlangt der Operator „vergleichen“?",
    "options": [
     "Gemeinsamkeiten und Unterschiede herausarbeiten",
-    "nur Unterschiede aufzählen",
-    "die bessere Seite wählen",
-    "beide Texte zusammenfassen"
+    "Vorteile und Nachteile gegeneinander abwägen",
+    "nur das nennen, was verschieden ist",
+    "beide Texte nacheinander zusammenfassen"
    ],
    "answer": 0,
    "explain": "Vergleichen braucht Kriterien, z. B. Thema, Absicht, Sprache."
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „Stellung nehmen“?",
    "options": [
-    "eine eigene Meinung entwickeln und mit Argumenten begründen",
-    "neutral informieren",
-    "den Text nacherzählen",
-    "Fragen zum Text stellen"
+    "eine eigene Meinung begründen",
+    "eine fremde Meinung genau wiedergeben",
+    "beide Seiten nennen, ohne sich festzulegen",
+    "eine Lösung ohne Begründung vorschlagen"
    ],
    "answer": 0,
    "explain": "Stellung nehmen: These, Argumente mit Beispielen, Fazit."
@@ -143,10 +143,10 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „beurteilen“ oder „bewerten“?",
    "options": [
-    "zu einem begründeten Urteil kommen, nach klaren Maßstäben",
-    "nur sagen, ob man etwas mag",
-    "etwas beschreiben",
-    "Informationen sammeln"
+    "begründet und nach Maßstäben urteilen",
+    "spontan sagen, ob einem etwas gefällt",
+    "genau beschreiben, wie etwas aussieht",
+    "Argumente sammeln, aber kein Urteil fällen"
    ],
    "answer": 0,
    "explain": "Ein Urteil nennt die Maßstäbe, nach denen man urteilt, und begründet es."
@@ -158,10 +158,10 @@
    "modus": "kopf",
    "q": "Was verlangt der Operator „überprüfen“?",
    "options": [
-    "eine Aussage am Text auf ihre Richtigkeit hin untersuchen",
-    "den Text auf Rechtschreibfehler lesen",
-    "eine neue Aussage erfinden",
-    "die Aussage auswendig lernen"
+    "am Text prüfen, ob eine Aussage stimmt",
+    "am Text zeigen, welche Stilmittel vorkommen",
+    "den eigenen Text auf Rechtschreibfehler durchsehen",
+    "eine Aussage in eigenen Worten wiedergeben"
    ],
    "answer": 0,
    "explain": "Beim Überprüfen gibt es am Ende ein klares Ergebnis: stimmt, stimmt teilweise oder stimmt nicht, mit Beleg."
@@ -259,9 +259,9 @@
    "q": "Bei „zusammenfassen“ darfst du deine eigene Meinung einbauen.",
    "answer": false,
    "reasons": [
-    "Eine Zusammenfassung ist sachlich und enthält keine eigene Wertung.",
-    "Die eigene Meinung gehört immer in den ersten Satz.",
-    "Bei jedem Operator ist die Meinung gefragt."
+    "Eine Zusammenfassung bleibt sachlich.",
+    "Die Meinung gehört nur in den ersten Satz.",
+    "Die Meinung darf man nur mit Beleg einbauen."
    ],
    "reason": 0,
    "explain": "Deine Meinung gehört nur dorthin, wo „Stellung nehmen“, „beurteilen“ oder „bewerten“ verlangt wird."
@@ -288,10 +288,10 @@
    "modus": "kopf",
    "q": "Was erwartet „Gestalte“ in einer Aufgabe wie „Gestalte einen inneren Monolog der Hauptfigur“?",
    "options": [
-    "einen eigenen, passenden Text schreiben, der zum Original passt",
-    "den Text zusammenfassen",
-    "den Monolog aus dem Text abschreiben",
-    "Fachbegriffe aufzählen"
+    "einen eigenen Text, der zum Original passt",
+    "einen eigenen Text, der vom Original ganz unabhängig ist",
+    "eine Erklärung, was ein innerer Monolog ist",
+    "eine Analyse der Gedanken der Hauptfigur"
    ],
    "answer": 0,
    "explain": "Gestaltende Aufgaben: eigener Text, aber passend zu Figur, Situation und Stil des Originals."

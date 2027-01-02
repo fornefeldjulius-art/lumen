@@ -311,12 +311,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „beurteilen“ und „bewerten“?",
      "optionen": [
-      "Beim Bewerten fließen ausdrücklich eigene Wertmaßstäbe ein.",
-      "Es gibt keinen Unterschied.",
-      "Beurteilen ist kürzer.",
-      "Bewerten verlangt keine Begründung."
+      "Nur beim Bewerten zählen eigene Wertmaßstäbe.",
+      "Nur beim Beurteilen zählen eigene Wertmaßstäbe.",
+      "Nur beim Beurteilen braucht man eine Begründung.",
+      "Nur beim Bewerten braucht man Belege aus dem Text."
      ],
-     "loesung": "Beim Bewerten fließen ausdrücklich eigene Wertmaßstäbe ein.",
+     "loesung": "Nur beim Bewerten zählen eigene Wertmaßstäbe.",
      "erklaerung": "Beurteilen: Sachurteil nach fachlichen Kriterien. Bewerten: Werturteil, offen begründet."
     },
     {
@@ -327,13 +327,13 @@
      "hilfsmittel": "mit",
      "frage": "Beim Operator „interpretieren“ reicht es, die sprachlichen Mittel aufzuzählen.",
      "optionen": [
-      "Die Mittel müssen in eine begründete Gesamtdeutung eingeordnet werden.",
-      "Aufzählen ist genau gefordert.",
-      "Interpretieren heißt nur Inhalt wiedergeben."
+      "Die Mittel müssen auch gedeutet werden.",
+      "Die Mittel müssen nach Zeilen sortiert werden.",
+      "Die Mittel gehören nur in eine Inhaltsangabe."
      ],
-     "begruendung": "Die Mittel müssen in eine begründete Gesamtdeutung eingeordnet werden.",
+     "begruendung": "Die Mittel müssen auch gedeutet werden.",
      "loesung": false,
-     "erklaerung": "Eine Aufzählung ohne Funktion und Deutung bleibt im Anforderungsbereich I."
+     "erklaerung": "Gefragt ist eine begründete Gesamtdeutung. Eine Aufzählung ohne Funktion und Deutung bleibt im Anforderungsbereich I."
     },
     {
      "id": "adop-015",
@@ -343,12 +343,12 @@
      "hilfsmittel": "mit",
      "frage": "Eine Aufgabe lautet: „Analysieren Sie den Text und erörtern Sie anschließend die These des Autors.“ Was bedeutet das für den Aufbau?",
      "optionen": [
-      "zwei Teile: erst Analyse, dann eine eigene abwägende Auseinandersetzung",
-      "nur eine Inhaltsangabe",
-      "nur die eigene Meinung",
-      "eine Gedichtinterpretation"
+      "erst eine Analyse, dann eine eigene Erörterung",
+      "erst die eigene Meinung, dann eine passende Analyse",
+      "Analyse und Erörterung Satz für Satz im Wechsel",
+      "nur eine Erörterung, die Analyse ist Vorarbeit"
      ],
-     "loesung": "zwei Teile: erst Analyse, dann eine eigene abwägende Auseinandersetzung",
+     "loesung": "erst eine Analyse, dann eine eigene Erörterung",
      "erklaerung": "Verknüpfte Aufgaben haben mehrere Teile mit verschiedenen Operatoren."
     },
     {
@@ -389,13 +389,13 @@
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „in Beziehung setzen“?",
      "optionen": [
-      "Zusammenhänge zwischen zwei Texten oder Sachverhalten begründet herstellen",
-      "einen Text abschreiben",
-      "nur einen Text zusammenfassen",
-      "eine Grafik zeichnen"
+      "Zusammenhänge begründet herstellen",
+      "Gemeinsamkeiten ohne Erklärung auflisten",
+      "einen Text in die eigene Zeit übertragen",
+      "die Beziehung zweier Figuren beschreiben"
      ],
-     "loesung": "Zusammenhänge zwischen zwei Texten oder Sachverhalten begründet herstellen",
-     "erklaerung": "Typisch für Vergleiche oder für das Einbeziehen von Kontextwissen."
+     "loesung": "Zusammenhänge begründet herstellen",
+     "erklaerung": "Es geht um zwei Texte oder Sachverhalte. Typisch für Vergleiche oder für das Einbeziehen von Kontextwissen."
     },
     {
      "id": "adop-019",
@@ -405,12 +405,12 @@
      "hilfsmittel": "mit",
      "frage": "Was verlangt der Operator „Stellung nehmen“?",
      "optionen": [
-      "eine eigene, begründete Position zu einer Frage formulieren",
-      "den Text abschreiben",
-      "nur Fakten aufzählen",
-      "eine Grafik beschreiben"
+      "eine eigene Position begründen",
+      "die Position des Autors wiedergeben",
+      "die Argumente beider Seiten nur auflisten",
+      "die Wirkung sprachlicher Mittel erklären"
      ],
-     "loesung": "eine eigene, begründete Position zu einer Frage formulieren",
+     "loesung": "eine eigene Position begründen",
      "erklaerung": "Die Begründung ist wichtiger als die Position selbst."
     },
     {
@@ -474,9 +474,9 @@
      "frage": "Wie gibt man in der Inhaltsangabe wörtliche Rede wieder?",
      "optionen": [
       "als indirekte Rede im Konjunktiv oder umschrieben",
-      "wörtlich mit Anführungszeichen",
-      "gar nicht, auch nicht sinngemäß",
-      "im Präteritum"
+      "als wörtliches Zitat mit Zeilenangabe",
+      "als direkte Rede ohne Anführungszeichen",
+      "gar nicht, denn Gesprochenes ist unwichtig"
      ],
      "loesung": "als indirekte Rede im Konjunktiv oder umschrieben",
      "erklaerung": "Beispiel: Er behauptet, er habe keine Zeit."
@@ -509,13 +509,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie kennzeichnet man eine Auslassung in einem Zitat?",
      "optionen": [
-      "mit eckigen Klammern und drei Punkten […]",
-      "mit runden Klammern (…)",
-      "gar nicht",
+      "mit […]",
+      "mit einem Schrägstrich",
+      "mit drei Punkten ohne Klammern",
       "mit einem Gedankenstrich"
      ],
-     "loesung": "mit eckigen Klammern und drei Punkten […]",
-     "erklaerung": "Der Sinn des Zitats darf durch die Auslassung nicht verändert werden."
+     "loesung": "mit […]",
+     "erklaerung": "Das sind eckige Klammern mit drei Punkten. Der Sinn des Zitats darf durch die Auslassung nicht verändert werden."
     },
     {
      "id": "adhw-007",
@@ -573,13 +573,13 @@
      "hilfsmittel": "mit",
      "frage": "Wann passt man ein Zitat grammatisch an?",
      "optionen": [
-      "wenn es in den eigenen Satz eingebaut wird; Änderungen stehen in eckigen Klammern",
-      "nie, Zitate darf man nie verändern",
-      "immer, ohne Kennzeichnung",
-      "nur bei Gedichten"
+      "wenn man es in den eigenen Satz einbaut",
+      "wenn das Zitat einen veralteten Ausdruck enthält",
+      "wenn einem die Formulierung nicht gefällt",
+      "wenn das Zitat länger als eine Zeile ist"
      ],
-     "loesung": "wenn es in den eigenen Satz eingebaut wird; Änderungen stehen in eckigen Klammern",
-     "erklaerung": "Beispiel: Lena will zeigen, dass „er […] merken [soll], wie das ist“ (Z. 8)."
+     "loesung": "wenn man es in den eigenen Satz einbaut",
+     "erklaerung": "Änderungen stehen in eckigen Klammern. Beispiel: Lena will zeigen, dass „er […] merken [soll], wie das ist“ (Z. 8)."
     },
     {
      "id": "adhw-011",
@@ -589,11 +589,11 @@
      "hilfsmittel": "mit",
      "frage": "Eine Inhaltsangabe enthält Spannungselemente und Vorgriffe auf das Ende, damit sie interessant bleibt.",
      "optionen": [
-      "Sie ist sachlich und gibt das Wesentliche in sinnvoller Reihenfolge wieder.",
-      "Sie soll möglichst spannend sein.",
-      "Sie besteht nur aus Zitaten."
+      "Sie gibt das Wesentliche sachlich wieder.",
+      "Sie darf das Ende der Handlung nicht verraten.",
+      "Sie soll erst im letzten Satz spannend werden."
      ],
-     "begruendung": "Sie ist sachlich und gibt das Wesentliche in sinnvoller Reihenfolge wieder.",
+     "begruendung": "Sie gibt das Wesentliche sachlich wieder.",
      "loesung": false,
      "erklaerung": "Keine Spannung, keine Wertung, keine wörtliche Rede."
     },
@@ -620,13 +620,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Deutungshypothese?",
      "optionen": [
-      "eine vorläufige Gesamtdeutung, die im Hauptteil überprüft wird",
-      "eine Zusammenfassung des Inhalts",
-      "die Biografie des Autors",
-      "eine Liste aller Stilmittel"
+      "eine vorläufige Gesamtdeutung",
+      "eine gesicherte Aussage des Autors",
+      "eine Vermutung über die Entstehungszeit",
+      "eine kurze Wiedergabe der Handlung"
      ],
-     "loesung": "eine vorläufige Gesamtdeutung, die im Hauptteil überprüft wird",
-     "erklaerung": "Am Ende wird sie bestätigt, erweitert oder verworfen."
+     "loesung": "eine vorläufige Gesamtdeutung",
+     "erklaerung": "Der Hauptteil überprüft sie. Am Ende wird sie bestätigt, erweitert oder verworfen."
     },
     {
      "id": "adhw-014",
@@ -663,12 +663,12 @@
      "hilfsmittel": "mit",
      "frage": "Wozu dienen Überleitungen zwischen Analyseabschnitten?",
      "optionen": [
-      "Sie zeigen den gedanklichen Zusammenhang und machen den Text lesbar.",
-      "Sie verlängern den Text.",
-      "Sie ersetzen Belege.",
-      "Sie sind verboten."
+      "Sie zeigen, wie die Gedanken zusammenhängen.",
+      "Sie fassen den Inhalt des Textes noch einmal zusammen.",
+      "Sie liefern weitere Belege für die Deutung.",
+      "Sie nennen die Gliederung der ganzen Arbeit."
      ],
-     "loesung": "Sie zeigen den gedanklichen Zusammenhang und machen den Text lesbar.",
+     "loesung": "Sie zeigen, wie die Gedanken zusammenhängen.",
      "erklaerung": "Beispiel: „Diese Einsamkeit spiegelt sich auch in der Form wider …“"
     },
     {
@@ -680,9 +680,9 @@
      "frage": "Welche Formulierung passt in eine sachliche Analyse?",
      "optionen": [
       "Die Personifikation „die Gleise singen“ (V. 3) belebt die Umgebung.",
-      "Das Gedicht ist voll schön und traurig.",
-      "Ich finde, der Dichter übertreibt total.",
-      "Die Gleise singen, was echt komisch ist."
+      "Die Personifikation „die Gleise singen“ (V. 3) ist sehr schön.",
+      "Ich finde, der Dichter übertreibt mit den Gleisen ganz schön.",
+      "In Vers 3 kommt ein Stilmittel vor, das mit Gleisen zu tun hat."
      ],
      "loesung": "Die Personifikation „die Gleise singen“ (V. 3) belebt die Umgebung.",
      "erklaerung": "Fachbegriff, Beleg und Funktion gehören zusammen."
@@ -799,13 +799,13 @@
      "frage": "Welche Darbietungsform liegt in Z. 7 f. vor („Ich nehme nicht ab, dachte sie …“)?",
      "text": "t-anruf",
      "optionen": [
-      "direkte Gedankenrede (Ich-Form, Präsens, mit Begleitsatz)",
+      "direkte Gedankenrede",
       "erlebte Rede",
-      "Erzählerbericht",
+      "innerer Monolog",
       "indirekte Rede"
      ],
-     "loesung": "direkte Gedankenrede (Ich-Form, Präsens, mit Begleitsatz)",
-     "erklaerung": "Ohne „dachte sie“ wäre es ein innerer Monolog."
+     "loesung": "direkte Gedankenrede",
+     "erklaerung": "Ich-Form und Präsens mit Begleitsatz. Ohne „dachte sie“ wäre es ein innerer Monolog."
     },
     {
      "id": "ader-004",
@@ -816,12 +816,12 @@
      "frage": "Was leistet die Passage in Z. 5 f. („Damals, im Sommer am See …“)?",
      "text": "t-anruf",
      "optionen": [
-      "Eine Rückblende liefert die Vorgeschichte der Enttäuschung.",
+      "Eine Rückblende erklärt die Enttäuschung.",
       "Eine Vorausdeutung kündigt das Ende an.",
-      "Sie beschreibt den Bus.",
-      "Sie ist eine Regieanweisung."
+      "Eine Rahmenhandlung wird eröffnet.",
+      "Ein neuer Erzähler kommt zu Wort."
      ],
-     "loesung": "Eine Rückblende liefert die Vorgeschichte der Enttäuschung.",
+     "loesung": "Eine Rückblende erklärt die Enttäuschung.",
      "erklaerung": "Das Plusquamperfekt zeigt den Zeitsprung in die Vergangenheit."
     },
     {
@@ -833,12 +833,12 @@
      "frage": "Wie wirkt die Zeitgestaltung in Z. 9 f. („Eine Sekunde. Zwei.“)?",
      "text": "t-anruf",
      "optionen": [
-      "Zeitdehnung: Die Erzählzeit verlangsamt den Moment und erzeugt Spannung.",
-      "Zeitraffung: Wochen werden zusammengefasst.",
-      "Zeitdeckung bei einem Dialog.",
-      "Es gibt keine Zeitgestaltung."
+      "Zeitdehnung: Der Moment wird langsam und spannend.",
+      "Zeitraffung: Viele Wochen werden in zwei Wörtern erzählt.",
+      "Zeitdeckung: Ein Gespräch dauert so lange wie das Lesen.",
+      "Zeitsprung: Die Handlung springt in die Zukunft."
      ],
-     "loesung": "Zeitdehnung: Die Erzählzeit verlangsamt den Moment und erzeugt Spannung.",
+     "loesung": "Zeitdehnung: Der Moment wird langsam und spannend.",
      "erklaerung": "Die Ellipsen zerlegen den Augenblick in Einzelschritte."
     },
     {
@@ -850,13 +850,13 @@
      "frage": "Welche Deutung passt am besten zum Schluss (Z. 11)?",
      "text": "t-anruf",
      "optionen": [
-      "Die Stille zeigt die verpasste Chance und Lenas innere Leere.",
-      "Lena ist froh, dass alles vorbei ist.",
-      "Der Bus kommt zurück.",
-      "Der Anrufer steht vor der Tür."
+      "Die Stille zeigt die verpasste Chance.",
+      "Die Stille zeigt, dass Lena erleichtert ist.",
+      "Die Stille zeigt, dass der Anrufer kommt.",
+      "Die Stille zeigt, dass Lena eingeschlafen ist."
      ],
-     "loesung": "Die Stille zeigt die verpasste Chance und Lenas innere Leere.",
-     "erklaerung": "Das offene Ende lässt den inneren Konflikt ungelöst."
+     "loesung": "Die Stille zeigt die verpasste Chance.",
+     "erklaerung": "Die Stille steht auch für Lenas innere Leere. Das offene Ende lässt den inneren Konflikt ungelöst."
     },
     {
      "id": "ader-007",
@@ -933,13 +933,13 @@
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet das erzählende vom erlebenden Ich?",
      "optionen": [
-      "Das erzählende Ich blickt mit Abstand zurück, das erlebende Ich steckt mitten im Geschehen.",
-      "Es gibt keinen Unterschied.",
-      "Das erlebende Ich ist immer der Autor.",
-      "Das erzählende Ich ist eine Nebenfigur."
+      "Das erzählende Ich blickt mit Abstand zurück.",
+      "Das erzählende Ich ist der Autor, das erlebende eine Figur.",
+      "Das erlebende Ich kennt schon das Ende der Geschichte.",
+      "Das erlebende Ich erzählt in der dritten Person."
      ],
-     "loesung": "Das erzählende Ich blickt mit Abstand zurück, das erlebende Ich steckt mitten im Geschehen.",
-     "erklaerung": "Der Abstand ermöglicht Kommentar und Einsicht."
+     "loesung": "Das erzählende Ich blickt mit Abstand zurück.",
+     "erklaerung": "Das erlebende Ich steckt mitten im Geschehen. Der Abstand ermöglicht Kommentar und Einsicht."
     },
     {
      "id": "ader-011",
@@ -965,13 +965,13 @@
      "hilfsmittel": "mit",
      "frage": "Autor und Erzähler sind immer dieselbe Person.",
      "optionen": [
-      "Der Erzähler ist eine vom Autor geschaffene Instanz im Text.",
-      "Weil der Autor den Text schreibt.",
-      "Das gilt nur für Romane."
+      "Der Autor erfindet den Erzähler.",
+      "Der Erzähler schreibt das Nachwort.",
+      "Der Erzähler ist immer eine Nebenfigur."
      ],
-     "begruendung": "Der Erzähler ist eine vom Autor geschaffene Instanz im Text.",
+     "begruendung": "Der Autor erfindet den Erzähler.",
      "loesung": false,
-     "erklaerung": "Darum schreibt man „der Erzähler schildert“, nicht „der Autor erzählt“."
+     "erklaerung": "Er ist eine Instanz im Text. Darum schreibt man „der Erzähler schildert“, nicht „der Autor erzählt“."
     },
     {
      "id": "ader-013",
@@ -981,12 +981,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein unzuverlässiger Erzähler?",
      "optionen": [
-      "ein Erzähler, dessen Darstellung der Leser nicht ganz trauen kann",
-      "ein Erzähler, der oft schweigt",
-      "ein allwissender Erzähler",
-      "ein Erzähler, der nur Dialoge bringt"
+      "Man kann ihm nicht ganz trauen.",
+      "Er kennt alle Gedanken der Figuren.",
+      "Er unterbricht die Geschichte ständig.",
+      "Er wird am Ende durch einen anderen ersetzt."
      ],
-     "loesung": "ein Erzähler, dessen Darstellung der Leser nicht ganz trauen kann",
+     "loesung": "Man kann ihm nicht ganz trauen.",
      "erklaerung": "Hinweise: Widersprüche, Erinnerungslücken, offensichtliche Selbsttäuschung."
     },
     {
@@ -997,12 +997,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Rahmenerzählung?",
      "optionen": [
-      "Eine äußere Erzählung umschließt eine oder mehrere Binnenerzählungen.",
-      "eine Erzählung ohne Anfang",
-      "ein Gedicht im Roman",
-      "eine Erzählung in Briefen"
+      "Eine äußere Erzählung umschließt eine innere.",
+      "Zwei Handlungen laufen nebeneinander her.",
+      "Eine Erzählung beginnt und endet mit demselben Satz.",
+      "Ein Erzähler berichtet rückwärts vom Ende her."
      ],
-     "loesung": "Eine äußere Erzählung umschließt eine oder mehrere Binnenerzählungen.",
+     "loesung": "Eine äußere Erzählung umschließt eine innere.",
      "erklaerung": "Beispiel: Theodor Storms „Der Schimmelreiter“."
     },
     {
@@ -1013,12 +1013,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Briefroman?",
      "optionen": [
-      "ein Roman, der ganz oder überwiegend aus Briefen besteht",
-      "ein Roman über die Post",
-      "eine Sammlung von Gedichten",
-      "ein Drama mit Briefen"
+      "ein Roman, der aus Briefen besteht",
+      "ein Roman, den ein Autor in Briefform ankündigt",
+      "eine Sammlung echter Briefe eines Dichters",
+      "ein Roman, in dem ein Brief gestohlen wird"
      ],
-     "loesung": "ein Roman, der ganz oder überwiegend aus Briefen besteht",
+     "loesung": "ein Roman, der aus Briefen besteht",
      "erklaerung": "Bekanntes Beispiel: Goethes „Die Leiden des jungen Werthers“ (1774)."
     },
     {
@@ -1029,13 +1029,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung hat eine Vorausdeutung?",
      "optionen": [
-      "Sie erzeugt Spannung auf das „Wie“, weil das „Was“ schon angedeutet ist.",
-      "Sie verlangsamt die Handlung.",
-      "Sie wiederholt den Anfang.",
-      "Sie verwirrt nur."
+      "Man fragt sich, wie es dazu kommt.",
+      "Man versteht besser, was früher geschah.",
+      "Man vergisst, dass die Geschichte erfunden ist.",
+      "Man weiß das Ende und verliert die Spannung."
      ],
-     "loesung": "Sie erzeugt Spannung auf das „Wie“, weil das „Was“ schon angedeutet ist.",
-     "erklaerung": "Beispiel: „Er ahnte nicht, dass er sie nie wiedersehen würde.“"
+     "loesung": "Man fragt sich, wie es dazu kommt.",
+     "erklaerung": "Das „Was“ ist schon angedeutet, die Spannung liegt auf dem „Wie“. Beispiel: „Er ahnte nicht, dass er sie nie wiedersehen würde.“"
     },
     {
      "id": "ader-017",
@@ -1092,12 +1092,12 @@
      "frage": "Was zeigt der Satz „Ihre Hand lag schon darauf, bevor sie es wusste.“ (Z. 9 f.)?",
      "text": "t-anruf",
      "optionen": [
-      "Lenas Körper verrät eine Sehnsucht, die sie sich nicht eingesteht.",
-      "Lena hat das Handy verloren.",
-      "Lena ruft selbst jemanden an.",
-      "Lena schläft ein."
+      "Lena sehnt sich mehr, als sie zugibt.",
+      "Lena will das Handy endlich ausschalten.",
+      "Lena hat auf den Anruf gar nicht gewartet.",
+      "Lena ärgert sich über ihre Ungeschicklichkeit."
      ],
-     "loesung": "Lenas Körper verrät eine Sehnsucht, die sie sich nicht eingesteht.",
+     "loesung": "Lena sehnt sich mehr, als sie zugibt.",
      "erklaerung": "Der Widerspruch zwischen Vorsatz und Handlung zeigt den inneren Konflikt."
     }
    ]
@@ -1134,13 +1134,13 @@
      "hilfsmittel": "mit",
      "frage": "Was leistet die Exposition?",
      "optionen": [
-      "Sie führt in Figuren, Ort, Zeit und Grundkonflikt ein.",
-      "Sie bringt die Lösung.",
-      "Sie ist der Höhepunkt.",
-      "Sie ist das Nachwort."
+      "Sie führt in Figuren und Konflikt ein.",
+      "Sie bringt die entscheidende Wende.",
+      "Sie zögert das Ende der Handlung hinaus.",
+      "Sie kommentiert das Stück durch einen Chor."
      ],
-     "loesung": "Sie führt in Figuren, Ort, Zeit und Grundkonflikt ein.",
-     "erklaerung": "Meist im ersten Akt."
+     "loesung": "Sie führt in Figuren und Konflikt ein.",
+     "erklaerung": "Auch Ort und Zeit werden vorgestellt, meist im ersten Akt."
     },
     {
      "id": "addr-003",
@@ -1150,13 +1150,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein retardierendes Moment?",
      "optionen": [
-      "eine scheinbare Rettung kurz vor der Katastrophe, die die Spannung verzögert",
-      "der erste Auftritt des Helden",
-      "das Ende des Stücks",
-      "eine Regieanweisung"
+      "eine scheinbare Rettung vor der Katastrophe",
+      "der Augenblick, in dem der Held seinen Fehler erkennt",
+      "eine lange Rede, die die Handlung unterbricht",
+      "der erste Streit zwischen den Hauptfiguren"
      ],
-     "loesung": "eine scheinbare Rettung kurz vor der Katastrophe, die die Spannung verzögert",
-     "erklaerung": "Typisch im vierten Akt."
+     "loesung": "eine scheinbare Rettung vor der Katastrophe",
+     "erklaerung": "Sie verzögert das Ende und steigert die Spannung. Typisch im vierten Akt."
     },
     {
      "id": "addr-004",
@@ -1166,13 +1166,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Teichoskopie (Mauerschau)?",
      "optionen": [
-      "Eine Figur berichtet von gleichzeitigem Geschehen, das nicht auf der Bühne gezeigt wird.",
-      "ein Bericht über Vergangenes",
-      "ein Selbstgespräch",
-      "ein Lied im Drama"
+      "Jemand berichtet, was gerade außerhalb der Bühne geschieht.",
+      "Jemand berichtet, was vor Beginn des Stücks geschehen ist.",
+      "Jemand belauscht andere Figuren hinter einer Mauer.",
+      "Jemand spricht direkt zum Publikum."
      ],
-     "loesung": "Eine Figur berichtet von gleichzeitigem Geschehen, das nicht auf der Bühne gezeigt wird.",
-     "erklaerung": "Der Botenbericht erzählt dagegen Vergangenes."
+     "loesung": "Jemand berichtet, was gerade außerhalb der Bühne geschieht.",
+     "erklaerung": "Gezeigt wird das Geschehen nicht. Der Botenbericht erzählt dagegen Vergangenes."
     },
     {
      "id": "addr-005",
@@ -1182,13 +1182,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Stichomythie?",
      "optionen": [
-      "ein schneller Wechsel von Rede und Gegenrede, oft Vers für Vers",
-      "ein langer Monolog",
-      "eine Pause im Stück",
-      "ein Bühnenbild"
+      "ein schneller Wechsel der Reden",
+      "ein langes Selbstgespräch des Helden",
+      "ein gemeinsames Sprechen im Chor",
+      "ein Schweigen mitten im Dialog"
      ],
-     "loesung": "ein schneller Wechsel von Rede und Gegenrede, oft Vers für Vers",
-     "erklaerung": "Sie zeigt oft einen zugespitzten Konflikt."
+     "loesung": "ein schneller Wechsel der Reden",
+     "erklaerung": "Rede und Gegenrede wechseln oft Vers für Vers. Das zeigt meist einen zugespitzten Konflikt."
     },
     {
      "id": "addr-006",
@@ -1198,12 +1198,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Monolog?",
      "optionen": [
-      "das Selbstgespräch einer Figur, die allein auf der Bühne ist",
-      "ein Gespräch zweier Figuren",
-      "ein Chor",
-      "eine Regieanweisung"
+      "das Selbstgespräch einer Figur",
+      "ein Gespräch zwischen zwei Figuren",
+      "eine Bemerkung nur für das Publikum",
+      "eine Ansprache an eine Menschenmenge"
      ],
-     "loesung": "das Selbstgespräch einer Figur, die allein auf der Bühne ist",
+     "loesung": "das Selbstgespräch einer Figur",
      "erklaerung": "Er gibt Einblick in Gedanken und Entscheidungen."
     },
     {
@@ -1214,13 +1214,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Nebentext eines Dramas?",
      "optionen": [
-      "Regieanweisungen und Angaben zu Ort, Figuren und Handlung",
-      "die Reden der Figuren",
-      "das Vorwort des Verlags",
-      "die Kritik in der Zeitung"
+      "Regieanweisungen und Angaben zum Ort",
+      "alles, was die Nebenfiguren sagen",
+      "die Anmerkungen des Verlags am Ende",
+      "die Gedanken, die Figuren nicht aussprechen"
      ],
-     "loesung": "Regieanweisungen und Angaben zu Ort, Figuren und Handlung",
-     "erklaerung": "Der Haupttext sind die Figurenreden."
+     "loesung": "Regieanweisungen und Angaben zum Ort",
+     "erklaerung": "Auch Hinweise zu Figuren und Handlung gehören dazu. Der Haupttext sind die Figurenreden."
     },
     {
      "id": "addr-008",
@@ -1273,13 +1273,13 @@
      "hilfsmittel": "mit",
      "frage": "Welches Ziel verfolgt Brechts episches Theater?",
      "optionen": [
-      "Der Zuschauer soll kritisch urteilen, statt sich mit den Figuren zu identifizieren.",
-      "Der Zuschauer soll vor allem mitleiden.",
-      "Das Stück soll nur unterhalten.",
-      "Die Handlung soll möglichst realistisch täuschen."
+      "Der Zuschauer soll kritisch urteilen.",
+      "Der Zuschauer soll mit dem Helden mitleiden.",
+      "Der Zuschauer soll die Bühne für echt halten.",
+      "Der Zuschauer soll vom Alltag abgelenkt werden."
      ],
-     "loesung": "Der Zuschauer soll kritisch urteilen, statt sich mit den Figuren zu identifizieren.",
-     "erklaerung": "Mittel: Verfremdungseffekt, Songs, Spruchbänder, Ansprache des Publikums."
+     "loesung": "Der Zuschauer soll kritisch urteilen.",
+     "erklaerung": "Er soll sich nicht mit den Figuren identifizieren. Mittel: Verfremdungseffekt, Songs, Spruchbänder, Ansprache des Publikums."
     },
     {
      "id": "addr-011",
@@ -1289,13 +1289,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Verfremdungseffekt?",
      "optionen": [
-      "Bekanntes wird fremd gezeigt, damit man es kritisch betrachtet.",
-      "ein besonders spannender Moment",
-      "ein Kostümwechsel",
-      "eine Liebesszene"
+      "Bekanntes wirkt plötzlich fremd.",
+      "Fremdes wirkt plötzlich vertraut.",
+      "Eine Figur wird nicht erkannt.",
+      "Die Handlung spielt in einem fernen Land."
      ],
-     "loesung": "Bekanntes wird fremd gezeigt, damit man es kritisch betrachtet.",
-     "erklaerung": "Er durchbricht die Illusion, zum Beispiel durch Ansprache des Publikums."
+     "loesung": "Bekanntes wirkt plötzlich fremd.",
+     "erklaerung": "So kann man es kritisch betrachten. Der Effekt durchbricht die Illusion, zum Beispiel durch Ansprache des Publikums."
     },
     {
      "id": "addr-012",
@@ -1305,12 +1305,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet Katharsis im aristotelischen Drama?",
      "optionen": [
-      "die Reinigung des Zuschauers durch Furcht und Mitleid",
-      "das glückliche Ende",
-      "der Bruch mit allen Regeln",
-      "die Verwandlung des Helden"
+      "Reinigung durch Furcht und Mitleid",
+      "Belehrung durch Songs und Spruchbänder",
+      "Bestrafung des Helden durch die Götter",
+      "Versöhnung der Gegner am Ende"
      ],
-     "loesung": "die Reinigung des Zuschauers durch Furcht und Mitleid",
+     "loesung": "Reinigung durch Furcht und Mitleid",
      "erklaerung": "Brecht lehnt diese Wirkung für sein Theater ab."
     },
     {
@@ -1321,12 +1321,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist Beiseitesprechen?",
      "optionen": [
-      "Eine Figur spricht so, dass nur das Publikum es hört, nicht die anderen Figuren.",
-      "ein Gespräch hinter der Bühne",
-      "ein Lied des Chors",
-      "ein Monolog am Ende"
+      "Nur das Publikum hört die Figur.",
+      "Alle Figuren auf der Bühne hören sie.",
+      "Zwei Figuren sprechen gleichzeitig.",
+      "Eine Figur spricht hinter der Bühne."
      ],
-     "loesung": "Eine Figur spricht so, dass nur das Publikum es hört, nicht die anderen Figuren.",
+     "loesung": "Nur das Publikum hört die Figur.",
      "erklaerung": "Es verrät dem Publikum heimliche Absichten."
     },
     {
@@ -1337,11 +1337,11 @@
      "hilfsmittel": "mit",
      "frage": "In einer Dialoganalyse untersucht man auch, wer das Gespräch lenkt und wie sich das Verhältnis der Figuren verändert.",
      "optionen": [
-      "Gesprächsanteile, Strategien und Beziehung gehören zur Analyse.",
-      "Nur der Inhalt zählt.",
-      "Dialoge analysiert man nicht."
+      "Auch die Gesprächsführung zeigt die Beziehung.",
+      "Wer mehr redet, ist immer die Hauptfigur.",
+      "Das Verhältnis der Figuren steht im Nebentext."
      ],
-     "begruendung": "Gesprächsanteile, Strategien und Beziehung gehören zur Analyse.",
+     "begruendung": "Auch die Gesprächsführung zeigt die Beziehung.",
      "loesung": true,
      "erklaerung": "Typische Fragen: Wer spricht wie viel? Wer unterbricht? Wer setzt sich durch?"
     },
@@ -1422,12 +1422,12 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört zur Einordnung einer Szene in den Kontext?",
      "optionen": [
-      "ihre Stellung im Handlungsverlauf und ihre Funktion für den Konflikt",
-      "die Länge des Stücks in Seiten",
-      "der Preis des Buches",
-      "die Lieblingsfigur des Lesers"
+      "ihre Stellung und Funktion in der Handlung",
+      "die Zahl der Verse und der auftretenden Figuren",
+      "das Urteil der Kritiker nach der Uraufführung",
+      "die wichtigsten Stilmittel der Szene"
      ],
-     "loesung": "ihre Stellung im Handlungsverlauf und ihre Funktion für den Konflikt",
+     "loesung": "ihre Stellung und Funktion in der Handlung",
      "erklaerung": "Was war vorher, was folgt daraus?"
     },
     {
@@ -1551,13 +1551,13 @@
      "frage": "Wo liegt ein Enjambement vor?",
      "text": "t-nachtzug",
      "optionen": [
-      "von V. 7 zu V. 8 („ich halte meine kalte Hand / ans Glas …“)",
+      "von V. 7 zu V. 8",
       "von V. 1 zu V. 2",
       "von V. 4 zu V. 5",
       "von V. 11 zu V. 12"
      ],
-     "loesung": "von V. 7 zu V. 8 („ich halte meine kalte Hand / ans Glas …“)",
-     "erklaerung": "Der Satz läuft über das Versende, die Bewegung der Hand zum Glas wird nachgebildet."
+     "loesung": "von V. 7 zu V. 8",
+     "erklaerung": "Dort steht „ich halte meine kalte Hand / ans Glas …“. Der Satz läuft über das Versende, die Bewegung der Hand zum Glas wird nachgebildet."
     },
     {
      "id": "adly-007",
@@ -1585,12 +1585,12 @@
      "frage": "Welche Deutungshypothese passt am besten?",
      "text": "t-nachtzug",
      "optionen": [
-      "Das Gedicht zeigt eine nächtliche Reise als Bild für innere Suche, die in vorsichtige Hoffnung mündet.",
-      "Das Gedicht beschreibt sachlich einen Fahrplan.",
-      "Das Gedicht kritisiert die Bahn.",
-      "Das Gedicht erzählt eine Liebesgeschichte mit Happy End."
+      "Die nächtliche Reise ist ein Bild für innere Suche und Hoffnung.",
+      "Die nächtliche Reise zeigt, wie unzuverlässig die Bahn im Winter ist.",
+      "Die nächtliche Reise zeigt die Flucht vor einer unglücklichen Liebe.",
+      "Die nächtliche Reise ist ein Bild für den nahen Tod."
      ],
-     "loesung": "Das Gedicht zeigt eine nächtliche Reise als Bild für innere Suche, die in vorsichtige Hoffnung mündet.",
+     "loesung": "Die nächtliche Reise ist ein Bild für innere Suche und Hoffnung.",
      "erklaerung": "Reise, Suche (V. 4) und Morgen (V. 12) tragen die Deutung."
     },
     {
@@ -1688,13 +1688,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Alexandriner?",
      "optionen": [
-      "ein sechshebiger Jambus mit Einschnitt (Zäsur) in der Mitte",
-      "ein vierhebiger Trochäus",
-      "ein Vers ohne Metrum",
-      "ein Reim aus drei Wörtern"
+      "ein sechshebiger Jambus mit Zäsur",
+      "ein fünfhebiger Jambus ohne Reim",
+      "ein vierhebiger Trochäus mit Zäsur",
+      "ein sechshebiger Daktylus ohne Reim"
      ],
-     "loesung": "ein sechshebiger Jambus mit Einschnitt (Zäsur) in der Mitte",
-     "erklaerung": "Typisch für das Barock, die Zäsur unterstützt Gegensätze."
+     "loesung": "ein sechshebiger Jambus mit Zäsur",
+     "erklaerung": "Der Einschnitt liegt in der Mitte. Typisch für das Barock, die Zäsur unterstützt Gegensätze."
     },
     {
      "id": "adly-014",
@@ -1704,13 +1704,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist das lyrische Ich?",
      "optionen": [
-      "die Sprechinstanz im Gedicht, nicht gleichzusetzen mit dem Autor",
-      "der Autor selbst",
-      "der Leser",
-      "der Verlag"
+      "die Stimme, die im Gedicht spricht",
+      "der Dichter, der von sich selbst erzählt",
+      "die Person, an die das Gedicht gerichtet ist",
+      "die wichtigste Figur im Gedicht"
      ],
-     "loesung": "die Sprechinstanz im Gedicht, nicht gleichzusetzen mit dem Autor",
-     "erklaerung": "Wie beim Erzähler trennt man zwischen Autor und Sprecher."
+     "loesung": "die Stimme, die im Gedicht spricht",
+     "erklaerung": "Man darf sie nicht mit dem Autor gleichsetzen. Wie beim Erzähler trennt man zwischen Autor und Sprecher."
     },
     {
      "id": "adly-015",
@@ -1720,13 +1720,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Dinggedicht?",
      "optionen": [
-      "ein Gedicht, das einen Gegenstand oder ein Tier genau betrachtet und darin Tieferes zeigt",
-      "ein Gedicht ohne Reim",
-      "ein Gedicht über Gefühle des Autors",
-      "ein Werbetext"
+      "Es betrachtet einen Gegenstand oder ein Tier genau.",
+      "Es bildet mit seinen Zeilen die Form eines Gegenstands.",
+      "Es schildert vor allem die Gefühle des Autors.",
+      "Es lobt eine berühmte Person."
      ],
-     "loesung": "ein Gedicht, das einen Gegenstand oder ein Tier genau betrachtet und darin Tieferes zeigt",
-     "erklaerung": "Beispiel: Rilkes „Der Panther“ (1902/03)."
+     "loesung": "Es betrachtet einen Gegenstand oder ein Tier genau.",
+     "erklaerung": "Darin zeigt sich etwas Tieferes. Beispiel: Rilkes „Der Panther“ (1902/03)."
     },
     {
      "id": "adly-016",
@@ -1736,13 +1736,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Wirkung haben freie Rhythmen?",
      "optionen": [
-      "Sie wirken offen und bewegt, oft wie spontane Rede.",
-      "Sie wirken streng geordnet.",
-      "Sie erzeugen immer Humor.",
-      "Sie haben keine Wirkung."
+      "Sie wirken offen und bewegt.",
+      "Sie wirken streng und geordnet.",
+      "Sie wirken wie ein Volkslied.",
+      "Sie wirken altmodisch und steif."
      ],
-     "loesung": "Sie wirken offen und bewegt, oft wie spontane Rede.",
-     "erklaerung": "Freie Rhythmen haben kein festes Metrum und meist keinen Reim."
+     "loesung": "Sie wirken offen und bewegt.",
+     "erklaerung": "Oft klingen sie wie spontane Rede. Freie Rhythmen haben kein festes Metrum und meist keinen Reim."
     },
     {
      "id": "adly-017",
@@ -1777,13 +1777,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Volksliedstrophe?",
      "optionen": [
-      "eine Strophe aus vier Versen mit Kreuzreim und meist drei oder vier Hebungen",
-      "eine Strophe mit 14 Versen",
-      "eine Strophe ohne Reim",
-      "ein Refrain im Popsong"
+      "vier Verse, oft mit Kreuzreim",
+      "vierzehn Verse in vier Strophen",
+      "acht Verse mit Paarreim am Schluss",
+      "drei Verse ohne Reim"
      ],
-     "loesung": "eine Strophe aus vier Versen mit Kreuzreim und meist drei oder vier Hebungen",
-     "erklaerung": "Typisch für die Romantik, z. B. bei Eichendorff."
+     "loesung": "vier Verse, oft mit Kreuzreim",
+     "erklaerung": "Meist haben sie drei oder vier Hebungen. Typisch für die Romantik, z. B. bei Eichendorff."
     },
     {
      "id": "adly-020",
@@ -2164,12 +2164,12 @@
      "hilfsmittel": "mit",
      "frage": "Warum reicht es in der Analyse nicht, ein Stilmittel zu benennen?",
      "optionen": [
-      "Erst die Funktion im Textzusammenhang zeigt, was das Mittel leistet.",
-      "Benennen ist das Wichtigste.",
-      "Stilmittel haben keine Wirkung.",
-      "Weil Stilmittel verboten sind."
+      "Erst die Wirkung zeigt, was es leistet.",
+      "Es fehlt noch die Übersetzung des Fachbegriffs.",
+      "Man muss immer mindestens drei Mittel nennen.",
+      "Man muss auch sagen, ob es gelungen ist."
      ],
-     "loesung": "Erst die Funktion im Textzusammenhang zeigt, was das Mittel leistet.",
+     "loesung": "Erst die Wirkung zeigt, was es leistet.",
      "erklaerung": "Schema: Mittel + Beleg + Funktion/Wirkung."
     },
     {
@@ -2207,12 +2207,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist eine Allegorie?",
      "optionen": [
-      "die bildhafte Darstellung eines abstrakten Begriffs, oft als Person",
-      "ein Reim am Versende",
-      "eine Wiederholung",
-      "ein Gegensatz"
+      "ein abstrakter Begriff als Person oder Bild",
+      "ein Vergleich mit dem Wort „wie“",
+      "eine Übertreibung, die komisch wirkt",
+      "eine Anspielung auf einen anderen Text"
      ],
-     "loesung": "die bildhafte Darstellung eines abstrakten Begriffs, oft als Person",
+     "loesung": "ein abstrakter Begriff als Person oder Bild",
      "erklaerung": "Beispiel: Der Tod als Sensenmann."
     },
     {
@@ -2223,12 +2223,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Symbol?",
      "optionen": [
-      "ein konkreter Gegenstand, der auf etwas Allgemeines verweist",
-      "ein Satzzeichen",
-      "eine Übertreibung",
-      "ein Fremdwort"
+      "ein Gegenstand, der für etwas Allgemeines steht",
+      "ein Gegenstand, der im Text besonders oft vorkommt",
+      "ein Wort, das zwei Bedeutungen hat",
+      "ein Teil, der für das Ganze steht"
      ],
-     "loesung": "ein konkreter Gegenstand, der auf etwas Allgemeines verweist",
+     "loesung": "ein Gegenstand, der für etwas Allgemeines steht",
      "erklaerung": "Beispiel: Die Taube als Symbol des Friedens."
     }
    ]
@@ -2562,9 +2562,9 @@
      "frage": "Was ist die „blaue Blume“?",
      "optionen": [
       "ein Symbol der Romantik für Sehnsucht und das Unendliche",
-      "ein Symbol des Naturalismus für Armut",
-      "ein Werk der Aufklärung",
-      "ein Motiv des Expressionismus für Krieg"
+      "ein Symbol des Expressionismus für den Krieg",
+      "ein Symbol des Barock für die Vergänglichkeit",
+      "ein Symbol der Klassik für Maß und Harmonie"
      ],
      "loesung": "ein Symbol der Romantik für Sehnsucht und das Unendliche",
      "erklaerung": "Sie stammt aus Novalis’ „Heinrich von Ofterdingen“."
@@ -2577,13 +2577,13 @@
      "hilfsmittel": "mit",
      "frage": "Was meint „Trümmerliteratur“?",
      "optionen": [
-      "Literatur nach 1945 über Zerstörung, Heimkehr und Schuld in schlichter Sprache",
-      "Literatur über antike Ruinen",
-      "Abenteuerromane des Realismus",
-      "Gedichte der Romantik über Burgen"
+      "schlichte Texte über Zerstörung und Heimkehr",
+      "Gedichte über verfallene Burgen und alte Ruinen",
+      "Romane über das Elend der Arbeiter um 1890",
+      "Dramen über den Untergang des Römischen Reichs"
      ],
-     "loesung": "Literatur nach 1945 über Zerstörung, Heimkehr und Schuld in schlichter Sprache",
-     "erklaerung": "Vertreter: Borchert, Böll, Eich."
+     "loesung": "schlichte Texte über Zerstörung und Heimkehr",
+     "erklaerung": "Sie entstanden nach 1945 und handeln auch von Schuld. Vertreter: Borchert, Böll, Eich."
     },
     {
      "id": "adep-019",
@@ -2593,13 +2593,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Form ist typisch für Gegenwartsliteratur seit 1990?",
      "optionen": [
-      "große Vielfalt: Wenderomane, Popliteratur, Dystopien, Autofiktion",
-      "nur strenge Sonette",
-      "ausschließlich Dramen in Versen",
-      "nur politische Lieder"
+      "sehr verschiedene Formen nebeneinander",
+      "vor allem Dramen in gereimten Versen",
+      "vor allem Sonette mit strengem Aufbau",
+      "vor allem Briefromane und Fabeln"
      ],
-     "loesung": "große Vielfalt: Wenderomane, Popliteratur, Dystopien, Autofiktion",
-     "erklaerung": "Beispiele: Brussig, „Am kürzeren Ende der Sonnenallee“ (1999); Zeh, „Corpus Delicti“ (2009)."
+     "loesung": "sehr verschiedene Formen nebeneinander",
+     "erklaerung": "Zum Beispiel Wenderomane, Popliteratur, Dystopien, Autofiktion: Brussig, „Am kürzeren Ende der Sonnenallee“ (1999); Zeh, „Corpus Delicti“ (2009)."
     },
     {
      "id": "adep-020",
@@ -2635,12 +2635,12 @@
      "hilfsmittel": "mit",
      "frage": "Welche Aufgabe hat Epochenwissen in einer Interpretation?",
      "optionen": [
-      "Es hilft, Motive und Aussagen im Kontext zu deuten, ersetzt aber nicht die Textarbeit.",
-      "Es ersetzt die Analyse.",
-      "Es gehört nur in die Einleitung.",
-      "Es ist im Abitur verboten."
+      "Es hilft beim Deuten, ersetzt aber nicht die Textarbeit.",
+      "Es ist das Wichtigste, denn jeder Text folgt seiner Epoche.",
+      "Es gehört nur in die Einleitung, sonst stört es.",
+      "Es dient dazu, den Autor zu bewerten."
      ],
-     "loesung": "Es hilft, Motive und Aussagen im Kontext zu deuten, ersetzt aber nicht die Textarbeit.",
+     "loesung": "Es hilft beim Deuten, ersetzt aber nicht die Textarbeit.",
      "erklaerung": "Kontext immer mit Textbelegen verbinden."
     }
    ]
@@ -2693,12 +2693,12 @@
      "hilfsmittel": "mit",
      "frage": "Was unterscheidet die Erörterung literarischer Texte von einer freien Erörterung?",
      "optionen": [
-      "Die Argumente stützen sich vor allem auf das literarische Werk.",
-      "Man braucht keine Belege.",
-      "Man erzählt die Handlung nach.",
-      "Es gibt keinen Unterschied."
+      "Die Argumente stützen sich auf das Werk.",
+      "Die Argumente stützen sich nur auf die eigene Erfahrung.",
+      "Man verzichtet auf ein eigenes Urteil.",
+      "Man vergleicht das Werk mit seiner Verfilmung."
      ],
-     "loesung": "Die Argumente stützen sich vor allem auf das literarische Werk.",
+     "loesung": "Die Argumente stützen sich auf das Werk.",
      "erklaerung": "Typische Frage: „Ist Effi Briest Opfer oder Mitschuldige?“"
     },
     {
@@ -2762,12 +2762,12 @@
      "hilfsmittel": "mit",
      "frage": "Wie verbindest du textimmanente und textübergreifende Deutung?",
      "optionen": [
-      "Erst am Text deuten, dann Kontext (Epoche, Biografie) ergänzend heranziehen",
-      "nur die Biografie des Autors erzählen",
-      "nur die Epoche beschreiben",
-      "gar nicht"
+      "erst am Text deuten, dann Kontext ergänzen",
+      "erst die Biografie erzählen, dann den Text danach deuten",
+      "Epoche und Biografie in einem eigenen Teil ohne Textbezug",
+      "nur am Text deuten und Kontextwissen weglassen"
      ],
-     "loesung": "Erst am Text deuten, dann Kontext (Epoche, Biografie) ergänzend heranziehen",
+     "loesung": "erst am Text deuten, dann Kontext ergänzen",
      "erklaerung": "Kontext darf die Textarbeit nicht ersetzen."
     },
     {
@@ -2778,13 +2778,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie gehst du bei einem Gedichtvergleich mit einem zweiten Gedicht aus einer anderen Epoche vor?",
      "optionen": [
-      "Gemeinsames Motiv benennen und Unterschiede in Form, Sprache und Haltung epochentypisch erklären",
-      "nur das erste Gedicht analysieren",
-      "beide Gedichte nacherzählen",
-      "die Gedichte nach Länge vergleichen"
+      "gemeinsames Motiv nennen, Unterschiede erklären",
+      "beide Gedichte nacheinander ohne Bezug interpretieren",
+      "erklären, welches der beiden Gedichte besser gelungen ist",
+      "nur das auflisten, was in beiden gleich ist"
      ],
-     "loesung": "Gemeinsames Motiv benennen und Unterschiede in Form, Sprache und Haltung epochentypisch erklären",
-     "erklaerung": "Der Vergleichsaspekt steuert die ganze Arbeit."
+     "loesung": "gemeinsames Motiv nennen, Unterschiede erklären",
+     "erklaerung": "Form, Sprache und Haltung lassen sich aus der Epoche erklären. Der Vergleichsaspekt steuert die ganze Arbeit."
     },
     {
      "id": "adls-010",
@@ -2794,12 +2794,12 @@
      "hilfsmittel": "mit",
      "frage": "Was gehört zu einer gestaltenden Interpretation (z. B. innerer Monolog einer Figur)?",
      "optionen": [
-      "Die Gestaltung bleibt nah am Text, an Figur, Situation und Sprache.",
-      "Man erfindet eine völlig neue Handlung.",
-      "Man schreibt eine Inhaltsangabe.",
-      "Man kritisiert den Autor."
+      "Sie passt zu Figur, Situation und Sprache.",
+      "Sie gibt der Geschichte ein ganz neues Ende.",
+      "Sie übersetzt den Text in heutige Jugendsprache.",
+      "Sie erklärt die Stilmittel des Originals."
      ],
-     "loesung": "Die Gestaltung bleibt nah am Text, an Figur, Situation und Sprache.",
+     "loesung": "Sie passt zu Figur, Situation und Sprache.",
      "erklaerung": "Oft folgt eine Reflexion über die eigenen Gestaltungsentscheidungen."
     },
     {
@@ -2826,13 +2826,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Überleitung passt zwischen Form- und Sprachanalyse?",
      "optionen": [
-      "Neben der Form unterstreicht auch die Wortwahl die Einsamkeit des lyrischen Ichs.",
-      "Jetzt kommt die nächste Aufgabe.",
-      "Das war die Form, fertig.",
-      "Weiter geht’s mit Zeug."
+      "Auch die Wortwahl betont die Einsamkeit.",
+      "Nun komme ich zu den sprachlichen Mitteln.",
+      "Die Form habe ich damit fertig analysiert.",
+      "Außerdem gibt es noch viele Stilmittel im Text."
      ],
-     "loesung": "Neben der Form unterstreicht auch die Wortwahl die Einsamkeit des lyrischen Ichs.",
-     "erklaerung": "Überleitungen zeigen den roten Faden."
+     "loesung": "Auch die Wortwahl betont die Einsamkeit.",
+     "erklaerung": "Überleitungen zeigen den roten Faden. Eine bloße Ankündigung („Nun komme ich zu …“) verbindet die Gedanken nicht."
     },
     {
      "id": "adls-013",
@@ -2869,12 +2869,12 @@
      "hilfsmittel": "mit",
      "frage": "Wie lang sollte die Inhaltsangabe innerhalb einer Interpretation sein?",
      "optionen": [
-      "kurz: nur so viel, wie für das Verständnis der Analyse nötig ist",
-      "länger als die Analyse",
-      "eine Seite pro Strophe",
-      "sie entfällt immer"
+      "nur so lang, wie es die Analyse braucht",
+      "etwa halb so lang wie der ganze Aufsatz",
+      "mindestens einen Satz zu jeder Strophe oder Szene",
+      "gar nicht, die Prüfer kennen den Text"
      ],
-     "loesung": "kurz: nur so viel, wie für das Verständnis der Analyse nötig ist",
+     "loesung": "nur so lang, wie es die Analyse braucht",
      "erklaerung": "Der Schwerpunkt liegt auf Analyse und Deutung."
     },
     {
@@ -2938,13 +2938,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie gehst du mit einem Text um, den du schwer verstehst?",
      "optionen": [
-      "mehrmals lesen, Schlüsselstellen markieren und eine vorläufige Hypothese bilden, die du am Text prüfst",
-      "sofort mit dem Schreiben beginnen",
-      "nur die Einleitung schreiben",
-      "den Text überspringen"
+      "mehrmals lesen und eine vorläufige Deutung bilden",
+      "sofort schreiben, das Verständnis kommt dabei von selbst",
+      "nur die Stellen behandeln, die man versteht",
+      "die Form beschreiben und die Deutung weglassen"
      ],
-     "loesung": "mehrmals lesen, Schlüsselstellen markieren und eine vorläufige Hypothese bilden, die du am Text prüfst",
-     "erklaerung": "Planung spart in der Prüfung Zeit beim Schreiben."
+     "loesung": "mehrmals lesen und eine vorläufige Deutung bilden",
+     "erklaerung": "Schlüsselstellen markieren und die Deutung am Text prüfen. Planung spart in der Prüfung Zeit beim Schreiben."
     },
     {
      "id": "adls-019",
@@ -2954,13 +2954,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Funktion hat ein Schreibplan in der Prüfung?",
      "optionen": [
-      "Er ordnet Deutungsschritte und Belege, bevor der Fließtext entsteht.",
-      "Er ersetzt den Text.",
-      "Er wird mit bewertet und muss sehr lang sein.",
-      "Er ist nur für Mathe gedacht."
+      "Er ordnet die Gedanken vor dem Schreiben.",
+      "Er fasst den fertigen Aufsatz für die Prüfer zusammen.",
+      "Er ersetzt die Einleitung des Aufsatzes.",
+      "Er enthält schon alle Sätze in Reinschrift."
      ],
-     "loesung": "Er ordnet Deutungsschritte und Belege, bevor der Fließtext entsteht.",
-     "erklaerung": "Zehn Minuten Planung verhindern Wiederholungen und Lücken."
+     "loesung": "Er ordnet die Gedanken vor dem Schreiben.",
+     "erklaerung": "Deutungsschritte und Belege stehen schon fest. Zehn Minuten Planung verhindern Wiederholungen und Lücken."
     },
     {
      "id": "adls-020",

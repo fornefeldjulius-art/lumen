@@ -139,13 +139,13 @@
    "modus": "kopf",
    "q": "Was ist die Masse eines Körpers?",
    "options": [
-    "wie schwer und träge er ist, gemessen in kg",
-    "seine Geschwindigkeit",
-    "seine Farbe",
-    "seine Temperatur"
+    "wie viel Stoff er hat und wie träge er ist",
+    "wie stark die Erde ihn anzieht",
+    "wie viel Platz er braucht",
+    "wie schnell er sich bewegt"
    ],
    "answer": 0,
-   "explain": "Die Masse ist überall gleich, die Gewichtskraft hängt vom Ort ab."
+   "explain": "Man misst sie in kg. Die Masse ist überall gleich, die Gewichtskraft hängt vom Ort ab."
   },
   {
    "id": "npm14",
@@ -169,13 +169,13 @@
    "modus": "kopf",
    "q": "Was besagt das Trägheitsgesetz?",
    "options": [
-    "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine Kraft wirkt.",
-    "Schwere Körper fallen schneller.",
-    "Kraft ist Masse mal Zeit.",
-    "Jede Bewegung hört von selbst auf."
+    "Ohne Kraft ändert sich die Bewegung nicht.",
+    "Ohne Kraft kommt jeder Körper zur Ruhe.",
+    "Schwere Körper fallen schneller als leichte.",
+    "Zu jeder Kraft gehört eine Gegenkraft."
    ],
    "answer": 0,
-   "explain": "Darum fliegt man bei einer Vollbremsung nach vorne: Der Gurt muss eine Kraft aufbringen."
+   "explain": "Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung. Darum fliegt man bei einer Vollbremsung nach vorne: Der Gurt muss eine Kraft aufbringen."
   },
   {
    "id": "npm16",
@@ -199,13 +199,13 @@
    "modus": "kopf",
    "q": "Warum ist ein Hebel nützlich?",
    "options": [
-    "Mit einem langen Kraftarm braucht man weniger Kraft.",
-    "Er erzeugt Energie aus dem Nichts.",
-    "Er macht Gegenstände leichter.",
-    "Er verkürzt jeden Weg."
+    "Man braucht weniger Kraft.",
+    "Man braucht weniger Energie.",
+    "Der Gegenstand wird leichter.",
+    "Man spart Kraft und Weg."
    ],
    "answer": 0,
-   "explain": "Goldene Regel der Mechanik: Was man an Kraft spart, muss man an Weg zusetzen."
+   "explain": "Das gilt mit einem langen Kraftarm. Goldene Regel der Mechanik: Was man an Kraft spart, muss man an Weg zusetzen."
   },
   {
    "id": "npm18",
@@ -214,13 +214,13 @@
    "modus": "kopf",
    "q": "Welches Messgerät misst Kräfte?",
    "options": [
-    "der Kraftmesser (Federkraftmesser)",
-    "das Thermometer",
+    "der Kraftmesser",
+    "die Balkenwaage",
     "das Voltmeter",
-    "die Stoppuhr"
+    "das Barometer"
    ],
    "answer": 0,
-   "explain": "Die Feder dehnt sich proportional zur Kraft."
+   "explain": "Er heißt auch Federkraftmesser. Die Feder dehnt sich proportional zur Kraft."
   },
   {
    "id": "npm19",
@@ -245,12 +245,12 @@
    "q": "Im luftleeren Raum fallen eine Feder und ein Hammer gleich schnell.",
    "answer": true,
    "reasons": [
-    "Ohne Luftwiderstand beschleunigt die Erdanziehung alle Körper gleich.",
-    "Der Hammer ist immer schneller.",
-    "Die Feder schwebt."
+    "Ohne Luft bremst nichts die Feder.",
+    "Ohne Luft gibt es keine Schwerkraft.",
+    "Ohne Luft werden beide gleich schwer."
    ],
    "reason": 0,
-   "explain": "Das wurde 1971 auf dem Mond vorgeführt (Apollo 15)."
+   "explain": "Die Erdanziehung beschleunigt alle Körper gleich. Das wurde 1971 auf dem Mond vorgeführt (Apollo 15)."
   }
  ]
 }

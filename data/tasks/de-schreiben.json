@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Welcher Einleitungssatz ist vollständig?",
    "options": [
-    "In der Erzählung „Grenzgänger“ von Tom Ehrlich (2021) geht es um einen Jungen, der nach einem Umzug seinen Platz finden muss.",
-    "In der Geschichte geht es um einen Jungen.",
-    "Die Geschichte „Grenzgänger“ ist sehr spannend.",
-    "Tom Ehrlich hat eine Geschichte geschrieben."
+    "Die Erzählung „Grenzgänger“ von Tom Ehrlich (2021) handelt von einem Neuanfang nach einem Umzug.",
+    "Die Geschichte „Grenzgänger“ ist sehr spannend und handelt von einem Jungen, der oft umzieht und Probleme hat.",
+    "Tom Ehrlich hat im Jahr 2021 eine Erzählung geschrieben, die ich hier zusammenfassen werde.",
+    "In der Erzählung „Grenzgänger“ geht es um einen Jungen, der umgezogen ist."
    ],
    "answer": 0,
-   "explain": "Textsorte, Titel, Autor, Jahr und Thema: Nur der erste Satz enthält alles."
+   "explain": "Textsorte, Titel, Autor, Jahr und Thema: Nur hier steht alles in einem Satz."
   },
   {
    "id": "dw04",
@@ -68,10 +68,10 @@
    "modus": "kopf",
    "q": "Was bedeutet „(vgl. Z. 8–10)“ hinter einem Satz?",
    "options": [
-    "Die Stelle wird sinngemäß, also mit eigenen Worten, wiedergegeben.",
-    "Die Stelle wird wörtlich zitiert.",
-    "Die Zeilen 8 bis 10 fehlen.",
-    "Man soll die Zeilen vergleichen."
+    "Die Stelle wird sinngemäß wiedergegeben.",
+    "Die Stelle wird Wort für Wort zitiert.",
+    "Die Leser sollen zwei Stellen vergleichen.",
+    "Die Zeilen 8 bis 10 wurden weggelassen."
    ],
    "answer": 0,
    "explain": "„vgl.“ = vergleiche. So belegst du Inhalte, die du nicht wörtlich zitierst."
@@ -84,9 +84,9 @@
    "q": "Wie kürzt man ein Zitat richtig?",
    "options": [
     "„Die Arbeit ist anstrengend. […] Trotzdem möchte Mira sie nicht missen“ (Z. 14–16).",
-    "„Die Arbeit ist anstrengend … Trotzdem“ (Z. 14).",
-    "„Die Arbeit ist anstrengend, Mira mag sie“ (Z. 14).",
-    "Die Arbeit ist anstrengend [Z. 14]."
+    "„Die Arbeit ist anstrengend und trotzdem möchte Mira sie auf keinen Fall missen“ (Z. 14–16).",
+    "„Die Arbeit ist anstrengend. Trotzdem möchte Mira sie nicht missen“ (Z. 14–16, gekürzt).",
+    "„Die Arbeit ist anstrengend“ … Mira möchte sie nicht missen (Z. 14–16)."
    ],
    "answer": 0,
    "explain": "Auslassungen werden mit […] markiert. Den Wortlaut darf man nicht verändern."
@@ -166,10 +166,10 @@
    "modus": "kopf",
    "q": "Welcher Satzanfang eignet sich für den Schluss einer Analyse?",
    "options": [
-    "Zusammenfassend lässt sich festhalten, dass …",
-    "Zunächst einmal …",
-    "Es war einmal …",
-    "Im zweiten Absatz …"
+    "Insgesamt zeigt sich, dass …",
+    "Zunächst fällt auf, dass …",
+    "Im Folgenden untersuche ich …",
+    "Im zweiten Absatz heißt es …"
    ],
    "answer": 0,
    "explain": "Typische Schluss-Formulierungen: Zusammenfassend …, Insgesamt zeigt sich …, Abschließend …"
@@ -181,10 +181,10 @@
    "modus": "kopf",
    "q": "Welche Überleitung verbindet zwei Argumente gut?",
    "options": [
-    "Darüber hinaus spricht für längere Pausen, dass …",
-    "Und dann …",
-    "Außerdem und auch noch …",
-    "Als Nächstes kommt jetzt …"
+    "Hinzu kommt, dass längere Pausen …",
+    "Und dann ist da noch, dass längere Pausen …",
+    "Außerdem und auch noch wegen der Pausen …",
+    "Als Nächstes schreibe ich über die Pausen …"
    ],
    "answer": 0,
    "explain": "Abwechslungsreiche Überleitungen: darüber hinaus, zudem, ein weiterer Grund ist, hinzu kommt."
@@ -196,10 +196,10 @@
    "modus": "kopf",
    "q": "Welche Formulierung passt in einen sachlichen, informierenden Text?",
    "options": [
-    "Fachleute empfehlen acht bis zehn Stunden Schlaf (vgl. M1, Z. 7 f.).",
-    "Schlaf ist voll wichtig, Leute!",
-    "Ich finde Schlafen echt nervig.",
-    "Jeder weiß ja, dass Schlaf toll ist."
+    "Fachleute empfehlen acht bis zehn Stunden Schlaf (vgl. M1).",
+    "Man sollte echt mehr schlafen, sonst ist man morgens total kaputt.",
+    "Ich persönlich finde, dass acht Stunden Schlaf völlig ausreichen.",
+    "Jeder weiß ja, dass Schlaf super wichtig ist."
    ],
    "answer": 0,
    "explain": "Sachlich heißt: keine Umgangssprache, keine Übertreibung, Quellen angeben."
@@ -243,8 +243,8 @@
    "options": [
     "Personifikation",
     "Vergleich",
-    "Anapher",
-    "Ellipse"
+    "Übertreibung",
+    "Lautmalerei"
    ],
    "answer": 0,
    "explain": "Personifikation: Ein Ding bekommt menschliche Eigenschaften. Wirkung: lebendig, anschaulich."
@@ -257,9 +257,9 @@
    "q": "„Ist das wirklich alles, was wir tun können?“ Wie heißt eine Frage, auf die keine Antwort erwartet wird?",
    "options": [
     "rhetorische Frage",
-    "Ellipse",
+    "indirekte Frage",
     "Metapher",
-    "Hyperbel"
+    "Entscheidungsfrage"
    ],
    "answer": 0,
    "explain": "Rhetorische Fragen sollen zum Nachdenken bringen oder eine Meinung verstärken."
@@ -271,10 +271,10 @@
    "modus": "kopf",
    "q": "Welcher Satz verbindet ein sprachliches Mittel richtig mit seiner Wirkung?",
    "options": [
-    "Die Metapher „Meer aus Lichtern“ (Z. 3) macht die Größe der Stadt bei Nacht anschaulich.",
-    "In Z. 3 ist eine Metapher.",
-    "Die Metapher ist schön.",
-    "Die Autorin benutzt viele Metaphern, weil sie das kann."
+    "Die Metapher „Meer aus Lichtern“ (Z. 3) zeigt, wie groß die Stadt wirkt.",
+    "In Zeile 3 benutzt die Autorin die Metapher „Meer aus Lichtern“ für die Stadt.",
+    "Die Metapher „Meer aus Lichtern“ (Z. 3) ist schön und gefällt mir gut.",
+    "Die Autorin benutzt Metaphern, weil das zu einer Geschichte gehört."
    ],
    "answer": 0,
    "explain": "Dreischritt: Mittel benennen, Beleg mit Zeile, Wirkung erklären."
@@ -310,10 +310,10 @@
    "modus": "kopf",
    "q": "Welche These eignet sich für eine Stellungnahme?",
    "options": [
-    "Die Schule sollte erst um 9 Uhr beginnen, weil Jugendliche dann ausgeschlafener lernen.",
-    "Die Schule beginnt um 8 Uhr.",
-    "Manche finden das so, manche so.",
-    "Schule ist ein Ort."
+    "Die Schule sollte später beginnen, damit alle ausgeschlafen sind.",
+    "Die Schule beginnt an den meisten Orten in Deutschland um 8 Uhr.",
+    "Manche finden einen späteren Schulbeginn gut, andere wieder nicht.",
+    "Wann sollte die Schule am besten beginnen?"
    ],
    "answer": 0,
    "explain": "Eine These ist eine klare, begründbare Behauptung, über die man unterschiedlicher Meinung sein kann."

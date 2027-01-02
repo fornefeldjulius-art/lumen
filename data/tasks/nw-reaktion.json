@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "Woran erkennt man eine chemische Reaktion?",
    "options": [
-    "Es entstehen neue Stoffe mit neuen Eigenschaften.",
-    "Ein Stoff wird nur zerkleinert.",
-    "Eis schmilzt.",
-    "Zucker löst sich in Wasser."
+    "Es entstehen neue Stoffe.",
+    "Ein Stoff wird flüssig.",
+    "Ein Stoff löst sich in Wasser.",
+    "Ein Stoff wird zerkleinert."
    ],
    "answer": 0,
-   "explain": "Schmelzen und Lösen sind physikalische Vorgänge, der Stoff bleibt derselbe."
+   "explain": "Sie haben andere Eigenschaften. Schmelzen und Lösen sind physikalische Vorgänge, der Stoff bleibt derselbe."
   },
   {
    "id": "ncr02",
@@ -39,9 +39,9 @@
    "q": "Was braucht ein Feuer? (Verbrennungsdreieck)",
    "options": [
     "Brennstoff, Sauerstoff und Zündtemperatur",
-    "nur Holz",
-    "Wasser und Wind",
-    "Sauerstoff und Wasser"
+    "Brennstoff, Stickstoff und Wind",
+    "Sauerstoff, Funken und Wasser",
+    "Brennstoff und Kohlenstoffdioxid"
    ],
    "answer": 0,
    "explain": "Fehlt eins davon, erlischt das Feuer. Darauf beruhen alle Löschmethoden."
@@ -113,13 +113,13 @@
    "modus": "kopf",
    "q": "Was ist ein Katalysator?",
    "options": [
-    "ein Stoff, der eine Reaktion beschleunigt und selbst nicht verbraucht wird",
-    "ein Endprodukt",
-    "ein Brennstoff",
-    "ein Gift"
+    "ein Stoff, der eine Reaktion beschleunigt",
+    "ein Stoff, der bei einer Reaktion entsteht",
+    "ein Stoff, der eine Reaktion ganz verhindert",
+    "ein Stoff, der bei einer Reaktion verbrannt wird"
    ],
    "answer": 0,
-   "explain": "Im Auto wandelt der Katalysator Schadstoffe in weniger schädliche Gase um."
+   "explain": "Er selbst wird nicht verbraucht. Im Auto wandelt der Katalysator Schadstoffe in weniger schädliche Gase um."
   },
   {
    "id": "ncr09",
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was ist eine Oxidation im einfachen Sinn?",
    "options": [
-    "eine Reaktion eines Stoffes mit Sauerstoff",
-    "eine Reaktion mit Wasser",
-    "eine Abkühlung",
-    "ein Schmelzen"
+    "eine Reaktion mit Sauerstoff",
+    "eine Reaktion mit Wasserstoff",
+    "das Lösen eines Stoffes in Wasser",
+    "das Schmelzen eines Metalls"
    ],
    "answer": 0,
    "explain": "Beispiel: Eisen rostet, Kohle verbrennt."
@@ -143,13 +143,13 @@
    "modus": "kopf",
    "q": "Was ist eine Redoxreaktion?",
    "options": [
-    "Elektronen werden von einem Stoff auf einen anderen übertragen.",
-    "Nur Wärme wird übertragen.",
-    "Zwei Stoffe mischen sich.",
-    "Ein Stoff schmilzt."
+    "Elektronen werden übertragen.",
+    "Protonen werden übertragen.",
+    "Zwei Stoffe werden nur gemischt.",
+    "Neutronen werden abgegeben."
    ],
    "answer": 0,
-   "explain": "Oxidation = Elektronenabgabe, Reduktion = Elektronenaufnahme."
+   "explain": "Sie wandern von einem Stoff zum anderen. Oxidation = Elektronenabgabe, Reduktion = Elektronenaufnahme."
   },
   {
    "id": "ncr11",
@@ -260,12 +260,12 @@
    "q": "Wenn sich Zucker in Tee auflöst, ist das eine chemische Reaktion.",
    "answer": false,
    "reasons": [
-    "Der Zucker bleibt Zucker, er verteilt sich nur.",
-    "Es entsteht ein neuer Stoff.",
-    "Tee reagiert immer."
+    "Der Zucker bleibt Zucker.",
+    "Der Zucker wird zu Wasser.",
+    "Der Zucker verbrennt dabei."
    ],
    "reason": 0,
-   "explain": "Lösen ist ein physikalischer Vorgang. Beim Eindampfen bekommt man den Zucker zurück."
+   "explain": "Er verteilt sich nur. Lösen ist ein physikalischer Vorgang. Beim Eindampfen bekommt man den Zucker zurück."
   },
   {
    "id": "ncr18",

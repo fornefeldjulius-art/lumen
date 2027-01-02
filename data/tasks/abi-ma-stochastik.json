@@ -128,13 +128,13 @@
    "modus": "kopf",
    "q": "Wann ist ein Zufallsexperiment ein Bernoulli-Experiment?",
    "options": [
-    "wenn es genau zwei Ausgänge hat (Treffer oder Niete)",
-    "wenn es drei Ausgänge hat",
-    "wenn es immer gleich ausgeht",
-    "wenn man würfelt"
+    "wenn es genau zwei Ausgänge hat",
+    "wenn alle Ausgänge gleich wahrscheinlich sind",
+    "wenn man es genau zweimal durchführt",
+    "wenn es mehr als zwei Ausgänge hat"
    ],
    "answer": 0,
-   "explain": "Mehrfach unabhängig wiederholt ergibt sich die Binomialverteilung."
+   "explain": "Sie heißen Treffer und Niete. Mehrfach unabhängig wiederholt ergibt sich die Binomialverteilung."
   },
   {
    "id": "ast14",

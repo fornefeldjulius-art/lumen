@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was passiert bei einer Neutralisation?",
    "options": [
-    "Säure und Base reagieren zu Wasser und einem Salz.",
-    "Die Säure verdampft.",
-    "Es entsteht nur Gas.",
-    "Die Lösung wird radioaktiv."
+    "Aus Säure und Base werden Wasser und Salz.",
+    "Aus Säure und Wasser wird eine Base.",
+    "Die Säure verdampft, die Base bleibt zurück.",
+    "Die Säure wird mit viel Wasser verdünnt."
    ],
    "answer": 0,
    "explain": "Beispiel: Salzsäure + Natronlauge → Wasser + Kochsalz."
@@ -128,13 +128,13 @@
    "modus": "kopf",
    "q": "Womit kann man zu Hause prüfen, ob etwas sauer ist?",
    "options": [
-    "mit Rotkohlsaft als Indikator",
-    "mit Salzwasser",
-    "mit Leitungswasser",
-    "mit Mehl"
+    "mit dem Saft von Rotkohl",
+    "mit stark gesalzenem Wasser",
+    "mit Spiritus",
+    "mit Mineralwasser"
    ],
    "answer": 0,
-   "explain": "Rotkohlsaft färbt sich in Säuren rot und in Basen grün bis gelb."
+   "explain": "Er ist ein Indikator und färbt sich in Säuren rot und in Basen grün bis gelb."
   },
   {
    "id": "ncs10",
@@ -188,13 +188,13 @@
    "modus": "kopf",
    "q": "Was ist saurer Regen?",
    "options": [
-    "Regen, der durch gelöste Abgase wie Schwefeldioxid sauer ist",
-    "Regen mit Zitronengeschmack",
-    "Regen im Herbst",
-    "Regen aus Salzwasser"
+    "Regen, in dem Abgase gelöst sind",
+    "Regen, der aus Meerwasser entsteht",
+    "Regen, der Mineralstoffe aus dem Boden enthält",
+    "Regen, der durch Vulkanasche grau ist"
    ],
    "answer": 0,
-   "explain": "Saurer Regen schädigt Wälder und Gebäude. Filteranlagen haben ihn stark verringert."
+   "explain": "Zum Beispiel Schwefeldioxid. Saurer Regen schädigt Wälder und Gebäude. Filteranlagen haben ihn stark verringert."
   },
   {
    "id": "ncs14",
@@ -245,12 +245,12 @@
    "q": "Basen sind harmlos, nur Säuren sind gefährlich.",
    "answer": false,
    "reasons": [
-    "Starke Basen wie Rohrreiniger sind genauso ätzend wie starke Säuren.",
-    "Basen sind immer neutral.",
-    "Basen gibt es nur im Labor."
+    "Starke Basen sind genauso ätzend.",
+    "Nur Basen sind gefährlich, Säuren nicht.",
+    "Säuren sind nur heiß gefährlich."
    ],
    "reason": 0,
-   "explain": "Auch bei Laugen gilt: Schutzbrille und Handschuhe."
+   "explain": "Ein Beispiel ist Rohrreiniger. Auch bei Laugen gilt: Schutzbrille und Handschuhe."
   },
   {
    "id": "ncs17",
@@ -297,10 +297,10 @@
    "modus": "kopf",
    "q": "Wofür nutzt man Backpulver mit Säure im Teig?",
    "options": [
-    "Es entsteht CO₂ und der Teig geht auf.",
-    "Der Teig wird süß.",
-    "Der Teig wird grün.",
-    "Der Teig wird fest."
+    "Es entsteht ein Gas, das den Teig lockert.",
+    "Es entsteht Zucker, der den Teig süßer macht.",
+    "Die Säure macht den Teig länger haltbar.",
+    "Es entsteht Salz, das den Geschmack verstärkt."
    ],
    "answer": 0,
    "explain": "Natron und Säure reagieren zu Kohlenstoffdioxid-Bläschen."

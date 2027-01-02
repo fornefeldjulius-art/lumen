@@ -8,13 +8,13 @@
    "modus": "kopf",
    "q": "Was ist ein auktorialer Erzähler?",
    "options": [
-    "ein allwissender Erzähler, der kommentieren und in alle Figuren blicken kann",
+    "ein allwissender Erzähler",
     "ein Erzähler in der Ich-Form",
-    "ein Erzähler, der nur Dialoge wiedergibt",
-    "der Autor selbst als Figur"
+    "ein Erzähler, der nur eine Figur kennt",
+    "ein Erzähler, der wie eine Kamera berichtet"
    ],
    "answer": 0,
-   "explain": "Personal: aus Sicht einer Figur. Neutral: wie eine Kamera."
+   "explain": "Er kann kommentieren und in alle Figuren blicken. Personal: aus Sicht einer Figur. Neutral: wie eine Kamera."
   },
   {
    "id": "ada02",
@@ -23,10 +23,10 @@
    "modus": "kopf",
    "q": "Was ist ein innerer Monolog?",
    "options": [
-    "die direkte Wiedergabe von Gedanken einer Figur in der Ich-Form",
-    "ein Gespräch zweier Figuren",
-    "ein Selbstgespräch auf der Bühne laut",
-    "eine Zusammenfassung des Erzählers"
+    "die Gedanken einer Figur in der Ich-Form",
+    "die Gedanken einer Figur in der dritten Person",
+    "ein lautes Selbstgespräch auf der Bühne",
+    "ein Kommentar des Erzählers zur Handlung"
    ],
    "answer": 0,
    "explain": "Er gibt unmittelbaren Einblick in das Bewusstsein, oft im Präsens."
@@ -38,13 +38,13 @@
    "modus": "kopf",
    "q": "Was bezeichnet die erlebte Rede?",
    "options": [
-    "Gedanken einer Figur in der 3. Person und im Präteritum, ohne Anführungszeichen",
+    "Gedanken einer Figur in der dritten Person",
+    "Gedanken einer Figur in der Ich-Form und im Präsens",
     "wörtliche Rede in Anführungszeichen",
-    "eine Rede vor Publikum",
-    "indirekte Rede im Konjunktiv"
+    "wiedergegebene Rede im Konjunktiv"
    ],
    "answer": 0,
-   "explain": "Beispiel: „Morgen würde sie es ihm sagen. Musste sie das wirklich?“"
+   "explain": "Sie steht im Präteritum und ohne Anführungszeichen. Beispiel: „Morgen würde sie es ihm sagen. Musste sie das wirklich?“"
   },
   {
    "id": "ada04",
@@ -68,10 +68,10 @@
    "modus": "kopf",
    "q": "Was ist ein Enjambement?",
    "options": [
-    "Ein Satz läuft über das Versende in den nächsten Vers hinein.",
-    "ein Reim am Versende",
-    "eine Wiederholung am Versanfang",
-    "eine Strophe mit vier Versen"
+    "Ein Satz läuft über das Versende hinaus.",
+    "Zwei Verse beginnen mit demselben Wort.",
+    "Zwei Verse haben denselben Satzbau.",
+    "Ein Vers bricht ohne Ende einfach ab."
    ],
    "answer": 0,
    "explain": "Es kann Spannung oder Bewegung ausdrücken."
@@ -113,10 +113,10 @@
    "modus": "kopf",
    "q": "Was ist eine Antithese?",
    "options": [
-    "die Gegenüberstellung gegensätzlicher Begriffe oder Gedanken",
-    "eine Übertreibung",
-    "eine Frage ohne Antwort",
-    "ein Vergleich mit „wie“"
+    "ein Gegensatz zweier Gedanken",
+    "eine Steigerung in drei Schritten",
+    "eine bewusste Übertreibung",
+    "eine Wiederholung am Satzanfang"
    ],
    "answer": 0,
    "explain": "Beispiel: „Himmel und Hölle“, im Barock sehr beliebt."
@@ -128,10 +128,10 @@
    "modus": "kopf",
    "q": "Was ist ein Oxymoron?",
    "options": [
-    "die Verbindung zweier sich widersprechender Begriffe",
-    "eine Lautmalerei",
-    "eine Aufzählung",
-    "ein verkürzter Satz"
+    "zwei Wörter, die sich widersprechen",
+    "zwei Wörter, die gleich anfangen",
+    "zwei Wörter, die dasselbe bedeuten",
+    "ein Wort, das einen Laut nachahmt"
    ],
    "answer": 0,
    "explain": "Beispiel: „bittersüß“, „beredtes Schweigen“."
@@ -158,13 +158,13 @@
    "modus": "kopf",
    "q": "Welche Funktion hat eine Exposition im Drama?",
    "options": [
-    "Sie führt in Figuren, Ort, Zeit und Konflikt ein.",
-    "Sie bringt die Lösung.",
-    "Sie ist der Höhepunkt.",
-    "Sie ist das Nachwort."
+    "Sie stellt Figuren und Konflikt vor.",
+    "Sie bringt die Wende der Handlung.",
+    "Sie zögert die Katastrophe hinaus.",
+    "Sie löst den Konflikt am Ende auf."
    ],
    "answer": 0,
-   "explain": "Fünf-Akt-Schema nach Freytag: Exposition, steigende Handlung, Höhepunkt, fallende Handlung, Katastrophe."
+   "explain": "Auch Ort und Zeit gehören dazu. Fünf-Akt-Schema nach Freytag: Exposition, steigende Handlung, Höhepunkt, fallende Handlung, Katastrophe."
   },
   {
    "id": "ada12",
@@ -203,13 +203,13 @@
    "modus": "kopf",
    "q": "Was untersucht man bei einer Sachtextanalyse zur Argumentation?",
    "options": [
-    "These, Argumente, Belege, sprachliche Mittel und ihre Wirkung",
-    "nur die Länge des Textes",
-    "nur den Autor",
-    "nur die Überschrift"
+    "These, Argumente und Belege",
+    "Figuren, Ort und Handlung",
+    "Strophen, Verse und Reime",
+    "Umfang, Schriftart und Layout"
    ],
    "answer": 0,
-   "explain": "Dazu die Intention und den Adressatenbezug."
+   "explain": "Dazu sprachliche Mittel und ihre Wirkung, die Intention und den Adressatenbezug."
   },
   {
    "id": "ada15",
@@ -218,13 +218,13 @@
    "modus": "kopf",
    "q": "Welche Epoche ist mit „Sturm und Drang“ verbunden?",
    "options": [
-    "die Zeit um 1770–1785 mit Gefühl und Genie im Mittelpunkt",
-    "das Mittelalter",
-    "der Expressionismus um 1910",
-    "die Romantik um 1900"
+    "die Zeit um 1770 bis 1785",
+    "die Zeit um 1600 bis 1700",
+    "die Zeit um 1890 bis 1900",
+    "die Zeit nach 1945"
    ],
    "answer": 0,
-   "explain": "Junge Autoren wie Goethe und Schiller rebellierten gegen strenge Regeln."
+   "explain": "Gefühl und Genie standen im Mittelpunkt. Junge Autoren wie Goethe und Schiller rebellierten gegen strenge Regeln."
   },
   {
    "id": "ada16",
@@ -233,13 +233,13 @@
    "modus": "kopf",
    "q": "Was ist typisch für den Expressionismus?",
    "options": [
-    "Großstadt, Zerfall, Weltuntergangsstimmung, starke Bilder",
-    "höfische Liebe",
-    "Ideal der Harmonie",
-    "Naturidyll und Sehnsucht"
+    "Großstadt und Weltuntergang",
+    "Sehnsucht, Nacht und Natur",
+    "Harmonie, Maß und Antike",
+    "Vernunft und Erziehung des Menschen"
    ],
    "answer": 0,
-   "explain": "Etwa 1910 bis 1925, z. B. Georg Heym, Jakob van Hoddis."
+   "explain": "Zerfall und starke Bilder prägen die Texte. Etwa 1910 bis 1925, z. B. Georg Heym, Jakob van Hoddis."
   },
   {
    "id": "ada17",
@@ -248,10 +248,10 @@
    "modus": "kopf",
    "q": "Wozu dient eine Deutungshypothese am Anfang der Interpretation?",
    "options": [
-    "Sie formuliert eine vorläufige Gesamtdeutung, die man dann am Text prüft.",
-    "Sie fasst nur den Inhalt zusammen.",
-    "Sie nennt das Lieblingszitat.",
-    "Sie ersetzt den Schluss."
+    "Sie nennt eine Deutung, die man dann prüft.",
+    "Sie nennt das Ergebnis, das am Ende sicher stimmt.",
+    "Sie gibt den Inhalt des Textes kurz wieder.",
+    "Sie erklärt, wann und wo der Text entstand."
    ],
    "answer": 0,
    "explain": "Am Ende wird sie bestätigt, erweitert oder verworfen."
@@ -263,13 +263,13 @@
    "modus": "kopf",
    "q": "Was gehört in den Einleitungssatz einer Interpretation?",
    "options": [
-    "Textsorte, Titel, Autor, Erscheinungsjahr und Thema",
-    "nur der Titel",
-    "die eigene Meinung",
-    "eine Inhaltsangabe in fünf Sätzen"
+    "Textsorte, Titel, Autor und Thema",
+    "Figuren, Handlung und Ende der Geschichte",
+    "Titel, eigene Meinung und Begründung",
+    "Titel und die wichtigsten Stilmittel"
    ],
    "answer": 0,
-   "explain": "Oft folgt direkt die Deutungshypothese."
+   "explain": "Dazu das Erscheinungsjahr. Oft folgt direkt die Deutungshypothese."
   },
   {
    "id": "ada19",

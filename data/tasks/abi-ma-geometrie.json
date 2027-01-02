@@ -218,7 +218,7 @@
    "modus": "kopf",
    "q": "Wie berechnet man den Vektor AB aus A und B?",
    "options": [
-    "B − A (Spitze minus Fuß)",
+    "B − A",
     "A − B",
     "A + B",
     "A · B"
@@ -234,9 +234,9 @@
    "q": "Wie berechnet man den Winkel zwischen zwei Vektoren?",
    "options": [
     "cos α = (a · b) : (|a| · |b|)",
-    "sin α = a + b",
-    "tan α = |a| : |b|",
-    "α = a · b"
+    "cos α = (|a| · |b|) : (a · b)",
+    "sin α = (a · b) : (|a| · |b|)",
+    "cos α = a · b"
    ],
    "answer": 0,
    "explain": "Das Skalarprodukt verbindet Längen und Winkel."

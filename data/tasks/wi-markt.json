@@ -38,10 +38,10 @@
    "modus": "kopf",
    "q": "Was ist der Gleichgewichtspreis?",
    "options": [
-    "der Preis, bei dem Angebot und Nachfrage gleich groß sind",
-    "der höchste mögliche Preis",
-    "ein staatlich festgelegter Preis",
-    "der Preis im Ausverkauf"
+    "Dort sind Angebot und Nachfrage gleich groß.",
+    "Dort ist der Gewinn der Verkäufer am größten.",
+    "Ihn legt der Staat für alle Anbieter fest.",
+    "Ihn erreicht man erst im Schlussverkauf."
    ],
    "answer": 0,
    "explain": "Dort wird die größte Menge gehandelt."
@@ -53,10 +53,10 @@
    "modus": "kopf",
    "q": "Was ist Wettbewerb?",
    "options": [
-    "mehrere Anbieter konkurrieren um Kunden",
-    "ein Sportturnier",
-    "ein Monopol",
-    "ein Streik"
+    "Mehrere Anbieter werben um Kunden.",
+    "Ein einziger Anbieter bestimmt den Preis.",
+    "Mehrere Anbieter sprechen ihre Preise ab.",
+    "Der Staat verteilt die Kunden auf die Firmen."
    ],
    "answer": 0,
    "explain": "Wettbewerb sorgt oft für niedrigere Preise und bessere Produkte."
@@ -83,10 +83,10 @@
    "modus": "kopf",
    "q": "Was ist die soziale Marktwirtschaft?",
    "options": [
-    "freier Markt mit staatlichem sozialem Ausgleich",
-    "der Staat plant alle Preise",
-    "Markt ganz ohne Regeln",
-    "Tauschhandel ohne Geld"
+    "ein freier Markt mit sozialem Ausgleich",
+    "eine Wirtschaft, in der der Staat die Preise plant",
+    "ein freier Markt ohne Eingriffe des Staates",
+    "eine Wirtschaft, in der alle gleich viel verdienen"
    ],
    "answer": 0,
    "explain": "Deutschlands Wirtschaftsordnung seit 1948, verbunden mit Ludwig Erhard."
@@ -98,13 +98,13 @@
    "modus": "kopf",
    "q": "Was war typisch für die Planwirtschaft der DDR?",
    "options": [
-    "Der Staat legte fest, was und wie viel produziert wird.",
-    "Firmen konkurrierten frei.",
-    "Preise entstanden durch Nachfrage.",
-    "Es gab keine Fabriken."
+    "Der Staat plante die Produktion.",
+    "Die Firmen planten ihre Produktion frei.",
+    "Die Preise richteten sich nach der Nachfrage.",
+    "Die Firmen gehörten meist ausländischen Besitzern."
    ],
    "answer": 0,
-   "explain": "Folge waren oft Mangel und lange Warteschlangen."
+   "explain": "Er legte fest, was und wie viel hergestellt wird. Folge waren oft Mangel und lange Warteschlangen."
   },
   {
    "id": "wma08",
@@ -113,10 +113,10 @@
    "modus": "kopf",
    "q": "Was ist ein Wochenmarkt?",
    "options": [
-    "ein Ort, an dem Anbieter und Käufer zusammentreffen",
-    "ein Börsenindex",
-    "ein Online-Shop",
-    "eine Bank"
+    "Anbieter und Käufer treffen sich dort.",
+    "Firmen kaufen dort Anteile an anderen Firmen.",
+    "Käufer bestellen dort Waren über das Internet.",
+    "Der Staat legt dort die Preise für Lebensmittel fest."
    ],
    "answer": 0,
    "explain": "Allgemein ist ein Markt jedes Zusammentreffen von Angebot und Nachfrage."
@@ -128,13 +128,13 @@
    "modus": "kopf",
    "q": "Was ist ein Kartell?",
    "options": [
-    "eine verbotene Absprache von Firmen über Preise",
-    "ein Bündnis von Staaten",
-    "eine Kreditkarte",
-    "ein Sportverein"
+    "eine verbotene Absprache über Preise",
+    "ein Zusammenschluss zu einer einzigen Firma",
+    "ein Vertrag zwischen Firma und Gewerkschaft",
+    "ein Preisnachlass für besonders treue Kunden"
    ],
    "answer": 0,
-   "explain": "Das Bundeskartellamt verhängt dafür hohe Strafen."
+   "explain": "Firmen schalten so den Wettbewerb aus. Das Bundeskartellamt verhängt dafür hohe Strafen."
   },
   {
    "id": "wma10",
@@ -174,9 +174,9 @@
    "q": "Was sind Güter?",
    "options": [
     "Mittel, die Bedürfnisse befriedigen",
-    "nur Lebensmittel",
-    "nur Geld",
-    "nur Dienstleistungen"
+    "nur Dinge, die man anfassen kann",
+    "nur Dinge, die nichts kosten",
+    "nur Waren aus dem Ausland"
    ],
    "answer": 0,
    "explain": "Man unterscheidet Sachgüter und Dienstleistungen."
@@ -188,10 +188,10 @@
    "modus": "kopf",
    "q": "Was ist ein Bedürfnis?",
    "options": [
-    "der Wunsch, einen Mangel zu beseitigen",
-    "ein Preis",
-    "ein Geschäft",
-    "eine Steuer"
+    "der Wunsch nach etwas, das fehlt",
+    "das Geld, das man ausgeben kann",
+    "die Menge, die ein Geschäft verkauft",
+    "die Pflicht, etwas zu bezahlen"
    ],
    "answer": 0,
    "explain": "Grundbedürfnisse: Essen, Wohnen, Kleidung."
@@ -203,10 +203,10 @@
    "modus": "kopf",
    "q": "Was beschreibt die Maslowsche Bedürfnispyramide?",
    "options": [
-    "eine Rangfolge von Grundbedürfnissen bis zur Selbstverwirklichung",
-    "den Aufbau einer Firma",
-    "die Steuerklassen",
-    "den Börsenkurs"
+    "eine Rangfolge unserer Bedürfnisse",
+    "die Verteilung von Arm und Reich im Land",
+    "die Ebenen vom Chef bis zum Lehrling",
+    "die wichtigsten Nährstoffe im Essen"
    ],
    "answer": 0,
    "explain": "Unten stehen körperliche Bedürfnisse, oben die Selbstverwirklichung."
@@ -260,12 +260,12 @@
    "q": "Ein Kartell ist in Deutschland erlaubt, wenn alle Firmen zustimmen.",
    "answer": false,
    "reasons": [
-    "Preisabsprachen schaden den Kunden und sind verboten.",
-    "Kartelle sind immer erlaubt.",
-    "Nur Banken dürfen Kartelle bilden."
+    "Preisabsprachen schaden den Kunden.",
+    "Es müssen auch alle Kunden zustimmen.",
+    "Kartelle dürfen nur Banken bilden."
    ],
    "reason": 0,
-   "explain": "Geregelt im Gesetz gegen Wettbewerbsbeschränkungen."
+   "explain": "Deshalb sind sie verboten. Geregelt im Gesetz gegen Wettbewerbsbeschränkungen."
   },
   {
    "id": "wma18",
@@ -304,10 +304,10 @@
    "modus": "kopf",
    "q": "Was ist Marketing?",
    "options": [
-    "alle Maßnahmen, um ein Produkt am Markt erfolgreich zu machen",
-    "nur Werbung im Fernsehen",
-    "der Einkauf auf dem Markt",
-    "die Buchhaltung"
+    "alles, was den Verkauf eines Produkts fördert",
+    "nur die Werbung im Fernsehen und im Internet",
+    "der Einkauf von Waren auf dem Großmarkt",
+    "die Herstellung eines Produkts in der Fabrik"
    ],
    "answer": 0,
    "explain": "Dazu gehören Produkt, Preis, Vertrieb und Kommunikation."

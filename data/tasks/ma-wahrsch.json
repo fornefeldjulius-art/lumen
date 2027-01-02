@@ -138,12 +138,12 @@
    "q": "„Nach fünfmal Zahl beim Münzwurf ist Kopf beim nächsten Wurf wahrscheinlicher.“",
    "answer": false,
    "reasons": [
-    "Die Münze hat kein Gedächtnis. Jeder Wurf hat wieder 1/2.",
-    "Nach vielen Würfen gleicht es sich sofort aus.",
-    "Kopf ist immer wahrscheinlicher als Zahl."
+    "Die Münze hat kein Gedächtnis.",
+    "Zahl ist jetzt sogar wahrscheinlicher als Kopf.",
+    "Erst nach zehnmal Zahl wird Kopf wahrscheinlicher."
    ],
    "reason": 0,
-   "explain": "Jeder Wurf ist unabhängig. Der Irrtum heißt Spielerfehlschluss."
+   "explain": "Jeder Wurf hat wieder 1/2 und ist unabhängig. Der Irrtum heißt Spielerfehlschluss."
   },
   {
    "id": "mz13",

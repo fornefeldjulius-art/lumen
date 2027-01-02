@@ -327,13 +327,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a “re-creation of text” task (creative writing)?",
      "optionen": [
-      "You write a new text, e.g. a diary entry or interior monologue, that stays close to the original.",
-      "You translate the text into German.",
-      "You list all stylistic devices.",
-      "You copy the ending."
+      "You write a new text based on the original.",
+      "You translate the original text into German.",
+      "You rewrite the original text in simpler words.",
+      "You analyze the style of the original text."
      ],
-     "loesung": "You write a new text, e.g. a diary entry or interior monologue, that stays close to the original.",
-     "erklaerung": "Content, character and style must fit the source text."
+     "loesung": "You write a new text based on the original.",
+     "erklaerung": "For example a diary entry or an interior monologue. Content, character and style must fit the source text."
     },
     {
      "id": "aeop-015",
@@ -343,12 +343,12 @@
      "hilfsmittel": "mit",
      "frage": "Which word signals a mediation task?",
      "optionen": [
-      "Explain to your English-speaking friend what the German article says about …",
-      "Analyze the narrative perspective.",
-      "Characterize the protagonist.",
-      "Summarize the speech."
+      "Explain to your English friend what the German article says.",
+      "Analyze how the writer presents the problem in the article.",
+      "Comment on the statement made in the last paragraph of the article.",
+      "Summarize the article in about 150 words."
      ],
-     "loesung": "Explain to your English-speaking friend what the German article says about …",
+     "loesung": "Explain to your English friend what the German article says.",
      "erklaerung": "Mediation means passing on information from German into English for a specific purpose."
     },
     {
@@ -373,13 +373,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the difference between “describe” and “analyze”?",
      "optionen": [
-      "Describing says what is there, analyzing explains how and why it works.",
-      "There is no difference.",
-      "Analyzing is shorter.",
-      "Describing needs quotes, analyzing does not."
+      "Only analyzing explains how and why something works.",
+      "Only describing needs quotations and line references.",
+      "Only describing includes your own opinion of the text.",
+      "Only analyzing can be done in full sentences."
      ],
-     "loesung": "Describing says what is there, analyzing explains how and why it works.",
-     "erklaerung": "Analysis always includes the effect or function."
+     "loesung": "Only analyzing explains how and why something works.",
+     "erklaerung": "Describing says what is there. Analysis always includes the effect or function."
     },
     {
      "id": "aeop-018",
@@ -401,8 +401,8 @@
      "optionen": [
       "The short story “The Interview” deals with …",
       "I really liked the text because …",
-      "Once upon a time …",
-      "First, let me tell you about my weekend."
+      "In this text there are many interesting things …",
+      "At first Maya sits in the lobby and waits …"
      ],
      "loesung": "The short story “The Interview” deals with …",
      "erklaerung": "Name text type, title, author (if given) and topic."
@@ -415,13 +415,13 @@
      "hilfsmittel": "mit",
      "frage": "What does “evaluate” ask you to do?",
      "optionen": [
-      "judge something on the basis of criteria and give reasons",
-      "list facts without comment",
-      "copy the text",
-      "describe a picture"
+      "judge something and give reasons",
+      "list the main facts without judging them",
+      "put the events into the right order",
+      "describe what you can see in a picture"
      ],
-     "loesung": "judge something on the basis of criteria and give reasons",
-     "erklaerung": "Anforderungsbereich III: you must come to a reasoned judgement."
+     "loesung": "judge something and give reasons",
+     "erklaerung": "You need criteria. Anforderungsbereich III: you must come to a reasoned judgement."
     }
    ]
   },
@@ -443,13 +443,13 @@
      "frage": "What kind of narrator is used in the extract?",
      "text": "t-interview",
      "optionen": [
-      "a third-person limited narrator who stays close to Maya",
-      "a first-person narrator",
-      "an omniscient narrator who comments on all characters",
+      "a third-person narrator close to Maya",
+      "a first-person narrator who is Maya herself",
+      "an omniscient narrator who knows everybody’s thoughts",
       "a camera-eye narrator without any inner view"
      ],
-     "loesung": "a third-person limited narrator who stays close to Maya",
-     "erklaerung": "We only learn Maya’s thoughts and feelings."
+     "loesung": "a third-person narrator close to Maya",
+     "erklaerung": "This is called third-person limited: we only learn Maya’s thoughts and feelings."
     },
     {
      "id": "aefi-002",
@@ -477,12 +477,12 @@
      "frage": "What does the comparison in ll. 3–4 (“the way people smile at children who are lost in supermarkets”) suggest?",
      "text": "t-interview",
      "optionen": [
-      "Maya feels treated as if she did not belong there.",
-      "The receptionist is Maya’s mother.",
-      "Maya is a child.",
-      "The company sells toys."
+      "Maya feels she does not belong there.",
+      "Maya got lost on her way to the interview.",
+      "The receptionist knows Maya from her childhood.",
+      "The receptionist is openly rude to Maya."
      ],
-     "loesung": "Maya feels treated as if she did not belong there.",
+     "loesung": "Maya feels she does not belong there.",
      "erklaerung": "The simile shows a mixture of kindness and condescension."
     },
     {
@@ -494,13 +494,13 @@
      "frage": "What is the function of the information about Maya’s father (ll. 6–8)?",
      "text": "t-interview",
      "optionen": [
-      "It introduces her working-class background and shows the contrast with the company.",
-      "It explains the plot of a crime story.",
-      "It shows that her father owns the company.",
-      "It is irrelevant to the story."
+      "It contrasts her background with the company.",
+      "It explains why Maya got the interview so easily.",
+      "It shows that her father used to own the company.",
+      "It proves that her father is against the job."
      ],
-     "loesung": "It introduces her working-class background and shows the contrast with the company.",
-     "erklaerung": "Backstory deepens the theme of class and belonging."
+     "loesung": "It contrasts her background with the company.",
+     "erklaerung": "Her family is working class. Backstory deepens the theme of class and belonging."
     },
     {
      "id": "aefi-005",
@@ -511,12 +511,12 @@
      "frage": "What could the “borrowed blazer” (ll. 8–9) symbolize?",
      "text": "t-interview",
      "optionen": [
-      "an identity Maya does not yet feel is her own",
-      "her love of fashion",
-      "that she stole the blazer",
-      "the company’s dress code"
+      "an identity that is not really hers",
+      "her interest in expensive fashion",
+      "her friendship with a colleague",
+      "her pride in her father’s work"
      ],
-     "loesung": "an identity Maya does not yet feel is her own",
+     "loesung": "an identity that is not really hers",
      "erklaerung": "Clothing is a classic symbol for social roles."
     },
     {
@@ -528,13 +528,13 @@
      "frage": "How does the final sentence (“the floor felt very far away”) create tension?",
      "text": "t-interview",
      "optionen": [
-      "It expresses Maya’s nervousness through a physical, almost dizzy sensation.",
-      "It describes the architecture objectively.",
-      "It resolves the conflict.",
-      "It is a flashback."
+      "It shows Maya’s nervousness as a physical feeling.",
+      "It shows that the building is unusually tall.",
+      "It tells us that Maya will not get the job.",
+      "It takes us back to an earlier event."
      ],
-     "loesung": "It expresses Maya’s nervousness through a physical, almost dizzy sensation.",
-     "erklaerung": "An open ending that leaves the outcome uncertain."
+     "loesung": "It shows Maya’s nervousness as a physical feeling.",
+     "erklaerung": "She feels almost dizzy. The open ending leaves the outcome uncertain."
     },
     {
      "id": "aefi-007",
@@ -545,12 +545,12 @@
      "frage": "Which phrase best describes the atmosphere in the lobby?",
      "text": "t-interview",
      "optionen": [
-      "cold, polished and intimidating",
-      "warm and chaotic",
-      "loud and cheerful",
+      "cold and intimidating",
+      "warm and a little chaotic",
+      "busy, loud and cheerful",
       "dark and dangerous"
      ],
-     "loesung": "cold, polished and intimidating",
+     "loesung": "cold and intimidating",
      "erklaerung": "Glass, white leather and a sofa nobody dares to sit on."
     },
     {
@@ -615,13 +615,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a “stream of consciousness”?",
      "optionen": [
-      "a narrative technique imitating the unordered flow of a character’s thoughts",
-      "a river in the setting",
-      "a dialogue between two characters",
-      "a summary of the plot"
+      "It imitates the flow of a character’s thoughts.",
+      "It tells the plot quickly in chronological order.",
+      "It gives the thoughts of several characters in a dialogue.",
+      "It describes nature in great detail."
      ],
-     "loesung": "a narrative technique imitating the unordered flow of a character’s thoughts",
-     "erklaerung": "Associated with writers like Virginia Woolf and James Joyce."
+     "loesung": "It imitates the flow of a character’s thoughts.",
+     "erklaerung": "The thoughts come unordered. Associated with writers like Virginia Woolf and James Joyce."
     },
     {
      "id": "aefi-011",
@@ -631,12 +631,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a soliloquy in drama?",
      "optionen": [
-      "a character speaking his or her thoughts aloud alone on stage",
-      "a song by the chorus",
-      "a stage direction",
-      "a dialogue between two lovers"
+      "a character speaking his or her thoughts alone",
+      "a short remark to the audience while others are present",
+      "a long speech to the other characters on stage",
+      "a comment by the chorus between two acts"
      ],
-     "loesung": "a character speaking his or her thoughts aloud alone on stage",
+     "loesung": "a character speaking his or her thoughts alone",
      "erklaerung": "Famous example: Hamlet’s “To be, or not to be”."
     },
     {
@@ -647,13 +647,13 @@
      "hilfsmittel": "mit",
      "frage": "How is a Shakespearean sonnet structured?",
      "optionen": [
-      "three quatrains and a final rhyming couplet (14 lines)",
+      "three quatrains and a couplet",
       "two quatrains and two tercets",
-      "three stanzas of four lines",
-      "free verse without rhyme"
+      "seven rhyming couplets",
+      "two stanzas of seven lines"
      ],
-     "loesung": "three quatrains and a final rhyming couplet (14 lines)",
-     "erklaerung": "Rhyme scheme: abab cdcd efef gg."
+     "loesung": "three quatrains and a couplet",
+     "erklaerung": "That makes 14 lines. Rhyme scheme: abab cdcd efef gg."
     },
     {
      "id": "aefi-013",
@@ -663,13 +663,13 @@
      "hilfsmittel": "mit",
      "frage": "What is iambic pentameter?",
      "optionen": [
-      "a line of five iambs (unstressed–stressed)",
-      "a line of four trochees",
-      "a poem with five stanzas",
-      "a rhyme scheme"
+      "a line of five iambs",
+      "a line of four iambs",
+      "a line of five trochees",
+      "a stanza of five lines"
      ],
-     "loesung": "a line of five iambs (unstressed–stressed)",
-     "erklaerung": "Shakespeare wrote most of his verse in iambic pentameter."
+     "loesung": "a line of five iambs",
+     "erklaerung": "An iamb is unstressed–stressed. Shakespeare wrote most of his verse in iambic pentameter."
     },
     {
      "id": "aefi-014",
@@ -695,12 +695,12 @@
      "hilfsmittel": "mit",
      "frage": "What is an open ending?",
      "optionen": [
-      "an ending that leaves important questions unanswered",
-      "a happy ending",
-      "an ending with a wedding",
-      "the first paragraph"
+      "Important questions stay unanswered.",
+      "The story ends with a sudden surprise.",
+      "The main character gets what he or she wants.",
+      "The story ends where it began."
      ],
-     "loesung": "an ending that leaves important questions unanswered",
+     "loesung": "Important questions stay unanswered.",
      "erklaerung": "Typical of short stories."
     },
     {
@@ -759,12 +759,12 @@
      "frage": "What is the central theme of the extract?",
      "text": "t-interview",
      "optionen": [
-      "social class and the feeling of (not) belonging",
-      "the dangers of public transport",
+      "social class and belonging",
+      "bad conditions in factories",
       "friendship between colleagues",
-      "the history of a company"
+      "conflict between father and daughter"
      ],
-     "loesung": "social class and the feeling of (not) belonging",
+     "loesung": "social class and belonging",
      "erklaerung": "Father’s factory work, the “palace”, the borrowed blazer."
     },
     {
@@ -775,12 +775,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a flashback?",
      "optionen": [
-      "a scene or passage about events before the main action",
-      "a hint at future events",
-      "the climax",
-      "a dialogue"
+      "a scene from before the main action",
+      "a hint at what will happen later",
+      "the moment of greatest tension",
+      "a jump forward to a later time"
      ],
-     "loesung": "a scene or passage about events before the main action",
+     "loesung": "a scene from before the main action",
      "erklaerung": "It provides background information."
     }
    ]
@@ -802,13 +802,13 @@
      "frage": "What is the main aim of the speech?",
      "text": "t-speech",
      "optionen": [
-      "to persuade those in power to act on climate change and to motivate young people",
-      "to report the weather",
-      "to entertain with jokes",
-      "to explain how rivers form"
+      "to persuade those in power to act",
+      "to inform farmers about the weather",
+      "to entertain young people with a story",
+      "to explain how rivers dry up"
      ],
-     "loesung": "to persuade those in power to act on climate change and to motivate young people",
-     "erklaerung": "It ends with a call to action."
+     "loesung": "to persuade those in power to act",
+     "erklaerung": "It also wants to motivate young people and ends with a call to action."
     },
     {
      "id": "aenf-002",
@@ -836,13 +836,13 @@
      "frage": "What is “too big, too expensive, too complicated” (ll. 2–3)?",
      "text": "t-speech",
      "optionen": [
-      "an enumeration in three parts (tricolon)",
+      "a list of three",
       "an oxymoron",
       "a metaphor",
-      "understatement"
+      "a euphemism"
      ],
-     "loesung": "an enumeration in three parts (tricolon)",
-     "erklaerung": "Groups of three are memorable and rhythmic."
+     "loesung": "a list of three",
+     "erklaerung": "Such a list is called a tricolon. Groups of three are memorable and rhythmic."
     },
     {
      "id": "aenf-004",
@@ -870,13 +870,13 @@
      "frage": "What is the effect of “This is not a forecast; it is a report.” (ll. 7–8)?",
      "text": "t-speech",
      "optionen": [
-      "The antithesis stresses that climate change is already happening.",
-      "It shows that the speaker is a meteorologist.",
-      "It weakens the argument.",
-      "It is a joke."
+      "It stresses that the change is already here.",
+      "It stresses that the speaker is a weather expert.",
+      "It shows that nobody can know the future.",
+      "It admits that the speaker may be wrong."
      ],
-     "loesung": "The antithesis stresses that climate change is already happening.",
-     "erklaerung": "Contrast makes the key message stand out."
+     "loesung": "It stresses that the change is already here.",
+     "erklaerung": "The sentence is an antithesis: Contrast makes the key message stand out."
     },
     {
      "id": "aenf-006",
@@ -887,12 +887,12 @@
      "frage": "Why does the speaker use “we” and “us” so often?",
      "text": "t-speech",
      "optionen": [
-      "to create a sense of community with the audience",
-      "to talk about the government",
-      "because the speaker is a group",
-      "to sound neutral"
+      "to create a feeling of community",
+      "to speak for the government",
+      "to sound neutral and objective",
+      "to include the politicians in the blame"
      ],
-     "loesung": "to create a sense of community with the audience",
+     "loesung": "to create a feeling of community",
      "erklaerung": "Inclusive language unites speaker and audience."
     },
     {
@@ -987,12 +987,12 @@
      "hilfsmittel": "mit",
      "frage": "What is the “inverted pyramid” in journalism?",
      "optionen": [
-      "The most important facts come first, details later.",
-      "The headline is at the bottom.",
-      "Opinions come before facts.",
-      "The text is printed upside down."
+      "The most important facts come first.",
+      "The most important facts come last.",
+      "The writer’s opinion comes before the facts.",
+      "The events are told in the order they happened."
      ],
-     "loesung": "The most important facts come first, details later.",
+     "loesung": "The most important facts come first.",
      "erklaerung": "Readers get the key information even if they stop reading early."
     },
     {
@@ -1003,13 +1003,13 @@
      "hilfsmittel": "mit",
      "frage": "What does the “tone” of a text describe?",
      "optionen": [
-      "the writer’s attitude, e.g. ironic, critical, optimistic",
-      "the font size",
-      "the number of paragraphs",
-      "the reading time"
+      "the writer’s attitude to the topic",
+      "the writer’s most important argument",
+      "the way the text is divided",
+      "the main idea of the text"
      ],
-     "loesung": "the writer’s attitude, e.g. ironic, critical, optimistic",
-     "erklaerung": "Tone is created by word choice and sentence structure."
+     "loesung": "the writer’s attitude to the topic",
+     "erklaerung": "It can be ironic, critical or optimistic. Tone is created by word choice and sentence structure."
     },
     {
      "id": "aenf-013",
@@ -1019,13 +1019,13 @@
      "hilfsmittel": "mit",
      "frage": "How do you describe a line of argument?",
      "optionen": [
-      "by showing how the writer’s claims, evidence and conclusions are connected",
-      "by listing every sentence",
-      "by counting the arguments only",
-      "by giving your own opinion"
+      "by showing how claims and evidence are connected",
+      "by listing all stylistic devices in the right order",
+      "by saying whether you agree with the writer’s claims",
+      "by retelling the text from beginning to end"
      ],
-     "loesung": "by showing how the writer’s claims, evidence and conclusions are connected",
-     "erklaerung": "Use verbs like “claims”, “illustrates”, “concludes”."
+     "loesung": "by showing how claims and evidence are connected",
+     "erklaerung": "Conclusions matter too. Use verbs like “claims”, “illustrates”, “concludes”."
     },
     {
      "id": "aenf-014",
@@ -1046,12 +1046,12 @@
      "hilfsmittel": "mit",
      "frage": "Which phrase is suitable to introduce an analysis of a speech?",
      "optionen": [
-      "In her speech, the speaker tries to convince her audience that …",
-      "This speech is boring because …",
-      "The speech has many words.",
-      "I would have said it differently."
+      "In her speech, she tries to convince her audience that …",
+      "I think this is a really good speech because …",
+      "The speech has twelve lines and many stylistic devices …",
+      "First she says hello, and then she says that …"
      ],
-     "loesung": "In her speech, the speaker tries to convince her audience that …",
+     "loesung": "In her speech, she tries to convince her audience that …",
      "erklaerung": "Name speaker, occasion, audience and intention."
     },
     {
@@ -1062,13 +1062,13 @@
      "hilfsmittel": "mit",
      "frage": "A rhetorical question expects a real answer from the audience.",
      "optionen": [
-      "It is used to make a point; the answer is implied.",
-      "The speaker waits for answers.",
-      "It is a question in a survey."
+      "The answer is already implied.",
+      "The speaker will answer it at the end.",
+      "Only experts can answer the question."
      ],
-     "begruendung": "It is used to make a point; the answer is implied.",
+     "begruendung": "The answer is already implied.",
      "loesung": false,
-     "erklaerung": "Example: “Who will live in the world that today’s decisions create?”"
+     "erklaerung": "It is used to make a point. Example: “Who will live in the world that today’s decisions create?”"
     },
     {
      "id": "aenf-017",
@@ -1096,13 +1096,13 @@
      "frage": "How is the speech structured?",
      "text": "t-speech",
      "optionen": [
-      "problem (dismissed youth) → evidence (anecdote, science) → demands → call to action",
-      "joke → story → song",
-      "statistics only",
-      "chronological report of a holiday"
+      "problem → evidence → demands → appeal",
+      "demands → problem → joke → thanks",
+      "evidence → evidence → evidence → summary",
+      "story → second story → third story → moral"
      ],
-     "loesung": "problem (dismissed youth) → evidence (anecdote, science) → demands → call to action",
-     "erklaerung": "Describe the line of argument with structural verbs."
+     "loesung": "problem → evidence → demands → appeal",
+     "erklaerung": "Dismissed youth, then an anecdote and science, then the demands. Describe the line of argument with structural verbs."
     },
     {
      "id": "aenf-019",
@@ -1112,13 +1112,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a feature article?",
      "optionen": [
-      "a longer, in-depth article that often uses descriptive and personal elements",
-      "a short news flash",
-      "an advert",
-      "a weather report"
+      "a longer article with personal elements",
+      "a short report about the latest news",
+      "an article that gives the newspaper’s opinion",
+      "a letter from a reader to the editor"
      ],
-     "loesung": "a longer, in-depth article that often uses descriptive and personal elements",
-     "erklaerung": "Features go beyond the facts of the day."
+     "loesung": "a longer article with personal elements",
+     "erklaerung": "It goes into depth and is often descriptive. Features go beyond the facts of the day."
     },
     {
      "id": "aenf-020",
@@ -1128,12 +1128,12 @@
      "hilfsmittel": "mit",
      "frage": "Which language feature is typical of a tabloid headline?",
      "optionen": [
-      "puns, exaggeration and emotional words",
-      "long, neutral sentences",
-      "footnotes",
-      "scientific terms"
+      "puns and emotional words",
+      "long and neutral sentences",
+      "exact figures and sources",
+      "formal and technical words"
      ],
-     "loesung": "puns, exaggeration and emotional words",
+     "loesung": "puns and emotional words",
      "erklaerung": "Example: “Heat Hell Hits Town!”"
     }
    ]
@@ -1174,7 +1174,7 @@
      "frage": "Which stylistic device is used? “Her voice was music to his ears.”",
      "optionen": [
       "metaphor",
-      "understatement (litotes)",
+      "understatement",
       "antithesis",
       "personification"
      ],
@@ -1195,7 +1195,7 @@
       "simile",
       "anaphora",
       "irony",
-      "understatement (litotes)"
+      "understatement"
      ],
      "loesung": "simile",
      "erklaerung": "A comparison with “like” or “as”.",
@@ -1230,13 +1230,13 @@
      "hilfsmittel": "mit",
      "frage": "Which stylistic device is used? “It was not the worst idea.” (meaning: a good idea)",
      "optionen": [
-      "understatement (litotes)",
+      "understatement",
       "parallelism",
       "oxymoron",
       "allusion"
      ],
-     "loesung": "understatement (litotes)",
-     "erklaerung": "Saying less than is meant.",
+     "loesung": "understatement",
+     "erklaerung": "This form is called litotes: saying less than is meant.",
      "tags": [
       "device"
      ]
@@ -1345,9 +1345,9 @@
      "frage": "Which stylistic device is used? “She is a real Romeo.”",
      "optionen": [
       "allusion",
-      "understatement (litotes)",
-      "antithesis",
-      "metaphor"
+      "anaphora",
+      "parallelism",
+      "oxymoron"
      ],
      "loesung": "allusion",
      "erklaerung": "Reference to a well-known text or person.",
@@ -1366,7 +1366,7 @@
       "enumeration",
       "anaphora",
       "parallelism",
-      "understatement (litotes)"
+      "understatement"
      ],
      "loesung": "enumeration",
      "erklaerung": "A list that stresses amount or variety.",
@@ -1420,12 +1420,12 @@
      "hilfsmittel": "mit",
      "frage": "Which sentence analyzes a device correctly?",
      "optionen": [
-      "The metaphor “a sea of faces” (l. 4) emphasizes how overwhelmed the narrator feels.",
-      "There is a metaphor in line 4.",
-      "The text has many nice words.",
-      "A sea of faces is a metaphor, which is nice."
+      "The metaphor “a sea of faces” (l. 4) shows how lost the narrator feels.",
+      "The writer uses the metaphor “a sea of faces” in line 4 of the text.",
+      "The metaphor “a sea of faces” makes the text more interesting.",
+      "“A sea of faces” is a simile because it compares two things."
      ],
-     "loesung": "The metaphor “a sea of faces” (l. 4) emphasizes how overwhelmed the narrator feels.",
+     "loesung": "The metaphor “a sea of faces” (l. 4) shows how lost the narrator feels.",
      "erklaerung": "Device + quote + line + effect."
     },
     {
@@ -1463,12 +1463,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a symbol?",
      "optionen": [
-      "a concrete object that stands for an abstract idea",
-      "a type of rhyme",
-      "a direct quotation",
-      "a list of words"
+      "a concrete thing that stands for an idea",
+      "a comparison with “like” or “as”",
+      "an object that is described in detail",
+      "a word that imitates a sound"
      ],
-     "loesung": "a concrete object that stands for an abstract idea",
+     "loesung": "a concrete thing that stands for an idea",
      "erklaerung": "Example: a dove for peace, a borrowed blazer for a borrowed identity."
     },
     {
@@ -1489,13 +1489,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the effect of short sentences in a tense scene?",
      "optionen": [
-      "They speed up the pace and create suspense.",
+      "They speed up the pace.",
       "They slow down the action.",
-      "They make the text funny.",
-      "They have no effect."
+      "They make the scene sound formal.",
+      "They give more background information."
      ],
-     "loesung": "They speed up the pace and create suspense.",
-     "erklaerung": "Example: “A door opened. Silence.”"
+     "loesung": "They speed up the pace.",
+     "erklaerung": "That creates suspense. Example: “A door opened. Silence.”"
     },
     {
      "id": "aede-020",
@@ -1505,12 +1505,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a “climax” as a stylistic device?",
      "optionen": [
-      "an arrangement of words or ideas in increasing importance",
-      "the end of a sentence",
-      "a type of rhyme",
-      "a lie"
+      "words in order of increasing importance",
+      "a contrast between two opposite ideas",
+      "the last sentence of a speech",
+      "a repetition at the beginning of sentences"
      ],
-     "loesung": "an arrangement of words or ideas in increasing importance",
+     "loesung": "words in order of increasing importance",
      "erklaerung": "Example: “It’s a crime, a scandal, a catastrophe.”"
     }
    ]
@@ -1612,13 +1612,13 @@
      "hilfsmittel": "mit",
      "frage": "What is non-diegetic sound?",
      "optionen": [
-      "sound only the audience hears, e.g. the film score or a voice-over",
-      "sound the characters hear",
-      "silence",
-      "dialogue between characters"
+      "sound that only the audience hears",
+      "sound that only one character hears",
+      "sound that comes from an object in the scene",
+      "a scene without any sound at all"
      ],
-     "loesung": "sound only the audience hears, e.g. the film score or a voice-over",
-     "erklaerung": "Diegetic sound comes from the world of the story."
+     "loesung": "sound that only the audience hears",
+     "erklaerung": "Examples are the film score or a voice-over. Diegetic sound comes from the world of the story."
     },
     {
      "id": "aefm-005",
@@ -1628,12 +1628,12 @@
      "hilfsmittel": "mit",
      "frage": "What is cross-cutting?",
      "optionen": [
-      "alternating between two scenes happening at the same time",
-      "a very long take",
-      "cutting a scene out of the film",
-      "a fade to black"
+      "switching between two simultaneous scenes",
+      "switching between two characters in a dialogue",
+      "moving the camera quickly from left to right",
+      "cutting a scene out of the finished film"
      ],
-     "loesung": "alternating between two scenes happening at the same time",
+     "loesung": "switching between two simultaneous scenes",
      "erklaerung": "It builds suspense, e.g. in chase scenes."
     },
     {
@@ -1644,12 +1644,12 @@
      "hilfsmittel": "mit",
      "frage": "What is low-key lighting typically used for?",
      "optionen": [
-      "creating a dark, mysterious or threatening mood",
-      "comedy scenes in daylight",
-      "news programmes",
-      "advertising cereal"
+      "creating a dark, threatening mood",
+      "making a scene look bright and friendly",
+      "showing that a scene is set in summer",
+      "making the actors look younger"
      ],
-     "loesung": "creating a dark, mysterious or threatening mood",
+     "loesung": "creating a dark, threatening mood",
      "erklaerung": "Strong contrasts between light and shadow."
     },
     {
@@ -1660,13 +1660,13 @@
      "hilfsmittel": "mit",
      "frage": "What does “mise-en-scène” refer to?",
      "optionen": [
-      "everything placed in front of the camera: setting, props, costumes, lighting, actors",
-      "the editing of a film",
-      "the film music",
-      "the credits"
+      "everything placed in front of the camera",
+      "everything that happens after filming",
+      "the order in which the scenes are shown",
+      "the movement of the camera in a scene"
      ],
-     "loesung": "everything placed in front of the camera: setting, props, costumes, lighting, actors",
-     "erklaerung": "It is literally “putting on stage”."
+     "loesung": "everything placed in front of the camera",
+     "erklaerung": "That means setting, props, costumes, lighting and actors. It is literally “putting on stage”."
     },
     {
      "id": "aefm-008",
@@ -1676,13 +1676,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a voice-over?",
      "optionen": [
-      "a voice commenting on the action that is not spoken by a character on screen in that moment",
-      "subtitles",
-      "a dialogue in the scene",
-      "background noise"
+      "a voice from outside the scene",
+      "a dialogue that is hard to hear",
+      "a character talking on the phone",
+      "a song during the credits"
      ],
-     "loesung": "a voice commenting on the action that is not spoken by a character on screen in that moment",
-     "erklaerung": "Often used for a narrator’s perspective."
+     "loesung": "a voice from outside the scene",
+     "erklaerung": "It comments on the action and is not spoken on screen in that moment. Often used for a narrator’s perspective."
     },
     {
      "id": "aefm-009",
@@ -1708,13 +1708,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a fade-out?",
      "optionen": [
-      "the image slowly turns dark, often marking the end of a scene",
-      "a sudden cut",
-      "a slow zoom",
-      "a song"
+      "The image slowly turns dark.",
+      "The image slowly gets larger.",
+      "One image slowly turns into another.",
+      "The music suddenly stops."
      ],
-     "loesung": "the image slowly turns dark, often marking the end of a scene",
-     "erklaerung": "Fades signal time passing or an ending."
+     "loesung": "The image slowly turns dark.",
+     "erklaerung": "It often marks the end of a scene. Fades signal time passing or an ending."
     },
     {
      "id": "aefm-011",
@@ -1740,13 +1740,13 @@
      "hilfsmittel": "mit",
      "frage": "Editing can change the meaning of a scene.",
      "optionen": [
-      "The order and length of shots guide how viewers interpret them.",
-      "Editing only removes mistakes.",
-      "Meaning comes only from dialogue."
+      "The order of shots guides the viewers.",
+      "The actors have to play the scene again.",
+      "The dialogue is always rewritten afterwards."
      ],
-     "begruendung": "The order and length of shots guide how viewers interpret them.",
+     "begruendung": "The order of shots guides the viewers.",
      "loesung": true,
-     "erklaerung": "This is called the Kuleshov effect."
+     "erklaerung": "This is called the Kuleshov effect. The length of the shots matters too."
     },
     {
      "id": "aefm-013",
@@ -1756,13 +1756,13 @@
      "hilfsmittel": "mit",
      "frage": "What is an establishing shot?",
      "optionen": [
-      "a shot at the start of a scene that shows where it takes place",
-      "the last shot of a film",
-      "a shot of the director",
-      "a close-up of an object"
+      "It shows where a scene takes place.",
+      "It shows the face of the main character.",
+      "It shows an important object in detail.",
+      "It shows what a character is looking at."
      ],
-     "loesung": "a shot at the start of a scene that shows where it takes place",
-     "erklaerung": "Usually a long or extreme long shot."
+     "loesung": "It shows where a scene takes place.",
+     "erklaerung": "It comes at the start of a scene. Usually a long or extreme long shot."
     },
     {
      "id": "aefm-014",
@@ -1772,12 +1772,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a point-of-view shot?",
      "optionen": [
-      "the camera shows what a character sees",
-      "the director’s opinion",
-      "a shot from above",
-      "an interview"
+      "The camera shows what a character sees.",
+      "The camera shows two characters talking.",
+      "The camera shows the scene from high above.",
+      "The camera follows a character from behind."
      ],
-     "loesung": "the camera shows what a character sees",
+     "loesung": "The camera shows what a character sees.",
      "erklaerung": "It makes viewers identify with the character."
     },
     {
@@ -1798,13 +1798,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a montage sequence?",
      "optionen": [
-      "a series of short shots that condenses time or shows a development",
-      "one long take without cuts",
-      "a scene with no sound",
-      "a list of actors"
+      "a series of short shots that condenses time",
+      "one long take that shows an event in real time",
+      "two scenes that are shown at the same time",
+      "a scene that is repeated from another angle"
      ],
-     "loesung": "a series of short shots that condenses time or shows a development",
-     "erklaerung": "Classic example: a training montage."
+     "loesung": "a series of short shots that condenses time",
+     "erklaerung": "It can also show a development. Classic example: a training montage."
     },
     {
      "id": "aefm-017",
@@ -1814,13 +1814,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the soundtrack of a film?",
      "optionen": [
-      "all the sound: music, dialogue and effects",
-      "only the dialogue",
-      "only the credits",
-      "the script"
+      "music, dialogue and effects",
+      "only the song at the very end",
+      "the written text of the film",
+      "the dialogue without the music"
      ],
-     "loesung": "all the sound: music, dialogue and effects",
-     "erklaerung": "Often the word is used for the music only."
+     "loesung": "music, dialogue and effects",
+     "erklaerung": "It means all the sound. Often the word is used for the music only."
     },
     {
      "id": "aefm-018",
@@ -1846,13 +1846,13 @@
      "hilfsmittel": "mit",
      "frage": "Why might a director use a long take without cuts?",
      "optionen": [
-      "to create realism and tension, as the viewer cannot escape the moment",
-      "to save money only",
-      "to show the credits",
-      "to make the film shorter"
+      "to create realism and tension",
+      "to show events in different places",
+      "to make time pass more quickly",
+      "to hide mistakes made by the actors"
      ],
-     "loesung": "to create realism and tension, as the viewer cannot escape the moment",
-     "erklaerung": "Long takes feel immersive."
+     "loesung": "to create realism and tension",
+     "erklaerung": "The viewer cannot escape the moment. Long takes feel immersive."
     },
     {
      "id": "aefm-020",
@@ -1862,12 +1862,12 @@
      "hilfsmittel": "mit",
      "frage": "What is a cut?",
      "optionen": [
-      "the immediate change from one shot to the next",
-      "a slow fade",
-      "an error in the film",
-      "a deleted scene"
+      "the direct change to the next shot",
+      "the slow change to a black screen",
+      "a scene that is filmed a second time",
+      "a movement of the camera to the side"
      ],
-     "loesung": "the immediate change from one shot to the next",
+     "loesung": "the direct change to the next shot",
      "erklaerung": "The most common transition in film."
     }
    ]
@@ -1932,9 +1932,9 @@
      "frage": "Which sentence is in a formal register?",
      "optionen": [
       "It could be argued that the measure is insufficient.",
-      "That’s totally dumb, if you ask me.",
-      "Gonna be a disaster lol.",
-      "Whatever, it doesn’t matter."
+      "I guess the measure isn’t really good enough.",
+      "The measure is a total joke, if you ask me.",
+      "You can’t do stuff like that, can you?"
      ],
      "loesung": "It could be argued that the measure is insufficient.",
      "erklaerung": "Avoid slang, contractions and exaggerations in exam writing."
@@ -1958,9 +1958,9 @@
      "frage": "How do you start a formal letter to someone whose name you do not know?",
      "optionen": [
       "Dear Sir or Madam,",
-      "Hey guys,",
-      "Hi there!",
-      "Yo,"
+      "Dear Sir Unknown,",
+      "Hello everybody,",
+      "To my dear friend,"
      ],
      "loesung": "Dear Sir or Madam,",
      "erklaerung": "End it with “Yours faithfully,”. If you know the name: “Dear Ms Smith, … Yours sincerely,”."
@@ -1989,13 +1989,13 @@
      "hilfsmittel": "mit",
      "frage": "What is “hedging”?",
      "optionen": [
-      "using cautious language such as “may”, “it seems”, “arguably”",
-      "shouting your opinion",
-      "repeating arguments",
-      "ending abruptly"
+      "using cautious language such as “may”",
+      "using strong words such as “definitely”",
+      "repeating your opinion in other words",
+      "answering a question with a question"
      ],
-     "loesung": "using cautious language such as “may”, “it seems”, “arguably”",
-     "erklaerung": "It makes claims sound balanced and academic."
+     "loesung": "using cautious language such as “may”",
+     "erklaerung": "Other examples are “it seems” and “arguably”. It makes claims sound balanced and academic."
     },
     {
      "id": "aewr-008",
@@ -2005,13 +2005,13 @@
      "hilfsmittel": "mit",
      "frage": "How do you refute a counter-argument?",
      "optionen": [
-      "Admittedly, … However, this view overlooks the fact that …",
-      "That is wrong.",
-      "Everybody knows that.",
-      "I do not care."
+      "Admittedly, … However, …",
+      "Firstly, … Secondly, …",
+      "For example, … Such as …",
+      "I agree, … That is all."
      ],
-     "loesung": "Admittedly, … However, this view overlooks the fact that …",
-     "erklaerung": "Concede first, then show the weakness."
+     "loesung": "Admittedly, … However, …",
+     "erklaerung": "Example: “However, this view overlooks the fact that …” Concede first, then show the weakness."
     },
     {
      "id": "aewr-009",
@@ -2021,13 +2021,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a “hook” in an introduction?",
      "optionen": [
-      "an interesting opening such as a question, fact or quotation",
-      "the last sentence",
-      "a list of sources",
-      "a summary of arguments"
+      "an opening that catches attention",
+      "a sentence that sums up the argument",
+      "a link between two paragraphs",
+      "a closing sentence with an appeal"
      ],
-     "loesung": "an interesting opening such as a question, fact or quotation",
-     "erklaerung": "It catches the reader’s attention."
+     "loesung": "an opening that catches attention",
+     "erklaerung": "For example a question, a fact or a quotation."
     },
     {
      "id": "aewr-010",
@@ -2037,13 +2037,13 @@
      "hilfsmittel": "mit",
      "frage": "What belongs in a letter to the editor?",
      "optionen": [
-      "reference to the article, your opinion with reasons, a polite tone",
-      "a summary of your holidays",
-      "only insults",
-      "a poem"
+      "your opinion with reasons in a polite tone",
+      "a neutral summary of the article without opinion",
+      "a list of all mistakes you found in the newspaper",
+      "a story about your life that is not in the article"
      ],
-     "loesung": "reference to the article, your opinion with reasons, a polite tone",
-     "erklaerung": "Start with: “I am writing in response to your article …”"
+     "loesung": "your opinion with reasons in a polite tone",
+     "erklaerung": "Refer to the article first: “I am writing in response to your article …”"
     },
     {
      "id": "aewr-011",
@@ -2053,13 +2053,13 @@
      "hilfsmittel": "mit",
      "frage": "What is a typical feature of a speech compared to an essay?",
      "optionen": [
-      "direct address of the audience and rhetorical devices for the ear",
-      "footnotes",
-      "no structure",
-      "tables and charts"
+      "It addresses the audience directly.",
+      "It gives sources in footnotes.",
+      "It avoids repetition of any kind.",
+      "It uses longer and more complex sentences."
      ],
-     "loesung": "direct address of the audience and rhetorical devices for the ear",
-     "erklaerung": "For example: “Ladies and gentlemen, …”, repetition, rhetorical questions."
+     "loesung": "It addresses the audience directly.",
+     "erklaerung": "It also uses rhetorical devices for the ear, for example “Ladies and gentlemen, …”, repetition, rhetorical questions."
     },
     {
      "id": "aewr-012",
@@ -2069,12 +2069,12 @@
      "hilfsmittel": "mit",
      "frage": "Which conclusion is most effective?",
      "optionen": [
-      "All things considered, a ban would treat the symptoms, not the cause; schools should teach responsible use instead.",
-      "That is all I wanted to say.",
-      "There are many opinions.",
-      "In conclusion, I have no opinion."
+      "In short, schools should teach responsible use instead of banning phones.",
+      "To sum up, there are many different opinions, and everybody has to decide alone.",
+      "In conclusion, I have shown some arguments for and some arguments against phones.",
+      "Finally, another important argument is that phones are very expensive."
      ],
-     "loesung": "All things considered, a ban would treat the symptoms, not the cause; schools should teach responsible use instead.",
+     "loesung": "In short, schools should teach responsible use instead of banning phones.",
      "erklaerung": "A strong conclusion takes a clear position and adds a final thought."
     },
     {
@@ -2085,11 +2085,11 @@
      "hilfsmittel": "mit",
      "frage": "A comment should only contain arguments for your own side.",
      "optionen": [
-      "Considering counter-arguments makes a comment more convincing.",
-      "Counter-arguments weaken every comment.",
-      "Comments have no arguments."
+      "Counter-arguments can make it more convincing.",
+      "Comments should not contain any arguments at all.",
+      "Comments should contain more arguments for the other side."
      ],
-     "begruendung": "Considering counter-arguments makes a comment more convincing.",
+     "begruendung": "Counter-arguments can make it more convincing.",
      "loesung": false,
      "erklaerung": "A fair comment wins the reader’s trust."
     },
@@ -2102,9 +2102,9 @@
      "frage": "Which phrase introduces your opinion?",
      "optionen": [
       "From my point of view, …",
-      "Once upon a time, …",
-      "Dear diary, …",
-      "Breaking news: …"
+      "According to the author, …",
+      "On the one hand, …",
+      "In contrast to this, …"
      ],
      "loesung": "From my point of view, …",
      "erklaerung": "Also: In my opinion, I am convinced that, I strongly believe that."
@@ -2133,12 +2133,12 @@
      "hilfsmittel": "mit",
      "frage": "How long is a paragraph in a good comment?",
      "optionen": [
-      "one main idea, usually developed in several sentences",
-      "one sentence",
-      "a whole page",
-      "it does not matter"
+      "one main idea in several sentences",
+      "as many ideas as possible in one block",
+      "exactly one sentence for each argument",
+      "at least one full page for each idea"
      ],
-     "loesung": "one main idea, usually developed in several sentences",
+     "loesung": "one main idea in several sentences",
      "erklaerung": "Topic sentence – explanation – example – conclusion."
     },
     {
@@ -2187,9 +2187,9 @@
      "frage": "Which phrase is suitable for an article headline in a school magazine?",
      "optionen": [
       "Phones in Class: Distraction or Opportunity?",
-      "my text about phones",
-      "PHONES!!!!",
-      "Part 1"
+      "My Text About Phones and School in General",
+      "PHONES!!!! READ THIS NOW!!!!",
+      "An Article"
      ],
      "loesung": "Phones in Class: Distraction or Opportunity?",
      "erklaerung": "Headlines should be short, clear and catchy."
@@ -2202,13 +2202,13 @@
      "hilfsmittel": "mit",
      "frage": "What makes a speech in an exam convincing?",
      "optionen": [
-      "a clear message, addressing the audience directly and using rhetorical devices purposefully",
-      "as many facts as possible without structure",
-      "very long sentences",
-      "avoiding any opinion"
+      "a clear message for the audience",
+      "as many facts and figures as possible",
+      "long sentences with difficult words",
+      "a neutral tone without any opinion"
      ],
-     "loesung": "a clear message, addressing the audience directly and using rhetorical devices purposefully",
-     "erklaerung": "Think of the occasion and audience given in the task."
+     "loesung": "a clear message for the audience",
+     "erklaerung": "Address the audience directly and use rhetorical devices purposefully. Think of the occasion given in the task."
     }
    ]
   },
@@ -2230,9 +2230,9 @@
      "text": "t-ausbildung",
      "optionen": [
       "at a company and at a vocational school",
-      "only at university",
-      "only at home online",
-      "only at a company"
+      "at a company and at a university",
+      "at a vocational school only, for three years",
+      "at a company only, with a personal trainer"
      ],
      "loesung": "at a company and at a vocational school",
      "erklaerung": "Z. 2–4: im Betrieb und in der Berufsschule."
@@ -2246,12 +2246,12 @@
      "frage": "How would you best explain “duale Ausbildung” to someone from the UK?",
      "text": "t-ausbildung",
      "optionen": [
-      "a vocational training programme that combines paid work in a company with classes at a vocational school",
-      "a double university degree",
-      "a military service",
-      "a school for twins"
+      "training that combines paid work with vocational school",
+      "a university course that leads to two different degrees",
+      "an unpaid internship that pupils do during the holidays",
+      "a school where pupils are taught in two languages"
      ],
-     "loesung": "a vocational training programme that combines paid work in a company with classes at a vocational school",
+     "loesung": "training that combines paid work with vocational school",
      "erklaerung": "Explain cultural concepts instead of just translating them."
     },
     {
@@ -2264,9 +2264,9 @@
      "text": "t-ausbildung",
      "optionen": [
       "two to three and a half years",
-      "six months",
-      "five years",
-      "one year"
+      "one to one and a half years",
+      "three to four and a half years",
+      "two years for everybody"
      ],
      "loesung": "two to three and a half years",
      "erklaerung": "Z. 4 f.: zwei bis dreieinhalb Jahre."
@@ -2297,13 +2297,13 @@
      "frage": "Which criticism does the text mention?",
      "text": "t-ausbildung",
      "optionen": [
-      "Some jobs are poorly paid and chances of promotion are unequal.",
-      "Apprenticeships are too short.",
-      "There are too many trainees.",
-      "Vocational schools are closing."
+      "Some jobs are poorly paid.",
+      "The training takes too much time.",
+      "There are not enough places for everybody.",
+      "The theory at school is too difficult."
      ],
-     "loesung": "Some jobs are poorly paid and chances of promotion are unequal.",
-     "erklaerung": "Z. 7 f.: geringe Bezahlung, ungleiche Aufstiegschancen."
+     "loesung": "Some jobs are poorly paid.",
+     "erklaerung": "Chances of promotion are also unequal. Z. 7 f.: geringe Bezahlung, ungleiche Aufstiegschancen."
     },
     {
      "id": "aeme-006",
@@ -2313,13 +2313,13 @@
      "hilfsmittel": "mit",
      "frage": "What is the most important rule in mediation?",
      "optionen": [
-      "Pass on the relevant information for the given purpose and addressee, not a word-for-word translation.",
-      "Translate every sentence exactly.",
-      "Add as many of your own opinions as possible.",
-      "Write in German."
+      "Pass on what the addressee needs to know.",
+      "Translate the text as literally as possible.",
+      "Keep all the details of the original text.",
+      "Add your own opinion on the topic."
      ],
-     "loesung": "Pass on the relevant information for the given purpose and addressee, not a word-for-word translation.",
-     "erklaerung": "Mediation = purpose-driven selection and adaptation."
+     "loesung": "Pass on what the addressee needs to know.",
+     "erklaerung": "Do not translate word for word. Mediation = purpose-driven selection and adaptation."
     },
     {
      "id": "aeme-007",
@@ -2329,12 +2329,12 @@
      "hilfsmittel": "mit",
      "frage": "You do not know the English word for “Berufsschule”. What do you do?",
      "optionen": [
-      "paraphrase it, e.g. “a school where apprentices learn the theory of their job”",
-      "leave a gap",
-      "write the German word without explanation",
-      "skip the whole paragraph"
+      "explain it: “a school where apprentices learn theory”",
+      "translate it literally: “a job school” or “work school”",
+      "use the German word and hope that the reader knows it",
+      "leave out the information about the school"
      ],
-     "loesung": "paraphrase it, e.g. “a school where apprentices learn the theory of their job”",
+     "loesung": "explain it: “a school where apprentices learn theory”",
      "erklaerung": "Paraphrasing is a key mediation strategy."
     },
     {
@@ -2345,13 +2345,13 @@
      "hilfsmittel": "mit",
      "frage": "The task says: “Write an email to your exchange partner.” What must your text include?",
      "optionen": [
-      "email conventions (greeting, ending), an informal but clear style and the relevant information",
-      "a formal business letter layout",
-      "only bullet points",
-      "a word-for-word translation"
+      "a greeting, an ending and the relevant information",
+      "a headline, an introduction and your name as the author",
+      "your address, the date and a formal subject line",
+      "a complete translation of the German text"
      ],
-     "loesung": "email conventions (greeting, ending), an informal but clear style and the relevant information",
-     "erklaerung": "Text type and addressee always come from the task."
+     "loesung": "a greeting, an ending and the relevant information",
+     "erklaerung": "The style is informal but clear. Text type and addressee always come from the task."
     },
     {
      "id": "aeme-009",
@@ -2388,11 +2388,11 @@
      "hilfsmittel": "mit",
      "frage": "In mediation, you should add every detail from the source text, even if it is not relevant to the task.",
      "optionen": [
-      "Select only what is relevant for the task and addressee.",
-      "Completeness is the main criterion.",
-      "Details are never important."
+      "Only relevant details should be included.",
+      "Only the first paragraph should be included.",
+      "You should add your own ideas instead."
      ],
-     "begruendung": "Select only what is relevant for the task and addressee.",
+     "begruendung": "Only relevant details should be included.",
      "loesung": false,
      "erklaerung": "Irrelevant details cost time and points."
     },
@@ -2404,13 +2404,13 @@
      "hilfsmittel": "mit",
      "frage": "How do you handle German numbers and units in mediation?",
      "optionen": [
-      "Adapt them to the reader if helpful, e.g. explain “Abitur” or convert grades only if it makes sense.",
-      "Delete all numbers.",
-      "Translate numbers into words.",
-      "Change numbers to make them more impressive."
+      "Keep them correct and explain them if helpful.",
+      "Leave them out because they are hard to translate.",
+      "Round them so that they are easier to remember.",
+      "Always convert them into British units and grades."
      ],
-     "loesung": "Adapt them to the reader if helpful, e.g. explain “Abitur” or convert grades only if it makes sense.",
-     "erklaerung": "Accuracy comes first; adaptation helps understanding."
+     "loesung": "Keep them correct and explain them if helpful.",
+     "erklaerung": "For example, explain “Abitur”. Convert grades only if it makes sense. Accuracy comes first; adaptation helps understanding."
     },
     {
      "id": "aeme-012",
@@ -2435,12 +2435,12 @@
      "hilfsmittel": "mit",
      "frage": "Which opening fits an email to an English-speaking friend about German apprenticeships?",
      "optionen": [
-      "Hi Sam, you asked me how apprenticeships work in Germany, so here is a quick overview.",
-      "Dear Sir or Madam, I hereby inform you …",
-      "Der Text handelt von …",
-      "In this article, the author claims …"
+      "Hi Sam, you asked me how apprenticeships work in Germany.",
+      "Dear Sir or Madam, I am writing to inform you about apprenticeships.",
+      "The article “Ausbildung statt Studium?” is about apprenticeships.",
+      "In this email I am going to translate a German text."
      ],
-     "loesung": "Hi Sam, you asked me how apprenticeships work in Germany, so here is a quick overview.",
+     "loesung": "Hi Sam, you asked me how apprenticeships work in Germany.",
      "erklaerung": "Refer to the situation given in the task."
     },
     {
@@ -2461,12 +2461,12 @@
      "hilfsmittel": "mit",
      "frage": "Which skill is NOT part of mediation?",
      "optionen": [
-      "giving a detailed stylistic analysis of the German text",
-      "selecting relevant information",
-      "explaining cultural terms",
-      "adapting register to the addressee"
+      "analyzing the style of the German text",
+      "selecting the relevant information",
+      "explaining German terms to the reader",
+      "adapting the language to the addressee"
      ],
-     "loesung": "giving a detailed stylistic analysis of the German text",
+     "loesung": "analyzing the style of the German text",
      "erklaerung": "Analysis belongs to other task types."
     },
     {
@@ -2496,13 +2496,13 @@
      "hilfsmittel": "mit",
      "frage": "What does “register” mean in mediation?",
      "optionen": [
-      "the level of formality suitable for the addressee and situation",
-      "a list of names",
-      "the length of the text",
-      "the order of paragraphs"
+      "how formal the language is",
+      "how difficult the topic is",
+      "a list of useful words",
+      "the order of the paragraphs"
      ],
-     "loesung": "the level of formality suitable for the addressee and situation",
-     "erklaerung": "An email to a friend is informal, a letter to a company is formal."
+     "loesung": "how formal the language is",
+     "erklaerung": "It should suit the addressee and the situation. An email to a friend is informal, a letter to a company is formal."
     },
     {
      "id": "aeme-018",
@@ -2513,9 +2513,9 @@
      "frage": "Which phrase helps to explain a German concept?",
      "optionen": [
       "In Germany, there is something called “Ausbildung”, which is a kind of …",
-      "Ausbildung is Ausbildung.",
-      "You know what it is.",
-      "I cannot explain this."
+      "“Ausbildung” is a German word that you cannot translate …",
+      "As everybody knows, “Ausbildung” is when people …",
+      "Please look up the word “Ausbildung”, because …"
      ],
      "loesung": "In Germany, there is something called “Ausbildung”, which is a kind of …",
      "erklaerung": "Name the term, then explain it in simple English."
@@ -2528,13 +2528,13 @@
      "hilfsmittel": "mit",
      "frage": "The task asks for a blog post for international students. What changes compared to an email?",
      "optionen": [
-      "a catchy title, a wider audience and a more public, but still personal style",
-      "a formal business letter layout",
-      "no paragraphs",
-      "only German words"
+      "a catchy title and a wider audience",
+      "a formal greeting and a formal ending",
+      "a neutral style without a personal tone",
+      "a shorter text without paragraphs"
      ],
-     "loesung": "a catchy title, a wider audience and a more public, but still personal style",
-     "erklaerung": "Text type and audience always shape the language."
+     "loesung": "a catchy title and a wider audience",
+     "erklaerung": "The style is more public, but still personal. Text type and audience always shape the language."
     },
     {
      "id": "aeme-020",
@@ -2544,12 +2544,12 @@
      "hilfsmittel": "mit",
      "frage": "What does “false friend” mean?",
      "optionen": [
-      "a word that looks similar in two languages but has a different meaning",
-      "an enemy in a story",
-      "a wrong translation app",
-      "a friend who lies"
+      "a word that looks similar but means something else",
+      "a word that has the same meaning in both languages",
+      "a word that cannot be translated into German",
+      "an English word that Germans have invented"
      ],
-     "loesung": "a word that looks similar in two languages but has a different meaning",
+     "loesung": "a word that looks similar but means something else",
      "erklaerung": "Examples: become ≠ bekommen, gymnasium ≠ Gymnasium."
     }
    ]
@@ -2571,13 +2571,13 @@
      "frage": "What is the interview mainly about?",
      "hoertext": "h-repair",
      "optionen": [
-      "a monthly event where volunteers help people repair things",
-      "a new library opening",
-      "a shop selling second-hand laptops",
-      "a course for engineers"
+      "an event where people get things repaired",
+      "a shop that sells second-hand laptops",
+      "a course for future engineers in a library",
+      "a café that is going to close soon"
      ],
-     "loesung": "a monthly event where volunteers help people repair things",
-     "erklaerung": "Global listening: What is the gist?"
+     "loesung": "an event where people get things repaired",
+     "erklaerung": "It takes place every month, and volunteers help. Global listening: What is the gist?"
     },
     {
      "id": "aeli-002",
@@ -2588,12 +2588,12 @@
      "frage": "When does the repair café take place?",
      "hoertext": "h-repair",
      "optionen": [
-      "on the first Saturday of every month",
-      "every Sunday",
-      "on the last Friday of the month",
-      "twice a week"
+      "on the first Saturday of the month",
+      "on the last Saturday of the month",
+      "on the first Sunday of the month",
+      "every Saturday morning"
      ],
-     "loesung": "on the first Saturday of every month",
+     "loesung": "on the first Saturday of the month",
      "erklaerung": "Selective listening: listen for time expressions."
     },
     {
@@ -2622,13 +2622,13 @@
      "frage": "According to Ellen, what is the main reason people come?",
      "hoertext": "h-repair",
      "optionen": [
-      "They are tired of throwing things away and want to learn how things work.",
-      "They only want to save money.",
-      "They want to meet engineers.",
-      "They need free coffee."
+      "They are tired of throwing things away.",
+      "They want to save money on repairs.",
+      "They want to meet other people.",
+      "They cannot find the right shop."
      ],
-     "loesung": "They are tired of throwing things away and want to learn how things work.",
-     "erklaerung": "Saving money is mentioned, but “the main reason” is different."
+     "loesung": "They are tired of throwing things away.",
+     "erklaerung": "They want to learn how things work. Saving money is mentioned, but “the main reason” is different."
     },
     {
      "id": "aeli-005",
@@ -2673,13 +2673,13 @@
      "frage": "Why does Mr Alvarez allow chatbots?",
      "hoertext": "h-podcast",
      "optionen": [
-      "Students will use them anyway, so he wants to teach critical use.",
-      "He wants to save time correcting homework.",
-      "The school forces him to.",
-      "He thinks chatbots are always right."
+      "Students will use them anyway.",
+      "They save him time when he marks homework.",
+      "The school has told him to do so.",
+      "Their answers are usually correct."
      ],
-     "loesung": "Students will use them anyway, so he wants to teach critical use.",
-     "erklaerung": "Listen for the reason after the question “Why?”."
+     "loesung": "Students will use them anyway.",
+     "erklaerung": "So he wants to teach critical use. Listen for the reason after the question “Why?”."
     },
     {
      "id": "aeli-008",
@@ -2690,13 +2690,13 @@
      "frage": "How did he change his assignments?",
      "hoertext": "h-podcast",
      "optionen": [
-      "Students compare the chatbot’s answer with two primary sources and explain mistakes.",
-      "Students write everything by hand.",
-      "Students may only use one source.",
-      "He stopped giving homework."
+      "Students check the chatbot’s answer with two sources.",
+      "Students have to write all their homework by hand in class.",
+      "Students compare the answers of two different chatbots.",
+      "Students must not use the chatbot for history."
      ],
-     "loesung": "Students compare the chatbot’s answer with two primary sources and explain mistakes.",
-     "erklaerung": "Detail: “two primary sources” and “explain every mistake”."
+     "loesung": "Students check the chatbot’s answer with two sources.",
+     "erklaerung": "They also explain mistakes. Detail: “two primary sources” and “explain every mistake”."
     },
     {
      "id": "aeli-009",
@@ -2826,13 +2826,13 @@
      "frage": "What do forecasters expect?",
      "hoertext": "h-news",
      "optionen": [
-      "cooler weather from Sunday with a storm front",
-      "more heat for another month",
-      "snow on Saturday",
-      "no change"
+      "cooler weather and a storm front",
+      "more heat until the end of the month",
+      "heavy rain and floods on Saturday",
+      "even higher temperatures on Sunday"
      ],
-     "loesung": "cooler weather from Sunday with a storm front",
-     "erklaerung": "Listen to the final sentence of news reports."
+     "loesung": "cooler weather and a storm front",
+     "erklaerung": "The change starts on Sunday. Listen to the final sentence of news reports."
     },
     {
      "id": "aeli-017",
@@ -2866,8 +2866,8 @@
      "frage": "What should you do before the recording starts?",
      "optionen": [
       "read the tasks and underline key words",
-      "close your eyes and relax",
-      "write your name only",
+      "write down everything you already know",
+      "guess the answers and mark them",
       "translate the questions into German"
      ],
      "loesung": "read the tasks and underline key words",
@@ -2881,13 +2881,13 @@
      "hilfsmittel": "mit",
      "frage": "Why are distractors in listening tasks often mentioned in the recording?",
      "optionen": [
-      "to test whether you understand details, not just recognise words",
-      "by mistake",
-      "to make the recording longer",
-      "to confuse the speaker"
+      "to test whether you understand details",
+      "to help you find the right answer faster",
+      "to show you which words are important",
+      "to make the speakers sound more natural"
      ],
-     "loesung": "to test whether you understand details, not just recognise words",
-     "erklaerung": "Example: “Saving money” is mentioned, but it is not the main reason."
+     "loesung": "to test whether you understand details",
+     "erklaerung": "Recognising words is not enough. Example: “Saving money” is mentioned, but it is not the main reason."
     },
     {
      "id": "aeli-020",
@@ -2897,13 +2897,13 @@
      "hilfsmittel": "mit",
      "frage": "How can you use the second time you hear a recording best?",
      "optionen": [
-      "check the answers you are unsure about and listen for missing details",
-      "start writing a summary",
-      "stop listening because you heard it already",
-      "translate the recording"
+      "check the answers you are unsure about",
+      "answer all the questions again from the start",
+      "write down every word you can understand",
+      "relax, because you have already heard it"
      ],
-     "loesung": "check the answers you are unsure about and listen for missing details",
-     "erklaerung": "How often you hear a recording depends on your state’s rules. In Lumen you can replay it as often as you like."
+     "loesung": "check the answers you are unsure about",
+     "erklaerung": "Listen for missing details too. How often you hear a recording depends on your state’s rules. In Lumen you can replay it as often as you like."
     }
    ]
   }

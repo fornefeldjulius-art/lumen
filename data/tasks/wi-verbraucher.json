@@ -101,13 +101,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „Bio“ auf Lebensmitteln?",
    "options": [
-    "Sie stammen aus ökologischer Landwirtschaft nach EU-Regeln.",
-    "Sie sind immer regional.",
-    "Sie sind billiger.",
-    "Sie haben keine Kalorien."
+    "aus ökologischer Landwirtschaft",
+    "aus der Region, in der man einkauft",
+    "ohne Zucker und mit wenig Fett",
+    "ohne Fleisch und ohne Milch"
    ],
    "answer": 0,
-   "explain": "Erkennbar am EU-Bio-Logo."
+   "explain": "Es gelten die Regeln der EU. Erkennbar am EU-Bio-Logo."
   },
   {
    "id": "wve08",
@@ -116,10 +116,10 @@
    "modus": "kopf",
    "q": "Was ist ein Mindesthaltbarkeitsdatum?",
    "options": [
-    "bis wann ein Lebensmittel sicher seine Eigenschaften behält",
-    "das Datum, ab dem es giftig ist",
-    "das Herstellungsdatum",
-    "das Verkaufsdatum"
+    "So lange bleibt das Produkt mindestens gut.",
+    "Danach ist das Produkt giftig und muss weg.",
+    "An diesem Tag wurde das Produkt hergestellt.",
+    "Nur bis dahin darf das Geschäft es verkaufen."
    ],
    "answer": 0,
    "explain": "Viele Lebensmittel sind danach noch gut: anschauen, riechen, probieren."
@@ -146,10 +146,10 @@
    "modus": "kopf",
    "q": "Was ist Greenwashing?",
    "options": [
-    "Ein Unternehmen stellt sich umweltfreundlicher dar, als es ist.",
-    "Waschen mit grünem Waschmittel",
-    "ein Pflanzenschutzmittel",
-    "eine Bio-Zertifizierung"
+    "Eine Firma tut umweltfreundlicher, als sie ist.",
+    "Eine Firma reinigt ihr Abwasser besonders gründlich.",
+    "Eine Firma stellt ihre Produkte auf Bio um.",
+    "Eine Firma spendet Geld für Umweltprojekte."
    ],
    "answer": 0,
    "explain": "Kritisch nachfragen: Gibt es echte Belege oder Siegel?"
@@ -162,9 +162,9 @@
    "q": "Was ist Influencer-Werbung?",
    "options": [
     "Werbung durch bekannte Personen in sozialen Medien",
-    "Werbung im Radio",
-    "ein Zeitungsartikel",
-    "eine Steuer"
+    "Werbung auf Plakaten in der Stadt",
+    "Werbung, die Freunde einander schicken",
+    "Werbung zwischen zwei Sendungen im Fernsehen"
    ],
    "answer": 0,
    "explain": "Sie muss als Werbung gekennzeichnet sein."
@@ -176,13 +176,13 @@
    "modus": "kopf",
    "q": "Was bedeuten die AGB?",
    "options": [
-    "Allgemeine Geschäftsbedingungen, die Vertragsregeln des Anbieters",
-    "Abgaben für Gemeinden",
-    "eine Partei",
-    "ein Garantieschein"
+    "die Vertragsregeln des Anbieters",
+    "das Recht, etwas umzutauschen",
+    "die Garantie des Herstellers",
+    "die Gesetze für alle Verträge"
    ],
    "answer": 0,
-   "explain": "Überraschende oder unfaire Klauseln sind unwirksam."
+   "explain": "Ausgeschrieben: Allgemeine Geschäftsbedingungen. Überraschende oder unfaire Klauseln sind unwirksam."
   },
   {
    "id": "wve13",
@@ -192,9 +192,9 @@
    "q": "Was gehört bei einem Online-Shop ins Impressum?",
    "options": [
     "Name und Anschrift des Anbieters",
-    "das Lieblingsessen",
-    "nur ein Logo",
-    "nichts"
+    "die Preise aller Produkte",
+    "die Bewertungen der Kunden",
+    "die Bankdaten der Käufer"
    ],
    "answer": 0,
    "explain": "Fehlt ein Impressum, ist Vorsicht geboten."
@@ -265,12 +265,12 @@
    "q": "Im Laden darf man jede Ware einfach so zurückgeben.",
    "answer": false,
    "reasons": [
-    "Im Laden gibt es kein gesetzliches Umtauschrecht ohne Mangel, viele Händler erlauben es freiwillig.",
-    "Umtausch ist immer Pflicht.",
-    "Zurückgeben ist verboten."
+    "Ohne Mangel gibt es im Laden kein Recht dazu.",
+    "Zurückgeben darf man nur Ware unter 50 Euro.",
+    "Zurückgeben darf man nur Ware, die schon benutzt ist."
    ],
    "reason": 0,
-   "explain": "Das 14-tägige Widerrufsrecht gilt für Fernabsatz (online, Telefon).",
+   "explain": "Viele Händler erlauben es freiwillig. Das 14-tägige Widerrufsrecht gilt für Fernabsatz (online, Telefon).",
    "geprueft": "2027-01"
   },
   {
@@ -294,13 +294,13 @@
    "modus": "kopf",
    "q": "Was macht man bei einer unberechtigten Rechnung?",
    "options": [
-    "schriftlich widersprechen und nicht einfach zahlen",
-    "sofort zahlen",
-    "ignorieren für immer",
-    "die Rechnung zerreißen"
+    "der Rechnung schriftlich widersprechen",
+    "zahlen und später nachfragen",
+    "warten, bis ein Brief vom Gericht kommt",
+    "nur die Hälfte bezahlen"
    ],
    "answer": 0,
-   "explain": "Bei Unsicherheit hilft die Verbraucherzentrale."
+   "explain": "Und nicht einfach zahlen. Bei Unsicherheit hilft die Verbraucherzentrale."
   },
   {
    "id": "wve20",
@@ -309,10 +309,10 @@
    "modus": "kopf",
    "q": "Was bedeutet „Button-Lösung“ beim Online-Kauf?",
    "options": [
-    "Der Bestellknopf muss klar sagen, dass man zahlungspflichtig bestellt.",
-    "Man kauft durch Antippen eines Bildes.",
-    "Man kann nur mit Knopfdruck kündigen.",
-    "Jeder Klick ist kostenlos."
+    "Auf dem Knopf muss stehen, dass der Kauf etwas kostet.",
+    "Auf dem Knopf muss stehen, wie man den Kauf widerruft.",
+    "Ein Kauf gilt erst nach einer Bestätigung per Brief.",
+    "Ein Vertrag muss sich mit einem Klick kündigen lassen."
    ],
    "answer": 0,
    "explain": "Zum Beispiel „zahlungspflichtig bestellen“."

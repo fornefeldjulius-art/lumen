@@ -932,13 +932,13 @@
      "hilfsmittel": "mit",
      "frage": "Welche Signalwörter zeigen eine Nominalisierung an?",
      "optionen": [
-      "Artikel (auch versteckt wie „beim“, „zum“) und Wörter wie „etwas“, „viel“, „nichts“",
-      "„und“ und „oder“",
-      "Satzzeichen",
-      "Verben im Präteritum"
+      "Artikel und Wörter wie „etwas“ oder „viel“",
+      "Bindewörter wie „und“, „oder“ und „aber“",
+      "Verben im Präteritum wie „ging“ und „kam“",
+      "ein Komma oder ein Punkt direkt davor"
      ],
-     "loesung": "Artikel (auch versteckt wie „beim“, „zum“) und Wörter wie „etwas“, „viel“, „nichts“",
-     "erklaerung": "Nominalisierte Wörter schreibt man groß."
+     "loesung": "Artikel und Wörter wie „etwas“ oder „viel“",
+     "erklaerung": "Artikel verstecken sich auch in „beim“ oder „zum“. Nominalisierte Wörter schreibt man groß."
     },
     {
      "id": "mdgk-018",
@@ -1219,13 +1219,13 @@
      "hilfsmittel": "mit",
      "frage": "Wann schreibt man Verbindungen aus zwei Verben in der Regel?",
      "optionen": [
-      "getrennt, z. B. „schwimmen gehen“",
-      "immer zusammen",
+      "getrennt",
+      "zusammen",
       "mit Bindestrich",
-      "groß"
+      "zusammen und groß"
      ],
-     "loesung": "getrennt, z. B. „schwimmen gehen“",
-     "erklaerung": "Als Nomen dagegen zusammen und groß: „das Schwimmengehen“."
+     "loesung": "getrennt",
+     "erklaerung": "Zum Beispiel „schwimmen gehen“. Als Nomen dagegen zusammen und groß: „das Schwimmengehen“."
     },
     {
      "id": "mdgz-018",
@@ -1261,13 +1261,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum schreibt man „Das Spazierengehen tut gut“ zusammen?",
      "optionen": [
-      "Weil die Verbindung als Nomen (mit Artikel) gebraucht wird.",
-      "Weil es ein Verb ist.",
-      "Weil es ein Adjektiv ist.",
-      "Weil es am Satzanfang steht."
+      "Die Verbindung wird als Nomen gebraucht.",
+      "Die Verbindung steht am Anfang des Satzes.",
+      "Die Verbindung besteht aus zwei Verben.",
+      "Die Verbindung beschreibt eine Tätigkeit."
      ],
-     "loesung": "Weil die Verbindung als Nomen (mit Artikel) gebraucht wird.",
-     "erklaerung": "Nominalisierungen von Wortgruppen schreibt man zusammen und groß."
+     "loesung": "Die Verbindung wird als Nomen gebraucht.",
+     "erklaerung": "Das erkennst du am Artikel. Nominalisierungen von Wortgruppen schreibt man zusammen und groß."
     }
    ],
    "leitidee": "Sprache und Sprachgebrauch"
@@ -1624,13 +1624,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie schlägst du ein Fremdwort im Wörterbuch nach, wenn du die Schreibung nicht kennst?",
      "optionen": [
-      "unter verschiedenen möglichen Anfangsbuchstaben suchen, z. B. F und Ph",
-      "gar nicht",
-      "nur unter A",
-      "im Inhaltsverzeichnis"
+      "unter mehreren möglichen Anfangsbuchstaben suchen",
+      "unter dem deutschen Wort mit gleicher Bedeutung suchen",
+      "im Verzeichnis der Abkürzungen nachsehen",
+      "nur unter dem Buchstaben suchen, den man hört"
      ],
-     "loesung": "unter verschiedenen möglichen Anfangsbuchstaben suchen, z. B. F und Ph",
-     "erklaerung": "Beispiel: „Fotografie“ und „Photographie“."
+     "loesung": "unter mehreren möglichen Anfangsbuchstaben suchen",
+     "erklaerung": "Zum Beispiel unter F und Ph: „Fotografie“ und „Photographie“."
     },
     {
      "id": "mdfw-020",
@@ -1640,12 +1640,12 @@
      "hilfsmittel": "mit",
      "frage": "Was bedeutet „Ironie“?",
      "optionen": [
-      "etwas sagen und das Gegenteil meinen",
-      "eine Form von Eisen",
-      "eine wörtliche Rede",
-      "eine Wiederholung"
+      "das Gegenteil von dem sagen, was man meint",
+      "etwas stark übertreiben, damit es lustig wird",
+      "etwas Schlimmes mit schönen Worten sagen",
+      "etwas sagen, ohne darüber nachzudenken"
      ],
-     "loesung": "etwas sagen und das Gegenteil meinen",
+     "loesung": "das Gegenteil von dem sagen, was man meint",
      "erklaerung": "Oft am Tonfall oder Zusammenhang zu erkennen."
     }
    ],
@@ -2000,8 +2000,8 @@
      "frage": "Welche Wortart ist „schnell“ in „Er läuft schnell“?",
      "optionen": [
       "Adjektiv (adverbial gebraucht)",
-      "Verb",
       "Nomen",
+      "Verb (zusammengesetzt)",
       "Präposition"
      ],
      "loesung": "Adjektiv (adverbial gebraucht)",
@@ -2271,13 +2271,13 @@
      "hilfsmittel": "mit",
      "frage": "Wie findest du heraus, was ein Satzglied ist?",
      "optionen": [
-      "mit der Umstellprobe: Was zusammen verschoben werden kann, ist ein Satzglied.",
-      "Jedes Wort ist ein Satzglied.",
-      "Man zählt die Buchstaben.",
-      "Nur Nomen sind Satzglieder."
+      "mit der Umstellprobe",
+      "mit der Verlängerungsprobe",
+      "mit der Frage nach dem Artikel",
+      "mit dem Zählen der Silben"
      ],
-     "loesung": "mit der Umstellprobe: Was zusammen verschoben werden kann, ist ein Satzglied.",
-     "erklaerung": "Beispiel: Meine Schwester | liest | ein Buch. → Ein Buch | liest | meine Schwester."
+     "loesung": "mit der Umstellprobe",
+     "erklaerung": "Was zusammen verschoben werden kann, ist ein Satzglied: Meine Schwester | liest | ein Buch. → Ein Buch | liest | meine Schwester."
     },
     {
      "id": "mdsg-014",
@@ -2360,13 +2360,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist ein Attribut?",
      "optionen": [
-      "eine nähere Bestimmung zu einem Nomen, z. B. „das ROTE Auto“",
-      "ein eigenes Satzglied",
-      "ein Verb",
-      "ein Satzzeichen"
+      "eine nähere Bestimmung zu einem Nomen",
+      "eine nähere Bestimmung zu einem Verb",
+      "ein Satzglied, das nach dem Ort fragt",
+      "ein Nebensatz ohne Bindewort"
      ],
-     "loesung": "eine nähere Bestimmung zu einem Nomen, z. B. „das ROTE Auto“",
-     "erklaerung": "Attribute sind Teile eines Satzglieds."
+     "loesung": "eine nähere Bestimmung zu einem Nomen",
+     "erklaerung": "Ein Beispiel ist „das ROTE Auto“. Attribute sind Teile eines Satzglieds."
     },
     {
      "id": "mdsg-020",
@@ -2376,13 +2376,13 @@
      "hilfsmittel": "mit",
      "frage": "Welches Satzglied fehlt in „Ich gebe.“?",
      "optionen": [
-      "die Objekte: wem und was",
-      "das Subjekt",
-      "das Prädikat",
-      "nichts"
+      "Es fehlen die Objekte.",
+      "Es fehlt das Subjekt.",
+      "Es fehlt das Prädikat.",
+      "Es fehlt ein Nebensatz."
      ],
-     "loesung": "die Objekte: wem und was",
-     "erklaerung": "„geben“ verlangt ein Dativ- und ein Akkusativobjekt: Ich gebe dir das Buch."
+     "loesung": "Es fehlen die Objekte.",
+     "erklaerung": "Man will wissen: wem und was? „geben“ verlangt ein Dativ- und ein Akkusativobjekt: Ich gebe dir das Buch."
     }
    ],
    "leitidee": "Sprache und Sprachgebrauch"
@@ -2715,13 +2715,13 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen „Satzreihe“ und „Satzgefüge“?",
      "optionen": [
-      "Satzreihe: gleichrangige Hauptsätze. Satzgefüge: Hauptsatz mit untergeordnetem Nebensatz.",
-      "Es gibt keinen Unterschied.",
-      "Eine Satzreihe hat immer ein Fragezeichen.",
-      "Ein Satzgefüge hat nie ein Komma."
+      "Nur das Satzgefüge enthält einen Nebensatz.",
+      "Nur die Satzreihe enthält einen Nebensatz.",
+      "Nur das Satzgefüge braucht ein Komma.",
+      "Nur die Satzreihe besteht aus mehreren Sätzen."
      ],
-     "loesung": "Satzreihe: gleichrangige Hauptsätze. Satzgefüge: Hauptsatz mit untergeordnetem Nebensatz.",
-     "erklaerung": "Nebensätze können nicht allein stehen."
+     "loesung": "Nur das Satzgefüge enthält einen Nebensatz.",
+     "erklaerung": "Satzreihe: gleichrangige Hauptsätze. Satzgefüge: Hauptsatz mit untergeordnetem Nebensatz. Nebensätze können nicht allein stehen."
     },
     {
      "id": "mdsa-019",
@@ -3114,12 +3114,12 @@
      "hilfsmittel": "mit",
      "frage": "Was drückt das Futur II aus?",
      "optionen": [
-      "etwas, das in der Zukunft abgeschlossen sein wird",
-      "etwas, das gerade passiert",
-      "etwas lang Vergangenes",
-      "eine Bitte"
+      "Etwas wird in der Zukunft schon fertig sein.",
+      "Etwas wird in der Zukunft gerade passieren.",
+      "Etwas war vor langer Zeit schon fertig.",
+      "Etwas passiert in der Zukunft immer wieder."
      ],
-     "loesung": "etwas, das in der Zukunft abgeschlossen sein wird",
+     "loesung": "Etwas wird in der Zukunft schon fertig sein.",
      "erklaerung": "Beispiel: Bis morgen werde ich das Buch gelesen haben."
     }
    ],
@@ -3348,12 +3348,12 @@
      "hilfsmittel": "mit",
      "frage": "Was ist der Unterschied zwischen Vorgangs- und Zustandspassiv?",
      "optionen": [
-      "Vorgangspassiv: „Die Tür wird geschlossen.“ Zustandspassiv: „Die Tür ist geschlossen.“",
-      "Es gibt keinen Unterschied.",
-      "Zustandspassiv gibt es nur im Englischen.",
-      "Vorgangspassiv steht immer im Futur."
+      "„wird geschlossen“ ist Vorgang, „ist geschlossen“ Zustand.",
+      "„ist geschlossen“ ist Vorgang, „wird geschlossen“ Zustand.",
+      "„wurde geschlossen“ ist Vorgang, „wird geschlossen“ Zustand.",
+      "„hat geschlossen“ ist Vorgang, „schließt“ Zustand."
      ],
-     "loesung": "Vorgangspassiv: „Die Tür wird geschlossen.“ Zustandspassiv: „Die Tür ist geschlossen.“",
+     "loesung": "„wird geschlossen“ ist Vorgang, „ist geschlossen“ Zustand.",
      "erklaerung": "Das Zustandspassiv beschreibt das Ergebnis."
     },
     {
@@ -3390,13 +3390,13 @@
      "hilfsmittel": "mit",
      "frage": "In einem Passivsatz muss immer genannt werden, wer handelt.",
      "optionen": [
-      "Der Handelnde kann wegfallen: „Die Straße wird repariert.“",
-      "Das Passiv braucht immer „von“.",
-      "Passivsätze haben kein Subjekt."
+      "Den Handelnden darf man weglassen.",
+      "Den Handelnden darf man gar nicht nennen.",
+      "Der Handelnde ist immer das Subjekt des Satzes."
      ],
-     "begruendung": "Der Handelnde kann wegfallen: „Die Straße wird repariert.“",
+     "begruendung": "Den Handelnden darf man weglassen.",
      "loesung": false,
-     "erklaerung": "Gerade das Weglassen ist oft der Grund für das Passiv."
+     "erklaerung": "Beispiel: „Die Straße wird repariert.“ Gerade das Weglassen ist oft der Grund für das Passiv."
     },
     {
      "id": "mdpa-016",
@@ -3718,13 +3718,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum schreibt man „Sie sagen, sie hätten keine Zeit“ statt „… sie haben keine Zeit“?",
      "optionen": [
-      "Der Konjunktiv I „haben“ gleicht dem Indikativ, deshalb nimmt man den Konjunktiv II.",
-      "Weil „haben“ falsch ist.",
-      "Weil es höflicher ist.",
-      "Weil es Vergangenheit ist."
+      "„haben“ wäre von der normalen Form nicht zu unterscheiden.",
+      "„haben“ darf man in der indirekten Rede grundsätzlich nicht benutzen.",
+      "„hätten“ klingt höflicher als „haben“.",
+      "„hätten“ zeigt, dass es schon vorbei ist."
      ],
-     "loesung": "Der Konjunktiv I „haben“ gleicht dem Indikativ, deshalb nimmt man den Konjunktiv II.",
-     "erklaerung": "Ersatzform: Konjunktiv II (oder „würde“ + Infinitiv)."
+     "loesung": "„haben“ wäre von der normalen Form nicht zu unterscheiden.",
+     "erklaerung": "Der Konjunktiv I „haben“ gleicht dem Indikativ. Ersatzform: Konjunktiv II (oder „würde“ + Infinitiv)."
     },
     {
      "id": "mdkj-014",
@@ -3734,13 +3734,13 @@
      "hilfsmittel": "mit",
      "frage": "Wozu verwendet man den Konjunktiv II außer als Ersatzform?",
      "optionen": [
-      "für Wünsche und Unwirkliches: „Wenn ich Zeit hätte, käme ich.“",
-      "für Befehle",
+      "für Wünsche und Unwirkliches",
+      "für Regeln und Gesetze",
       "für sichere Tatsachen",
-      "nur in Fragen"
+      "für Handlungen in der Vergangenheit"
      ],
-     "loesung": "für Wünsche und Unwirkliches: „Wenn ich Zeit hätte, käme ich.“",
-     "erklaerung": "Konjunktiv II = Möglichkeitsform."
+     "loesung": "für Wünsche und Unwirkliches",
+     "erklaerung": "Beispiel: „Wenn ich Zeit hätte, käme ich.“ Konjunktiv II = Möglichkeitsform."
     },
     {
      "id": "mdkj-015",
@@ -3760,13 +3760,13 @@
      "hilfsmittel": "mit",
      "frage": "Warum verwenden Zeitungen in Berichten die indirekte Rede?",
      "optionen": [
-      "Sie zeigen, dass sie eine Aussage nur wiedergeben und sich nicht zu eigen machen.",
-      "Weil sie kürzer ist.",
-      "Weil wörtliche Rede verboten ist.",
-      "Weil sie lustiger klingt."
+      "Sie geben eine Aussage nur wieder.",
+      "Sie stimmen der Aussage damit zu.",
+      "Sie dürfen nicht wörtlich zitieren.",
+      "Sie machen die Aussage spannender."
      ],
-     "loesung": "Sie zeigen, dass sie eine Aussage nur wiedergeben und sich nicht zu eigen machen.",
-     "erklaerung": "Distanz zur Aussage ist journalistisch wichtig."
+     "loesung": "Sie geben eine Aussage nur wieder.",
+     "erklaerung": "Sie machen sie sich nicht zu eigen. Distanz zur Aussage ist journalistisch wichtig."
     },
     {
      "id": "mdkj-017",

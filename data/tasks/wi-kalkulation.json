@@ -129,10 +129,10 @@
    "modus": "kopf",
    "q": "Was ist Skonto?",
    "options": [
-    "ein Preisnachlass bei schneller Zahlung",
-    "eine Mahngebühr",
-    "ein Mengenrabatt",
-    "eine Versicherung"
+    "ein Nachlass für schnelles Bezahlen",
+    "ein Nachlass für große Bestellungen",
+    "eine Gebühr für spätes Bezahlen",
+    "ein Nachlass für treue Stammkunden"
    ],
    "answer": 0,
    "explain": "Typisch: 2 % bei Zahlung innerhalb von 10 Tagen."
@@ -176,10 +176,10 @@
    "modus": "kopf",
    "q": "Warum sind 20 % und 10 % Rabatt nacheinander keine 30 %?",
    "options": [
-    "Der zweite Rabatt bezieht sich auf den schon reduzierten Preis.",
-    "Weil der Händler schummelt.",
-    "Weil Rabatte addiert werden.",
-    "Weil die Steuer dazukommt."
+    "Die 10 % gelten für den schon gesenkten Preis.",
+    "Die 10 % gelten wieder für den alten Preis.",
+    "Vom Rabatt muss man noch die Mehrwertsteuer abziehen.",
+    "Es gilt immer nur der höhere der beiden Rabatte."
    ],
    "answer": 0,
    "explain": "Faktoren multiplizieren: 0,8 · 0,9 = 0,72, also 28 % Rabatt."
@@ -191,10 +191,10 @@
    "modus": "kopf",
    "q": "Was ist der Deckungsbeitrag?",
    "options": [
-    "Verkaufspreis minus variable Kosten pro Stück",
-    "der gesamte Umsatz",
-    "die Miete",
-    "der Gewinn nach Steuern"
+    "Preis minus variable Kosten pro Stück",
+    "Preis minus fixe Kosten pro Stück",
+    "Umsatz minus alle Kosten eines Jahres",
+    "Preis mal verkaufte Stückzahl"
    ],
    "answer": 0,
    "explain": "Er deckt zuerst die Fixkosten, danach entsteht Gewinn."
@@ -251,13 +251,13 @@
    "modus": "kopf",
    "q": "Was bedeutet „UVP“?",
    "options": [
-    "unverbindliche Preisempfehlung des Herstellers",
-    "unbedingt vor Preis",
-    "Umsatz vor Pause",
-    "universeller Verkaufspreis"
+    "unverbindliche Preisempfehlung",
+    "üblicher Verkaufspreis im Laden",
+    "unveränderlicher Preis des Herstellers",
+    "untere Verkaufspreisgrenze"
    ],
    "answer": 0,
-   "explain": "Händler dürfen davon abweichen."
+   "explain": "Sie kommt vom Hersteller. Händler dürfen davon abweichen."
   }
  ]
 }
