@@ -15,6 +15,7 @@ export const content = {
   gleich: {},    // Aufgabe, die es im anderen Thema wortgleich gibt -> diese Aufgabe (Feld „gleich“). Sie steht nicht noch einmal in der Liste.
   klasse: () => 10, // Klasse, für die die Aufgabenlisten gelten (setzt learn.js)
   texts: {},     // Lesetexte: id -> { title, kind, lines }
+  aufnahmen: {}, // Aufnahmen der Hörtexte (content/hoertexte/index.json): id -> { datei, v, sek }, siehe hoeren.js
   audios: {},    // Hörtexte: id -> { title, context, lines: [{ v, t }] }
   writing: [],   // Schreibaufgaben (data/writing.json)
   modules: [],   // Prüfungstrainer-Module (data/modules/*.json), dazu eines je Prüfung aus content/laender (pruefung.js)
@@ -55,6 +56,7 @@ export async function loadContent() {
     const packs = await Promise.all((idx.pakete || []).map(f => getJSON('content/packs/' + f).catch(() => null)));
     for (const p of packs) if (p) addPack(p);
   } catch { /* noch keine Pakete */ }
+  try { content.aufnahmen = (await getJSON('content/hoertexte/index.json')).aufnahmen || {}; } catch { /* dann spricht das Handy */ }
   nachKlasse();
   // Prüfungen aller Bundesländer. Ohne die Datei eines Landes bleiben Ziel und Termine dort unangetastet.
   let laender = [];

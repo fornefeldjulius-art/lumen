@@ -68,7 +68,8 @@ sonst sieht man nur die Frage. `check-content.js` gibt dafür einen Hinweis aus.
 Im Generator: `k.zu(JACKE).schreiben(...)` (tools/packkit.py).
 
 Jede Aufgabe außer `lesetext` und `schreiben_selbstcheck` kann mit `"hoertext": "<id>"` an einen Hörtext gebunden werden.
-Hörtexte stehen im Paket unter `hoertexte` und werden von der Sprachausgabe des Geräts vorgelesen (lokal, kostenlos):
+Hörtexte stehen im Paket unter `hoertexte` und werden mit `tools/hoertexte_ton.py` aufgenommen. Nur ohne Aufnahme
+spricht das Gerät. In der Tagesrunde kommen sie als Block, dafür braucht jeder mindestens drei Fragen der Arten `mc`, Zahl oder richtig/falsch:
 
 ```json
 "hoertexte": { "h-interview": { "titel": "…", "kontext": "Radio interview", "stimmen": { "A": "Host", "B": "Guest" },

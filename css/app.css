@@ -309,6 +309,32 @@ html.dark .cell.pick { background: #C9D3E6; border-color: #C9D3E6; }
 .audio-card .eyebrow { color: #8A94A6; }
 .audio-card .btn.primary { background: var(--glow); border-color: var(--glow); color: #0B1630; min-height: 46px; flex: none; }
 .audio-card .muted { color: #A9B4C8; }
+/* Abspieler: Knopf, „Langsamer“ und Balken zum Springen */
+.spieler { display: grid; gap: var(--s2); min-width: 0; }
+.sp-zeile { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
+.sp-los { flex: 1 1 auto; }
+.audio-card .sp-lang { flex: 0 1 auto; min-height: 46px; background: transparent; color: inherit; border-color: color-mix(in srgb, currentColor 40%, transparent); }
+.audio-card .sp-lang.an { background: #E9EEF7; color: #0B1630; border-color: #E9EEF7; }
+.sp-zeit { font-size: var(--t-s); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sp-balken { -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 44px; margin: -6px 0; background: transparent; cursor: pointer; touch-action: pan-y; }
+.sp-balken::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, var(--glow) var(--weit, 0%), color-mix(in srgb, currentColor 28%, transparent) var(--weit, 0%)); }
+.sp-balken::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; margin-top: -8px; border-radius: 50%; border: 0; background: currentColor; }
+.sp-balken::-moz-range-track { height: 6px; border-radius: 3px; background: color-mix(in srgb, currentColor 28%, transparent); }
+.sp-balken::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--glow); }
+.sp-balken::-moz-range-thumb { width: 22px; height: 22px; border: 0; border-radius: 50%; background: currentColor; }
+.sp-balken { color: inherit; }
+/* Hörblock: Der Abspieler bleibt oben stehen, die Fragen laufen darunter durch */
+.hoerblock { display: grid; gap: var(--s3); }
+.hoerblock > h2 { margin-top: calc(-1 * var(--s2)); }
+.hb-schritt { font-weight: 600; }
+.hb-ergebnis { font-size: var(--t-l); }
+.hb-karte { position: sticky; top: calc(-1 * var(--s4)); z-index: 2; margin-bottom: 0; padding: var(--s3); border: 1px solid color-mix(in srgb, currentColor 16%, transparent); box-shadow: 0 8px 18px rgba(0, 0, 0, .22); }
+.hb-frage { padding: var(--s4) 0; border-top: 1px solid var(--line); min-width: 0; }
+.hb-karte + .hb-frage { border-top: 0; }
+.hb-frage .q { margin: var(--s1) 0 var(--s3); }
+.hb-mitte { text-align: center; }
+.hb-warum { margin: var(--s4) 0 var(--s2); }
+.s-foot .neben { margin-top: var(--s2); }
 .transcript { margin-top: var(--s3); background: var(--card); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s3) var(--s4); font-size: var(--t-s); }
 .transcript summary { cursor: pointer; color: var(--glow); font-weight: 600; }
 .transcript p { margin-top: var(--s2); }

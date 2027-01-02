@@ -6,6 +6,7 @@ import { F, Rating, State } from './fsrs.js';
 import { planTopicsNow, planThemen, planRunde, zaehlt, GOAL } from './plan.js';
 import { stoffKlasse, stoffSchule, schreibtZP10 } from './schule.js';
 import { estimate, festeZeit, hoechstens, LESEN_MAX } from './tempo.js';
+import { hoerbar, HOER_ARTEN } from './hoeren.js';
 export { estimate };
 
 export const INTERVALS = [1, 3, 7, 14, 30];      // alte feste Abstände (nur noch für die Übernahme alter Stände)
@@ -471,9 +472,9 @@ function zeitJeTopf(items, riddle) {
   const out = new Map(), texte = new Set();
   for (const x of items) {
     const t = content.tasks[x.id]; if (!t) continue;
-    const f = topf(content.byTopic[t.topic]);
-    out.set(f, (out.get(f) || 0) + estimate(t, !texte.has(t.text)));
-    if (t.text) texte.add(t.text);
+    const f = topf(content.byTopic[t.topic]), quelle = t.text || t.listen;
+    out.set(f, (out.get(f) || 0) + estimate(t, !quelle || !texte.has(quelle)));
+    texte.add(quelle);
   }
   if (riddle) out.set('training', (out.get('training') || 0) + estimate(content.tasks[riddle.id] || riddle));
   return out;
@@ -618,19 +619,49 @@ function normalPool() {
 // Obergrenze für eine Runde samt Rätsel, damit niemand vor mehr als 60 Aufgaben sitzt: 27 bei 5 Minuten, 35 bei 10, 50 bei 20, 60 bei 30
 export const hoechstzahl = minuten => Math.min(60, Math.floor(20 + 1.5 * minuten));
 
-// Tiefen-Aufgabe des Tages: abwechselnd Lesetext mit Fragen oder kleine Schreibaufgabe. Ist die Runde so kurz, dass die Schreibaufgabe nicht in
+// Hörtexte kommen in der Tagesrunde nur als Block: ein Text, drei bis sechs Fragen hintereinander. Höchstens jeden dritten Tag, damit sie sich mit
+// Lesetext und Schreibaufgabe abwechseln. „Heute nicht“ (hoerNein) zählt wie gehört. Ohne Netz zählen nur Aufnahmen, die schon geladen sind.
+// Derselbe Hörtext kommt erst nach `ruhe` Tagen wegen fälliger Fragen vor einem neuen, sonst hört man immer dieselben zwei.
+export const HOEREN = { min: 3, max: 6, abstand: 3, ruhe: 20 };
+const hoerFrage = x => !!x.listen && HOER_ARTEN.includes(x.type) && hoerbar(x.listen);
+function hoerDran(today) {
+  let last = S().hoerNein || 0;
+  for (const [id, r] of Object.entries(S().tasks)) if (r.last > last && content.tasks[id] && content.tasks[id].listen) last = r.last;
+  return last ? today - last >= HOEREN.abstand : today % HOEREN.abstand === 0;
+}
+// Statt der Hörtexte im offenen Rest der Runde kommt ein Lesetext, notfalls einzelne Aufgaben. nein: „Heute nicht“ angetippt
+export function ohneHoeren(round, nein = false) {
+  const today = dayNum(), rest = round.items.slice(round.idx), ist = i => !!(content.tasks[i.id] || {}).listen, k = rest.findIndex(ist);
+  if (nein) S().hoerNein = today;
+  delete round.hoer;
+  if (k >= 0) {
+    const used = new Set(round.items.map(i => i.id)), secs = rest.filter(ist).reduce((a, i, n) => a + estimate(content.tasks[i.id], !n), 0), ersatz = [], minuten = (S().profile && S().profile.minutes) || 20;
+    const platz = Math.max(rest.filter(ist).length, hoechstzahl(minuten) - round.items.length + rest.filter(ist).length - (round.riddle ? 1 : 0)); // nie mehr als die Obergrenze
+    headOnly = onTheGo();
+    try {
+      const d = deepItems(today, used, Math.min(420, minuten * 24), planTopicsNow(today), { nur: 'lesen' });
+      if (d) ersatz.push(...d.tasks.slice(0, platz).map(t => ({ id: t.id, kind: 'deep' })));
+      else for (let n = 0, x; n < secs && ersatz.length < platz && (x = refill(used, [...round.items.slice(0, round.idx + k), ...ersatz])); n += estimate(content.tasks[x.id], true)) ersatz.push(x);
+    } finally { headOnly = false; }
+    round.items = [...round.items.slice(0, round.idx), ...rest.slice(0, k), ...ersatz, ...rest.slice(k).filter(i => !ist(i))];
+  }
+  store.save();
+}
+
+// Tiefen-Aufgabe des Tages: abwechselnd Lesetext mit Fragen oder kleine Schreibaufgabe, jeden dritten Tag ein Hörtext. Ist die Runde so kurz, dass die Schreibaufgabe nicht in
 // maxSecs passt (10 Minuten am Tag), kommt sie höchstens einmal pro Woche und sonst ein Lesetext, der hineinpasst. maxSecs rechnet mit den festen
 // Zeiten: Wer schnell ist, bekommt mehr kurze Aufgaben dazu, aber keine größere Tiefen-Aufgabe.
-function deepItems(today, used, maxSecs, plan) {
+// nur: 'lesen' (statt eines Hörtexts) oder 'hoeren' (im Fokus, aus diesen Themen)
+function deepItems(today, used, maxSecs, plan, { nur = '', themen = [] } = {}) {
   const relevantTopics = content.topics.filter(t => isUnlocked(t.id) && topicRelevant(t.id) >= 0.5);
-  const text = x => x.text && x.type !== 'write', schreiben = x => x.type === 'write', hat = (ids, f) => relevantTopics.some(t => ids.has(t.id) && content.taskList[t.id].some(f));
+  const text = x => x.text && x.type !== 'write', schreiben = x => x.type === 'write', hoer = x => hoerFrage(x), hat = (ids, f) => relevantTopics.some(t => ids.has(t.id) && content.taskList[t.id].some(f));
   // Nach einer Generalprobe zuerst deren Themen, sonst das älteste offene Lesethema aus dem Fahrplan. Lesetexte kommen nur hier vor.
   const nach = nachTopics(today), lesen = [...plan].find(id => hat(new Set([id]), text));
-  const vorn = lesen && !hat(nach, x => text(x) || schreiben(x)) ? new Set([lesen]) : nach, near = x => vorn.has(x.topic), kurz = maxSecs < 360;
-  const reading = () => {
+  const vorn = lesen && !hat(nach, x => text(x) || schreiben(x)) ? new Set([lesen]) : nach, kurz = maxSecs < 360;
+  const block = (topics, feld, near, mind, max) => {
     const byText = {};
-    for (const t of relevantTopics) for (const task of content.taskList[t.id]) if (task.text && task.type !== 'write' && !(headOnly && isPaperTask(task))) (byText[task.text] = byText[task.text] || []).push(task);
-    const texts = Object.values(byText).map(schneide).filter(x => x.tasks.length > 1 && (!kurz || x.fest <= maxSecs));
+    for (const t of topics) for (const task of content.taskList[t.id]) if (task[feld] && task.type !== 'write' && !used.has(task.id) && (feld === 'text' || hoerFrage(task)) && !(headOnly && isPaperTask(task))) (byText[task[feld]] = byText[task[feld]] || []).push(task);
+    const texts = Object.values(byText).map(l => schneide(l, mind, max)).filter(x => x.tasks.length >= Math.max(2, mind) && (!kurz || x.fest <= maxSecs));
     if (!texts.length) return null;
     // Texte mit fälligen Fragen vor neuen Texten. Sonst das Fach, das am längsten keinen Text hatte, daraus der am längsten nicht gelesene Text
     const dran = reihum(Object.values(byText).flat());
@@ -638,14 +669,17 @@ function deepItems(today, used, maxSecs, plan) {
     function score(tasks) {
       const last = Math.max(-1, ...tasks.map(x => (S().tasks[x.id] || {}).last ?? -1));
       const due = tasks.filter(x => (S().tasks[x.id] || { due: Infinity }).due <= today).length;
-      return last - due * 5 + dran(tasks[0]) * 1e5 - (due > 1 ? 1e7 : 0) - (tasks.some(near) ? 1e9 : 0) + Math.random();
+      return last - due * 5 + dran(tasks[0]) * 1e5 - (due > 1 && (feld === 'text' || today - last >= HOEREN.ruhe) ? 1e7 : 0) - (tasks.some(near) ? 1e9 : 0) + Math.random();
     }
-    return { tasks: texts[0].tasks, secs: texts[0].secs, kind: 'read' };
+    return { tasks: texts[0].tasks, secs: texts[0].secs };
   };
+  const reading = () => block(relevantTopics, 'text', x => vorn.has(x.topic), kurz ? 1 : 2, Infinity);
+  // Hörtext: mindestens drei Fragen am Stück. Themen aus Generalprobe, Fahrplan und naher Prüfung zuerst.
+  const listening = (topics = relevantTopics) => block(topics, 'listen', x => nach.has(x.topic) || plan.has(x.topic) || examBoost(x.topic, today) > 1, HOEREN.min, HOEREN.max);
   // Zwei Fragen oder mehr, solange die Zeit reicht: neue und fällige zuerst, gestellt werden sie in der Reihenfolge des Texts
-  const schneide = alle => {
+  const schneide = (alle, mind, max) => {
     const passt = x => !S().tasks[x.id] || S().tasks[x.id].due <= today, wahl = []; let secs = 0;
-    for (const x of [...alle.filter(passt), ...alle.filter(x => !passt(x))]) { const e = Math.max(festeZeit(x, !wahl.length), estimate(x, !wahl.length)); if (secs + e > maxSecs && wahl.length >= (kurz ? 1 : 2)) { if (kurz) continue; break; } wahl.push(x); secs += e; }
+    for (const x of [...alle.filter(passt), ...alle.filter(x => !passt(x))]) { const e = Math.max(festeZeit(x, !wahl.length), estimate(x, !wahl.length)); if (wahl.length >= max) break; if (secs + e > maxSecs && wahl.length >= mind) { if (kurz) continue; break; } wahl.push(x); secs += e; }
     const tasks = alle.filter(x => wahl.includes(x));
     return { alle, tasks, fest: secs, secs: tasks.reduce((a, x, i) => a + estimate(x, !i), 0) };
   };
@@ -661,14 +695,16 @@ function deepItems(today, used, maxSecs, plan) {
     const cands = relevantTopics.flatMap(t => content.taskList[t.id].filter(x => x.type === 'write'));
     if (!cands.length || (kurz && cands.some(x => (S().tasks[x.id] || {}).last > today - 7))) return null;
     cands.sort((a, b) => ((S().tasks[a.id] || {}).last ?? -1) - ((S().tasks[b.id] || {}).last ?? -1) + (Math.random() - 0.5));
-    const dran = reihum(cands), mine = cands.filter(near), list = mine.length ? mine : cands.filter(x => !dran(x));
+    const dran = reihum(cands), mine = cands.filter(x => vorn.has(x.topic)), list = mine.length ? mine : cands.filter(x => !dran(x));
     const lvT = targetLevel(list[0].topic);
     const task = list.slice(0, 6).sort((a, b) => Math.abs(a.lv - lvT) - Math.abs(b.lv - lvT))[0];
-    return { tasks: [task], secs: estimate(task), kind: 'write' };
+    return { tasks: [task], secs: estimate(task) };
   };
   const r = hat(vorn, text), w = !headOnly && hat(vorn, schreiben);
   const first = (r !== w ? r : today % 2 === 0) ? reading : writing, second = first === reading ? writing : reading;
-  const d = first() || second();
+  // Jeden dritten Tag ist ein Hörtext dran. Nur in der Woche nach einer Generalprobe gehen deren Themen vor.
+  const hoeren = nur === 'hoeren' || (!nur && hoerDran(today) && (hat(nach, hoer) || !hat(nach, x => text(x) || schreiben(x))));
+  const d = nur === 'hoeren' ? listening(themen) : nur === 'lesen' ? reading() : (hoeren && listening()) || first() || second();
   if (!d) return null;
   d.tasks.forEach(t => used.add(t.id));
   return d;
@@ -703,7 +739,7 @@ function nachPause(today) {
 }
 export function buildRound(opts = {}) {
   // Der Start hat die Runde für heute schon gebaut, um ihre Dauer zu zeigen: Dann kommt genau diese
-  if (!opts.bonus && !opts.schau && vorschau && vorschau.stand === rundenStand()) { const r = vorschau.round; vorschau = null; S().round = { ...r, started: Date.now() }; store.save(); return S().round; }
+  if (!opts.bonus && !opts.schau && vorschauGilt()) { const r = vorschau.round; vorschau = null; S().round = { ...r, started: Date.now() }; store.save(); return S().round; }
   headOnly = onTheGo();
   try {
     let r = buildRoundInner(opts);
@@ -718,16 +754,17 @@ export function buildRound(opts = {}) {
 let vorschau = null;
 function rundenStand() {
   const s = S(), { place, focus } = s.settings || {};
-  return JSON.stringify([dayKey(), content.topics.length, s.profile, place, focus, s.exams, s.nach, s.plan, s.review, s.unlocked.length, s.own.topics.map(t => t.cards.map(c => c.id).join()), Object.values(s.topics).reduce((a, t) => a + t.n, 0), Object.keys(s.days).length, (s.tempo || {}).n]);
+  return JSON.stringify([dayKey(), content.topics.length, s.profile, place, focus, s.exams, s.nach, s.plan, s.review, s.unlocked.length, s.hoerNein, s.own.topics.map(t => t.cards.map(c => c.id).join()), Object.values(s.topics).reduce((a, t) => a + t.n, 0), Object.keys(s.days).length, (s.tempo || {}).n]);
 }
+// Auch neu bauen, wenn inzwischen das Netz fehlt und die Aufnahme für den Hörtext noch nicht da ist
+const vorschauGilt = () => !!vorschau && vorschau.stand === rundenStand() && vorschau.round.items.every(x => { const t = content.tasks[x.id]; return !t || !t.listen || hoerbar(t.listen); });
 // Minuten für den Start: die eingestellte Lernzeit, außer die Runde wird spürbar kürzer oder länger (Obergrenze, wenig Stoff)
 export function rundenMinuten() {
   const ziel = (S().profile && S().profile.minutes) || 20, r = S().round && S().round.date === dayKey() ? S().round : vorschauRunde();
   return !r.items.length || Math.abs(r.minutes - ziel) <= ziel / 20 ? ziel : r.minutes;
 }
 function vorschauRunde() {
-  const stand = rundenStand();
-  if (!vorschau || vorschau.stand !== stand) vorschau = { stand, round: buildRound({ schau: true }) };
+  if (!vorschauGilt()) vorschau = { stand: rundenStand(), round: buildRound({ schau: true }) };
   return vorschau.round;
 }
 // zeit: Sekunden, nach denen sich die Anteile richten. Weniger als die eingestellte Lernzeit, wenn die Obergrenze greift.
@@ -740,18 +777,15 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   const used = new Set();
   const items = [];
   const perTopic = {};
-  let spent = riddle ? estimate(riddle) : 0, fest = 0, heavy = 0; // fest: dieselbe Runde mit den festen Zeiten gerechnet
+  let spent = riddle ? estimate(riddle) : 0, fest = 0; // fest: dieselbe Runde mit den festen Zeiten gerechnet
   const add = (task, kind) => {
     if (!task || used.has(task.id) || !platzFrei()) return false;
     used.add(task.id);
-    if (task.text) return false; // Lesetexte kommen nur als Block in der Tiefen-Aufgabe
+    if (task.text || task.listen) return false; // Lese- und Hörtexte kommen nur als Block in der Tiefen-Aufgabe
     if (headOnly && isPaperTask(task)) return false; // unterwegs nur Kopf-Aufgaben, auch beim Wiederholen und im Wochen-Check
-    const isHeavy = !!task.listen;
-    if (isHeavy && heavy >= 2) return false;
     if (task.type === 'write') return false; // Schreiben nur als Tiefen-Aufgabe
     const e = estimate(task, true);
     if (spent + e > ganz + 20) return false;
-    if (isHeavy) heavy++;
     items.push({ id: task.id, kind }); perTopic[task.topic] = (perTopic[task.topic] || 0) + 1; spent += e; fest += festeZeit(task, true);
     return true;
   };
@@ -766,7 +800,9 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   const dringend = (r, task) => 10 * (pause ? Math.floor(10 * (1 - recall(r))) : today - r.due + (lauf ? 3 * Math.log2(weight(task.topic) + 0.5) : 0)) + (vorn.has(task.topic) ? 5 : 0) + Math.min(4, Math.log2(weight(task.topic) + 0.5)) + Math.random() / 2;
 
   // Fokus (nie automatisch, nur wenn selbst gewählt)
-  const focus = !bonus && !kidMode() ? focusState(today) : null;
+  // Liegt im Fokus nur Listening und fehlen ohne Netz die Aufnahmen, kommt eine normale Runde statt einer leeren
+  const taub = f => { const l = focusTopics(f).flatMap(t => content.taskList[t.id] || []); return l.some(x => x.listen) && !l.some(x => isShort(x) || hoerFrage(x)); };
+  const wahlFokus = !bonus && !kidMode() ? focusState(today) : null, focus = wahlFokus && !taub(wahlFokus) ? wahlFokus : null;
   if (!bonus && !kidMode() && !focus) {
     deep = deepItems(today, used, Math.min(420, ganz * 0.4), plan);
     if (deep) { spent += deep.secs; fest += deep.tasks.reduce((a, t, i) => a + festeZeit(t, !i), 0); }
@@ -797,6 +833,12 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
     const ftIds = new Set(ft.map(t => t.id));
     if (ft.length) {
       const goal = spent + rest * (focus.only ? 1 : 0.8);
+      // Hörtexte aus den Fokus-Themen: jeden dritten Tag einer. Sind es nur Hörthemen, füllen sie jeden Tag die Zeit.
+      const nurTon = !ft.some(kurzThema);
+      for (let b; spent < goal - 20 && (nurTon || (!deep && hoerDran(today))) && (b = deepItems(today, used, Math.min(420, ganz * 0.4), plan, { nur: 'hoeren', themen: ft }));) {
+        if (items.length + (deep ? deep.tasks.length : 0) + b.tasks.length + (riddle ? 1 : 0) > hoechstzahl(minuten)) break;
+        deep = { tasks: [...(deep ? deep.tasks : []), ...b.tasks], secs: (deep ? deep.secs : 0) + b.secs }; spent += b.secs;
+      }
       while (spent < goal - 20 && platzFrei() && guard++ < 150) {
         const t = weighted(ft, c => 1.25 - topicStats(c.id, today).brightness);
         add(pickTask(t.id, used), 'focus');
@@ -848,7 +890,7 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   if (kind === 'day' && lauf && plan.size) {
     // Fahrplan: die ältesten offenen Themen reihum. Zuerst ungesehene Aufgaben. Sind aus einem Thema schon so viele gesehen, wie richtig sein
     // müssen, kommen erst die falschen noch einmal. Aufgaben, die schon zählen, wiederholt der Teil mit den fälligen.
-    const rec = x => S().tasks[x.id], geht = x => !x.text && x.type !== 'write' && !(x.listen && heavy >= 2) && !lauf.ohne.has(x.id);
+    const rec = x => S().tasks[x.id], geht = x => isShort(x) && !lauf.ohne.has(x.id);
     const genug = id => content.taskList[id].filter(x => rec(x) && rec(x).last >= lauf.seit).length >= GOAL;
     const nimm = id => (genug(id) && pickTask(id, used, { dueOnly: true, nur: x => geht(x) && !rec(x).r })) || pickTask(id, used, { unseen: true, nur: geht })
       || pickTask(id, used, { nur: x => geht(x) && rec(x) && !zaehlt(rec(x), lauf.seit) && rec(x).last < today });
@@ -869,7 +911,7 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   if (kind !== 'focus') {
     // Der Rest geht reihum an das Fach, dem am meisten Zeit fehlt. In jedem Fach zuerst Fälliges, dann Schwachstellen, dann Neues.
     // Mit Fahrplan kommen Schwachstellen nur, wenn nicht genug fällig ist.
-    const rec = x => S().tasks[x.id], passt = x => einzeln(x, heavy) && (!rec(x) || rec(x).due <= today);
+    const rec = x => S().tasks[x.id], passt = x => isShort(x) && (!rec(x) || rec(x).due <= today);
     const stats = new Map(pool.map(t => [t.id, topicStats(t.id, today)]));
     const faecher = new Map([...teile.keys()].map(f => [f, { themen: pool.filter(t => topf(t) === f), due: [], secs: { due: 0, weak: 0, new: 0 }, leer: false }]));
     for (const [id, r] of Object.entries(S().tasks)) {
@@ -896,7 +938,7 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
       const t = aus(x.themen, y => weight(y.id), passt);
       return t && [t, 'fill'];
     };
-    const zuFrueh = x => { const t = aus(x.themen, y => weight(y.id), y => einzeln(y, heavy)); return t && [t, 'fill']; };
+    const zuFrueh = x => { const t = aus(x.themen, y => weight(y.id), isShort); return t && [t, 'fill']; };
     // Etwas Neues ist immer dabei, auch wenn viel wartet
     if (!bonus && kind === 'day' && [...faecher.values()].some(x => x.voll)) {
       const luft = fehlt();
@@ -931,7 +973,7 @@ function buildRoundInner({ bonus = false, zeit = Infinity } = {}) {
   }
 
   // Reihenfolge: gemischt, Tiefen-Aufgabe nach etwa einem Drittel als Block
-  const mixed = mitBlock(interleave(items), deep ? deep.tasks.map(t => ({ id: t.id, kind: 'deep' })) : []);
+  const mixed = mitBlock(interleave(items), deep ? deep.tasks.map(t => ({ id: t.id, kind: focus ? 'focus' : 'deep' })) : []);
   const round = {
     date: dayKey(today),
     kind: bonus ? 'bonus' : kind,
@@ -979,10 +1021,10 @@ export function mixTopics(items) {
   }
   return out.map(x => x.it);
 }
-// Längste Folge aus einem Fach. Fragen zu einem Lesetext zählen nicht mit.
+// Längste Folge aus einem Fach. Fragen zu einem Lese- oder Hörtext zählen nicht mit.
 function laengsterLauf(items) {
   let max = 0, n = 0, fach = null;
-  for (const it of items) { if ((content.tasks[it.id] || {}).text) continue; const f = fachDer(it); n = f === fach ? n + 1 : 1; fach = f; max = Math.max(max, n); }
+  for (const it of items) { const t = content.tasks[it.id] || {}; if (t.text || t.listen) continue; const f = fachDer(it); n = f === fach ? n + 1 : 1; fach = f; max = Math.max(max, n); }
   return max;
 }
 // Tiefen-Aufgabe als Block einfügen: nach etwa einem Drittel, wenn nötig etwas früher oder später, damit kein zu langer Lauf aus einem Fach entsteht
@@ -1079,8 +1121,7 @@ export function readiness(e, today = dayNum()) {
   const day = today + Math.max(0, Math.min(7, keyToNum(e.date) - today - 1));
   return ts.reduce((a, t) => a + topicStats(t.id, day).brightness, 0) / ts.length;
 }
-const isShort = x => x.type !== 'write' && !x.text && !x.listen; // steht für sich, ohne Text oder Tonspur
-const einzeln = (x, heavy) => x.type !== 'write' && !x.text && !(x.listen && heavy >= 2); // darf außerhalb der Tiefen-Aufgabe in die Tagesrunde
+const isShort = x => x.type !== 'write' && !x.text && !x.listen; // steht für sich, ohne Text oder Tonspur. Nur solche Aufgaben kommen außerhalb der Tiefen-Aufgabe in die Tagesrunde
 // Lese- oder Hör-Thema: mehr als die Hälfte der Aufgaben gehört zu einem Text. Es kommt als Block, auch wenn ein paar kurze Aufgaben dabei sind.
 const kurzThema = t => { const l = content.taskList[t.id] || [], n = l.filter(isShort).length; return n > 0 && n >= l.length / 2; };
 // Lesetexte und Höraufgaben der Themen als Blöcke: alle Fragen zu EINEM Text bleiben direkt hintereinander.

@@ -6,8 +6,10 @@ import { h, toast, syncInert, moveFocus, merkListe } from './ui.js';
 import { store, dayNum } from './store.js';
 import { textCard, audioCard, transcript } from './media.js';
 import { overlay } from './nav.js';
-import { kidMode } from './learn.js';
-import { merkeZeit, hoechstens, LESEN_MAX } from './tempo.js';
+import { kidMode, ohneHoeren, onTheGo } from './learn.js';
+import { hoerblock } from './hoerblock.js';
+import { geladen, hatAufnahme, hole, HOER_ARTEN } from './hoeren.js';
+import { estimate, merkeZeit, hoechstens, LESEN_MAX } from './tempo.js';
 import { readAloudButton, stopSpeaking } from './kids.js';
 import { bildschirmAn, bildschirmAus, SPERRE_AUS } from './wach.js';
 import { merkeMeldung, schickKnopf } from './meldung.js';
@@ -210,7 +212,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
   // Tagesrätsel gibt es nicht mehr im Bestand: überspringen und als erledigt behandeln
   const riddleGone = !!riddle && !content.tasks[riddle.id];
   if (riddleGone && !riddle.done) { riddle.done = true; riddle.ok = null; if (round) store.save(); }
-  const total = items.length + (riddle && !riddleGone ? 1 : 0);
+  let total = items.length + (riddle && !riddleGone ? 1 : 0);
   // Generalprobe (exam.teil): Uhr und Antworten werden gemerkt, man kann unterbrechen, Aufgaben auf später legen und früher abgeben.
   // Die Auswertung zeigt dann probe.js. exam.teil.save(idx, left, items, bis) speichert den Stand. bis: Zeitpunkt, an dem die Zeit um ist, 0 = Pause.
   const teil = exam && exam.teil;
@@ -276,9 +278,11 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
   let gelesen = null;
   function zeitMerken() {
     if (!gelesen) return;
-    const { task, erste, secs, res } = gelesen, lesen = Math.max(0, clockSecs() - secs);
+    const { task, erste, secs, res, block } = gelesen, lesen = Math.max(0, clockSecs() - secs);
     gelesen = null;
-    merkeZeit(task, erste, secs, lesen);
+    // Hörblock: Die Zeit verteilt sich auf seine Fragen, so wie sie geschätzt war
+    if (block) { for (const b of block) { merkeZeit(b.task, b.erste, secs * b.teil, lesen * b.teil); b.res.nach = Math.round(Math.min(LESEN_MAX, lesen * b.teil)); } store.save(); return; }
+    if (!task.listen) merkeZeit(task, erste, secs, lesen); // einzelne Hörfragen kommen nicht in der Tagesrunde vor
     if (res) res.nach = Math.min(LESEN_MAX, lesen); else riddle.secs = Math.min(hoechstens(task, erste), secs) + Math.min(LESEN_MAX, lesen);
     if (round) round.results = results;
     store.save();
@@ -288,6 +292,8 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
     zeitMerken();
     progress();
     if (gang) return gang.dran() ? show(content.tasks[gang.dran()], false) : gangPause();
+    const hoer = hoerFolge();
+    if (hoer.length > 1) return hoerStart(hoer);
     if (idx < items.length) return show(content.tasks[items[idx].id], false);
     if (riddle && !riddle.done) return riddleIntro();
     if (exam) return evaluate(false);
@@ -337,6 +343,90 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
     btn.onclick = () => finish(false);
   }
 
+  // ---------- Hörblock ----------
+  // Die nächsten Fragen zum selben Hörtext. Mehrere kommen zusammen auf eine Seite, außer in Prüfungen (dort eine nach der anderen).
+  function hoerFolge() {
+    const aus = [], id = !exam && !gang && !desk && items[idx] && (content.tasks[items[idx].id] || {}).listen;
+    if (!id || !hatAufnahme(id)) return aus;
+    for (let k = idx; k < items.length && aus.length < 6; k++) { const t = content.tasks[items[k].id]; if (!t || t.listen !== id || !HOER_ARTEN.includes(t.type)) break; aus.push(t); }
+    return aus;
+  }
+  function leereSeite() {
+    if (cleanup) { cleanup(); cleanup = null; }
+    bildschirmAus('papier'); clearRate();
+    body.replaceChildren(); body.scrollTop = 0;
+  }
+  function knopf(text, fn) { btn.textContent = text; btn.disabled = !fn; btn.onclick = fn; btn.style.visibility = 'visible'; }
+  function neben(text, fn) { foot.querySelectorAll('.neben').forEach(x => x.remove()); if (text) { const b = h('button', 'btn wide neben', text); b.onclick = fn; foot.append(b); } }
+  function frageSeite(titel, text) { leereSeite(); const box = h('div', 'stack riddle-intro fade-in'); box.append(h('div', 'riddle-badge', 'Hörtext'), h('h2', null, titel), h('p', 'muted', text)); body.append(box); }
+  const stattdessen = nein => { ohneHoeren(round, nein); items = round.items; total = items.length + (riddle && !riddleGone ? 1 : 0); next(); };
+  function hoerStart(tasks) {
+    const id = tasks[0].listen;
+    // Unterwegs vorher fragen, ob Ton gerade geht
+    if (round && onTheGo() && !(round.hoer && round.hoer.id === id)) {
+      frageSeite('Dafür brauchst du Ton. Kopfhörer dabei?', `Jetzt kommt ein Hörtext auf Englisch mit ${tasks.length} Fragen.`);
+      knopf('Ja, los', () => hoerSeite(tasks)); neben('Heute nicht', () => stattdessen(true));
+      return;
+    }
+    hoerSeite(tasks);
+  }
+  async function hoerSeite(tasks) {
+    const id = tasks[0].listen, hier = idx;
+    if (!geladen(id)) {
+      frageSeite('Die Aufnahme wird geladen …', 'Das dauert nur einen Moment.');
+      btn.style.visibility = 'hidden';
+      const ok = await hole(id);
+      if (!ov.open || idx !== hier) return;
+      if (!ok && round) { toast('Die Aufnahme lädt gerade nicht. Heute kommt etwas anderes.'); return stattdessen(false); }
+      if (!ok) {
+        frageSeite('Die Aufnahme lädt gerade nicht', 'Dafür brauchst du kurz Internet.');
+        knopf('Noch einmal versuchen', () => hoerSeite(tasks)); neben('Überspringen', () => { idx += tasks.length; next(); });
+        return;
+      }
+    }
+    leereSeite();
+    const topic = content.byTopic[tasks[0].topic], wrap = h('div', 'fade-in'), tag = h('div', 'task-tag');
+    tag.append(h('span', null, `${content.bySubject[topic.subject].name} · ${topic.name}`));
+    wrap.append(tag);
+    count.textContent = `${idx + 1}–${idx + tasks.length} / ${total}`;
+    const neu = mitRegel && !(store.state.topics[topic.id] || {}).n ? regelBox(topic.id, 'Neu für dich: kurz die Regel ansehen') : null;
+    if (neu) { neu.classList.add('neu'); wrap.append(neu); }
+    const alt = round && round.hoer, stand = alt && alt.id === id ? alt : { id, n: 0, a: {} };
+    if (round) round.hoer = stand;
+    const block = hoerblock({
+      tasks, stand, knopf, neben, merke: () => { if (round) store.save(); },
+      fertig(antworten) {
+        const roh = clockSecs(), zeiten = tasks.map((t, k) => estimate(t, !k)), alle = zeiten.reduce((a, b) => a + b, 0);
+        const teile = antworten.map(({ task, ok }, k) => {
+          const erste = !k, teil = zeiten[k] / alle;
+          recordAnswer(task, ok); removeDesk(task.id);
+          const res = { id: task.id, ok, secs: Math.round(Math.min(hoechstens(task, erste), roh * teil)), memory: false, span: 0 };
+          results.push(res); idx++;
+          return { task, erste, teil, res };
+        });
+        if (rate) gelesen = { block: teile, secs: roh };
+        if (round) { delete round.hoer; round.idx = idx; round.results = results; }
+        store.save();
+        refreshUnlocks();
+        if (neu) neu.remove();
+        return antworten.map(({ task, ok }, k) => {
+          const mehr = [];
+          const regel = mitRegel && !ok && !antworten.slice(0, k).some(x => !x.ok) ? regelBox(task.topic, 'Regel ansehen') : null;
+          if (regel) mehr.push(regel);
+          if (rate && !ok) mehr.push(whyBox(task).el);
+          const rep = h('button', 'tool-btn report-btn', '⚑ Fehler melden'), tools = h('div', 'task-tools');
+          rep.onclick = () => { if (tools.nextSibling) return; const p = reportPanel(task, () => p.remove()); tools.after(p); p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
+          tools.append(rep); mehr.push(tools);
+          return mehr;
+        });
+      },
+      weiter() { knopf(idx >= items.length && (!riddle || riddle.done) ? 'Fertig' : 'Weiter', () => next()); setTimeout(() => btn.focus({ preventScroll: true }), 30); },
+    });
+    cleanup = block.cleanup;
+    wrap.append(block); body.append(wrap);
+    clockStart();
+  }
+
   function riddleIntro() {
     bildschirmAus('papier');
     body.innerHTML = '';
@@ -350,7 +440,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
   }
 
   // Selbstbewertung nach richtiger Antwort; ersetzt so lange den Weiter-Knopf
-  function clearRate() { foot.querySelectorAll('.rate, .typo').forEach(x => x.remove()); btn.style.display = ''; }
+  function clearRate() { foot.querySelectorAll('.rate, .typo, .neben').forEach(x => x.remove()); btn.style.display = ''; }
   // schwer: Die Regel war schon vor der Antwort offen. Dann ist „Mit Mühe“ vorgeschlagen, wählen kann man trotzdem alles.
   function askRating(task, schwer) {
     const rate = h('div', 'rate');
@@ -388,7 +478,7 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
     // Lesetext oder Hörtext über der Frage
     if (task.text && content.texts[task.text]) wrap.append(textCard(content.texts[task.text], { open: true }));
     if (task.listen && content.audios[task.listen]) {
-      const ac = audioCard(content.audios[task.listen]);
+      const ac = audioCard(content.audios[task.listen], task.listen);
       cleanup = ac.cleanup;
       wrap.append(ac);
     }
@@ -577,6 +667,8 @@ export function runSession({ items, gang = null, round = null, riddle = null, on
   }
 
   next();
+  // Aufnahmen für diese Übung schon holen, damit sie da sind, wenn der Hörtext kommt
+  if (!gang) for (const id of new Set(items.slice(idx).map(i => (content.tasks[i.id] || {}).listen))) if (id) hole(id);
 }
 
 // „Woran lag’s?“: freiwillig, ein Tipp genügt. Das Muster steht im Fehlerheft und im Wochenrückblick.

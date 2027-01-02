@@ -1,6 +1,7 @@
-// Lesetexte mit Zeilennummern und Hörtexte über die Sprachausgabe des Browsers (Web Speech API).
+// Lesetexte mit Zeilennummern und Hörtexte. Gespielt wird die Aufnahme (hoeren.js), nur ohne Aufnahme spricht das Handy (Web Speech API).
 import { store } from './store.js';
 import { eigenePruefungen } from './schule.js';
+import { hatAufnahme, spieler } from './hoeren.js';
 import { bildschirmAn, bildschirmAus } from './wach.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -79,8 +80,8 @@ export function speak(lines, { onLine, onEnd, rate = 0.92 } = {}) {
   return () => { stopped = true; speechSynthesis.cancel(); };
 }
 
-// Player-Karte für eine Höraufgabe.
-export function audioCard(audio) {
+// Player-Karte für eine einzelne Höraufgabe.
+export function audioCard(audio, id) {
   const card = h('div', 'audio-card');
   card.append(h('p', 'eyebrow', audio.context || 'Listening'));
   card.append(h('h3', null, audio.title));
@@ -90,23 +91,28 @@ export function audioCard(audio) {
   // und in der eigenen Prüfung jeder Text zweimal läuft (Feld „zweimal“ in der Länderdatei)
   const p = store.state.profile, zweimal = eigenePruefungen(p).some(e => e.klasse === p.grade && (e.x.faecher.en || {}).zweimal);
   const info = h('span', 'muted small', audio.hint !== undefined ? audio.hint : (audio.fromPack || !zweimal ? 'Du kannst den Text beliebig oft abspielen.' : 'In der Prüfung hörst du jeden Text zweimal.'));
+  if (hatAufnahme(id)) { const ton = spieler(id); card.append(ton, info); card.cleanup = ton.cleanup; return card; }
   row.append(play, info);
   card.append(row);
   let plays = 0, stop = null;
   if (!canSpeak()) { play.disabled = true; info.textContent = 'Dieser Browser kann keine Sprache ausgeben. Den Hörtext siehst du nach der Antwort.'; }
+  // Fehlt die englische Stimme, gleich sagen und nicht erst nach dem Abspielen. Manche Browser kennen ihre Stimmen erst nach einem Moment.
+  const ohneStimme = () => voices().length > 0 && !pickVoices().A, FEHLT = 'Auf diesem Gerät fehlt eine englische Stimme. iPhone: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Englisch.';
+  const nachsehen = () => { if (!plays && canSpeak() && ohneStimme()) info.textContent = FEHLT; };
+  nachsehen(); setTimeout(nachsehen, 800);
   play.onclick = () => {
     if (stop) { stop(); stop = null; bildschirmAus('hoeren'); play.textContent = 'Nochmal anhören'; return; }
     plays++;
     play.textContent = 'Stopp';
     info.textContent = `Läuft … (${plays}. Mal)`;
-    const noEnglish = voices().length > 0 && !pickVoices().A;
+    const noEnglish = ohneStimme();
     bildschirmAn('hoeren'); // geht er aus, bricht die Sprachausgabe ab
     stop = speak(audio.lines, {
       onEnd: () => {
         bildschirmAus('hoeren');
         stop = null; play.textContent = 'Nochmal anhören';
         info.textContent = noEnglish
-          ? 'Auf diesem Gerät fehlt eine englische Stimme. iPhone: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Englisch.'
+          ? FEHLT
           : `${plays}× gehört`;
       },
     });

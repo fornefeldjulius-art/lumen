@@ -13,7 +13,8 @@ export function fresh() {
     topics: {},    // id -> { R: Wert wie beim Schach, last: Tag, n }
     unlocked: [],  // freigeschaltete Unterpunkte
     days: {},      // "JJJJ-MM-TT" -> Tagesbilanz, extra: Minuten aus Generalproben und Korrekturen (gp-daten.js), konto: Lernzeit je Fach zu viel oder zu wenig (learn.js)
-    round: null,   // heutige Tagesrunde
+    round: null,   // heutige Tagesrunde. hoer: angefangener Hörblock { id, n: wie oft gehört, a: Antworten }
+    hoerNein: 0,   // Tag, an dem zuletzt „Heute nicht“ zum Hörtext angetippt wurde
     desk: [],      // Papier-Aufgaben „Für den Schreibtisch“
     tempo: { n: 0, f: 1, art: {} }, // gemessene Zeit je Art von Aufgabe (tempo.js)
     settings: { examDate: '', name: '', termineAus: [] },
@@ -427,12 +428,14 @@ export function sanitizeState(st, strict = false) {
     results: (Array.isArray(r.results) ? r.results : []).filter(x => isObj(x) && idOk(x.id)).slice(0, 200).map(x => ({ id: x.id, ok: !!x.ok, secs: num(x.secs, 0, 1000), nach: num(x.nach, 0, 180), memory: !!x.memory, span: num(x.span, 0, 30) })),
     riddle: isObj(r.riddle) && idOk(r.riddle.id) ? { id: r.riddle.id, done: !!r.riddle.done, ok: r.riddle.ok == null ? null : !!r.riddle.ok, secs: num(r.riddle.secs, 0, 1000) } : null,
     before: isObj(r.before) ? Object.fromEntries(Object.entries(r.before).filter(([a]) => idOk(a)).map(([a, v]) => [a, num(v, 0, 100)])) : {},
+    ...(isObj(r.hoer) && idOk(r.hoer.id) && isObj(r.hoer.a) ? { hoer: { id: r.hoer.id, n: num(r.hoer.n, 0, 99), a: Object.fromEntries(Object.entries(r.hoer.a).filter(([a]) => idOk(a)).slice(0, 10).map(([a, v]) => [a, Array.isArray(v) ? [!!v[0], v[1] == null ? null : num(v[1], 0, 20)] : typeof v === 'string' ? str(v, 20) : num(v, 0, 20)])) } } : {}),
   } : null);
   if (isObj(st.tempo)) out.tempo = {
     n: Math.round(num(st.tempo.n, 0, 1e6)), f: num(st.tempo.f, 0, 10) || 1,
     art: Object.fromEntries(Object.entries(isObj(st.tempo.art) ? st.tempo.art : {}).filter(([k, a]) => idOk(k) && isObj(a) && num(a.n) > 0 && num(a.s) > 0).slice(0, 40).map(([k, a]) => [k, { n: Math.round(num(a.n, 0, 1e6)), s: num(a.s, 0, 1000) }])),
   };
   out.round = runde(st.round);
+  if (num(st.hoerNein) > 0) out.hoerNein = num(st.hoerNein);
   out.bonus = runde(st.bonus);
   const s = isObj(st.settings) ? st.settings : {};
   out.desk = Array.isArray(st.desk) ? [...new Set(st.desk.filter(idOk))].slice(0, 300) : [];

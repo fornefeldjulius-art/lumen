@@ -27,6 +27,7 @@ import { renderFocus } from './focus.js';
 import { renderMistakes, renderSearch, renderWeek, updateSnap, helpOnce } from './review.js';
 import { renderOwn, renderOwnTopic } from './own.js';
 import { renderParents } from './kids.js';
+import { initHoeren } from './hoeren.js';
 import { meldeProbe, schickKnopf } from './meldung.js';
 const view = document.getElementById('view');
 const tabbar = document.getElementById('tabbar');
@@ -53,6 +54,7 @@ async function start() {
   if (['localhost', '127.0.0.1'].includes(location.hostname)) window.__lumen = { store, content }; // nur für Tests
   try { await loadContent(); }
   catch (e) { view.textContent = 'Inhalte konnten nicht geladen werden.'; console.error(e); document.getElementById('app').hidden = false; return; }
+  await initHoeren();
   syncOwn(store.state.own);
   migrateExamDate();
   migrateProfile((await versuche().catch(() => [])).length > 0); // Angaben aus älteren Fassungen, neue Prüfungen und Termine

@@ -3,7 +3,7 @@
 import { formOk, dreiTeile, formenText } from './vokabel.js';
 import { bewerte } from './antwort.js';
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+export const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 
 export function parseNumber(s) {
   let t = String(s).trim().replace(/\s/g, '').replace(/[^\d.,\/-]+$/, '').replace(/^\+/, '').replace(/^[−–]/, '-');
@@ -37,7 +37,7 @@ export function numberOk(text, task) {
   return n >= Math.max(2, 1 - Math.floor(Math.log10(Math.abs(x)))) && Math.abs(v - Number(x.toFixed(n))) < 1e-9;
 }
 
-function question(el, task, text) {
+export function question(el, task, text) {
   // Nur reiner Text: Lücken (___) werden als eigene Elemente eingefügt, nie als HTML.
   const q = h('div', 'q');
   String(text ?? task.q).split(/_{3,}/).forEach((part, k) => {
@@ -143,10 +143,10 @@ function textInput(el, ph, mode = 'text', fokus = true) {
 // ---------- Zahl eingeben ----------
 // Die Zahlentastatur am iPhone hat weder Minus noch Schrägstrich. Darum stehen neben jedem Zahlenfeld eigene
 // Tasten (bei allen Zahlenaufgaben, sonst würden sie das Vorzeichen verraten). Im Kindermodus braucht man sie nicht.
-function numberInput(el, ph, mode, api, { unit = '', slash = true } = {}) {
+export function numberInput(el, ph, mode, api, { unit = '', slash = true, fokus = true } = {}) {
   const row = h('div', 'unit-row');
   el.append(row);
-  const inp = textInput(row, ph, mode);
+  const inp = textInput(row, ph, mode, fokus);
   if (unit) row.append(h('span', null, unit));
   if (api.kid) return inp;
   const keys = h('div', 'num-keys');
