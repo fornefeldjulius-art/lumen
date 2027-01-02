@@ -1229,7 +1229,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne im Kopf: 17 · 6",
      "loesung": 102,
-     "erklaerung": "17 · 6 = 102.",
+     "erklaerung": "10 · 6 = 60 und 7 · 6 = 42, zusammen 102.",
      "tags": [
       "kopf"
      ]
@@ -1242,7 +1242,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne im Kopf: 24 · 25",
      "loesung": 600,
-     "erklaerung": "24 · 25 = 600.",
+     "erklaerung": "Vier 25er sind 100. In 24 steckt die 4 sechsmal, also 6 · 100 = 600.",
      "tags": [
       "kopf"
      ]
@@ -1255,7 +1255,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne im Kopf: 13 · 13",
      "loesung": 169,
-     "erklaerung": "13 · 13 = 169.",
+     "erklaerung": "13 · 10 = 130 und 13 · 3 = 39, zusammen 169.",
      "tags": [
       "kopf"
      ]
@@ -1268,7 +1268,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne im Kopf: 48 · 5",
      "loesung": 240,
-     "erklaerung": "48 · 5 = 240.",
+     "erklaerung": "Erst mal 10, dann die Hälfte: 48 · 10 = 480 und 480 : 2 = 240.",
      "tags": [
       "kopf"
      ]
@@ -1281,7 +1281,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne im Kopf: 125 · 8",
      "loesung": 1000,
-     "erklaerung": "125 · 8 = 1000.",
+     "erklaerung": "Dreimal verdoppeln: 125 · 2 = 250, 250 · 2 = 500, 500 · 2 = 1.000.",
      "tags": [
       "kopf"
      ]
@@ -1294,7 +1294,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne im Kopf: 19 · 21",
      "loesung": 399,
-     "erklaerung": "19 · 21 = 399.",
+     "erklaerung": "20 · 21 = 420, dann einmal 21 weniger: 399.",
      "tags": [
       "kopf"
      ]
@@ -1308,7 +1308,7 @@
      "frage": "Rechne im Kopf: 144 : 12",
      "toleranz": 0.0001,
      "loesung": 12,
-     "erklaerung": "144 : 12 = 12.",
+     "erklaerung": "120 : 12 = 10 und 24 : 12 = 2, zusammen 12.",
      "tags": [
       "kopf"
      ]
@@ -1322,7 +1322,7 @@
      "frage": "Rechne im Kopf: 360 : 8",
      "toleranz": 0.0001,
      "loesung": 45,
-     "erklaerung": "360 : 8 = 45.",
+     "erklaerung": "320 : 8 = 40 und 40 : 8 = 5, zusammen 45.",
      "tags": [
       "kopf"
      ]
@@ -1336,7 +1336,7 @@
      "frage": "Rechne im Kopf: 1.000 : 40",
      "toleranz": 0.0001,
      "loesung": 25,
-     "erklaerung": "1.000 : 40 = 25.",
+     "erklaerung": "Streich bei beiden Zahlen eine Null: 100 : 4 = 25.",
      "tags": [
       "kopf"
      ]
@@ -1350,7 +1350,7 @@
      "frage": "Rechne im Kopf: 2,4 : 0,3",
      "toleranz": 0.0001,
      "loesung": 8,
-     "erklaerung": "2,4 : 0,3 = 8.",
+     "erklaerung": "Schieb bei beiden Zahlen das Komma eine Stelle nach rechts: 24 : 3 = 8.",
      "tags": [
       "kopf"
      ]
@@ -1431,7 +1431,7 @@
      "frage": "Rechne im Kopf: (3,5)²",
      "toleranz": 0.0001,
      "loesung": 12.25,
-     "erklaerung": "3,5 · 3,5 = 12,25."
+     "erklaerung": "3,5 · 3 = 10,5 und 3,5 · 0,5 = 1,75, zusammen 12,25."
     },
     {
      "id": "mko-017",
@@ -1442,7 +1442,7 @@
      "frage": "Rechne im Kopf: (0,2)²",
      "toleranz": 0.0001,
      "loesung": 0.04000000000000001,
-     "erklaerung": "0,2 · 0,2 = 0,04."
+     "erklaerung": "2 · 2 = 4. Beide Zahlen haben eine Stelle nach dem Komma, das Ergebnis hat zwei: 0,04."
     },
     {
      "id": "mko-018",

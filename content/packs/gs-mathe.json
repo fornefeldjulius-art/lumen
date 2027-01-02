@@ -285,7 +285,7 @@
      "hilfsmittel": "ohne",
      "frage": "2 + 10 = ?",
      "loesung": 12,
-     "erklaerung": "2 + 10 = 12.",
+     "erklaerung": "10 und 2 sind 12.",
      "tags": [
       "plus"
      ]
@@ -298,7 +298,7 @@
      "hilfsmittel": "ohne",
      "frage": "9 + 4 = ?",
      "loesung": 13,
-     "erklaerung": "9 + 4 = 13.",
+     "erklaerung": "9 + 1 = 10, dann noch 3 dazu: 13.",
      "tags": [
       "plus"
      ]
@@ -311,7 +311,7 @@
      "hilfsmittel": "ohne",
      "frage": "5 + 5 = ?",
      "loesung": 10,
-     "erklaerung": "5 + 5 = 10.",
+     "erklaerung": "5 + 5 = 10.",
      "tags": [
       "plus"
      ]
@@ -324,7 +324,7 @@
      "hilfsmittel": "ohne",
      "frage": "5 + 2 = ?",
      "loesung": 7,
-     "erklaerung": "5 + 2 = 7.",
+     "erklaerung": "Zähl ab 5 noch 2 weiter: 6, 7.",
      "tags": [
       "plus"
      ]
@@ -337,7 +337,7 @@
      "hilfsmittel": "ohne",
      "frage": "8 + 5 = ?",
      "loesung": 13,
-     "erklaerung": "8 + 5 = 13.",
+     "erklaerung": "8 + 2 = 10, dann noch 3 dazu: 13.",
      "tags": [
       "plus"
      ]
@@ -350,7 +350,7 @@
      "hilfsmittel": "ohne",
      "frage": "8 + 7 = ?",
      "loesung": 15,
-     "erklaerung": "8 + 7 = 15.",
+     "erklaerung": "8 + 2 = 10, dann noch 5 dazu: 15.",
      "tags": [
       "plus"
      ]
@@ -363,7 +363,7 @@
      "hilfsmittel": "ohne",
      "frage": "7 + 2 = ?",
      "loesung": 9,
-     "erklaerung": "7 + 2 = 9.",
+     "erklaerung": "Zähl ab 7 noch 2 weiter: 8, 9.",
      "tags": [
       "plus"
      ]
@@ -376,7 +376,7 @@
      "hilfsmittel": "ohne",
      "frage": "5 + 4 = ?",
      "loesung": 9,
-     "erklaerung": "5 + 4 = 9.",
+     "erklaerung": "4 + 4 = 8, dann noch 1 dazu: 9.",
      "tags": [
       "plus"
      ]
@@ -389,7 +389,7 @@
      "hilfsmittel": "ohne",
      "frage": "18 − 6 = ?",
      "loesung": 12,
-     "erklaerung": "18 − 6 = 12.",
+     "erklaerung": "Der Zehner bleibt: 8 − 6 = 2, also 12.",
      "tags": [
       "minus"
      ]
@@ -402,7 +402,7 @@
      "hilfsmittel": "ohne",
      "frage": "10 − 7 = ?",
      "loesung": 3,
-     "erklaerung": "10 − 7 = 3.",
+     "erklaerung": "3 + 7 = 10, also ist 10 − 7 = 3.",
      "tags": [
       "minus"
      ]
@@ -415,7 +415,7 @@
      "hilfsmittel": "ohne",
      "frage": "10 − 8 = ?",
      "loesung": 2,
-     "erklaerung": "10 − 8 = 2.",
+     "erklaerung": "2 + 8 = 10, also ist 10 − 8 = 2.",
      "tags": [
       "minus"
      ]
@@ -428,7 +428,7 @@
      "hilfsmittel": "ohne",
      "frage": "13 − 7 = ?",
      "loesung": 6,
-     "erklaerung": "13 − 7 = 6.",
+     "erklaerung": "13 − 3 = 10, dann noch 4 weg: 6.",
      "tags": [
       "minus"
      ]
@@ -441,7 +441,7 @@
      "hilfsmittel": "ohne",
      "frage": "18 − 8 = ?",
      "loesung": 10,
-     "erklaerung": "18 − 8 = 10.",
+     "erklaerung": "18 ist 10 und 8. Nimm die 8 weg, dann bleiben 10.",
      "tags": [
       "minus"
      ]
@@ -454,7 +454,7 @@
      "hilfsmittel": "ohne",
      "frage": "10 − 5 = ?",
      "loesung": 5,
-     "erklaerung": "10 − 5 = 5.",
+     "erklaerung": "5 + 5 = 10, also ist 10 − 5 = 5.",
      "tags": [
       "minus"
      ]
@@ -467,7 +467,7 @@
      "hilfsmittel": "ohne",
      "frage": "5 − 4 = ?",
      "loesung": 1,
-     "erklaerung": "5 − 4 = 1.",
+     "erklaerung": "1 + 4 = 5, also ist 5 − 4 = 1.",
      "tags": [
       "minus"
      ]
@@ -480,7 +480,7 @@
      "hilfsmittel": "ohne",
      "frage": "5 − 2 = ?",
      "loesung": 3,
-     "erklaerung": "5 − 2 = 3.",
+     "erklaerung": "3 + 2 = 5, also ist 5 − 2 = 3.",
      "tags": [
       "minus"
      ]
@@ -876,7 +876,7 @@
      "hilfsmittel": "ohne",
      "frage": "70 − 51 = ?",
      "loesung": 19,
-     "erklaerung": "70 − 51 = 19.",
+     "erklaerung": "Nimm nacheinander weg: 70 − 50 = 20, 20 − 1 = 19.",
      "tags": [
       "minus"
      ]
@@ -889,7 +889,7 @@
      "hilfsmittel": "ohne",
      "frage": "74 − 70 = ?",
      "loesung": 4,
-     "erklaerung": "74 − 70 = 4.",
+     "erklaerung": "Die Zahlen liegen nah beieinander: Von 70 bis 74 fehlen nur 4.",
      "tags": [
       "minus"
      ]
@@ -902,7 +902,7 @@
      "hilfsmittel": "ohne",
      "frage": "67 − 65 = ?",
      "loesung": 2,
-     "erklaerung": "67 − 65 = 2.",
+     "erklaerung": "Die Zahlen liegen nah beieinander: Von 65 bis 67 fehlen nur 2.",
      "tags": [
       "minus"
      ]
@@ -915,7 +915,7 @@
      "hilfsmittel": "ohne",
      "frage": "88 − 24 = ?",
      "loesung": 64,
-     "erklaerung": "88 − 24 = 64.",
+     "erklaerung": "Nimm nacheinander weg: 88 − 20 = 68, 68 − 4 = 64.",
      "tags": [
       "minus"
      ]
@@ -928,7 +928,7 @@
      "hilfsmittel": "ohne",
      "frage": "62 − 42 = ?",
      "loesung": 20,
-     "erklaerung": "62 − 42 = 20.",
+     "erklaerung": "Nimm nacheinander weg: 62 − 40 = 22, 22 − 2 = 20.",
      "tags": [
       "minus"
      ]
@@ -941,7 +941,7 @@
      "hilfsmittel": "ohne",
      "frage": "74 − 20 = ?",
      "loesung": 54,
-     "erklaerung": "74 − 20 = 54.",
+     "erklaerung": "7 Zehner − 2 Zehner = 5 Zehner, die 4 Einer bleiben: 54.",
      "tags": [
       "minus"
      ]
@@ -954,7 +954,7 @@
      "hilfsmittel": "ohne",
      "frage": "84 − 30 = ?",
      "loesung": 54,
-     "erklaerung": "84 − 30 = 54.",
+     "erklaerung": "8 Zehner − 3 Zehner = 5 Zehner, die 4 Einer bleiben: 54.",
      "tags": [
       "minus"
      ]
@@ -1043,7 +1043,7 @@
      "hilfsmittel": "ohne",
      "frage": "9 · 6 = ?",
      "loesung": 54,
-     "erklaerung": "9 · 6 = 54.",
+     "erklaerung": "10 · 6 = 60, dann einmal 6 weniger: 54.",
      "tags": [
       "einmaleins"
      ]
@@ -1056,7 +1056,7 @@
      "hilfsmittel": "ohne",
      "frage": "9 · 2 = ?",
      "loesung": 18,
-     "erklaerung": "9 · 2 = 18.",
+     "erklaerung": "Das ist das Doppelte von 9: 9 + 9 = 18.",
      "tags": [
       "einmaleins"
      ]
@@ -1069,7 +1069,7 @@
      "hilfsmittel": "ohne",
      "frage": "8 · 8 = ?",
      "loesung": 64,
-     "erklaerung": "8 · 8 = 64.",
+     "erklaerung": "10 · 8 = 80, dann zweimal 8 weniger: 64.",
      "tags": [
       "einmaleins"
      ]
@@ -1082,7 +1082,7 @@
      "hilfsmittel": "ohne",
      "frage": "2 · 7 = ?",
      "loesung": 14,
-     "erklaerung": "2 · 7 = 14.",
+     "erklaerung": "Das ist das Doppelte von 7: 7 + 7 = 14.",
      "tags": [
       "einmaleins"
      ]
@@ -1095,7 +1095,7 @@
      "hilfsmittel": "ohne",
      "frage": "7 · 9 = ?",
      "loesung": 63,
-     "erklaerung": "7 · 9 = 63.",
+     "erklaerung": "10 · 7 = 70, dann einmal 7 weniger: 63.",
      "tags": [
       "einmaleins"
      ]
@@ -1108,7 +1108,7 @@
      "hilfsmittel": "ohne",
      "frage": "6 · 7 = ?",
      "loesung": 42,
-     "erklaerung": "6 · 7 = 42.",
+     "erklaerung": "5 · 7 = 35, dann noch einmal 7 dazu: 42.",
      "tags": [
       "einmaleins"
      ]
@@ -1121,7 +1121,7 @@
      "hilfsmittel": "ohne",
      "frage": "6 · 10 = ?",
      "loesung": 60,
-     "erklaerung": "6 · 10 = 60.",
+     "erklaerung": "Mal 10 heißt: Häng an die 6 eine Null an, also 60.",
      "tags": [
       "einmaleins"
      ]
@@ -1134,7 +1134,7 @@
      "hilfsmittel": "ohne",
      "frage": "5 · 2 = ?",
      "loesung": 10,
-     "erklaerung": "5 · 2 = 10.",
+     "erklaerung": "Das ist das Doppelte von 5: 5 + 5 = 10.",
      "tags": [
       "einmaleins"
      ]
@@ -1147,7 +1147,7 @@
      "hilfsmittel": "ohne",
      "frage": "10 · 9 = ?",
      "loesung": 90,
-     "erklaerung": "10 · 9 = 90.",
+     "erklaerung": "Mal 10 heißt: Häng an die 9 eine Null an, also 90.",
      "tags": [
       "einmaleins"
      ]
@@ -1160,7 +1160,7 @@
      "hilfsmittel": "ohne",
      "frage": "6 · 3 = ?",
      "loesung": 18,
-     "erklaerung": "6 · 3 = 18.",
+     "erklaerung": "5 · 3 = 15, dann noch einmal 3 dazu: 18.",
      "tags": [
       "einmaleins"
      ]
@@ -1173,7 +1173,7 @@
      "hilfsmittel": "ohne",
      "frage": "8 · 3 = ?",
      "loesung": 24,
-     "erklaerung": "8 · 3 = 24.",
+     "erklaerung": "2 · 8 = 16, dann noch einmal 8 dazu: 24.",
      "tags": [
       "einmaleins"
      ]
@@ -1186,7 +1186,7 @@
      "hilfsmittel": "ohne",
      "frage": "2 · 5 = ?",
      "loesung": 10,
-     "erklaerung": "2 · 5 = 10.",
+     "erklaerung": "Das ist das Doppelte von 5: 5 + 5 = 10.",
      "tags": [
       "einmaleins"
      ]
@@ -1199,7 +1199,7 @@
      "hilfsmittel": "ohne",
      "frage": "6 · 2 = ?",
      "loesung": 12,
-     "erklaerung": "6 · 2 = 12.",
+     "erklaerung": "Das ist das Doppelte von 6: 6 + 6 = 12.",
      "tags": [
       "einmaleins"
      ]
@@ -1212,7 +1212,7 @@
      "hilfsmittel": "ohne",
      "frage": "2 · 10 = ?",
      "loesung": 20,
-     "erklaerung": "2 · 10 = 20.",
+     "erklaerung": "Das ist das Doppelte von 10: 10 + 10 = 20.",
      "tags": [
       "einmaleins"
      ]
@@ -1901,7 +1901,7 @@
      "hilfsmittel": "ohne",
      "frage": "777 − 182 = ?",
      "loesung": 595,
-     "erklaerung": "777 − 182 = 595.",
+     "erklaerung": "Nimm nacheinander weg: 777 − 100 = 677, 677 − 80 = 597, 597 − 2 = 595.",
      "tags": [
       "minus"
      ]
@@ -1914,7 +1914,7 @@
      "hilfsmittel": "ohne",
      "frage": "497 − 241 = ?",
      "loesung": 256,
-     "erklaerung": "497 − 241 = 256.",
+     "erklaerung": "Nimm nacheinander weg: 497 − 200 = 297, 297 − 40 = 257, 257 − 1 = 256.",
      "tags": [
       "minus"
      ]
@@ -1927,7 +1927,7 @@
      "hilfsmittel": "ohne",
      "frage": "419 − 255 = ?",
      "loesung": 164,
-     "erklaerung": "419 − 255 = 164.",
+     "erklaerung": "Nimm nacheinander weg: 419 − 200 = 219, 219 − 50 = 169, 169 − 5 = 164.",
      "tags": [
       "minus"
      ]
@@ -1940,7 +1940,7 @@
      "hilfsmittel": "ohne",
      "frage": "608 − 278 = ?",
      "loesung": 330,
-     "erklaerung": "608 − 278 = 330.",
+     "erklaerung": "Nimm nacheinander weg: 608 − 200 = 408, 408 − 70 = 338, 338 − 8 = 330.",
      "tags": [
       "minus"
      ]
@@ -1953,7 +1953,7 @@
      "hilfsmittel": "ohne",
      "frage": "707 − 539 = ?",
      "loesung": 168,
-     "erklaerung": "707 − 539 = 168.",
+     "erklaerung": "Nimm nacheinander weg: 707 − 500 = 207, 207 − 30 = 177, 177 − 9 = 168.",
      "tags": [
       "minus"
      ]
@@ -1966,7 +1966,7 @@
      "hilfsmittel": "ohne",
      "frage": "585 − 578 = ?",
      "loesung": 7,
-     "erklaerung": "585 − 578 = 7.",
+     "erklaerung": "Ergänze von 578 bis 585: erst 2 bis 580, dann 5 bis 585. Das sind 7.",
      "tags": [
       "minus"
      ]
@@ -2193,7 +2193,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne schriftlich: 234 · 3",
      "loesung": 702,
-     "erklaerung": "234 · 3 = 702.",
+     "erklaerung": "Von rechts, mit Übertrag: 4 · 3 = 12, 3 · 3 + 1 = 10, 2 · 3 + 1 = 7. Das ergibt 702.",
      "tags": [
       "schriftlich"
      ]
@@ -2206,7 +2206,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne schriftlich: 128 · 6",
      "loesung": 768,
-     "erklaerung": "128 · 6 = 768.",
+     "erklaerung": "Von rechts, mit Übertrag: 8 · 6 = 48, 2 · 6 + 4 = 16, 1 · 6 + 1 = 7. Das ergibt 768.",
      "tags": [
       "schriftlich"
      ]
@@ -2219,7 +2219,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne schriftlich: 406 · 7",
      "loesung": 2842,
-     "erklaerung": "406 · 7 = 2.842.",
+     "erklaerung": "Von rechts, mit Übertrag: 6 · 7 = 42, 0 · 7 + 4 = 4, 4 · 7 = 28. Das ergibt 2.842.",
      "tags": [
       "schriftlich"
      ]
@@ -2232,7 +2232,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne schriftlich: 52 · 24",
      "loesung": 1248,
-     "erklaerung": "52 · 24 = 1.248.",
+     "erklaerung": "52 · 20 = 1.040 und 52 · 4 = 208, zusammen 1.248.",
      "tags": [
       "schriftlich"
      ]
@@ -2338,7 +2338,7 @@
      "hilfsmittel": "ohne",
      "frage": "Rechne schriftlich: 503 + 498",
      "loesung": 1001,
-     "erklaerung": "503 + 498 = 1001."
+     "erklaerung": "Von rechts, mit Übertrag: 3 + 8 = 11, 0 + 9 + 1 = 10, 5 + 4 + 1 = 10. Das ergibt 1001."
     }
    ],
    "leitidee": "Zahlen und Operationen",

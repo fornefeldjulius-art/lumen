@@ -2035,7 +2035,7 @@
       "Schulhalbjahr / Trimester"
      ],
      "loesung": "Stundenplan",
-     "erklaerung": "„timetable“ = Stundenplan.",
+     "erklaerung": "Example: “Look at the timetable: we have PE after lunch.”",
      "tags": [
       "vocabulary"
      ]
@@ -2054,7 +2054,7 @@
       "Schulleiter(in)"
      ],
      "loesung": "Schulfach",
-     "erklaerung": "„subject“ = Schulfach.",
+     "erklaerung": "Example: “Maths is the hardest subject for me.”",
      "tags": [
       "vocabulary"
      ]
@@ -2073,7 +2073,7 @@
       "wiederholen, lernen (für eine Prüfung)"
      ],
      "loesung": "Hausaufgaben",
-     "erklaerung": "„homework“ = Hausaufgaben.",
+     "erklaerung": "Example: “I always do my homework before dinner.”",
      "tags": [
       "vocabulary"
      ]
@@ -2092,7 +2092,7 @@
       "Stundenplan"
      ],
      "loesung": "Note",
-     "erklaerung": "„mark / grade“ = Note.",
+     "erklaerung": "Example: “She got a good mark for her essay. (In the USA: a good grade)”",
      "tags": [
       "vocabulary"
      ]
@@ -2111,7 +2111,7 @@
       "Schulfach"
      ],
      "loesung": "durch eine Prüfung fallen",
-     "erklaerung": "„to fail an exam“ = durch eine Prüfung fallen.",
+     "erklaerung": "Example: “It is not the end of the world to fail an exam.”",
      "tags": [
       "vocabulary"
      ]
@@ -2130,7 +2130,7 @@
       "Hausaufgaben"
      ],
      "loesung": "Nachsitzen",
-     "erklaerung": "„detention“ = Nachsitzen.",
+     "erklaerung": "Example: “He was late again, so he got a detention.”",
      "tags": [
       "vocabulary"
      ]
@@ -2149,7 +2149,7 @@
       "Note"
      ],
      "loesung": "Schuluniform",
-     "erklaerung": "„school uniform“ = Schuluniform.",
+     "erklaerung": "Example: “Her school uniform is a blue skirt and a white shirt.”",
      "tags": [
       "vocabulary"
      ]
@@ -2168,7 +2168,7 @@
       "durch eine Prüfung fallen"
      ],
      "loesung": "Schulhalbjahr / Trimester",
-     "erklaerung": "„term“ = Schulhalbjahr / Trimester.",
+     "erklaerung": "Example: “The summer term starts after Easter.”",
      "tags": [
       "vocabulary"
      ]
@@ -2187,7 +2187,7 @@
       "Nachsitzen"
      ],
      "loesung": "Schulleiter(in)",
-     "erklaerung": "„head teacher“ = Schulleiter(in).",
+     "erklaerung": "Example: “The head teacher welcomed the new pupils.”",
      "tags": [
       "vocabulary"
      ]
@@ -2206,7 +2206,7 @@
       "Schuluniform"
      ],
      "loesung": "wiederholen, lernen (für eine Prüfung)",
-     "erklaerung": "„to revise“ = wiederholen, lernen (für eine Prüfung).",
+     "erklaerung": "Example: “You have to revise the new words before the test.”",
      "tags": [
       "vocabulary"
      ]
@@ -2252,7 +2252,7 @@
       "timetable"
      ],
      "loesung": "subject",
-     "erklaerung": "„Schulfach“ = subject.",
+     "erklaerung": "Example: “Which subject do you like best?”",
      "tags": [
       "vocabulary"
      ]
@@ -2271,7 +2271,7 @@
       "repair"
      ],
      "loesung": "revise",
-     "erklaerung": "The word “revise” fits the context."
+     "erklaerung": "“revise” = für eine Prüfung lernen. “We revise together every Sunday.”"
     },
     {
      "id": "mesc-014",
@@ -2287,7 +2287,7 @@
       "time zone"
      ],
      "loesung": "timetable",
-     "erklaerung": "The word “timetable” fits the context."
+     "erklaerung": "“timetable” = Stundenplan, auch Fahrplan. “The timetable is at the bus stop.”"
     },
     {
      "id": "mesc-015",
@@ -2303,7 +2303,7 @@
       "sign"
      ],
      "loesung": "mark",
-     "erklaerung": "The word “mark” fits the context."
+     "erklaerung": "“mark” = Note, aber “note” = Notiz. “My best mark this year is in art.”"
     },
     {
      "id": "mesc-016",
@@ -2319,7 +2319,7 @@
       "suit"
      ],
      "loesung": "uniform",
-     "erklaerung": "The word “uniform” fits the context."
+     "erklaerung": "“uniform” = Uniform, “costume” = Kostüm. “My uniform is too small now.”"
     },
     {
      "id": "mesc-017",
@@ -2335,7 +2335,7 @@
       "subway"
      ],
      "loesung": "subject",
-     "erklaerung": "The word “subject” fits the context."
+     "erklaerung": "“subject” = Schulfach. “We have a new subject this year: French.”"
     },
     {
      "id": "mesc-018",
@@ -2351,7 +2351,7 @@
       "decision"
      ],
      "loesung": "detention",
-     "erklaerung": "The word “detention” fits the context."
+     "erklaerung": "“detention” = Nachsitzen. “In detention, you have to stay at school longer.”"
     },
     {
      "id": "mesc-019",
@@ -2410,7 +2410,7 @@
       "Praktikum / Berufserfahrung"
      ],
      "loesung": "Ausbildung",
-     "erklaerung": "„apprenticeship“ = Ausbildung.",
+     "erklaerung": "Example: “Her apprenticeship as a baker takes three years.”",
      "tags": [
       "vocabulary"
      ]
@@ -2429,7 +2429,7 @@
       "Teilzeit- oder Nebenjob"
      ],
      "loesung": "Bewerbung",
-     "erklaerung": "„application“ = Bewerbung.",
+     "erklaerung": "Example: “Please send your application by Friday.”",
      "tags": [
       "vocabulary"
      ]
@@ -2448,7 +2448,7 @@
       "Fähigkeiten"
      ],
      "loesung": "Vorstellungsgespräch",
-     "erklaerung": "„job interview“ = Vorstellungsgespräch.",
+     "erklaerung": "Example: “Be on time for your job interview.”",
      "tags": [
       "vocabulary"
      ]
@@ -2467,7 +2467,7 @@
       "Ausbildung"
      ],
      "loesung": "Gehalt",
-     "erklaerung": "„salary“ = Gehalt.",
+     "erklaerung": "Example: “The work is hard, but the salary is good.”",
      "tags": [
       "vocabulary"
      ]
@@ -2486,7 +2486,7 @@
       "Bewerbung"
      ],
      "loesung": "Arbeitgeber(in)",
-     "erklaerung": "„employer“ = Arbeitgeber(in).",
+     "erklaerung": "Example: “My employer pays me every month.”",
      "tags": [
       "vocabulary"
      ]
@@ -2505,7 +2505,7 @@
       "Vorstellungsgespräch"
      ],
      "loesung": "Arbeitnehmer(in)",
-     "erklaerung": "„employee“ = Arbeitnehmer(in).",
+     "erklaerung": "Example: “Every employee gets 30 days of holiday a year.”",
      "tags": [
       "vocabulary"
      ]
@@ -2524,7 +2524,7 @@
       "Gehalt"
      ],
      "loesung": "Lebenslauf",
-     "erklaerung": "„CV (curriculum vitae)“ = Lebenslauf.",
+     "erklaerung": "Example: “Your CV should be one or two pages long.”",
      "tags": [
       "vocabulary"
      ]
@@ -2543,7 +2543,7 @@
       "Arbeitgeber(in)"
      ],
      "loesung": "Praktikum / Berufserfahrung",
-     "erklaerung": "„work experience“ = Praktikum / Berufserfahrung.",
+     "erklaerung": "Example: “I did my work experience at a zoo.”",
      "tags": [
       "vocabulary"
      ]
@@ -2562,7 +2562,7 @@
       "Arbeitnehmer(in)"
      ],
      "loesung": "Teilzeit- oder Nebenjob",
-     "erklaerung": "„part-time job“ = Teilzeit- oder Nebenjob.",
+     "erklaerung": "Example: “Tom has a part-time job in a café.”",
      "tags": [
       "vocabulary"
      ]
@@ -2581,7 +2581,7 @@
       "Lebenslauf"
      ],
      "loesung": "Fähigkeiten",
-     "erklaerung": "„skills“ = Fähigkeiten.",
+     "erklaerung": "Example: “Computer skills are useful in many jobs.”",
      "tags": [
       "vocabulary"
      ]
@@ -2627,7 +2627,7 @@
       "apprenticeship"
      ],
      "loesung": "application",
-     "erklaerung": "„Bewerbung“ = application.",
+     "erklaerung": "Example: “The company got my application yesterday.”",
      "tags": [
       "vocabulary"
      ]
@@ -2646,7 +2646,7 @@
       "appointment"
      ],
      "loesung": "application",
-     "erklaerung": "The word “application” fits the context."
+     "erklaerung": "“application” = Bewerbung, “appointment” = Termin. “I wrote my application in English.”"
     },
     {
      "id": "mewk-014",
@@ -2662,7 +2662,7 @@
       "housework"
      ],
      "loesung": "work experience",
-     "erklaerung": "The word “work experience” fits the context."
+     "erklaerung": "“work experience” = Praktikum. “My work experience helped me to choose a job.”"
     },
     {
      "id": "mewk-015",
@@ -2678,7 +2678,7 @@
       "scales"
      ],
      "loesung": "skills",
-     "erklaerung": "The word “skills” fits the context."
+     "erklaerung": "“skills” = Fähigkeiten. “A tour guide needs good language skills.”"
     },
     {
      "id": "mewk-016",
@@ -2694,7 +2694,7 @@
       "appetite"
      ],
      "loesung": "apprenticeship",
-     "erklaerung": "The word “apprenticeship” fits the context."
+     "erklaerung": "“apprenticeship” = Ausbildung. “He finished his apprenticeship last summer.”"
     },
     {
      "id": "mewk-017",
@@ -2710,7 +2710,7 @@
       "DVD"
      ],
      "loesung": "CV",
-     "erklaerung": "The word “CV” fits the context."
+     "erklaerung": "“CV” = Lebenslauf. “My CV shows which schools I went to.”"
     },
     {
      "id": "mewk-018",
@@ -2726,7 +2726,7 @@
       "empire"
      ],
      "loesung": "employer",
-     "erklaerung": "The word “employer” fits the context."
+     "erklaerung": "“employer” = Arbeitgeber, “employee” = Arbeitnehmer. “The employer pays the employee.”"
     },
     {
      "id": "mewk-019",
@@ -2786,7 +2786,7 @@
       "Überschwemmung"
      ],
      "loesung": "Umweltverschmutzung",
-     "erklaerung": "„pollution“ = Umweltverschmutzung.",
+     "erklaerung": "Example: “The pollution of the sea kills many fish.”",
      "tags": [
       "vocabulary"
      ]
@@ -2805,7 +2805,7 @@
       "Art (Tier- oder Pflanzenart)"
      ],
      "loesung": "Klimawandel",
-     "erklaerung": "„climate change“ = Klimawandel.",
+     "erklaerung": "Example: “Because of climate change, summers are getting hotter.”",
      "tags": [
       "vocabulary"
      ]
@@ -2824,7 +2824,7 @@
       "verringern"
      ],
      "loesung": "erneuerbare Energie",
-     "erklaerung": "„renewable energy“ = erneuerbare Energie.",
+     "erklaerung": "Example: “Our school uses renewable energy from the sun.”",
      "tags": [
       "vocabulary"
      ]
@@ -2843,7 +2843,7 @@
       "Umweltverschmutzung"
      ],
      "loesung": "Abfall, Müll",
-     "erklaerung": "„waste“ = Abfall, Müll.",
+     "erklaerung": "Example: “Please put your waste in the right bin.”",
      "tags": [
       "vocabulary"
      ]
@@ -2862,7 +2862,7 @@
       "Klimawandel"
      ],
      "loesung": "schützen",
-     "erklaerung": "„to protect“ = schützen.",
+     "erklaerung": "Example: “This law helps to protect the forest.”",
      "tags": [
       "vocabulary"
      ]
@@ -2881,7 +2881,7 @@
       "erneuerbare Energie"
      ],
      "loesung": "Treibhausgase",
-     "erklaerung": "„greenhouse gases“ = Treibhausgase.",
+     "erklaerung": "Example: “Greenhouse gases make the Earth warmer.”",
      "tags": [
       "vocabulary"
      ]
@@ -2900,7 +2900,7 @@
       "Abfall, Müll"
      ],
      "loesung": "Dürre",
-     "erklaerung": "„drought“ = Dürre.",
+     "erklaerung": "Example: “There was no rain for months during the drought.”",
      "tags": [
       "vocabulary"
      ]
@@ -2919,7 +2919,7 @@
       "schützen"
      ],
      "loesung": "Überschwemmung",
-     "erklaerung": "„flood“ = Überschwemmung.",
+     "erklaerung": "Example: “The flood destroyed many houses.”",
      "tags": [
       "vocabulary"
      ]
@@ -2938,7 +2938,7 @@
       "Treibhausgase"
      ],
      "loesung": "Art (Tier- oder Pflanzenart)",
-     "erklaerung": "„species“ = Art (Tier- oder Pflanzenart).",
+     "erklaerung": "Example: “The giant panda is a species that needs our help.”",
      "tags": [
       "vocabulary"
      ]
@@ -2957,7 +2957,7 @@
       "Dürre"
      ],
      "loesung": "verringern",
-     "erklaerung": "„to reduce“ = verringern.",
+     "erklaerung": "Example: “Take the bus to reduce air pollution.”",
      "tags": [
       "vocabulary"
      ]
@@ -3003,7 +3003,7 @@
       "pollution"
      ],
      "loesung": "climate change",
-     "erklaerung": "„Klimawandel“ = climate change.",
+     "erklaerung": "Example: “Young people all over the world protest against climate change.”",
      "tags": [
       "vocabulary"
      ]
@@ -3022,7 +3022,7 @@
       "remarkable"
      ],
      "loesung": "renewable",
-     "erklaerung": "The word “renewable” fits the context."
+     "erklaerung": "“renewable” = erneuerbar. “Wind is a renewable source of energy.”"
     },
     {
      "id": "meen-014",
@@ -3038,7 +3038,7 @@
       "introduce"
      ],
      "loesung": "reduce",
-     "erklaerung": "The word “reduce” fits the context."
+     "erklaerung": "“reduce” = verringern, “produce” = herstellen. “Turn off the lights to reduce costs.”"
     },
     {
      "id": "meen-015",
@@ -3054,7 +3054,7 @@
       "spaces"
      ],
      "loesung": "species",
-     "erklaerung": "The word “species” fits the context."
+     "erklaerung": "“species” = Art, “spices” = Gewürze. “Tigers are an endangered species.”"
     },
     {
      "id": "meen-016",
@@ -3070,7 +3070,7 @@
       "politics"
      ],
      "loesung": "pollution",
-     "erklaerung": "The word “pollution” fits the context."
+     "erklaerung": "“pollution” = Verschmutzung, “population” = Bevölkerung. “Pollution can make people ill.”"
     },
     {
      "id": "meen-017",
@@ -3086,7 +3086,7 @@
       "drop"
      ],
      "loesung": "drought",
-     "erklaerung": "The word “drought” fits the context."
+     "erklaerung": "“drought” = Dürre. “Many plants died in the long drought.”"
     },
     {
      "id": "meen-018",
@@ -3102,7 +3102,7 @@
       "floor"
      ],
      "loesung": "flood",
-     "erklaerung": "The word “flood” fits the context."
+     "erklaerung": "“flood” = Überschwemmung. “After the flood, the streets were full of mud.”"
     },
     {
      "id": "meen-019",
@@ -3162,7 +3162,7 @@
       "Sucht"
      ],
      "loesung": "soziale Medien",
-     "erklaerung": "„social media“ = soziale Medien.",
+     "erklaerung": "Example: “She shows her pictures on social media.”",
      "tags": [
       "vocabulary"
      ]
@@ -3181,7 +3181,7 @@
       "zuverlässige Quelle"
      ],
      "loesung": "Bildschirmzeit",
-     "erklaerung": "„screen time“ = Bildschirmzeit.",
+     "erklaerung": "Example: “My parents limit my screen time to two hours a day.”",
      "tags": [
       "vocabulary"
      ]
@@ -3200,7 +3200,7 @@
       "teilen"
      ],
      "loesung": "posten, veröffentlichen",
-     "erklaerung": "„to post“ = posten, veröffentlichen.",
+     "erklaerung": "Example: “It is not safe to post your address on the internet.”",
      "tags": [
       "vocabulary"
      ]
@@ -3219,7 +3219,7 @@
       "soziale Medien"
      ],
      "loesung": "Privatsphäre",
-     "erklaerung": "„privacy“ = Privatsphäre.",
+     "erklaerung": "Example: “Please close the door, I need some privacy.”",
      "tags": [
       "vocabulary"
      ]
@@ -3238,7 +3238,7 @@
       "Bildschirmzeit"
      ],
      "loesung": "Werbung, Anzeige",
-     "erklaerung": "„advertisement“ = Werbung, Anzeige.",
+     "erklaerung": "Example: “I saw an advertisement for new trainers.”",
      "tags": [
       "vocabulary"
      ]
@@ -3257,7 +3257,7 @@
       "posten, veröffentlichen"
      ],
      "loesung": "Cybermobbing",
-     "erklaerung": "„cyberbullying“ = Cybermobbing.",
+     "erklaerung": "Example: “Cyberbullying can hurt as much as bullying at school.”",
      "tags": [
       "vocabulary"
      ]
@@ -3276,7 +3276,7 @@
       "Privatsphäre"
      ],
      "loesung": "herunterladen",
-     "erklaerung": "„to download“ = herunterladen.",
+     "erklaerung": "Example: “You need Wi-Fi to download the film.”",
      "tags": [
       "vocabulary"
      ]
@@ -3295,7 +3295,7 @@
       "Werbung, Anzeige"
      ],
      "loesung": "Sucht",
-     "erklaerung": "„addiction“ = Sucht.",
+     "erklaerung": "Example: “Gaming can become an addiction.”",
      "tags": [
       "vocabulary"
      ]
@@ -3314,7 +3314,7 @@
       "Cybermobbing"
      ],
      "loesung": "zuverlässige Quelle",
-     "erklaerung": "„reliable source“ = zuverlässige Quelle.",
+     "erklaerung": "Example: “A good encyclopedia is a reliable source.”",
      "tags": [
       "vocabulary"
      ]
@@ -3333,7 +3333,7 @@
       "herunterladen"
      ],
      "loesung": "teilen",
-     "erklaerung": "„to share“ = teilen.",
+     "erklaerung": "Example: “Do you want to share your pizza with me?”",
      "tags": [
       "vocabulary"
      ]
@@ -3379,7 +3379,7 @@
       "social media"
      ],
      "loesung": "screen time",
-     "erklaerung": "„Bildschirmzeit“ = screen time.",
+     "erklaerung": "Example: “Too much screen time makes me tired.”",
      "tags": [
       "vocabulary"
      ]
@@ -3398,7 +3398,7 @@
       "pass"
      ],
      "loesung": "post",
-     "erklaerung": "The word “post” fits the context."
+     "erklaerung": "“post” = veröffentlichen. “They post a new video every week.”"
     },
     {
      "id": "memd-014",
@@ -3414,7 +3414,7 @@
       "religious"
      ],
      "loesung": "reliable",
-     "erklaerung": "The word “reliable” fits the context."
+     "erklaerung": "“reliable” = zuverlässig. “My old bike is still reliable.”"
     },
     {
      "id": "memd-015",
@@ -3430,7 +3430,7 @@
       "priority"
      ],
      "loesung": "privacy",
-     "erklaerung": "The word “privacy” fits the context."
+     "erklaerung": "“privacy” = Privatsphäre, “private” = privat. “A strong password protects your privacy.”"
     },
     {
      "id": "memd-016",
@@ -3446,7 +3446,7 @@
       "screw"
      ],
      "loesung": "screen",
-     "erklaerung": "The word “screen” fits the context."
+     "erklaerung": "“screen” = Bildschirm, “scream” = Schrei. “Look away from the screen from time to time.”"
     },
     {
      "id": "memd-017",
@@ -3462,7 +3462,7 @@
       "bulldozing"
      ],
      "loesung": "cyberbullying",
-     "erklaerung": "The word “cyberbullying” fits the context."
+     "erklaerung": "“cyberbullying” = Mobbing im Internet. “Tell an adult about cyberbullying.”"
     },
     {
      "id": "memd-018",
@@ -3478,7 +3478,7 @@
       "downfall"
      ],
      "loesung": "download",
-     "erklaerung": "The word “download” fits the context."
+     "erklaerung": "“download” = herunterladen. “I want to download this song.”"
     },
     {
      "id": "memd-019",
@@ -3538,7 +3538,7 @@
       "Verspätung"
      ],
      "loesung": "Gepäck",
-     "erklaerung": "„luggage“ = Gepäck.",
+     "erklaerung": "Example: “You can leave your luggage at the hotel.”",
      "tags": [
       "vocabulary"
      ]
@@ -3557,7 +3557,7 @@
       "Reisepass"
      ],
      "loesung": "Abfahrt, Abflug",
-     "erklaerung": "„departure“ = Abfahrt, Abflug.",
+     "erklaerung": "Example: “Please be at the airport two hours before departure.”",
      "tags": [
       "vocabulary"
      ]
@@ -3576,7 +3576,7 @@
       "Gastfamilie"
      ],
      "loesung": "Ankunft",
-     "erklaerung": "„arrival“ = Ankunft.",
+     "erklaerung": "Example: “Call me after your arrival in London.”",
      "tags": [
       "vocabulary"
      ]
@@ -3595,7 +3595,7 @@
       "Gepäck"
      ],
      "loesung": "Bahnsteig, Gleis",
-     "erklaerung": "„platform“ = Bahnsteig, Gleis.",
+     "erklaerung": "Example: “The passengers are waiting on the platform.”",
      "tags": [
       "vocabulary"
      ]
@@ -3614,7 +3614,7 @@
       "Abfahrt, Abflug"
      ],
      "loesung": "Rückfahrkarte",
-     "erklaerung": "„return ticket“ = Rückfahrkarte.",
+     "erklaerung": "Example: “A return ticket is often cheaper than two single tickets.”",
      "tags": [
       "vocabulary"
      ]
@@ -3633,7 +3633,7 @@
       "Ankunft"
      ],
      "loesung": "Unterkunft",
-     "erklaerung": "„accommodation“ = Unterkunft.",
+     "erklaerung": "Example: “We found cheap accommodation near the beach.”",
      "tags": [
       "vocabulary"
      ]
@@ -3652,7 +3652,7 @@
       "Bahnsteig, Gleis"
      ],
      "loesung": "Besichtigungen",
-     "erklaerung": "„sightseeing“ = Besichtigungen.",
+     "erklaerung": "Example: “We went sightseeing in Edinburgh all day.”",
      "tags": [
       "vocabulary"
      ]
@@ -3671,7 +3671,7 @@
       "Rückfahrkarte"
      ],
      "loesung": "Verspätung",
-     "erklaerung": "„delay“ = Verspätung.",
+     "erklaerung": "Example: “Snow was the reason for the delay.”",
      "tags": [
       "vocabulary"
      ]
@@ -3690,7 +3690,7 @@
       "Unterkunft"
      ],
      "loesung": "Reisepass",
-     "erklaerung": "„passport“ = Reisepass.",
+     "erklaerung": "Example: “You need a passport to travel to the USA.”",
      "tags": [
       "vocabulary"
      ]
@@ -3709,7 +3709,7 @@
       "Besichtigungen"
      ],
      "loesung": "Gastfamilie",
-     "erklaerung": "„host family“ = Gastfamilie.",
+     "erklaerung": "Example: “My host family cooked dinner for me every evening.”",
      "tags": [
       "vocabulary"
      ]
@@ -3755,7 +3755,7 @@
       "luggage"
      ],
      "loesung": "departure",
-     "erklaerung": "„Abfahrt, Abflug“ = departure.",
+     "erklaerung": "Example: “The departure of our train is at 9:15.”",
      "tags": [
       "vocabulary"
      ]
@@ -3774,7 +3774,7 @@
       "plant"
      ],
      "loesung": "platform",
-     "erklaerung": "The word “platform” fits the context."
+     "erklaerung": "“platform” = Gleis, Bahnsteig. “Which platform does the train to York leave from?”"
     },
     {
      "id": "metv-014",
@@ -3790,7 +3790,7 @@
       "deliver"
      ],
      "loesung": "delay",
-     "erklaerung": "The word “delay” fits the context."
+     "erklaerung": "“delay” = Verspätung. “We missed our bus because of the delay.”"
     },
     {
      "id": "metv-015",
@@ -3806,7 +3806,7 @@
       "passage"
      ],
      "loesung": "passport",
-     "erklaerung": "The word “passport” fits the context."
+     "erklaerung": "“passport” = Reisepass, “password” = Passwort. “Show your passport at the border.”"
     },
     {
      "id": "metv-016",
@@ -3822,7 +3822,7 @@
       "fan"
      ],
      "loesung": "family",
-     "erklaerung": "The word “family” fits the context."
+     "erklaerung": "“host family” = Gastfamilie. “Her host family lives near Dublin.”"
     },
     {
      "id": "metv-017",
@@ -3838,7 +3838,7 @@
       "reward"
      ],
      "loesung": "return",
-     "erklaerung": "The word “return” fits the context."
+     "erklaerung": "“return ticket” = Rückfahrkarte, also hin und zurück. “I bought a return ticket to Oxford.”"
     },
     {
      "id": "metv-018",
@@ -3854,7 +3854,7 @@
       "lounge"
      ],
      "loesung": "luggage",
-     "erklaerung": "The word “luggage” fits the context."
+     "erklaerung": "“luggage” = Gepäck, “language” = Sprache. “Is this your luggage?”"
     },
     {
      "id": "metv-019",
@@ -3913,7 +3913,7 @@
       "Regierung"
      ],
      "loesung": "Gleichberechtigung, Gleichheit",
-     "erklaerung": "„equality“ = Gleichberechtigung, Gleichheit.",
+     "erklaerung": "Example: “Equality means that everyone has the same rights.”",
      "tags": [
       "vocabulary"
      ]
@@ -3932,7 +3932,7 @@
       "Wahl"
      ],
      "loesung": "Diskriminierung",
-     "erklaerung": "„discrimination“ = Diskriminierung.",
+     "erklaerung": "Example: “Discrimination because of skin colour is against the law.”",
      "tags": [
       "vocabulary"
      ]
@@ -3951,7 +3951,7 @@
       "Rechte"
      ],
      "loesung": "Freiwillige(r)",
-     "erklaerung": "„volunteer“ = Freiwillige(r).",
+     "erklaerung": "Example: “She works as a volunteer in an animal shelter.”",
      "tags": [
       "vocabulary"
      ]
@@ -3970,7 +3970,7 @@
       "Gleichberechtigung, Gleichheit"
      ],
      "loesung": "Flüchtling, geflüchtete Person",
-     "erklaerung": "„refugee“ = Flüchtling, geflüchtete Person.",
+     "erklaerung": "Example: “The refugee had to leave his country because of the war.”",
      "tags": [
       "vocabulary"
      ]
@@ -3989,7 +3989,7 @@
       "Diskriminierung"
      ],
      "loesung": "obdachlos",
-     "erklaerung": "„homeless“ = obdachlos.",
+     "erklaerung": "Example: “The charity gives hot meals to homeless people.”",
      "tags": [
       "vocabulary"
      ]
@@ -4008,7 +4008,7 @@
       "Freiwillige(r)"
      ],
      "loesung": "Vorurteil",
-     "erklaerung": "„prejudice“ = Vorurteil.",
+     "erklaerung": "Example: “Talking to each other helps to fight prejudice.”",
      "tags": [
       "vocabulary"
      ]
@@ -4027,7 +4027,7 @@
       "Flüchtling, geflüchtete Person"
      ],
      "loesung": "Gemeinschaft",
-     "erklaerung": "„community“ = Gemeinschaft.",
+     "erklaerung": "Example: “Our community built a new playground.”",
      "tags": [
       "vocabulary"
      ]
@@ -4046,7 +4046,7 @@
       "obdachlos"
      ],
      "loesung": "Regierung",
-     "erklaerung": "„government“ = Regierung.",
+     "erklaerung": "Example: “The government wants to change the law.”",
      "tags": [
       "vocabulary"
      ]
@@ -4065,7 +4065,7 @@
       "Vorurteil"
      ],
      "loesung": "Wahl",
-     "erklaerung": "„election“ = Wahl.",
+     "erklaerung": "Example: “She won the election and became mayor.”",
      "tags": [
       "vocabulary"
      ]
@@ -4084,7 +4084,7 @@
       "Gemeinschaft"
      ],
      "loesung": "Rechte",
-     "erklaerung": "„rights“ = Rechte.",
+     "erklaerung": "Example: “Children have rights, too.”",
      "tags": [
       "vocabulary"
      ]
@@ -4130,7 +4130,7 @@
       "equality"
      ],
      "loesung": "discrimination",
-     "erklaerung": "„Diskriminierung“ = discrimination.",
+     "erklaerung": "Example: “This law protects people from discrimination.”",
      "tags": [
       "vocabulary"
      ]
@@ -4149,7 +4149,7 @@
       "ventures"
      ],
      "loesung": "volunteers",
-     "erklaerung": "The word “volunteers” fits the context."
+     "erklaerung": "“volunteers” = Freiwillige, “voters” = Wähler. “The volunteers help old people with their shopping.”"
     },
     {
      "id": "mesy-014",
@@ -4165,7 +4165,7 @@
       "fights"
      ],
      "loesung": "rights",
-     "erklaerung": "The word “rights” fits the context."
+     "erklaerung": "“rights” = Rechte. “The workers fought for their rights.”"
     },
     {
      "id": "mesy-015",
@@ -4181,7 +4181,7 @@
       "precious"
      ],
      "loesung": "prejudice",
-     "erklaerung": "The word “prejudice” fits the context."
+     "erklaerung": "“prejudice” = Vorurteil. “It is a prejudice that girls can’t play football.”"
     },
     {
      "id": "mesy-016",
@@ -4197,7 +4197,7 @@
       "elegance"
      ],
      "loesung": "election",
-     "erklaerung": "The word “election” fits the context."
+     "erklaerung": "“election” = Wahl. “You must be 18 to vote in this election.”"
     },
     {
      "id": "mesy-017",
@@ -4213,7 +4213,7 @@
       "compass"
      ],
      "loesung": "community",
-     "erklaerung": "The word “community” fits the context."
+     "erklaerung": "“community” = Gemeinschaft. “New neighbours are welcome in our community.”"
     },
     {
      "id": "mesy-018",
@@ -4229,7 +4229,7 @@
       "equator"
      ],
      "loesung": "equality",
-     "erklaerung": "The word “equality” fits the context."
+     "erklaerung": "“equality” = Gleichberechtigung, “quality” = Qualität. “Equality also means equal pay.”"
     },
     {
      "id": "mesy-019",
